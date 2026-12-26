@@ -1,0 +1,85 @@
+import 'package:flutter/animation.dart';
+import 'package:flutter/painting.dart';
+
+/// Bleu Paris design tokens.
+///
+/// These match `tutee-design-tokens.json` in the Tutee project and the Figma
+/// variables. Components must use these names, never raw hex values or sizes.
+abstract final class AppColors {
+  static const primary = Color(0xFF2F5BFF); // cobalt
+  static const primaryEdge = Color(0xFF1E3FCC);
+  static const primarySoft = Color(0xFFE6ECFF);
+  static const primaryText = Color(0xFF1F3FD6);
+
+  static const accent = Color(0xFFFF6B5B); // coral: text on it must be [text]
+  static const accentEdge = Color(0xFFD9463A);
+  static const accentSoft = Color(0xFFFFE6E3);
+  static const accentText = Color(0xFFB42A1C);
+
+  static const success = Color(0xFF22C99A); // decoration only, never text
+  static const successStrong = Color(0xFF0E8F68);
+  static const successStrongEdge = Color(0xFF0A6E50);
+  static const successSoft = Color(0xFFD7F7EC);
+  static const successText = Color(0xFF0B6B4F);
+
+  static const bg = Color(0xFFF3F6FF); // sky white
+  static const surface = Color(0xFFFFFFFF);
+  static const border = Color(0xFFE1E7FF);
+  static const text = Color(0xFF1E1B2E); // night ink
+  static const textMuted = Color(0xFF5A5F7A);
+  static const onPrimary = Color(0xFFFFFFFF);
+
+  static const orbInner = Color(0xFF5B7CFF);
+  static const orbOuter = Color(0xFF9DB1FF);
+  static const iconButtonEdge = Color(0xFFD5DEFF);
+  static const floatShadow = Color(0x1F2F5BFF); // cobalt at 12%
+
+  // Pompon's own colours: keep them out of the interface palette.
+  static const mascotBody = Color(0xFFA673CD);
+  static const mascotBelly = Color(0xFFF05A6A);
+
+  static const confetti = [accent, success, primary, Color(0xFFFFB23F)];
+}
+
+abstract final class AppRadius {
+  static const sm = 12.0;
+  static const md = 20.0;
+  static const lg = 28.0;
+  static const xl = 32.0;
+  static const full = 999.0;
+}
+
+abstract final class AppSpace {
+  static const xs = 4.0;
+  static const sm = 8.0;
+  static const md = 12.0;
+  static const lg = 16.0;
+  static const xl = 24.0;
+  static const xxl = 32.0;
+  static const xxxl = 48.0;
+  static const phoneGutter = 20.0;
+  static const minTouch = 44.0;
+}
+
+abstract final class AppMotion {
+  static const pressDown = Duration(milliseconds: 80);
+  static const pressRelease = Duration(milliseconds: 160);
+  static const listeningBreathe = Duration(milliseconds: 2400);
+  static const thinkingRotate = Duration(milliseconds: 3000);
+  static const tickPop = Duration(milliseconds: 300);
+  static const levelUp = Duration(milliseconds: 1600);
+  static const ease = Cubic(0.45, 0, 0.25, 1);
+}
+
+abstract final class AppShadows {
+  /// Soft shadow for floating things (speech bubbles, call bar). Pressable
+  /// things use a solid edge instead (see SquishyButton).
+  static const float = [
+    BoxShadow(color: AppColors.floatShadow, offset: Offset(0, 8), blurRadius: 24),
+  ];
+}
+
+abstract final class AppLayout {
+  static const phoneWidth = 390.0;
+  static const desktopMaxContent = 1240.0;
+}
