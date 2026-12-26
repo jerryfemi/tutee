@@ -1,5 +1,6 @@
 import 'package:go_router/go_router.dart';
 
+import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
 import '../features/review/review_screen.dart';
@@ -41,6 +42,11 @@ final appRouter = GoRouter(
     GoRoute(
       path: '/review',
       builder: (context, state) => const ReviewScreen(),
+    ),
+    // Design-system test bench: every component and Pompon state.
+    GoRoute(
+      path: '/dev/components',
+      builder: (context, state) => const ComponentsScreen(),
     ),
   ],
 );
