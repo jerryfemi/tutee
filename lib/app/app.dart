@@ -12,7 +12,8 @@ class TuteeApp extends StatelessWidget {
       title: 'Tutee',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
-      darkTheme: AppTheme.dark(),
+      // Dark theme isn't designed yet, so the app stays light for now.
+      themeMode: ThemeMode.light,
       routerConfig: appRouter,
     );
   }
