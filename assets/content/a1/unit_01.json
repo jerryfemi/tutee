@@ -1,0 +1,320 @@
+{
+  "id": "a1-u01",
+  "level": "A1",
+  "number": 1,
+  "title": "Bonjour!",
+  "goals": [
+    "Greet people and say goodbye",
+    "Say your name and ask someone theirs",
+    "Ask how someone is and answer",
+    "Know when to use tu and vous",
+    "Use the verb être (to be) in the present"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u01-l1",
+      "title": "Hello and goodbye",
+      "items": [
+        {
+          "id": "bonjour",
+          "type": "word",
+          "french": "Bonjour",
+          "english": "Hello / Good morning",
+          "audio": "assets/audio/a1/u01/bonjour.mp3",
+          "note": "The standard greeting, used all day until evening. Always safe."
+        },
+        {
+          "id": "salut",
+          "type": "word",
+          "french": "Salut",
+          "english": "Hi / Bye",
+          "audio": "assets/audio/a1/u01/salut.mp3",
+          "note": "Informal: for friends and people your age. Also means bye."
+        },
+        {
+          "id": "bonsoir",
+          "type": "word",
+          "french": "Bonsoir",
+          "english": "Good evening",
+          "audio": "assets/audio/a1/u01/bonsoir.mp3"
+        },
+        {
+          "id": "au-revoir",
+          "type": "phrase",
+          "french": "Au revoir",
+          "english": "Goodbye",
+          "audio": "assets/audio/a1/u01/au_revoir.mp3"
+        },
+        {
+          "id": "a-bientot",
+          "type": "phrase",
+          "french": "À bientôt",
+          "english": "See you soon",
+          "audio": "assets/audio/a1/u01/a_bientot.mp3"
+        },
+        {
+          "id": "merci",
+          "type": "word",
+          "french": "Merci",
+          "english": "Thank you",
+          "audio": "assets/audio/a1/u01/merci.mp3"
+        },
+        {
+          "id": "sil-vous-plait",
+          "type": "phrase",
+          "french": "S'il vous plaît",
+          "english": "Please (formal)",
+          "audio": "assets/audio/a1/u01/sil_vous_plait.mp3",
+          "note": "With friends, say s'il te plaît."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u01-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "You meet your new manager at 9 a.m. What do you say?",
+          "answer": "Bonjour",
+          "options": ["Bonjour", "Salut", "Bonsoir"],
+          "itemId": "bonjour"
+        },
+        {
+          "id": "a1-u01-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did you hear?",
+          "answer": "À bientôt",
+          "options": ["Au revoir", "À bientôt", "Bonsoir"],
+          "itemId": "a-bientot",
+          "audio": "assets/audio/a1/u01/a_bientot.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e3",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "answer": "",
+          "pairs": {
+            "Merci": "Thank you",
+            "Bonsoir": "Good evening",
+            "Au revoir": "Goodbye",
+            "Salut": "Hi"
+          }
+        },
+        {
+          "id": "a1-u01-l1-e4",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonjour",
+          "itemId": "bonjour",
+          "audio": "assets/audio/a1/u01/bonjour.mp3"
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l2",
+      "title": "What's your name?",
+      "items": [
+        {
+          "id": "je-mappelle",
+          "type": "phrase",
+          "french": "Je m'appelle Ada.",
+          "english": "My name is Ada.",
+          "audio": "assets/audio/a1/u01/je_mappelle.mp3",
+          "note": "Literally \"I call myself Ada.\""
+        },
+        {
+          "id": "comment-tu-tappelles",
+          "type": "phrase",
+          "french": "Comment tu t'appelles ?",
+          "english": "What's your name? (informal)",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "comment-vous-appelez-vous",
+          "type": "phrase",
+          "french": "Comment vous appelez-vous ?",
+          "english": "What's your name? (formal)",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+        },
+        {
+          "id": "enchante",
+          "type": "word",
+          "french": "Enchanté",
+          "english": "Nice to meet you",
+          "audio": "assets/audio/a1/u01/enchante.mp3",
+          "note": "A woman writes Enchantée. It sounds the same."
+        },
+        {
+          "id": "tu-vous",
+          "type": "grammar",
+          "french": "tu / vous",
+          "english": "you (informal) / you (formal or plural)",
+          "note": "Use tu with friends, family, children and people your age. Use vous with strangers, older people, at work, and for more than one person. When unsure, start with vous."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u01-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Asking an older stranger their name:",
+          "answer": "Comment vous appelez-vous ?",
+          "options": ["Comment tu t'appelles ?", "Comment vous appelez-vous ?"],
+          "itemId": "comment-vous-appelez-vous"
+        },
+        {
+          "id": "a1-u01-l2-e2",
+          "type": "fillGap",
+          "prompt": "Je m'_____ Ada.",
+          "answer": "appelle",
+          "itemId": "je-mappelle",
+          "hint": "From the verb s'appeler"
+        },
+        {
+          "id": "a1-u01-l2-e3",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Enchanté",
+          "itemId": "enchante",
+          "audio": "assets/audio/a1/u01/enchante.mp3"
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l3",
+      "title": "How are you?",
+      "items": [
+        {
+          "id": "ca-va",
+          "type": "phrase",
+          "french": "Ça va ?",
+          "english": "How are you? / Are you OK?",
+          "audio": "assets/audio/a1/u01/ca_va.mp3",
+          "note": "Informal. The answer can be the same words: Ça va !"
+        },
+        {
+          "id": "ca-va-bien",
+          "type": "sentence",
+          "french": "Ça va bien, merci. Et toi ?",
+          "english": "I'm fine, thanks. And you?",
+          "audio": "assets/audio/a1/u01/ca_va_bien.mp3"
+        },
+        {
+          "id": "comment-allez-vous",
+          "type": "phrase",
+          "french": "Comment allez-vous ?",
+          "english": "How are you? (formal)",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        },
+        {
+          "id": "tres-bien",
+          "type": "sentence",
+          "french": "Très bien, merci. Et vous ?",
+          "english": "Very well, thank you. And you?",
+          "audio": "assets/audio/a1/u01/tres_bien.mp3"
+        },
+        {
+          "id": "pas-mal",
+          "type": "phrase",
+          "french": "Pas mal",
+          "english": "Not bad",
+          "audio": "assets/audio/a1/u01/pas_mal.mp3"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u01-l3-e1",
+          "type": "multipleChoice",
+          "prompt": "A friend says \"Ça va ?\" Pick a good answer.",
+          "answer": "Ça va bien, merci. Et toi ?",
+          "options": [
+            "Ça va bien, merci. Et toi ?",
+            "Je m'appelle Ada.",
+            "Au revoir"
+          ]
+        },
+        {
+          "id": "a1-u01-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did you hear?",
+          "answer": "Comment allez-vous ?",
+          "options": ["Comment allez-vous ?", "Comment vous appelez-vous ?"],
+          "itemId": "comment-allez-vous",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l4",
+      "title": "The verb être (to be)",
+      "items": [
+        {
+          "id": "etre-table",
+          "type": "grammar",
+          "french": "je suis · tu es · il/elle est · nous sommes · vous êtes · ils/elles sont",
+          "english": "I am · you are · he/she is · we are · you are · they are",
+          "note": "Être is irregular: learn these six forms by heart. You'll use them in almost every sentence."
+        },
+        {
+          "id": "je-suis",
+          "type": "sentence",
+          "french": "Je suis étudiante.",
+          "english": "I am a student. (woman speaking)",
+          "audio": "assets/audio/a1/u01/je_suis.mp3",
+          "note": "A man says Je suis étudiant. No article before a job."
+        },
+        {
+          "id": "tu-es",
+          "type": "sentence",
+          "french": "Tu es nigériane ?",
+          "english": "Are you Nigerian? (to a woman)",
+          "audio": "assets/audio/a1/u01/tu_es.mp3",
+          "note": "To a man: Tu es nigérian ?"
+        },
+        {
+          "id": "nous-sommes",
+          "type": "sentence",
+          "french": "Nous sommes amis.",
+          "english": "We are friends.",
+          "audio": "assets/audio/a1/u01/nous_sommes.mp3"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u01-l4-e1",
+          "type": "fillGap",
+          "prompt": "Nous _____ amis.",
+          "answer": "sommes",
+          "itemId": "nous-sommes"
+        },
+        {
+          "id": "a1-u01-l4-e2",
+          "type": "fillGap",
+          "prompt": "Vous _____ française ?",
+          "answer": "êtes"
+        },
+        {
+          "id": "a1-u01-l4-e3",
+          "type": "multipleChoice",
+          "prompt": "Elle ___ étudiante.",
+          "answer": "est",
+          "options": ["es", "est", "sont"]
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u01-rp",
+    "title": "Meeting someone at a party",
+    "setting": "A friend's birthday party in Paris. You don't know anyone yet.",
+    "aiRole": "Camille, a friendly guest about your age who comes over to say hello",
+    "learnerGoal": "Greet Camille, say your name, ask hers, ask how she is, and say goodbye.",
+    "openingLine": "Salut ! Je m'appelle Camille. Et toi, comment tu t'appelles ?",
+    "targetPhrases": [
+      "Salut",
+      "Je m'appelle…",
+      "Enchanté(e)",
+      "Ça va ?",
+      "Ça va bien, merci. Et toi ?",
+      "À bientôt"
+    ],
+    "maxTurns": 6
+  }
+}
