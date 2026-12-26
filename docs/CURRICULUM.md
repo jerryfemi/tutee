@@ -1,0 +1,277 @@
+# Tutee curriculum plan
+
+The single place that says **what Tutee teaches, how a lesson is built, and what is done**.
+Keep it up to date as content is written: tick boxes, add drill types, drop new ideas into the inbox at the bottom.
+
+- **Goal:** take a complete beginner from A1 to B2, with C1 and C2 for later.
+- **How people learn here:** small sets of related words and phrases, met many times in many different drills, spoken out loud from day one, and brought back in review until they stick.
+- **Related files:** `docs/PLAN.md` (build plan), `assets/content/syllabus.json` (unit list the app reads), `assets/content/<level>/unit_XX.json` (lesson content).
+
+---
+
+## 1. Drill catalogue
+
+Every exercise in the app is one of these types. The `id` is the name used in the content JSON (`"type": "..."`).
+
+**Status:** `model` = the data model supports it, no screen yet · `planned` = not in code yet · `built` = working in the app.
+
+### Meet it (first exposure)
+
+| id | Drill | What it trains | Example | Status |
+|---|---|---|---|---|
+| `wordCard` | **Word card**: French, English, Pompon says it, example sentence | First exposure | *Pourquoi* = why. *Pourquoi tu ris ?* | planned |
+| `shadowing` | **Shadowing**: repeat right after Pompon, copying rhythm and melody | Pronunciation, intonation | Questions go **up** at the end | planned |
+
+### Hear and recognise
+
+| id | Drill | What it trains | Example | Status |
+|---|---|---|---|---|
+| `listenAndChoose` | **Listen and pick**: hear French, choose the meaning or the words | Listening | Hear *quand*, pick "when" | model |
+| `speedRound` | **Word flash**: words flash up, tap the meaning within 3 seconds. Streak bonus for fast correct answers | Fast recall, fun | *jamais* → "never" in under 3 s | planned |
+| `soundAlike` | **Sound-alikes**: two words that sound the same or close; hear a sentence, pick which one | Fine listening | *où* (where) vs *ou* (or); *qui* vs *quoi* | planned |
+| `dictation` | **Dictation**: hear it, type it | Listening + spelling | *Pourquoi tu ris ?* | planned |
+| `oddOneOut` | **Odd one out**: which word doesn't belong? | Grouping, meaning | *comment, pourquoi, toujours, où* → *toujours* | planned |
+
+### Understand meaning
+
+| id | Drill | What it trains | Example | Status |
+|---|---|---|---|---|
+| `multipleChoice` | **Multiple choice**: read a prompt, pick the answer | Recognition | "Asking a stranger's name?" | model |
+| `match` | **Match pairs**: tap French ↔ English, question ↔ answer, or opposites | Recall | *Où habites-tu ?* ↔ *À Lagos.* · *jamais* ↔ *toujours* | model |
+| `questionForAnswer` | **Which question?**: see the answer, pick or type the question word | Meaning in context | "___ ? — À huit heures." → *Quand* | planned |
+
+### Grammar and structure
+
+| id | Drill | What it trains | Example | Status |
+|---|---|---|---|---|
+| `fillGap` | **Fill the gap**: type or pick the missing word | Form + meaning | *___ tu t'appelles ?* → *Comment* | model |
+| `buildSentence` | **Build it**: tap word tiles into the right order | Word order | *habites / où / tu / ?* → *Où tu habites ?* | planned |
+| `registerSort` | **Casual to formal**: sort versions of the same sentence | Register (tu/vous, spoken/written) | *Tu habites où ?* / *Où est-ce que tu habites ?* / *Où habites-tu ?* | planned |
+| `fixTheMistake` | **Fix it**: spot and correct the error | Common learner mistakes | *Qui est ton nom ?* → *Quel est ton nom ?* | planned |
+| `transform` | **Change it**: rewrite following a rule | Grammar patterns | *Je mange de la viande.* → *Je ne mange jamais de viande.* | planned |
+| `translate` | **Translate**: English → French (typed or tiles) | Production | "When does the train leave?" → *Quand est-ce que le train part ?* | planned |
+
+### Speak
+
+| id | Drill | What it trains | Example | Status |
+|---|---|---|---|---|
+| `repeatAfterMe` | **Say it back**: hear the phrase, record yourself, get word-by-word feedback | Pronunciation | *Enchanté* | model |
+| `sayIt` | **Say it in French**: see English, say the French | Spoken recall | "Where do you live?" → *Où tu habites ?* | planned |
+| `intonation` | **Make it a question**: same words, rising voice | Intonation | *Tu parles français.* → *Tu parles français ?* | planned |
+| `answerPompon` | **Answer Pompon**: he asks, you answer out loud | Spontaneous speaking | *Pourquoi tu apprends le français ?* → *Parce que…* | planned |
+| `interviewPompon` | **Interview Pompon**: ask him N questions using given words | Asking questions | 5 questions, 5 different question words | planned |
+
+### Games and real life
+
+| id | Drill | What it trains | Example | Status |
+|---|---|---|---|---|
+| `chatFill` | **Text chat**: a WhatsApp-style thread with gaps | Reading, informal French | *Salut ! Tu arrives ___ ?* → *quand* | planned |
+| `guessGame` | **Guess what Pompon is thinking of**: ask questions until you guess | Free questioning | *C'est quoi ? Où est-ce qu'on le trouve ?* | planned |
+| `detective` | **Mini mystery**: question suspects to solve a small case | Questions in a story | Who stole Pompon's croissant? *qui, où, quand, pourquoi* | planned |
+| `roleplay` | **Role-play**: live voice scene with Pompon at the end of a unit | Real conversation | At the café, meeting someone at a party | model |
+
+**Adding a drill type:** add a row here, add it to `ExerciseType` in `lib/data/models/exercise.dart`, then build its screen.
+
+---
+
+## 2. Lesson structure
+
+A lesson is **12–15 minutes** and **30–60 exercises**. It teaches **6–10 new items** (words, phrases or one grammar point) and always mixes in older ones.
+
+| Phase | Share | What happens | Typical drills |
+|---|---|---|---|
+| 1. Warm-up | ~10% | 3–5 items from earlier lessons that are due for review | `speedRound`, `listenAndChoose`, `match` |
+| 2. Meet | ~15% | New items, each heard and seen with an example | `wordCard`, `shadowing` |
+| 3. Recognise | ~20% | Pick and match before producing | `listenAndChoose`, `multipleChoice`, `match`, `soundAlike`, `oddOneOut` |
+| 4. Use | ~25% | Produce in context | `fillGap`, `buildSentence`, `questionForAnswer`, `fixTheMistake`, `transform`, `translate` |
+| 5. Speak | ~20% | Say it out loud | `repeatAfterMe`, `sayIt`, `intonation`, `answerPompon` |
+| 6. Wrap-up | ~10% | Quick mixed check, then summary: new words, minutes spoken | `speedRound`, `dictation` |
+
+**Rules**
+- Every new item appears **at least 5 times** in the lesson, in at least **3 different drill types**.
+- Recognise before produce: pick it before you have to type or say it.
+- Never more than 3 of the same drill type in a row.
+- Everything taught becomes a review card when the lesson is done.
+- Mistakes come back later in the same lesson, and again in review.
+
+---
+
+## 3. Unit structure
+
+A unit is about **5 lessons + a role-play + a check**, roughly 1–1.5 hours of study.
+
+| Part | What it is |
+|---|---|
+| Lessons 1–3 | New content: vocabulary, phrases, one grammar point per lesson at most |
+| Lesson 4 | Mix and speak: everything from the unit combined, heavy on speaking |
+| Lesson 5 | Review and games: `chatFill`, `guessGame`, `detective`, plus due review cards |
+| Role-play | Live scene with Pompon using only what the unit taught |
+| Unit check | ~15 mixed questions; pass to unlock the next unit, otherwise targeted practice |
+
+At the end of each level: a **practice exam** in the style of DELF/DALF and a **checkpoint talk** with Pompon.
+
+---
+
+## 4. Levels and units
+
+Tick boxes as content is finished. "Lessons written" counts lessons that follow the structure above.
+
+### A1: Get by in simple everyday situations
+
+About 60-100 guided hours in total to reach this level.
+
+| Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
+|---|---|---|---|---|---|---|
+| a1-u01 | Bonjour! | Greetings, names, être | [x] | 0 of 5 (has 4 thin sample lessons: rewrite) | [ ] | [ ] |
+| a1-u02 | Alphabet & numbers | Spelling, numbers 0-20 | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u03 | Countries & jobs | Nationalities, noun gender | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u04 | Family & people | avoir, adjective agreement | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u05 | Time & dates | Numbers to 100, days, telling time | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u06 | Daily routine | Regular -er verbs | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u07 | At the café | Articles, ordering politely | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u08 | Shopping | Prices, ne… pas | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u09 | Home & town | il y a, directions | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u10 | Hobbies & plans | aimer, aller + verb | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u11 | DELF A1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+### A2: Handle routine tasks, talk about past and future
+
+About 160-200 guided hours in total to reach this level.
+
+| Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
+|---|---|---|---|---|---|---|
+| a2-u01 | Last weekend | Passé composé with avoir | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u02 | Trips | Passé composé with être | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u03 | Daily habits | Reflexive verbs | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u04 | Body & health | At the doctor | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u05 | Travel & bookings | Transport, hotels | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u06 | Weather | Seasons, comparisons | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u07 | Childhood | Imparfait introduction | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u08 | Clothes | le/la/lui pronouns | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u09 | Invitations | Futur simple | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u10 | Work & study | il faut, giving advice | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u11 | DELF A2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+### B1: Hold real conversations and give opinions
+
+About 350-400 guided hours in total to reach this level.
+
+| Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
+|---|---|---|---|---|---|---|
+| b1-u01 | Telling stories | Passé composé vs imparfait | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u02 | Opinions | Agreeing, disagreeing, justifying | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u03 | Media & news | Understanding the news | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u04 | Feelings | Subjunctive introduction | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u05 | Environment | Cities and the planet | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u06 | What if | Conditional, si + imparfait | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u07 | Job interview | CV and interviews | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u08 | Francophone world | Culture across French-speaking countries | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u09 | Linking ideas | qui/que/dont, y, en | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u10 | Complaints | Formal emails | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u11 | DELF B1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+### B2: Work, study and debate in French
+
+About 560-650 guided hours in total to reach this level.
+
+| Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
+|---|---|---|---|---|---|---|
+| b2-u01 | Debating | Full subjunctive | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u02 | Society | Current issues | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u03 | Reported speech | Plus-que-parfait | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u04 | Science & tech | Technology vocabulary | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u05 | Economy & work | The working world | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u06 | Formal style | Passive voice, nominalisation | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u07 | Education | Education systems | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u08 | Reviews | Film, books and art | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u09 | Regrets | Conditionnel passé | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u10 | Essays & talks | Essay and oral presentation | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u11 | DELF B2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+### C1: Speak fluently with nuance, in academic and work settings
+
+About 700-800 guided hours in total to reach this level.
+
+| Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
+|---|---|---|---|---|---|---|
+| c1-u01 | Register | Formal and familiar French | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u02 | Idioms | Expressions | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u03 | Academic reading | Summaries | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u04 | Abstract topics | Ethics and ideas | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u05 | Nuance | Advanced connectors | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u06 | Native speed | Radio and podcasts | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u07 | Speeches & meetings | Formal speaking | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u08 | Long writing | Argumentative texts | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u09 | DALF C1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+### C2: Near-native precision
+
+About varies guided hours in total to reach this level.
+
+| Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
+|---|---|---|---|---|---|---|
+| c2-u01 | Literary French | Passé simple | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u02 | Style & rhetoric | Rhetorical devices | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u03 | Accents | Regional and African French | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u04 | Specialised fields | Law, medicine, tech | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u05 | Humour | Wordplay and cultural references | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u06 | Near-native writing | Precision and style | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u07 | DALF C2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+---
+
+## 5. Side tracks
+
+These run alongside the units and feed the review deck.
+
+| Track | Levels | Size | Format | Status |
+|---|---|---|---|---|
+| **Top 1,000 words** | A1–B1 | 1,000 words in 20 packs of 50 | ~10 new words a day, `speedRound` + `match` + `listenAndChoose`, then review | planned |
+| **Question words** | A1 | ~12 items: *comment, pourquoi, qui, où, que/quoi/qu'est-ce que, quand, quel(le)(s), combien*, plus *jamais, toujours* | One mini-lesson, then woven into A1 units | planned |
+| **Slang and informal French** | A2–B2 | ~150 expressions | Each card: slang, meaning, formal version, when it's OK to use | planned |
+| **Themed word packs** | A1–B2 | ~30 words each | Food, travel, work, tech, emotions, body and health, money | planned |
+| **False friends** | A2–B1 | ~40 pairs | *librairie* = bookshop, *actuellement* = currently | planned |
+| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | planned |
+| **Conversation fillers** | A2–B1 | ~25 items | *euh, bon, du coup, en fait, bref, genre* | planned |
+| **Texting and registers** | A2–B1 | ~30 items | *mdr, slt, stp, jsp*; tu vs vous; formal emails | planned |
+| **French around the world** | B1–C2 | ~8 lessons | France, Canada, West and Central Africa: accents and local words | planned |
+| **Exam prep (DELF/DALF)** | A1–C1 | One mock per level | Listening, reading, writing, speaking, timed | planned |
+
+### Top 1,000 words: packs
+
+| Pack | Words | Written | Audio |
+|---|---|---|---|
+| 1–4 | 1–200 | [ ] | [ ] |
+| 5–8 | 201–400 | [ ] | [ ] |
+| 9–12 | 401–600 | [ ] | [ ] |
+| 13–16 | 601–800 | [ ] | [ ] |
+| 17–20 | 801–1,000 | [ ] | [ ] |
+
+---
+
+## 6. Content ideas inbox
+
+Ideas from reels, apps, books and friends. When an idea is used, move it into a unit or track above and note where it went.
+
+| Date | Source | Idea | Where it could go | Used? |
+|---|---|---|---|---|
+| 2026-12-23 | Instagram, @lesfritesfolles, "Useful French words" | Question words + *jamais/toujours*, shown as an English/French list, ending with a challenge to answer in the comments | Question words mini-lesson (A1). Teach the full picture: "what" is also *quoi* and *qu'est-ce que*; *quel* changes to *quelle, quels, quelles*. In-app version of "answer in comments" = `interviewPompon` | not yet |
+
+---
+
+## 7. Content rules
+
+- **French is checked.** Every sentence is natural, correct French. When unsure, ask a native speaker before it ships.
+- **Teach the full picture gently.** Simplify at first, but never teach something that's wrong ("what" is not always *que*).
+- **Register is labelled.** Every phrase is marked casual, neutral or formal when it matters.
+- **Male and female forms** are shown when they differ (*étudiant / étudiante*).
+- **Sample names and places** reflect learners' lives: Lagos, Abidjan, Montréal and Paris, not only Paris.
+- **Ids:** units `a1-u01`, lessons `a1-u01-l1`, exercises `a1-u01-l1-e1`. Audio: `assets/audio/<level>/<unit>/<name>.mp3`.
+
+---
+
+## 8. Change log
+
+| Date | Change |
+|---|---|
+| 2026-12-23 | Created: drill catalogue (25 types), lesson and unit structure, all levels and units, side tracks, ideas inbox. Noted that A1 Unit 1 is a thin sample and must be rewritten to the new lesson structure. |
