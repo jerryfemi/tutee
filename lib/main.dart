@@ -1,16 +1,27 @@
+import 'package:device_preview/device_preview.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:rive/rive.dart' as rive;
 
 import 'app/app.dart';
+import 'core/widgets/pompon/pompon.dart';
 
 Future<void> main() async {
+  // Device frames for testing screen sizes. Never in release builds.
+  if (kDebugMode) DevicePreview.enable();
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Firebase comes in Phase 2 (see docs/PLAN.md). After running
-  // `flutterfire configure`, add:
-  //   import 'package:firebase_core/firebase_core.dart';
-  //   import 'firebase_options.dart';
-  //   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  // Starts the Rive runtime that animates Pompon. If the fast Rive renderer
+  // isn't available, Pompon is drawn with Flutter's renderer instead.
+  final riveInit = await rive.RiveNative.init();
+  if (riveInit is rive.RiveRendererUnavailable) {
+    Pompon.renderer = rive.Factory.flutter;
+  } else if (riveInit is rive.RiveNativeInitFailed) {
+    debugPrint('Rive could not start; Pompon will show a placeholder.');
+  }
+
+  // The Serverpod backend client is set up here in Phase 4 (docs/PLAN.md).
 
   runApp(const ProviderScope(child: TuteeApp()));
 }
