@@ -2,23 +2,41 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../app/providers.dart';
+import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
+import '../../core/widgets/pompon/pompon.dart';
+import '../../core/widgets/pompon/pompon_orb.dart';
+import '../../core/widgets/squishy_button.dart';
 import 'tutor_prompt_builder.dart';
 
-/// Live conversation with the AI tutor.
+/// Live conversation with Pompon.
 ///
-/// Placeholder for now: it shows the scenario and the system prompt the
-/// tutor will receive, so you can check and tweak it before wiring up
-/// Gemini Live (Phase 3 in docs/PLAN.md).
-class TutorScreen extends ConsumerWidget {
+/// Placeholder for now: it shows Pompon, the scenario, and the system prompt
+/// he will receive, so you can check and tweak it before live sessions are
+/// connected (Phase 5 in docs/PLAN.md, after the Serverpod backend).
+class TutorScreen extends ConsumerStatefulWidget {
   const TutorScreen({super.key, required this.unitId});
 
   final String unitId;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<TutorScreen> createState() => _TutorScreenState();
+}
+
+class _TutorScreenState extends ConsumerState<TutorScreen> {
+  final _pompon = PomponController();
+
+  @override
+  void dispose() {
+    _pompon.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final unitId = widget.unitId;
     return Scaffold(
-      appBar: AppBar(title: const Text('Talk with your tutor')),
+      appBar: AppBar(title: const Text('Talk with Pompon')),
       body: AsyncView(
         value: ref.watch(unitProvider(unitId)),
         builder: (unit) {
@@ -29,21 +47,23 @@ class TutorScreen extends ConsumerWidget {
           final prompt = const TutorPromptBuilder()
               .build(unit: unit, scenario: scenario);
           return ListView(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.all(AppSpace.phoneGutter),
             children: [
+              Center(child: PomponOrb(controller: _pompon, size: 240)),
+              const SizedBox(height: AppSpace.lg),
               Text(scenario.title,
-                  style: Theme.of(context).textTheme.headlineSmall),
-              const SizedBox(height: 4),
-              Text(scenario.learnerGoal),
-              const SizedBox(height: 24),
-              Center(
-                child: FilledButton.icon(
-                  icon: const Icon(Icons.mic_rounded),
-                  label: const Text('Start conversation'),
-                  onPressed: null, // enabled once Gemini Live is connected
-                ),
+                  style: AppText.heading2, textAlign: TextAlign.center),
+              const SizedBox(height: AppSpace.xs),
+              Text(scenario.learnerGoal,
+                  style: AppText.body.copyWith(color: AppColors.textMuted),
+                  textAlign: TextAlign.center),
+              const SizedBox(height: AppSpace.xl),
+              const SquishyButton(
+                label: 'Start conversation',
+                icon: Icons.mic_rounded,
+                onPressed: null, // enabled once live sessions are connected
               ),
-              const SizedBox(height: 24),
+              const SizedBox(height: AppSpace.xl),
               ExpansionTile(
                 title: const Text('Tutor instructions (debug)'),
                 children: [
