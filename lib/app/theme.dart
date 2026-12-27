@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/icons/app_icons.dart';
 import 'theme/tokens.dart';
 import 'theme/typography.dart';
 
@@ -42,6 +43,7 @@ abstract final class AppTheme {
       useMaterial3: true,
       colorScheme: scheme,
       scaffoldBackgroundColor: AppColors.bg,
+      fontFamily: 'Nunito',
       textTheme: textTheme,
       splashFactory: NoSplash.splashFactory, // squish, not ripple
       appBarTheme: AppBarTheme(
@@ -51,6 +53,10 @@ abstract final class AppTheme {
         scrolledUnderElevation: 0,
         centerTitle: false,
         titleTextStyle: AppText.heading2.copyWith(fontSize: 24, height: 1.2),
+      ),
+      actionIconTheme: ActionIconThemeData(
+        backButtonIconBuilder: (_) => const AppIcon(AppIcons.back),
+        closeButtonIconBuilder: (_) => const AppIcon(AppIcons.close),
       ),
       cardTheme: CardThemeData(
         color: AppColors.surface,
