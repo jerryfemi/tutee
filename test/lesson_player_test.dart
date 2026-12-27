@@ -89,6 +89,9 @@ void main() {
     final saved = await ProgressRepository().loadProgress();
     expect(saved.completedLessonIds, {_lessonId});
     expect(saved.lessonRuns, isEmpty);
+    expect(saved.streakDays, 1);
+    final cards = await ProgressRepository().loadCards();
+    expect(cards.map((c) => c.id), lesson.items.map((i) => i.id));
 
     await tap(tester, 'Back to the unit');
     expect(find.text('Unit page'), findsOneWidget);
