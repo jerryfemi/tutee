@@ -92,6 +92,7 @@ A lesson is **12–15 minutes** and **30–60 exercises**. It teaches **6–10 n
 - Recognise before produce: pick it before you have to type or say it.
 - Never more than 3 of the same drill type in a row.
 - `test/lesson_rules_test.dart` checks these rules. Add each lesson to its list once it is fully written.
+- `phaseSizes` in the lesson file says how many exercises each of the six phases has. The progress bar uses it.
 - The first lesson has nothing to review yet, so its warm-up is easy guesses.
 - Everything taught becomes a review card when the lesson is done.
 - Mistakes come back later in the same lesson, and again in review.
