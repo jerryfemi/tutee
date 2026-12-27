@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import 'tokens.dart';
 
@@ -8,12 +7,13 @@ import 'tokens.dart';
 /// Fredoka = personality (headings, buttons, French lines).
 /// Nunito = reading (body, labels, captions).
 ///
-/// google_fonts downloads the fonts the first time on web. Before the store
-/// release, bundle the .ttf files in assets/fonts/ so they also work offline
-/// (see docs/PLAN.md, Phase 8).
+/// Both fonts are bundled in assets/fonts/, so they work offline. Only the
+/// weights used below are included; add the file to pubspec.yaml before using
+/// another one.
 abstract final class AppText {
   static TextStyle _fredoka(double size, double line, FontWeight weight) =>
-      GoogleFonts.fredoka(
+      TextStyle(
+        fontFamily: 'Fredoka',
         fontSize: size,
         height: line / size,
         fontWeight: weight,
@@ -21,7 +21,8 @@ abstract final class AppText {
       );
 
   static TextStyle _nunito(double size, double line, FontWeight weight) =>
-      GoogleFonts.nunito(
+      TextStyle(
+        fontFamily: 'Nunito',
         fontSize: size,
         height: line / size,
         fontWeight: weight,
