@@ -17,6 +17,7 @@ import 'choice_demo.dart';
 import 'finish_pieces_demo.dart';
 import 'lesson_pieces_demo.dart';
 import 'page_pieces_demo.dart';
+import 'reminders_demo.dart';
 import 'review_pieces_demo.dart';
 import 'road_demo.dart';
 import 'sheets_demo.dart';
@@ -208,6 +209,10 @@ class ComponentsScreen extends HookWidget {
               Text('Choices', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const ChoiceDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Reminders', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const RemindersDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Sheets', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
