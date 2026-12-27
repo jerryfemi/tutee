@@ -29,6 +29,18 @@ class AudioService {
     await _speak(french);
   }
 
+  /// Plays what RecordingService.stop returned: a file, or a blob URL in a
+  /// browser.
+  Future<void> playRecording(String path) async {
+    await stop();
+    try {
+      await (kIsWeb ? _player.setUrl(path) : _player.setFilePath(path));
+      await _player.play();
+    } catch (e) {
+      debugPrint('Could not play the recording: $e');
+    }
+  }
+
   Future<void> _speak(String text) async {
     if (!_ttsReady) {
       await _tts.setLanguage('fr-FR');
