@@ -32,6 +32,8 @@ abstract final class AppColors {
   static const orbInner = Color(0xFF5B7CFF);
   static const orbOuter = Color(0xFF9DB1FF);
   static const iconButtonEdge = Color(0xFFD5DEFF);
+  static const focusRing = primaryText; // 7:1 on sky white
+  static const focusFill = iconButtonEdge; // behind stock list rows
   static const floatShadow = Color(0x1F2F5BFF); // cobalt at 12%
 
   // Pompon's own colours: keep them out of the interface palette.
@@ -61,12 +63,20 @@ abstract final class AppSpace {
   static const minTouch = 44.0;
 }
 
+/// The ring around whatever the keyboard is on (see FocusRing).
+abstract final class AppFocus {
+  static const width = 3.0;
+  static const gap = 2.0;
+}
+
 abstract final class AppMotion {
   static const pressDown = Duration(milliseconds: 80);
   static const pressRelease = Duration(milliseconds: 160);
   static const listeningBreathe = Duration(milliseconds: 2400);
   static const thinkingRotate = Duration(milliseconds: 3000);
   static const tickPop = Duration(milliseconds: 300);
+  /// Loading shows nothing for this long, so quick loads don't flicker.
+  static const loadingDelay = Duration(milliseconds: 300);
   static const levelUp = Duration(milliseconds: 1600);
   static const ease = Cubic(0.45, 0, 0.25, 1);
 }
