@@ -93,7 +93,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 3.1**
+**Next step: 3.2** (3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -115,7 +115,7 @@ Only what Lesson 1 needs is built here. Other components are built in the phase 
 ### Phase 3: One complete lesson
 Proves the lesson format before writing 50 more units in it.
 
-- [ ] **3.1 Write Lesson 1.** "Hello and goodbye" at full depth: 6-10 new items, 30-60 exercises, the six phases from CURRICULUM.md. Add a `pronunciation` field to lesson items. *Done when: `flutter test` passes on the file and a French speaker has checked it.*
+- [ ] **3.1 Write Lesson 1.** *Written, waiting for a French check.* "Hello and goodbye" at full depth: 6-10 new items, 30-60 exercises, the six phases from CURRICULUM.md. Add a `pronunciation` field to lesson items. *Done when: `flutter test` passes on the file and a French speaker has checked it.*
 - [ ] **3.2 Lesson player.** Progress bar, one exercise at a time, check, feedback, next; missed ones return before the end; quit confirmation. *Done when: a lesson can be played start to finish with placeholder drills.*
 - [ ] **3.3 Pick and match drills.** `wordCard`, `multipleChoice`, `listenAndChoose`, `match`, `oddOneOut`.
 - [ ] **3.4 Word flash.** `speedRound`: 3-second timer, streak bonus, untimed option for people who need it.
@@ -208,3 +208,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Added `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md` so any agent starts with the same rules |
 | 2026-12-27 | Only Pompon shows in his orb: the app leaves out the Rive file's pink square and letter bubbles, so the file needs no edit |
 | 2026-12-27 | Step 2.5 done: loading, empty and error with Pompon through `AsyncView`, and a keyboard focus ring. Phase 2 finished |
+| 2026-12-27 | Step 3.1 written: Lesson 1 has 9 items and 46 exercises, and tests check the lesson rules. Lesson items have a `pronunciation` guide. Still to do: a French speaker checks it |
