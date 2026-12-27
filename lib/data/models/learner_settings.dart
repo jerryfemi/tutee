@@ -1,5 +1,7 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import 'reminders.dart';
+
 part 'learner_settings.freezed.dart';
 part 'learner_settings.g.dart';
 
@@ -22,6 +24,7 @@ abstract class LearnerSettings with _$LearnerSettings {
 
     /// The English under Pompon's French lines.
     @Default(true) bool showEnglish,
+    @Default(Reminders()) Reminders reminders,
   }) = _LearnerSettings;
 
   factory LearnerSettings.fromJson(Map<String, dynamic> json) =>
