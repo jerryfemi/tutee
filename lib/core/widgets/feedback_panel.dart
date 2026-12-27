@@ -5,29 +5,34 @@ import '../../data/models/exercise.dart';
 import '../icons/app_icons.dart';
 import '../text/french_text.dart';
 import 'pop_in.dart';
+import 'squishy_button.dart';
 
-/// What the learner sees after answering. Never says "wrong": a miss is
-/// "Almost!" with the right answer underneath.
+/// What the learner sees after answering, along the bottom of the screen, with
+/// the button to go on. Never says "wrong": a miss is "Almost!".
 class FeedbackPanel extends StatelessWidget {
   const FeedbackPanel({
     super.key,
     required this.grade,
+    required this.onNext,
+    this.nextLabel = 'Next',
     this.answer,
-    this.why,
+    this.line,
   });
 
   final AnswerGrade grade;
+  final VoidCallback onNext;
+  final String nextLabel;
 
-  /// The right answer, in full. Null for drills without one answer to show,
-  /// such as matching pairs.
+  /// The right answer, in full. Null when it is already on screen, as with
+  /// tapped options, or when there isn't one answer, as with matching.
   final String? answer;
 
   /// A short reason, such as "In French you have an age."
-  final String? why;
+  final String? line;
 
   @override
   Widget build(BuildContext context) {
-    final (background, content, icon, title, lead) = switch (grade) {
+    final (background, content, icon, title, fallback) = switch (grade) {
       AnswerGrade.correct => (
           AppColors.successSoft,
           AppColors.successText,
@@ -39,8 +44,8 @@ class FeedbackPanel extends StatelessWidget {
           AppColors.primarySoft,
           AppColors.primaryText,
           AppIcons.hint,
-          'Almost!',
-          'Right words. Just watch the accent:',
+          'Almost perfect!',
+          'It counts. Just mind the accents:',
         ),
       AnswerGrade.tryAgain => (
           AppColors.accentSoft,
@@ -50,41 +55,70 @@ class FeedbackPanel extends StatelessWidget {
           answer == null ? 'This one will come back.' : 'The answer is:',
         ),
     };
+    final text = line ?? fallback;
 
-    return Semantics(
-      container: true,
-      liveRegion: true, // read out as soon as it appears
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: background,
-          borderRadius: BorderRadius.circular(AppRadius.lg),
-        ),
-        child: Padding(
-          padding: const EdgeInsets.all(AppSpace.phoneGutter),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              PopIn(child: AppIcon(icon, size: 32, color: content)),
-              const SizedBox(width: AppSpace.md),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+    return Container(
+      decoration: BoxDecoration(
+        color: background,
+        borderRadius:
+            const BorderRadius.vertical(top: Radius.circular(AppRadius.lg)),
+      ),
+      padding: const EdgeInsets.all(AppSpace.phoneGutter),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Semantics(
+            container: true,
+            liveRegion: true, // read out as soon as it appears
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(
                   children: [
-                    Text(title,
-                        style: AppText.heading2.copyWith(color: content)),
-                    if (lead != null) Text(lead, style: AppText.caption),
-                    if (answer case final text?)
-                      Text(text.withFrenchSpacing, style: AppText.title),
-                    if (why case final reason?) ...[
-                      const SizedBox(height: AppSpace.xs),
-                      Text(reason, style: AppText.caption),
-                    ],
+                    Container(
+                      width: AppSpace.minTouch,
+                      height: AppSpace.minTouch,
+                      decoration: const BoxDecoration(
+                        color: AppColors.surface,
+                        shape: BoxShape.circle,
+                      ),
+                      child: PopIn(
+                          child: AppIcon(icon, size: 26, color: content)),
+                    ),
+                    const SizedBox(width: AppSpace.md),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(title,
+                              style:
+                                  AppText.heading2.copyWith(color: content)),
+                          if (text != null)
+                            Text(text.withFrenchSpacing, style: AppText.note),
+                        ],
+                      ),
+                    ),
                   ],
                 ),
-              ),
-            ],
+                if (answer case final answer?) ...[
+                  const SizedBox(height: AppSpace.md),
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                        horizontal: AppSpace.lg, vertical: AppSpace.md),
+                    decoration: BoxDecoration(
+                      color: AppColors.surface,
+                      borderRadius: BorderRadius.circular(AppRadius.md),
+                    ),
+                    child: Text(answer.withFrenchSpacing,
+                        style: AppText.frenchSmall),
+                  ),
+                ],
+              ],
+            ),
           ),
-        ),
+          const SizedBox(height: AppSpace.lg),
+          SquishyButton(label: nextLabel, onPressed: onNext),
+        ],
       ),
     );
   }
