@@ -4,6 +4,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
+import 'focus_ring.dart';
 
 /// Colour variants from the design guide.
 enum SquishyVariant { primary, coral, soft }
@@ -28,6 +29,8 @@ _Palette _paletteFor(SquishyVariant v) => switch (v) {
 /// The pressable surface behind every squishy control: a face sitting on a
 /// solid darker edge. Pressing shrinks the edge to 1px and moves the face
 /// down; releasing springs it back. With "reduce motion" on, it doesn't move.
+///
+/// It can also be reached with Tab and pressed with Enter or Space.
 class SquishyPressable extends HookWidget {
   const SquishyPressable({
     super.key,
@@ -77,46 +80,60 @@ class SquishyPressable extends HookWidget {
             ? Color.lerp(face, edgeColor, 0.35)!
             : face;
 
+    void press() {
+      HapticFeedback.lightImpact();
+      onPressed!();
+    }
+
     return Semantics(
       button: true,
       enabled: enabled,
       label: semanticLabel,
-      child: MouseRegion(
-        cursor: enabled ? SystemMouseCursors.click : SystemMouseCursors.basic,
-        child: GestureDetector(
-          behavior: HitTestBehavior.opaque,
-          onTapDown: (_) => down.value = enabled,
-          onTapUp: (_) => down.value = false,
-          onTapCancel: () => down.value = false,
-          onTap: enabled
-              ? () {
-                  HapticFeedback.lightImpact();
-                  onPressed!();
-                }
-              : null,
-          // Reserve the full edge height below the face. At rest the edge
-          // fills it; pressed, the face moves down into it. Layout never jumps.
-          child: Padding(
-            padding: EdgeInsets.only(bottom: edge),
-            child: AnimatedContainer(
-              duration: duration,
-              curve: AppMotion.ease,
-              transform: Matrix4.translationValues(0, offset, 0),
-              decoration: BoxDecoration(
-                color: faceNow,
-                borderRadius: borderRadius,
-                border: switch (borderColor) {
-                  final color? => Border.all(color: color, width: 2),
-                  null => null,
-                },
-                boxShadow: [
-                  BoxShadow(
-                    color: faded ? AppColors.border : edgeColor,
-                    offset: Offset(0, edgeNow),
-                  ),
-                ],
+      child: FocusRing(
+        borderRadius: borderRadius,
+        child: FocusableActionDetector(
+          enabled: enabled,
+          mouseCursor:
+              enabled ? SystemMouseCursors.click : SystemMouseCursors.basic,
+          actions: {
+            ActivateIntent: CallbackAction<ActivateIntent>(
+              onInvoke: (_) => press(),
+            ),
+            // What Enter sends on the web.
+            ButtonActivateIntent: CallbackAction<ButtonActivateIntent>(
+              onInvoke: (_) => press(),
+            ),
+          },
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTapDown: (_) => down.value = enabled,
+            onTapUp: (_) => down.value = false,
+            onTapCancel: () => down.value = false,
+            onTap: enabled ? press : null,
+            // Reserve the full edge height below the face. At rest the edge
+            // fills it; pressed, the face moves down into it. Layout never jumps.
+            child: Padding(
+              padding: EdgeInsets.only(bottom: edge),
+              child: AnimatedContainer(
+                duration: duration,
+                curve: AppMotion.ease,
+                transform: Matrix4.translationValues(0, offset, 0),
+                decoration: BoxDecoration(
+                  color: faceNow,
+                  borderRadius: borderRadius,
+                  border: switch (borderColor) {
+                    final color? => Border.all(color: color, width: 2),
+                    null => null,
+                  },
+                  boxShadow: [
+                    BoxShadow(
+                      color: faded ? AppColors.border : edgeColor,
+                      offset: Offset(0, edgeNow),
+                    ),
+                  ],
+                ),
+                child: child,
               ),
-              child: child,
             ),
           ),
         ),
