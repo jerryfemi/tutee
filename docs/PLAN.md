@@ -217,8 +217,8 @@ Proves the lesson format before writing 50 more units in it.
   - **For 6.2:** replace each `showAccountsNotReady` with the real thing, add "Log in" to the welcome and "Account" to Settings, and save progress made before signing up. The backend checks the rules in `AccountRules` again.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
-- [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5.
-- [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist.
+- [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5. *Puck for now; Fola is the other favourite. The voice is one setting: `tool/voice/pompon_voice.dart`.*
+- [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. *Written: `tool/voice/record_lines.dart`, one lesson at a time. Waiting for a Gemini key to record Lesson 1. A French speaker then listens to the clips.*
 - [ ] **5.3 Lip-sync** from the audio, tested on the orb. *A first version is in: `useLipSync` guesses the shapes from the spelling, and the timing from the voice. This step replaces `mouthShapesFor` with shapes timed from Pompon's recordings; the rest stays.*
 - [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
   - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
@@ -279,7 +279,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 ## 5. Open questions
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
-- Which Gemini voice is Pompon? Test a few before generating audio.
+- Which Gemini voice is Pompon: Puck or Fola? Compare them on real lesson lines.
 - Free vs paid: how many live minutes a day on each tier?
 
 ## 6. Change log
@@ -319,3 +319,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Fixed: Home and the Road didn't load in debug builds for the web, Pompon stayed still when something failed, and "Try again" didn't reload what failed |
 | 2026-12-27 | Daily goals of 1 and 2 hours, and an estimated time for the next level only. No date for B2. The level question is hidden until the level check (5.9) |
 | 2026-12-27 | GitHub builds an Android APK and an unsigned iPhone IPA on every merge to main |
+| 2026-12-27 | A script records lesson lines with Gemini (5.2). Puck is Pompon's voice for now. Nothing is recorded yet |
