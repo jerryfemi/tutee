@@ -114,6 +114,8 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 - **Hooks for anything with setup and cleanup** (controllers, animations, timers): `HookWidget`, or `HookConsumerWidget` when it also reads providers. Plain `ConsumerWidget` / `StatelessWidget` when there is nothing to clean up. Pompon's Rive loader is the exception: it stays a StatefulWidget because it owns several native objects.
 - **Write providers with `@riverpod`.** Use `@Riverpod(keepAlive: true)` only for things that must outlive a screen.
 - **Never edit `*.g.dart` or `*.freezed.dart`.** They are rewritten by build_runner.
+- **No `await` inside a `for` in a list, set or map.** Debug builds for the web compile it wrongly. Collect the futures and use `Future.wait`.
+- **"Try again" reloads what failed,** not only the screen's own provider: `reloadCourse` for anything made from the course. Providers don't retry by themselves (`noAutomaticRetry`); look at that again when the backend comes (Phase 6).
 
 ---
 
@@ -291,3 +293,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
 | 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
 | 2026-12-27 | Pompon's creator is credited in the app |
+| 2026-12-27 | Fixed: Home and the Road didn't load in debug builds for the web, Pompon stayed still when something failed, and "Try again" didn't reload what failed |

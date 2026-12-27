@@ -49,7 +49,7 @@ final class WrittenUnitsProvider
   }
 }
 
-String _$writtenUnitsHash() => r'4b651d9e4514ef81ff9fbaad5c0fbb911982e333';
+String _$writtenUnitsHash() => r'37cc912871c60014a18755bd24cb0e8173c7ec35';
 
 /// Every written word and phrase by id, for what a review card doesn't hold:
 /// how it sounds, and an example.
