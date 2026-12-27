@@ -23,6 +23,7 @@ import 'drills/match_answers.dart';
 import 'drills/odd_one_out_answers.dart';
 import 'drills/stand_in_answers.dart';
 import 'drills/word_card.dart';
+import 'drills/word_flash.dart';
 
 /// Plays a lesson one exercise at a time: answer, feedback, next. The place is
 /// saved after every answer, so leaving never loses work.
@@ -100,68 +101,78 @@ class LessonPlayer extends HookConsumerWidget {
     final answered = grade.value != null;
     // A fresh drill each turn, even when the same one returns.
     final drillKey = ValueKey(turn.value);
-    final onBlue = exercise is WordCardExercise && item != null;
+    // Screens of their own on blue. The rest share Pompon's layout.
+    final blueDrill = switch (exercise) {
+      WordCardExercise() when item != null => WordCard(
+        key: drillKey,
+        item: item,
+        position:
+            '${lesson.items.indexOf(item) + 1} of '
+            '${lesson.items.length}',
+        onDone: () => answer(AnswerGrade.correct),
+      ),
+      SpeedRoundExercise() => WordFlash(
+        key: drillKey,
+        exercise: exercise,
+        onAnswer: answer,
+      ),
+      _ => null,
+    };
+    final onBlue = blueDrill != null;
 
-    final drill = onBlue
-        ? WordCard(
+    final drill =
+        blueDrill ??
+        DrillLayout(
+          label: drillLabel(exercise),
+          question: DrillQuestion(exercise, onListen: listen),
+          answered: answered,
+          answers: KeyedSubtree(
             key: drillKey,
-            item: item,
-            position:
-                '${lesson.items.indexOf(item) + 1} of '
-                '${lesson.items.length}',
-            onDone: () => answer(AnswerGrade.correct),
-          )
-        : DrillLayout(
-            label: drillLabel(exercise),
-            question: DrillQuestion(exercise, onListen: listen),
-            answered: answered,
-            answers: KeyedSubtree(
-              key: drillKey,
-              child: switch (exercise) {
-                MultipleChoiceExercise(:final options) => ChoiceAnswers(
-                  exercise: exercise,
-                  options: options,
-                  onAnswer: answer,
-                ),
-                ListenAndChooseExercise(:final options) => Column(
-                  children: [
-                    ChoiceAnswers(
-                      exercise: exercise,
-                      options: options,
-                      onAnswer: answer,
+            child: switch (exercise) {
+              MultipleChoiceExercise(:final options) => ChoiceAnswers(
+                exercise: exercise,
+                options: options,
+                onAnswer: answer,
+              ),
+              ListenAndChooseExercise(:final options) => Column(
+                children: [
+                  ChoiceAnswers(
+                    exercise: exercise,
+                    options: options,
+                    onAnswer: answer,
+                  ),
+                  if (!answered) ...[
+                    const SizedBox(height: AppSpace.sm),
+                    TextLink(
+                      'Play it slower',
+                      icon: AppIcons.slower,
+                      onPressed: () => listen(slow: true),
                     ),
-                    if (!answered) ...[
-                      const SizedBox(height: AppSpace.sm),
-                      TextLink(
-                        'Play it slower',
-                        icon: AppIcons.slower,
-                        onPressed: () => listen(slow: true),
-                      ),
-                    ],
                   ],
-                ),
-                OddOneOutExercise() => OddOneOutAnswers(
-                  exercise: exercise,
-                  onAnswer: answer,
-                ),
-                MatchExercise() => MatchAnswers(
-                  exercise: exercise,
-                  onAnswer: answer,
-                ),
-                _ => StandInAnswers(
-                  exercise: exercise,
-                  answered: answered,
-                  onAnswer: answer,
-                ),
-              },
-            ),
-          );
+                ],
+              ),
+              OddOneOutExercise() => OddOneOutAnswers(
+                exercise: exercise,
+                onAnswer: answer,
+              ),
+              MatchExercise() => MatchAnswers(
+                exercise: exercise,
+                onAnswer: answer,
+              ),
+              _ => StandInAnswers(
+                exercise: exercise,
+                answered: answered,
+                onAnswer: answer,
+              ),
+            },
+          ),
+        );
 
     // The colour of whatever touches the bottom edge, for phones with a bar
     // there.
     final bottom = switch (grade.value) {
       null => AppColors.surface,
-      AnswerGrade.correct => AppColors.successSoft,
+      AnswerGrade.correct || AnswerGrade.mostlyRight => AppColors.successSoft,
       AnswerGrade.missedAccent => AppColors.primarySoft,
       AnswerGrade.tryAgain => AppColors.accentSoft,
     };
