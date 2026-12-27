@@ -41,3 +41,28 @@ class StatTile extends StatelessWidget {
     );
   }
 }
+
+/// Results side by side, all as tall as the tallest. Each is a value and what
+/// it counts.
+class StatRow extends StatelessWidget {
+  const StatRow(this.stats, {super.key});
+
+  final List<(String, String)> stats;
+
+  @override
+  Widget build(BuildContext context) {
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final (i, (value, label)) in stats.indexed) ...[
+            if (i > 0) const SizedBox(width: AppSpace.sm),
+            Expanded(
+              child: StatTile(value: value, label: label),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
