@@ -30,6 +30,7 @@ _UserProgress _$UserProgressFromJson(Map<String, dynamic> json) =>
       lastStudyDate: json['lastStudyDate'] == null
           ? null
           : DateTime.parse(json['lastStudyDate'] as String),
+      untimedWordFlash: json['untimedWordFlash'] as bool? ?? false,
     );
 
 Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
@@ -41,4 +42,5 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
       'minutesStudied': instance.minutesStudied,
       'streakDays': instance.streakDays,
       'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),
+      'untimedWordFlash': instance.untimedWordFlash,
     };

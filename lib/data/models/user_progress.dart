@@ -23,6 +23,9 @@ abstract class UserProgress with _$UserProgress {
     @Default(0) int minutesStudied,
     @Default(0) int streakDays,
     DateTime? lastStudyDate,
+
+    /// Word flash without its countdown, for people who need or want the time.
+    @Default(false) bool untimedWordFlash,
   }) = _UserProgress;
 
   factory UserProgress.fromJson(Map<String, dynamic> json) =>
