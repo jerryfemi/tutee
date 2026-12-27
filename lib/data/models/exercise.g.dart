@@ -317,6 +317,9 @@ FixTheMistakeExercise _$FixTheMistakeExerciseFromJson(
   wrong: json['wrong'] as String,
   answer: json['answer'] as String,
   why: json['why'] as String,
+  options:
+      (json['options'] as List<dynamic>?)?.map((e) => e as String).toList() ??
+      const <String>[],
   alsoCorrect:
       (json['alsoCorrect'] as List<dynamic>?)
           ?.map((e) => e as String)
@@ -334,6 +337,7 @@ Map<String, dynamic> _$FixTheMistakeExerciseToJson(
   'wrong': instance.wrong,
   'answer': instance.answer,
   'why': instance.why,
+  'options': instance.options,
   'alsoCorrect': instance.alsoCorrect,
   'itemId': ?instance.itemId,
   'hint': ?instance.hint,
