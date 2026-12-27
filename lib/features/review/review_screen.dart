@@ -1,23 +1,29 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+
+import '../../app/providers.dart';
+import '../../core/icons/app_icons.dart';
+import '../../core/widgets/status_view.dart';
 
 /// Spaced-repetition review (lesson words, top 1,000 words, slang, mistakes).
-/// The scheduling logic is ready in domain/srs/sm2.dart; this screen is the
-/// next piece of UI to build.
-class ReviewScreen extends StatelessWidget {
+/// The scheduling logic is ready in domain/srs/sm2.dart; the cards come in
+/// step 4.4. Until then there is never anything to review.
+class ReviewScreen extends ConsumerWidget {
   const ReviewScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final currentUnit =
+        ref.watch(progressProvider).value?.currentUnitId ?? 'a1-u01';
     return Scaffold(
       appBar: AppBar(title: const Text('Review')),
-      body: const Center(
-        child: Padding(
-          padding: EdgeInsets.all(24),
-          child: Text(
-            'Review cards will appear here after your first lessons.',
-            textAlign: TextAlign.center,
-          ),
-        ),
+      body: StatusView.empty(
+        french: 'Rien à réviser !',
+        message: 'Words from your lessons will come back here for practice.',
+        actionLabel: 'Go to your lessons',
+        actionIcon: AppIcons.play,
+        onAction: () => context.push('/unit/$currentUnit'),
       ),
     );
   }

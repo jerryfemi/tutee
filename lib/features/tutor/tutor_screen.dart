@@ -8,6 +8,7 @@ import '../../core/widgets/async_view.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/status_view.dart';
 import 'tutor_prompt_builder.dart';
 
 /// Live conversation with Pompon.
@@ -27,11 +28,15 @@ class TutorScreen extends HookConsumerWidget {
       appBar: AppBar(title: const Text('Talk with Pompon')),
       body: AsyncView(
         value: ref.watch(unitProvider(unitId)),
+        onRetry: () => ref.invalidate(unitProvider(unitId)),
+        empty: (unit) => unit.roleplay == null
+            ? const StatusView.empty(
+                french: 'Bientôt !',
+                message: 'There is no role-play in this unit yet.',
+              )
+            : null,
         builder: (unit) {
-          final scenario = unit.roleplay;
-          if (scenario == null) {
-            return const Center(child: Text('No role-play for this unit yet.'));
-          }
+          final scenario = unit.roleplay!; // no role-play: see empty
           final prompt = const TutorPromptBuilder()
               .build(unit: unit, scenario: scenario);
           return ListView(

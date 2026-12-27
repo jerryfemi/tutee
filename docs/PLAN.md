@@ -49,7 +49,8 @@ lib/
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
     widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
     widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
-                                  FeedbackPanel, PopIn, AsyncView, SpeakerButton
+                                  FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
+                                  SpeakerButton
     text/french_text.dart         Non-breaking spaces before ? ! : ;
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
@@ -92,12 +93,12 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 2.5**
+**Next step: 3.1**
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
 
-### Phase 2: Design system and code setup (in progress)
+### Phase 2: Design system and code setup (done)
 Done: colours, type, theme, squishy buttons, Pompon and his orb, test bench at `/dev/components`, hooks, `@riverpod`, Freezed.
 
 Only what Lesson 1 needs is built here. Other components are built in the phase that first uses them.
@@ -109,7 +110,7 @@ Only what Lesson 1 needs is built here. Other components are built in the phase 
   - **Tapping drills check straight away.** Typing and sentence building use a Check button.
   - **A missing accent when typing is "Almost" and counts as right,** with a nudge. When tapping, accents still count: *ou* and *où* can be two options. See `grade` in `exercise.dart`.
   - **Never a red X.** A miss is blush with a retry icon, and the panel shows the right answer.
-- [ ] **2.5 Waiting and error states.** Loading, empty and error with Pompon; keyboard focus ring. *Done when: `AsyncView` uses them everywhere.*
+- [x] **2.5 Waiting and error states.** Loading, empty and error with Pompon; keyboard focus ring. *Done when: `AsyncView` uses them everywhere.*
 
 ### Phase 3: One complete lesson
 Proves the lesson format before writing 50 more units in it.
@@ -166,7 +167,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] Builds: Android on Windows; iOS needs a Mac with Xcode and an Apple Developer account
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
 - [ ] About screen: credit Solar icons (text in `assets/icons/CREDITS.txt`) and show the font licences
-- [ ] Rive file: hide the letter bubbles, confirm the licence, credit the creator if required
+- [ ] Rive file: confirm the licence, credit the creator if required
 
 ---
 
@@ -205,3 +206,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 2.2 done: phrase card and word chips. Chat bubbles moved from 2.3 to 5.5. Answer rules decided: tap checks straight away, a missing accent is "Almost" |
 | 2026-12-27 | Step 2.4 done: option tiles, word tiles, French text field, feedback panel. Answers are graded correct, missed accent or try again |
 | 2026-12-27 | Added `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md` so any agent starts with the same rules |
+| 2026-12-27 | Only Pompon shows in his orb: the app leaves out the Rive file's pink square and letter bubbles, so the file needs no edit |
+| 2026-12-27 | Step 2.5 done: loading, empty and error with Pompon through `AsyncView`, and a keyboard focus ring. Phase 2 finished |

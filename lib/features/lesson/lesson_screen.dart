@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../app/providers.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/speaker_button.dart';
+import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
 
 /// Step 1-2 of the lesson loop: hear and understand each item.
@@ -21,6 +22,13 @@ class LessonScreen extends ConsumerWidget {
       appBar: AppBar(title: const Text('Lesson')),
       body: AsyncView(
         value: ref.watch(unitProvider(unitId)),
+        onRetry: () => ref.invalidate(unitProvider(unitId)),
+        empty: (unit) => unit.lessons.isEmpty
+            ? const StatusView.empty(
+                french: 'Bientôt !',
+                message: 'This lesson is still being written.',
+              )
+            : null,
         builder: (unit) {
           final lesson = unit.lessons.firstWhere(
             (l) => l.id == lessonId,
