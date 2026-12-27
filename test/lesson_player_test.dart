@@ -68,6 +68,10 @@ void main() {
     ));
     await tester.tap(find.text('Unit page'));
     await tester.pumpAndSettle();
+    // Only a lesson that wasn't started yet has an intro.
+    if (find.text('Start lesson').evaluate().isNotEmpty) {
+      await tap(tester, 'Start lesson');
+    }
   }
 
   double progress(WidgetTester tester) =>

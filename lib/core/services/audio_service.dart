@@ -15,6 +15,9 @@ class AudioService {
   final FlutterTts _tts = FlutterTts();
   bool _ttsReady = false;
 
+  /// The learner's choice of speed: 1 is Pompon's usual one.
+  double pace = 1;
+
   /// [slow] is for hearing each sound, at the same pitch.
   Future<void> play({
     required String french,
@@ -25,7 +28,7 @@ class AudioService {
     if (assetPath != null) {
       try {
         await _player.setAsset(assetPath);
-        await _player.setSpeed(slow ? 0.7 : 1);
+        await _player.setSpeed((slow ? 0.7 : 1) * pace);
         await _player.play();
         return;
       } catch (e) {
@@ -55,7 +58,7 @@ class AudioService {
       _ttsReady = true;
     }
     // Already a little slow, for learners.
-    await _tts.setSpeechRate(slow ? 0.25 : 0.45);
+    await _tts.setSpeechRate((slow ? 0.25 : 0.45) * pace);
     await _tts.speak(text);
   }
 

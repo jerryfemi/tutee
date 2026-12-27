@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../app/theme.dart';
 import '../../../../core/icons/app_icons.dart';
+import '../../../../core/widgets/mic_help_sheet.dart';
 import '../../../../core/widgets/squishy_button.dart';
 import '../../../../core/widgets/text_link.dart';
 import 'use_recorder.dart';
@@ -53,6 +54,8 @@ class MicControls extends StatelessWidget {
             textAlign: TextAlign.center,
           ),
         ),
+        if (status == RecorderStatus.failed)
+          TextLink('Fix my mic', onPressed: () => showMicHelp(context)),
         const SizedBox(height: AppSpace.xs),
         if (onHint == null)
           skip

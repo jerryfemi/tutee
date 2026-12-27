@@ -143,7 +143,7 @@ final class AudioServiceProvider
   }
 }
 
-String _$audioServiceHash() => r'48c52200e719db9f6005ed57002eac9787b41d91';
+String _$audioServiceHash() => r'd173518eb5d29c7e35caeed2257fbc7bac399e3d';
 
 /// Lives only while a speaking drill is open, so the mic is let go after.
 
@@ -323,7 +323,7 @@ final class ProgressNotifierProvider
   ProgressNotifier create() => ProgressNotifier();
 }
 
-String _$progressNotifierHash() => r'63c9e4f0dec5b2ef41019745fbc13559b6539712';
+String _$progressNotifierHash() => r'be6ef9524e03c465a29db732102b17daa8193d5a';
 
 abstract class _$ProgressNotifier extends $AsyncNotifier<UserProgress> {
   FutureOr<UserProgress> build();
@@ -342,6 +342,51 @@ abstract class _$ProgressNotifier extends $AsyncNotifier<UserProgress> {
     return element.handleCreate(ref, build);
   }
 }
+
+/// Whether Pompon's French lines have English under them.
+
+@ProviderFor(showEnglish)
+final showEnglishProvider = ShowEnglishProvider._();
+
+/// Whether Pompon's French lines have English under them.
+
+final class ShowEnglishProvider extends $FunctionalProvider<bool, bool, bool>
+    with $Provider<bool> {
+  /// Whether Pompon's French lines have English under them.
+  ShowEnglishProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'showEnglishProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$showEnglishHash();
+
+  @$internal
+  @override
+  $ProviderElement<bool> $createElement($ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  bool create(Ref ref) {
+    return showEnglish(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(bool value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<bool>(value),
+    );
+  }
+}
+
+String _$showEnglishHash() => r'21624d2ed0388f24fcd3e3bf20f2e231cc8d5165';
 
 /// Every review card the learner has.
 

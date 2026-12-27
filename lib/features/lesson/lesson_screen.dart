@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
@@ -6,6 +7,7 @@ import '../../app/providers.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
+import 'intro/lesson_intro.dart';
 import 'lesson_player.dart';
 
 /// Loads a lesson and the learner's place in it, then plays it.
@@ -41,8 +43,9 @@ class LessonScreen extends ConsumerWidget {
           return AsyncView(
             value: ref.watch(progressProvider),
             onRetry: () => ref.invalidate(progressProvider),
-            builder: (progress) => LessonPlayer(
+            builder: (progress) => _IntroThenLesson(
               key: ValueKey(lessonId),
+              unit: unit,
               lesson: lesson,
               saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
               onNext: next == null
@@ -55,5 +58,33 @@ class LessonScreen extends ConsumerWidget {
         },
       ),
     );
+  }
+}
+
+/// A lesson that was started before goes on without its intro.
+class _IntroThenLesson extends HookWidget {
+  const _IntroThenLesson({
+    super.key,
+    required this.unit,
+    required this.lesson,
+    required this.saved,
+    required this.onNext,
+  });
+
+  final Unit unit;
+  final Lesson lesson;
+  final LessonRun saved;
+  final VoidCallback? onNext;
+
+  @override
+  Widget build(BuildContext context) {
+    final started = useState(saved != const LessonRun());
+    return started.value
+        ? LessonPlayer(lesson: lesson, saved: saved, onNext: onNext)
+        : LessonIntro(
+            unit: unit,
+            lesson: lesson,
+            onStart: () => started.value = true,
+          );
   }
 }
