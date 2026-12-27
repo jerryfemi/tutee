@@ -1,0 +1,42 @@
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+
+import '../../app/course_providers.dart';
+import '../../app/providers.dart';
+import '../../data/models/models.dart';
+import '../../domain/course/next_lesson.dart';
+import '../../domain/today_plan.dart';
+
+part 'home_data.g.dart';
+
+/// Everything Home shows, loaded together so it appears in one go.
+class HomeData {
+  const HomeData({
+    required this.progress,
+    required this.next,
+    required this.plan,
+    required this.now,
+  });
+
+  final UserProgress progress;
+
+  /// Null when every written lesson is done.
+  final NextLesson? next;
+  final List<PlanStep> plan;
+  final DateTime now;
+
+  bool get isFirstDay => progress.completedLessonIds.isEmpty;
+}
+
+@riverpod
+Future<HomeData> homeData(Ref ref) async {
+  final progress = ref.watch(progressProvider.future);
+  final cards = ref.watch(cardsProvider.future);
+  final next = ref.watch(nextLessonProvider.future);
+  final now = DateTime.now();
+  return HomeData(
+    progress: await progress,
+    next: await next,
+    plan: todayPlan(progress: await progress, cards: await cards, now: now),
+    now: now,
+  );
+}
