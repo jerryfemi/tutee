@@ -1,10 +1,17 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/icons/app_icons.dart';
+import 'package:tutee/core/text/french_text.dart';
+import 'package:tutee/core/widgets/phrase_card.dart';
+import 'package:tutee/core/widgets/word_chip.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/srs/sm2.dart';
+import 'package:tutee/features/dev/answer_pieces_demo.dart';
 
 Json _readJson(String path) =>
     jsonDecode(File(path).readAsStringSync()) as Json;
@@ -54,6 +61,84 @@ void main() {
     }
   });
 
+  test('French punctuation never wraps onto its own line', () {
+    expect('Ça va ?'.withFrenchSpacing, 'Ça va\u00A0?');
+    expect('« Salut ! »'.withFrenchSpacing, '«\u00A0Salut\u00A0!\u00A0»');
+    expect('Je suis là.'.withFrenchSpacing, 'Je suis là.');
+  });
+
+  testWidgets('a long phrase and its chips fit a small phone', (tester) async {
+    tester.view.physicalSize = const Size(320, 640);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(const ProviderScope(
+      child: MaterialApp(
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: Column(
+              children: [
+                PhraseCard(
+                  french: 'Est-ce que vous pouvez répéter plus lentement ?',
+                  pronunciation: 'ess kuh voo poo-vay ray-pay-tay',
+                  english: 'Can you repeat more slowly?',
+                ),
+                WordChip('répéter', state: WordChipState.retry),
+              ],
+            ),
+          ),
+        ),
+      ),
+    ));
+
+    expect(tester.takeException(), isNull);
+    expect(find.byTooltip('Listen'), findsOneWidget);
+    expect(find.bySemanticsLabel('répéter, try again'), findsOneWidget);
+  });
+
+  testWidgets('answer pieces: pick, type with accents, and build', (tester) async {
+    tester.view.physicalSize = const Size(390, 2400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(MaterialApp(
+      theme: AppTheme.light(),
+      home: const Scaffold(
+        body: SingleChildScrollView(child: AnswerPiecesDemo()),
+      ),
+    ));
+
+    // Tapping an option checks it straight away.
+    await tester.tap(find.text('Bonjour'));
+    await tester.pumpAndSettle();
+    expect(find.text('The answer is:'), findsOneWidget);
+    await tester.tap(find.text('Reset'));
+    await tester.pumpAndSettle();
+
+    // An accent key adds its letter where the cursor is.
+    await tester.enterText(find.byType(TextField), 'a va bien');
+    final field = tester.widget<TextField>(find.byType(TextField));
+    field.controller!.selection = const TextSelection.collapsed(offset: 0);
+    await tester.tap(find.text('ç'));
+    await tester.pumpAndSettle();
+    expect(field.controller!.text, 'ça va bien');
+    await tester.tap(find.text('Check').first);
+    await tester.pumpAndSettle();
+    expect(find.text('Perfect!'), findsOneWidget);
+    await tester.tap(find.text('Reset'));
+    await tester.pumpAndSettle();
+
+    // Words are placed in the order they are tapped.
+    for (final word in ['tu', 'habites', 'où', '?']) {
+      await tester.tap(find.text(word).hitTestable().last);
+      await tester.pumpAndSettle();
+    }
+    await tester.tap(find.text('Check').last);
+    await tester.pumpAndSettle();
+    expect(find.text('Perfect!'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   group('Exercise', () {
     test('each drill type becomes its own class', () {
       final e = Exercise.fromJson({
@@ -72,24 +157,41 @@ void main() {
       );
     });
 
-    test('check ignores case, spaces and punctuation, but not accents', () {
+    test('capitals, spaces and punctuation never matter', () {
       const e = Exercise.fillGap(
         id: 'x',
         prompt: '',
         answer: 'Ça va bien, merci.',
       );
-      expect(e.check('  ça va bien merci '), isTrue);
-      expect(e.check('ca va bien merci'), isFalse);
+      expect(e.grade('  ça va bien merci '), AnswerGrade.correct);
+      expect(e.grade('ça va mal'), AnswerGrade.tryAgain);
     });
 
-    test('check accepts the other correct answers', () {
+    test('a missing accent is almost right when typing', () {
+      const e = Exercise.dictation(id: 'x', answer: 'Ma sœur est là.');
+      expect(e.grade('ma soeur est la'), AnswerGrade.missedAccent);
+      expect(AnswerGrade.missedAccent.passes, isTrue);
+    });
+
+    test('accents still count when tapping: ou is not où', () {
+      const e = Exercise.soundAlike(
+        id: 'x',
+        french: 'Tu habites où ?',
+        answer: 'où',
+        options: ['ou', 'où'],
+      );
+      expect(e.grade('ou'), AnswerGrade.tryAgain);
+      expect(e.grade('où'), AnswerGrade.correct);
+    });
+
+    test('the other correct answers are accepted', () {
       const e = Exercise.sayIt(
         id: 'x',
         english: 'Where do you live?',
         answer: 'Où tu habites ?',
         alsoCorrect: ['Tu habites où ?'],
       );
-      expect(e.check('tu habites où'), isTrue);
+      expect(e.grade('tu habites où'), AnswerGrade.correct);
     });
   });
 
