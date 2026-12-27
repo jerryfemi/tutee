@@ -56,7 +56,8 @@ lib/
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage,
-                                  HeroCard, RowTile, RowBadge
+                                  HeroCard, RowTile, RowBadge, PageHeader, Tag,
+                                  showNotYetSheet
     text/french_text.dart         Non-breaking spaces before ? ! : ;
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
@@ -66,13 +67,14 @@ lib/
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
     srs/lesson_cards.dart   Turns a finished lesson into review cards
-    course/                 The next lesson, and how long lessons take
+    course/                 The next lesson, the learner's place on the road, and
+                            how long lessons take
     today_plan.dart         What is on today's plan
     streak.dart             Which streak screen a day of study gets, if any
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
-    home/ syllabus/ lesson/ streak/ tutor/ review/
+    home/ road/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
 assets/
@@ -105,7 +107,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 4.3** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 4.1** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -153,7 +155,11 @@ Proves the lesson format before writing 50 more units in it.
   - **Continue opens the first unfinished lesson** in course order (`NextLesson`).
   - **Minutes are a guess:** 20 seconds per exercise (`LessonTime`).
   - **Only real things are on the plan.** "Talk to Pompon" and "9 minutes left today" join when live calls (Phase 7) and the daily goal (4.5) exist.
-- [ ] **4.3 Road.** Level stops, dotted road, level details, level-up animation.
+- [x] **4.3 Road.** Level stops, dotted road, level details, unit page, level-up animation.
+  - **Units and lessons open in order.** A locked one says what comes first. Any level can be looked at. See `CourseMap`.
+  - **Pompon walks to a new level** the next time the Road opens (`lastSeenLevel`).
+  - **Level names and "you can" lists** are in `syllabus.json`. Each ability is ticked by finishing its unit.
+  - **The role-play is locked** until live calls (Phase 7). Its placeholder is still at `/unit/a1-u01/tutor`.
 - [ ] **4.4 Review.** Due cards with again, hard, good, easy; My words with search.
 - [ ] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
 - [ ] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
@@ -244,3 +250,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 3.6 done: speaking drills. Listen, record, compare with Pompon, and decide for yourself. The mic stops when the app is left, and every one can be skipped |
 | 2026-12-27 | Step 3.7 done: lesson complete, then a streak screen once a day. Lessons can say their `outcome`; progress keeps the best streak and the days studied |
 | 2026-12-27 | Step 4.2 done: Home, with Continue, today's plan, and the streak with its sheet |
+| 2026-12-27 | Step 4.3 done: the Road, level details and the unit page replace the old course list |
