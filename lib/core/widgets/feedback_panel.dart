@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
-import '../../data/models/exercise.dart';
+import '../../data/models/models.dart';
 import '../icons/app_icons.dart';
 import '../text/french_text.dart';
 import 'pop_in.dart';
@@ -17,6 +17,7 @@ class FeedbackPanel extends StatelessWidget {
     this.nextLabel = 'Next',
     this.answer,
     this.line,
+    this.onListen,
   });
 
   final AnswerGrade grade;
@@ -29,6 +30,9 @@ class FeedbackPanel extends StatelessWidget {
 
   /// A short reason, such as "In French you have an age."
   final String? line;
+
+  /// Plays [answer] out loud.
+  final VoidCallback? onListen;
 
   @override
   Widget build(BuildContext context) {
@@ -116,8 +120,21 @@ class FeedbackPanel extends StatelessWidget {
                       color: AppColors.surface,
                       borderRadius: BorderRadius.circular(AppRadius.md),
                     ),
-                    child: Text(answer.withFrenchSpacing,
-                        style: AppText.frenchSmall),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: Text(answer.withFrenchSpacing,
+                              style: AppText.frenchSmall),
+                        ),
+                        if (onListen != null)
+                          IconButton(
+                            tooltip: 'Hear it',
+                            icon: const AppIcon(AppIcons.listen,
+                                size: 24, color: AppColors.primaryText),
+                            onPressed: onListen,
+                          ),
+                      ],
+                    ),
                   ),
                 ],
               ],
