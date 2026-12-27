@@ -1,4 +1,7 @@
-/// The six CEFR proficiency levels, in order.
+import 'package:json_annotation/json_annotation.dart';
+
+/// The six CEFR proficiency levels, in order. Written as "A1", "A2"... in JSON.
+@JsonEnum(valueField: 'code')
 enum CefrLevel {
   a1('A1', 'Beginner'),
   a2('A2', 'Elementary'),
@@ -11,9 +14,4 @@ enum CefrLevel {
 
   final String code;
   final String title;
-
-  static CefrLevel fromCode(String code) => CefrLevel.values.firstWhere(
-        (l) => l.code.toLowerCase() == code.toLowerCase(),
-        orElse: () => CefrLevel.a1,
-      );
 }
