@@ -75,6 +75,23 @@ class ComponentsScreen extends HookWidget {
                 ],
               ),
               const SizedBox(height: AppSpace.md),
+              Text('Reactions (they wait while he speaks)',
+                  style: AppText.label),
+              const SizedBox(height: AppSpace.sm),
+              Wrap(
+                spacing: AppSpace.sm,
+                runSpacing: AppSpace.sm,
+                children: [
+                  for (final r in PomponReaction.values)
+                    ChoiceChip(
+                      label: Text(r.name),
+                      selected: pompon.reaction == r,
+                      onSelected: (_) => pompon.reaction = r,
+                      shape: const StadiumBorder(),
+                    ),
+                ],
+              ),
+              const SizedBox(height: AppSpace.md),
               Text('Mouth shapes (tap one)', style: AppText.label),
               const SizedBox(height: AppSpace.sm),
               Wrap(
