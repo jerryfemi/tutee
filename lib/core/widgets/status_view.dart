@@ -21,7 +21,8 @@ class StatusView extends HookWidget {
       actionLabel = null,
       actionIcon = null,
       onAction = null,
-      busy = true;
+      busy = true,
+      failed = false;
 
   /// Nothing here yet. Say why, and offer the next step when there is one.
   const StatusView.empty({
@@ -31,7 +32,8 @@ class StatusView extends HookWidget {
     this.actionLabel,
     this.actionIcon,
     this.onAction,
-  }) : busy = false;
+  }) : busy = false,
+       failed = false;
 
   /// Something failed. While [retrying], Pompon thinks and the button waits.
   const StatusView.error({
@@ -45,7 +47,8 @@ class StatusView extends HookWidget {
        actionLabel = 'Try again',
        actionIcon = AppIcons.replay,
        onAction = retrying ? null : onRetry,
-       busy = retrying;
+       busy = retrying,
+       failed = true;
 
   final String french;
   final String message;
@@ -53,6 +56,7 @@ class StatusView extends HookWidget {
   final AppIcons? actionIcon;
   final VoidCallback? onAction;
   final bool busy;
+  final bool failed;
 
   @override
   Widget build(BuildContext context) {
@@ -62,9 +66,11 @@ class StatusView extends HookWidget {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!context.mounted) return;
         pompon.state = busy ? PomponState.thinking : PomponState.idle;
+        pompon.reaction =
+            failed && !busy ? PomponReaction.oops : PomponReaction.none;
       });
       return null;
-    }, [pompon, busy]);
+    }, [pompon, busy, failed]);
 
     return Center(
       // Scrolls when large text or a short screen leaves too little room.
