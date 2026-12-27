@@ -3,6 +3,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../core/services/audio_service.dart';
 import '../core/services/recording_service.dart';
+import '../core/services/speech_checker.dart';
 import '../data/models/models.dart';
 import '../data/repositories/content_repository.dart';
 import '../data/repositories/progress_repository.dart';
@@ -44,6 +45,11 @@ RecordingService recordingService(Ref ref) {
   ref.onDispose(service.dispose);
   return service;
 }
+
+/// Null until the backend can check speech (step 5.4). Speaking drills then let
+/// the learner judge by ear.
+@riverpod
+SpeechChecker? speechChecker(Ref ref) => null;
 
 // ---- Content ------------------------------------------------------------------
 

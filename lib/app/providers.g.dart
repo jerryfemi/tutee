@@ -196,6 +196,55 @@ final class RecordingServiceProvider
 
 String _$recordingServiceHash() => r'4c4a33d38ae73d75d0876ac384d0d87bd0f7ed71';
 
+/// Null until the backend can check speech (step 5.4). Speaking drills then let
+/// the learner judge by ear.
+
+@ProviderFor(speechChecker)
+final speechCheckerProvider = SpeechCheckerProvider._();
+
+/// Null until the backend can check speech (step 5.4). Speaking drills then let
+/// the learner judge by ear.
+
+final class SpeechCheckerProvider
+    extends $FunctionalProvider<SpeechChecker?, SpeechChecker?, SpeechChecker?>
+    with $Provider<SpeechChecker?> {
+  /// Null until the backend can check speech (step 5.4). Speaking drills then let
+  /// the learner judge by ear.
+  SpeechCheckerProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'speechCheckerProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$speechCheckerHash();
+
+  @$internal
+  @override
+  $ProviderElement<SpeechChecker?> $createElement($ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  SpeechChecker? create(Ref ref) {
+    return speechChecker(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(SpeechChecker? value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<SpeechChecker?>(value),
+    );
+  }
+}
+
+String _$speechCheckerHash() => r'a417fcce583a0c37dace26efe877b3f2ec56d126';
+
 @ProviderFor(syllabus)
 final syllabusProvider = SyllabusProvider._();
 
