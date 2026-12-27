@@ -28,6 +28,8 @@ class ChoiceTile extends StatelessWidget {
       onPressed: onPressed,
       face: selected ? AppColors.primary : AppColors.surface,
       edgeColor: selected ? AppColors.primaryEdge : AppColors.iconButtonEdge,
+      // Shows on a white sheet too.
+      borderColor: selected ? null : AppColors.border,
       edge: 4,
       semanticLabel: '${state.spoken(title)}. $note',
       borderRadius: BorderRadius.circular(AppRadius.md),
