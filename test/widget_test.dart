@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/core/icons/app_icons.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/srs/sm2.dart';
 
@@ -44,6 +45,13 @@ void main() {
         }
       }
     });
+  });
+
+  test('every icon has a solid and a two-tone file', () {
+    for (final icon in AppIcons.values) {
+      expect(File(icon.solidAsset).existsSync(), isTrue, reason: icon.name);
+      expect(File(icon.duotoneAsset).existsSync(), isTrue, reason: icon.name);
+    }
   });
 
   group('Exercise', () {
