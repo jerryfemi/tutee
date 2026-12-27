@@ -94,3 +94,41 @@ final class NextLessonProvider
 }
 
 String _$nextLessonHash() => r'e9f87a185b004f68565540de9b4d4f6620872488';
+
+@ProviderFor(courseMap)
+final courseMapProvider = CourseMapProvider._();
+
+final class CourseMapProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<CourseMap>,
+          CourseMap,
+          FutureOr<CourseMap>
+        >
+    with $FutureModifier<CourseMap>, $FutureProvider<CourseMap> {
+  CourseMapProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'courseMapProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$courseMapHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<CourseMap> $createElement($ProviderPointer pointer) =>
+      $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<CourseMap> create(Ref ref) {
+    return courseMap(ref);
+  }
+}
+
+String _$courseMapHash() => r'456c8d7042bd389f5a7853c978df15f7cb84e76f';

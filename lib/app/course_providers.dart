@@ -1,6 +1,7 @@
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../data/models/models.dart';
+import '../domain/course/course_map.dart';
 import '../domain/course/next_lesson.dart';
 import 'providers.dart';
 
@@ -24,4 +25,12 @@ Future<NextLesson?> nextLesson(Ref ref) async {
   final units = ref.watch(writtenUnitsProvider.future);
   final progress = ref.watch(progressProvider.future);
   return NextLesson.find(await units, await progress);
+}
+
+@riverpod
+Future<CourseMap> courseMap(Ref ref) async {
+  final syllabus = ref.watch(syllabusProvider.future);
+  final units = ref.watch(writtenUnitsProvider.future);
+  final progress = ref.watch(progressProvider.future);
+  return CourseMap.of(await syllabus, await units, await progress);
 }
