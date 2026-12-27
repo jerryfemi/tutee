@@ -5,10 +5,13 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
+import '../../core/widgets/phrase_card.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/word_chip.dart';
+import 'answer_pieces_demo.dart';
 
 /// A test bench for the design system: every component and every Pompon state
 /// in one place. Open it at /dev/components. Not linked from the app's menus.
@@ -133,6 +136,35 @@ class ComponentsScreen extends HookWidget {
                   ),
                 ],
               ),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Phrase card', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const PhraseCard(
+                french: "Je m'appelle Ada.",
+                pronunciation: 'zhuh mah-pell ah-dah',
+                english: 'My name is Ada.',
+              ),
+              const SizedBox(height: AppSpace.md),
+              const PhraseCard(
+                label: 'Listen',
+                french: "Est-ce que vous pouvez répéter plus lentement, s'il vous plaît ?",
+              ),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Word chips', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const Wrap(
+                spacing: AppSpace.sm,
+                runSpacing: AppSpace.sm,
+                children: [
+                  WordChip('Je', state: WordChipState.good),
+                  WordChip("m'appelle", state: WordChipState.retry),
+                  WordChip('Ada'),
+                ],
+              ),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Answer pieces', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const AnswerPiecesDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Icons', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
