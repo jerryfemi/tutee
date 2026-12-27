@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
-import '../../data/models/exercise.dart';
+import '../../data/models/models.dart';
 import 'squishy_button.dart';
 
 /// A box for typing French, with the accented letters one tap away.
@@ -50,12 +50,7 @@ class FrenchTextField extends HookWidget {
       });
     }
 
-    final outline = switch (grade) {
-      null => AppColors.border,
-      AnswerGrade.correct || AnswerGrade.mostlyRight => AppColors.successStrong,
-      AnswerGrade.missedAccent => AppColors.primary,
-      AnswerGrade.tryAgain => AppColors.accentEdge,
-    };
+    final outline = answerOutline(grade);
     OutlineInputBorder border(Color color) => OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.md),
           borderSide: BorderSide(color: color, width: 2),
@@ -77,6 +72,13 @@ class FrenchTextField extends HookWidget {
             onSubmitted: open ? (_) => onSubmitted?.call() : null,
             decoration: InputDecoration(
               hintText: hint,
+              // A height of its own. Measured by the text alone, it can come
+              // out 1px short, and a full screen then overflows.
+              constraints: BoxConstraints.tightFor(
+                height: AppSpace.phoneGutter * 2 +
+                    MediaQuery.textScalerOf(context)
+                        .scale(AppText.title.fontSize! * AppText.title.height!),
+              ),
               enabledBorder: border(outline),
               focusedBorder: border(open ? AppColors.primary : outline),
             ),
@@ -104,6 +106,14 @@ class FrenchTextField extends HookWidget {
     );
   }
 }
+
+/// The outline around something the learner wrote or built, once checked.
+Color answerOutline(AnswerGrade? grade) => switch (grade) {
+      null => AppColors.border,
+      AnswerGrade.correct || AnswerGrade.mostlyRight => AppColors.successStrong,
+      AnswerGrade.missedAccent => AppColors.primary,
+      AnswerGrade.tryAgain => AppColors.accentEdge,
+    };
 
 class _LetterKey extends StatelessWidget {
   const _LetterKey(this.letter, {required this.onPressed, this.label});
