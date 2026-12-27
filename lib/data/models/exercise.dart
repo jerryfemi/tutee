@@ -319,6 +319,20 @@ abstract class Suspect with _$Suspect {
       _$SuspectFromJson(json);
 }
 
+/// How an answer went.
+enum AnswerGrade {
+  correct,
+
+  /// Right words with an accent missing or different. Counts as right, with a
+  /// nudge.
+  missedAccent,
+
+  /// Not right yet: show the answer and bring the drill back later.
+  tryAgain;
+
+  bool get passes => this != tryAgain;
+}
+
 extension ExerciseChecking on Exercise {
   /// Every answer that counts as right. Empty for drills that aren't checked
   /// against one text: cards, matching, sorting, open speaking and games.
@@ -355,10 +369,47 @@ extension ExerciseChecking on Exercise {
           const [],
       };
 
-  /// Compares ignoring capitals, extra spaces and punctuation. Accents count.
-  bool check(String given) =>
-      correctAnswers.any((a) => normaliseAnswer(a) == normaliseAnswer(given));
+  /// True when the learner taps one of the given answers instead of typing.
+  bool get isTapped => switch (this) {
+        ListenAndChooseExercise() ||
+        SoundAlikeExercise() ||
+        OddOneOutExercise() ||
+        MultipleChoiceExercise() ||
+        DetectiveExercise() =>
+          true,
+        QuestionForAnswerExercise(:final options) ||
+        FillGapExercise(:final options) =>
+          options.isNotEmpty,
+        _ => false,
+      };
+
+  /// Capitals, extra spaces and punctuation never matter. A slip on an accent
+  /// is forgiven when typing, but not when tapping: there, "ou" and "où" can
+  /// be two different options.
+  AnswerGrade grade(String given) {
+    final typed = normaliseAnswer(given);
+    final answers = correctAnswers.map(normaliseAnswer);
+    if (answers.contains(typed)) return AnswerGrade.correct;
+    if (!isTapped && answers.map(_withoutAccents).contains(_withoutAccents(typed))) {
+      return AnswerGrade.missedAccent;
+    }
+    return AnswerGrade.tryAgain;
+  }
 }
+
+const _plainLetters = {
+  'à': 'a', 'â': 'a', 'ä': 'a', 'á': 'a',
+  'ç': 'c',
+  'é': 'e', 'è': 'e', 'ê': 'e', 'ë': 'e',
+  'î': 'i', 'ï': 'i', 'í': 'i',
+  'ô': 'o', 'ö': 'o', 'ó': 'o',
+  'ù': 'u', 'û': 'u', 'ü': 'u', 'ú': 'u',
+  'ÿ': 'y',
+  'œ': 'oe', 'æ': 'ae',
+};
+
+String _withoutAccents(String s) =>
+    s.split('').map((c) => _plainLetters[c] ?? c).join();
 
 String normaliseAnswer(String s) => s
     .toLowerCase()
