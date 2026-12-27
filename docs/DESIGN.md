@@ -37,6 +37,17 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 ## Pompon
 - His orb shows his state (idle, listening, thinking, speaking). No status text pills.
 - Do not recolour him or put him on a busy background.
+- His reactions say how he feels about what just happened:
+
+| Reaction | When |
+|---|---|
+| Wave | Hello: Home, the start of a call, coming back after a break |
+| Happy | A finished lesson, the streak, a good choice |
+| Sad | The learner may leave: a lesson, a call, their account. Never for a wrong answer |
+| Oops | Something failed on our side |
+| Offline | No connection |
+| Splash | The app opens. With "reduce motion" on, wave instead |
+
 
 ## Waiting, empty and error
 - Anything that loads goes through `AsyncView`. It shows Pompon while it loads, when it fails, and when there is nothing in it.

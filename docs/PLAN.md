@@ -19,7 +19,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Navigation | go_router (real URLs on web) |
 | Look | Bleu Paris tokens: cobalt, coral, mint on sky white. Fredoka + Nunito. Squishy buttons on a solid edge. Same on every platform |
 | Icons | Solar by 480 Design (CC BY 4.0, credit required). Solid everywhere, two-tone at 40px and larger. Copied in one by one, no icon package |
-| Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool` and `visemes`). His orb rings show his state; no status text pills |
+| Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool`, `visemes` and `reaction`). `tool/pompon/` adds the reactions to the file, without the Rive editor. His orb rings show his state; no status text pills |
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
@@ -46,7 +46,8 @@ lib/
     services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice
     services/recording_service.dart  Records the learner; nothing leaves the device
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
-    widgets/pompon/pompon.dart    Pompon (Rive), PomponController, mouth-shape names
+    widgets/pompon/pompon.dart    Pompon (Rive)
+    widgets/pompon/pompon_controller.dart  PomponController, his reactions, mouth-shape names
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
     widgets/pompon/standing_pompon.dart  Pompon without his orb, standing on a sheet
     widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
@@ -136,6 +137,7 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **3.4 Word flash.** `speedRound`: 3-second timer, streak bonus, untimed option for people who need it. The choice is remembered, a screen reader turns the timer off, and words wait while the learner is away.
 - [x] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`. Drills with options are tapped; without, they are typed.
 - [ ] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet.
+- [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
 - [ ] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
@@ -182,7 +184,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] Builds: Android on Windows; iOS needs a Mac with Xcode and an Apple Developer account
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
 - [ ] About screen: credit Solar icons (text in `assets/icons/CREDITS.txt`) and show the font licences
-- [ ] Rive file: confirm the licence, credit the creator if required
+- [ ] Rive file: confirm the licence, credit the creator if required, and say that we added to it
 
 ---
 
@@ -229,3 +231,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 3.3 done: word card, pick one, listen and pick, matching and odd one out, and the approved lesson look for the player |
 | 2026-12-27 | Step 3.4 done: Word flash, with a timer that can be turned off. Passing a drill with a slip now says "Well done!", not "Perfect!" |
 | 2026-12-27 | Step 3.5 done: fill the gap, build it, write what you hear, translate and fix it. `fixTheMistake` has `options` to pick the right word from |
+| 2026-12-27 | Pompon has reactions, added to his Rive file by `tool/pompon/`. Sad and happy are in the leave question, oops in the error screen |
