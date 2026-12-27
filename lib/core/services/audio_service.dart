@@ -15,18 +15,24 @@ class AudioService {
   final FlutterTts _tts = FlutterTts();
   bool _ttsReady = false;
 
-  Future<void> play({required String french, String? assetPath}) async {
+  /// [slow] is for hearing each sound, at the same pitch.
+  Future<void> play({
+    required String french,
+    String? assetPath,
+    bool slow = false,
+  }) async {
     await stop();
     if (assetPath != null) {
       try {
         await _player.setAsset(assetPath);
+        await _player.setSpeed(slow ? 0.7 : 1);
         await _player.play();
         return;
       } catch (e) {
         debugPrint('Audio asset missing or failed ($assetPath): $e');
       }
     }
-    await _speak(french);
+    await _speak(french, slow: slow);
   }
 
   /// Plays what RecordingService.stop returned: a file, or a blob URL in a
@@ -34,6 +40,7 @@ class AudioService {
   Future<void> playRecording(String path) async {
     await stop();
     try {
+      await _player.setSpeed(1);
       await (kIsWeb ? _player.setUrl(path) : _player.setFilePath(path));
       await _player.play();
     } catch (e) {
@@ -41,13 +48,14 @@ class AudioService {
     }
   }
 
-  Future<void> _speak(String text) async {
+  Future<void> _speak(String text, {required bool slow}) async {
     if (!_ttsReady) {
       await _tts.setLanguage('fr-FR');
-      await _tts.setSpeechRate(0.45); // slower for learners
       await _pickFrenchVoice();
       _ttsReady = true;
     }
+    // Already a little slow, for learners.
+    await _tts.setSpeechRate(slow ? 0.25 : 0.45);
     await _tts.speak(text);
   }
 
