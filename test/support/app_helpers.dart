@@ -60,6 +60,7 @@ Future<GoRouter> openApp(
   double textScale = 1,
   FakeAudio? audio,
   FakeRecording? recording,
+  ContentRepository? content,
 }) async {
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
@@ -77,8 +78,9 @@ Future<GoRouter> openApp(
   addTearDown(router.dispose);
   await tester.pumpWidget(
     ProviderScope(
+      retry: noAutomaticRetry,
       overrides: [
-        contentRepositoryProvider.overrideWithValue(fileContent()),
+        contentRepositoryProvider.overrideWithValue(content ?? fileContent()),
         audioServiceProvider.overrideWithValue(audio ?? FakeAudio()),
         recordingServiceProvider.overrideWithValue(
           recording ?? FakeRecording(),

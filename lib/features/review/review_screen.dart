@@ -20,7 +20,7 @@ class ReviewScreen extends ConsumerWidget {
       backgroundColor: AppColors.primarySoft,
       body: AsyncView(
         value: ref.watch(lessonItemsProvider),
-        onRetry: () => ref.invalidate(lessonItemsProvider),
+        onRetry: () => reloadCourse(ref),
         builder: (items) => AsyncView(
           value: ref.watch(cardsProvider),
           onRetry: () => ref.invalidate(cardsProvider),

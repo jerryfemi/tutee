@@ -5,6 +5,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:rive/rive.dart' as rive;
 
 import 'app/app.dart';
+import 'app/providers.dart';
 import 'core/widgets/pompon/pompon.dart';
 
 Future<void> main() async {
@@ -23,5 +24,5 @@ Future<void> main() async {
 
   // The Serverpod backend client is set up here in Phase 6 (docs/PLAN.md).
 
-  runApp(const ProviderScope(child: TuteeApp()));
+  runApp(const ProviderScope(retry: noAutomaticRetry, child: TuteeApp()));
 }
