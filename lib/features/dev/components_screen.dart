@@ -17,6 +17,7 @@ import 'lesson_pieces_demo.dart';
 import 'page_pieces_demo.dart';
 import 'road_demo.dart';
 import 'status_states_demo.dart';
+import 'tab_bar_demo.dart';
 
 /// A test bench for the design system: every component and every Pompon state
 /// in one place. Open it at /dev/components. Not linked from the app's menus.
@@ -199,6 +200,10 @@ class ComponentsScreen extends HookWidget {
               Text('Page pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const PagePiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Tab bar', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const TabBarDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Road', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

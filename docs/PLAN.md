@@ -38,6 +38,7 @@ lib/
     app.dart                MaterialApp.router with the Tutee theme
     router.dart             All routes, including /dev/components
     providers.dart          @riverpod providers: repositories, content, progress
+    now_provider.dart       The time, refreshed when the app is opened again
     course_providers.dart   Written units, and the lesson to do next
     theme.dart              ThemeData built from the tokens
     theme/tokens.dart       Colours, radius, spacing, motion, shadows (from the token file)
@@ -57,7 +58,7 @@ lib/
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
-                                  showNotYetSheet
+                                  showNotYetSheet, AppTabBar
     text/french_text.dart         Non-breaking spaces before ? ! : ;
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
@@ -74,7 +75,8 @@ lib/
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
-    home/ road/ unit/ lesson/ streak/ tutor/ review/
+    shell/                        The four tabs around their screens
+    home/ road/ me/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
 assets/
@@ -107,7 +109,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 4.1** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 4.4** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -150,7 +152,10 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
-- [ ] **4.1 Navigation.** Redesign the tab bar (the current design is a placeholder), then build Home, Road, Practice, Me; phone layout centred on desktop.
+- [x] **4.1 Navigation.** A new tab bar for Home, Road, Practice and Me; phone layout centred on desktop.
+  - **Each tab keeps its place.** Tapping the open tab goes back to its start. Lessons, units and levels cover the bar.
+  - **Practice shows how many words wait** in a small badge.
+  - **`nowProvider`** is refreshed when the learner comes back to the app, so an open tab never shows yesterday's streak.
 - [x] **4.2 Home.** One Continue button, today's plan, streak.
   - **Continue opens the first unfinished lesson** in course order (`NextLesson`).
   - **Minutes are a guess:** 20 seconds per exercise (`LessonTime`).
@@ -251,3 +256,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 3.7 done: lesson complete, then a streak screen once a day. Lessons can say their `outcome`; progress keeps the best streak and the days studied |
 | 2026-12-27 | Step 4.2 done: Home, with Continue, today's plan, and the streak with its sheet |
 | 2026-12-27 | Step 4.3 done: the Road, level details and the unit page replace the old course list |
+| 2026-12-27 | Step 4.1 done: a floating tab bar with a blue button that springs to the open tab |

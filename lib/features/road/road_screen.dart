@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/course_providers.dart';
+import '../../app/now_provider.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
@@ -20,6 +21,7 @@ class RoadScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final next = ref.watch(nextLessonProvider).value;
+    final now = ref.watch(nowProvider);
 
     return Scaffold(
       backgroundColor: AppColors.primarySoft,
@@ -27,7 +29,6 @@ class RoadScreen extends ConsumerWidget {
         value: ref.watch(courseMapProvider),
         onRetry: () => ref.invalidate(courseMapProvider),
         builder: (course) {
-          final now = DateTime.now();
           final progress = course.progress;
           final here = course.current;
 

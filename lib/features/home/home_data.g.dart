@@ -41,4 +41,4 @@ final class HomeDataProvider
   }
 }
 
-String _$homeDataHash() => r'35c69d4a720183a15b3a0985279c1855babb24fd';
+String _$homeDataHash() => r'a0d9f594ae1612c47ab861a03a84a6f3d618b52c';

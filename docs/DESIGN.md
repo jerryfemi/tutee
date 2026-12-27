@@ -37,6 +37,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **`PhonePage`** scrolls and keeps its phone shape on a wide screen.
 - **`HeroCard`** is the one strong block of colour, with the main button in it.
 - **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
+- **The tab bar** floats. The open tab stands on a round blue button that springs across. Pages scroll under it and end above it.
 - **Sheets** go through `showAppSheet`.
 
 ## Icons

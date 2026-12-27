@@ -50,6 +50,8 @@ class StopName extends StatelessWidget {
             note,
             style: AppText.caption.copyWith(color: color),
             textAlign: align,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
           ),
         ],
       ),

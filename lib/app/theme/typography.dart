@@ -51,6 +51,9 @@ abstract final class AppText {
   static final note = _nunito(16, 22, FontWeight.w700);
   static final caption = _nunito(14, 20, FontWeight.w600);
 
+  /// Under the tabs and in badges. Nothing is smaller.
+  static final tiny = _nunito(12, 16, FontWeight.w800);
+
   /// Maps our styles onto Material's slots so stock widgets (AppBar, ListTile,
   /// dialogs) pick up the Tutee look automatically.
   static TextTheme textTheme() => TextTheme(
