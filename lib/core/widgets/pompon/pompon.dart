@@ -2,93 +2,27 @@ import 'package:flutter/material.dart';
 import 'package:rive/rive.dart' as rive;
 
 import '../../../app/theme.dart';
+import 'pompon_controller.dart';
 
-/// What Pompon is doing. The orb around him shows this, so the app never
-/// needs "Pompon is speaking" text pills.
-enum PomponState { idle, listening, thinking, speaking }
-
-/// Pompon's 13 mouth shapes, exactly as named in the Rive file's
-/// `visemes` enum. `idle` is a closed, resting mouth.
-abstract final class Visemes {
-  static const idle = 'idle';
-  static const aei = 'A, E, I';
-  static const ee = 'Ee';
-  static const o = 'O';
-  static const u = 'U';
-  static const bmp = 'B, M, P';
-  static const fv = 'F, V';
-  static const l = 'L';
-  static const r = 'R';
-  static const th = 'Th';
-  static const chjsh = 'Ch, J, Sh';
-  static const qwoo = 'Q, W, Oo';
-  static const consonants = 'C, D, G, K, N, S, T, X, Y, Z';
-
-  static const all = [
-    idle,
-    aei,
-    ee,
-    o,
-    u,
-    bmp,
-    fv,
-    l,
-    r,
-    th,
-    chjsh,
-    qwoo,
-    consonants,
-  ];
-}
-
-/// Drives Pompon from anywhere in the app: the lesson player, the live
-/// session, or a lip-sync engine that turns audio into mouth shapes.
-class PomponController extends ChangeNotifier {
-  PomponState _state = PomponState.idle;
-  bool _talking = false;
-  String _viseme = Visemes.idle;
-  double _loudness = 0;
-
-  PomponState get state => _state;
-  bool get talking => _talking;
-  String get viseme => _viseme;
-
-  /// Voice loudness 0–1 while speaking. The orb rings pulse with it.
-  double get loudness => _loudness;
-
-  set state(PomponState value) {
-    if (_state == value) return;
-    _state = value;
-    _talking = value == PomponState.speaking;
-    if (!_talking) _viseme = Visemes.idle;
-    notifyListeners();
-  }
-
-  set viseme(String value) {
-    if (_viseme == value) return;
-    _viseme = value;
-    notifyListeners();
-  }
-
-  set loudness(double value) {
-    final v = value.clamp(0.0, 1.0);
-    if ((_loudness - v).abs() < 0.01) return;
-    _loudness = v;
-    notifyListeners();
-  }
-}
+export 'pompon_controller.dart';
 
 /// Pompon himself, animated by Rive.
 ///
-/// File: assets/rive/pompon.riv (state machine "State Machine 1"), with two
-/// data-binding properties: `talkPoseBool` (bool) and `visemes` (enum).
+/// File: assets/rive/pompon.riv (state machine "State Machine 1"), with three
+/// data-binding properties: `talkPoseBool` (bool), `visemes` (enum) and
+/// `reaction` (enum), which tool/pompon/add_reactions.dart adds.
 /// Before release: check the file's licence (credit the creator if it's
 /// CC BY).
 ///
 /// The file also draws a pink square and a ring of letter buttons around him.
 /// Only Pompon is shown: see [_PomponRiveController] and the round clip below.
 class Pompon extends StatefulWidget {
-  const Pompon({super.key, this.controller, this.size = 240});
+  const Pompon({
+    super.key,
+    this.controller,
+    this.reaction = PomponReaction.none,
+    this.size = 240,
+  });
 
   static const asset = 'assets/rive/pompon.riv';
   static const stateMachine = 'State Machine 1';
@@ -98,6 +32,9 @@ class Pompon extends StatefulWidget {
   static rive.Factory renderer = rive.Factory.rive;
 
   final PomponController? controller;
+
+  /// For a Pompon without a [controller]; with one, the controller decides.
+  final PomponReaction reaction;
   final double size;
 
   @override
@@ -109,6 +46,7 @@ class _PomponState extends State<Pompon> {
   _PomponRiveController? _rive;
   rive.ViewModelInstanceBoolean? _talk;
   rive.ViewModelInstanceEnum? _visemes;
+  rive.ViewModelInstanceEnum? _reaction;
   bool _failed = false;
 
   @override
@@ -138,10 +76,12 @@ class _PomponState extends State<Pompon> {
         _rive = controller;
         _talk = vm?.boolean('talkPoseBool');
         _visemes = vm?.enumerator('visemes');
+        _reaction = vm?.enumerator('reaction');
       });
-      if (_talk == null || _visemes == null) {
+      if (_talk == null || _visemes == null || _reaction == null) {
         debugPrint(
-          'Pompon: talkPoseBool or visemes not found in the Rive file.',
+          'Pompon: talkPoseBool, visemes or reaction not found in the Rive '
+          'file.',
         );
       }
       _sync();
@@ -153,6 +93,9 @@ class _PomponState extends State<Pompon> {
 
   void _sync() {
     final c = widget.controller;
+    final talking = c?.talking ?? false;
+    final reaction = c?.reaction ?? widget.reaction;
+    _reaction?.value = (talking ? PomponReaction.none : reaction).name;
     if (c == null) return;
     _talk?.value = c.talking;
     _visemes?.value = c.viseme;
@@ -164,8 +107,8 @@ class _PomponState extends State<Pompon> {
     if (oldWidget.controller != widget.controller) {
       oldWidget.controller?.removeListener(_sync);
       widget.controller?.addListener(_sync);
-      _sync();
     }
+    _sync();
   }
 
   @override
@@ -173,6 +116,7 @@ class _PomponState extends State<Pompon> {
     widget.controller?.removeListener(_sync);
     _talk?.dispose();
     _visemes?.dispose();
+    _reaction?.dispose();
     // _vm is owned by the controller in rive 0.15: disposing the controller
     // disposes it too, so it must not be disposed here.
     _rive?.dispose();
