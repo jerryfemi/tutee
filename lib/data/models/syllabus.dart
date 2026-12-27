@@ -1,17 +1,20 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
 import 'cefr_level.dart';
-import 'json_utils.dart';
+
+part 'syllabus.freezed.dart';
+part 'syllabus.g.dart';
 
 /// The whole course outline, loaded from assets/content/syllabus.json.
 /// It lists every level and unit, even ones whose content isn't written yet.
-class Syllabus {
-  const Syllabus({required this.levels});
+@freezed
+abstract class Syllabus with _$Syllabus {
+  const Syllabus._();
 
-  final List<LevelSummary> levels;
+  const factory Syllabus({required List<LevelSummary> levels}) = _Syllabus;
 
-  factory Syllabus.fromJson(Json json) =>
-      Syllabus(levels: parseList(json['levels'], LevelSummary.fromJson));
-
-  Json toJson() => {'levels': levels.map((l) => l.toJson()).toList()};
+  factory Syllabus.fromJson(Map<String, dynamic> json) =>
+      _$SyllabusFromJson(json);
 
   UnitSummary? findUnit(String unitId) {
     for (final level in levels) {
@@ -23,75 +26,41 @@ class Syllabus {
   }
 }
 
-class LevelSummary {
-  const LevelSummary({
-    required this.level,
-    required this.description,
-    required this.estimatedHours,
-    required this.units,
-  });
+@freezed
+abstract class LevelSummary with _$LevelSummary {
+  const factory LevelSummary({
+    required CefrLevel level,
+    required String description,
 
-  final CefrLevel level;
-  final String description;
+    /// Cumulative guided-study hours to reach this level, e.g. "60-100".
+    required String estimatedHours,
+    required List<UnitSummary> units,
+  }) = _LevelSummary;
 
-  /// Cumulative guided-study hours to reach this level, e.g. "60-100".
-  final String estimatedHours;
-  final List<UnitSummary> units;
-
-  factory LevelSummary.fromJson(Json json) => LevelSummary(
-        level: CefrLevel.fromCode(json['level'] as String? ?? 'A1'),
-        description: json['description'] as String? ?? '',
-        estimatedHours: json['estimatedHours'] as String? ?? '',
-        units: parseList(json['units'], UnitSummary.fromJson),
-      );
-
-  Json toJson() => {
-        'level': level.code,
-        'description': description,
-        'estimatedHours': estimatedHours,
-        'units': units.map((u) => u.toJson()).toList(),
-      };
+  factory LevelSummary.fromJson(Map<String, dynamic> json) =>
+      _$LevelSummaryFromJson(json);
 }
 
-class UnitSummary {
-  const UnitSummary({
-    required this.id,
-    required this.number,
-    required this.title,
-    required this.focus,
-    this.contentPath,
-    this.isCapstone = false,
-  });
+@freezed
+abstract class UnitSummary with _$UnitSummary {
+  const UnitSummary._();
 
-  /// Stable id, e.g. "a1-u01". Used as the key for progress.
-  final String id;
-  final int number;
-  final String title;
+  const factory UnitSummary({
+    /// Stable id, e.g. "a1-u01". Used as the key for progress.
+    required String id,
+    required int number,
+    required String title,
 
-  /// Main grammar or skill focus, e.g. "être".
-  final String focus;
+    /// Main grammar or skill focus, e.g. "être".
+    required String focus,
 
-  /// Asset path of the full unit JSON. Null until the unit is written.
-  final String? contentPath;
-  final bool isCapstone;
+    /// Asset path of the full unit JSON. Null until the unit is written.
+    String? contentPath,
+    @Default(false) bool isCapstone,
+  }) = _UnitSummary;
+
+  factory UnitSummary.fromJson(Map<String, dynamic> json) =>
+      _$UnitSummaryFromJson(json);
 
   bool get isAvailable => contentPath != null;
-
-  factory UnitSummary.fromJson(Json json) => UnitSummary(
-        id: json['id'] as String,
-        number: json['number'] as int? ?? 0,
-        title: json['title'] as String? ?? '',
-        focus: json['focus'] as String? ?? '',
-        contentPath: json['contentPath'] as String?,
-        isCapstone: json['isCapstone'] as bool? ?? false,
-      );
-
-  Json toJson() => {
-        'id': id,
-        'number': number,
-        'title': title,
-        'focus': focus,
-        if (contentPath != null) 'contentPath': contentPath,
-        if (isCapstone) 'isCapstone': true,
-      };
 }
