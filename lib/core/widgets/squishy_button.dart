@@ -36,6 +36,8 @@ class SquishyPressable extends HookWidget {
     required this.face,
     required this.edgeColor,
     required this.borderRadius,
+    this.borderColor,
+    this.fadeWhenDisabled = true,
     this.edge = 6,
     this.semanticLabel,
   });
@@ -46,6 +48,13 @@ class SquishyPressable extends HookWidget {
   final Color edgeColor;
   final BorderRadius borderRadius;
 
+  /// A 2px outline around the face, for light tiles on a light background.
+  final Color? borderColor;
+
+  /// Off for things that stop being pressable but keep their meaning, such as
+  /// an answered option.
+  final bool fadeWhenDisabled;
+
   /// Resting edge height: 6 for buttons, 4 for icon buttons.
   final double edge;
   final String? semanticLabel;
@@ -55,13 +64,14 @@ class SquishyPressable extends HookWidget {
     final down = useState(false);
     final enabled = onPressed != null;
     final reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final faded = !enabled && fadeWhenDisabled;
     final travel = edge - 1; // edge shrinks to 1px
     final pressed = down.value && enabled;
     final offset = (pressed && !reduceMotion) ? travel : 0.0;
     final edgeNow = (pressed && !reduceMotion) ? 1.0 : edge;
     final duration = pressed ? AppMotion.pressDown : AppMotion.pressRelease;
 
-    final faceNow = !enabled
+    final faceNow = faded
         ? Color.lerp(face, AppColors.bg, 0.55)!
         : (pressed && reduceMotion)
             ? Color.lerp(face, edgeColor, 0.35)!
@@ -95,9 +105,13 @@ class SquishyPressable extends HookWidget {
               decoration: BoxDecoration(
                 color: faceNow,
                 borderRadius: borderRadius,
+                border: switch (borderColor) {
+                  final color? => Border.all(color: color, width: 2),
+                  null => null,
+                },
                 boxShadow: [
                   BoxShadow(
-                    color: enabled ? edgeColor : AppColors.border,
+                    color: faded ? AppColors.border : edgeColor,
                     offset: Offset(0, edgeNow),
                   ),
                 ],
