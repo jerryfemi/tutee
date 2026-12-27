@@ -72,6 +72,9 @@ assets/
 docs/
   PLAN.md                   This file: what to build, in what order
   CURRICULUM.md             What to teach, in what form
+  PRODUCT.md                Who it is for, principles, what must always work
+  DESIGN.md                 Short design rules for building UI
+CLAUDE.md                   Where an AI agent starts: what to read, what "done" means
 ```
 
 **Rules that keep it tidy**
@@ -201,3 +204,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Icons: Solar instead of Lucide. Step 2.1 done: icons and fonts bundled, `google_fonts` removed |
 | 2026-12-27 | Step 2.2 done: phrase card and word chips. Chat bubbles moved from 2.3 to 5.5. Answer rules decided: tap checks straight away, a missing accent is "Almost" |
 | 2026-12-27 | Step 2.4 done: option tiles, word tiles, French text field, feedback panel. Answers are graded correct, missed accent or try again |
+| 2026-12-27 | Added `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md` so any agent starts with the same rules |
