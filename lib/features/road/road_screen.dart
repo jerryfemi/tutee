@@ -52,13 +52,18 @@ class RoadScreen extends ConsumerWidget {
             );
           }
 
+          final place = here.now == null
+              ? 'You made it to the end'
+              : '${here.code.code} · Unit ${here.now!.summary.number} '
+                    'of ${here.units.length}';
+
           return PhonePage(
             children: [
               _Title(
-                place: here.now == null
-                    ? 'You made it to the end'
-                    : '${here.code.code} · Unit ${here.now!.summary.number} '
-                          'of ${here.units.length}',
+                place: switch (progress.plan?.goal) {
+                  final goal? => '$place · Goal: ${goal.code}',
+                  null => place,
+                },
                 streak: StreakPill(
                   days: progress.streakOn(now),
                   onPressed: () => showStreakSheet(
