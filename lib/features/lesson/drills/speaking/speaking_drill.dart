@@ -140,7 +140,11 @@ class SpeakingDrill extends HookConsumerWidget {
               PhraseToSay(
                 label: drillLabel(exercise),
                 french: french,
-                help: phraseHelp(french, item),
+                help: phraseHelp(
+                  french,
+                  item,
+                  showEnglish: ref.watch(showEnglishProvider),
+                ),
                 loudness: loudness,
                 onListen: playPompon,
               ),
