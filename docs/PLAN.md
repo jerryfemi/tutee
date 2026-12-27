@@ -64,10 +64,11 @@ lib/
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
     srs/lesson_cards.dart   Turns a finished lesson into review cards
+    streak.dart             Which streak screen a day of study gets, if any
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
-    home/ syllabus/ lesson/ tutor/ review/
+    home/ syllabus/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
 assets/
@@ -100,7 +101,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 3.7** (the logic behind it is ready. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 3.8, or Phase 4** while a real beginner is being found (3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -138,7 +139,8 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`. Drills with options are tapped; without, they are typed.
 - [x] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet. *Still to do: try recording on a real iPhone and Android phone.*
 - [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
-- [ ] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
+- [x] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
+- [x] **Streak screen.** After the first finished lesson of a day, between lesson complete and wherever the learner goes next. First day, ordinary day, milestones (3, 7, 14, 30, 50, 100, 365) and back after a break. Only finished lessons count for now; review and live calls join when they are built. *When Home shows the streak, use `streakOn(now)`: `streakDays` keeps its old number after a missed day.*
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
@@ -233,3 +235,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 3.5 done: fill the gap, build it, write what you hear, translate and fix it. `fixTheMistake` has `options` to pick the right word from |
 | 2026-12-27 | Pompon has reactions, added to his Rive file by `tool/pompon/`. Sad and happy are in the leave question, oops in the error screen |
 | 2026-12-27 | Step 3.6 done: speaking drills. Listen, record, compare with Pompon, and decide for yourself. The mic stops when the app is left, and every one can be skipped |
+| 2026-12-27 | Step 3.7 done: lesson complete, then a streak screen once a day. Lessons can say their `outcome`; progress keeps the best streak and the days studied |

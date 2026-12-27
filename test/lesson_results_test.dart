@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/srs/lesson_cards.dart';
+import 'package:tutee/domain/streak.dart';
 
 const _lesson = Lesson(
   id: 'l1',
@@ -88,6 +89,85 @@ void main() {
     p = study(p, DateTime(2026, 4, 1));
     expect(p.streakDays, 1, reason: 'missed a day');
     expect(p.minutesStudied, 5);
+  });
+
+  group('Streak', () {
+    UserProgress study(UserProgress p, DateTime now) =>
+        p.finishLesson('l1', const LessonRun(), now: now);
+    final monday = DateTime(2026, 3, 2, 18);
+    DateTime day(int n) => DateTime(2026, 3, 2 + n, 18);
+
+    /// Studies on each day in turn, and says what the last one shows.
+    StreakDay? lastOf(List<DateTime> days, [UserProgress? start]) {
+      var before = start ?? const UserProgress();
+      for (final now in days.take(days.length - 1)) {
+        before = study(before, now);
+      }
+      return StreakDay.after(before, study(before, days.last), now: days.last);
+    }
+
+    test('is celebrated once a day', () {
+      expect(lastOf([monday])!.kind, StreakKind.first);
+      expect(lastOf([monday, monday.add(const Duration(hours: 2))]), isNull);
+      final next = lastOf([monday, day(1)])!;
+      expect(next.kind, StreakKind.ordinary);
+      expect(next.days, 2);
+      expect(next.week, [true, true, false, false, false, false, false]);
+      expect(next.today, 1);
+    });
+
+    test('every milestone is one', () {
+      for (var n = 2; n <= 366; n++) {
+        final shown = lastOf([for (var i = 0; i < n; i++) day(i)])!;
+        expect(shown.days, n);
+        expect(shown.kind == StreakKind.milestone,
+            streakMilestones.contains(n), reason: '$n days');
+      }
+    });
+
+    test('after a break it starts at 1 and remembers the best', () {
+      final back = lastOf([for (var i = 0; i < 4; i++) day(i), day(6)])!;
+      expect(back.kind, StreakKind.welcomeBack);
+      expect(back.days, 1);
+      expect(back.best, 4);
+      expect(back.week, [true, true, true, true, false, false, true]);
+    });
+
+    test('older progress without a best or its days still counts', () {
+      final old = UserProgress.fromJson({
+        'streakDays': 5,
+        'lastStudyDate': day(3).toIso8601String(),
+      });
+      expect(old.longestStreak, 5);
+      final shown = lastOf([day(4)], old)!;
+      expect(shown.days, 6);
+      expect(shown.week, [true, true, true, true, true, false, false]);
+      expect(lastOf([day(6)], old)!.best, 5);
+    });
+
+    test('a clock that goes back changes nothing', () {
+      final p = study(study(const UserProgress(), day(0)), day(1));
+      expect(study(p, day(0)).streakDays, 2);
+      expect(StreakDay.after(p, study(p, day(0)), now: day(0)), isNull);
+    });
+
+    test('it lasts until a whole day is missed', () {
+      final p = study(study(const UserProgress(), day(0)), day(1));
+      expect(p.streakOn(day(1)), 2);
+      expect(p.streakOn(day(2)), 2, reason: 'today can still be saved');
+      expect(p.streakOn(day(3)), 0);
+      expect(const UserProgress().streakOn(monday), 0);
+    });
+
+    test('only the latest two weeks of days are kept', () {
+      var p = const UserProgress();
+      for (var i = 0; i < 30; i++) {
+        p = study(p, day(i));
+      }
+      expect(p.studyDays, hasLength(14));
+      expect(p.studyDays.last, '2026-03-31');
+      expect(UserProgress.fromJson(p.toJson()).studyDays, p.studyDays);
+    });
   });
 
   group('Review cards', () {

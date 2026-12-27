@@ -21,8 +21,13 @@ abstract class UserProgress with _$UserProgress {
     @Default(<String, LessonRun>{}) Map<String, LessonRun> lessonRuns,
     @Default('a1-u01') String currentUnitId,
     @Default(0) int minutesStudied,
+    /// As of [lastStudyDate]. To show it, use [streakOn]: it may be over.
     @Default(0) int streakDays,
+    @Default(0) int bestStreak,
     DateTime? lastStudyDate,
+
+    /// The latest days with a finished lesson, as "2026-01-31".
+    @Default(<String>{}) Set<String> studyDays,
 
     /// Word flash without its countdown, for people who need or want the time.
     @Default(false) bool untimedWordFlash,
@@ -43,13 +48,42 @@ abstract class UserProgress with _$UserProgress {
         completedLessonIds: {...completedLessonIds, lessonId},
         lessonRuns: {...lessonRuns}..remove(lessonId),
         minutesStudied: minutesStudied + run.minutes,
-        streakDays: switch (_daysSinceLastStudy(now)) {
-          0 => max(1, streakDays),
-          1 => streakDays + 1,
-          _ => 1,
-        },
+        streakDays: _streakAfterStudy(now),
+        bestStreak: max(longestStreak, _streakAfterStudy(now)),
         lastStudyDate: now,
+        studyDays: {
+          ...studyDays.skip(max(0, studyDays.length - _keptStudyDays + 1)),
+          _dayKey(now),
+        },
       );
+
+  /// Enough for the week on the streak screen, and to spare.
+  static const _keptStudyDays = 14;
+
+  int _streakAfterStudy(DateTime now) => switch (_daysSinceLastStudy(now)) {
+        null => 1,
+        // Below 0 when the clock went back, as on a flight west.
+        <= 0 => max(1, streakDays),
+        1 => streakDays + 1,
+        _ => 1,
+      };
+
+  /// Progress saved before [bestStreak] existed has only [streakDays].
+  int get longestStreak => max(bestStreak, streakDays);
+
+  /// The streak to show today: it lasts until a whole day is missed.
+  int streakOn(DateTime now) =>
+      (_daysSinceLastStudy(now) ?? 2) > 1 ? 0 : streakDays;
+
+  bool studiedOn(DateTime day) {
+    if (studyDays.contains(_dayKey(day))) return true;
+    // Older progress kept no days, but the streak says which they were.
+    final ago = _daysSinceLastStudy(day);
+    return ago != null && ago <= 0 && -ago < streakDays;
+  }
+
+  static String _dayKey(DateTime day) =>
+      day.toIso8601String().substring(0, 10);
 
   /// Calendar days, so 11 p.m. to 1 a.m. is one day. Null the first time.
   int? _daysSinceLastStudy(DateTime now) {

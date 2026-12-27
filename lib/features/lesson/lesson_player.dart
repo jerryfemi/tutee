@@ -11,6 +11,7 @@ import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/feedback_panel.dart';
+import '../../core/widgets/fill_or_scroll.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/status_view.dart';
@@ -22,13 +23,23 @@ import 'drill_text.dart';
 import 'drills/speaking/speaking_drill.dart';
 import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
+import 'finish/lesson_finished.dart';
+import 'finish/lesson_result.dart';
 
 /// Plays a lesson one exercise at a time: answer, feedback, next. The place is
 /// saved after every answer, so leaving never loses work.
 class LessonPlayer extends HookConsumerWidget {
-  const LessonPlayer({super.key, required this.lesson, required this.saved});
+  const LessonPlayer({
+    super.key,
+    required this.lesson,
+    required this.saved,
+    this.onNext,
+  });
 
   final Lesson lesson;
+
+  /// Opens the next lesson. Null when there is none to play.
+  final VoidCallback? onNext;
 
   /// Where the learner stopped last time.
   final LessonRun saved;
@@ -40,6 +51,7 @@ class LessonPlayer extends HookConsumerWidget {
     final shown = useState(saved.next(lesson));
     final grade = useState<AnswerGrade?>(null);
     final turn = useState(0);
+    final result = useState<LessonResult?>(null);
     final timer = useMemoized(() => Stopwatch()..start(), [turn.value]);
     final audio = ref.watch(audioServiceProvider);
 
@@ -68,6 +80,14 @@ class LessonPlayer extends HookConsumerWidget {
 
     void save(LessonRun updated) {
       run.value = updated;
+      if (updated.isFinished(lesson)) {
+        result.value = LessonResult.of(
+          lesson,
+          updated,
+          before: ref.read(progressProvider).value ?? const UserProgress(),
+          now: DateTime.now(),
+        );
+      }
       unawaited(
         ref.read(progressProvider.notifier).saveLessonRun(lesson, updated),
       );
@@ -94,6 +114,14 @@ class LessonPlayer extends HookConsumerWidget {
       if (sure && context.mounted) context.pop();
     }
 
+    if ((exercise, result.value) case (null, final result?)) {
+      return LessonFinished(
+        result: result,
+        onNext: onNext,
+        onDone: () => context.pop(),
+      );
+    }
+    // Every exercise was done already, as when a lesson got shorter.
     if (exercise == null) {
       return SafeArea(
         child: StatusView.empty(

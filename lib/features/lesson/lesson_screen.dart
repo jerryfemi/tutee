@@ -34,12 +34,22 @@ class LessonScreen extends ConsumerWidget {
               onAction: () => context.pop(),
             );
           }
+          final next = unit.lessons
+              .skip(unit.lessons.indexOf(lesson) + 1)
+              .where((l) => l.exercises.isNotEmpty)
+              .firstOrNull;
           return AsyncView(
             value: ref.watch(progressProvider),
             onRetry: () => ref.invalidate(progressProvider),
             builder: (progress) => LessonPlayer(
+              key: ValueKey(lessonId),
               lesson: lesson,
               saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
+              onNext: next == null
+                  ? null
+                  : () => context.pushReplacement(
+                      '/unit/$unitId/lesson/${next.id}',
+                    ),
             ),
           );
         },

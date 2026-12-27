@@ -27,9 +27,15 @@ _UserProgress _$UserProgressFromJson(Map<String, dynamic> json) =>
       currentUnitId: json['currentUnitId'] as String? ?? 'a1-u01',
       minutesStudied: (json['minutesStudied'] as num?)?.toInt() ?? 0,
       streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
+      bestStreak: (json['bestStreak'] as num?)?.toInt() ?? 0,
       lastStudyDate: json['lastStudyDate'] == null
           ? null
           : DateTime.parse(json['lastStudyDate'] as String),
+      studyDays:
+          (json['studyDays'] as List<dynamic>?)
+              ?.map((e) => e as String)
+              .toSet() ??
+          const <String>{},
       untimedWordFlash: json['untimedWordFlash'] as bool? ?? false,
     );
 
@@ -41,6 +47,8 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
       'currentUnitId': instance.currentUnitId,
       'minutesStudied': instance.minutesStudied,
       'streakDays': instance.streakDays,
+      'bestStreak': instance.bestStreak,
       'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),
+      'studyDays': instance.studyDays.toList(),
       'untimedWordFlash': instance.untimedWordFlash,
     };
