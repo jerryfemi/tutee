@@ -71,7 +71,7 @@ class HomeScreen extends ConsumerWidget {
                     const SizedBox(height: AppSpace.md),
                     TextLink(
                       'See the whole road to C2',
-                      onPressed: () => context.push('/syllabus'),
+                      onPressed: () => context.push('/road'),
                     ),
                   ],
                 ),
