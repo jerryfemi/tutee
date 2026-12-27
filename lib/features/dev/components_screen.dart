@@ -18,6 +18,7 @@ import 'lesson_pieces_demo.dart';
 import 'page_pieces_demo.dart';
 import 'review_pieces_demo.dart';
 import 'road_demo.dart';
+import 'sheets_demo.dart';
 import 'status_states_demo.dart';
 import 'tab_bar_demo.dart';
 
@@ -206,6 +207,10 @@ class ComponentsScreen extends HookWidget {
               Text('Choices', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const ChoiceDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Sheets', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const SheetsDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Review', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
