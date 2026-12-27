@@ -27,7 +27,7 @@ class RoadScreen extends ConsumerWidget {
       backgroundColor: AppColors.primarySoft,
       body: AsyncView(
         value: ref.watch(courseMapProvider),
-        onRetry: () => ref.invalidate(courseMapProvider),
+        onRetry: () => reloadCourse(ref),
         builder: (course) {
           final progress = course.progress;
           final here = course.current;
