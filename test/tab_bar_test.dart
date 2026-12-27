@@ -27,7 +27,7 @@ void main() {
     tester,
   ) async {
     final semantics = tester.ensureSemantics();
-    await openApp(tester, cards: dueCards());
+    await openApp(tester, cards: waitingCards());
     expect(tab('9'), findsOneWidget);
     expect(
       tester.getSemantics(tab('Practice')),
