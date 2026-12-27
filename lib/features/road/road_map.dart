@@ -131,6 +131,7 @@ class RoadMap extends HookWidget {
         child: RoadStop(
           level: level,
           state: state,
+          isGoal: level.code == course.progress.plan?.goal,
           onPressed: () => onLevel(level),
         ),
       ),
@@ -143,6 +144,7 @@ class RoadMap extends HookWidget {
           level: level,
           before: i == 0 ? null : course.levels[i - 1],
           state: state,
+          isGoal: level.code == course.progress.plan?.goal,
           alignRight: !left,
         ),
       ),
