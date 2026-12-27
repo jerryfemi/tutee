@@ -1,77 +1,84 @@
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../app/providers.dart';
 import '../../app/theme.dart';
-import '../../core/icons/app_icons.dart';
-import '../../core/widgets/pompon/pompon_orb.dart';
-import '../../core/widgets/pompon/use_pompon_controller.dart';
-import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/async_view.dart';
+import '../../core/widgets/phone_page.dart';
+import '../../core/widgets/text_link.dart';
+import '../../domain/today_plan.dart';
+import '../streak/streak_pill.dart';
+import '../streak/streak_sheet.dart';
+import 'continue_card.dart';
+import 'home_data.dart';
+import 'home_greeting.dart';
+import 'plan_row.dart';
 
-/// Temporary home: one big Continue button plus quick links.
-/// The designed Home screen (today's plan, streak) replaces this in Phase 4.
-class HomeScreen extends HookConsumerWidget {
+/// Where the app opens: one Continue button, today's plan and the streak.
+class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final pompon = usePomponController();
-    final progress = ref.watch(progressProvider).value;
-    final currentUnit = progress?.currentUnitId ?? 'a1-u01';
-    final lessonsDone = progress?.completedLessonIds.length ?? 0;
-
     return Scaffold(
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: AppLayout.phoneWidth + 40),
-            child: ListView(
-              padding: const EdgeInsets.all(AppSpace.phoneGutter),
-              children: [
-                const SizedBox(height: AppSpace.xl),
-                Center(child: PomponOrb(controller: pompon, size: 220)),
-                const SizedBox(height: AppSpace.lg),
-                Text('Bonjour !',
-                    style: AppText.heading1, textAlign: TextAlign.center),
-                const SizedBox(height: AppSpace.xs),
-                Text(
-                  lessonsDone == 0
-                      ? "Let's speak some French today."
-                      : '$lessonsDone lessons done. On continue ?',
-                  style: AppText.body.copyWith(color: AppColors.textMuted),
-                  textAlign: TextAlign.center,
+      body: AsyncView(
+        value: ref.watch(homeDataProvider),
+        onRetry: () => ref.invalidate(homeDataProvider),
+        builder: (home) {
+          final next = home.next;
+          final learn = next == null ? null : () => context.push(next.path);
+          void review() => context.push('/review');
+
+          return PhonePage(
+            children: [
+              HomeGreeting(
+                isFirstDay: home.isFirstDay,
+                hasLesson: next != null,
+                streak: StreakPill(
+                  days: home.progress.streakOn(home.now),
+                  onPressed: () => showStreakSheet(
+                    context,
+                    progress: home.progress,
+                    now: home.now,
+                    onContinue: learn,
+                  ),
                 ),
-                const SizedBox(height: AppSpace.xxl),
-                SquishyButton(
-                  label: 'Continue learning',
-                  icon: AppIcons.play,
-                  onPressed: () => context.push('/unit/$currentUnit'),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpace.phoneGutter,
+                  AppSpace.lg,
+                  AppSpace.phoneGutter,
+                  0,
                 ),
-                const SizedBox(height: AppSpace.md),
-                SquishyButton(
-                  label: 'Talk with Pompon',
-                  icon: AppIcons.mic,
-                  variant: SquishyVariant.soft,
-                  onPressed: () => context.push('/unit/$currentUnit/tutor'),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (next != null)
+                      ContinueCard(next: next, onPressed: learn!)
+                    else
+                      AllDoneCard(onReview: review),
+                    const SizedBox(height: AppSpace.lg),
+                    Text("Today's plan", style: AppText.heading3),
+                    for (final step in home.plan) ...[
+                      const SizedBox(height: AppSpace.md),
+                      PlanRow(
+                        step,
+                        onTap: step.task == PlanTask.review ? review : learn,
+                      ),
+                    ],
+                    // Until the tab bar (step 4.1) leads there.
+                    const SizedBox(height: AppSpace.md),
+                    TextLink(
+                      'See the whole road to C2',
+                      onPressed: () => context.push('/syllabus'),
+                    ),
+                  ],
                 ),
-                const SizedBox(height: AppSpace.md),
-                SquishyButton(
-                  label: 'Review words',
-                  icon: AppIcons.cards,
-                  variant: SquishyVariant.soft,
-                  onPressed: () => context.push('/review'),
-                ),
-                const SizedBox(height: AppSpace.lg),
-                TextButton(
-                  onPressed: () => context.push('/syllabus'),
-                  child: Text('See the whole road to C2',
-                      style: AppText.label.copyWith(color: AppColors.primaryText)),
-                ),
-              ],
-            ),
-          ),
-        ),
+              ),
+            ],
+          );
+        },
       ),
     );
   }
