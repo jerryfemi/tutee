@@ -27,7 +27,7 @@ class OnboardingLayout extends StatelessWidget {
   /// The main button, and sometimes a quiet one under it.
   final List<Widget> actions;
 
-  static const _parts = 4;
+  static const _parts = 3;
 
   @override
   Widget build(BuildContext context) {
