@@ -6,6 +6,7 @@ import '../../app/now_provider.dart';
 import '../../app/providers.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/app_tab_bar.dart';
+import '../../domain/srs/due_cards.dart';
 
 /// The four main screens with the tab bar floating over them.
 class TabShell extends ConsumerWidget {
@@ -17,7 +18,7 @@ class TabShell extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final now = ref.watch(nowProvider);
     final cards = ref.watch(cardsProvider).value ?? const [];
-    final due = cards.where((card) => card.isDue(now)).length;
+    final due = dueCards(cards, now).length;
 
     return Scaffold(
       // Screens reach under the bar, and scroll clear of it (see PhonePage).
