@@ -57,6 +57,7 @@ lib/
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage, ChoiceRow, ChoiceTile,
+                                  AppSwitch, showWordSheet, showMicHelp,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
                                   showNotYetSheet, AppTabBar, BottomPanel,
                                   Celebration, ExampleCard
@@ -65,7 +66,7 @@ lib/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
                             Exercise (one class per drill type),
                             VocabCard (+ SrsState), UserProgress, LessonRun,
-                            LearnerPlan
+                            LearnerPlan, LearnerSettings
     repositories/           Content (from assets) and progress (local now, backend later)
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
@@ -82,7 +83,9 @@ lib/
     shell/                        The four tabs around their screens
     onboarding/                   The welcome, one file per step
     plan/                         The learner's goal and minutes a day
-    home/ road/ me/ unit/ lesson/ streak/ tutor/ review/
+    settings/                     The Me tab for now, and its pages
+    account/                      Log out and delete account sheets
+    home/ road/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
 assets/
@@ -115,7 +118,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 4.6** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 4.7** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -183,7 +186,13 @@ Proves the lesson format before writing 50 more units in it.
   - **No target dates yet.** The design says B2 in 6 months at 20 minutes a day, but CURRICULUM.md counts 560-650 hours: over 4 years at that pace. See section 5.
   - **No reminder yet:** it needs a notifications package.
   - **"Your recordings stay on this device"** is on the first screen. Change it when speech is sent anywhere (5.4 and 7.1).
-- [ ] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
+- [x] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
+  - **A lesson opens on its intro,** unless it was started before. Its words can be tapped to look them up.
+  - **A hint** shows how the answer starts (`drillHint`). It never fits another option, and it costs nothing.
+  - **Settings is the Me tab** until the profile design is approved. "Your plan" was added there, so the goal can be changed.
+  - **Left out, because they can't work yet:** Pompon's voices (5.1), reminders (need a notifications package), account (6.2), past chats and live minutes (Phase 7), sending feedback (needs the backend), privacy policy and terms (Phase 8).
+  - **The log out and delete account sheets** are on the test bench, waiting for 6.2.
+  - **The privacy page says that nothing leaves the device.** Change it with 5.4, 6.3 and 7.1.
 - [ ] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
@@ -219,7 +228,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
 - [ ] Builds: Android on Windows; iOS needs a Mac with Xcode and an Apple Developer account
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
-- [ ] About screen: credit Solar icons (text in `assets/icons/CREDITS.txt`) and show the font licences
+- [ ] Credits (Settings, Privacy): Solar icons and the fonts are there. Add Pompon's creator, and the full font licences
 - [ ] Rive file: confirm the licence, credit the creator if required, and say that we added to it
 
 ---
@@ -275,3 +284,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.1 done: a floating tab bar with a blue button that springs to the open tab |
 | 2026-12-27 | Step 4.4 done: the Practice tab and reviewing words. My words waits for its design to be approved |
 | 2026-12-27 | Step 4.5 done: the welcome. A first word out loud, then name, level, goal and minutes a day. Home and the Road use them |
+| 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
