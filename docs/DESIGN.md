@@ -42,6 +42,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Sheets** go through `showAppSheet`.
 - **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 - **Settings** pages use `SettingsPage`. A row that turns something on has an `AppSwitch`, and the whole row can be tapped.
+- **Pages that ask for something** use `FormPage`: the buttons stand at the bottom, by the thumb.
 - **Only show a setting that works.** Leave the rest out until it does.
 
 ## Icons
