@@ -4,11 +4,13 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
+import '../lip_sync/use_lip_sync.dart';
 import '../text/french_text.dart';
 import 'pompon/standing_pompon.dart';
+import 'pompon/use_pompon_controller.dart';
 
 /// Pompon using a word in a sentence.
-class ExampleCard extends ConsumerWidget {
+class ExampleCard extends HookConsumerWidget {
   const ExampleCard({super.key, required this.french, required this.english});
 
   final String french;
@@ -16,6 +18,8 @@ class ExampleCard extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final pompon = usePomponController();
+    useLipSync(pompon, ref.watch(audioServiceProvider).speaking);
     return Container(
       padding: const EdgeInsets.symmetric(
         horizontal: AppSpace.lg,
@@ -27,7 +31,9 @@ class ExampleCard extends ConsumerWidget {
       ),
       child: Row(
         children: [
-          const ExcludeSemantics(child: StandingPompon(height: 46)),
+          ExcludeSemantics(
+            child: StandingPompon(height: 46, controller: pompon),
+          ),
           const SizedBox(width: AppSpace.md),
           Expanded(
             child: Column(
