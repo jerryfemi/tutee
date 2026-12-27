@@ -12,14 +12,15 @@ class FeedbackPanel extends StatelessWidget {
   const FeedbackPanel({
     super.key,
     required this.grade,
-    required this.answer,
+    this.answer,
     this.why,
   });
 
   final AnswerGrade grade;
 
-  /// The right answer, in full.
-  final String answer;
+  /// The right answer, in full. Null for drills without one answer to show,
+  /// such as matching pairs.
+  final String? answer;
 
   /// A short reason, such as "In French you have an age."
   final String? why;
@@ -46,7 +47,7 @@ class FeedbackPanel extends StatelessWidget {
           AppColors.accentText,
           AppIcons.replay,
           'Almost!',
-          'The answer is:',
+          answer == null ? 'This one will come back.' : 'The answer is:',
         ),
     };
 
@@ -72,7 +73,8 @@ class FeedbackPanel extends StatelessWidget {
                     Text(title,
                         style: AppText.heading2.copyWith(color: content)),
                     if (lead != null) Text(lead, style: AppText.caption),
-                    Text(answer.withFrenchSpacing, style: AppText.title),
+                    if (answer case final text?)
+                      Text(text.withFrenchSpacing, style: AppText.title),
                     if (why case final reason?) ...[
                       const SizedBox(height: AppSpace.xs),
                       Text(reason, style: AppText.caption),
