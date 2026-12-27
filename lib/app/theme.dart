@@ -39,12 +39,28 @@ abstract final class AppTheme {
 
     final textTheme = AppText.textTheme();
 
+    // Stock buttons get the same ring as FocusRing, drawn on their own edge.
+    final focusStyle = ButtonStyle(
+      side: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.focused)
+            ? const BorderSide(
+                color: AppColors.focusRing,
+                width: AppFocus.width,
+              )
+            : null,
+      ),
+    );
+
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
       scaffoldBackgroundColor: AppColors.bg,
       fontFamily: 'Nunito',
       textTheme: textTheme,
+      focusColor: AppColors.focusFill,
+      iconButtonTheme: IconButtonThemeData(style: focusStyle),
+      textButtonTheme: TextButtonThemeData(style: focusStyle),
+      filledButtonTheme: FilledButtonThemeData(style: focusStyle),
       splashFactory: NoSplash.splashFactory, // squish, not ripple
       appBarTheme: AppBarTheme(
         backgroundColor: AppColors.bg,
