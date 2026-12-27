@@ -5,7 +5,6 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/phone_page.dart';
-import '../../core/widgets/text_link.dart';
 import '../../domain/today_plan.dart';
 import '../streak/streak_pill.dart';
 import '../streak/streak_sheet.dart';
@@ -27,7 +26,7 @@ class HomeScreen extends ConsumerWidget {
         builder: (home) {
           final next = home.next;
           final learn = next == null ? null : () => context.push(next.path);
-          void review() => context.push('/review');
+          void review() => context.go('/practice');
 
           return PhonePage(
             children: [
@@ -67,12 +66,6 @@ class HomeScreen extends ConsumerWidget {
                         onTap: step.task == PlanTask.review ? review : learn,
                       ),
                     ],
-                    // Until the tab bar (step 4.1) leads there.
-                    const SizedBox(height: AppSpace.md),
-                    TextLink(
-                      'See the whole road to C2',
-                      onPressed: () => context.push('/road'),
-                    ),
                   ],
                 ),
               ),
