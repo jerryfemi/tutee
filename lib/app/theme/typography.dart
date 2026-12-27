@@ -10,7 +10,7 @@ import 'tokens.dart';
 ///
 /// google_fonts downloads the fonts the first time on web. Before the store
 /// release, bundle the .ttf files in assets/fonts/ so they also work offline
-/// (see docs/PLAN.md, Phase 6).
+/// (see docs/PLAN.md, Phase 8).
 abstract final class AppText {
   static TextStyle _fredoka(double size, double line, FontWeight weight) =>
       GoogleFonts.fredoka(
