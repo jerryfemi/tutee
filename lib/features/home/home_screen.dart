@@ -26,7 +26,6 @@ class HomeScreen extends ConsumerWidget {
         builder: (home) {
           final next = home.next;
           final learn = next == null ? null : () => context.push(next.path);
-          void review() => context.go('/practice');
 
           return PhonePage(
             children: [
@@ -56,14 +55,16 @@ class HomeScreen extends ConsumerWidget {
                     if (next != null)
                       ContinueCard(next: next, onPressed: learn!)
                     else
-                      AllDoneCard(onReview: review),
+                      AllDoneCard(onReview: () => context.go('/practice')),
                     const SizedBox(height: AppSpace.lg),
                     Text("Today's plan", style: AppText.heading3),
                     for (final step in home.plan) ...[
                       const SizedBox(height: AppSpace.md),
                       PlanRow(
                         step,
-                        onTap: step.task == PlanTask.review ? review : learn,
+                        onTap: step.task == PlanTask.review
+                            ? () => context.push('/review')
+                            : learn,
                       ),
                     ],
                   ],
