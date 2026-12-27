@@ -85,6 +85,9 @@ abstract final class AppMotion {
   static const flashMiss = Duration(milliseconds: 1500);
   /// Between two readings of how loud the learner is.
   static const soundLevel = Duration(milliseconds: 100);
+  /// The tab bar's button moving to another tab, a little past it and back.
+  static const tabSlide = Duration(milliseconds: 360);
+  static const spring = Cubic(0.34, 1.4, 0.64, 1);
   static const progress = Duration(milliseconds: 400);
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
