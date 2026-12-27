@@ -17,6 +17,8 @@ import '../../../domain/drills/speed_round.dart';
 import '../drill_layout.dart';
 import '../use_countdown.dart';
 
+typedef _Result = ({SpeedWord word, String? pick, double timeLeft});
+
 /// Words flash up in a ring that runs out; tap the meaning in time. Belongs on
 /// [AppColors.primary].
 ///
@@ -35,8 +37,8 @@ class WordFlash extends HookConsumerWidget {
       useMemoized(() => SpeedRound.start(exercise, Random())),
     );
     // The word just answered, while its result shows. No pick means the time
-    // ran out.
-    final result = useState<({SpeedWord word, String? pick})?>(null);
+    // ran out. The ring stays where it stopped.
+    final result = useState<_Result?>(null);
 
     final untimed = ref.watch(
       progressProvider.select((p) => p.value?.untimedWordFlash ?? false),
@@ -51,11 +53,12 @@ class WordFlash extends HookConsumerWidget {
         (ModalRoute.isCurrentOf(context) ?? true) &&
         (lifecycle == null || lifecycle == AppLifecycleState.resumed);
 
+    late final Animation<double> countdown;
     void answer(String? pick) {
       final word = round.value.current;
       if (word == null || result.value != null) return;
       round.value = round.value.answer(pick);
-      result.value = (word: word, pick: pick);
+      result.value = (word: word, pick: pick, timeLeft: countdown.value);
     }
 
     useEffect(() {
@@ -74,7 +77,7 @@ class WordFlash extends HookConsumerWidget {
 
     final word = result.value?.word ?? round.value.current;
     final running = started.value && result.value == null && word != null;
-    final countdown = useCountdown(
+    countdown = useCountdown(
       limit: running && here && !untimed && !needsTime
           ? Duration(seconds: exercise.secondsPerWord)
           : null,
@@ -91,10 +94,12 @@ class WordFlash extends HookConsumerWidget {
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: AppSpace.phoneGutter),
           child: Row(
-            mainAxisAlignment: MainAxisAlignment.end,
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              if (round.value.streak >= 2)
-                Expanded(child: _Streak(round.value.streak)),
+              if (word != null && round.value.streak >= 2)
+                Flexible(child: _Streak(round.value.streak))
+              else
+                const SizedBox.shrink(),
               if (word != null && !needsTime)
                 Flexible(
                   child: TextLink(
@@ -114,7 +119,10 @@ class WordFlash extends HookConsumerWidget {
             padding: const EdgeInsets.all(AppSpace.phoneGutter),
             child: Center(
               child: _Ring(
-                countdown: countdown,
+                countdown: switch (result.value) {
+                  null => countdown,
+                  final shown => AlwaysStoppedAnimation(shown.timeLeft),
+                },
                 title: word == null
                     ? '${round.value.right} / $total'
                     : started.value
@@ -175,6 +183,7 @@ class _Streak extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
+      mainAxisSize: MainAxisSize.min,
       children: [
         const AppIcon(AppIcons.streak, size: 26, color: AppColors.onPrimary),
         const SizedBox(width: AppSpace.xs),
@@ -200,7 +209,7 @@ class _Options extends StatelessWidget {
 
   final SpeedWord word;
   final String answer;
-  final ({SpeedWord word, String? pick})? result;
+  final _Result? result;
   final ValueChanged<String> onPick;
 
   @override
@@ -208,7 +217,8 @@ class _Options extends StatelessWidget {
     OptionTileState stateOf(String option) => switch (result) {
       null => OptionTileState.idle,
       _ when option == answer => OptionTileState.correct,
-      (word: _, :final pick) when option == pick => OptionTileState.retry,
+      (word: _, :final pick, timeLeft: _) when option == pick =>
+        OptionTileState.retry,
       _ => OptionTileState.idle,
     };
 
@@ -242,6 +252,10 @@ class _Summary extends StatelessWidget {
           '${round.points} points · best streak ${round.bestStreak}',
           style: AppText.title,
         ),
+        if (round.missed.isNotEmpty) ...[
+          const SizedBox(height: AppSpace.sm),
+          Text('Worth another look', style: AppText.label),
+        ],
         for (final french in round.missed) ...[
           const SizedBox(height: AppSpace.xs),
           Text(
