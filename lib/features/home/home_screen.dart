@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/phone_page.dart';
@@ -22,7 +23,7 @@ class HomeScreen extends ConsumerWidget {
     return Scaffold(
       body: AsyncView(
         value: ref.watch(homeDataProvider),
-        onRetry: () => ref.invalidate(homeDataProvider),
+        onRetry: () => reloadCourse(ref),
         builder: (home) {
           final next = home.next;
           final learn = next == null ? null : () => context.push(next.path);

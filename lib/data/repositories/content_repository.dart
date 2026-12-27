@@ -19,7 +19,7 @@ class ContentRepository {
   Future<Syllabus> loadSyllabus() async {
     final cached = _syllabus;
     if (cached != null) return cached;
-    final raw = await _bundle.loadString(syllabusPath);
+    final raw = await _read(syllabusPath);
     final syllabus = Syllabus.fromJson(jsonDecode(raw) as Json);
     _syllabus = syllabus;
     return syllabus;
@@ -34,9 +34,13 @@ class ContentRepository {
     if (path == null) {
       throw StateError('Unit $unitId has no content yet.');
     }
-    final raw = await _bundle.loadString(path);
+    final raw = await _read(path);
     final unit = Unit.fromJson(jsonDecode(raw) as Json);
     _unitCache[unitId] = unit;
     return unit;
   }
+
+  /// Flutter's own cache would also keep a failed load, so trying again would
+  /// never work. What did load is kept above.
+  Future<String> _read(String path) => _bundle.loadString(path, cache: false);
 }
