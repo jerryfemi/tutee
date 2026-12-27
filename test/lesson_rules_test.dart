@@ -45,6 +45,12 @@ void main() {
         }
       });
 
+      test('matching drills have one partner for each side', () {
+        for (final e in drills.whereType<MatchExercise>()) {
+          expect(e.pairs.values.toSet().length, e.pairs.length, reason: e.id);
+        }
+      });
+
       test('every item is met, then recognised, then produced', () {
         for (final item in lesson.items) {
           int first(bool Function(Exercise) kind) =>
