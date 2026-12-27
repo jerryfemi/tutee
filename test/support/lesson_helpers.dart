@@ -1,0 +1,129 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:tutee/app/providers.dart';
+import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/services/audio_service.dart';
+import 'package:tutee/core/text/french_text.dart';
+import 'package:tutee/core/widgets/option_tile.dart';
+import 'package:tutee/core/widgets/word_pick_tile.dart';
+import 'package:tutee/core/widgets/word_tile.dart';
+import 'package:tutee/data/models/models.dart';
+import 'package:tutee/domain/drills/mistake_spot.dart';
+
+/// Remembers what was played instead of playing it.
+class FakeAudio extends Fake implements AudioService {
+  final played = <(String, {bool slow})>[];
+
+  @override
+  Future<void> play({
+    required String french,
+    String? assetPath,
+    bool slow = false,
+  }) async => played.add((french, slow: slow));
+
+  @override
+  Future<void> stop() async {}
+
+  @override
+  Future<void> dispose() async {}
+}
+
+Future<void> tapOn(WidgetTester tester, Finder finder) async {
+  await tester.ensureVisible(finder);
+  await tester.pumpAndSettle();
+  await tester.tap(finder);
+  await tester.pumpAndSettle();
+}
+
+Future<void> tap(WidgetTester tester, String text) =>
+    tapOn(tester, find.text(text));
+
+/// An answer to tap, in any of the drills.
+Finder tile(String text) => find.byWidgetPredicate(
+  (w) =>
+      (w is OptionTile && w.text == text) ||
+      (w is WordPickTile && w.word == text),
+);
+
+/// A word that hasn't been placed in the sentence yet.
+Finder bankTile(String word) => find
+    .byWidgetPredicate((w) => w is WordTile && w.word == word && !w.used)
+    .last;
+
+/// One drill on its own, and the grades it gives.
+Future<List<AnswerGrade>> showDrill(
+  WidgetTester tester,
+  Widget Function(ValueChanged<AnswerGrade>) drill, {
+  FakeAudio? audio,
+}) async {
+  final grades = <AnswerGrade>[];
+  await tester.pumpWidget(
+    ProviderScope(
+      overrides: [audioServiceProvider.overrideWithValue(audio ?? FakeAudio())],
+      child: MaterialApp(
+        theme: AppTheme.light(),
+        home: Scaffold(body: drill(grades.add)),
+      ),
+    ),
+  );
+  return grades;
+}
+
+OptionTileState stateOf(WidgetTester tester, String text) =>
+    tester.widget<OptionTile>(tile(text)).state;
+
+/// Answers [e] right and goes on to the next one.
+Future<void> playRight(WidgetTester tester, Exercise e) async {
+  switch (e) {
+    case WordCardExercise():
+      return tap(tester, 'Got it');
+    case ShadowingExercise():
+      return tap(tester, 'Next');
+    case MultipleChoiceExercise(:final answer) ||
+        ListenAndChooseExercise(:final answer) ||
+        OddOneOutExercise(:final answer) ||
+        FillGapExercise(:final answer):
+      await tapOn(tester, tile(answer));
+    case MatchExercise(:final pairs):
+      for (final MapEntry(:key, :value) in pairs.entries) {
+        await tapOn(tester, tile(key));
+        await tapOn(tester, tile(value));
+      }
+    case SpeedRoundExercise(:final pairs):
+      await tap(tester, 'No timer'); // settling would run it out
+      await tap(tester, 'Start');
+      for (var i = 0; i < pairs.length; i++) {
+        final word = pairs.keys.firstWhere(
+          (w) => find.text(w.withFrenchSpacing).evaluate().isNotEmpty,
+        );
+        await tapOn(tester, tile(pairs[word]!));
+        await tester.pump(AppMotion.flashRight);
+        await tester.pumpAndSettle();
+      }
+    case DictationExercise(:final answer) || TranslateExercise(:final answer):
+      await tester.enterText(find.byType(TextField), answer);
+      await tester.pumpAndSettle();
+      await tap(tester, 'Check');
+    case BuildSentenceExercise(:final answer):
+      for (final word in normaliseAnswer(answer).split(' ')) {
+        await tapOn(tester, bankTile(word));
+      }
+      await tap(tester, 'Check');
+    case FixTheMistakeExercise(:final options):
+      final spot = MistakeSpot.of(e);
+      await tap(tester, spot.words[spot.index].withFrenchSpacing);
+      await tapOn(
+        tester,
+        tile(
+          options.firstWhere(
+            (o) => e.grade(spot.replacedBy(o).join(' ')).passes,
+          ),
+        ),
+      );
+    default:
+      await tap(tester, 'I got it');
+  }
+  expect(find.text('Perfect!'), findsOneWidget, reason: e.id);
+  await tap(tester, 'Next');
+}
