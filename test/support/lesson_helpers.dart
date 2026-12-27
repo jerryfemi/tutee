@@ -4,6 +4,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/services/audio_service.dart';
+import 'package:tutee/core/services/recording_service.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/option_tile.dart';
 import 'package:tutee/core/widgets/word_pick_tile.dart';
@@ -21,6 +22,10 @@ class FakeAudio extends Fake implements AudioService {
     String? assetPath,
     bool slow = false,
   }) async => played.add((french, slow: slow));
+
+  @override
+  Future<void> playRecording(String path) async =>
+      played.add((path, slow: false));
 
   @override
   Future<void> stop() async {}
@@ -51,16 +56,45 @@ Finder bankTile(String word) => find
     .byWidgetPredicate((w) => w is WordTile && w.word == word && !w.used)
     .last;
 
+/// A mic that always hears something, or none at all.
+class FakeRecording extends Fake implements RecordingService {
+  FakeRecording({this.hasMic = true});
+
+  bool hasMic;
+  bool isOn = false;
+
+  @override
+  Future<bool> start() async => isOn = hasMic;
+
+  @override
+  Future<String?> stop() async {
+    isOn = false;
+    return 'mine.wav';
+  }
+
+  @override
+  Stream<double> get loudness => Stream.value(0.5);
+
+  @override
+  Future<void> dispose() async {}
+}
+
 /// One drill on its own, and the grades it gives.
 Future<List<AnswerGrade>> showDrill(
   WidgetTester tester,
   Widget Function(ValueChanged<AnswerGrade>) drill, {
   FakeAudio? audio,
+  FakeRecording? recording,
 }) async {
   final grades = <AnswerGrade>[];
   await tester.pumpWidget(
     ProviderScope(
-      overrides: [audioServiceProvider.overrideWithValue(audio ?? FakeAudio())],
+      overrides: [
+        audioServiceProvider.overrideWithValue(audio ?? FakeAudio()),
+        recordingServiceProvider.overrideWithValue(
+          recording ?? FakeRecording(),
+        ),
+      ],
       child: MaterialApp(
         theme: AppTheme.light(),
         home: Scaffold(body: drill(grades.add)),
@@ -73,13 +107,26 @@ Future<List<AnswerGrade>> showDrill(
 OptionTileState stateOf(WidgetTester tester, String text) =>
     tester.widget<OptionTile>(tile(text)).state;
 
+/// Doesn't wait for things to settle: Pompon's rings breathe for as long as he
+/// listens.
+Future<void> tapMic(WidgetTester tester, String label) async {
+  final mic = find.byTooltip(label);
+  await tester.ensureVisible(mic);
+  await tester.pump();
+  await tester.tap(mic);
+  await tester.pump();
+  await tester.pump(const Duration(seconds: 1));
+}
+
 /// Answers [e] right and goes on to the next one.
 Future<void> playRight(WidgetTester tester, Exercise e) async {
   switch (e) {
     case WordCardExercise():
       return tap(tester, 'Got it');
-    case ShadowingExercise():
-      return tap(tester, 'Next');
+    case ShadowingExercise() || RepeatAfterMeExercise() || SayItExercise():
+      await tapMic(tester, 'Start recording');
+      await tapMic(tester, 'Stop recording');
+      return tap(tester, 'Sounds good');
     case MultipleChoiceExercise(:final answer) ||
         ListenAndChooseExercise(:final answer) ||
         OddOneOutExercise(:final answer) ||
