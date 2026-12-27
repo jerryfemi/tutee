@@ -47,10 +47,16 @@ class ProgressNotifier extends _$ProgressNotifier {
   Future<UserProgress> build() =>
       ref.watch(progressRepositoryProvider).loadProgress();
 
-  Future<void> completeLesson(String lessonId) async {
+  /// Keeps the learner's place after every answer. A finished run marks the
+  /// lesson done.
+  Future<void> saveLessonRun(Lesson lesson, LessonRun run) async {
     // Wait for saved progress first, so a quick tap can't overwrite it.
     final current = await future;
-    final updated = current.completeLesson(lessonId);
+    final updated = run.isFinished(lesson)
+        ? current.completeLesson(lesson.id)
+        : current.copyWith(
+            lessonRuns: {...current.lessonRuns, lesson.id: run},
+          );
     state = AsyncData(updated);
     await ref.read(progressRepositoryProvider).saveProgress(updated);
   }
