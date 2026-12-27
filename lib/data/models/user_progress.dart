@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import 'cefr_level.dart';
 import 'lesson_run.dart';
 
 part 'user_progress.freezed.dart';
@@ -28,6 +29,9 @@ abstract class UserProgress with _$UserProgress {
 
     /// The latest days with a finished lesson, as "2026-01-31".
     @Default(<String>{}) Set<String> studyDays,
+
+    /// The level the road showed last, to celebrate the move to the next one.
+    CefrLevel? lastSeenLevel,
 
     /// Word flash without its countdown, for people who need or want the time.
     @Default(false) bool untimedWordFlash,

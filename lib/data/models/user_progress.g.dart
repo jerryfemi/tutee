@@ -6,38 +6,37 @@ part of 'user_progress.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_UserProgress _$UserProgressFromJson(Map<String, dynamic> json) =>
-    _UserProgress(
-      completedLessonIds:
-          (json['completedLessonIds'] as List<dynamic>?)
-              ?.map((e) => e as String)
-              .toSet() ??
-          const <String>{},
-      completedUnitIds:
-          (json['completedUnitIds'] as List<dynamic>?)
-              ?.map((e) => e as String)
-              .toSet() ??
-          const <String>{},
-      lessonRuns:
-          (json['lessonRuns'] as Map<String, dynamic>?)?.map(
-            (k, e) =>
-                MapEntry(k, LessonRun.fromJson(e as Map<String, dynamic>)),
-          ) ??
-          const <String, LessonRun>{},
-      currentUnitId: json['currentUnitId'] as String? ?? 'a1-u01',
-      minutesStudied: (json['minutesStudied'] as num?)?.toInt() ?? 0,
-      streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
-      bestStreak: (json['bestStreak'] as num?)?.toInt() ?? 0,
-      lastStudyDate: json['lastStudyDate'] == null
-          ? null
-          : DateTime.parse(json['lastStudyDate'] as String),
-      studyDays:
-          (json['studyDays'] as List<dynamic>?)
-              ?.map((e) => e as String)
-              .toSet() ??
-          const <String>{},
-      untimedWordFlash: json['untimedWordFlash'] as bool? ?? false,
-    );
+_UserProgress _$UserProgressFromJson(
+  Map<String, dynamic> json,
+) => _UserProgress(
+  completedLessonIds:
+      (json['completedLessonIds'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toSet() ??
+      const <String>{},
+  completedUnitIds:
+      (json['completedUnitIds'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toSet() ??
+      const <String>{},
+  lessonRuns:
+      (json['lessonRuns'] as Map<String, dynamic>?)?.map(
+        (k, e) => MapEntry(k, LessonRun.fromJson(e as Map<String, dynamic>)),
+      ) ??
+      const <String, LessonRun>{},
+  currentUnitId: json['currentUnitId'] as String? ?? 'a1-u01',
+  minutesStudied: (json['minutesStudied'] as num?)?.toInt() ?? 0,
+  streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
+  bestStreak: (json['bestStreak'] as num?)?.toInt() ?? 0,
+  lastStudyDate: json['lastStudyDate'] == null
+      ? null
+      : DateTime.parse(json['lastStudyDate'] as String),
+  studyDays:
+      (json['studyDays'] as List<dynamic>?)?.map((e) => e as String).toSet() ??
+      const <String>{},
+  lastSeenLevel: $enumDecodeNullable(_$CefrLevelEnumMap, json['lastSeenLevel']),
+  untimedWordFlash: json['untimedWordFlash'] as bool? ?? false,
+);
 
 Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
     <String, dynamic>{
@@ -50,5 +49,15 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
       'bestStreak': instance.bestStreak,
       'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),
       'studyDays': instance.studyDays.toList(),
+      'lastSeenLevel': ?_$CefrLevelEnumMap[instance.lastSeenLevel],
       'untimedWordFlash': instance.untimedWordFlash,
     };
+
+const _$CefrLevelEnumMap = {
+  CefrLevel.a1: 'A1',
+  CefrLevel.a2: 'A2',
+  CefrLevel.b1: 'B1',
+  CefrLevel.b2: 'B2',
+  CefrLevel.c1: 'C1',
+  CefrLevel.c2: 'C2',
+};
