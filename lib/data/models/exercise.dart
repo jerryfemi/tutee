@@ -369,6 +369,9 @@ extension ExerciseChecking on Exercise {
           const [],
       };
 
+  /// Cards only show or say something, so there is nothing to get right.
+  bool get isCard => this is WordCardExercise || this is ShadowingExercise;
+
   /// True when the learner taps one of the given answers instead of typing.
   bool get isTapped => switch (this) {
         ListenAndChooseExercise() ||
