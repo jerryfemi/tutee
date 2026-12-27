@@ -91,6 +91,8 @@ A lesson is **12–15 minutes** and **30–60 exercises**. It teaches **6–10 n
 - Every new item appears **at least 5 times** in the lesson, in at least **3 different drill types**.
 - Recognise before produce: pick it before you have to type or say it.
 - Never more than 3 of the same drill type in a row.
+- `test/lesson_rules_test.dart` checks these rules. Add each lesson to its list once it is fully written.
+- The first lesson has nothing to review yet, so its warm-up is easy guesses.
 - Everything taught becomes a review card when the lesson is done.
 - Mistakes come back later in the same lesson, and again in review.
 - A missing accent when typing counts as right, with a nudge. When tapping, accents count.
@@ -123,7 +125,7 @@ About 60-100 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| a1-u01 | Bonjour! | Greetings, names, être | [x] | 0 of 5 (has 4 thin sample lessons: rewrite) | [ ] | [ ] |
+| a1-u01 | Bonjour! | Greetings, names, être | [x] | 1 of 5 (Lesson 1, waiting for a French check; Lessons 2-4 are thin samples: rewrite) | [ ] | [ ] |
 | a1-u02 | Alphabet & numbers | Spelling, numbers 0-20 | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u03 | Countries & jobs | Nationalities, noun gender | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u04 | Family & people | avoir, adjective agreement | [x] | 0 of 5 | [ ] | [ ] |
@@ -267,6 +269,7 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 - **Register is labelled.** Every phrase is marked casual, neutral or formal when it matters.
 - **Male and female forms** are shown when they differ (*étudiant / étudiante*).
 - **Sample names and places** reflect learners' lives: Lagos, Abidjan, Montréal and Paris, not only Paris.
+- **Pronunciation** guides are written for English readers, with the stressed part in capitals: *bon-ZHOOR*.
 - **Ids:** units `a1-u01`, lessons `a1-u01-l1`, exercises `a1-u01-l1-e1`. Audio: `assets/audio/<level>/<unit>/<name>.mp3`.
 
 ---
@@ -277,3 +280,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 |---|---|
 | 2026-12-23 | Created: drill catalogue (25 types), lesson and unit structure, all levels and units, side tracks, ideas inbox. Noted that A1 Unit 1 is a thin sample and must be rewritten to the new lesson structure. |
 | 2026-12-27 | All 25 drill types now have a data model (24 in `exercise.dart`, role-play in `roleplay_scenario.dart`). Screens still to build. |
+| 2026-12-27 | Lesson 1 of A1 Unit 1 rewritten to the full structure: 9 items, 46 exercises. |

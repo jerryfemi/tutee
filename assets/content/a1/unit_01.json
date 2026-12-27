@@ -20,91 +20,458 @@
           "type": "word",
           "french": "Bonjour",
           "english": "Hello / Good morning",
+          "pronunciation": "bon-ZHOOR",
           "audio": "assets/audio/a1/u01/bonjour.mp3",
-          "note": "The standard greeting, used all day until evening. Always safe."
+          "note": "The standard greeting, used all day until evening. Always safe. The n is not a full n: let the sound come through your nose.",
+          "exampleFrench": "Bonjour, madame.",
+          "exampleEnglish": "Hello, ma'am."
         },
         {
           "id": "salut",
           "type": "word",
           "french": "Salut",
           "english": "Hi / Bye",
+          "pronunciation": "sa-LEW",
           "audio": "assets/audio/a1/u01/salut.mp3",
-          "note": "Informal: for friends and people your age. Also means bye."
+          "note": "Informal: for friends and people your age. It also means bye. The t is silent.",
+          "exampleFrench": "Salut, Awa !",
+          "exampleEnglish": "Hi, Awa!"
         },
         {
           "id": "bonsoir",
           "type": "word",
           "french": "Bonsoir",
           "english": "Good evening",
-          "audio": "assets/audio/a1/u01/bonsoir.mp3"
+          "pronunciation": "bon-SWAHR",
+          "audio": "assets/audio/a1/u01/bonsoir.mp3",
+          "note": "Replaces bonjour from about 6 p.m. You can say it when you arrive and when you leave.",
+          "exampleFrench": "Bonsoir, monsieur.",
+          "exampleEnglish": "Good evening, sir."
+        },
+        {
+          "id": "bonne-nuit",
+          "type": "phrase",
+          "french": "Bonne nuit",
+          "english": "Good night",
+          "pronunciation": "bun NWEE",
+          "audio": "assets/audio/a1/u01/bonne_nuit.mp3",
+          "note": "Only when someone is going to bed. When you arrive somewhere in the evening, say bonsoir.",
+          "exampleFrench": "Bonne nuit, maman.",
+          "exampleEnglish": "Good night, Mum."
         },
         {
           "id": "au-revoir",
           "type": "phrase",
           "french": "Au revoir",
           "english": "Goodbye",
-          "audio": "assets/audio/a1/u01/au_revoir.mp3"
+          "pronunciation": "oh ruh-VWAHR",
+          "audio": "assets/audio/a1/u01/au_revoir.mp3",
+          "note": "Works with everyone, at any time of day.",
+          "exampleFrench": "Au revoir, monsieur.",
+          "exampleEnglish": "Goodbye, sir."
         },
         {
           "id": "a-bientot",
           "type": "phrase",
           "french": "À bientôt",
           "english": "See you soon",
-          "audio": "assets/audio/a1/u01/a_bientot.mp3"
+          "pronunciation": "ah byan-TOH",
+          "audio": "assets/audio/a1/u01/a_bientot.mp3",
+          "note": "For someone you expect to see again. The final t is silent.",
+          "exampleFrench": "Au revoir, à bientôt !",
+          "exampleEnglish": "Goodbye, see you soon!"
+        },
+        {
+          "id": "bonne-journee",
+          "type": "phrase",
+          "french": "Bonne journée",
+          "english": "Have a nice day",
+          "pronunciation": "bun zhoor-NAY",
+          "audio": "assets/audio/a1/u01/bonne_journee.mp3",
+          "note": "Said when you leave, never when you arrive.",
+          "exampleFrench": "Merci, bonne journée !",
+          "exampleEnglish": "Thank you, have a nice day!"
         },
         {
           "id": "merci",
           "type": "word",
           "french": "Merci",
           "english": "Thank you",
-          "audio": "assets/audio/a1/u01/merci.mp3"
+          "pronunciation": "mehr-SEE",
+          "audio": "assets/audio/a1/u01/merci.mp3",
+          "note": "To say it more strongly: merci beaucoup.",
+          "exampleFrench": "Merci, madame.",
+          "exampleEnglish": "Thank you, ma'am."
         },
         {
           "id": "sil-vous-plait",
           "type": "phrase",
           "french": "S'il vous plaît",
-          "english": "Please (formal)",
+          "english": "Please",
+          "pronunciation": "seel voo PLEH",
           "audio": "assets/audio/a1/u01/sil_vous_plait.mp3",
-          "note": "With friends, say s'il te plaît."
+          "note": "For someone you don't know well, or for several people. With a friend, say s'il te plaît.",
+          "exampleFrench": "Un café, s'il vous plaît.",
+          "exampleEnglish": "A coffee, please."
         }
       ],
       "exercises": [
         {
           "id": "a1-u01-l1-e1",
           "type": "multipleChoice",
-          "prompt": "You meet your new manager at 9 a.m. What do you say?",
-          "answer": "Bonjour",
-          "options": ["Bonjour", "Salut", "Bonsoir"],
-          "itemId": "bonjour"
+          "prompt": "Take a guess: what does \"merci\" mean?",
+          "answer": "Thank you",
+          "options": ["Please", "Thank you", "Goodbye"],
+          "itemId": "merci"
         },
         {
           "id": "a1-u01-l1-e2",
+          "type": "multipleChoice",
+          "prompt": "Someone walks into a café and says \"Bonjour !\" What are they saying?",
+          "answer": "Hello!",
+          "options": ["Hello!", "A coffee!", "Goodbye!"],
+          "itemId": "bonjour"
+        },
+        {
+          "id": "a1-u01-l1-e3",
           "type": "listenAndChoose",
-          "prompt": "What did you hear?",
+          "prompt": "Take a guess: when would you hear this?",
+          "french": "Au revoir",
+          "answer": "When someone leaves",
+          "options": ["When someone arrives", "When someone leaves", "When someone is eating"],
+          "itemId": "au-revoir",
+          "audio": "assets/audio/a1/u01/au_revoir.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e4",
+          "type": "wordCard",
+          "itemId": "bonjour"
+        },
+        {
+          "id": "a1-u01-l1-e5",
+          "type": "wordCard",
+          "itemId": "salut"
+        },
+        {
+          "id": "a1-u01-l1-e6",
+          "type": "shadowing",
+          "french": "Bonjour, madame.",
+          "itemId": "bonjour",
+          "audio": "assets/audio/a1/u01/bonjour_madame.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e7",
+          "type": "wordCard",
+          "itemId": "bonsoir"
+        },
+        {
+          "id": "a1-u01-l1-e8",
+          "type": "wordCard",
+          "itemId": "bonne-nuit"
+        },
+        {
+          "id": "a1-u01-l1-e9",
+          "type": "shadowing",
+          "french": "Bonsoir, monsieur.",
+          "itemId": "bonsoir",
+          "audio": "assets/audio/a1/u01/bonsoir_monsieur.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e10",
+          "type": "wordCard",
+          "itemId": "au-revoir"
+        },
+        {
+          "id": "a1-u01-l1-e11",
+          "type": "wordCard",
+          "itemId": "a-bientot"
+        },
+        {
+          "id": "a1-u01-l1-e12",
+          "type": "wordCard",
+          "itemId": "bonne-journee"
+        },
+        {
+          "id": "a1-u01-l1-e13",
+          "type": "shadowing",
+          "french": "Au revoir, à bientôt !",
+          "itemId": "a-bientot",
+          "audio": "assets/audio/a1/u01/au_revoir_a_bientot.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e14",
+          "type": "wordCard",
+          "itemId": "merci"
+        },
+        {
+          "id": "a1-u01-l1-e15",
+          "type": "wordCard",
+          "itemId": "sil-vous-plait"
+        },
+        {
+          "id": "a1-u01-l1-e16",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Bonsoir",
+          "answer": "Bonsoir",
+          "options": ["Bonjour", "Bonsoir", "Salut"],
+          "itemId": "bonsoir",
+          "audio": "assets/audio/a1/u01/bonsoir.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e17",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Bonne nuit",
+          "answer": "Good night",
+          "options": ["Good evening", "Have a nice day", "Good night"],
+          "itemId": "bonne-nuit",
+          "audio": "assets/audio/a1/u01/bonne_nuit.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e18",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "S'il vous plaît",
+          "answer": "Please",
+          "options": ["Please", "Thank you", "See you soon"],
+          "itemId": "sil-vous-plait",
+          "audio": "assets/audio/a1/u01/sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e19",
+          "type": "multipleChoice",
+          "prompt": "It's 8 p.m. and you walk into a restaurant. What do you say?",
+          "answer": "Bonsoir",
+          "options": ["Bonne nuit", "Au revoir", "Bonsoir"],
+          "itemId": "bonsoir"
+        },
+        {
+          "id": "a1-u01-l1-e20",
+          "type": "multipleChoice",
+          "prompt": "Your best friend opens the door. What do you say?",
+          "answer": "Salut",
+          "options": ["Salut", "Bonne nuit", "Au revoir"],
+          "itemId": "salut"
+        },
+        {
+          "id": "a1-u01-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Bonjour": "Hello",
+            "Au revoir": "Goodbye",
+            "À bientôt": "See you soon",
+            "Merci": "Thank you",
+            "Bonne journée": "Have a nice day"
+          }
+        },
+        {
+          "id": "a1-u01-l1-e22",
+          "type": "oddOneOut",
+          "options": ["Bonjour", "Merci", "Salut", "Bonsoir"],
+          "answer": "Merci",
+          "why": "The others are ways to say hello.",
+          "itemId": "merci"
+        },
+        {
+          "id": "a1-u01-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "À bientôt",
           "answer": "À bientôt",
-          "options": ["Au revoir", "À bientôt", "Bonsoir"],
+          "options": ["Au revoir", "Bonsoir", "À bientôt"],
           "itemId": "a-bientot",
           "audio": "assets/audio/a1/u01/a_bientot.mp3"
         },
         {
-          "id": "a1-u01-l1-e3",
+          "id": "a1-u01-l1-e24",
+          "type": "oddOneOut",
+          "options": ["Au revoir", "À bientôt", "Bonne journée", "S'il vous plaît"],
+          "answer": "S'il vous plaît",
+          "why": "The others are for when you leave.",
+          "itemId": "sil-vous-plait"
+        },
+        {
+          "id": "a1-u01-l1-e25",
+          "type": "multipleChoice",
+          "prompt": "You are leaving a shop in the morning. What can you add after \"Au revoir\"?",
+          "answer": "Bonne journée",
+          "options": ["Bonne nuit", "Bonne journée", "Bonsoir"],
+          "itemId": "bonne-journee"
+        },
+        {
+          "id": "a1-u01-l1-e26",
+          "type": "fillGap",
+          "prompt": "Un café, ___.",
+          "answer": "s'il vous plaît",
+          "options": ["au revoir", "s'il vous plaît", "bonne nuit"],
+          "itemId": "sil-vous-plait"
+        },
+        {
+          "id": "a1-u01-l1-e27",
+          "type": "fillGap",
+          "prompt": "You're off to bed: ___, maman !",
+          "answer": "Bonne nuit",
+          "options": ["Bonjour", "Bonsoir", "Bonne nuit"],
+          "itemId": "bonne-nuit"
+        },
+        {
+          "id": "a1-u01-l1-e28",
+          "type": "buildSentence",
+          "english": "Goodbye, see you soon!",
+          "tiles": ["bientôt", "au", "à", "revoir"],
+          "answer": "Au revoir, à bientôt !",
+          "alsoCorrect": ["À bientôt, au revoir !"],
+          "itemId": "a-bientot"
+        },
+        {
+          "id": "a1-u01-l1-e29",
+          "type": "fixTheMistake",
+          "wrong": "Bon journée !",
+          "answer": "Bonne journée !",
+          "why": "Journée is a feminine word, so bon becomes bonne.",
+          "itemId": "bonne-journee"
+        },
+        {
+          "id": "a1-u01-l1-e30",
+          "type": "translate",
+          "english": "Thank you, goodbye!",
+          "answer": "Merci, au revoir !",
+          "itemId": "merci"
+        },
+        {
+          "id": "a1-u01-l1-e31",
+          "type": "dictation",
+          "answer": "Bonsoir",
+          "itemId": "bonsoir",
+          "audio": "assets/audio/a1/u01/bonsoir.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e32",
+          "type": "buildSentence",
+          "english": "A coffee, please.",
+          "tiles": ["plaît", "un", "s'il", "café", "vous"],
+          "answer": "Un café, s'il vous plaît.",
+          "alsoCorrect": ["S'il vous plaît, un café."],
+          "itemId": "sil-vous-plait"
+        },
+        {
+          "id": "a1-u01-l1-e33",
+          "type": "fixTheMistake",
+          "wrong": "Un café, si vous plaît.",
+          "answer": "Un café, s'il vous plaît.",
+          "why": "It's s'il, short for si il: \"if it pleases you\".",
+          "itemId": "sil-vous-plait"
+        },
+        {
+          "id": "a1-u01-l1-e34",
+          "type": "translate",
+          "english": "Good evening, ma'am.",
+          "answer": "Bonsoir, madame.",
+          "itemId": "bonsoir"
+        },
+        {
+          "id": "a1-u01-l1-e35",
+          "type": "dictation",
+          "answer": "Salut",
+          "itemId": "salut",
+          "audio": "assets/audio/a1/u01/salut.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e36",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonjour, madame.",
+          "itemId": "bonjour",
+          "audio": "assets/audio/a1/u01/bonjour_madame.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e37",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À bientôt",
+          "itemId": "a-bientot",
+          "audio": "assets/audio/a1/u01/a_bientot.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e38",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "S'il vous plaît",
+          "itemId": "sil-vous-plait",
+          "audio": "assets/audio/a1/u01/sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e39",
+          "type": "sayIt",
+          "english": "Hi! (to a friend)",
+          "answer": "Salut !",
+          "itemId": "salut"
+        },
+        {
+          "id": "a1-u01-l1-e40",
+          "type": "sayIt",
+          "english": "Good night!",
+          "answer": "Bonne nuit !",
+          "itemId": "bonne-nuit"
+        },
+        {
+          "id": "a1-u01-l1-e41",
+          "type": "sayIt",
+          "english": "Thank you, have a nice day!",
+          "answer": "Merci, bonne journée !",
+          "itemId": "bonne-journee"
+        },
+        {
+          "id": "a1-u01-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au revoir, à bientôt !",
+          "itemId": "au-revoir",
+          "audio": "assets/audio/a1/u01/au_revoir_a_bientot.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e43",
+          "type": "sayIt",
+          "english": "A coffee, please.",
+          "answer": "Un café, s'il vous plaît.",
+          "alsoCorrect": ["S'il vous plaît, un café.", "Un café, s'il te plaît."],
+          "itemId": "sil-vous-plait"
+        },
+        {
+          "id": "a1-u01-l1-e44",
           "type": "match",
-          "prompt": "Match the French to the English.",
-          "answer": "",
+          "prompt": "Match each moment to what you say.",
           "pairs": {
-            "Merci": "Thank you",
-            "Bonsoir": "Good evening",
-            "Au revoir": "Goodbye",
-            "Salut": "Hi"
+            "You enter a shop at 10 a.m.": "Bonjour",
+            "You enter a restaurant at 8 p.m.": "Bonsoir",
+            "You go to bed": "Bonne nuit",
+            "Someone holds the door for you": "Merci",
+            "You order a coffee": "S'il vous plaît"
           }
         },
         {
-          "id": "a1-u01-l1-e4",
-          "type": "repeatAfterMe",
-          "prompt": "Listen, then say it.",
-          "answer": "Bonjour",
-          "itemId": "bonjour",
-          "audio": "assets/audio/a1/u01/bonjour.mp3"
+          "id": "a1-u01-l1-e45",
+          "type": "dictation",
+          "answer": "Bonne nuit",
+          "itemId": "bonne-nuit",
+          "audio": "assets/audio/a1/u01/bonne_nuit.mp3"
+        },
+        {
+          "id": "a1-u01-l1-e46",
+          "type": "speedRound",
+          "pairs": {
+            "Bonjour": "Hello",
+            "Salut": "Hi",
+            "Bonsoir": "Good evening",
+            "Bonne nuit": "Good night",
+            "Au revoir": "Goodbye",
+            "À bientôt": "See you soon",
+            "Bonne journée": "Have a nice day",
+            "Merci": "Thank you",
+            "S'il vous plaît": "Please"
+          }
         }
       ]
     },

@@ -16,7 +16,9 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$LessonItem {
 
- String get id; LessonItemType get type; String get french; String get english;/// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
+ String get id; LessonItemType get type; String get french; String get english;/// How it sounds to an English reader, with the stressed part in capitals,
+/// e.g. "bon-ZHOOR". A rough guide: the audio is the real model.
+ String? get pronunciation;/// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
 /// When null (or the file is missing) the app falls back to a TTS voice.
  String? get audio;/// Short explanation in English (usage, register, pronunciation tip).
  String? get note; String? get exampleFrench; String? get exampleEnglish;/// For dialogue lines: who says it, e.g. "Serveur".
@@ -34,20 +36,20 @@ $LessonItemCopyWith<LessonItem> get copyWith => _$LessonItemCopyWithImpl<LessonI
 @override
 bool operator ==(Object other) {
   final _this = this as LessonItem;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.french, _this.french) || other.french == _this.french)&&(identical(other.english, _this.english) || other.english == _this.english)&&(identical(other.audio, _this.audio) || other.audio == _this.audio)&&(identical(other.note, _this.note) || other.note == _this.note)&&(identical(other.exampleFrench, _this.exampleFrench) || other.exampleFrench == _this.exampleFrench)&&(identical(other.exampleEnglish, _this.exampleEnglish) || other.exampleEnglish == _this.exampleEnglish)&&(identical(other.speaker, _this.speaker) || other.speaker == _this.speaker));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonItem&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.french, _this.french) || other.french == _this.french)&&(identical(other.english, _this.english) || other.english == _this.english)&&(identical(other.pronunciation, _this.pronunciation) || other.pronunciation == _this.pronunciation)&&(identical(other.audio, _this.audio) || other.audio == _this.audio)&&(identical(other.note, _this.note) || other.note == _this.note)&&(identical(other.exampleFrench, _this.exampleFrench) || other.exampleFrench == _this.exampleFrench)&&(identical(other.exampleEnglish, _this.exampleEnglish) || other.exampleEnglish == _this.exampleEnglish)&&(identical(other.speaker, _this.speaker) || other.speaker == _this.speaker));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as LessonItem;
-  return Object.hash(runtimeType,_this.id,_this.type,_this.french,_this.english,_this.audio,_this.note,_this.exampleFrench,_this.exampleEnglish,_this.speaker);
+  return Object.hash(runtimeType,_this.id,_this.type,_this.french,_this.english,_this.pronunciation,_this.audio,_this.note,_this.exampleFrench,_this.exampleEnglish,_this.speaker);
 }
 
 @override
 String toString() {
   final _this = this as LessonItem;
-  return 'LessonItem(id: ${_this.id}, type: ${_this.type}, french: ${_this.french}, english: ${_this.english}, audio: ${_this.audio}, note: ${_this.note}, exampleFrench: ${_this.exampleFrench}, exampleEnglish: ${_this.exampleEnglish}, speaker: ${_this.speaker})';
+  return 'LessonItem(id: ${_this.id}, type: ${_this.type}, french: ${_this.french}, english: ${_this.english}, pronunciation: ${_this.pronunciation}, audio: ${_this.audio}, note: ${_this.note}, exampleFrench: ${_this.exampleFrench}, exampleEnglish: ${_this.exampleEnglish}, speaker: ${_this.speaker})';
 }
 
 
@@ -58,7 +60,7 @@ abstract mixin class $LessonItemCopyWith<$Res>  {
   factory $LessonItemCopyWith(LessonItem value, $Res Function(LessonItem) _then) = _$LessonItemCopyWithImpl;
 @useResult
 $Res call({
- String id, LessonItemType type, String french, String english, String? audio, String? note, String? exampleFrench, String? exampleEnglish, String? speaker
+ String id, LessonItemType type, String french, String english, String? pronunciation, String? audio, String? note, String? exampleFrench, String? exampleEnglish, String? speaker
 });
 
 
@@ -75,13 +77,14 @@ class _$LessonItemCopyWithImpl<$Res>
 
 /// Create a copy of LessonItem
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? type = null,Object? french = null,Object? english = null,Object? audio = freezed,Object? note = freezed,Object? exampleFrench = freezed,Object? exampleEnglish = freezed,Object? speaker = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? type = null,Object? french = null,Object? english = null,Object? pronunciation = freezed,Object? audio = freezed,Object? note = freezed,Object? exampleFrench = freezed,Object? exampleEnglish = freezed,Object? speaker = freezed,}) {
   return _then(LessonItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as LessonItemType,french: null == french ? _self.french : french // ignore: cast_nullable_to_non_nullable
 as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
-as String,audio: freezed == audio ? _self.audio : audio // ignore: cast_nullable_to_non_nullable
+as String,pronunciation: freezed == pronunciation ? _self.pronunciation : pronunciation // ignore: cast_nullable_to_non_nullable
+as String?,audio: freezed == audio ? _self.audio : audio // ignore: cast_nullable_to_non_nullable
 as String?,note: freezed == note ? _self.note : note // ignore: cast_nullable_to_non_nullable
 as String?,exampleFrench: freezed == exampleFrench ? _self.exampleFrench : exampleFrench // ignore: cast_nullable_to_non_nullable
 as String?,exampleEnglish: freezed == exampleEnglish ? _self.exampleEnglish : exampleEnglish // ignore: cast_nullable_to_non_nullable
@@ -171,10 +174,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  LessonItemType type,  String french,  String english,  String? audio,  String? note,  String? exampleFrench,  String? exampleEnglish,  String? speaker)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  LessonItemType type,  String french,  String english,  String? pronunciation,  String? audio,  String? note,  String? exampleFrench,  String? exampleEnglish,  String? speaker)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _LessonItem() when $default != null:
-return $default(_that.id,_that.type,_that.french,_that.english,_that.audio,_that.note,_that.exampleFrench,_that.exampleEnglish,_that.speaker);case _:
+return $default(_that.id,_that.type,_that.french,_that.english,_that.pronunciation,_that.audio,_that.note,_that.exampleFrench,_that.exampleEnglish,_that.speaker);case _:
   return orElse();
 
 }
@@ -192,10 +195,10 @@ return $default(_that.id,_that.type,_that.french,_that.english,_that.audio,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  LessonItemType type,  String french,  String english,  String? audio,  String? note,  String? exampleFrench,  String? exampleEnglish,  String? speaker)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  LessonItemType type,  String french,  String english,  String? pronunciation,  String? audio,  String? note,  String? exampleFrench,  String? exampleEnglish,  String? speaker)  $default,) {final _that = this;
 switch (_that) {
 case _LessonItem():
-return $default(_that.id,_that.type,_that.french,_that.english,_that.audio,_that.note,_that.exampleFrench,_that.exampleEnglish,_that.speaker);case _:
+return $default(_that.id,_that.type,_that.french,_that.english,_that.pronunciation,_that.audio,_that.note,_that.exampleFrench,_that.exampleEnglish,_that.speaker);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -212,10 +215,10 @@ return $default(_that.id,_that.type,_that.french,_that.english,_that.audio,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  LessonItemType type,  String french,  String english,  String? audio,  String? note,  String? exampleFrench,  String? exampleEnglish,  String? speaker)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  LessonItemType type,  String french,  String english,  String? pronunciation,  String? audio,  String? note,  String? exampleFrench,  String? exampleEnglish,  String? speaker)?  $default,) {final _that = this;
 switch (_that) {
 case _LessonItem() when $default != null:
-return $default(_that.id,_that.type,_that.french,_that.english,_that.audio,_that.note,_that.exampleFrench,_that.exampleEnglish,_that.speaker);case _:
+return $default(_that.id,_that.type,_that.french,_that.english,_that.pronunciation,_that.audio,_that.note,_that.exampleFrench,_that.exampleEnglish,_that.speaker);case _:
   return null;
 
 }
@@ -227,13 +230,16 @@ return $default(_that.id,_that.type,_that.french,_that.english,_that.audio,_that
 @JsonSerializable()
 
 class _LessonItem implements LessonItem {
-  const _LessonItem({required this.id, required this.type, required this.french, required this.english, this.audio, this.note, this.exampleFrench, this.exampleEnglish, this.speaker});
+  const _LessonItem({required this.id, required this.type, required this.french, required this.english, this.pronunciation, this.audio, this.note, this.exampleFrench, this.exampleEnglish, this.speaker});
   factory _LessonItem.fromJson(Map<String, dynamic> json) => _$LessonItemFromJson(json);
 
 @override final  String id;
 @override final  LessonItemType type;
 @override final  String french;
 @override final  String english;
+/// How it sounds to an English reader, with the stressed part in capitals,
+/// e.g. "bon-ZHOOR". A rough guide: the audio is the real model.
+@override final  String? pronunciation;
 /// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
 /// When null (or the file is missing) the app falls back to a TTS voice.
 @override final  String? audio;
@@ -257,18 +263,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonItem&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.french, french) || other.french == french)&&(identical(other.english, english) || other.english == english)&&(identical(other.audio, audio) || other.audio == audio)&&(identical(other.note, note) || other.note == note)&&(identical(other.exampleFrench, exampleFrench) || other.exampleFrench == exampleFrench)&&(identical(other.exampleEnglish, exampleEnglish) || other.exampleEnglish == exampleEnglish)&&(identical(other.speaker, speaker) || other.speaker == speaker));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonItem&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.french, french) || other.french == french)&&(identical(other.english, english) || other.english == english)&&(identical(other.pronunciation, pronunciation) || other.pronunciation == pronunciation)&&(identical(other.audio, audio) || other.audio == audio)&&(identical(other.note, note) || other.note == note)&&(identical(other.exampleFrench, exampleFrench) || other.exampleFrench == exampleFrench)&&(identical(other.exampleEnglish, exampleEnglish) || other.exampleEnglish == exampleEnglish)&&(identical(other.speaker, speaker) || other.speaker == speaker));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,id,type,french,english,audio,note,exampleFrench,exampleEnglish,speaker);
+    return Object.hash(runtimeType,id,type,french,english,pronunciation,audio,note,exampleFrench,exampleEnglish,speaker);
 }
 
 @override
 String toString() {
-    return 'LessonItem(id: $id, type: $type, french: $french, english: $english, audio: $audio, note: $note, exampleFrench: $exampleFrench, exampleEnglish: $exampleEnglish, speaker: $speaker)';
+    return 'LessonItem(id: $id, type: $type, french: $french, english: $english, pronunciation: $pronunciation, audio: $audio, note: $note, exampleFrench: $exampleFrench, exampleEnglish: $exampleEnglish, speaker: $speaker)';
 }
 
 
@@ -279,7 +285,7 @@ abstract mixin class _$LessonItemCopyWith<$Res> implements $LessonItemCopyWith<$
   factory _$LessonItemCopyWith(_LessonItem value, $Res Function(_LessonItem) _then) = __$LessonItemCopyWithImpl;
 @override @useResult
 $Res call({
- String id, LessonItemType type, String french, String english, String? audio, String? note, String? exampleFrench, String? exampleEnglish, String? speaker
+ String id, LessonItemType type, String french, String english, String? pronunciation, String? audio, String? note, String? exampleFrench, String? exampleEnglish, String? speaker
 });
 
 
@@ -296,13 +302,14 @@ class __$LessonItemCopyWithImpl<$Res>
 
 /// Create a copy of LessonItem
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? type = null,Object? french = null,Object? english = null,Object? audio = freezed,Object? note = freezed,Object? exampleFrench = freezed,Object? exampleEnglish = freezed,Object? speaker = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? type = null,Object? french = null,Object? english = null,Object? pronunciation = freezed,Object? audio = freezed,Object? note = freezed,Object? exampleFrench = freezed,Object? exampleEnglish = freezed,Object? speaker = freezed,}) {
   return _then(_LessonItem(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as LessonItemType,french: null == french ? _self.french : french // ignore: cast_nullable_to_non_nullable
 as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
-as String,audio: freezed == audio ? _self.audio : audio // ignore: cast_nullable_to_non_nullable
+as String,pronunciation: freezed == pronunciation ? _self.pronunciation : pronunciation // ignore: cast_nullable_to_non_nullable
+as String?,audio: freezed == audio ? _self.audio : audio // ignore: cast_nullable_to_non_nullable
 as String?,note: freezed == note ? _self.note : note // ignore: cast_nullable_to_non_nullable
 as String?,exampleFrench: freezed == exampleFrench ? _self.exampleFrench : exampleFrench // ignore: cast_nullable_to_non_nullable
 as String?,exampleEnglish: freezed == exampleEnglish ? _self.exampleEnglish : exampleEnglish // ignore: cast_nullable_to_non_nullable
