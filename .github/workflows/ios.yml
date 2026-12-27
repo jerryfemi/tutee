@@ -1,0 +1,57 @@
+# Builds an iPhone IPA on every merge to main.
+# Download it from the run's page, under "Artifacts".
+#
+# The IPA is NOT signed, because that needs an Apple Developer account.
+# An iPhone refuses it until it is signed, and so do TestFlight and the App Store.
+name: iOS IPA
+
+on:
+  push:
+    branches: [main]
+  # The "Run workflow" button, for building any branch that has this file.
+  workflow_dispatch:
+  # Checks a change to this file before it is merged.
+  pull_request:
+    paths: ['.github/workflows/ios.yml']
+
+permissions:
+  contents: read
+
+# A newer merge replaces a build that is still running.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          channel: stable
+          flutter-version: 3.47.2
+          cache: true
+
+      - run: flutter pub get --enforce-lockfile
+
+      # The run number is the build number, so each build is newer than the last.
+      - run: flutter build ios --release --no-codesign --build-number=${{ github.run_number }}
+
+      # An IPA is a zip with the app inside a folder called Payload.
+      # `flutter build ipa` can't make one without signing.
+      - name: Package the IPA
+        run: |
+          mkdir -p build/ipa/Payload
+          cp -R build/ios/iphoneos/Runner.app build/ipa/Payload/
+          cd build/ipa
+          zip -qry tutee-unsigned.ipa Payload
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: tutee-ios-unsigned-${{ github.run_number }}
+          path: build/ipa/tutee-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30

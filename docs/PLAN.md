@@ -253,7 +253,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
-- [ ] Builds: Android on Windows; iOS needs a Mac with Xcode and an Apple Developer account
+- [ ] Signed builds for the stores. GitHub already builds a test APK and an unsigned IPA on every merge to main (`.github/workflows/`). Still needed: an Android release key, and an Apple Developer account to sign for iPhone
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
 - [ ] Credits (Settings, Privacy): Pompon, Solar icons and the fonts are there. Add the full font licences
 - [x] Rive file: CC BY 4.0, by ElmerVergara. Credited in the app, with what we changed. The source is in `assets/rive/CREDITS.txt`
@@ -318,3 +318,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Pompon's mouth moves when he speaks in lessons, from the spelling until 5.3 |
 | 2026-12-27 | Fixed: Home and the Road didn't load in debug builds for the web, Pompon stayed still when something failed, and "Try again" didn't reload what failed |
 | 2026-12-27 | Daily goals of 1 and 2 hours, and an estimated time for the next level only. No date for B2. The level question is hidden until the level check (5.9) |
+| 2026-12-27 | GitHub builds an Android APK and an unsigned iPhone IPA on every merge to main |
