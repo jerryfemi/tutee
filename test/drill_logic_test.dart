@@ -57,7 +57,8 @@ void main() {
       expect(round.isDone, isFalse);
       round = round.pick('Merci', 'Thank you').pick('Salut', 'Hi');
       expect(round.isDone, isTrue);
-      expect(round.grade, AnswerGrade.correct);
+      expect(round.grade, AnswerGrade.mostlyRight);
+      expect(MatchRound.start(exercise, Random(1)).grade, AnswerGrade.correct);
     });
 
     test('two slips bring it back later', () {
@@ -113,7 +114,7 @@ void main() {
 
     test('two thirds right passes', () {
       expect(play([true, true, false, true, false, true]).grade,
-          AnswerGrade.correct);
+          AnswerGrade.mostlyRight);
       expect(play([true, true, false, true, false, false]).grade,
           AnswerGrade.tryAgain);
     });
