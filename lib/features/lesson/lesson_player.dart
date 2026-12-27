@@ -8,12 +8,9 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
 import '../../app/theme.dart';
-import '../../core/icons/app_icons.dart';
 import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/feedback_panel.dart';
 import '../../core/widgets/fill_or_scroll.dart';
-import '../../core/widgets/lesson_progress_bar.dart';
-import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
 import 'drill_answers.dart';
@@ -25,6 +22,8 @@ import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
 import 'finish/lesson_finished.dart';
 import 'finish/lesson_result.dart';
+import 'hint_sheet.dart';
+import 'lesson_header.dart';
 
 /// Plays a lesson one exercise at a time: answer, feedback, next. The place is
 /// saved after every answer, so leaving never loses work.
@@ -210,29 +209,18 @@ class LessonPlayer extends HookConsumerWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  SafeArea(
-                    bottom: false,
-                    child: Padding(
-                      padding: const EdgeInsets.all(AppSpace.phoneGutter),
-                      child: Row(
-                        children: [
-                          SquishyIconButton(
-                            icon: AppIcons.close,
-                            label: 'Leave the lesson',
-                            size: AppSpace.minTouch,
-                            onPressed: leave,
-                          ),
-                          const SizedBox(width: AppSpace.lg),
-                          Expanded(
-                            child: LessonProgressBar(
-                              value: run.value.progress(lesson),
-                              parts: run.value.phaseProgress(lesson),
-                              onBlue: onBlue,
-                            ),
-                          ),
-                        ],
+                  LessonHeader(
+                    progress: run.value.progress(lesson),
+                    parts: run.value.phaseProgress(lesson),
+                    onBlue: onBlue,
+                    onLeave: leave,
+                    onHint: switch (drillHint(exercise)) {
+                      final hint? when !answered => () => showHintSheet(
+                        context,
+                        startsWith: hint,
                       ),
-                    ),
+                      _ => null,
+                    },
                   ),
                   Expanded(child: FillOrScroll(child: drill)),
                   if (grade.value case final result?)
