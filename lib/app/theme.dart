@@ -95,6 +95,7 @@ abstract final class AppTheme {
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
         fillColor: AppColors.surface,
+        hoverColor: AppColors.surface,
         contentPadding: const EdgeInsets.symmetric(
             horizontal: AppSpace.lg, vertical: AppSpace.md),
         border: OutlineInputBorder(
