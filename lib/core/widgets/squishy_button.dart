@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 
@@ -26,7 +27,7 @@ _Palette _paletteFor(SquishyVariant v) => switch (v) {
 /// The pressable surface behind every squishy control: a face sitting on a
 /// solid darker edge. Pressing shrinks the edge to 1px and moves the face
 /// down; releasing springs it back. With "reduce motion" on, it doesn't move.
-class SquishyPressable extends StatefulWidget {
+class SquishyPressable extends HookWidget {
   const SquishyPressable({
     super.key,
     required this.child,
@@ -49,70 +50,58 @@ class SquishyPressable extends StatefulWidget {
   final String? semanticLabel;
 
   @override
-  State<SquishyPressable> createState() => _SquishyPressableState();
-}
-
-class _SquishyPressableState extends State<SquishyPressable> {
-  bool _down = false;
-
-  bool get _enabled => widget.onPressed != null;
-
-  void _set(bool down) {
-    if (!_enabled || _down == down) return;
-    setState(() => _down = down);
-  }
-
-  @override
   Widget build(BuildContext context) {
+    final down = useState(false);
+    final enabled = onPressed != null;
     final reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
-    final travel = widget.edge - 1; // edge shrinks to 1px
-    final pressed = _down && _enabled;
+    final travel = edge - 1; // edge shrinks to 1px
+    final pressed = down.value && enabled;
     final offset = (pressed && !reduceMotion) ? travel : 0.0;
-    final edgeNow = (pressed && !reduceMotion) ? 1.0 : widget.edge;
+    final edgeNow = (pressed && !reduceMotion) ? 1.0 : edge;
     final duration = pressed ? AppMotion.pressDown : AppMotion.pressRelease;
 
-    final face = !_enabled
-        ? Color.lerp(widget.face, AppColors.bg, 0.55)!
+    final faceNow = !enabled
+        ? Color.lerp(face, AppColors.bg, 0.55)!
         : (pressed && reduceMotion)
-            ? Color.lerp(widget.face, widget.edgeColor, 0.35)!
-            : widget.face;
+            ? Color.lerp(face, edgeColor, 0.35)!
+            : face;
 
     return Semantics(
       button: true,
-      enabled: _enabled,
-      label: widget.semanticLabel,
+      enabled: enabled,
+      label: semanticLabel,
       child: MouseRegion(
-        cursor: _enabled ? SystemMouseCursors.click : SystemMouseCursors.basic,
+        cursor: enabled ? SystemMouseCursors.click : SystemMouseCursors.basic,
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
-          onTapDown: (_) => _set(true),
-          onTapUp: (_) => _set(false),
-          onTapCancel: () => _set(false),
-          onTap: _enabled
+          onTapDown: (_) => down.value = enabled,
+          onTapUp: (_) => down.value = false,
+          onTapCancel: () => down.value = false,
+          onTap: enabled
               ? () {
                   HapticFeedback.lightImpact();
-                  widget.onPressed!();
+                  onPressed!();
                 }
               : null,
           // Reserve the full edge height below the face. At rest the edge
           // fills it; pressed, the face moves down into it. Layout never jumps.
           child: Padding(
-            padding: EdgeInsets.only(bottom: widget.edge),
+            padding: EdgeInsets.only(bottom: edge),
             child: AnimatedContainer(
               duration: duration,
               curve: AppMotion.ease,
               transform: Matrix4.translationValues(0, offset, 0),
               decoration: BoxDecoration(
-                color: face,
-                borderRadius: widget.borderRadius,
+                color: faceNow,
+                borderRadius: borderRadius,
                 boxShadow: [
                   BoxShadow(
-                    color: _enabled ? widget.edgeColor : AppColors.border,
+                    color: enabled ? edgeColor : AppColors.border,
                     offset: Offset(0, edgeNow),
                   ),
                 ],
               ),
-              child: widget.child,
+              child: child,
             ),
           ),
         ),
