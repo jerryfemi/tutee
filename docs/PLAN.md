@@ -99,7 +99,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 3.5** (the logic behind 3.5 to 3.7 is ready. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 3.6** (the logic behind 3.6 and 3.7 is ready. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -114,7 +114,7 @@ Only what Lesson 1 needs is built here. Other components are built in the phase 
 - **2.3 Chat bubble.** Moved to 5.5: Lesson 1 has no chat drills.
 - [x] **2.4 Answer pieces.** `OptionTile`, `WordTile`, `FrenchTextField` (accent letters one tap away) and `FeedbackPanel`, with three small working drills on the test bench. The rules:
   - **Tapping drills check straight away.** Typing and sentence building use a Check button.
-  - **A missing accent when typing is "Almost" and counts as right,** with a nudge. When tapping, accents still count: *ou* and *où* can be two options. See `grade` in `exercise.dart`.
+  - **A missing accent when typing is "Almost" and counts as right,** with a nudge. When tapping, accents still count: *ou* and *où* can be two options. See `grade` in `answer_checking.dart`.
   - **Never a red X.** A miss is blush with a retry icon, and the panel shows the right answer.
 - [x] **2.5 Waiting and error states.** Loading, empty and error with Pompon; keyboard focus ring. *Done when: `AsyncView` uses them everywhere.*
 
@@ -125,7 +125,7 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **3.2 Lesson player.** Progress bar, one exercise at a time, check, feedback, next; missed ones return before the end; quit confirmation. *Done when: a lesson can be played start to finish with placeholder drills.*
   - **A miss goes to the back and returns until it is right.** The progress bar only counts right answers.
   - **The place is saved after every answer** (`LessonRun`, inside `UserProgress`).
-  - **`StandInAnswers` holds the place of each drill** until steps 3.5 and 3.6 replace it.
+  - **`StandInAnswers` holds the place of each drill** until step 3.6 replaces it.
 - **Logic for 3.3 to 3.7** (ready and tested; 3.3 uses it). The rules:
   - **Matching:** one slip passes. Two or more, and it comes back later.
   - **Word flash:** a point per right answer, two from the third in a row. Two thirds right passes. Untimed practice earns the same points.
@@ -134,7 +134,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Review cards:** every item, first due the next day. Missed ones start out harder. Playing a lesson again never resets a card.
 - [x] **3.3 Pick and match drills.** `wordCard`, `multipleChoice`, `listenAndChoose`, `match`, `oddOneOut`. The player now has the approved lesson look: see "Lessons" in DESIGN.md.
 - [x] **3.4 Word flash.** `speedRound`: 3-second timer, streak bonus, untimed option for people who need it. The choice is remembered, a screen reader turns the timer off, and words wait while the learner is away.
-- [ ] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`.
+- [x] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`. Drills with options are tapped; without, they are typed.
 - [ ] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet.
 - [ ] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
@@ -228,3 +228,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Logic for steps 3.3 to 3.7 written ahead of the screens: matching, word flash, sentence building, recording, score, streak and review cards |
 | 2026-12-27 | Step 3.3 done: word card, pick one, listen and pick, matching and odd one out, and the approved lesson look for the player |
 | 2026-12-27 | Step 3.4 done: Word flash, with a timer that can be turned off. Passing a drill with a slip now says "Well done!", not "Perfect!" |
+| 2026-12-27 | Step 3.5 done: fill the gap, build it, write what you hear, translate and fix it. `fixTheMistake` has `options` to pick the right word from |
