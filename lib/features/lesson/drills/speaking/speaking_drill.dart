@@ -27,12 +27,16 @@ class SpeakingDrill extends HookConsumerWidget {
     required this.item,
     required this.onDone,
     required this.onSkip,
+    this.bubble,
   });
 
   final Exercise exercise;
   final LessonItem? item;
   final VoidCallback onDone;
   final VoidCallback onSkip;
+
+  /// Something for Pompon to say above his orb.
+  final Widget? bubble;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -121,6 +125,7 @@ class SpeakingDrill extends HookConsumerWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
+              ?bubble,
               SizeToSpace(
                 min: 120,
                 max: 290,

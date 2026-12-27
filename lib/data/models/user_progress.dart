@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 import 'cefr_level.dart';
+import 'learner_plan.dart';
 import 'lesson_run.dart';
 
 part 'user_progress.freezed.dart';
@@ -15,6 +16,9 @@ abstract class UserProgress with _$UserProgress {
   const UserProgress._();
 
   const factory UserProgress({
+    /// What the learner chose when they first opened the app. Null before that,
+    /// and for progress saved before the app asked.
+    LearnerPlan? plan,
     @Default(<String>{}) Set<String> completedLessonIds,
     @Default(<String>{}) Set<String> completedUnitIds,
 
@@ -22,6 +26,9 @@ abstract class UserProgress with _$UserProgress {
     @Default(<String, LessonRun>{}) Map<String, LessonRun> lessonRuns,
     @Default('a1-u01') String currentUnitId,
     @Default(0) int minutesStudied,
+
+    /// As of [lastStudyDate]. To show them, use [minutesOn].
+    @Default(0) int minutesThatDay,
     /// As of [lastStudyDate]. To show it, use [streakOn]: it may be over.
     @Default(0) int streakDays,
     @Default(0) int bestStreak,
@@ -67,6 +74,7 @@ abstract class UserProgress with _$UserProgress {
   UserProgress _study({required int minutes, required DateTime now}) =>
       copyWith(
         minutesStudied: minutesStudied + minutes,
+        minutesThatDay: minutesOn(now) + minutes,
         streakDays: _streakAfterStudy(now),
         bestStreak: max(longestStreak, _streakAfterStudy(now)),
         lastStudyDate: now,
@@ -100,6 +108,20 @@ abstract class UserProgress with _$UserProgress {
     final ago = _daysSinceLastStudy(day);
     return ago != null && ago <= 0 && -ago < streakDays;
   }
+
+  /// Minutes of finished lessons and reviews on [day], if it is the latest one.
+  int minutesOn(DateTime day) =>
+      _daysSinceLastStudy(day) == 0 ? minutesThatDay : 0;
+
+  /// What is left of the daily goal. Null when the learner never set one.
+  int? minutesLeftOn(DateTime day) => switch (plan) {
+        final plan? => max(0, plan.minutesPerDay - minutesOn(day)),
+        null => null,
+      };
+
+  /// Nothing chosen and nothing learned yet: time for the welcome.
+  bool get isNew =>
+      plan == null && completedLessonIds.isEmpty && lessonRuns.isEmpty;
 
   bool finishedLessonOn(DateTime day) {
     final last = lastLessonDate ?? lastStudyDate;

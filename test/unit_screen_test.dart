@@ -5,6 +5,13 @@ import 'support/app_helpers.dart';
 import 'support/lesson_helpers.dart';
 
 void main() {
+  testWidgets('opened by its address, Back goes Home', (tester) async {
+    final router = await openApp(tester, location: '/unit/a1-u01');
+    await tester.tap(find.byTooltip('Back'));
+    await tester.pumpAndSettle();
+    expect(router.location, '/');
+  });
+
   const lesson1Done = UserProgress(completedLessonIds: {'a1-u01-l1'});
 
   testWidgets('one lesson is open, and a finished one can be replayed', (

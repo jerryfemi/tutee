@@ -3,7 +3,15 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
 
-enum BadgeTone { soft, done, locked, coral }
+enum BadgeTone {
+  soft,
+  done,
+  locked,
+  coral,
+
+  /// White, for a blue row.
+  onBlue,
+}
 
 /// The round icon at the start of a row.
 class RowBadge extends StatelessWidget {
@@ -27,6 +35,7 @@ class RowBadge extends StatelessWidget {
       BadgeTone.done => (AppColors.successStrong, AppColors.onPrimary),
       BadgeTone.locked => (AppColors.primarySoft, AppColors.textMuted),
       BadgeTone.coral => (AppColors.surface, AppColors.accentText),
+      BadgeTone.onBlue => (AppColors.surface, AppColors.primaryText),
     };
     return Container(
       width: AppSpace.minTouch,

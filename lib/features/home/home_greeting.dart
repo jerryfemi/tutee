@@ -15,11 +15,19 @@ class HomeGreeting extends HookWidget {
     super.key,
     required this.isFirstDay,
     required this.hasLesson,
+    this.name,
+    this.minutesLeft,
     required this.streak,
   });
 
   final bool isFirstDay;
   final bool hasLesson;
+
+  /// What Pompon calls the learner, if they told him.
+  final String? name;
+
+  /// Of the daily goal, if they set one.
+  final int? minutesLeft;
 
   /// The pill in the corner.
   final Widget streak;
@@ -32,9 +40,14 @@ class HomeGreeting extends HookWidget {
       return timer.cancel;
     }, const []);
 
-    final (hello, note) = isFirstDay
-        ? ('Bienvenue !', 'Welcome! Your first lesson is ready.')
-        : ('Salut !', 'Good to see you.');
+    final hello = isFirstDay ? 'Bienvenue' : 'Salut';
+    final note = switch (minutesLeft) {
+      _ when isFirstDay => 'Welcome! Your first lesson is ready.',
+      null => 'Good to see you.',
+      0 => "That's your goal for today. Bravo!",
+      1 => 'Good to see you. 1 minute left today.',
+      final left => 'Good to see you. $left minutes left today.',
+    };
     final (french, english) = switch ((isFirstDay, hasLesson)) {
       (true, _) => ('On commence ?', 'Shall we start?'),
       (_, true) => ('On continue ?', 'Shall we carry on?'),
@@ -60,7 +73,10 @@ class HomeGreeting extends HookWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(hello.withFrenchSpacing, style: AppText.heading2),
+                      Text(
+                        '${[hello, ?name].join(', ')} !'.withFrenchSpacing,
+                        style: AppText.heading2,
+                      ),
                       Text(
                         note,
                         style: AppText.caption.copyWith(

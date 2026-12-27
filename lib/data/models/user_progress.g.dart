@@ -9,6 +9,9 @@ part of 'user_progress.dart';
 _UserProgress _$UserProgressFromJson(
   Map<String, dynamic> json,
 ) => _UserProgress(
+  plan: json['plan'] == null
+      ? null
+      : LearnerPlan.fromJson(json['plan'] as Map<String, dynamic>),
   completedLessonIds:
       (json['completedLessonIds'] as List<dynamic>?)
           ?.map((e) => e as String)
@@ -26,6 +29,7 @@ _UserProgress _$UserProgressFromJson(
       const <String, LessonRun>{},
   currentUnitId: json['currentUnitId'] as String? ?? 'a1-u01',
   minutesStudied: (json['minutesStudied'] as num?)?.toInt() ?? 0,
+  minutesThatDay: (json['minutesThatDay'] as num?)?.toInt() ?? 0,
   streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
   bestStreak: (json['bestStreak'] as num?)?.toInt() ?? 0,
   lastStudyDate: json['lastStudyDate'] == null
@@ -43,11 +47,13 @@ _UserProgress _$UserProgressFromJson(
 
 Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
     <String, dynamic>{
+      'plan': ?instance.plan?.toJson(),
       'completedLessonIds': instance.completedLessonIds.toList(),
       'completedUnitIds': instance.completedUnitIds.toList(),
       'lessonRuns': instance.lessonRuns.map((k, e) => MapEntry(k, e.toJson())),
       'currentUnitId': instance.currentUnitId,
       'minutesStudied': instance.minutesStudied,
+      'minutesThatDay': instance.minutesThatDay,
       'streakDays': instance.streakDays,
       'bestStreak': instance.bestStreak,
       'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
@@ -11,6 +12,12 @@ class PageHeader extends StatelessWidget {
 
   final String title;
   final Widget? trailing;
+
+  /// A page opened by its address, or straight from the welcome, has nothing
+  /// under it. Home is there instead.
+  static void _back(BuildContext context) => Navigator.canPop(context)
+      ? Navigator.maybePop(context)
+      : GoRouter.maybeOf(context)?.go('/');
 
   @override
   Widget build(BuildContext context) {
@@ -29,7 +36,7 @@ class PageHeader extends StatelessWidget {
               icon: AppIcons.back,
               label: 'Back',
               size: AppSpace.minTouch,
-              onPressed: () => Navigator.maybePop(context),
+              onPressed: () => _back(context),
             ),
             const SizedBox(width: AppSpace.md),
             Expanded(

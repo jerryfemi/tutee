@@ -40,6 +40,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **The tab bar** floats. The open tab stands on a round blue button that springs across. Pages scroll under it and end above it.
 - **`Celebration`** is the blue end screen of a lesson or a review. Confetti is for lessons only.
 - **Sheets** go through `showAppSheet`.
+- **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 
 ## Icons
 Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger. No emoji.

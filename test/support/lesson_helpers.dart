@@ -64,6 +64,9 @@ class FakeRecording extends Fake implements RecordingService {
   bool isOn = false;
 
   @override
+  Future<bool> askForMic() async => hasMic;
+
+  @override
   Future<bool> start() async => isOn = hasMic;
 
   @override

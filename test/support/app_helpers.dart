@@ -54,11 +54,12 @@ List<VocabCard> waitingCards() {
 Future<GoRouter> openApp(
   WidgetTester tester, {
   String location = '/',
-  UserProgress progress = const UserProgress(),
+  UserProgress progress = const UserProgress(plan: LearnerPlan()),
   List<VocabCard> cards = const [],
   Size size = const Size(390, 844),
   double textScale = 1,
   FakeAudio? audio,
+  FakeRecording? recording,
 }) async {
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
@@ -79,7 +80,9 @@ Future<GoRouter> openApp(
       overrides: [
         contentRepositoryProvider.overrideWithValue(fileContent()),
         audioServiceProvider.overrideWithValue(audio ?? FakeAudio()),
-        recordingServiceProvider.overrideWithValue(FakeRecording()),
+        recordingServiceProvider.overrideWithValue(
+          recording ?? FakeRecording(),
+        ),
       ],
       child: MaterialApp.router(theme: AppTheme.light(), routerConfig: router),
     ),
