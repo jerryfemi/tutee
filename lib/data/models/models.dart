@@ -2,6 +2,7 @@ export 'answer_checking.dart';
 export 'cefr_level.dart';
 export 'exercise.dart';
 export 'json_utils.dart';
+export 'learner_plan.dart';
 export 'lesson_item.dart';
 export 'lesson_run.dart';
 export 'roleplay_scenario.dart';
