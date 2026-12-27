@@ -1,3 +1,4 @@
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../data/models/models.dart';
@@ -11,11 +12,25 @@ part 'course_providers.g.dart';
 @riverpod
 Future<List<Unit>> writtenUnits(Ref ref) async {
   final syllabus = await ref.watch(syllabusProvider.future);
-  return [
+  // No await inside the loops: debug builds for the web lose the loop's
+  // variables there, and nothing loads.
+  return Future.wait([
     for (final level in syllabus.levels)
       for (final unit in level.units)
-        if (unit.isAvailable) await ref.watch(unitProvider(unit.id).future),
-  ];
+        if (unit.isAvailable) ref.watch(unitProvider(unit.id).future),
+  ]);
+}
+
+/// Loads the course again after it failed, for "Try again". A screen's own
+/// provider is not enough: what failed is often one that it waits for.
+void reloadCourse(WidgetRef ref) {
+  ref
+    ..invalidate(syllabusProvider)
+    ..invalidate(unitProvider)
+    ..invalidate(writtenUnitsProvider);
+  // Saved on the device, so only read again when that is what failed.
+  if (ref.read(progressProvider).hasError) ref.invalidate(progressProvider);
+  if (ref.read(cardsProvider).hasError) ref.invalidate(cardsProvider);
 }
 
 /// Every written word and phrase by id, for what a review card doesn't hold:
