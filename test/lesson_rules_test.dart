@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
+import 'package:tutee/domain/drills/mistake_spot.dart';
 
 /// The lesson rules from docs/CURRICULUM.md, section 2.
 ///
@@ -115,8 +116,16 @@ void main() {
                   reason: e.id,
                 );
               }
-            case FixTheMistakeExercise(:final wrong):
+            case FixTheMistakeExercise(:final wrong, :final options):
               expect(e.grade(wrong), AnswerGrade.tryAgain, reason: e.id);
+              final spot = MistakeSpot.of(e);
+              expect(
+                options.where(
+                  (o) => e.grade(spot.replacedBy(o).join(' ')).passes,
+                ),
+                hasLength(1),
+                reason: e.id,
+              );
             case MatchExercise(:final pairs) ||
                 SpeedRoundExercise(:final pairs):
               expect(
@@ -151,7 +160,7 @@ bool _practises(Exercise e, LessonItem item) {
 }
 
 bool _isRecognised(Exercise e) =>
-    e is MatchExercise || (e.isTapped && e is! FillGapExercise);
+    e is MatchExercise || (e.isTapped && !_isProduced(e));
 
 bool _isProduced(Exercise e) =>
     e is FillGapExercise ||
