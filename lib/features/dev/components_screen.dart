@@ -11,6 +11,7 @@ import '../../core/widgets/pompon/pompon_orb.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/word_chip.dart';
+import 'account_demo.dart';
 import 'answer_pieces_demo.dart';
 import 'choice_demo.dart';
 import 'finish_pieces_demo.dart';
@@ -211,6 +212,10 @@ class ComponentsScreen extends HookWidget {
               Text('Sheets', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const SheetsDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Account pages', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const AccountDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Review', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

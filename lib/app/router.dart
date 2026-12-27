@@ -5,6 +5,10 @@ import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../data/models/models.dart';
+import '../features/account/log_in_screen.dart';
+import '../features/account/new_password_screen.dart';
+import '../features/account/reset_password_screen.dart';
+import '../features/account/sign_up_screen.dart';
 import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
@@ -80,6 +84,14 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       ('help', HelpScreen()),
     ])
       GoRoute(path: '/settings/$page', builder: (context, state) => screen),
+    // Look only: the app links to these once there are accounts (step 6.2).
+    for (final (path, screen) in const [
+      ('/sign-up', SignUpScreen()),
+      ('/log-in', LogInScreen()),
+      ('/reset-password', ResetPasswordScreen()),
+      ('/new-password', NewPasswordScreen()),
+    ])
+      GoRoute(path: path, builder: (context, state) => screen),
     // Design-system test bench: every component and Pompon state.
     GoRoute(
       path: '/dev/components',

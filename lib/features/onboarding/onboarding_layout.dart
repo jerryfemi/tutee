@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
+import '../../core/widgets/form_page.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/squishy_button.dart';
 
@@ -30,64 +31,29 @@ class OnboardingLayout extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: AppLayout.lesson),
-          child: Column(
-            children: [
-              Padding(
-                padding: const EdgeInsets.all(AppSpace.phoneGutter),
-                child: Row(
-                  children: [
-                    if (onBack case final onBack?) ...[
-                      SquishyIconButton(
-                        icon: AppIcons.back,
-                        label: 'Back',
-                        size: AppSpace.minTouch,
-                        onPressed: onBack,
-                      ),
-                      const SizedBox(width: AppSpace.md),
-                    ],
-                    Expanded(
-                      child: LessonProgressBar(
-                        value: part / _parts,
-                        label: 'Getting started',
-                        parts: [
-                          for (var i = 1; i <= _parts; i++) i <= part ? 1 : 0,
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              Expanded(
-                child: SingleChildScrollView(
-                  padding: const EdgeInsets.fromLTRB(
-                    AppSpace.phoneGutter,
-                    0,
-                    AppSpace.phoneGutter,
-                    AppSpace.phoneGutter,
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: children,
-                  ),
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(
-                  AppSpace.phoneGutter,
-                  AppSpace.sm,
-                  AppSpace.phoneGutter,
-                  AppSpace.md,
-                ),
-                child: Column(children: actions),
-              ),
-            ],
+    return FormPage(
+      header: Row(
+        children: [
+          if (onBack case final onBack?) ...[
+            SquishyIconButton(
+              icon: AppIcons.back,
+              label: 'Back',
+              size: AppSpace.minTouch,
+              onPressed: onBack,
+            ),
+            const SizedBox(width: AppSpace.md),
+          ],
+          Expanded(
+            child: LessonProgressBar(
+              value: part / _parts,
+              label: 'Getting started',
+              parts: [for (var i = 1; i <= _parts; i++) i <= part ? 1 : 0],
+            ),
           ),
-        ),
+        ],
       ),
+      actions: actions,
+      children: children,
     );
   }
 }

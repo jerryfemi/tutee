@@ -58,6 +58,7 @@ lib/
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage, ChoiceRow, ChoiceTile,
                                   AppSwitch, showWordSheet, showMicHelp,
+                                  FormPage, Wordmark,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
                                   showNotYetSheet, AppTabBar, BottomPanel,
                                   Celebration, ExampleCard
@@ -76,6 +77,7 @@ lib/
     course/                 The next lesson, the learner's place on the road, and
                             how long lessons take
     today_plan.dart         What is on today's plan
+    account_rules.dart      What an email and a password need
     streak.dart             Which streak screen a day of study gets, if any
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
@@ -84,7 +86,7 @@ lib/
     onboarding/                   The welcome, one file per step
     plan/                         The learner's goal and minutes a day
     settings/                     The Me tab for now, and its pages
-    account/                      Log out and delete account sheets
+    account/                      Sign up and log in pages (look only) and their sheets
     home/ road/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
@@ -118,7 +120,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 4.7** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 5.1. Talk about what Pompon's voice costs first.** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -193,7 +195,9 @@ Proves the lesson format before writing 50 more units in it.
   - **Left out, because they can't work yet:** Pompon's voices (5.1), reminders (need a notifications package), account (6.2), past chats and live minutes (Phase 7), sending feedback (needs the backend), privacy policy and terms (Phase 8).
   - **The log out and delete account sheets** are on the test bench, waiting for 6.2.
   - **The privacy page says that nothing leaves the device.** Change it with 5.4, 6.3 and 7.1.
-- [ ] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
+- [x] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
+  - **The app doesn't link to them yet.** Open them from "Account pages" on the test bench, or at `/sign-up`, `/log-in`, `/reset-password` and `/new-password`.
+  - **For 6.2:** replace each `showAccountsNotReady` with the real thing, add "Log in" to the welcome and "Account" to Settings, and save progress made before signing up. The backend checks the rules in `AccountRules` again.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5.
@@ -285,3 +289,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.4 done: the Practice tab and reviewing words. My words waits for its design to be approved |
 | 2026-12-27 | Step 4.5 done: the welcome. A first word out loud, then name, level, goal and minutes a day. Home and the Road use them |
 | 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
+| 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
