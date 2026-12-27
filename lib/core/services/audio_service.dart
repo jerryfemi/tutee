@@ -2,6 +2,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:just_audio/just_audio.dart';
 
+import '../lip_sync/spoken_line.dart';
+import '../lip_sync/voice_pace.dart';
+
 /// Plays French pronunciation.
 ///
 /// 1. If the item has a pre-generated MP3 in assets/audio/, play that
@@ -15,6 +18,12 @@ class AudioService {
   final FlutterTts _tts = FlutterTts();
   bool _ttsReady = false;
 
+  /// What Pompon is saying at this moment, for his mouth. Null when he is
+  /// quiet, and while the learner's own recording plays.
+  ValueListenable<SpokenLine?> get speaking => _speaking;
+  final _speaking = ValueNotifier<SpokenLine?>(null);
+  final _voicePace = VoicePace();
+
   /// The learner's choice of speed: 1 is Pompon's usual one.
   double pace = 1;
 
@@ -27,9 +36,16 @@ class AudioService {
     await stop();
     if (assetPath != null) {
       try {
-        await _player.setAsset(assetPath);
-        await _player.setSpeed((slow ? 0.7 : 1) * pace);
-        await _player.play();
+        final speed = (slow ? 0.7 : 1) * pace;
+        final length = await _player.setAsset(assetPath);
+        await _player.setSpeed(speed);
+        final line = SpokenLine(
+          french: french,
+          length: (length ?? Duration.zero) * (1 / speed),
+        );
+        _speaking.value = line;
+        await _player.play(); // until it ends or is stopped
+        if (identical(_speaking.value, line)) _speaking.value = null;
         return;
       } catch (e) {
         debugPrint('Audio asset missing or failed ($assetPath): $e');
@@ -58,8 +74,38 @@ class AudioService {
       _ttsReady = true;
     }
     // Already a little slow, for learners.
-    await _tts.setSpeechRate((slow ? 0.25 : 0.45) * pace);
+    final rate = (slow ? 0.25 : 0.45) * pace;
+    await _tts.setSpeechRate(rate);
+    _followVoice(text, rate);
     await _tts.speak(text);
+  }
+
+  /// Keeps [speaking] in step with the device's voice. It starts when the
+  /// sound does, so a device without a voice leaves Pompon's mouth still.
+  void _followVoice(String text, double rate) {
+    // Normal speed is 1 in browsers, but 0.5 on phones.
+    final speed = kIsWeb ? rate : rate * 2;
+    final time = Stopwatch();
+    _tts
+      ..setStartHandler(() {
+        time.start();
+        _speaking.value = SpokenLine(
+          french: text,
+          length: _voicePace.lengthOf(text, speed: speed),
+        );
+      })
+      ..setProgressHandler((_, start, _, _) {
+        _speaking.value = _speaking.value?.copyWith(letter: start);
+      })
+      ..setCompletionHandler(() {
+        // Null when it was stopped halfway, which says nothing about its pace.
+        if (_speaking.value != null) {
+          _voicePace.learn(text, speed: speed, took: time.elapsed);
+        }
+        _speaking.value = null;
+      })
+      ..setCancelHandler(() => _speaking.value = null)
+      ..setErrorHandler((_) => _speaking.value = null);
   }
 
   /// Setting the language alone isn't enough on some browsers: they keep the
@@ -106,11 +152,13 @@ class AudioService {
 
   Future<void> stop() async {
     await _player.stop();
+    _speaking.value = null;
     await _tts.stop();
   }
 
   Future<void> dispose() async {
     await _player.dispose();
     await _tts.stop();
+    _speaking.dispose();
   }
 }
