@@ -77,7 +77,7 @@ void main() {
 
   test('finishing a lesson marks it done and forgets the run', () {
     final done = const UserProgress(lessonRuns: {'l1': LessonRun()})
-        .completeLesson('l1');
+        .finishLesson('l1', const LessonRun(), now: DateTime(2026, 1, 1));
     expect(done.completedLessonIds, {'l1'});
     expect(done.lessonRuns, isEmpty);
   });

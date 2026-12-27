@@ -18,7 +18,11 @@ mixin _$LessonRun {
 
 /// Answered right.
  Set<String> get doneIds;/// Missed and still to come back, oldest first.
- List<String> get missedIds;
+ List<String> get missedIds;/// Missed at least once, even if right later.
+ Set<String> get everMissedIds;/// Left out, for example a speaking drill without a mic. Also in
+/// [doneIds], but not part of the score.
+ Set<String> get skippedIds;/// Time spent on the lesson so far.
+ Duration get time;
 /// Create a copy of LessonRun
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -32,20 +36,20 @@ $LessonRunCopyWith<LessonRun> get copyWith => _$LessonRunCopyWithImpl<LessonRun>
 @override
 bool operator ==(Object other) {
   final _this = this as LessonRun;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonRun&&const DeepCollectionEquality().equals(other.doneIds, _this.doneIds)&&const DeepCollectionEquality().equals(other.missedIds, _this.missedIds));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonRun&&const DeepCollectionEquality().equals(other.doneIds, _this.doneIds)&&const DeepCollectionEquality().equals(other.missedIds, _this.missedIds)&&const DeepCollectionEquality().equals(other.everMissedIds, _this.everMissedIds)&&const DeepCollectionEquality().equals(other.skippedIds, _this.skippedIds)&&(identical(other.time, _this.time) || other.time == _this.time));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as LessonRun;
-  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.doneIds),const DeepCollectionEquality().hash(_this.missedIds));
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.doneIds),const DeepCollectionEquality().hash(_this.missedIds),const DeepCollectionEquality().hash(_this.everMissedIds),const DeepCollectionEquality().hash(_this.skippedIds),_this.time);
 }
 
 @override
 String toString() {
   final _this = this as LessonRun;
-  return 'LessonRun(doneIds: ${_this.doneIds}, missedIds: ${_this.missedIds})';
+  return 'LessonRun(doneIds: ${_this.doneIds}, missedIds: ${_this.missedIds}, everMissedIds: ${_this.everMissedIds}, skippedIds: ${_this.skippedIds}, time: ${_this.time})';
 }
 
 
@@ -56,7 +60,7 @@ abstract mixin class $LessonRunCopyWith<$Res>  {
   factory $LessonRunCopyWith(LessonRun value, $Res Function(LessonRun) _then) = _$LessonRunCopyWithImpl;
 @useResult
 $Res call({
- Set<String> doneIds, List<String> missedIds
+ Set<String> doneIds, List<String> missedIds, Set<String> everMissedIds, Set<String> skippedIds, Duration time
 });
 
 
@@ -73,11 +77,14 @@ class _$LessonRunCopyWithImpl<$Res>
 
 /// Create a copy of LessonRun
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? doneIds = null,Object? missedIds = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? doneIds = null,Object? missedIds = null,Object? everMissedIds = null,Object? skippedIds = null,Object? time = null,}) {
   return _then(LessonRun(
 doneIds: null == doneIds ? _self.doneIds : doneIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,missedIds: null == missedIds ? _self.missedIds : missedIds // ignore: cast_nullable_to_non_nullable
-as List<String>,
+as List<String>,everMissedIds: null == everMissedIds ? _self.everMissedIds : everMissedIds // ignore: cast_nullable_to_non_nullable
+as Set<String>,skippedIds: null == skippedIds ? _self.skippedIds : skippedIds // ignore: cast_nullable_to_non_nullable
+as Set<String>,time: null == time ? _self.time : time // ignore: cast_nullable_to_non_nullable
+as Duration,
   ));
 }
 
@@ -162,10 +169,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( Set<String> doneIds,  List<String> missedIds)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( Set<String> doneIds,  List<String> missedIds,  Set<String> everMissedIds,  Set<String> skippedIds,  Duration time)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _LessonRun() when $default != null:
-return $default(_that.doneIds,_that.missedIds);case _:
+return $default(_that.doneIds,_that.missedIds,_that.everMissedIds,_that.skippedIds,_that.time);case _:
   return orElse();
 
 }
@@ -183,10 +190,10 @@ return $default(_that.doneIds,_that.missedIds);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( Set<String> doneIds,  List<String> missedIds)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( Set<String> doneIds,  List<String> missedIds,  Set<String> everMissedIds,  Set<String> skippedIds,  Duration time)  $default,) {final _that = this;
 switch (_that) {
 case _LessonRun():
-return $default(_that.doneIds,_that.missedIds);case _:
+return $default(_that.doneIds,_that.missedIds,_that.everMissedIds,_that.skippedIds,_that.time);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -203,10 +210,10 @@ return $default(_that.doneIds,_that.missedIds);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( Set<String> doneIds,  List<String> missedIds)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( Set<String> doneIds,  List<String> missedIds,  Set<String> everMissedIds,  Set<String> skippedIds,  Duration time)?  $default,) {final _that = this;
 switch (_that) {
 case _LessonRun() when $default != null:
-return $default(_that.doneIds,_that.missedIds);case _:
+return $default(_that.doneIds,_that.missedIds,_that.everMissedIds,_that.skippedIds,_that.time);case _:
   return null;
 
 }
@@ -218,7 +225,7 @@ return $default(_that.doneIds,_that.missedIds);case _:
 @JsonSerializable()
 
 class _LessonRun extends LessonRun {
-  const _LessonRun({ Set<String> doneIds = const <String>{},  List<String> missedIds = const <String>[]}): _doneIds = doneIds,_missedIds = missedIds,super._();
+  const _LessonRun({ Set<String> doneIds = const <String>{},  List<String> missedIds = const <String>[],  Set<String> everMissedIds = const <String>{},  Set<String> skippedIds = const <String>{}, this.time = Duration.zero}): _doneIds = doneIds,_missedIds = missedIds,_everMissedIds = everMissedIds,_skippedIds = skippedIds,super._();
   factory _LessonRun.fromJson(Map<String, dynamic> json) => _$LessonRunFromJson(json);
 
 /// Answered right.
@@ -239,6 +246,28 @@ class _LessonRun extends LessonRun {
   return EqualUnmodifiableListView(_missedIds);
 }
 
+/// Missed at least once, even if right later.
+ final  Set<String> _everMissedIds;
+/// Missed at least once, even if right later.
+@override@JsonKey() Set<String> get everMissedIds {
+  if (_everMissedIds is EqualUnmodifiableSetView) return _everMissedIds;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableSetView(_everMissedIds);
+}
+
+/// Left out, for example a speaking drill without a mic. Also in
+/// [doneIds], but not part of the score.
+ final  Set<String> _skippedIds;
+/// Left out, for example a speaking drill without a mic. Also in
+/// [doneIds], but not part of the score.
+@override@JsonKey() Set<String> get skippedIds {
+  if (_skippedIds is EqualUnmodifiableSetView) return _skippedIds;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableSetView(_skippedIds);
+}
+
+/// Time spent on the lesson so far.
+@override@JsonKey() final  Duration time;
 
 /// Create a copy of LessonRun
 /// with the given fields replaced by the non-null parameter values.
@@ -253,18 +282,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonRun&&const DeepCollectionEquality().equals(other.doneIds, _doneIds)&&const DeepCollectionEquality().equals(other.missedIds, _missedIds));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonRun&&const DeepCollectionEquality().equals(other.doneIds, _doneIds)&&const DeepCollectionEquality().equals(other.missedIds, _missedIds)&&const DeepCollectionEquality().equals(other.everMissedIds, _everMissedIds)&&const DeepCollectionEquality().equals(other.skippedIds, _skippedIds)&&(identical(other.time, time) || other.time == time));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_doneIds),const DeepCollectionEquality().hash(_missedIds));
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_doneIds),const DeepCollectionEquality().hash(_missedIds),const DeepCollectionEquality().hash(_everMissedIds),const DeepCollectionEquality().hash(_skippedIds),time);
 }
 
 @override
 String toString() {
-    return 'LessonRun(doneIds: $doneIds, missedIds: $missedIds)';
+    return 'LessonRun(doneIds: $doneIds, missedIds: $missedIds, everMissedIds: $everMissedIds, skippedIds: $skippedIds, time: $time)';
 }
 
 
@@ -275,7 +304,7 @@ abstract mixin class _$LessonRunCopyWith<$Res> implements $LessonRunCopyWith<$Re
   factory _$LessonRunCopyWith(_LessonRun value, $Res Function(_LessonRun) _then) = __$LessonRunCopyWithImpl;
 @override @useResult
 $Res call({
- Set<String> doneIds, List<String> missedIds
+ Set<String> doneIds, List<String> missedIds, Set<String> everMissedIds, Set<String> skippedIds, Duration time
 });
 
 
@@ -292,11 +321,14 @@ class __$LessonRunCopyWithImpl<$Res>
 
 /// Create a copy of LessonRun
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? doneIds = null,Object? missedIds = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? doneIds = null,Object? missedIds = null,Object? everMissedIds = null,Object? skippedIds = null,Object? time = null,}) {
   return _then(_LessonRun(
 doneIds: null == doneIds ? _self._doneIds : doneIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,missedIds: null == missedIds ? _self._missedIds : missedIds // ignore: cast_nullable_to_non_nullable
-as List<String>,
+as List<String>,everMissedIds: null == everMissedIds ? _self._everMissedIds : everMissedIds // ignore: cast_nullable_to_non_nullable
+as Set<String>,skippedIds: null == skippedIds ? _self._skippedIds : skippedIds // ignore: cast_nullable_to_non_nullable
+as Set<String>,time: null == time ? _self.time : time // ignore: cast_nullable_to_non_nullable
+as Duration,
   ));
 }
 

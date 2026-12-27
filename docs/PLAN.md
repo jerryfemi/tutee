@@ -44,6 +44,7 @@ lib/
   core/
     icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
     services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice
+    services/recording_service.dart  Records the learner; nothing leaves the device
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
     widgets/pompon/pompon.dart    Pompon (Rive), PomponController, mouth-shape names
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
@@ -59,6 +60,9 @@ lib/
     repositories/           Content (from assets) and progress (local now, backend later)
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
+    srs/lesson_cards.dart   Turns a finished lesson into review cards
+    drills/                 The logic of a drill, without its screen: MatchRound,
+                            SpeedRound, SentenceBuild, and mix (shuffling)
   features/
     home/ syllabus/ lesson/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
@@ -93,7 +97,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 3.3** (3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 3.3** (the logic behind 3.3 to 3.7 is ready; the screens wait for the new lesson design. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -120,6 +124,12 @@ Proves the lesson format before writing 50 more units in it.
   - **A miss goes to the back and returns until it is right.** The progress bar only counts right answers.
   - **The place is saved after every answer** (`LessonRun`, inside `UserProgress`).
   - **`StandInDrill` holds the place of each drill** until steps 3.3 to 3.6 replace it.
+- **Logic for 3.3 to 3.7** (ready, tested, no screens yet). The rules:
+  - **Matching:** one slip passes. Two or more, and it comes back later.
+  - **Word flash:** a point per right answer, two from the third in a row. Two thirds right passes. Untimed practice earns the same points.
+  - **Score:** percent right first time. Cards and skipped drills don't count.
+  - **Minutes:** real time, at most one minute per exercise, in case the learner walks away.
+  - **Review cards:** every item, first due the next day. Missed ones start out harder. Playing a lesson again never resets a card.
 - [ ] **3.3 Pick and match drills.** `wordCard`, `multipleChoice`, `listenAndChoose`, `match`, `oddOneOut`.
 - [ ] **3.4 Word flash.** `speedRound`: 3-second timer, streak bonus, untimed option for people who need it.
 - [ ] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`.
@@ -213,3 +223,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 2.5 done: loading, empty and error with Pompon through `AsyncView`, and a keyboard focus ring. Phase 2 finished |
 | 2026-12-27 | Step 3.1 written: Lesson 1 has 9 items and 46 exercises, and tests check the lesson rules. Lesson items have a `pronunciation` guide. Still to do: a French speaker checks it |
 | 2026-12-27 | Step 3.2 done: the lesson player. One exercise at a time with feedback, missed ones return until right, and leaving keeps your place |
+| 2026-12-27 | Logic for steps 3.3 to 3.7 written ahead of the screens: matching, word flash, sentence building, recording, score, streak and review cards |

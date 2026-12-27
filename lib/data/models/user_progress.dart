@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 import 'lesson_run.dart';
@@ -26,10 +28,33 @@ abstract class UserProgress with _$UserProgress {
   factory UserProgress.fromJson(Map<String, dynamic> json) =>
       _$UserProgressFromJson(json);
 
-  /// Marks the lesson done and forgets its run, so playing it again starts
-  /// from the beginning.
-  UserProgress completeLesson(String lessonId) => copyWith(
+  /// Marks the lesson done, adds its minutes and counts the day towards the
+  /// streak. Its run is forgotten, so playing it again starts from the
+  /// beginning.
+  UserProgress finishLesson(
+    String lessonId,
+    LessonRun run, {
+    required DateTime now,
+  }) =>
+      copyWith(
         completedLessonIds: {...completedLessonIds, lessonId},
         lessonRuns: {...lessonRuns}..remove(lessonId),
+        minutesStudied: minutesStudied + run.minutes,
+        streakDays: switch (_daysSinceLastStudy(now)) {
+          0 => max(1, streakDays),
+          1 => streakDays + 1,
+          _ => 1,
+        },
+        lastStudyDate: now,
       );
+
+  /// Calendar days, so 11 p.m. to 1 a.m. is one day. Null the first time.
+  int? _daysSinceLastStudy(DateTime now) {
+    final last = lastStudyDate;
+    if (last == null) return null;
+    // UTC days are always 24 hours, even when the clocks change.
+    return DateTime.utc(now.year, now.month, now.day)
+        .difference(DateTime.utc(last.year, last.month, last.day))
+        .inDays;
+  }
 }

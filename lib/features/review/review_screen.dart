@@ -7,8 +7,8 @@ import '../../core/icons/app_icons.dart';
 import '../../core/widgets/status_view.dart';
 
 /// Spaced-repetition review (lesson words, top 1,000 words, slang, mistakes).
-/// The scheduling logic is ready in domain/srs/sm2.dart; the cards come in
-/// step 4.4. Until then there is never anything to review.
+/// Finished lessons already add their cards (cardsProvider), and the scheduling
+/// is ready in domain/srs/sm2.dart. Showing them comes in step 4.4.
 class ReviewScreen extends ConsumerWidget {
   const ReviewScreen({super.key});
 

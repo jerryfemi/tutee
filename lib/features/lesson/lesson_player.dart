@@ -33,6 +33,7 @@ class LessonPlayer extends HookConsumerWidget {
     final shown = useState(saved.next(lesson));
     final grade = useState<AnswerGrade?>(null);
     final turn = useState(0);
+    final timer = useMemoized(() => Stopwatch()..start(), [turn.value]);
 
     void next() {
       shown.value = run.value.next(lesson);
@@ -41,7 +42,8 @@ class LessonPlayer extends HookConsumerWidget {
     }
 
     void record(Exercise exercise, AnswerGrade result) {
-      run.value = run.value.answer(exercise.id, result);
+      run.value = run.value
+          .answer(exercise.id, result, took: timer.elapsed);
       unawaited(ref
           .read(progressProvider.notifier)
           .saveLessonRun(lesson, run.value));
@@ -67,9 +69,6 @@ class LessonPlayer extends HookConsumerWidget {
         onAction: () => context.pop(),
       );
     }
-
-    // Cards only show something, so there is nothing to get right.
-    final isCard = exercise is WordCardExercise || exercise is ShadowingExercise;
 
     return PopScope(
       canPop: false,
@@ -109,7 +108,7 @@ class LessonPlayer extends HookConsumerWidget {
                     item: lesson.items
                         .where((item) => item.id == exercise.itemId)
                         .firstOrNull,
-                    onAnswer: isCard || grade.value != null
+                    onAnswer: exercise.isCard || grade.value != null
                         ? null
                         : (result) {
                             grade.value = result;
@@ -118,7 +117,7 @@ class LessonPlayer extends HookConsumerWidget {
                   ),
                 ),
               ),
-              if (isCard || grade.value != null)
+              if (exercise.isCard || grade.value != null)
                 Padding(
                   padding: const EdgeInsets.all(AppSpace.phoneGutter),
                   child: Column(
@@ -135,7 +134,9 @@ class LessonPlayer extends HookConsumerWidget {
                       SquishyButton(
                         label: 'Next',
                         onPressed: () {
-                          if (isCard) record(exercise, AnswerGrade.correct);
+                          if (exercise.isCard) {
+                            record(exercise, AnswerGrade.correct);
+                          }
                           next();
                         },
                       ),

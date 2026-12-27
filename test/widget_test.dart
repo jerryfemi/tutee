@@ -196,7 +196,11 @@ void main() {
   });
 
   test('progress survives being saved and loaded', () {
-    final progress = const UserProgress().completeLesson('a1-u01-l1');
+    final progress = const UserProgress().finishLesson(
+      'a1-u01-l1',
+      const LessonRun(time: Duration(minutes: 12)),
+      now: DateTime(2026, 1, 1),
+    );
     final loaded =
         UserProgress.fromJson(jsonDecode(jsonEncode(progress.toJson())) as Json);
     expect(loaded, progress);
