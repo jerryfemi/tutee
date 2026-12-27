@@ -38,6 +38,7 @@ lib/
     app.dart                MaterialApp.router with the Tutee theme
     router.dart             All routes, including /dev/components
     providers.dart          @riverpod providers: repositories, content, progress
+    reminder_providers.dart Plans the reminders again when something changes them
     now_provider.dart       The time, refreshed when the app is opened again
     course_providers.dart   Written units, and the lesson to do next
     theme.dart              ThemeData built from the tokens
@@ -47,6 +48,7 @@ lib/
     icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
     services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice
     services/recording_service.dart  Records the learner; nothing leaves the device
+    services/notification_service.dart  Reminders, shown by the phone itself
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
     widgets/pompon/pompon.dart    Pompon (Rive)
     widgets/pompon/pompon_controller.dart  PomponController, his reactions, mouth-shape names
@@ -57,7 +59,7 @@ lib/
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage, ChoiceRow, ChoiceTile,
-                                  AppSwitch, showWordSheet, showMicHelp,
+                                  AppSwitch, showWordSheet, showMicHelp, PomponSays,
                                   FormPage, Wordmark,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
                                   showNotYetSheet, AppTabBar, BottomPanel,
@@ -67,7 +69,7 @@ lib/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
                             Exercise (one class per drill type),
                             VocabCard (+ SrsState), UserProgress, LessonRun,
-                            LearnerPlan, LearnerSettings
+                            LearnerPlan, LearnerSettings, Reminders
     repositories/           Content (from assets) and progress (local now, backend later)
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
@@ -77,6 +79,7 @@ lib/
     course/                 The next lesson, the learner's place on the road, and
                             how long lessons take
     today_plan.dart         What is on today's plan
+    reminder_plan.dart      Which reminders to send, and when
     account_rules.dart      What an email and a password need
     streak.dart             Which streak screen a day of study gets, if any
     drills/                 The logic of a drill, without its screen: MatchRound,
@@ -86,6 +89,7 @@ lib/
     onboarding/                   The welcome, one file per step
     plan/                         The learner's goal and minutes a day
     settings/                     The Me tab for now, and its pages
+    reminders/                    Which reminders to get, and what they say
     account/                      Sign up and log in pages (look only) and their sheets
     home/ road/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
@@ -186,13 +190,16 @@ Proves the lesson format before writing 50 more units in it.
   - **The first launch opens `/welcome`.** Learners with saved progress never see it.
   - **Everyone starts at lesson 1,** whatever they say they know. The answer is saved (`LearnerPlan.start`) for the level check, which needs Pompon to hear them (Phase 7).
   - **No target dates yet.** The design says B2 in 6 months at 20 minutes a day, but CURRICULUM.md counts 560-650 hours: over 4 years at that pace. See section 5.
-  - **No reminder yet:** it needs a notifications package.
+  - **It doesn't offer a reminder.** Settings does, since the reminders came later.
   - **"Your recordings stay on this device"** is on the first screen. Change it when speech is sent anywhere (5.4 and 7.1).
 - [x] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
   - **A lesson opens on its intro,** unless it was started before. Its words can be tapped to look them up.
   - **A hint** shows how the answer starts (`drillHint`). It never fits another option, and it costs nothing.
   - **Settings is the Me tab** until the profile design is approved. "Your plan" was added there, so the goal can be changed.
-  - **Left out, because they can't work yet:** Pompon's voices (5.1), reminders (need a notifications package), account (6.2), past chats and live minutes (Phase 7), sending feedback (needs the backend), privacy policy and terms (Phase 8).
+  - **Left out, because they can't work yet:** Pompon's voices (5.1), account (6.2), past chats and live minutes (Phase 7), sending feedback (needs the backend), privacy policy and terms (Phase 8).
+  - **Reminders** (added later) are off until asked for, and only in the phone app: a browser can't show one once it is closed. At most one a day, never on a day already studied, and never about a missed day. The phone plans 14 days ahead, and opening the app plans again.
+  - **`flutter_local_notifications`** (approved) shows them, with `timezone`, which it needs. Reminders may come some minutes late, because an exact time needs an extra Android permission.
+  - **Still to do:** try the reminders on a real iPhone and Android phone.
   - **The log out and delete account sheets** are on the test bench, waiting for 6.2.
   - **The privacy page says that nothing leaves the device.** Change it with 5.4, 6.3 and 7.1.
 - [x] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
@@ -291,3 +298,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
 | 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
 | 2026-12-27 | Pompon's creator is credited in the app |
+| 2026-12-27 | Reminders in Settings, in the phone app: daily, words to review, and a streak about to end |
