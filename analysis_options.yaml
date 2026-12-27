@@ -12,6 +12,9 @@ include: package:flutter_lints/flutter.yaml
 analyzer:
   exclude:
     - build/**
+    # Written by build_runner: never edit these by hand.
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
     - android/**
     - ios/**
     - web/**

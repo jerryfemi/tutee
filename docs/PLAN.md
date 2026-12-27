@@ -14,14 +14,16 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Area | Decision |
 |---|---|
 | App | Flutter (Dart), one codebase for web, iOS and Android |
-| State | Riverpod |
+| State | Riverpod 3 with hooks (`hooks_riverpod`, `flutter_hooks`) and `@riverpod` code generation |
+| Models | Freezed + json_serializable for lesson content and screen state. Serverpod's generated models for accounts, saved progress and limits |
 | Navigation | go_router (real URLs on web) |
 | Look | Bleu Paris tokens: cobalt, coral, mint on sky white. Fredoka + Nunito. Squishy buttons on a solid edge. Same on every platform |
+| Icons | Solar by 480 Design (CC BY 4.0, credit required). Solid everywhere, two-tone at 40px and larger. Copied in one by one, no icon package |
 | Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool` and `visemes`). His orb rings show his state; no status text pills |
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
-| Backend | **Serverpod** (Dart), added in Phase 4. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
+| Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
 | Cost control | Per-user daily live-minute limits, set by tier (free / paid), enforced by the backend |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
 
@@ -31,22 +33,25 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 
 ```
 lib/
-  main.dart                 Starts Rive, then the app (backend client added in Phase 4)
+  main.dart                 Starts Rive, then the app (backend client added in Phase 6)
   app/
     app.dart                MaterialApp.router with the Tutee theme
     router.dart             All routes, including /dev/components
-    providers.dart          Riverpod providers: repositories, content, progress
+    providers.dart          @riverpod providers: repositories, content, progress
     theme.dart              ThemeData built from the tokens
     theme/tokens.dart       Colours, radius, spacing, motion, shadows (from the token file)
     theme/typography.dart   Fredoka and Nunito text styles
   core/
+    icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
     services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
     widgets/pompon/pompon.dart    Pompon (Rive), PomponController, mouth-shape names
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
+    widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
     widgets/                      AsyncView, SpeakerButton
   data/
-    models/                 Syllabus, Unit, Lesson, LessonItem, Exercise, RoleplayScenario,
+    models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
+                            Exercise (one class per drill type),
                             VocabCard (+ SrsState), UserProgress
     repositories/           Content (from assets) and progress (local now, backend later)
   domain/
@@ -59,6 +64,8 @@ assets/
   content/                  syllabus.json + one JSON file per unit
   audio/<level>/<unit>/     Pre-generated pronunciation audio
   rive/pompon.riv           Pompon
+  icons/solid, icons/duotone  One SVG per icon in each style
+  fonts/                    Fredoka and Nunito
 
 docs/
   PLAN.md                   This file: what to build, in what order
@@ -71,53 +78,77 @@ docs/
 - **Content is data.** New units are JSON files; no Dart changes needed.
 - **Screens never talk to storage directly.** They go through repositories, so moving progress to the backend changes one file.
 - **The tutor's behaviour lives in `TutorPromptBuilder`.**
+- **Hooks for anything with setup and cleanup** (controllers, animations, timers): `HookWidget`, or `HookConsumerWidget` when it also reads providers. Plain `ConsumerWidget` / `StatelessWidget` when there is nothing to clean up. Pompon's Rive loader is the exception: it stays a StatefulWidget because it owns several native objects.
+- **Write providers with `@riverpod`.** Use `@Riverpod(keepAlive: true)` only for things that must outlive a screen.
+- **Never edit `*.g.dart` or `*.freezed.dart`.** They are rewritten by build_runner.
 
 ---
 
-## 3. Phases
+## 3. Implementation steps
+
+Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
+**Next step: 2.2**
 
 ### Phase 1: Foundation (done)
-- [x] Architecture, models, repositories, providers, router
-- [x] Syllabus outline A1–C2 (`syllabus.json`)
-- [x] A1 Unit 1 sample content (too thin: to be rewritten, see CURRICULUM.md)
-- [x] Spaced-repetition scheduler with tests
-- [x] Tutor instructions builder
-- [x] French voice fallback picks a real French voice
+- [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
 
-### Phase 2: Design system and core screens (in progress)
-- [x] Bleu Paris tokens, Fredoka/Nunito, app theme
-- [x] Squishy button and icon button (press: 80 ms down, 160 ms spring back; reduce motion respected)
-- [x] Pompon in Rive, with controller for talking and mouth shapes
-- [x] Pompon orb: idle, listening, thinking, speaking
-- [x] Components test bench at `/dev/components`
-- [ ] Bundle Fredoka and Nunito as font files (offline, store-ready) instead of downloading them
-- [ ] Remaining components: chat bubble, word chip, phrase card, live caption, level stop, stat tile, text field, tab bar
-- [ ] App shell: phone tab bar (Home, Road, Practice, Me); phone layout centred on desktop
-- [ ] First-version screens: Welcome, Sign up, Log in, Meet Pompon + mic, Your level, Goal and daily time, Home, Road to B2, Lesson intro, Repeat after me, Role-play, Lesson complete, Live session (look only), Session summary, My words, Settings
-- [ ] Sheets: hint, word meaning, quit lesson, end session, "Help me say it"; mic-blocked screen
+### Phase 2: Design system and code setup (in progress)
+Done: colours, type, theme, squishy buttons, Pompon and his orb, test bench at `/dev/components`, hooks, `@riverpod`, Freezed.
 
-### Phase 3: Lessons that teach properly
-- [ ] Rewrite A1 Unit 1 to the CURRICULUM.md lesson structure (30–60 exercises per lesson)
-- [ ] Exercise player for the drill types in CURRICULUM.md, starting with the `model` ones, then word flash (`speedRound`), build it, fix it
-- [ ] Audio script (`tool/`): reads a unit JSON, generates every item in Pompon's chosen Gemini voice, saves to `assets/audio/...`
-- [ ] Lip-sync: mouth shapes from audio (e.g. `avatar_lipsync`), not from spelling
-- [ ] "Repeat after me": record with `record`, transcribe, compare word by word
-- [ ] Review screen with grade buttons; completed lesson items become review cards
-- [ ] Top 1,000 words packs and the question-words mini-lesson
+Only what Lesson 1 needs is built here. Other components are built in the phase that first uses them.
 
-### Phase 4: Backend (Serverpod)
-- [ ] Serverpod project next to the app (`tutee_server`, `tutee_client`), running locally with embedded Postgres
-- [ ] Sign up and log in (email + Google, Apple on iOS)
-- [ ] Progress and review cards saved on the server
-- [ ] Tiers and daily live-minute limits per user
-- [ ] Endpoint that hands out a single-session Gemini Live token after checking the limit
+- [x] **2.1 Icons and fonts.** Solar icons replace Material icons: solid for controls, two-tone at 40px and larger. Only the icons we use are in the project (`assets/icons/`), named in `core/icons/app_icons.dart`. Fredoka and Nunito are bundled in `assets/fonts/`.
+- [ ] **2.2 Phrase card and word chip.** Phrase card: label, French, pronunciation guide, play button. Word chip: good, retry, neutral. *Done when: both are on the test bench in every variant.*
+- [ ] **2.3 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). *Done when: all three are on the test bench, and long text wraps without clipping.*
+- [ ] **2.4 Answer pieces.** Option tile (default, selected, correct, try again), word tile for building sentences, text field with an accent-letter row (é è ê à ç ù), feedback panel ("Perfect" / "Almost"). Not in the design guide yet: add them to it. *Done when: every state is on the test bench, and right or wrong never relies on colour alone.*
+- [ ] **2.5 Waiting and error states.** Loading, empty and error with Pompon; keyboard focus ring. *Done when: `AsyncView` uses them everywhere.*
 
-### Phase 5: Live conversation with Pompon
-- [ ] Live session over Gemini Live using the token from Phase 4: always-on mic, interruptions, Pompon speaking with lip-sync
-- [ ] Transcript with gentle inline corrections; mistakes saved to the review deck
-- [ ] Session summary: minutes, mistakes, new words
+### Phase 3: One complete lesson
+Proves the lesson format before writing 50 more units in it.
 
-### Phase 6: Store release
+- [ ] **3.1 Write Lesson 1.** "Hello and goodbye" at full depth: 6-10 new items, 30-60 exercises, the six phases from CURRICULUM.md. Add a `pronunciation` field to lesson items. *Done when: `flutter test` passes on the file and a French speaker has checked it.*
+- [ ] **3.2 Lesson player.** Progress bar, one exercise at a time, check, feedback, next; missed ones return before the end; quit confirmation. *Done when: a lesson can be played start to finish with placeholder drills.*
+- [ ] **3.3 Pick and match drills.** `wordCard`, `multipleChoice`, `listenAndChoose`, `match`, `oddOneOut`.
+- [ ] **3.4 Word flash.** `speedRound`: 3-second timer, streak bonus, untimed option for people who need it.
+- [ ] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`.
+- [ ] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet.
+- [ ] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
+- [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
+
+### Phase 4: App shell and first-version screens
+- [ ] **4.1 Navigation.** Redesign the tab bar (the current design is a placeholder), then build Home, Road, Practice, Me; phone layout centred on desktop.
+- [ ] **4.2 Home.** One Continue button, today's plan, streak.
+- [ ] **4.3 Road.** Level stops, dotted road, level details, level-up animation.
+- [ ] **4.4 Review.** Due cards with again, hard, good, easy; My words with search.
+- [ ] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
+- [ ] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
+- [ ] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
+
+### Phase 5: Rest of Unit 1, Pompon's voice, speaking
+- [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5.
+- [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist.
+- [ ] **5.3 Lip-sync** from the audio, tested on the orb.
+- [ ] **5.4 Speech checking.** Transcribe what the learner said and show word chips.
+- [ ] **5.5 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
+- [ ] **5.6 Remaining drill screens** as those lessons need them.
+- [ ] **5.7 Question-words mini-lesson and the first word packs** of the top 1,000.
+
+### Phase 6: Backend (Serverpod)
+- [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
+- [ ] **6.2 Accounts.** Email and Google, plus Apple on iOS; connect the screens from 4.7.
+- [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
+- [ ] **6.4 Tiers and daily live-minute limits** per user.
+- [ ] **6.5 Live-session token endpoint** that checks the limit first.
+
+### Phase 7: Live conversation with Pompon
+- [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
+- [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
+- [ ] **7.3 "Help me say it"**, reconnecting, and the time-limit warning.
+- [ ] **7.4 Gentle corrections**; mistakes go to the review deck.
+- [ ] **7.5 Session summary** and mistake review.
+- [ ] **7.6 Unit role-plays** on the same screen.
+
+### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
 - [ ] App icons, splash screen, store screenshots, descriptions
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
@@ -125,6 +156,7 @@ docs/
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
 - [ ] Builds: Android on Windows; iOS needs a Mac with Xcode and an Apple Developer account
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
+- [ ] About screen: credit Solar icons (text in `assets/icons/CREDITS.txt`) and show the font licences
 - [ ] Rive file: hide the letter bubbles, confirm the licence, credit the creator if required
 
 ---
@@ -133,10 +165,13 @@ docs/
 
 ```bash
 flutter pub get
+dart run build_runner build      # writes *.g.dart and *.freezed.dart
 flutter run -d chrome          # web
 flutter run                    # a connected phone or emulator
 flutter test
 ```
+
+While coding, keep `dart run build_runner watch` running in a second terminal. It rewrites the generated files whenever you save a model or provider.
 
 Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see every component and Pompon's states.
 
@@ -155,3 +190,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 |---|---|
 | 2026-12-13 | First plan: foundation, Firebase-based backend, web only |
 | 2026-12-27 | Rewritten: web + iOS + Android, Serverpod instead of Firebase, Bleu Paris design system, Pompon in Rive, curriculum moved to CURRICULUM.md |
+| 2026-12-27 | New order: one complete lesson before the other screens. Added hooks, `@riverpod` and Freezed |
+| 2026-12-27 | Phases broken into numbered steps, each finished one at a time. Components moved to the phase that first uses them |
+| 2026-12-27 | Icons: Solar instead of Lucide. Step 2.1 done: icons and fonts bundled, `google_fonts` removed |

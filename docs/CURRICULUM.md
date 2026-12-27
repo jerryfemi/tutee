@@ -19,18 +19,18 @@ Every exercise in the app is one of these types. The `id` is the name used in th
 
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
-| `wordCard` | **Word card**: French, English, Pompon says it, example sentence | First exposure | *Pourquoi* = why. *Pourquoi tu ris ?* | planned |
-| `shadowing` | **Shadowing**: repeat right after Pompon, copying rhythm and melody | Pronunciation, intonation | Questions go **up** at the end | planned |
+| `wordCard` | **Word card**: French, English, Pompon says it, example sentence | First exposure | *Pourquoi* = why. *Pourquoi tu ris ?* | model |
+| `shadowing` | **Shadowing**: repeat right after Pompon, copying rhythm and melody | Pronunciation, intonation | Questions go **up** at the end | model |
 
 ### Hear and recognise
 
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
 | `listenAndChoose` | **Listen and pick**: hear French, choose the meaning or the words | Listening | Hear *quand*, pick "when" | model |
-| `speedRound` | **Word flash**: words flash up, tap the meaning within 3 seconds. Streak bonus for fast correct answers | Fast recall, fun | *jamais* → "never" in under 3 s | planned |
-| `soundAlike` | **Sound-alikes**: two words that sound the same or close; hear a sentence, pick which one | Fine listening | *où* (where) vs *ou* (or); *qui* vs *quoi* | planned |
-| `dictation` | **Dictation**: hear it, type it | Listening + spelling | *Pourquoi tu ris ?* | planned |
-| `oddOneOut` | **Odd one out**: which word doesn't belong? | Grouping, meaning | *comment, pourquoi, toujours, où* → *toujours* | planned |
+| `speedRound` | **Word flash**: words flash up, tap the meaning within 3 seconds. Streak bonus for fast correct answers | Fast recall, fun | *jamais* → "never" in under 3 s | model |
+| `soundAlike` | **Sound-alikes**: two words that sound the same or close; hear a sentence, pick which one | Fine listening | *où* (where) vs *ou* (or); *qui* vs *quoi* | model |
+| `dictation` | **Dictation**: hear it, type it | Listening + spelling | *Pourquoi tu ris ?* | model |
+| `oddOneOut` | **Odd one out**: which word doesn't belong? | Grouping, meaning | *comment, pourquoi, toujours, où* → *toujours* | model |
 
 ### Understand meaning
 
@@ -38,39 +38,39 @@ Every exercise in the app is one of these types. The `id` is the name used in th
 |---|---|---|---|---|
 | `multipleChoice` | **Multiple choice**: read a prompt, pick the answer | Recognition | "Asking a stranger's name?" | model |
 | `match` | **Match pairs**: tap French ↔ English, question ↔ answer, or opposites | Recall | *Où habites-tu ?* ↔ *À Lagos.* · *jamais* ↔ *toujours* | model |
-| `questionForAnswer` | **Which question?**: see the answer, pick or type the question word | Meaning in context | "___ ? — À huit heures." → *Quand* | planned |
+| `questionForAnswer` | **Which question?**: see the answer, pick or type the question word | Meaning in context | "___ ? — À huit heures." → *Quand* | model |
 
 ### Grammar and structure
 
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
 | `fillGap` | **Fill the gap**: type or pick the missing word | Form + meaning | *___ tu t'appelles ?* → *Comment* | model |
-| `buildSentence` | **Build it**: tap word tiles into the right order | Word order | *habites / où / tu / ?* → *Où tu habites ?* | planned |
-| `registerSort` | **Casual to formal**: sort versions of the same sentence | Register (tu/vous, spoken/written) | *Tu habites où ?* / *Où est-ce que tu habites ?* / *Où habites-tu ?* | planned |
-| `fixTheMistake` | **Fix it**: spot and correct the error | Common learner mistakes | *Qui est ton nom ?* → *Quel est ton nom ?* | planned |
-| `transform` | **Change it**: rewrite following a rule | Grammar patterns | *Je mange de la viande.* → *Je ne mange jamais de viande.* | planned |
-| `translate` | **Translate**: English → French (typed or tiles) | Production | "When does the train leave?" → *Quand est-ce que le train part ?* | planned |
+| `buildSentence` | **Build it**: tap word tiles into the right order | Word order | *habites / où / tu / ?* → *Où tu habites ?* | model |
+| `registerSort` | **Casual to formal**: sort versions of the same sentence | Register (tu/vous, spoken/written) | *Tu habites où ?* / *Où est-ce que tu habites ?* / *Où habites-tu ?* | model |
+| `fixTheMistake` | **Fix it**: spot and correct the error | Common learner mistakes | *Qui est ton nom ?* → *Quel est ton nom ?* | model |
+| `transform` | **Change it**: rewrite following a rule | Grammar patterns | *Je mange de la viande.* → *Je ne mange jamais de viande.* | model |
+| `translate` | **Translate**: English → French (typed or tiles) | Production | "When does the train leave?" → *Quand est-ce que le train part ?* | model |
 
 ### Speak
 
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
 | `repeatAfterMe` | **Say it back**: hear the phrase, record yourself, get word-by-word feedback | Pronunciation | *Enchanté* | model |
-| `sayIt` | **Say it in French**: see English, say the French | Spoken recall | "Where do you live?" → *Où tu habites ?* | planned |
-| `intonation` | **Make it a question**: same words, rising voice | Intonation | *Tu parles français.* → *Tu parles français ?* | planned |
-| `answerPompon` | **Answer Pompon**: he asks, you answer out loud | Spontaneous speaking | *Pourquoi tu apprends le français ?* → *Parce que…* | planned |
-| `interviewPompon` | **Interview Pompon**: ask him N questions using given words | Asking questions | 5 questions, 5 different question words | planned |
+| `sayIt` | **Say it in French**: see English, say the French | Spoken recall | "Where do you live?" → *Où tu habites ?* | model |
+| `intonation` | **Make it a question**: same words, rising voice | Intonation | *Tu parles français.* → *Tu parles français ?* | model |
+| `answerPompon` | **Answer Pompon**: he asks, you answer out loud | Spontaneous speaking | *Pourquoi tu apprends le français ?* → *Parce que…* | model |
+| `interviewPompon` | **Interview Pompon**: ask him N questions using given words | Asking questions | 5 questions, 5 different question words | model |
 
 ### Games and real life
 
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
-| `chatFill` | **Text chat**: a WhatsApp-style thread with gaps | Reading, informal French | *Salut ! Tu arrives ___ ?* → *quand* | planned |
-| `guessGame` | **Guess what Pompon is thinking of**: ask questions until you guess | Free questioning | *C'est quoi ? Où est-ce qu'on le trouve ?* | planned |
-| `detective` | **Mini mystery**: question suspects to solve a small case | Questions in a story | Who stole Pompon's croissant? *qui, où, quand, pourquoi* | planned |
+| `chatFill` | **Text chat**: a WhatsApp-style thread with gaps | Reading, informal French | *Salut ! Tu arrives ___ ?* → *quand* | model |
+| `guessGame` | **Guess what Pompon is thinking of**: ask questions until you guess | Free questioning | *C'est quoi ? Où est-ce qu'on le trouve ?* | model |
+| `detective` | **Mini mystery**: question suspects to solve a small case | Questions in a story | Who stole Pompon's croissant? *qui, où, quand, pourquoi* | model |
 | `roleplay` | **Role-play**: live voice scene with Pompon at the end of a unit | Real conversation | At the café, meeting someone at a party | model |
 
-**Adding a drill type:** add a row here, add it to `ExerciseType` in `lib/data/models/exercise.dart`, then build its screen.
+**Adding a drill type:** add a row here, add a constructor for it in `lib/data/models/exercise.dart`, run `dart run build_runner build`, then build its screen. The constructor name must match the `id`.
 
 ---
 
@@ -275,3 +275,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | Date | Change |
 |---|---|
 | 2026-12-23 | Created: drill catalogue (25 types), lesson and unit structure, all levels and units, side tracks, ideas inbox. Noted that A1 Unit 1 is a thin sample and must be rewritten to the new lesson structure. |
+| 2026-12-27 | All 25 drill types now have a data model (24 in `exercise.dart`, role-play in `roleplay_scenario.dart`). Screens still to build. |

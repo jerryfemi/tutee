@@ -1,0 +1,10 @@
+# Settings for the code generators (dart run build_runner build).
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # Nested models become plain maps too, not half-converted objects.
+          explicit_to_json: true
+          # Leave empty optional fields out of saved JSON.
+          include_if_null: false
