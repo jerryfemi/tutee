@@ -89,6 +89,9 @@ abstract final class AppMotion {
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
+  /// How long Pompon waves hello.
+  static const wave = Duration(seconds: 3);
+
   /// The streak screen: the number goes up, then today gets its tick.
   static const streakCount = Duration(milliseconds: 600);
   static const streakTick = Duration(milliseconds: 1000);
