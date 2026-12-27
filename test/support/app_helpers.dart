@@ -1,19 +1,20 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:tutee/app/app.dart';
 import 'package:tutee/app/providers.dart';
+import 'package:tutee/app/reminder_providers.dart';
 import 'package:tutee/app/router.dart';
-import 'package:tutee/app/theme.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/content_repository.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 
+import 'fake_notifications.dart';
 import 'lesson_helpers.dart';
 
 /// Reads the real course from the project folder.
@@ -60,6 +61,7 @@ Future<GoRouter> openApp(
   double textScale = 1,
   FakeAudio? audio,
   FakeRecording? recording,
+  FakeNotifications? notifications,
 }) async {
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
@@ -83,8 +85,11 @@ Future<GoRouter> openApp(
         recordingServiceProvider.overrideWithValue(
           recording ?? FakeRecording(),
         ),
+        notificationServiceProvider.overrideWithValue(
+          notifications ?? FakeNotifications(),
+        ),
       ],
-      child: MaterialApp.router(theme: AppTheme.light(), routerConfig: router),
+      child: TuteeApp(router: router),
     ),
   );
   await tester.pumpAndSettle();
