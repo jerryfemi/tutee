@@ -31,6 +31,16 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 - His orb shows his state (idle, listening, thinking, speaking). No status text pills.
 - Do not recolour him or put him on a busy background.
 
+## Waiting, empty and error
+- Anything that loads goes through `AsyncView`. It shows Pompon while it loads, when it fails, and when there is nothing in it.
+- Nothing shows for the first 300 ms, so quick loads don't flicker.
+- A short French line, one plain sentence in English, and at most one button.
+- Never show a technical error to a learner. It goes to the console.
+
+## Keyboard focus
+- A 3px ink-blue ring, 2px outside the control, only when the keyboard is in use.
+- `SquishyPressable` and the stock buttons already have it. Wrap other tappable things, such as list rows, in `FocusRing`.
+
 ## Motion
 Motion explains what happened. With "reduce motion" on, use a fade or no movement.
 
