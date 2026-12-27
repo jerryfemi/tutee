@@ -47,7 +47,9 @@ enum AppIcons {
   clock,
   search,
   settings,
-  edit;
+  edit,
+  leaf,
+  cup;
 
   String get solidAsset => 'assets/icons/solid/$name.svg';
   String get duotoneAsset => 'assets/icons/duotone/$name.svg';
