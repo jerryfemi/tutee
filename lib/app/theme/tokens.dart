@@ -89,6 +89,10 @@ abstract final class AppMotion {
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
+  /// The streak screen: the number goes up, then today gets its tick.
+  static const streakCount = Duration(milliseconds: 600);
+  static const streakTick = Duration(milliseconds: 1000);
+  static const confetti = Duration(milliseconds: 3200);
   static const levelUp = Duration(milliseconds: 1600);
   static const ease = Cubic(0.45, 0, 0.25, 1);
 }
