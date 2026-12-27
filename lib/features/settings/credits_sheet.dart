@@ -4,8 +4,7 @@ import '../../app/theme.dart';
 import '../../core/widgets/app_sheet.dart';
 import '../../core/widgets/squishy_button.dart';
 
-/// The people whose work is in the app. Their licences ask for this. Pompon's
-/// is still missing: see Phase 8 in docs/PLAN.md.
+/// The people whose work is in the app. Their licences ask for this.
 Future<void> showCreditsSheet(BuildContext context) => showAppSheet<void>(
   context,
   builder: (context) => Column(
@@ -24,6 +23,13 @@ Future<void> showCreditsSheet(BuildContext context) => showAppSheet<void>(
 );
 
 const _credits = [
+  (
+    'Pompon',
+    'Based on "Lip Sync/Visemes" by ElmerVergara, licensed under CC BY 4.0. '
+        'We added his reactions and show him without the background and '
+        'letters.\nrive.app/marketplace/28687-54254-lip-syncvisemes\n'
+        'creativecommons.org/licenses/by/4.0',
+  ),
   (
     'Icons',
     'Solar by 480 Design, licensed under CC BY 4.0. Some lines were made '
