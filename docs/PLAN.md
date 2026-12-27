@@ -56,7 +56,7 @@ lib/
     widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
-                                  TextLink, showAppSheet, showConfirmSheet, PhonePage,
+                                  TextLink, showAppSheet, showConfirmSheet, PhonePage, ChoiceRow, ChoiceTile,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
                                   showNotYetSheet, AppTabBar, BottomPanel,
                                   Celebration, ExampleCard
@@ -64,7 +64,8 @@ lib/
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
                             Exercise (one class per drill type),
-                            VocabCard (+ SrsState), UserProgress, LessonRun
+                            VocabCard (+ SrsState), UserProgress, LessonRun,
+                            LearnerPlan
     repositories/           Content (from assets) and progress (local now, backend later)
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
@@ -79,6 +80,8 @@ lib/
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
     shell/                        The four tabs around their screens
+    onboarding/                   The welcome, one file per step
+    plan/                         The learner's goal and minutes a day
     home/ road/ me/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
@@ -112,7 +115,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 4.5** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 4.6** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -162,7 +165,8 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **4.2 Home.** One Continue button, today's plan, streak.
   - **Continue opens the first unfinished lesson** in course order (`NextLesson`).
   - **Minutes are a guess:** 20 seconds per exercise (`LessonTime`).
-  - **Only real things are on the plan.** "Talk to Pompon" and "9 minutes left today" join when live calls (Phase 7) and the daily goal (4.5) exist.
+  - **Only real things are on the plan.** "Talk to Pompon" joins when live calls exist (Phase 7).
+  - **"9 minutes left today"** counts finished lessons and reviews against the daily goal.
 - [x] **4.3 Road.** Level stops, dotted road, level details, unit page, level-up animation.
   - **Units and lessons open in order.** A locked one says what comes first. Any level can be looked at. See `CourseMap`.
   - **Pompon walks to a new level** the next time the Road opens (`lastSeenLevel`).
@@ -173,7 +177,12 @@ Proves the lesson format before writing 50 more units in it.
   - **Hard and easy change the next date too,** not only later ones as in plain SM-2.
   - **A finished review counts for the streak.** The plan on Home still asks for a lesson.
   - **Still to do:** My words with search (the design isn't approved yet), Mistakes and Past chats (they need live calls).
-- [ ] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
+- [x] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
+  - **The first launch opens `/welcome`.** Learners with saved progress never see it.
+  - **Everyone starts at lesson 1,** whatever they say they know. The answer is saved (`LearnerPlan.start`) for the level check, which needs Pompon to hear them (Phase 7).
+  - **No target dates yet.** The design says B2 in 6 months at 20 minutes a day, but CURRICULUM.md counts 560-650 hours: over 4 years at that pace. See section 5.
+  - **No reminder yet:** it needs a notifications package.
+  - **"Your recordings stay on this device"** is on the first screen. Change it when speech is sent anywhere (5.4 and 7.1).
 - [ ] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
 - [ ] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
 
@@ -233,7 +242,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 
 ## 5. Open questions
 
-- How many hours a day can learners realistically study? Sets the target dates.
+- How many hours a day can learners realistically study? Sets the target dates. At 20 minutes a day, A2 takes about 1.5 years and B2 over 4, by the hours in CURRICULUM.md. The app shows no date until this is decided.
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Which Gemini voice is Pompon? Test a few before generating audio.
 - Free vs paid: how many live minutes a day on each tier?
@@ -265,3 +274,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.3 done: the Road, level details and the unit page replace the old course list |
 | 2026-12-27 | Step 4.1 done: a floating tab bar with a blue button that springs to the open tab |
 | 2026-12-27 | Step 4.4 done: the Practice tab and reviewing words. My words waits for its design to be approved |
+| 2026-12-27 | Step 4.5 done: the welcome. A first word out loud, then name, level, goal and minutes a day. Home and the Road use them |
