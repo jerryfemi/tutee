@@ -30,6 +30,13 @@ void main() {
     expect(await service.stop(), endsWith('.wav'));
   });
 
+  test('loudness goes from room noise to as loud as it gets', () {
+    expect(RecordingService.loudnessOf(-160), 0);
+    expect(RecordingService.loudnessOf(-25), 0.5);
+    expect(RecordingService.loudnessOf(0), 1);
+    expect(RecordingService.loudnessOf(double.nan), 0);
+  });
+
   test('no permission or no mic means false, never a crash', () async {
     expect(await RecordingService(_FakeRecorder(allowed: false)).start(),
         isFalse);

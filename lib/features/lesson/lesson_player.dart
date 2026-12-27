@@ -19,6 +19,7 @@ import 'drill_answers.dart';
 import 'drill_layout.dart';
 import 'drill_question.dart';
 import 'drill_text.dart';
+import 'drills/speaking/speaking_drill.dart';
 import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
 
@@ -65,12 +66,21 @@ class LessonPlayer extends HookConsumerWidget {
       turn.value++;
     }
 
-    void answer(AnswerGrade result) {
-      run.value = run.value.answer(exercise!.id, result, took: timer.elapsed);
+    void save(LessonRun updated) {
+      run.value = updated;
       unawaited(
-        ref.read(progressProvider.notifier).saveLessonRun(lesson, run.value),
+        ref.read(progressProvider.notifier).saveLessonRun(lesson, updated),
       );
-      exercise.isCard ? next() : grade.value = result;
+    }
+
+    void answer(AnswerGrade result) {
+      save(run.value.answer(exercise!.id, result, took: timer.elapsed));
+      exercise.isScored ? grade.value = result : next();
+    }
+
+    void skip() {
+      save(run.value.skip(exercise!.id, took: timer.elapsed));
+      next();
     }
 
     Future<void> leave() async {
@@ -98,8 +108,8 @@ class LessonPlayer extends HookConsumerWidget {
     final answered = grade.value != null;
     // A fresh drill each turn, even when the same one returns.
     final drillKey = ValueKey(turn.value);
-    // Screens of their own on blue. The rest share Pompon's layout.
-    final blueDrill = switch (exercise) {
+    // Drills with a screen of their own. The rest share Pompon's layout.
+    final ownScreen = switch (exercise) {
       WordCardExercise() when item != null => WordCard(
         key: drillKey,
         item: item,
@@ -113,12 +123,19 @@ class LessonPlayer extends HookConsumerWidget {
         exercise: exercise,
         onAnswer: answer,
       ),
+      _ when exercise.isSpoken => SpeakingDrill(
+        key: drillKey,
+        exercise: exercise,
+        item: item,
+        onDone: () => answer(AnswerGrade.correct),
+        onSkip: skip,
+      ),
       _ => null,
     };
-    final onBlue = blueDrill != null;
+    final onBlue = ownScreen is WordCard || ownScreen is WordFlash;
 
     final drill =
-        blueDrill ??
+        ownScreen ??
         DrillLayout(
           label: drillLabel(exercise),
           question: DrillQuestion(

@@ -4,6 +4,7 @@ import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/text/french_text.dart';
 import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/waveform.dart';
 import '../../data/models/models.dart';
 
 /// What Pompon asks, inside his speech bubble.
@@ -29,13 +30,10 @@ class DrillQuestion extends StatelessWidget {
     final text = switch (exercise) {
       ListenAndChooseExercise() || DictationExercise() => null,
       OddOneOutExercise() => "Which one doesn't belong?",
-      ShadowingExercise(:final french) => french,
       MultipleChoiceExercise(:final prompt) ||
-      MatchExercise(:final prompt) ||
-      RepeatAfterMeExercise(:final prompt) => prompt,
+      MatchExercise(:final prompt) => prompt,
       BuildSentenceExercise(:final english) ||
-      TranslateExercise(:final english) ||
-      SayItExercise(:final english) => english,
+      TranslateExercise(:final english) => english,
       FixTheMistakeExercise(:final wrong, :final options) =>
         options.isEmpty ? wrong : 'One word is off. Tap it.',
       _ => 'This drill is still being built.',
@@ -60,7 +58,7 @@ class DrillQuestion extends StatelessWidget {
             onPressed: () => onListen(slow: true),
           )
         else
-          const Flexible(child: _Waveform()),
+          const Flexible(child: Waveform()),
       ],
     );
   }
@@ -107,36 +105,6 @@ class _GapSentence extends StatelessWidget {
         ],
       ),
       style: AppText.frenchSmall,
-    );
-  }
-}
-
-/// Decoration beside the play button, not the real sound.
-class _Waveform extends StatelessWidget {
-  const _Waveform();
-
-  static const _heights = [
-    10.0, 22.0, 34.0, 18.0, 40.0, 26.0, 14.0, 30.0, 20.0, 36.0, 12.0, 24.0, //
-  ];
-
-  @override
-  Widget build(BuildContext context) {
-    return FittedBox(
-      fit: BoxFit.scaleDown,
-      child: Row(
-        children: [
-          for (final height in _heights)
-            Container(
-              width: 7,
-              height: height,
-              margin: const EdgeInsets.only(right: AppSpace.xs),
-              decoration: BoxDecoration(
-                color: AppColors.primary,
-                borderRadius: BorderRadius.circular(AppRadius.full),
-              ),
-            ),
-        ],
-      ),
     );
   }
 }

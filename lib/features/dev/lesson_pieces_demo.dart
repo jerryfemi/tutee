@@ -10,6 +10,7 @@ import '../../core/widgets/speech_bubble.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/text_link.dart';
 import '../../data/models/models.dart';
+import '../lesson/drills/speaking/speaking_drill.dart';
 import '../lesson/drills/word_flash.dart';
 
 /// The lesson player's own pieces: Pompon asking, the progress bar and the
@@ -96,6 +97,26 @@ class LessonPiecesDemo extends HookWidget {
               secondsPerWord: 3,
             ),
             onAnswer: (_) {},
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        Container(
+          height: 640,
+          padding: const EdgeInsets.only(top: AppSpace.md),
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(
+            color: AppColors.primarySoft,
+            borderRadius: BorderRadius.circular(AppRadius.lg),
+          ),
+          child: SpeakingDrill(
+            exercise: const RepeatAfterMeExercise(
+              id: 'demo-say',
+              prompt: 'Listen, then say it.',
+              answer: 'Bonsoir, madame.',
+            ),
+            item: null,
+            onDone: () {},
+            onSkip: () {},
           ),
         ),
         const SizedBox(height: AppSpace.md),

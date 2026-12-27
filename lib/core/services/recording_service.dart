@@ -3,6 +3,8 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:record/record.dart';
 
+import '../../app/theme.dart';
+
 /// Records the learner so they can hear themselves back. Play the result with
 /// AudioService.playRecording.
 ///
@@ -35,6 +37,18 @@ class RecordingService {
       return false;
     }
   }
+
+  /// How loud the learner is while recording, from 0 to 1.
+  Stream<double> get loudness => _recorder
+      .onAmplitudeChanged(AppMotion.soundLevel)
+      .map((a) => loudnessOf(a.current));
+
+  /// Quieter than [_silence] decibels is room noise; 0 is as loud as it gets.
+  @visibleForTesting
+  static double loudnessOf(double decibels) => decibels.isNaN
+      ? 0
+      : (1 - decibels / _silence).clamp(0.0, 1.0);
+  static const _silence = -50.0;
 
   /// Stops, and says where the recording is. Null when there isn't one.
   Future<String?> stop() async {

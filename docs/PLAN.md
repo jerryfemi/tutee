@@ -100,7 +100,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 3.6** (the logic behind 3.6 and 3.7 is ready. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 3.7** (the logic behind it is ready. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -126,17 +126,17 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **3.2 Lesson player.** Progress bar, one exercise at a time, check, feedback, next; missed ones return before the end; quit confirmation. *Done when: a lesson can be played start to finish with placeholder drills.*
   - **A miss goes to the back and returns until it is right.** The progress bar only counts right answers.
   - **The place is saved after every answer** (`LessonRun`, inside `UserProgress`).
-  - **`StandInAnswers` holds the place of each drill** until step 3.6 replaces it.
+  - **`StandInAnswers` holds the place of each drill** until its screen is built. Lesson 1 no longer needs it.
 - **Logic for 3.3 to 3.7** (ready and tested; 3.3 uses it). The rules:
   - **Matching:** one slip passes. Two or more, and it comes back later.
   - **Word flash:** a point per right answer, two from the third in a row. Two thirds right passes. Untimed practice earns the same points.
-  - **Score:** percent right first time. Cards and skipped drills don't count.
+  - **Score:** percent right first time. Cards, skipped drills and speaking don't count. Speaking joins when Pompon can check it (Phase 5).
   - **Minutes:** real time, at most one minute per exercise, in case the learner walks away.
   - **Review cards:** every item, first due the next day. Missed ones start out harder. Playing a lesson again never resets a card.
 - [x] **3.3 Pick and match drills.** `wordCard`, `multipleChoice`, `listenAndChoose`, `match`, `oddOneOut`. The player now has the approved lesson look: see "Lessons" in DESIGN.md.
 - [x] **3.4 Word flash.** `speedRound`: 3-second timer, streak bonus, untimed option for people who need it. The choice is remembered, a screen reader turns the timer off, and words wait while the learner is away.
 - [x] **3.5 Write and build drills.** `fillGap`, `buildSentence`, `dictation`, `translate`, `fixTheMistake`. Drills with options are tapped; without, they are typed.
-- [ ] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet.
+- [x] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet. *Still to do: try recording on a real iPhone and Android phone.*
 - [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
 - [ ] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
@@ -232,3 +232,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 3.4 done: Word flash, with a timer that can be turned off. Passing a drill with a slip now says "Well done!", not "Perfect!" |
 | 2026-12-27 | Step 3.5 done: fill the gap, build it, write what you hear, translate and fix it. `fixTheMistake` has `options` to pick the right word from |
 | 2026-12-27 | Pompon has reactions, added to his Rive file by `tool/pompon/`. Sad and happy are in the leave question, oops in the error screen |
+| 2026-12-27 | Step 3.6 done: speaking drills. Listen, record, compare with Pompon, and decide for yourself. The mic stops when the app is left, and every one can be skipped |

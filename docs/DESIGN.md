@@ -29,6 +29,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Blue screens** are for meeting a word and for Word flash.
 - **Feedback** appears under the answers with the Next button. Pompon steps aside to make room, as he does for the keyboard when the answer is typed.
 - **The progress bar has one part per phase** of the lesson.
+- **Speaking:** the learner compares their take with Pompon's and decides. Never call it right or wrong: nothing checks it yet. The mic button is coral only while it records.
 - New words and listening drills play by themselves, and can be played slower.
 
 ## Icons

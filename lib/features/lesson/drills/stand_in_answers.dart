@@ -6,7 +6,7 @@ import '../../../core/widgets/squishy_button.dart';
 import '../../../data/models/models.dart';
 
 /// Holds the place of a drill that isn't built yet: it shows the answer, and
-/// the learner says how it went. Step 3.6 in docs/PLAN.md replaces it.
+/// the learner says how it went.
 class StandInAnswers extends StatelessWidget {
   const StandInAnswers({
     super.key,

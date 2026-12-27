@@ -21,7 +21,8 @@ const _lesson = Lesson(
     Exercise.wordCard(id: 'card', itemId: 'merci'),
     Exercise.dictation(id: 'a', answer: 'Merci', itemId: 'merci'),
     Exercise.dictation(id: 'b', answer: 'Salut', itemId: 'salut'),
-    Exercise.sayIt(id: 'c', english: 'Hi', answer: 'Salut', itemId: 'salut'),
+    Exercise.translate(
+        id: 'c', english: 'Hi', answer: 'Salut', itemId: 'salut'),
   ],
 );
 
@@ -38,6 +39,11 @@ void main() {
     test('counts what was right first time, without cards', () {
       expect(run.isFinished(_lesson), isTrue);
       expect(run.score(_lesson), 67); // a and c, out of a, b and c
+    });
+
+    test('speaking is not scored, because nothing checks it yet', () {
+      const say = Exercise.sayIt(id: 's', english: 'Hi', answer: 'Salut');
+      expect(say.isScored, isFalse);
     });
 
     test('a skipped drill is done but not scored', () {

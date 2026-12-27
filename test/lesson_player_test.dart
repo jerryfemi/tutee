@@ -61,6 +61,7 @@ void main() {
       overrides: [
         unitProvider(unit.id).overrideWith((_) async => unit),
         audioServiceProvider.overrideWithValue(audio),
+        recordingServiceProvider.overrideWithValue(FakeRecording()),
       ],
       child: MaterialApp.router(theme: AppTheme.light(), routerConfig: router),
     ));
