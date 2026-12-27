@@ -3,6 +3,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
 import '../../app/theme.dart';
+import '../../core/icons/app_icons.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
@@ -47,7 +48,7 @@ class TutorScreen extends HookConsumerWidget {
               const SizedBox(height: AppSpace.xl),
               const SquishyButton(
                 label: 'Start conversation',
-                icon: Icons.mic_rounded,
+                icon: AppIcons.mic,
                 onPressed: null, // enabled once live sessions are connected
               ),
               const SizedBox(height: AppSpace.xl),
