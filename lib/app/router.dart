@@ -1,11 +1,15 @@
+import 'dart:async';
+
 import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../data/models/models.dart';
 import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
 import '../features/me/me_screen.dart';
+import '../features/onboarding/onboarding_screen.dart';
 import '../features/review/practice_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/road/level_screen.dart';
@@ -13,6 +17,7 @@ import '../features/road/road_screen.dart';
 import '../features/shell/tab_shell.dart';
 import '../features/tutor/tutor_screen.dart';
 import '../features/unit/unit_screen.dart';
+import 'providers.dart';
 
 /// All routes. On Flutter web these become real URLs, e.g.
 /// /unit/a1-u01/lesson/a1-u01-l1
@@ -26,13 +31,17 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => TabShell(shell: shell),
       branches: [
-        _tab('/', const HomeScreen()),
+        _tab('/', const HomeScreen(), redirect: _welcome),
         _tab('/road', const RoadScreen()),
         _tab('/practice', const PracticeScreen()),
         _tab('/me', const MeScreen()),
       ],
     ),
     // Everything below covers the tab bar.
+    GoRoute(
+      path: '/welcome',
+      builder: (context, state) => const OnboardingScreen(),
+    ),
     GoRoute(
       path: '/road/:level',
       // An unknown level goes back to the whole road.
@@ -70,9 +79,34 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
   ],
 );
 
-StatefulShellBranch _tab(String path, Widget screen) => StatefulShellBranch(
-  routes: [GoRoute(path: path, builder: (context, state) => screen)],
+StatefulShellBranch _tab(
+  String path,
+  Widget screen, {
+  GoRouterRedirect? redirect,
+}) => StatefulShellBranch(
+  routes: [
+    GoRoute(
+      path: path,
+      redirect: redirect,
+      builder: (context, state) => screen,
+    ),
+  ],
 );
+
+/// Someone new meets Pompon before they see Home.
+FutureOr<String?> _welcome(BuildContext context, GoRouterState state) {
+  final container = ProviderScope.containerOf(context, listen: false);
+  String? to(UserProgress progress) => progress.isNew ? '/welcome' : null;
+
+  // Straight away when it is known, so Home doesn't blink.
+  if (container.read(progressProvider).value case final progress?) {
+    return to(progress);
+  }
+  return container
+      .read(progressProvider.future)
+      // Home says so when progress can't be read.
+      .then<String?>(to, onError: (_) => null);
+}
 
 /// "/road/a1" is about A1.
 CefrLevel? _level(GoRouterState state) =>
