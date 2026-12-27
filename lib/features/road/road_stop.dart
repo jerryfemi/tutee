@@ -4,6 +4,7 @@ import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../domain/course/course_map.dart';
+import 'dashed_ring.dart';
 
 /// One level on the road: a round button, with a tick or a lock.
 class RoadStop extends StatelessWidget {
@@ -11,6 +12,7 @@ class RoadStop extends StatelessWidget {
     super.key,
     required this.level,
     required this.state,
+    this.isGoal = false,
     required this.onPressed,
   });
 
@@ -19,6 +21,10 @@ class RoadStop extends StatelessWidget {
   /// Not always [level]'s own: a new level lights up only once Pompon gets
   /// there.
   final CourseState state;
+
+  /// The level the learner wants to reach: a flag and a dashed ring, until
+  /// they are there.
+  final bool isGoal;
   final VoidCallback onPressed;
 
   /// Including the halo of the current stop.
@@ -28,6 +34,7 @@ class RoadStop extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final goalAhead = isGoal && state == CourseState.later;
     final (face, edge, content, badge) = switch (state) {
       CourseState.done => (
         AppColors.successStrong,
@@ -41,6 +48,12 @@ class RoadStop extends StatelessWidget {
         AppColors.onPrimary,
         null,
       ),
+      CourseState.later when isGoal => (
+        AppColors.surface,
+        AppColors.accentSoftEdge,
+        AppColors.accentText,
+        AppIcons.goal,
+      ),
       CourseState.later => (
         AppColors.surface,
         AppColors.iconButtonEdge,
@@ -53,6 +66,7 @@ class RoadStop extends StatelessWidget {
       CourseState.now => 'you are here',
       CourseState.later => 'locked',
     };
+    final goal = isGoal ? ', your goal' : '';
 
     return SizedBox.square(
       dimension: size,
@@ -69,9 +83,11 @@ class RoadStop extends StatelessWidget {
                 ),
               ),
             ),
+          if (goalAhead)
+            const Positioned.fill(child: CustomPaint(painter: DashedRing())),
           SquishyPressable(
             onPressed: onPressed,
-            semanticLabel: '${level.code.code}, ${level.summary.name}, $status',
+            semanticLabel: '${level.code.code}, ${level.summary.name}, $status$goal',
             face: face,
             edgeColor: edge,
             borderRadius: BorderRadius.circular(AppRadius.full),
@@ -100,16 +116,18 @@ class RoadStop extends StatelessWidget {
                   width: _badge,
                   height: _badge,
                   decoration: BoxDecoration(
-                    color: AppColors.surface,
+                    color: goalAhead ? AppColors.accentSoft : AppColors.surface,
                     shape: BoxShape.circle,
                     border: Border.all(color: AppColors.border, width: 2),
                   ),
                   child: AppIcon(
                     badge,
                     size: 16,
-                    color: state == CourseState.done
-                        ? AppColors.successStrong
-                        : AppColors.textMuted,
+                    color: switch (state) {
+                      CourseState.done => AppColors.successStrong,
+                      _ when goalAhead => AppColors.accentText,
+                      _ => AppColors.textMuted,
+                    },
                   ),
                 ),
               ),
