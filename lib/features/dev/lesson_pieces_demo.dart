@@ -9,6 +9,8 @@ import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/speech_bubble.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/text_link.dart';
+import '../../data/models/models.dart';
+import '../lesson/drills/word_flash.dart';
 
 /// The lesson player's own pieces: Pompon asking, the progress bar and the
 /// quit question.
@@ -18,6 +20,7 @@ class LessonPiecesDemo extends HookWidget {
   @override
   Widget build(BuildContext context) {
     final step = useState(3);
+    final flash = useState(0);
     final parts = [
       for (var i = 0; i < 6; i++) ((step.value - i * 2) / 2).clamp(0.0, 1.0),
     ];
@@ -75,6 +78,31 @@ class LessonPiecesDemo extends HookWidget {
               ),
             ],
           ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        Container(
+          height: 640,
+          padding: const EdgeInsets.only(top: AppSpace.md),
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(
+            color: AppColors.primary,
+            borderRadius: BorderRadius.circular(AppRadius.lg),
+          ),
+          child: WordFlash(
+            key: ValueKey(flash.value),
+            exercise: const SpeedRoundExercise(
+              id: 'demo',
+              pairs: {'Merci': 'Thank you', 'Salut': 'Hi', 'Oui': 'Yes'},
+              secondsPerWord: 3,
+            ),
+            onAnswer: (_) {},
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        SquishyButton(
+          label: 'Start Word flash again',
+          variant: SquishyVariant.soft,
+          onPressed: () => flash.value++,
         ),
       ],
     );
