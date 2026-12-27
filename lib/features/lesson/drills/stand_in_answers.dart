@@ -6,7 +6,7 @@ import '../../../core/widgets/squishy_button.dart';
 import '../../../data/models/models.dart';
 
 /// Holds the place of a drill that isn't built yet: it shows the answer, and
-/// the learner says how it went. Steps 3.4 to 3.6 in docs/PLAN.md replace it.
+/// the learner says how it went. Steps 3.5 and 3.6 in docs/PLAN.md replace it.
 class StandInAnswers extends StatelessWidget {
   const StandInAnswers({
     super.key,
@@ -27,12 +27,7 @@ class StandInAnswers extends StatelessWidget {
         onPressed: () => onAnswer(AnswerGrade.correct),
       );
     }
-    final answer = switch (exercise) {
-      SpeedRoundExercise(:final pairs) => [
-        for (final MapEntry(:key, :value) in pairs.entries) '$key: $value',
-      ].join('\n'),
-      _ => exercise.correctAnswers.firstOrNull,
-    };
+    final answer = exercise.correctAnswers.firstOrNull;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
