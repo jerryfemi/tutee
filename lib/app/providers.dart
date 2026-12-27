@@ -74,6 +74,12 @@ class ProgressNotifier extends _$ProgressNotifier {
     await ref.read(progressRepositoryProvider).saveProgress(updated);
     if (finished) await cards.addLesson(lesson, run, now: now);
   }
+
+  Future<void> setUntimedWordFlash(bool untimed) async {
+    final updated = (await future).copyWith(untimedWordFlash: untimed);
+    state = AsyncData(updated);
+    await ref.read(progressRepositoryProvider).saveProgress(updated);
+  }
 }
 
 /// Every review card the learner has.
