@@ -13,6 +13,7 @@ import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
 import '../features/onboarding/onboarding_screen.dart';
+import '../features/reminders/reminders_screen.dart';
 import '../features/review/practice_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/road/level_screen.dart';
@@ -79,6 +80,7 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       builder: (context, state) => const ReviewScreen(),
     ),
     for (final (page, screen) in const [
+      ('reminders', RemindersScreen()),
       ('sound', SoundScreen()),
       ('privacy', PrivacyScreen()),
       ('help', HelpScreen()),
