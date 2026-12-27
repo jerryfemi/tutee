@@ -5,9 +5,11 @@ import '../../../../core/icons/app_icons.dart';
 import '../../../../core/text/french_text.dart';
 import '../../../../core/widgets/squishy_button.dart';
 import '../../../../core/widgets/waveform.dart';
+import '../../../../data/models/speech_check.dart';
+import 'checked_words.dart';
 
-/// Pompon's version and the learner's, one above the other. The learner
-/// decides if it sounds right: nothing scores them yet.
+/// Pompon's version and the learner's, one above the other. Without a [check]
+/// the learner decides if it sounds right.
 class CompareTakes extends StatelessWidget {
   const CompareTakes({
     super.key,
@@ -17,6 +19,7 @@ class CompareTakes extends StatelessWidget {
     required this.onPlayMine,
     required this.onAgain,
     required this.onDone,
+    this.check,
   });
 
   final String french;
@@ -25,11 +28,16 @@ class CompareTakes extends StatelessWidget {
   final VoidCallback onPlayMine;
   final VoidCallback onAgain;
   final VoidCallback onDone;
+  final SpeechCheck? check;
 
   @override
   Widget build(BuildContext context) {
     return Column(
       children: [
+        if (check case final check?) ...[
+          CheckedWords(check),
+          const SizedBox(height: AppSpace.lg),
+        ],
         _Take(
           title: 'Pompon',
           detail: french.withFrenchSpacing,
@@ -60,7 +68,10 @@ class CompareTakes extends StatelessWidget {
             ),
             const SizedBox(width: AppSpace.md),
             Expanded(
-              child: SquishyButton(label: 'Sounds good', onPressed: onDone),
+              child: SquishyButton(
+                label: check == null ? 'Sounds good' : 'Next',
+                onPressed: onDone,
+              ),
             ),
           ],
         ),

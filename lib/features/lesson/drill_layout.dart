@@ -6,6 +6,7 @@ import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/lip_sync/use_lip_sync.dart';
 import '../../core/widgets/bottom_panel.dart';
+import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/size_to_space.dart';
@@ -22,12 +23,16 @@ class DrillLayout extends HookConsumerWidget {
     required this.question,
     required this.answers,
     required this.compact,
+    this.reaction = PomponReaction.none,
   });
 
   final String label;
   final Widget question;
   final Widget answers;
   final bool compact;
+
+  /// How Pompon feels about it.
+  final PomponReaction reaction;
 
   static const _tallest = 240.0;
   static const _smallest = 72.0;
@@ -40,6 +45,10 @@ class DrillLayout extends HookConsumerWidget {
     final pomponKey = useMemoized(GlobalKey.new);
     final controller = usePomponController();
     useLipSync(controller, ref.watch(audioServiceProvider).speaking);
+    useEffect(() {
+      controller.reaction = reaction;
+      return null;
+    }, [reaction]);
 
     Widget pompon(double height) => ExcludeSemantics(
       child: StandingPompon(

@@ -23,6 +23,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
+| Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
 | Cost control | Per-user daily live-minute limits, set by tier (free / paid), enforced by the backend |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
@@ -50,6 +51,7 @@ lib/
     lip_sync/use_lip_sync.dart    Hook: moves a Pompon's mouth with `speaking`
     lip_sync/                     Mouth shapes from French spelling, and their timing
     services/recording_service.dart  Records the learner; nothing leaves the device
+    services/speech_checker.dart  What will mark each spoken word (5.4)
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
     widgets/pompon/pompon.dart    Pompon (Rive)
     widgets/pompon/pompon_controller.dart  PomponController, his reactions, mouth-shape names
@@ -208,7 +210,12 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5.
 - [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist.
 - [ ] **5.3 Lip-sync** from the audio, tested on the orb. *A first version is in: `useLipSync` guesses the shapes from the spelling, and the timing from the voice. This step replaces `mouthShapesFor` with shapes timed from Pompon's recordings; the rest stays.*
-- [ ] **5.4 Speech checking.** Transcribe what the learner said and show word chips.
+- [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
+  - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
+  - **First, a test on real recordings:** does Azure mark a beginner's French fairly? It gives French words a score, but doesn't name the sound that went wrong.
+  - **Then connect it.** The key stays on the backend, so this needs 6.1 and an endpoint with a daily limit like 6.5.
+  - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because recordings leave the device.
+- [ ] **5.4b Intonation.** Draw the melody of the learner's voice over Pompon's, so they see where his rises. Worked out on the device from the two recordings. Needs his recorded voice (5.2). Used by `shadowing` and `intonation`.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
@@ -225,7 +232,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
 - [ ] **7.3 "Help me say it"**, reconnecting, and the time-limit warning.
-- [ ] **7.4 Gentle corrections**; mistakes go to the review deck.
+- [ ] **7.4 Gentle corrections.** Pompon corrects the one or two things that matter most and keeps the conversation going; mistakes go to the review deck. *Words and grammar first. Test how well he hears accents before he comments on them.*
 - [ ] **7.5 Session summary** and mistake review.
 - [ ] **7.6 Unit role-plays** on the same screen.
 
@@ -296,5 +303,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
 | 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
 | 2026-12-27 | Pompon's creator is credited in the app |
+| 2026-12-27 | Speech checking decided: a real checker for words in lessons, the melody of the voice for intonation, one or two corrections in live calls. The result screen is built, not connected |
 | 2026-12-27 | Pompon's mouth moves when he speaks in lessons, from the spelling until 5.3 |
 | 2026-12-27 | Fixed: Home and the Road didn't load in debug builds for the web, Pompon stayed still when something failed, and "Try again" didn't reload what failed |
