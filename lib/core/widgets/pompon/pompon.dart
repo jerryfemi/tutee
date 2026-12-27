@@ -82,8 +82,11 @@ class PomponController extends ChangeNotifier {
 ///
 /// File: assets/rive/pompon.riv (state machine "State Machine 1"), with two
 /// data-binding properties: `talkPoseBool` (bool) and `visemes` (enum).
-/// Before release: hide the letter bubbles drawn around him in the Rive
-/// editor, and check the file's licence (credit the creator if it's CC BY).
+/// Before release: check the file's licence (credit the creator if it's
+/// CC BY).
+///
+/// The file also draws a pink square and a ring of letter buttons around him.
+/// Only Pompon is shown: see [_PomponRiveController] and the round clip below.
 class Pompon extends StatefulWidget {
   const Pompon({super.key, this.controller, this.size = 240});
 
@@ -103,7 +106,7 @@ class Pompon extends StatefulWidget {
 
 class _PomponState extends State<Pompon> {
   rive.File? _file;
-  rive.RiveWidgetController? _rive;
+  _PomponRiveController? _rive;
   rive.ViewModelInstanceBoolean? _talk;
   rive.ViewModelInstanceEnum? _visemes;
   bool _failed = false;
@@ -122,12 +125,7 @@ class _PomponState extends State<Pompon> {
         riveFactory: Pompon.renderer,
       );
       if (file == null) throw StateError('Could not read ${Pompon.asset}');
-      final controller = rive.RiveWidgetController(
-        file,
-        stateMachineSelector: rive.StateMachineSelector.byName(
-          Pompon.stateMachine,
-        ),
-      );
+      final controller = _PomponRiveController(file);
       final vm = controller.viewModelInstance;
       if (!mounted) {
         // The controller also disposes the view model it bound (rive 0.15).
@@ -188,9 +186,46 @@ class _PomponState extends State<Pompon> {
     return SizedBox.square(
       dimension: widget.size,
       child: controller != null
-          ? rive.RiveWidget(controller: controller, fit: rive.Fit.contain)
+          // The letters are buttons, so touches must not reach them.
+          ? IgnorePointer(
+              child: ClipOval(
+                child: rive.RiveWidget(
+                  controller: controller,
+                  keyboardFocus: false,
+                ),
+              ),
+            )
           : _Placeholder(failed: _failed),
     );
+  }
+}
+
+/// Draws the part of the Rive artboard that holds Pompon, without its pink
+/// background.
+base class _PomponRiveController extends rive.RiveWidgetController {
+  _PomponRiveController(super.file)
+    : super(
+        stateMachineSelector: rive.StateMachineSelector.byName(
+          Pompon.stateMachine,
+        ),
+      ) {
+    // The pink square is the artboard's own fill, so an artboard with no size
+    // has none. Its contents keep their size and place.
+    artboard.width = 0;
+    artboard.height = 0;
+  }
+
+  // In artboard units, measured from the drawing: the circle around Pompon
+  // that leaves out the letters but has room for his hands when he talks.
+  static const _center = Offset(249, 282.5);
+  static const _radius = 267.0;
+
+  @override
+  void paint(rive.Renderer renderer, Size size, double paintPixelRatio) {
+    // With no artboard size to fit, Rive leaves the placing to us.
+    renderer.scale(size.shortestSide / (_radius * 2));
+    renderer.translate(_radius - _center.dx, _radius - _center.dy);
+    super.paint(renderer, size, paintPixelRatio);
   }
 }
 
@@ -206,8 +241,8 @@ class _Placeholder extends StatelessWidget {
       label: 'Pompon',
       child: Center(
         child: FractionallySizedBox(
-          widthFactor: 0.6,
-          heightFactor: 0.6,
+          widthFactor: 0.75,
+          heightFactor: 0.75,
           child: DecoratedBox(
             decoration: BoxDecoration(
               color: failed
