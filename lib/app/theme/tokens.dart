@@ -14,6 +14,7 @@ abstract final class AppColors {
   static const accent = Color(0xFFFF6B5B); // coral: text on it must be [text]
   static const accentEdge = Color(0xFFD9463A);
   static const accentSoft = Color(0xFFFFE6E3);
+  static const accentSoftEdge = Color(0xFFFFC9C2);
   static const accentText = Color(0xFFB42A1C);
 
   static const success = Color(0xFF22C99A); // decoration only, never text
@@ -44,6 +45,7 @@ abstract final class AppColors {
 }
 
 abstract final class AppRadius {
+  static const xs = 6.0;
   static const sm = 12.0;
   static const md = 20.0;
   static const lg = 28.0;
@@ -75,6 +77,8 @@ abstract final class AppMotion {
   static const listeningBreathe = Duration(milliseconds: 2400);
   static const thinkingRotate = Duration(milliseconds: 3000);
   static const tickPop = Duration(milliseconds: 300);
+  /// How long a pair that doesn't fit stays marked.
+  static const missedPair = Duration(milliseconds: 700);
   static const progress = Duration(milliseconds: 400);
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
@@ -93,5 +97,8 @@ abstract final class AppShadows {
 
 abstract final class AppLayout {
   static const phoneWidth = 390.0;
+
+  /// Lessons stay phone-shaped on a wide screen.
+  static const lesson = 480.0;
   static const desktopMaxContent = 1240.0;
 }

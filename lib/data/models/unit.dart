@@ -40,6 +40,10 @@ abstract class Lesson with _$Lesson {
     required String title,
     required List<LessonItem> items,
     required List<Exercise> exercises,
+
+    /// How many exercises each phase has, in order (warm-up, meet, recognise,
+    /// use, speak, wrap-up). Empty until a lesson is fully written.
+    @Default(<int>[]) List<int> phaseSizes,
   }) = _Lesson;
 
   factory Lesson.fromJson(Map<String, dynamic> json) => _$LessonFromJson(json);

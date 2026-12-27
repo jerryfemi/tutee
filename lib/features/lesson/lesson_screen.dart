@@ -18,31 +18,31 @@ class LessonScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     return Scaffold(
-      body: SafeArea(
-        child: AsyncView(
-          value: ref.watch(unitProvider(unitId)),
-          onRetry: () => ref.invalidate(unitProvider(unitId)),
-          builder: (unit) {
-            final lesson =
-                unit.lessons.where((l) => l.id == lessonId).firstOrNull;
-            if (lesson == null || lesson.exercises.isEmpty) {
-              return StatusView.empty(
-                french: 'Bientôt !',
-                message: 'This lesson is still being written.',
-                actionLabel: 'Back to the unit',
-                onAction: () => context.pop(),
-              );
-            }
-            return AsyncView(
-              value: ref.watch(progressProvider),
-              onRetry: () => ref.invalidate(progressProvider),
-              builder: (progress) => LessonPlayer(
-                lesson: lesson,
-                saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
-              ),
+      // The player colours the whole screen, so it handles safe areas itself.
+      body: AsyncView(
+        value: ref.watch(unitProvider(unitId)),
+        onRetry: () => ref.invalidate(unitProvider(unitId)),
+        builder: (unit) {
+          final lesson = unit.lessons
+              .where((l) => l.id == lessonId)
+              .firstOrNull;
+          if (lesson == null || lesson.exercises.isEmpty) {
+            return StatusView.empty(
+              french: 'Bientôt !',
+              message: 'This lesson is still being written.',
+              actionLabel: 'Back to the unit',
+              onAction: () => context.pop(),
             );
-          },
-        ),
+          }
+          return AsyncView(
+            value: ref.watch(progressProvider),
+            onRetry: () => ref.invalidate(progressProvider),
+            builder: (progress) => LessonPlayer(
+              lesson: lesson,
+              saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
+            ),
+          );
+        },
       ),
     );
   }

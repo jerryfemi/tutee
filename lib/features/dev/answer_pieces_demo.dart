@@ -6,6 +6,7 @@ import '../../core/widgets/feedback_panel.dart';
 import '../../core/widgets/french_text_field.dart';
 import '../../core/widgets/option_tile.dart';
 import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/word_pick_tile.dart';
 import '../../core/widgets/word_tile.dart';
 import '../../data/models/exercise.dart';
 
@@ -20,6 +21,10 @@ class AnswerPiecesDemo extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         OptionTile('Selected', state: OptionTileState.selected),
+        SizedBox(height: AppSpace.md),
+        OptionTile('Matched', state: OptionTileState.matched),
+        SizedBox(height: AppSpace.md),
+        _GridTiles(),
         SizedBox(height: AppSpace.xl),
         _PickDemo(),
         SizedBox(height: AppSpace.xxl),
@@ -227,15 +232,33 @@ class _Result extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
+    return FeedbackPanel(
+      grade: grade,
+      answer: answer,
+      nextLabel: 'Reset',
+      onNext: onReset,
+    );
+  }
+}
+
+class _GridTiles extends StatelessWidget {
+  const _GridTiles();
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
       children: [
-        FeedbackPanel(grade: grade, answer: answer),
-        const SizedBox(height: AppSpace.md),
-        SquishyButton(
-          label: 'Reset',
-          variant: SquishyVariant.soft,
-          onPressed: onReset,
+        Expanded(
+          child: WordPickTile('Oui', onPressed: () {}, onListen: () {}),
+        ),
+        const SizedBox(width: AppSpace.md),
+        Expanded(
+          child: WordPickTile(
+            'Non',
+            state: OptionTileState.correct,
+            onPressed: null,
+            onListen: () {},
+          ),
         ),
       ],
     );

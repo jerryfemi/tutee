@@ -32,7 +32,10 @@ abstract final class AppText {
   static final display = _fredoka(56, 62, FontWeight.w600);
   static final heading1 = _fredoka(40, 46, FontWeight.w600);
   static final heading2 = _fredoka(28, 34, FontWeight.w600);
+  /// One word filling a blue screen.
+  static final bigWord = _fredoka(64, 70, FontWeight.w600);
   static final frenchLine = _fredoka(30, 38, FontWeight.w500);
+  static final frenchSmall = _fredoka(22, 28, FontWeight.w500);
   static final button = _fredoka(22, 26, FontWeight.w600);
   static final buttonPhone = _fredoka(20, 24, FontWeight.w600);
 
@@ -40,6 +43,7 @@ abstract final class AppText {
   static final body = _nunito(18, 27, FontWeight.w600);
   static final bodyBold = _nunito(18, 27, FontWeight.w700);
   static final label = _nunito(15, 20, FontWeight.w800);
+  static final note = _nunito(16, 22, FontWeight.w700);
   static final caption = _nunito(14, 20, FontWeight.w600);
 
   /// Maps our styles onto Material's slots so stock widgets (AppBar, ListTile,

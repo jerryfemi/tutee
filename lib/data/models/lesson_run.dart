@@ -100,6 +100,19 @@ abstract class LessonRun with _$LessonRun {
     return done / lesson.exercises.length;
   }
 
+  /// How full each phase of the lesson is, from 0 to 1. Empty when the lesson
+  /// doesn't say where its phases are.
+  List<double> phaseProgress(Lesson lesson) {
+    final parts = <double>[];
+    var start = 0;
+    for (final size in lesson.phaseSizes) {
+      final phase = lesson.exercises.skip(start).take(size);
+      parts.add(phase.where((e) => doneIds.contains(e.id)).length / size);
+      start += size;
+    }
+    return parts;
+  }
+
   /// Percent right first time, from 0 to 100. Cards and skipped drills don't
   /// count. Null when nothing was left to score.
   int? score(Lesson lesson) {
