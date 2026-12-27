@@ -83,6 +83,8 @@ abstract final class AppMotion {
   /// longer, to read the right answer.
   static const flashRight = Duration(milliseconds: 500);
   static const flashMiss = Duration(milliseconds: 1500);
+  /// Between two readings of how loud the learner is.
+  static const soundLevel = Duration(milliseconds: 100);
   static const progress = Duration(milliseconds: 400);
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
