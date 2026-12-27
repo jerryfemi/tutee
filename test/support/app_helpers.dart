@@ -31,7 +31,7 @@ class _FileBundle extends CachingAssetBundle {
 ContentRepository fileContent() => ContentRepository(bundle: _FileBundle());
 
 /// Lesson 1's cards, all due since yesterday.
-List<VocabCard> dueCards() {
+List<VocabCard> waitingCards() {
   final unit = Unit.fromJson(
     jsonDecode(File('assets/content/a1/unit_01.json').readAsStringSync())
         as Json,
