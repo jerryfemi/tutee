@@ -6,6 +6,7 @@ import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
 import '../features/me/me_screen.dart';
+import '../features/review/practice_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/road/level_screen.dart';
 import '../features/road/road_screen.dart';
@@ -27,7 +28,7 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       branches: [
         _tab('/', const HomeScreen()),
         _tab('/road', const RoadScreen()),
-        _tab('/practice', const ReviewScreen()),
+        _tab('/practice', const PracticeScreen()),
         _tab('/me', const MeScreen()),
       ],
     ),
@@ -56,6 +57,10 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
               TutorScreen(unitId: state.pathParameters['unitId']!),
         ),
       ],
+    ),
+    GoRoute(
+      path: '/review',
+      builder: (context, state) => const ReviewScreen(),
     ),
     // Design-system test bench: every component and Pompon state.
     GoRoute(
