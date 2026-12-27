@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/lip_sync/spoken_line.dart';
 import 'package:tutee/core/services/audio_service.dart';
 import 'package:tutee/core/services/recording_service.dart';
 import 'package:tutee/core/text/french_text.dart';
@@ -15,6 +16,10 @@ import 'package:tutee/domain/drills/mistake_spot.dart';
 /// Remembers what was played instead of playing it.
 class FakeAudio extends Fake implements AudioService {
   final played = <(String, {bool slow})>[];
+
+  /// Set it to have Pompon say something.
+  @override
+  final speaking = ValueNotifier<SpokenLine?>(null);
 
   @override
   Future<void> play({
