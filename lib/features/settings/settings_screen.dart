@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
+import '../../app/reminder_providers.dart';
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/app_switch.dart';
@@ -12,6 +13,7 @@ import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
 import '../plan/plan_sheet.dart';
 import '../plan/plan_words.dart';
+import '../reminders/reminder_words.dart';
 import 'speed_sheet.dart';
 import 'speed_words.dart';
 
@@ -57,6 +59,13 @@ class SettingsScreen extends ConsumerWidget {
                         note: settings.speed.title,
                         onTap: () => showSpeedSheet(context),
                       ),
+                      if (ref.watch(notificationServiceProvider).isSupported)
+                        RowTile(
+                          leading: const RowBadge(AppIcons.bell),
+                          title: 'Reminders',
+                          note: settings.reminders.summary(context),
+                          onTap: () => context.push('/settings/reminders'),
+                        ),
                       RowTile(
                         leading: const RowBadge(AppIcons.mic),
                         title: 'Microphone and sound',
