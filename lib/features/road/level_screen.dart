@@ -27,7 +27,7 @@ class LevelScreen extends ConsumerWidget {
     return Scaffold(
       body: AsyncView(
         value: ref.watch(courseMapProvider),
-        onRetry: () => ref.invalidate(courseMapProvider),
+        onRetry: () => reloadCourse(ref),
         builder: (course) {
           final shown = course.level(level);
           final index = course.levels.indexOf(shown);
