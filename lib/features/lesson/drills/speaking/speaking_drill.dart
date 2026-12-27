@@ -4,6 +4,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../../../app/providers.dart';
 import '../../../../app/theme.dart';
+import '../../../../core/lip_sync/use_lip_sync.dart';
 import '../../../../core/widgets/bottom_panel.dart';
 import '../../../../core/widgets/pompon/pompon.dart';
 import '../../../../core/widgets/pompon/pompon_orb.dart';
@@ -162,16 +163,17 @@ class SpeakingDrill extends HookConsumerWidget {
   }
 }
 
-/// Pompon, whose rings breathe while he listens.
-class _Orb extends HookWidget {
+/// Pompon, who says the line and whose rings breathe while he listens.
+class _Orb extends HookConsumerWidget {
   const _Orb({required this.size, required this.listening});
 
   final double size;
   final bool listening;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final pompon = usePomponController();
+    useLipSync(pompon, ref.watch(audioServiceProvider).speaking);
     useEffect(() {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!context.mounted) return;
