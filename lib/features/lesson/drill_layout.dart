@@ -4,6 +4,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/size_to_space.dart';
 import '../../core/widgets/speech_bubble.dart';
 
 /// Pompon asks at the top; the answers sit in a white sheet near the thumb.
@@ -77,25 +78,10 @@ class DrillLayout extends HookWidget {
                     children: [
                       bubble,
                       const SizedBox(height: AppSpace.md),
-                      Flexible(
-                        child: ConstrainedBox(
-                          constraints: const BoxConstraints(
-                            minHeight: _smallest,
-                            maxHeight: _tallest,
-                          ),
-                          // The stack hides the LayoutBuilder from
-                          // FillOrScroll, which can't measure one.
-                          child: Stack(
-                            children: [
-                              Positioned.fill(
-                                child: LayoutBuilder(
-                                  builder: (context, box) =>
-                                      Center(child: pompon(box.maxHeight)),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
+                      SizeToSpace(
+                        min: _smallest,
+                        max: _tallest,
+                        builder: pompon,
                       ),
                     ],
                   ),
