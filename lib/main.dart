@@ -1,7 +1,7 @@
 import 'package:device_preview/device_preview.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:rive/rive.dart' as rive;
 
 import 'app/app.dart';
@@ -21,7 +21,7 @@ Future<void> main() async {
     debugPrint('Rive could not start; Pompon will show a placeholder.');
   }
 
-  // The Serverpod backend client is set up here in Phase 4 (docs/PLAN.md).
+  // The Serverpod backend client is set up here in Phase 6 (docs/PLAN.md).
 
   runApp(const ProviderScope(child: TuteeApp()));
 }
