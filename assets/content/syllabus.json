@@ -2,13 +2,20 @@
   "levels": [
     {
       "level": "A1",
+      "name": "First steps",
       "description": "Get by in simple everyday situations",
       "estimatedHours": "60-100",
+      "canDo": [
+        { "text": "Introduce yourself and others", "unitId": "a1-u03" },
+        { "text": "Order food and drinks", "unitId": "a1-u07" },
+        { "text": "Ask for prices and pay", "unitId": "a1-u08" },
+        { "text": "Ask for and follow directions", "unitId": "a1-u09" }
+      ],
       "units": [
         {
           "id": "a1-u01",
           "number": 1,
-          "title": "Bonjour!",
+          "title": "Bonjour !",
           "focus": "Greetings, names, être",
           "contentPath": "assets/content/a1/unit_01.json"
         },
@@ -77,8 +84,15 @@
     },
     {
       "level": "A2",
+      "name": "Everyday French",
       "description": "Handle routine tasks, talk about past and future",
       "estimatedHours": "160-200",
+      "canDo": [
+        { "text": "Talk about what you did last weekend", "unitId": "a2-u01" },
+        { "text": "Describe a trip", "unitId": "a2-u02" },
+        { "text": "Explain a problem to a doctor", "unitId": "a2-u04" },
+        { "text": "Book a hotel and a train", "unitId": "a2-u05" }
+      ],
       "units": [
         {
           "id": "a2-u01",
@@ -151,8 +165,15 @@
     },
     {
       "level": "B1",
+      "name": "Getting by anywhere",
       "description": "Hold real conversations and give opinions",
       "estimatedHours": "350-400",
+      "canDo": [
+        { "text": "Tell a story from start to finish", "unitId": "b1-u01" },
+        { "text": "Give your opinion and explain why", "unitId": "b1-u02" },
+        { "text": "Follow simple news", "unitId": "b1-u03" },
+        { "text": "Do a job interview", "unitId": "b1-u07" }
+      ],
       "units": [
         {
           "id": "b1-u01",
@@ -225,8 +246,15 @@
     },
     {
       "level": "B2",
+      "name": "Real conversation",
       "description": "Work, study and debate in French",
       "estimatedHours": "560-650",
+      "canDo": [
+        { "text": "Argue your side in a debate", "unitId": "b2-u01" },
+        { "text": "Pass on what someone else said", "unitId": "b2-u03" },
+        { "text": "Understand talk about work and money", "unitId": "b2-u05" },
+        { "text": "Give a talk in French", "unitId": "b2-u10" }
+      ],
       "units": [
         {
           "id": "b2-u01",
@@ -299,8 +327,15 @@
     },
     {
       "level": "C1",
+      "name": "Fluent and flexible",
       "description": "Speak fluently with nuance, in academic and work settings",
       "estimatedHours": "700-800",
+      "canDo": [
+        { "text": "Switch between formal and familiar French", "unitId": "c1-u01" },
+        { "text": "Follow radio and podcasts at full speed", "unitId": "c1-u06" },
+        { "text": "Speak up in a meeting", "unitId": "c1-u07" },
+        { "text": "Write a long, well-argued text", "unitId": "c1-u08" }
+      ],
       "units": [
         {
           "id": "c1-u01",
@@ -361,8 +396,15 @@
     },
     {
       "level": "C2",
+      "name": "Near-native",
       "description": "Near-native precision",
       "estimatedHours": "varies",
+      "canDo": [
+        { "text": "Read French literature", "unitId": "c2-u01" },
+        { "text": "Understand accents from around the world", "unitId": "c2-u03" },
+        { "text": "Talk about law, medicine or technology", "unitId": "c2-u04" },
+        { "text": "Get the joke, and make one", "unitId": "c2-u05" }
+      ],
       "units": [
         {
           "id": "c2-u01",
