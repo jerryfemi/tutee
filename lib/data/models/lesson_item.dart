@@ -15,6 +15,10 @@ abstract class LessonItem with _$LessonItem {
     required String french,
     required String english,
 
+    /// How it sounds to an English reader, with the stressed part in capitals,
+    /// e.g. "bon-ZHOOR". A rough guide: the audio is the real model.
+    String? pronunciation,
+
     /// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
     /// When null (or the file is missing) the app falls back to a TTS voice.
     String? audio,
