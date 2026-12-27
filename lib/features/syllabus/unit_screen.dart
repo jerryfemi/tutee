@@ -3,6 +3,8 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
+import '../../app/theme.dart';
+import '../../core/icons/app_icons.dart';
 import '../../core/widgets/async_view.dart';
 
 /// A unit's goals, its lessons, and the role-play at the end.
@@ -35,9 +37,13 @@ class UnitScreen extends ConsumerWidget {
             for (final lesson in unit.lessons)
               Card(
                 child: ListTile(
-                  leading: Icon(done.contains(lesson.id)
-                      ? Icons.check_circle
-                      : Icons.circle_outlined),
+                  leading: done.contains(lesson.id)
+                      ? const AppIcon(
+                          AppIcons.done,
+                          color: AppColors.successStrong,
+                          semanticLabel: 'Done',
+                        )
+                      : const AppIcon(AppIcons.playCircle),
                   title: Text(lesson.title),
                   subtitle: Text('${lesson.items.length} items · '
                       '${lesson.exercises.length} exercises'),
@@ -48,7 +54,7 @@ class UnitScreen extends ConsumerWidget {
             if (unit.roleplay != null)
               Card(
                 child: ListTile(
-                  leading: const Icon(Icons.mic_rounded),
+                  leading: const AppIcon(AppIcons.mic),
                   title: Text('Role-play: ${unit.roleplay!.title}'),
                   subtitle: Text(unit.roleplay!.learnerGoal),
                   onTap: () => context.push('/unit/$unitId/tutor'),
