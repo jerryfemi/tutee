@@ -24,6 +24,13 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - Never show right or wrong by colour alone. Add an icon.
 - No yellow, except in confetti. Pompon's purple is never a UI colour.
 
+## Lessons
+- **Pompon asks, the thumb answers.** His question is in a speech bubble at the top, and the answers sit in a white sheet at the bottom. `DrillLayout` does this for every drill.
+- **Blue screens** are for meeting a word and for Word flash.
+- **Feedback** appears under the answers with the Next button. Pompon steps aside to make room.
+- **The progress bar has one part per phase** of the lesson.
+- New words and listening drills play by themselves, and can be played slower.
+
 ## Icons
 Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger. No emoji.
 
