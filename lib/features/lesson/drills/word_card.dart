@@ -5,11 +5,11 @@ import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../core/icons/app_icons.dart';
 import '../../../core/text/french_text.dart';
-import '../../../core/widgets/pompon/standing_pompon.dart';
+import '../../../core/widgets/bottom_panel.dart';
+import '../../../core/widgets/example_card.dart';
 import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/text_link.dart';
 import '../../../data/models/models.dart';
-import '../drill_layout.dart';
 
 /// Meeting a word: big and out loud on blue, its meaning and an example below.
 /// Belongs on [AppColors.primary].
@@ -93,7 +93,7 @@ class WordCard extends ConsumerWidget {
             ),
           ),
         ),
-        LessonSheet(
+        BottomPanel(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -105,7 +105,7 @@ class WordCard extends ConsumerWidget {
                 ),
               if (item.exampleFrench case final french?) ...[
                 const SizedBox(height: AppSpace.lg),
-                _Example(french: french, english: item.exampleEnglish),
+                ExampleCard(french: french, english: item.exampleEnglish),
               ],
               const SizedBox(height: AppSpace.lg),
               SquishyButton(label: 'Got it', onPressed: onDone),
@@ -113,56 +113,6 @@ class WordCard extends ConsumerWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-class _Example extends ConsumerWidget {
-  const _Example({required this.french, required this.english});
-
-  final String french;
-  final String? english;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    return Container(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpace.lg,
-        vertical: AppSpace.md,
-      ),
-      decoration: BoxDecoration(
-        color: AppColors.primarySoft,
-        borderRadius: BorderRadius.circular(AppRadius.md),
-      ),
-      child: Row(
-        children: [
-          const ExcludeSemantics(child: StandingPompon(height: 46)),
-          const SizedBox(width: AppSpace.md),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(french.withFrenchSpacing, style: AppText.title),
-                if (english case final english?)
-                  Text(
-                    english,
-                    style: AppText.caption.copyWith(color: AppColors.textMuted),
-                  ),
-              ],
-            ),
-          ),
-          IconButton(
-            tooltip: 'Hear the example',
-            icon: const AppIcon(
-              AppIcons.playCircle,
-              size: 28,
-              color: AppColors.primaryText,
-            ),
-            onPressed: () =>
-                ref.read(audioServiceProvider).play(french: french),
-          ),
-        ],
-      ),
     );
   }
 }

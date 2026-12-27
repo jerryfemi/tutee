@@ -18,6 +18,14 @@ Future<List<Unit>> writtenUnits(Ref ref) async {
   ];
 }
 
+/// Every written word and phrase by id, for what a review card doesn't hold:
+/// how it sounds, and an example.
+@riverpod
+Future<Map<String, LessonItem>> lessonItems(Ref ref) async => {
+  for (final unit in await ref.watch(writtenUnitsProvider.future))
+    for (final item in unit.allItems) item.id: item,
+};
+
 /// Null when every written lesson is done.
 @riverpod
 Future<NextLesson?> nextLesson(Ref ref) async {

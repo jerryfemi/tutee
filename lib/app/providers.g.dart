@@ -323,7 +323,7 @@ final class ProgressNotifierProvider
   ProgressNotifier create() => ProgressNotifier();
 }
 
-String _$progressNotifierHash() => r'3e2dd49833e022cdbc3dbe25311da56bc9e18623';
+String _$progressNotifierHash() => r'436319eeeaecbf053e8c883c4e4669c93eb72797';
 
 abstract class _$ProgressNotifier extends $AsyncNotifier<UserProgress> {
   FutureOr<UserProgress> build();
@@ -371,7 +371,7 @@ final class CardsNotifierProvider
   CardsNotifier create() => CardsNotifier();
 }
 
-String _$cardsNotifierHash() => r'05680bbbbd49a0f3bf2e82a9e0e9b3e831772a58';
+String _$cardsNotifierHash() => r'59e4fc7d1b49668d4ce88649aa5c1795ad137754';
 
 /// Every review card the learner has.
 

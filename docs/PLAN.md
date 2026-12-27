@@ -58,7 +58,8 @@ lib/
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
-                                  showNotYetSheet, AppTabBar
+                                  showNotYetSheet, AppTabBar, BottomPanel,
+                                  Celebration, ExampleCard
     text/french_text.dart         Non-breaking spaces before ? ! : ;
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
@@ -67,6 +68,8 @@ lib/
     repositories/           Content (from assets) and progress (local now, backend later)
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
+    srs/due_cards.dart      What to review now, and when more comes
+    srs/review_session.dart One sitting of reviews
     srs/lesson_cards.dart   Turns a finished lesson into review cards
     course/                 The next lesson, the learner's place on the road, and
                             how long lessons take
@@ -109,7 +112,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 4.4** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 4.5** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -148,7 +151,7 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **3.6 Say-it drills, first version.** `shadowing`, `repeatAfterMe`, `sayIt`: listen, record, play yourself back. No automatic scoring yet. *Still to do: try recording on a real iPhone and Android phone.*
 - [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
 - [x] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
-- [x] **Streak screen.** After the first finished lesson of a day, between lesson complete and wherever the learner goes next. First day, ordinary day, milestones (3, 7, 14, 30, 50, 100, 365) and back after a break. Only finished lessons count for now; review and live calls join when they are built. *When Home shows the streak, use `streakOn(now)`: `streakDays` keeps its old number after a missed day.*
+- [x] **Streak screen.** After the first finished lesson of a day, between lesson complete and wherever the learner goes next. First day, ordinary day, milestones (3, 7, 14, 30, 50, 100, 365) and back after a break. Finished lessons and reviews count; live calls join when they are built. *When Home shows the streak, use `streakOn(now)`: `streakDays` keeps its old number after a missed day.*
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
@@ -165,7 +168,11 @@ Proves the lesson format before writing 50 more units in it.
   - **Pompon walks to a new level** the next time the Road opens (`lastSeenLevel`).
   - **Level names and "you can" lists** are in `syllabus.json`. Each ability is ticked by finishing its unit.
   - **The role-play is locked** until live calls (Phase 7). Its placeholder is still at `/unit/a1-u01/tutor`.
-- [ ] **4.4 Review.** Due cards with again, hard, good, easy; My words with search.
+- [x] **4.4 Review.** Due cards with again, hard, good, easy, and the Practice tab.
+  - **At most 20 words at a time,** longest waiting first. A forgotten one returns until it is remembered.
+  - **Hard and easy change the next date too,** not only later ones as in plain SM-2.
+  - **A finished review counts for the streak.** The plan on Home still asks for a lesson.
+  - **Still to do:** My words with search (the design isn't approved yet), Mistakes and Past chats (they need live calls).
 - [ ] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
 - [ ] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
 - [ ] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
@@ -257,3 +264,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.2 done: Home, with Continue, today's plan, and the streak with its sheet |
 | 2026-12-27 | Step 4.3 done: the Road, level details and the unit page replace the old course list |
 | 2026-12-27 | Step 4.1 done: a floating tab bar with a blue button that springs to the open tab |
+| 2026-12-27 | Step 4.4 done: the Practice tab and reviewing words. My words waits for its design to be approved |

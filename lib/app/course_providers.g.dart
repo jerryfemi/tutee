@@ -51,6 +51,55 @@ final class WrittenUnitsProvider
 
 String _$writtenUnitsHash() => r'4b651d9e4514ef81ff9fbaad5c0fbb911982e333';
 
+/// Every written word and phrase by id, for what a review card doesn't hold:
+/// how it sounds, and an example.
+
+@ProviderFor(lessonItems)
+final lessonItemsProvider = LessonItemsProvider._();
+
+/// Every written word and phrase by id, for what a review card doesn't hold:
+/// how it sounds, and an example.
+
+final class LessonItemsProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<Map<String, LessonItem>>,
+          Map<String, LessonItem>,
+          FutureOr<Map<String, LessonItem>>
+        >
+    with
+        $FutureModifier<Map<String, LessonItem>>,
+        $FutureProvider<Map<String, LessonItem>> {
+  /// Every written word and phrase by id, for what a review card doesn't hold:
+  /// how it sounds, and an example.
+  LessonItemsProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'lessonItemsProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$lessonItemsHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<Map<String, LessonItem>> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<Map<String, LessonItem>> create(Ref ref) {
+    return lessonItems(ref);
+  }
+}
+
+String _$lessonItemsHash() => r'176cdfabb34c18245fda1d275a6a40b1adf133f9';
+
 /// Null when every written lesson is done.
 
 @ProviderFor(nextLesson)

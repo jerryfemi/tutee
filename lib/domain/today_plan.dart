@@ -1,4 +1,5 @@
 import '../data/models/models.dart';
+import 'srs/due_cards.dart';
 
 enum PlanTask { firstWord, startStreak, review, lesson }
 
@@ -22,12 +23,12 @@ List<PlanStep> todayPlan({
   if (progress.completedLessonIds.isEmpty) {
     return const [PlanStep(PlanTask.firstWord), PlanStep(PlanTask.startStreak)];
   }
-  final due = cards.where((card) => card.isDue(now)).length;
+  final due = dueCards(cards, now).length;
   return [
     if (cards.isNotEmpty) PlanStep(PlanTask.review, done: due == 0, count: due),
     PlanStep(
       PlanTask.lesson,
-      done: progress.studiedOn(now),
+      done: progress.finishedLessonOn(now),
       count: progress.streakOn(now),
     ),
   ];

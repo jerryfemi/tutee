@@ -75,6 +75,9 @@ class ProgressNotifier extends _$ProgressNotifier {
     if (finished) await cards.addLesson(lesson, run, now: now);
   }
 
+  Future<void> finishReview({required int minutes, required DateTime now}) =>
+      _change((p) => p.finishReview(minutes: minutes, now: now));
+
   Future<void> setUntimedWordFlash(bool untimed) =>
       _change((p) => p.copyWith(untimedWordFlash: untimed));
 
@@ -102,8 +105,16 @@ class CardsNotifier extends _$CardsNotifier {
     LessonRun run, {
     required DateTime now,
   }) async {
-    final updated = withLessonCards(await future, lesson, run, now: now);
-    state = AsyncData(updated);
-    await ref.read(progressRepositoryProvider).saveCards(updated);
+    await _save(withLessonCards(await future, lesson, run, now: now));
+  }
+
+  /// Replaces the saved card with [card] after a review.
+  Future<void> updateCard(VocabCard card) async => _save([
+    for (final saved in await future) saved.id == card.id ? card : saved,
+  ]);
+
+  Future<void> _save(List<VocabCard> cards) async {
+    state = AsyncData(cards);
+    await ref.read(progressRepositoryProvider).saveCards(cards);
   }
 }

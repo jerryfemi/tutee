@@ -4,6 +4,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../../../app/providers.dart';
 import '../../../../app/theme.dart';
+import '../../../../core/widgets/bottom_panel.dart';
 import '../../../../core/widgets/pompon/pompon.dart';
 import '../../../../core/widgets/pompon/pompon_orb.dart';
 import '../../../../core/widgets/pompon/use_pompon_controller.dart';
@@ -128,7 +129,7 @@ class SpeakingDrill extends HookConsumerWidget {
             ],
           ),
         ),
-        LessonSheet(
+        BottomPanel(
           child: Column(
             children: [
               PhraseToSay(

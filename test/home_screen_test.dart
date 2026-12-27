@@ -30,7 +30,7 @@ void main() {
   });
 
   testWidgets('later it continues where the learner stopped', (tester) async {
-    final router = await openApp(tester, progress: inLesson2, cards: dueCards());
+    final router = await openApp(tester, progress: inLesson2, cards: waitingCards());
     expect(find.text("What's your name?"), findsOneWidget);
     expect(find.text('1 min left'), findsOneWidget);
     expect(find.text('Review 9 words'), findsOneWidget);
@@ -79,7 +79,7 @@ void main() {
     await openApp(
       tester,
       progress: inLesson2,
-      cards: dueCards(),
+      cards: waitingCards(),
       size: const Size(320, 568),
       textScale: 2,
     );

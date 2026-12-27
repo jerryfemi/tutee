@@ -21,6 +21,7 @@ abstract final class AppColors {
   static const successStrong = Color(0xFF0E8F68);
   static const successStrongEdge = Color(0xFF0A6E50);
   static const successSoft = Color(0xFFD7F7EC);
+  static const successSoftEdge = Color(0xFFA9E8D3);
   static const successText = Color(0xFF0B6B4F);
 
   static const bg = Color(0xFFF3F6FF); // sky white

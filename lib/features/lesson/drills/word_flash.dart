@@ -8,10 +8,10 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../core/icons/app_icons.dart';
+import '../../../core/widgets/bottom_panel.dart';
 import '../../../core/widgets/text_link.dart';
 import '../../../data/models/models.dart';
 import '../../../domain/drills/speed_round.dart';
-import '../drill_layout.dart';
 import '../use_countdown.dart';
 import 'word_flash_ring.dart';
 import 'word_flash_sheets.dart';
@@ -134,7 +134,7 @@ class WordFlash extends HookConsumerWidget {
             ),
           ),
         ),
-        LessonSheet(
+        BottomPanel(
           child: word == null
               ? WordFlashSummary(round.value)
               : started.value

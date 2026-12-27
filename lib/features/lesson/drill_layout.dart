@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
+import '../../core/widgets/bottom_panel.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/size_to_space.dart';
@@ -87,27 +88,8 @@ class DrillLayout extends HookWidget {
                   ),
           ),
         ),
-        LessonSheet(child: answers),
+        BottomPanel(child: answers),
       ],
-    );
-  }
-}
-
-/// The white sheet along the bottom of a lesson screen.
-class LessonSheet extends StatelessWidget {
-  const LessonSheet({super.key, required this.child});
-
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.all(AppSpace.phoneGutter),
-      decoration: const BoxDecoration(
-        color: AppColors.surface,
-        borderRadius: BorderRadius.vertical(top: Radius.circular(AppRadius.xl)),
-      ),
-      child: child,
     );
   }
 }

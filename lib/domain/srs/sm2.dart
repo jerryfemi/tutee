@@ -22,7 +22,9 @@ enum ReviewGrade {
   final int quality;
 }
 
-/// SuperMemo-2 scheduling, the classic algorithm behind Anki-style review.
+/// SuperMemo-2 scheduling, the classic algorithm behind Anki-style review,
+/// with Anki's idea that "hard" and "easy" also change the next wait, not only
+/// later ones. Easy is always longer than good, and hard never is.
 /// Pure function: give it the old state and a grade, get the new state.
 SrsState scheduleReview(SrsState state, ReviewGrade grade, {DateTime? now}) {
   final today = now ?? DateTime.now();
@@ -37,13 +39,19 @@ SrsState scheduleReview(SrsState state, ReviewGrade grade, {DateTime? now}) {
     interval = 1;
   } else {
     repetitions = state.repetitions + 1;
-    if (repetitions == 1) {
-      interval = 1;
-    } else if (repetitions == 2) {
-      interval = 3;
-    } else {
-      interval = (state.intervalDays * state.ease).round();
-    }
+    final good = switch (repetitions) {
+      1 => 1,
+      2 => 3,
+      _ => (state.intervalDays * state.ease).round(),
+    };
+    interval = switch (grade) {
+      ReviewGrade.hard => math.min(
+        good,
+        math.max(1, (state.intervalDays * _hardFactor).round()),
+      ),
+      ReviewGrade.easy => math.max(good + 1, (good * _easyFactor).round()),
+      _ => good,
+    };
   }
 
   final ease = math.max(
@@ -58,3 +66,6 @@ SrsState scheduleReview(SrsState state, ReviewGrade grade, {DateTime? now}) {
     due: DateTime(today.year, today.month, today.day + interval),
   );
 }
+
+const _hardFactor = 1.2;
+const _easyFactor = 1.5;

@@ -15,6 +15,7 @@ import 'answer_pieces_demo.dart';
 import 'finish_pieces_demo.dart';
 import 'lesson_pieces_demo.dart';
 import 'page_pieces_demo.dart';
+import 'review_pieces_demo.dart';
 import 'road_demo.dart';
 import 'status_states_demo.dart';
 import 'tab_bar_demo.dart';
@@ -200,6 +201,10 @@ class ComponentsScreen extends HookWidget {
               Text('Page pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const PagePiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Review', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const ReviewPiecesDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Tab bar', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
