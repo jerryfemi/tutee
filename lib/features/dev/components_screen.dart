@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
+import '../../core/icons/app_icons.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
@@ -88,13 +89,13 @@ class ComponentsScreen extends HookWidget {
               const SizedBox(height: AppSpace.lg),
               SquishyButton(
                 label: 'Continue',
-                icon: Icons.arrow_forward_rounded,
+                icon: AppIcons.next,
                 onPressed: () {},
               ),
               const SizedBox(height: AppSpace.md),
               SquishyButton(
                 label: 'Try again',
-                icon: Icons.replay_rounded,
+                icon: AppIcons.replay,
                 variant: SquishyVariant.coral,
                 onPressed: () {},
               ),
@@ -111,13 +112,13 @@ class ComponentsScreen extends HookWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   SquishyIconButton(
-                    icon: Icons.lightbulb_outline_rounded,
+                    icon: AppIcons.hint,
                     label: 'Get a hint',
                     onPressed: () {},
                   ),
                   const SizedBox(width: AppSpace.lg),
                   SquishyIconButton(
-                    icon: Icons.mic_rounded,
+                    icon: AppIcons.mic,
                     label: 'Talk',
                     variant: SquishyVariant.primary,
                     size: 72,
@@ -125,11 +126,42 @@ class ComponentsScreen extends HookWidget {
                   ),
                   const SizedBox(width: AppSpace.lg),
                   SquishyIconButton(
-                    icon: Icons.call_end_rounded,
+                    icon: AppIcons.endCall,
                     label: 'End session',
                     variant: SquishyVariant.coral,
                     onPressed: () {},
                   ),
+                ],
+              ),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Icons', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              Text('Solid: buttons, lists, chips', style: AppText.label),
+              const SizedBox(height: AppSpace.sm),
+              Wrap(
+                spacing: AppSpace.lg,
+                runSpacing: AppSpace.lg,
+                children: [
+                  for (final icon in AppIcons.values)
+                    Tooltip(
+                      message: icon.name,
+                      child: AppIcon(icon, color: AppColors.primaryText),
+                    ),
+                ],
+              ),
+              const SizedBox(height: AppSpace.xl),
+              Text('Two-tone: 40px and larger', style: AppText.label),
+              const SizedBox(height: AppSpace.sm),
+              Wrap(
+                spacing: AppSpace.lg,
+                runSpacing: AppSpace.lg,
+                children: [
+                  for (final icon in AppIcons.values)
+                    Tooltip(
+                      message: icon.name,
+                      child: AppIcon.duotone(icon,
+                          size: 48, color: AppColors.primaryText),
+                    ),
                 ],
               ),
               const SizedBox(height: AppSpace.xxl),
