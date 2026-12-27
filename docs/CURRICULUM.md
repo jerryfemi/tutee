@@ -93,6 +93,7 @@ A lesson is **12–15 minutes** and **30–60 exercises**. It teaches **6–10 n
 - Never more than 3 of the same drill type in a row.
 - Everything taught becomes a review card when the lesson is done.
 - Mistakes come back later in the same lesson, and again in review.
+- A missing accent when typing counts as right, with a nudge. When tapping, accents count.
 
 ---
 

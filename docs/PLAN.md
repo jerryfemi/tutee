@@ -48,7 +48,9 @@ lib/
     widgets/pompon/pompon.dart    Pompon (Rive), PomponController, mouth-shape names
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
     widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
-    widgets/                      AsyncView, SpeakerButton
+    widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
+                                  FeedbackPanel, PopIn, AsyncView, SpeakerButton
+    text/french_text.dart         Non-breaking spaces before ? ! : ;
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
                             Exercise (one class per drill type),
@@ -87,7 +89,7 @@ docs/
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 2.2**
+**Next step: 2.5**
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -98,9 +100,12 @@ Done: colours, type, theme, squishy buttons, Pompon and his orb, test bench at `
 Only what Lesson 1 needs is built here. Other components are built in the phase that first uses them.
 
 - [x] **2.1 Icons and fonts.** Solar icons replace Material icons: solid for controls, two-tone at 40px and larger. Only the icons we use are in the project (`assets/icons/`), named in `core/icons/app_icons.dart`. Fredoka and Nunito are bundled in `assets/fonts/`.
-- [ ] **2.2 Phrase card and word chip.** Phrase card: label, French, pronunciation guide, play button. Word chip: good, retry, neutral. *Done when: both are on the test bench in every variant.*
-- [ ] **2.3 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). *Done when: all three are on the test bench, and long text wraps without clipping.*
-- [ ] **2.4 Answer pieces.** Option tile (default, selected, correct, try again), word tile for building sentences, text field with an accent-letter row (é è ê à ç ù), feedback panel ("Perfect" / "Almost"). Not in the design guide yet: add them to it. *Done when: every state is on the test bench, and right or wrong never relies on colour alone.*
+- [x] **2.2 Phrase card and word chip.** `PhraseCard`: label, French, optional pronunciation guide and English, play button. `WordChip`: good, retry, neutral. Both on the test bench.
+- **2.3 Chat bubble.** Moved to 5.5: Lesson 1 has no chat drills.
+- [x] **2.4 Answer pieces.** `OptionTile`, `WordTile`, `FrenchTextField` (accent letters one tap away) and `FeedbackPanel`, with three small working drills on the test bench. The rules:
+  - **Tapping drills check straight away.** Typing and sentence building use a Check button.
+  - **A missing accent when typing is "Almost" and counts as right,** with a nudge. When tapping, accents still count: *ou* and *où* can be two options. See `grade` in `exercise.dart`.
+  - **Never a red X.** A miss is blush with a retry icon, and the panel shows the right answer.
 - [ ] **2.5 Waiting and error states.** Loading, empty and error with Pompon; keyboard focus ring. *Done when: `AsyncView` uses them everywhere.*
 
 ### Phase 3: One complete lesson
@@ -129,9 +134,10 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist.
 - [ ] **5.3 Lip-sync** from the audio, tested on the orb.
 - [ ] **5.4 Speech checking.** Transcribe what the learner said and show word chips.
-- [ ] **5.5 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
-- [ ] **5.6 Remaining drill screens** as those lessons need them.
-- [ ] **5.7 Question-words mini-lesson and the first word packs** of the top 1,000.
+- [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
+- [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
+- [ ] **5.7 Remaining drill screens** as those lessons need them.
+- [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
 
 ### Phase 6: Backend (Serverpod)
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
@@ -193,3 +199,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | New order: one complete lesson before the other screens. Added hooks, `@riverpod` and Freezed |
 | 2026-12-27 | Phases broken into numbered steps, each finished one at a time. Components moved to the phase that first uses them |
 | 2026-12-27 | Icons: Solar instead of Lucide. Step 2.1 done: icons and fonts bundled, `google_fonts` removed |
+| 2026-12-27 | Step 2.2 done: phrase card and word chips. Chat bubbles moved from 2.3 to 5.5. Answer rules decided: tap checks straight away, a missing accent is "Almost" |
+| 2026-12-27 | Step 2.4 done: option tiles, word tiles, French text field, feedback panel. Answers are graded correct, missed accent or try again |
