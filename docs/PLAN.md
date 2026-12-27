@@ -45,7 +45,10 @@ lib/
     theme/typography.dart   Fredoka and Nunito text styles
   core/
     icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
-    services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice
+    services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice.
+                                  `speaking` says what Pompon is saying right now
+    lip_sync/use_lip_sync.dart    Hook: moves a Pompon's mouth with `speaking`
+    lip_sync/                     Mouth shapes from French spelling, and their timing
     services/recording_service.dart  Records the learner; nothing leaves the device
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
     widgets/pompon/pompon.dart    Pompon (Rive)
@@ -202,7 +205,7 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5.
 - [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist.
-- [ ] **5.3 Lip-sync** from the audio, tested on the orb.
+- [ ] **5.3 Lip-sync** from the audio, tested on the orb. *A first version is in: `useLipSync` guesses the shapes from the spelling, and the timing from the voice. This step replaces `mouthShapesFor` with shapes timed from Pompon's recordings; the rest stays.*
 - [ ] **5.4 Speech checking.** Transcribe what the learner said and show word chips.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
@@ -291,3 +294,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
 | 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
 | 2026-12-27 | Pompon's creator is credited in the app |
+| 2026-12-27 | Pompon's mouth moves when he speaks in lessons, from the spelling until 5.3 |
