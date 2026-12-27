@@ -30,6 +30,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Feedback** appears under the answers with the Next button. Pompon steps aside to make room, as he does for the keyboard when the answer is typed.
 - **The progress bar has one part per phase** of the lesson.
 - **After a lesson:** blue with confetti for the lesson, then coral for the streak, once a day. Coming back after a break is calm: soft cobalt, a wave, and never a word about missed days.
+- **When Pompon speaks, his mouth moves.** A Pompon on a screen with French sound uses `useLipSync`. He never mouths along to the learner's recording.
 - **Speaking:** the learner compares their take with Pompon's and decides. Never call it right or wrong: nothing checks it yet. The mic button is coral only while it records.
 - New words and listening drills play by themselves, and can be played slower.
 
