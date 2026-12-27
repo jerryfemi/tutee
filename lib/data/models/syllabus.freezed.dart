@@ -292,8 +292,9 @@ as List<LevelSummary>,
 /// @nodoc
 mixin _$LevelSummary {
 
- CefrLevel get level; String get description;/// Cumulative guided-study hours to reach this level, e.g. "60-100".
- String get estimatedHours; List<UnitSummary> get units;
+ CefrLevel get level;/// What the road calls it, e.g. "First steps".
+ String get name; String get description;/// Cumulative guided-study hours to reach this level, e.g. "60-100".
+ String get estimatedHours; List<CanDo> get canDo; List<UnitSummary> get units;
 /// Create a copy of LevelSummary
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -307,20 +308,20 @@ $LevelSummaryCopyWith<LevelSummary> get copyWith => _$LevelSummaryCopyWithImpl<L
 @override
 bool operator ==(Object other) {
   final _this = this as LevelSummary;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LevelSummary&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.estimatedHours, _this.estimatedHours) || other.estimatedHours == _this.estimatedHours)&&const DeepCollectionEquality().equals(other.units, _this.units));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LevelSummary&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.estimatedHours, _this.estimatedHours) || other.estimatedHours == _this.estimatedHours)&&const DeepCollectionEquality().equals(other.canDo, _this.canDo)&&const DeepCollectionEquality().equals(other.units, _this.units));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as LevelSummary;
-  return Object.hash(runtimeType,_this.level,_this.description,_this.estimatedHours,const DeepCollectionEquality().hash(_this.units));
+  return Object.hash(runtimeType,_this.level,_this.name,_this.description,_this.estimatedHours,const DeepCollectionEquality().hash(_this.canDo),const DeepCollectionEquality().hash(_this.units));
 }
 
 @override
 String toString() {
   final _this = this as LevelSummary;
-  return 'LevelSummary(level: ${_this.level}, description: ${_this.description}, estimatedHours: ${_this.estimatedHours}, units: ${_this.units})';
+  return 'LevelSummary(level: ${_this.level}, name: ${_this.name}, description: ${_this.description}, estimatedHours: ${_this.estimatedHours}, canDo: ${_this.canDo}, units: ${_this.units})';
 }
 
 
@@ -331,7 +332,7 @@ abstract mixin class $LevelSummaryCopyWith<$Res>  {
   factory $LevelSummaryCopyWith(LevelSummary value, $Res Function(LevelSummary) _then) = _$LevelSummaryCopyWithImpl;
 @useResult
 $Res call({
- CefrLevel level, String description, String estimatedHours, List<UnitSummary> units
+ CefrLevel level, String name, String description, String estimatedHours, List<CanDo> canDo, List<UnitSummary> units
 });
 
 
@@ -348,12 +349,14 @@ class _$LevelSummaryCopyWithImpl<$Res>
 
 /// Create a copy of LevelSummary
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? level = null,Object? description = null,Object? estimatedHours = null,Object? units = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? level = null,Object? name = null,Object? description = null,Object? estimatedHours = null,Object? canDo = null,Object? units = null,}) {
   return _then(LevelSummary(
 level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
-as CefrLevel,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as CefrLevel,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String,estimatedHours: null == estimatedHours ? _self.estimatedHours : estimatedHours // ignore: cast_nullable_to_non_nullable
-as String,units: null == units ? _self.units : units // ignore: cast_nullable_to_non_nullable
+as String,canDo: null == canDo ? _self.canDo : canDo // ignore: cast_nullable_to_non_nullable
+as List<CanDo>,units: null == units ? _self.units : units // ignore: cast_nullable_to_non_nullable
 as List<UnitSummary>,
   ));
 }
@@ -439,10 +442,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( CefrLevel level,  String description,  String estimatedHours,  List<UnitSummary> units)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( CefrLevel level,  String name,  String description,  String estimatedHours,  List<CanDo> canDo,  List<UnitSummary> units)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _LevelSummary() when $default != null:
-return $default(_that.level,_that.description,_that.estimatedHours,_that.units);case _:
+return $default(_that.level,_that.name,_that.description,_that.estimatedHours,_that.canDo,_that.units);case _:
   return orElse();
 
 }
@@ -460,10 +463,10 @@ return $default(_that.level,_that.description,_that.estimatedHours,_that.units);
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( CefrLevel level,  String description,  String estimatedHours,  List<UnitSummary> units)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( CefrLevel level,  String name,  String description,  String estimatedHours,  List<CanDo> canDo,  List<UnitSummary> units)  $default,) {final _that = this;
 switch (_that) {
 case _LevelSummary():
-return $default(_that.level,_that.description,_that.estimatedHours,_that.units);case _:
+return $default(_that.level,_that.name,_that.description,_that.estimatedHours,_that.canDo,_that.units);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -480,10 +483,10 @@ return $default(_that.level,_that.description,_that.estimatedHours,_that.units);
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( CefrLevel level,  String description,  String estimatedHours,  List<UnitSummary> units)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( CefrLevel level,  String name,  String description,  String estimatedHours,  List<CanDo> canDo,  List<UnitSummary> units)?  $default,) {final _that = this;
 switch (_that) {
 case _LevelSummary() when $default != null:
-return $default(_that.level,_that.description,_that.estimatedHours,_that.units);case _:
+return $default(_that.level,_that.name,_that.description,_that.estimatedHours,_that.canDo,_that.units);case _:
   return null;
 
 }
@@ -495,13 +498,22 @@ return $default(_that.level,_that.description,_that.estimatedHours,_that.units);
 @JsonSerializable()
 
 class _LevelSummary implements LevelSummary {
-  const _LevelSummary({required this.level, required this.description, required this.estimatedHours, required  List<UnitSummary> units}): _units = units;
+  const _LevelSummary({required this.level, required this.name, required this.description, required this.estimatedHours,  List<CanDo> canDo = const <CanDo>[], required  List<UnitSummary> units}): _canDo = canDo,_units = units;
   factory _LevelSummary.fromJson(Map<String, dynamic> json) => _$LevelSummaryFromJson(json);
 
 @override final  CefrLevel level;
+/// What the road calls it, e.g. "First steps".
+@override final  String name;
 @override final  String description;
 /// Cumulative guided-study hours to reach this level, e.g. "60-100".
 @override final  String estimatedHours;
+ final  List<CanDo> _canDo;
+@override@JsonKey() List<CanDo> get canDo {
+  if (_canDo is EqualUnmodifiableListView) return _canDo;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_canDo);
+}
+
  final  List<UnitSummary> _units;
 @override List<UnitSummary> get units {
   if (_units is EqualUnmodifiableListView) return _units;
@@ -523,18 +535,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LevelSummary&&(identical(other.level, level) || other.level == level)&&(identical(other.description, description) || other.description == description)&&(identical(other.estimatedHours, estimatedHours) || other.estimatedHours == estimatedHours)&&const DeepCollectionEquality().equals(other.units, _units));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LevelSummary&&(identical(other.level, level) || other.level == level)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.estimatedHours, estimatedHours) || other.estimatedHours == estimatedHours)&&const DeepCollectionEquality().equals(other.canDo, _canDo)&&const DeepCollectionEquality().equals(other.units, _units));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,level,description,estimatedHours,const DeepCollectionEquality().hash(_units));
+    return Object.hash(runtimeType,level,name,description,estimatedHours,const DeepCollectionEquality().hash(_canDo),const DeepCollectionEquality().hash(_units));
 }
 
 @override
 String toString() {
-    return 'LevelSummary(level: $level, description: $description, estimatedHours: $estimatedHours, units: $units)';
+    return 'LevelSummary(level: $level, name: $name, description: $description, estimatedHours: $estimatedHours, canDo: $canDo, units: $units)';
 }
 
 
@@ -545,7 +557,7 @@ abstract mixin class _$LevelSummaryCopyWith<$Res> implements $LevelSummaryCopyWi
   factory _$LevelSummaryCopyWith(_LevelSummary value, $Res Function(_LevelSummary) _then) = __$LevelSummaryCopyWithImpl;
 @override @useResult
 $Res call({
- CefrLevel level, String description, String estimatedHours, List<UnitSummary> units
+ CefrLevel level, String name, String description, String estimatedHours, List<CanDo> canDo, List<UnitSummary> units
 });
 
 
@@ -562,13 +574,288 @@ class __$LevelSummaryCopyWithImpl<$Res>
 
 /// Create a copy of LevelSummary
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? level = null,Object? description = null,Object? estimatedHours = null,Object? units = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? level = null,Object? name = null,Object? description = null,Object? estimatedHours = null,Object? canDo = null,Object? units = null,}) {
   return _then(_LevelSummary(
 level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
-as CefrLevel,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as CefrLevel,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,description: null == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String,estimatedHours: null == estimatedHours ? _self.estimatedHours : estimatedHours // ignore: cast_nullable_to_non_nullable
-as String,units: null == units ? _self._units : units // ignore: cast_nullable_to_non_nullable
+as String,canDo: null == canDo ? _self._canDo : canDo // ignore: cast_nullable_to_non_nullable
+as List<CanDo>,units: null == units ? _self._units : units // ignore: cast_nullable_to_non_nullable
 as List<UnitSummary>,
+  ));
+}
+
+
+}
+
+
+/// @nodoc
+mixin _$CanDo {
+
+ String get text; String get unitId;
+/// Create a copy of CanDo
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CanDoCopyWith<CanDo> get copyWith => _$CanDoCopyWithImpl<CanDo>(this as CanDo, _$identity);
+
+  /// Serializes this CanDo to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as CanDo;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CanDo&&(identical(other.text, _this.text) || other.text == _this.text)&&(identical(other.unitId, _this.unitId) || other.unitId == _this.unitId));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+  final _this = this as CanDo;
+  return Object.hash(runtimeType,_this.text,_this.unitId);
+}
+
+@override
+String toString() {
+  final _this = this as CanDo;
+  return 'CanDo(text: ${_this.text}, unitId: ${_this.unitId})';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $CanDoCopyWith<$Res>  {
+  factory $CanDoCopyWith(CanDo value, $Res Function(CanDo) _then) = _$CanDoCopyWithImpl;
+@useResult
+$Res call({
+ String text, String unitId
+});
+
+
+
+
+}
+/// @nodoc
+class _$CanDoCopyWithImpl<$Res>
+    implements $CanDoCopyWith<$Res> {
+  _$CanDoCopyWithImpl(this._self, this._then);
+
+  final CanDo _self;
+  final $Res Function(CanDo) _then;
+
+/// Create a copy of CanDo
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? text = null,Object? unitId = null,}) {
+  return _then(CanDo(
+text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String,unitId: null == unitId ? _self.unitId : unitId // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [CanDo].
+extension CanDoPatterns on CanDo {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CanDo value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CanDo() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CanDo value)  $default,){
+final _that = this;
+switch (_that) {
+case _CanDo():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CanDo value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CanDo() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String text,  String unitId)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CanDo() when $default != null:
+return $default(_that.text,_that.unitId);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String text,  String unitId)  $default,) {final _that = this;
+switch (_that) {
+case _CanDo():
+return $default(_that.text,_that.unitId);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String text,  String unitId)?  $default,) {final _that = this;
+switch (_that) {
+case _CanDo() when $default != null:
+return $default(_that.text,_that.unitId);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _CanDo implements CanDo {
+  const _CanDo({required this.text, required this.unitId});
+  factory _CanDo.fromJson(Map<String, dynamic> json) => _$CanDoFromJson(json);
+
+@override final  String text;
+@override final  String unitId;
+
+/// Create a copy of CanDo
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CanDoCopyWith<_CanDo> get copyWith => __$CanDoCopyWithImpl<_CanDo>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$CanDoToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CanDo&&(identical(other.text, text) || other.text == text)&&(identical(other.unitId, unitId) || other.unitId == unitId));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,text,unitId);
+}
+
+@override
+String toString() {
+    return 'CanDo(text: $text, unitId: $unitId)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CanDoCopyWith<$Res> implements $CanDoCopyWith<$Res> {
+  factory _$CanDoCopyWith(_CanDo value, $Res Function(_CanDo) _then) = __$CanDoCopyWithImpl;
+@override @useResult
+$Res call({
+ String text, String unitId
+});
+
+
+
+
+}
+/// @nodoc
+class __$CanDoCopyWithImpl<$Res>
+    implements _$CanDoCopyWith<$Res> {
+  __$CanDoCopyWithImpl(this._self, this._then);
+
+  final _CanDo _self;
+  final $Res Function(_CanDo) _then;
+
+/// Create a copy of CanDo
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? text = null,Object? unitId = null,}) {
+  return _then(_CanDo(
+text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String,unitId: null == unitId ? _self.unitId : unitId // ignore: cast_nullable_to_non_nullable
+as String,
   ));
 }
 

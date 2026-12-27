@@ -1,0 +1,118 @@
+import 'dart:math';
+
+import '../../data/models/models.dart';
+
+/// Where something on the road is for the learner.
+enum CourseState { done, now, later }
+
+/// The whole road, with the learner's place on it.
+class CourseMap {
+  const CourseMap._({
+    required this.levels,
+    required this.currentIndex,
+    required this.progress,
+  });
+
+  factory CourseMap.of(
+    Syllabus syllabus,
+    List<Unit> written,
+    UserProgress progress,
+  ) {
+    final byId = {for (final unit in written) unit.id: unit};
+    bool isDone(UnitSummary unit) => byId[unit.id]?.isDoneIn(progress) ?? false;
+
+    final current = syllabus.levels
+        .expand((level) => level.units)
+        .where((unit) => !isDone(unit))
+        .firstOrNull;
+    final levels = [
+      for (final level in syllabus.levels)
+        LevelProgress(
+          level,
+          [
+            for (final unit in level.units)
+              UnitProgress(
+                unit,
+                switch (unit) {
+                  _ when isDone(unit) => CourseState.done,
+                  _ when unit == current => CourseState.now,
+                  _ => CourseState.later,
+                },
+                words: byId[unit.id]?.allItems.length ?? 0,
+              ),
+          ],
+        ),
+    ];
+    final here = levels.indexWhere((l) => l.state != CourseState.done);
+    return CourseMap._(
+      levels: levels,
+      currentIndex: here < 0 ? levels.length - 1 : here,
+      progress: progress,
+    );
+  }
+
+  /// In order, from A1.
+  final List<LevelProgress> levels;
+
+  /// The level the learner is on. The last one when the road is finished.
+  final int currentIndex;
+  final UserProgress progress;
+
+  LevelProgress get current => levels[currentIndex];
+
+  LevelProgress level(CefrLevel level) =>
+      levels.firstWhere((l) => l.code == level);
+
+  /// Units still to do before [target] opens.
+  int unitsBefore(LevelProgress target) => levels
+      .take(max(0, levels.indexOf(target)))
+      .fold(0, (sum, l) => sum + l.units.length - l.unitsDone);
+}
+
+class LevelProgress {
+  const LevelProgress(this.summary, this.units);
+
+  final LevelSummary summary;
+  final List<UnitProgress> units;
+
+  CefrLevel get code => summary.level;
+
+  CourseState get state => switch (this) {
+    _ when units.every((u) => u.state == CourseState.done) => CourseState.done,
+    _ when now != null => CourseState.now,
+    _ => CourseState.later,
+  };
+
+  /// The unit the learner is on, when it is in this level.
+  UnitProgress? get now =>
+      units.where((u) => u.state == CourseState.now).firstOrNull;
+
+  int get unitsDone => units.where((u) => u.state == CourseState.done).length;
+
+  int get wordsLearned => units
+      .where((u) => u.state == CourseState.done)
+      .fold(0, (sum, u) => sum + u.words);
+
+  bool can(CanDo ability) => units.any(
+    (u) => u.summary.id == ability.unitId && u.state == CourseState.done,
+  );
+}
+
+class UnitProgress {
+  const UnitProgress(this.summary, this.state, {required this.words});
+
+  final UnitSummary summary;
+  final CourseState state;
+
+  /// How many words and phrases it teaches. 0 until it is written.
+  final int words;
+}
+
+extension UnitDone on Unit {
+  bool isDoneIn(UserProgress progress) =>
+      lessons.isNotEmpty &&
+      lessons.every((l) => progress.completedLessonIds.contains(l.id));
+
+  int lessonsDoneIn(UserProgress progress) =>
+      lessons.where((l) => progress.completedLessonIds.contains(l.id)).length;
+}

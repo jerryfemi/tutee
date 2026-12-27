@@ -19,6 +19,9 @@ abstract class Unit with _$Unit {
     required int number,
     required String title,
 
+    /// One line for the top of the unit's page.
+    String? summary,
+
     /// "By the end of this unit you can..." statements.
     required List<String> goals,
     required List<Lesson> lessons,

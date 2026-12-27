@@ -30,15 +30,27 @@ abstract class Syllabus with _$Syllabus {
 abstract class LevelSummary with _$LevelSummary {
   const factory LevelSummary({
     required CefrLevel level,
+
+    /// What the road calls it, e.g. "First steps".
+    required String name,
     required String description,
 
     /// Cumulative guided-study hours to reach this level, e.g. "60-100".
     required String estimatedHours,
+    @Default(<CanDo>[]) List<CanDo> canDo,
     required List<UnitSummary> units,
   }) = _LevelSummary;
 
   factory LevelSummary.fromJson(Map<String, dynamic> json) =>
       _$LevelSummaryFromJson(json);
+}
+
+/// Something the learner can do in real life once [unitId] is done.
+@freezed
+abstract class CanDo with _$CanDo {
+  const factory CanDo({required String text, required String unitId}) = _CanDo;
+
+  factory CanDo.fromJson(Map<String, dynamic> json) => _$CanDoFromJson(json);
 }
 
 @freezed

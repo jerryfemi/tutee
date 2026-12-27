@@ -1,0 +1,129 @@
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+
+import '../../app/course_providers.dart';
+import '../../app/providers.dart';
+import '../../app/theme.dart';
+import '../../core/widgets/async_view.dart';
+import '../../core/widgets/not_yet_sheet.dart';
+import '../../core/widgets/phone_page.dart';
+import '../../domain/course/course_map.dart';
+import '../streak/streak_pill.dart';
+import '../streak/streak_sheet.dart';
+import 'road_map.dart';
+
+/// Every level from A1 to C2, and how far the learner has come.
+class RoadScreen extends ConsumerWidget {
+  const RoadScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final next = ref.watch(nextLessonProvider).value;
+
+    return Scaffold(
+      backgroundColor: AppColors.primarySoft,
+      body: AsyncView(
+        value: ref.watch(courseMapProvider),
+        onRetry: () => ref.invalidate(courseMapProvider),
+        builder: (course) {
+          final now = DateTime.now();
+          final progress = course.progress;
+          final here = course.current;
+
+          void look(LevelProgress level) =>
+              context.push('/road/${level.code.code.toLowerCase()}');
+
+          void open(LevelProgress level) {
+            if (level.state != CourseState.later) return look(level);
+            final before = course.levels[course.levels.indexOf(level) - 1];
+            final units = course.unitsBefore(level);
+            showNotYetSheet(
+              context,
+              message:
+                  '${level.code.code} opens after ${before.code.code}. '
+                  'You have $units ${units == 1 ? 'unit' : 'units'} to go.',
+              continueLabel: 'Continue ${here.code.code}',
+              onContinue: () =>
+                  next == null ? look(here) : context.push(next.path),
+              lookLabel: 'Look inside ${level.code.code}',
+              onLook: () => look(level),
+            );
+          }
+
+          return PhonePage(
+            children: [
+              _Title(
+                place: here.now == null
+                    ? 'You made it to the end'
+                    : '${here.code.code} · Unit ${here.now!.summary.number} '
+                          'of ${here.units.length}',
+                streak: StreakPill(
+                  days: progress.streakOn(now),
+                  onPressed: () => showStreakSheet(
+                    context,
+                    progress: progress,
+                    now: now,
+                    onContinue: next == null
+                        ? null
+                        : () => context.push(next.path),
+                  ),
+                ),
+              ),
+              const SizedBox(height: AppSpace.lg),
+              RoadMap(
+                // Walks again if the learner moves up while this stays open.
+                key: ValueKey(course.currentIndex),
+                course: course,
+                from: progress.lastSeenLevel?.index,
+                onArrived: () =>
+                    ref.read(progressProvider.notifier).sawLevel(here.code),
+                onLevel: open,
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _Title extends StatelessWidget {
+  const _Title({required this.place, required this.streak});
+
+  final String place;
+  final Widget streak;
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      bottom: false,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(
+          AppSpace.phoneGutter,
+          AppSpace.phoneGutter,
+          AppSpace.phoneGutter,
+          0,
+        ),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('Road to C2', style: AppText.heading2),
+                  Text(
+                    place,
+                    style: AppText.caption.copyWith(color: AppColors.textMuted),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: AppSpace.sm),
+            streak,
+          ],
+        ),
+      ),
+    );
+  }
+}
