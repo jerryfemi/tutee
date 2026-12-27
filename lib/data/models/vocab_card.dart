@@ -1,4 +1,7 @@
-import 'json_utils.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'vocab_card.freezed.dart';
+part 'vocab_card.g.dart';
 
 /// Which deck a review card belongs to.
 enum Deck {
@@ -16,96 +19,48 @@ enum Deck {
 }
 
 /// A spaced-repetition flashcard.
-class VocabCard {
-  const VocabCard({
-    required this.id,
-    required this.deck,
-    required this.french,
-    required this.english,
-    this.audio,
-    this.note,
-    this.srs = const SrsState(),
-  });
+@freezed
+abstract class VocabCard with _$VocabCard {
+  const VocabCard._();
 
-  final String id;
-  final Deck deck;
-  final String french;
-  final String english;
-  final String? audio;
+  const factory VocabCard({
+    required String id,
+    required Deck deck,
+    required String french,
+    required String english,
+    String? audio,
 
-  /// For slang: the formal equivalent and when it's OK to use.
-  final String? note;
-  final SrsState srs;
+    /// For slang: the formal equivalent and when it's OK to use.
+    String? note,
+    @Default(SrsState()) SrsState srs,
+  }) = _VocabCard;
 
-  bool isDue(DateTime now) => srs.due == null || !srs.due!.isAfter(now);
+  factory VocabCard.fromJson(Map<String, dynamic> json) =>
+      _$VocabCardFromJson(json);
 
-  VocabCard copyWith({SrsState? srs}) => VocabCard(
-        id: id,
-        deck: deck,
-        french: french,
-        english: english,
-        audio: audio,
-        note: note,
-        srs: srs ?? this.srs,
-      );
-
-  factory VocabCard.fromJson(Json json) => VocabCard(
-        id: json['id'] as String,
-        deck: parseEnum(Deck.values, json['deck'], Deck.lesson),
-        french: json['french'] as String? ?? '',
-        english: json['english'] as String? ?? '',
-        audio: json['audio'] as String?,
-        note: json['note'] as String?,
-        srs: json['srs'] is Map
-            ? SrsState.fromJson(Json.from(json['srs'] as Map))
-            : const SrsState(),
-      );
-
-  Json toJson() => {
-        'id': id,
-        'deck': deck.name,
-        'french': french,
-        'english': english,
-        if (audio != null) 'audio': audio,
-        if (note != null) 'note': note,
-        'srs': srs.toJson(),
-      };
+  bool isDue(DateTime now) {
+    final due = srs.due;
+    return due == null || !due.isAfter(now);
+  }
 }
 
 /// Scheduling state for one card (SM-2 algorithm, see domain/srs/sm2.dart).
-class SrsState {
-  const SrsState({
-    this.ease = 2.5,
-    this.intervalDays = 0,
-    this.repetitions = 0,
-    this.due,
-  });
+@freezed
+abstract class SrsState with _$SrsState {
+  const factory SrsState({
+    /// How easy the card is; starts at 2.5, never below 1.3.
+    @Default(2.5) double ease,
 
-  /// How easy the card is; starts at 2.5, never below 1.3.
-  final double ease;
+    /// Days until the next review.
+    @Default(0) int intervalDays,
 
-  /// Days until the next review.
-  final int intervalDays;
+    /// Correct reviews in a row.
+    @Default(0) int repetitions,
 
-  /// Correct reviews in a row.
-  final int repetitions;
+    /// When the card is next due. Null means new (due now).
+    DateTime? due,
+  }) = _SrsState;
 
-  /// When the card is next due. Null means new (due now).
-  final DateTime? due;
-
-  factory SrsState.fromJson(Json json) => SrsState(
-        ease: (json['ease'] as num?)?.toDouble() ?? 2.5,
-        intervalDays: json['intervalDays'] as int? ?? 0,
-        repetitions: json['repetitions'] as int? ?? 0,
-        due: json['due'] == null
-            ? null
-            : DateTime.tryParse(json['due'] as String),
-      );
-
-  Json toJson() => {
-        'ease': ease,
-        'intervalDays': intervalDays,
-        'repetitions': repetitions,
-        if (due != null) 'due': due!.toIso8601String(),
-      };
+  factory SrsState.fromJson(Map<String, dynamic> json) =>
+      _$SrsStateFromJson(json);
 }
