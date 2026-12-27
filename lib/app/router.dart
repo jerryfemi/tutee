@@ -1,12 +1,14 @@
 import 'package:go_router/go_router.dart';
 
+import '../data/models/models.dart';
 import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
 import '../features/review/review_screen.dart';
-import '../features/syllabus/syllabus_screen.dart';
-import '../features/syllabus/unit_screen.dart';
+import '../features/road/level_screen.dart';
+import '../features/road/road_screen.dart';
 import '../features/tutor/tutor_screen.dart';
+import '../features/unit/unit_screen.dart';
 
 /// All routes. On Flutter web these become real URLs, e.g.
 /// /unit/a1-u01/lesson/a1-u01-l1
@@ -21,8 +23,17 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       builder: (context, state) => const HomeScreen(),
     ),
     GoRoute(
-      path: '/syllabus',
-      builder: (context, state) => const SyllabusScreen(),
+      path: '/road',
+      builder: (context, state) => const RoadScreen(),
+      routes: [
+        GoRoute(
+          path: ':level',
+          // An unknown level goes back to the whole road.
+          redirect: (context, state) =>
+              _level(state) == null ? '/road' : null,
+          builder: (context, state) => LevelScreen(level: _level(state)!),
+        ),
+      ],
     ),
     GoRoute(
       path: '/unit/:unitId',
@@ -54,3 +65,7 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
     ),
   ],
 );
+
+/// "/road/a1" is about A1.
+CefrLevel? _level(GoRouterState state) =>
+    CefrLevel.values.asNameMap()[state.pathParameters['level']];
