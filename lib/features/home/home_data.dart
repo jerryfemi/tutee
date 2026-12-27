@@ -1,6 +1,7 @@
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../app/course_providers.dart';
+import '../../app/now_provider.dart';
 import '../../app/providers.dart';
 import '../../data/models/models.dart';
 import '../../domain/course/next_lesson.dart';
@@ -32,7 +33,7 @@ Future<HomeData> homeData(Ref ref) async {
   final progress = ref.watch(progressProvider.future);
   final cards = ref.watch(cardsProvider.future);
   final next = ref.watch(nextLessonProvider.future);
-  final now = DateTime.now();
+  final now = ref.watch(nowProvider);
   return HomeData(
     progress: await progress,
     next: await next,
