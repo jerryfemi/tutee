@@ -17,6 +17,11 @@ part 'providers.g.dart';
 // Plain @riverpod: thrown away when no screen is using it.
 // keepAlive: true: stays for as long as the app runs.
 
+/// Riverpod would try failed providers again by itself, for most of a minute.
+/// Everything is on the device, so that rarely helps, and Pompon would seem to
+/// be loading all that time. The learner gets "Try again" straight away.
+Duration? noAutomaticRetry(int retryCount, Object error) => null;
+
 // ---- Services & repositories ------------------------------------------------
 
 @Riverpod(keepAlive: true)
