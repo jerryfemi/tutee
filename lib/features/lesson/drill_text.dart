@@ -31,6 +31,34 @@ String drillLabel(Exercise exercise) => switch (exercise) {
       _ => null,
     };
 
+/// How the answer starts, for a learner who is stuck. Null for drills where
+/// that wouldn't help, or that have help of their own.
+String? drillHint(Exercise exercise) {
+  final options = switch (exercise) {
+    MultipleChoiceExercise(:final options) ||
+    FillGapExercise(:final options) => options,
+    TranslateExercise() ||
+    BuildSentenceExercise() ||
+    DictationExercise() => const <String>[],
+    _ => null,
+  };
+  final answer = exercise.correctAnswers.firstOrNull;
+  if (options == null || answer == null) return null;
+
+  // The first word of a sentence, or half a word.
+  final words = answer.split(' ');
+  var letters = words.length > 1
+      ? words.first.length
+      : (answer.length / 2).ceil().clamp(1, 4);
+  bool fitsAnother() => options.any(
+    (o) => o != answer && o.startsWith(answer.substring(0, letters)),
+  );
+  while (letters < answer.length && fitsAnother()) {
+    letters++;
+  }
+  return answer.substring(0, letters).replaceFirst(RegExp(r'[\s,.!?]+$'), '');
+}
+
 /// Why the answer is what it is. Without a reason of its own, a right answer
 /// repeats what the word means, and a miss also says when to use it.
 String? drillReason(Exercise exercise, LessonItem? item, AnswerGrade grade) =>
@@ -50,11 +78,19 @@ String? drillReason(Exercise exercise, LessonItem? item, AnswerGrade grade) =>
 };
 
 /// How [french] sounds and what it means, when the lesson item says so.
-String phraseHelp(String french, LessonItem? item) {
+///
+/// Without [showEnglish], only how it sounds.
+String phraseHelp(
+  String french,
+  LessonItem? item, {
+  bool showEnglish = true,
+}) {
   bool same(String? other) =>
       other != null && normaliseAnswer(other) == normaliseAnswer(french);
   final parts = same(item?.french)
-      ? [item!.pronunciation, item.english]
-      : [if (same(item?.exampleFrench)) item!.exampleEnglish];
+      ? [item!.pronunciation, if (showEnglish) item.english]
+      : [
+          if (showEnglish && same(item?.exampleFrench)) item!.exampleEnglish,
+        ];
   return parts.nonNulls.join(' · ');
 }
