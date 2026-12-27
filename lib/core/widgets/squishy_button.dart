@@ -7,7 +7,14 @@ import '../icons/app_icons.dart';
 import 'focus_ring.dart';
 
 /// Colour variants from the design guide.
-enum SquishyVariant { primary, coral, soft }
+enum SquishyVariant {
+  primary,
+  coral,
+  soft,
+
+  /// White, for a blue screen.
+  onBlue,
+}
 
 class _Palette {
   const _Palette(this.face, this.edge, this.content);
@@ -24,6 +31,8 @@ _Palette _paletteFor(SquishyVariant v) => switch (v) {
         const _Palette(AppColors.accent, AppColors.accentEdge, AppColors.text),
       SquishyVariant.soft =>
         const _Palette(AppColors.surface, AppColors.iconButtonEdge, AppColors.primaryText),
+      SquishyVariant.onBlue =>
+        const _Palette(AppColors.surface, AppColors.primaryEdge, AppColors.primaryText),
     };
 
 /// The pressable surface behind every squishy control: a face sitting on a
@@ -198,7 +207,8 @@ class SquishyButton extends StatelessWidget {
   }
 }
 
-/// 56px circular squishy icon button. Always needs a label for screen readers.
+/// Circular squishy icon button, 56px unless given a [size]. The icon grows
+/// with it. Always needs a label for screen readers.
 class SquishyIconButton extends StatelessWidget {
   const SquishyIconButton({
     super.key,
@@ -230,7 +240,11 @@ class SquishyIconButton extends StatelessWidget {
         child: SizedBox(
           width: size,
           height: size,
-          child: AppIcon(icon, color: p.content, size: 24),
+          child: AppIcon(
+            icon,
+            color: p.content,
+            size: size <= 72 ? 24 : size * 0.44,
+          ),
         ),
       ),
     );
