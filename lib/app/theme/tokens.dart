@@ -79,6 +79,10 @@ abstract final class AppMotion {
   static const tickPop = Duration(milliseconds: 300);
   /// How long a pair that doesn't fit stays marked.
   static const missedPair = Duration(milliseconds: 700);
+  /// How long Word flash shows a result before the next word. A miss stays
+  /// longer, to read the right answer.
+  static const flashRight = Duration(milliseconds: 500);
+  static const flashMiss = Duration(milliseconds: 1500);
   static const progress = Duration(milliseconds: 400);
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
