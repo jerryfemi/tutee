@@ -3,6 +3,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
+import '../../core/widgets/mic_help_sheet.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
@@ -82,13 +83,17 @@ class WelcomeStep extends HookWidget {
         Semantics(
           liveRegion: true,
           child: blocked.value
-              ? const RowTile(
-                  leading: RowBadge(AppIcons.micOff, tone: BadgeTone.coral),
+              ? RowTile(
+                  leading: const RowBadge(
+                    AppIcons.micOff,
+                    tone: BadgeTone.coral,
+                  ),
                   title: 'The mic is off',
                   note:
-                      'You can allow it for Tutee in your settings, now or '
-                      'later. Until then, skip what you would say out loud.',
+                      'See how to turn it on, now or later. Until then, skip '
+                      'what you would say out loud.',
                   tone: RowTone.coral,
+                  onTap: () => showMicHelp(context),
                 )
               : const RowTile(
                   leading: RowBadge(AppIcons.mic),
