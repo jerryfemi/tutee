@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../../app/theme.dart';
 import 'pompon.dart';
@@ -14,105 +15,65 @@ import 'pompon.dart';
 ///
 /// With "reduce motion" on, the rings change colour and opacity only.
 /// Size: 400 on desktop, 200–270 on phone.
-class PomponOrb extends StatefulWidget {
+class PomponOrb extends HookWidget {
   const PomponOrb({super.key, required this.controller, this.size = 270});
 
   final PomponController controller;
   final double size;
 
   @override
-  State<PomponOrb> createState() => _PomponOrbState();
-}
-
-class _PomponOrbState extends State<PomponOrb> with TickerProviderStateMixin {
-  late final AnimationController _breathe = AnimationController(
-    vsync: this,
-    // Grows then shrinks back: half the loop each way.
-    duration: AppMotion.listeningBreathe ~/ 2,
-  );
-  late final AnimationController _spin = AnimationController(
-    vsync: this,
-    duration: AppMotion.thinkingRotate,
-  );
-
-  @override
-  void initState() {
-    super.initState();
-    widget.controller.addListener(_onChange);
-  }
-
-  @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    _syncAnimations(); // reduce-motion setting may have changed
-  }
-
-  bool get _reduceMotion =>
-      MediaQuery.maybeDisableAnimationsOf(context) ?? false;
-
-  void _onChange() {
-    if (!mounted) return;
-    _syncAnimations();
-    setState(() {});
-  }
-
-  void _syncAnimations() {
-    final s = widget.controller.state;
-    if (!_reduceMotion && s == PomponState.listening) {
-      if (!_breathe.isAnimating) _breathe.repeat(reverse: true);
-    } else {
-      _breathe.stop();
-      _breathe.value = 0;
-    }
-    if (!_reduceMotion && s == PomponState.thinking) {
-      if (!_spin.isAnimating) _spin.repeat();
-    } else {
-      _spin.stop();
-    }
-  }
-
-  @override
-  void dispose() {
-    widget.controller.removeListener(_onChange);
-    _breathe.dispose();
-    _spin.dispose();
-    super.dispose();
-  }
-
-  String get _label => switch (widget.controller.state) {
-        PomponState.idle => 'Pompon',
-        PomponState.listening => 'Pompon is listening',
-        PomponState.thinking => 'Pompon is thinking',
-        PomponState.speaking => 'Pompon is speaking',
-      };
-
-  @override
   Widget build(BuildContext context) {
-    final c = widget.controller;
-    final size = widget.size;
+    useListenable(controller); // rebuild when Pompon's state or voice changes
+    final reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final state = controller.state;
+
+    // Grows then shrinks back: half the loop each way.
+    final breathe =
+        useAnimationController(duration: AppMotion.listeningBreathe ~/ 2);
+    final spin = useAnimationController(duration: AppMotion.thinkingRotate);
+
+    useEffect(() {
+      if (!reduceMotion && state == PomponState.listening) {
+        breathe.repeat(reverse: true);
+      } else {
+        breathe.stop();
+      }
+      if (!reduceMotion && state == PomponState.thinking) {
+        spin.repeat();
+      } else {
+        spin.stop();
+      }
+      return null;
+    }, [state, reduceMotion]);
+
+    final label = switch (state) {
+      PomponState.idle => 'Pompon',
+      PomponState.listening => 'Pompon is listening',
+      PomponState.thinking => 'Pompon is thinking',
+      PomponState.speaking => 'Pompon is speaking',
+    };
 
     return Semantics(
       // Screen readers get the status in words; sighted users see the rings.
-      label: _label,
+      label: label,
       liveRegion: true,
       child: SizedBox.square(
         dimension: size,
         child: AnimatedBuilder(
-          animation: Listenable.merge([_breathe, _spin]),
+          animation: Listenable.merge([breathe, spin]),
           builder: (context, child) {
-            final state = c.state;
             double scale = 1;
-            if (state == PomponState.listening) {
-              scale = 1 + 0.04 * Curves.easeInOut.transform(_breathe.value);
-            } else if (state == PomponState.speaking && !_reduceMotion) {
-              scale = 1 + 0.06 * c.loudness;
+            if (state == PomponState.listening && !reduceMotion) {
+              scale = 1 + 0.04 * Curves.easeInOut.transform(breathe.value);
+            } else if (state == PomponState.speaking && !reduceMotion) {
+              scale = 1 + 0.06 * controller.loudness;
             }
 
             final outerOpacity = switch (state) {
               PomponState.idle => 0.35,
               PomponState.listening => 0.6,
               PomponState.thinking => 0.45,
-              PomponState.speaking => 0.5 + 0.4 * c.loudness,
+              PomponState.speaking => 0.5 + 0.4 * controller.loudness,
             };
 
             return Stack(
@@ -137,7 +98,7 @@ class _PomponOrbState extends State<PomponOrb> with TickerProviderStateMixin {
                 // Thinking: dashed ring turning
                 if (state == PomponState.thinking)
                   Transform.rotate(
-                    angle: _spin.value * 2 * math.pi,
+                    angle: spin.value * 2 * math.pi,
                     child: CustomPaint(
                       size: Size.square(size * 0.92),
                       painter: _DashedRingPainter(AppColors.orbInner),
@@ -148,7 +109,7 @@ class _PomponOrbState extends State<PomponOrb> with TickerProviderStateMixin {
             );
           },
           child: ExcludeSemantics(
-            child: Pompon(controller: c, size: size * 0.78),
+            child: Pompon(controller: controller, size: size * 0.78),
           ),
         ),
       ),
