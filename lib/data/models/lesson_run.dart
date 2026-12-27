@@ -114,11 +114,11 @@ abstract class LessonRun with _$LessonRun {
     return parts;
   }
 
-  /// Percent right first time, from 0 to 100. Cards and skipped drills don't
-  /// count. Null when nothing was left to score.
+  /// Percent right first time, from 0 to 100. Cards, speaking and skipped
+  /// drills don't count. Null when nothing was left to score.
   int? score(Lesson lesson) {
     final scored = lesson.exercises
-        .where((e) => !e.isCard && !skippedIds.contains(e.id))
+        .where((e) => e.isScored && !skippedIds.contains(e.id))
         .toList();
     if (scored.isEmpty) return null;
     final right = scored.where((e) => !everMissedIds.contains(e.id)).length;
