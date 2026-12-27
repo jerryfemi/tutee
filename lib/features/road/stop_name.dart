@@ -10,6 +10,7 @@ class StopName extends StatelessWidget {
     required this.level,
     required this.before,
     required this.state,
+    this.isGoal = false,
     required this.alignRight,
   });
 
@@ -18,6 +19,7 @@ class StopName extends StatelessWidget {
   /// The level it opens after. Null for the first.
   final LevelProgress? before;
   final CourseState state;
+  final bool isGoal;
   final bool alignRight;
 
   @override
@@ -29,6 +31,7 @@ class StopName extends StatelessWidget {
         'Unit ${level.now?.summary.number} of ${level.units.length}',
         AppColors.primaryText,
       ),
+      CourseState.later when isGoal => ('Your goal', AppColors.accentText),
       CourseState.later => (
         before == null ? 'Coming up' : 'After ${before!.code.code}',
         AppColors.textMuted,
