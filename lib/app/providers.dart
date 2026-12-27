@@ -75,8 +75,16 @@ class ProgressNotifier extends _$ProgressNotifier {
     if (finished) await cards.addLesson(lesson, run, now: now);
   }
 
-  Future<void> setUntimedWordFlash(bool untimed) async {
-    final updated = (await future).copyWith(untimedWordFlash: untimed);
+  Future<void> setUntimedWordFlash(bool untimed) =>
+      _change((p) => p.copyWith(untimedWordFlash: untimed));
+
+  Future<void> sawLevel(CefrLevel level) =>
+      _change((p) => p.copyWith(lastSeenLevel: level));
+
+  Future<void> _change(UserProgress Function(UserProgress) change) async {
+    final current = await future;
+    final updated = change(current);
+    if (updated == current) return;
     state = AsyncData(updated);
     await ref.read(progressRepositoryProvider).saveProgress(updated);
   }
