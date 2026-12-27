@@ -1,0 +1,37 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'user_progress.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+_UserProgress _$UserProgressFromJson(Map<String, dynamic> json) =>
+    _UserProgress(
+      completedLessonIds:
+          (json['completedLessonIds'] as List<dynamic>?)
+              ?.map((e) => e as String)
+              .toSet() ??
+          const <String>{},
+      completedUnitIds:
+          (json['completedUnitIds'] as List<dynamic>?)
+              ?.map((e) => e as String)
+              .toSet() ??
+          const <String>{},
+      currentUnitId: json['currentUnitId'] as String? ?? 'a1-u01',
+      minutesStudied: (json['minutesStudied'] as num?)?.toInt() ?? 0,
+      streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
+      lastStudyDate: json['lastStudyDate'] == null
+          ? null
+          : DateTime.parse(json['lastStudyDate'] as String),
+    );
+
+Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
+    <String, dynamic>{
+      'completedLessonIds': instance.completedLessonIds.toList(),
+      'completedUnitIds': instance.completedUnitIds.toList(),
+      'currentUnitId': instance.currentUnitId,
+      'minutesStudied': instance.minutesStudied,
+      'streakDays': instance.streakDays,
+      'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),
+    };
