@@ -78,6 +78,9 @@ class ProgressNotifier extends _$ProgressNotifier {
   Future<void> finishReview({required int minutes, required DateTime now}) =>
       _change((p) => p.finishReview(minutes: minutes, now: now));
 
+  Future<void> setPlan(LearnerPlan plan) =>
+      _change((p) => p.copyWith(plan: plan));
+
   Future<void> setUntimedWordFlash(bool untimed) =>
       _change((p) => p.copyWith(untimedWordFlash: untimed));
 
