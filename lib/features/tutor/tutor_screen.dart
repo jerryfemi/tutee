@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
-import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
+import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
 import 'tutor_prompt_builder.dart';
 
@@ -13,28 +13,15 @@ import 'tutor_prompt_builder.dart';
 ///
 /// Placeholder for now: it shows Pompon, the scenario, and the system prompt
 /// he will receive, so you can check and tweak it before live sessions are
-/// connected (Phase 5 in docs/PLAN.md, after the Serverpod backend).
-class TutorScreen extends ConsumerStatefulWidget {
+/// connected (Phase 7 in docs/PLAN.md, after the Serverpod backend).
+class TutorScreen extends HookConsumerWidget {
   const TutorScreen({super.key, required this.unitId});
 
   final String unitId;
 
   @override
-  ConsumerState<TutorScreen> createState() => _TutorScreenState();
-}
-
-class _TutorScreenState extends ConsumerState<TutorScreen> {
-  final _pompon = PomponController();
-
-  @override
-  void dispose() {
-    _pompon.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final unitId = widget.unitId;
+  Widget build(BuildContext context, WidgetRef ref) {
+    final pompon = usePomponController();
     return Scaffold(
       appBar: AppBar(title: const Text('Talk with Pompon')),
       body: AsyncView(
@@ -49,7 +36,7 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
           return ListView(
             padding: const EdgeInsets.all(AppSpace.phoneGutter),
             children: [
-              Center(child: PomponOrb(controller: _pompon, size: 240)),
+              Center(child: PomponOrb(controller: pompon, size: 240)),
               const SizedBox(height: AppSpace.lg),
               Text(scenario.title,
                   style: AppText.heading2, textAlign: TextAlign.center),
