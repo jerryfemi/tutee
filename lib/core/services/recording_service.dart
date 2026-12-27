@@ -22,6 +22,17 @@ class RecordingService {
     numChannels: 1,
   );
 
+  /// Asks to use the mic, or says what the learner answered before. False when
+  /// there is no mic.
+  Future<bool> askForMic() async {
+    try {
+      return await _recorder.hasPermission();
+    } catch (e) {
+      debugPrint('Could not ask for the mic: $e');
+      return false;
+    }
+  }
+
   /// Starts recording, asking for the mic the first time. False when there is
   /// no mic or the learner said no: offer to skip the drill.
   Future<bool> start() async {
