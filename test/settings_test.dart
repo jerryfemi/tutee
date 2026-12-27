@@ -16,9 +16,10 @@ void main() {
     await openApp(tester, location: '/me', audio: audio);
     await tap(tester, 'Your plan');
     await tap(tester, 'C1');
-    await tap(tester, '30 min');
+    await tap(tester, '1 hour');
+    expect(find.textContaining('A1 in about 3 months'), findsOneWidget);
     await tap(tester, 'Done');
-    expect(find.text('C1, 30 minutes a day'), findsOneWidget);
+    expect(find.text('C1, 1 hour a day'), findsOneWidget);
 
     await tap(tester, 'Speaking speed');
     await tap(tester, 'Slow');

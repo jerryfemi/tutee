@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/celebration.dart';
@@ -11,7 +13,7 @@ import '../../data/models/models.dart';
 import '../plan/plan_words.dart';
 
 /// The end of the welcome: the plan, and the first lesson one tap away.
-class PlanReady extends StatelessWidget {
+class PlanReady extends ConsumerWidget {
   const PlanReady({
     super.key,
     required this.plan,
@@ -24,8 +26,9 @@ class PlanReady extends StatelessWidget {
   final VoidCallback onChange;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final name = plan.name;
+    final next = ref.watch(courseMapProvider).value?.nextLevelWith(plan);
     return Celebration(
       title: 'Ton plan est prêt !',
       message: name == null
@@ -40,10 +43,8 @@ class PlanReady extends StatelessWidget {
           ),
           RowTile(
             leading: const RowBadge(AppIcons.clock),
-            title: '${plan.minutesPerDay} minutes a day',
-            note: plan.start == StartingPoint.zero
-                ? 'From the very first word'
-                : 'From lesson 1, quick if you know it',
+            title: plan.pace,
+            note: next ?? 'From the very first word',
           ),
           const RowTile(
             leading: RowBadge(AppIcons.mic),

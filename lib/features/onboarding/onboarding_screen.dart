@@ -8,7 +8,6 @@ import '../../app/providers.dart';
 import '../../data/models/models.dart';
 import 'first_word_step.dart';
 import 'goal_step.dart';
-import 'level_step.dart';
 import 'name_step.dart';
 import 'plan_ready.dart';
 import 'welcome_step.dart';
@@ -19,7 +18,6 @@ enum _Step {
   firstWord,
   youSpoke,
   name,
-  level,
   goal,
   ready;
 
@@ -27,8 +25,7 @@ enum _Step {
   _Step? get before => switch (this) {
     welcome || ready => null,
     firstWord || youSpoke || name => welcome,
-    level => name,
-    goal => level,
+    goal => name,
   };
 }
 
@@ -74,15 +71,8 @@ class OnboardingScreen extends HookConsumerWidget {
             onBack: back,
             onNext: (name) {
               plan.value = plan.value.copyWith(name: name);
-              go(_Step.level);
+              go(_Step.goal);
             },
-          ),
-          _Step.level => LevelStep(
-            start: plan.value.start,
-            onChanged: (start) =>
-                plan.value = plan.value.copyWith(start: start),
-            onBack: back,
-            onNext: () => go(_Step.goal),
           ),
           _Step.goal => GoalStep(
             plan: plan.value,

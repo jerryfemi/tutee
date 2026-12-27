@@ -8,6 +8,9 @@ import '../../data/models/models.dart';
 import 'onboarding_layout.dart';
 
 /// How much French the learner has already.
+///
+/// Not in the welcome for now: every answer starts at lesson 1. It comes back
+/// with the level check (step 5.9 in docs/PLAN.md), as part 3 of 4.
 class LevelStep extends StatelessWidget {
   const LevelStep({
     super.key,

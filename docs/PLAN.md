@@ -68,6 +68,7 @@ lib/
                                   showNotYetSheet, AppTabBar, BottomPanel,
                                   Celebration, ExampleCard
     text/french_text.dart         Non-breaking spaces before ? ! : ;
+    text/time_text.dart           Minutes in words, and guesses like "about 3 months"
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
                             Exercise (one class per drill type),
@@ -80,7 +81,7 @@ lib/
     srs/review_session.dart One sitting of reviews
     srs/lesson_cards.dart   Turns a finished lesson into review cards
     course/                 The next lesson, the learner's place on the road, and
-                            how long lessons take
+                            how long lessons and the next level take
     today_plan.dart         What is on today's plan
     account_rules.dart      What an email and a password need
     streak.dart             Which streak screen a day of study gets, if any
@@ -189,10 +190,12 @@ Proves the lesson format before writing 50 more units in it.
   - **Hard and easy change the next date too,** not only later ones as in plain SM-2.
   - **A finished review counts for the streak.** The plan on Home still asks for a lesson.
   - **Still to do:** My words with search (the design isn't approved yet), Mistakes and Past chats (they need live calls).
-- [x] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
+- [x] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, name, goal and daily time.
   - **The first launch opens `/welcome`.** Learners with saved progress never see it.
-  - **Everyone starts at lesson 1,** whatever they say they know. The answer is saved (`LearnerPlan.start`) for the level check, which needs Pompon to hear them (Phase 7).
-  - **No target dates yet.** The design says B2 in 6 months at 20 minutes a day, but CURRICULUM.md counts 560-650 hours: over 4 years at that pace. See section 5.
+  - **Everyone starts at lesson 1.** "How much French do you have?" is hidden, because the answer changed nothing. It comes back with the level check (5.9). `LevelStep` and `LearnerPlan.start` are kept for it.
+  - **Daily goals are 10, 20 or 30 minutes, 1 hour or 2 hours.** 1 hour is suggested for a goal of B2 or higher.
+  - **Only the next level gets a time,** as in "A1 in about 3 months". Never a time or date for a far-off goal: B2 takes 560-650 hours, about 20 months at 1 hour a day. `LevelTime` guesses from `estimatedHours` in `syllabus.json`.
+  - **Long goals need more lessons.** Only Lesson 1 is written in full, so nobody can fill 1 hour a day yet.
   - **No reminder yet:** it needs a notifications package.
   - **"Your recordings stay on this device"** is on the first screen. Change it when speech is sent anywhere (5.4 and 7.1).
 - [x] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
@@ -220,6 +223,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
+- [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
 
 ### Phase 6: Backend (Serverpod)
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
@@ -267,7 +271,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 
 ## 5. Open questions
 
-- How many hours a day can learners realistically study? Sets the target dates. At 20 minutes a day, A2 takes about 1.5 years and B2 over 4, by the hours in CURRICULUM.md. The app shows no date until this is decided.
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Which Gemini voice is Pompon? Test a few before generating audio.
 - Free vs paid: how many live minutes a day on each tier?
@@ -306,3 +309,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Speech checking decided: a real checker for words in lessons, the melody of the voice for intonation, one or two corrections in live calls. The result screen is built, not connected |
 | 2026-12-27 | Pompon's mouth moves when he speaks in lessons, from the spelling until 5.3 |
 | 2026-12-27 | Fixed: Home and the Road didn't load in debug builds for the web, Pompon stayed still when something failed, and "Try again" didn't reload what failed |
+| 2026-12-27 | Daily goals of 1 and 2 hours, and an estimated time for the next level only. No date for B2. The level question is hidden until the level check (5.9) |

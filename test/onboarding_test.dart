@@ -26,21 +26,22 @@ void main() {
     await tester.enterText(find.byType(TextField), ' Ada ');
     await tester.pumpAndSettle();
     await tap(tester, 'Continue');
-    await tap(tester, 'A few words.');
-    await tap(tester, 'Continue');
     await tap(tester, 'B1');
-    await tap(tester, '10 min');
-    expect(find.textContaining('B1, 10 minutes a day'), findsOneWidget);
+    await tap(tester, '2 hours');
+    expect(
+      find.text('Your plan: B1, 2 hours a day. Next stop: A1 in about 6 weeks.'),
+      findsOneWidget,
+    );
     await tap(tester, 'Build my plan');
 
     expect(find.text('Your plan is ready, Ada.'), findsOneWidget);
+    expect(find.text('A1 in about 6 weeks'), findsOneWidget);
     expect(
       (await saved()).plan,
       const LearnerPlan(
         name: 'Ada',
-        start: StartingPoint.fewWords,
         goal: CefrLevel.b1,
-        minutesPerDay: 10,
+        minutesPerDay: 120,
       ),
     );
     await tap(tester, 'Start lesson 1');
@@ -57,9 +58,20 @@ void main() {
     expect(find.text('The mic is off'), findsOneWidget);
     await tap(tester, 'Go on without it');
     await tap(tester, "I'd rather not say");
-    await tap(tester, 'Continue');
     await tap(tester, 'Build my plan');
     expect(find.text('Your plan is ready.'), findsOneWidget);
+  });
+
+  testWidgets('an hour a day is suggested for B2 and up', (tester) async {
+    await openApp(tester, progress: const UserProgress());
+    await tap(tester, 'Not now');
+    await tap(tester, "I'd rather not say");
+    // B2 is the goal until another one is picked.
+    expect(find.text('Suggested for B2'), findsOneWidget);
+    await tap(tester, 'B1');
+    expect(find.textContaining('Suggested'), findsNothing);
+    await tap(tester, 'C1');
+    expect(find.text('Suggested for C1'), findsOneWidget);
   });
 
   testWidgets('going back keeps the answers', (tester) async {
@@ -116,7 +128,6 @@ void main() {
       'Turn on my mic',
       "I can't speak now",
       "I'd rather not say",
-      'Continue',
       'Build my plan',
     ]) {
       expect(tester.takeException(), isNull, reason: 'before $button');

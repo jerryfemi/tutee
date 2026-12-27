@@ -44,7 +44,8 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 - **Settings** pages use `SettingsPage`. A row that turns something on has an `AppSwitch`, and the whole row can be tapped.
 - **Pages that ask for something** use `FormPage`: the buttons stand at the bottom, by the thumb.
-- **Only show a setting that works.** Leave the rest out until it does.
+- **Only ask or show what works.** Leave a setting out until it does something, and a question until its answer changes something.
+- **Times are guesses:** say "about", and only for the next level. Never promise a date for a far-off goal such as B2.
 
 ## Icons
 Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger. No emoji.
