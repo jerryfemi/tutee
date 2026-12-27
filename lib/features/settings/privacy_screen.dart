@@ -32,7 +32,7 @@ class PrivacyScreen extends StatelessWidget {
         RowTile(
           leading: const RowBadge(AppIcons.star),
           title: 'Credits',
-          note: 'Who made the icons and letters',
+          note: 'Who made Pompon, the icons and the letters',
           onTap: () => showCreditsSheet(context),
         ),
       ],

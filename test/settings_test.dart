@@ -67,6 +67,13 @@ void main() {
     expect(find.text("Let's fix your mic"), findsOneWidget);
   });
 
+  testWidgets('the credits name who made Pompon', (tester) async {
+    await openApp(tester, location: '/settings/privacy');
+    await tap(tester, 'Credits');
+    expect(find.textContaining('ElmerVergara'), findsOneWidget);
+    expect(find.textContaining('We added his reactions'), findsOneWidget);
+  });
+
   testWidgets('deleting an account is never the easy choice', (tester) async {
     bool? sure;
     await tester.pumpWidget(

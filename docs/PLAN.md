@@ -232,8 +232,8 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
 - [ ] Builds: Android on Windows; iOS needs a Mac with Xcode and an Apple Developer account
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
-- [ ] Credits (Settings, Privacy): Solar icons and the fonts are there. Add Pompon's creator, and the full font licences
-- [ ] Rive file: confirm the licence, credit the creator if required, and say that we added to it
+- [ ] Credits (Settings, Privacy): Pompon, Solar icons and the fonts are there. Add the full font licences
+- [x] Rive file: CC BY 4.0, by ElmerVergara. Credited in the app, with what we changed. The source is in `assets/rive/CREDITS.txt`
 
 ---
 
@@ -290,3 +290,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.5 done: the welcome. A first word out loud, then name, level, goal and minutes a day. Home and the Road use them |
 | 2026-12-27 | Step 4.6 done: lesson intro, hints, word meanings, mic help, and Settings in the Me tab |
 | 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
+| 2026-12-27 | Pompon's creator is credited in the app |
