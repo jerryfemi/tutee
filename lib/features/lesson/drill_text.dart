@@ -27,6 +27,7 @@ String drillLabel(Exercise exercise) => switch (exercise) {
         audio,
       ),
       DictationExercise(:final answer, :final audio) => (answer, audio),
+      ShadowingExercise() || RepeatAfterMeExercise() => spokenLine(exercise!),
       _ => null,
     };
 
@@ -40,3 +41,20 @@ String? drillReason(Exercise exercise, LessonItem? item, AnswerGrade grade) =>
       _ when grade.passes => '${item.french} · ${item.english}',
       _ => ['${item.french} · ${item.english}', ?item.note].join('\n'),
     };
+
+/// What the learner says in a speaking drill, and Pompon's recording of it.
+(String, String?) spokenLine(Exercise exercise) => switch (exercise) {
+  ShadowingExercise(:final french, :final audio) => (french, audio),
+  RepeatAfterMeExercise(:final answer, :final audio) => (answer, audio),
+  _ => (exercise.correctAnswers.first, null),
+};
+
+/// How [french] sounds and what it means, when the lesson item says so.
+String phraseHelp(String french, LessonItem? item) {
+  bool same(String? other) =>
+      other != null && normaliseAnswer(other) == normaliseAnswer(french);
+  final parts = same(item?.french)
+      ? [item!.pronunciation, item.english]
+      : [if (same(item?.exampleFrench)) item!.exampleEnglish];
+  return parts.nonNulls.join(' · ');
+}
