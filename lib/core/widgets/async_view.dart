@@ -16,8 +16,10 @@ class AsyncView<T> extends StatelessWidget {
       error: (error, _) => Center(
         child: Padding(
           padding: const EdgeInsets.all(24),
-          child: Text('Something went wrong:\n$error',
-              textAlign: TextAlign.center),
+          child: Text(
+            'Something went wrong:\n$error',
+            textAlign: TextAlign.center,
+          ),
         ),
       ),
     );
