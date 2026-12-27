@@ -1,33 +1,21 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../app/theme.dart';
-import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
+import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
 
 /// Temporary home: one big Continue button plus quick links.
-/// The designed Home screen (today's plan, streak) replaces this in Phase 2.
-class HomeScreen extends ConsumerStatefulWidget {
+/// The designed Home screen (today's plan, streak) replaces this in Phase 4.
+class HomeScreen extends HookConsumerWidget {
   const HomeScreen({super.key});
 
   @override
-  ConsumerState<HomeScreen> createState() => _HomeScreenState();
-}
-
-class _HomeScreenState extends ConsumerState<HomeScreen> {
-  final _pompon = PomponController();
-
-  @override
-  void dispose() {
-    _pompon.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final pompon = usePomponController();
     final progress = ref.watch(progressProvider).value;
     final currentUnit = progress?.currentUnitId ?? 'a1-u01';
     final lessonsDone = progress?.completedLessonIds.length ?? 0;
@@ -41,7 +29,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               padding: const EdgeInsets.all(AppSpace.phoneGutter),
               children: [
                 const SizedBox(height: AppSpace.xl),
-                Center(child: PomponOrb(controller: _pompon, size: 220)),
+                Center(child: PomponOrb(controller: pompon, size: 220)),
                 const SizedBox(height: AppSpace.lg),
                 Text('Bonjour !',
                     style: AppText.heading1, textAlign: TextAlign.center),
