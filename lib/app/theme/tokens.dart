@@ -75,6 +75,8 @@ abstract final class AppMotion {
   static const listeningBreathe = Duration(milliseconds: 2400);
   static const thinkingRotate = Duration(milliseconds: 3000);
   static const tickPop = Duration(milliseconds: 300);
+  static const progress = Duration(milliseconds: 400);
+
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
   static const levelUp = Duration(milliseconds: 1600);
