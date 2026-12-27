@@ -8,12 +8,15 @@ import '../data/models/models.dart';
 import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
-import '../features/me/me_screen.dart';
 import '../features/onboarding/onboarding_screen.dart';
 import '../features/review/practice_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/road/level_screen.dart';
 import '../features/road/road_screen.dart';
+import '../features/settings/help_screen.dart';
+import '../features/settings/privacy_screen.dart';
+import '../features/settings/settings_screen.dart';
+import '../features/settings/sound_screen.dart';
 import '../features/shell/tab_shell.dart';
 import '../features/tutor/tutor_screen.dart';
 import '../features/unit/unit_screen.dart';
@@ -34,7 +37,7 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
         _tab('/', const HomeScreen(), redirect: _welcome),
         _tab('/road', const RoadScreen()),
         _tab('/practice', const PracticeScreen()),
-        _tab('/me', const MeScreen()),
+        _tab('/me', const SettingsScreen()),
       ],
     ),
     // Everything below covers the tab bar.
@@ -71,6 +74,12 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       path: '/review',
       builder: (context, state) => const ReviewScreen(),
     ),
+    for (final (page, screen) in const [
+      ('sound', SoundScreen()),
+      ('privacy', PrivacyScreen()),
+      ('help', HelpScreen()),
+    ])
+      GoRoute(path: '/settings/$page', builder: (context, state) => screen),
     // Design-system test bench: every component and Pompon state.
     GoRoute(
       path: '/dev/components',
