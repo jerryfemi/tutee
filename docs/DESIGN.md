@@ -30,7 +30,8 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Feedback** appears under the answers with the Next button. Pompon steps aside to make room, as he does for the keyboard when the answer is typed.
 - **The progress bar has one part per phase** of the lesson.
 - **After a lesson:** blue with confetti for the lesson, then coral for the streak, once a day. Coming back after a break is calm: soft cobalt, a wave, and never a word about missed days.
-- **Speaking:** the learner compares their take with Pompon's and decides. Never call it right or wrong: nothing checks it yet. The mic button is coral only while it records.
+- **When Pompon speaks, his mouth moves.** A Pompon on a screen with French sound uses `useLipSync`. He never mouths along to the learner's recording.
+- **Speaking:** the learner compares their take with Pompon's and decides. Until speech is checked, never call it right or wrong. Once it is, each word is clear or "try again", and Pompon is happy or encouraging, never sad. The mic button is coral only while it records.
 - New words and listening drills play by themselves, and can be played slower.
 
 ## Main screens
@@ -43,7 +44,8 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 - **Settings** pages use `SettingsPage`. A row that turns something on has an `AppSwitch`, and the whole row can be tapped.
 - **Pages that ask for something** use `FormPage`: the buttons stand at the bottom, by the thumb.
-- **Only show a setting that works.** Leave the rest out until it does.
+- **Only ask or show what works.** Leave a setting out until it does something, and a question until its answer changes something.
+- **Times are guesses:** say "about", and only for the next level. Never promise a date for a far-off goal such as B2.
 
 ## Icons
 Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger. No emoji.

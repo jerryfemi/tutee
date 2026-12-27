@@ -8,6 +8,7 @@ export 'lesson_item.dart';
 export 'lesson_run.dart';
 export 'reminders.dart';
 export 'roleplay_scenario.dart';
+export 'speech_check.dart';
 export 'syllabus.dart';
 export 'unit.dart';
 export 'user_progress.dart';

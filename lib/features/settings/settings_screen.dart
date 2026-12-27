@@ -12,6 +12,7 @@ import '../../core/widgets/phone_page.dart';
 import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
 import '../plan/plan_sheet.dart';
+import '../plan/plan_words.dart';
 import '../reminders/reminder_words.dart';
 import 'speed_sheet.dart';
 import 'speed_words.dart';
@@ -49,8 +50,7 @@ class SettingsScreen extends ConsumerWidget {
                         title: 'Your plan',
                         note: plan == null
                             ? 'Set a goal'
-                            : '${plan.goal.code}, ${plan.minutesPerDay} '
-                                  'minutes a day',
+                            : '${plan.goal.code}, ${plan.pace}',
                         onTap: () => showPlanSheet(context),
                       ),
                       RowTile(

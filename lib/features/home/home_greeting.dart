@@ -5,6 +5,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/text/french_text.dart';
+import '../../core/text/time_text.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/speech_bubble.dart';
@@ -45,8 +46,7 @@ class HomeGreeting extends HookWidget {
       _ when isFirstDay => 'Welcome! Your first lesson is ready.',
       null => 'Good to see you.',
       0 => "That's your goal for today. Bravo!",
-      1 => 'Good to see you. 1 minute left today.',
-      final left => 'Good to see you. $left minutes left today.',
+      final left => 'Good to see you. ${minutesInWords(left)} left today.',
     };
     final (french, english) = switch ((isFirstDay, hasLesson)) {
       (true, _) => ('On commence ?', 'Shall we start?'),

@@ -6,6 +6,7 @@ import '../../core/icons/app_icons.dart';
 import '../../core/widgets/choice_row.dart';
 import '../../data/models/models.dart';
 import '../plan/plan_choices.dart';
+import '../plan/plan_summary.dart';
 
 /// Choices about the learner, as in the welcome. Tap them.
 class ChoiceDemo extends HookWidget {
@@ -38,6 +39,8 @@ class ChoiceDemo extends HookWidget {
           plan: plan.value,
           onChanged: (changed) => plan.value = changed,
         ),
+        gap,
+        PlanSummary(plan: plan.value),
       ],
     );
   }

@@ -23,6 +23,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
+| Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
 | Cost control | Per-user daily live-minute limits, set by tier (free / paid), enforced by the backend |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
@@ -46,9 +47,13 @@ lib/
     theme/typography.dart   Fredoka and Nunito text styles
   core/
     icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
-    services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice
+    services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice.
+                                  `speaking` says what Pompon is saying right now
+    lip_sync/use_lip_sync.dart    Hook: moves a Pompon's mouth with `speaking`
+    lip_sync/                     Mouth shapes from French spelling, and their timing
     services/recording_service.dart  Records the learner; nothing leaves the device
     services/notification_service.dart  Reminders, shown by the phone itself
+    services/speech_checker.dart  What will mark each spoken word (5.4)
     widgets/squishy_button.dart   SquishyPressable, SquishyButton, SquishyIconButton
     widgets/pompon/pompon.dart    Pompon (Rive)
     widgets/pompon/pompon_controller.dart  PomponController, his reactions, mouth-shape names
@@ -65,6 +70,7 @@ lib/
                                   showNotYetSheet, AppTabBar, BottomPanel,
                                   Celebration, ExampleCard
     text/french_text.dart         Non-breaking spaces before ? ! : ;
+    text/time_text.dart           Minutes in words, and guesses like "about 3 months"
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
                             Exercise (one class per drill type),
@@ -77,7 +83,7 @@ lib/
     srs/review_session.dart One sitting of reviews
     srs/lesson_cards.dart   Turns a finished lesson into review cards
     course/                 The next lesson, the learner's place on the road, and
-                            how long lessons take
+                            how long lessons and the next level take
     today_plan.dart         What is on today's plan
     reminder_plan.dart      Which reminders to send, and when
     account_rules.dart      What an email and a password need
@@ -188,10 +194,12 @@ Proves the lesson format before writing 50 more units in it.
   - **Hard and easy change the next date too,** not only later ones as in plain SM-2.
   - **A finished review counts for the streak.** The plan on Home still asks for a lesson.
   - **Still to do:** My words with search (the design isn't approved yet), Mistakes and Past chats (they need live calls).
-- [x] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
+- [x] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, name, goal and daily time.
   - **The first launch opens `/welcome`.** Learners with saved progress never see it.
-  - **Everyone starts at lesson 1,** whatever they say they know. The answer is saved (`LearnerPlan.start`) for the level check, which needs Pompon to hear them (Phase 7).
-  - **No target dates yet.** The design says B2 in 6 months at 20 minutes a day, but CURRICULUM.md counts 560-650 hours: over 4 years at that pace. See section 5.
+  - **Everyone starts at lesson 1.** "How much French do you have?" is hidden, because the answer changed nothing. It comes back with the level check (5.9). `LevelStep` and `LearnerPlan.start` are kept for it.
+  - **Daily goals are 10, 20 or 30 minutes, 1 hour or 2 hours.** 1 hour is suggested for a goal of B2 or higher.
+  - **Only the next level gets a time,** as in "A1 in about 3 months". Never a time or date for a far-off goal: B2 takes 560-650 hours, about 20 months at 1 hour a day. `LevelTime` guesses from `estimatedHours` in `syllabus.json`.
+  - **Long goals need more lessons.** Only Lesson 1 is written in full, so nobody can fill 1 hour a day yet.
   - **It doesn't offer a reminder.** Settings does, since the reminders came later.
   - **"Your recordings stay on this device"** is on the first screen. Change it when speech is sent anywhere (5.4 and 7.1).
 - [x] **4.6 Lesson intro, settings and sheets.** Hint, word meaning, mic-blocked help.
@@ -211,12 +219,18 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [ ] **5.1 Choose Pompon's voice.** Test a few in AI Studio, note the name in section 5.
 - [ ] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist.
-- [ ] **5.3 Lip-sync** from the audio, tested on the orb.
-- [ ] **5.4 Speech checking.** Transcribe what the learner said and show word chips.
+- [ ] **5.3 Lip-sync** from the audio, tested on the orb. *A first version is in: `useLipSync` guesses the shapes from the spelling, and the timing from the voice. This step replaces `mouthShapesFor` with shapes timed from Pompon's recordings; the rest stays.*
+- [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
+  - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
+  - **First, a test on real recordings:** does Azure mark a beginner's French fairly? It gives French words a score, but doesn't name the sound that went wrong.
+  - **Then connect it.** The key stays on the backend, so this needs 6.1 and an endpoint with a daily limit like 6.5.
+  - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because recordings leave the device.
+- [ ] **5.4b Intonation.** Draw the melody of the learner's voice over Pompon's, so they see where his rises. Worked out on the device from the two recordings. Needs his recorded voice (5.2). Used by `shadowing` and `intonation`.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
+- [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
 
 ### Phase 6: Backend (Serverpod)
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
@@ -229,7 +243,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
 - [ ] **7.3 "Help me say it"**, reconnecting, and the time-limit warning.
-- [ ] **7.4 Gentle corrections**; mistakes go to the review deck.
+- [ ] **7.4 Gentle corrections.** Pompon corrects the one or two things that matter most and keeps the conversation going; mistakes go to the review deck. *Words and grammar first. Test how well he hears accents before he comments on them.*
 - [ ] **7.5 Session summary** and mistake review.
 - [ ] **7.6 Unit role-plays** on the same screen.
 
@@ -264,7 +278,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 
 ## 5. Open questions
 
-- How many hours a day can learners realistically study? Sets the target dates. At 20 minutes a day, A2 takes about 1.5 years and B2 over 4, by the hours in CURRICULUM.md. The app shows no date until this is decided.
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Which Gemini voice is Pompon? Test a few before generating audio.
 - Free vs paid: how many live minutes a day on each tier?
@@ -301,4 +314,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Step 4.7 done: sign up, log in, reset password and account pages, look only. Phase 4 finished |
 | 2026-12-27 | Pompon's creator is credited in the app |
 | 2026-12-27 | Reminders in Settings, in the phone app: daily, words to review, and a streak about to end |
+| 2026-12-27 | Speech checking decided: a real checker for words in lessons, the melody of the voice for intonation, one or two corrections in live calls. The result screen is built, not connected |
+| 2026-12-27 | Pompon's mouth moves when he speaks in lessons, from the spelling until 5.3 |
 | 2026-12-27 | Fixed: Home and the Road didn't load in debug builds for the web, Pompon stayed still when something failed, and "Try again" didn't reload what failed |
+| 2026-12-27 | Daily goals of 1 and 2 hours, and an estimated time for the next level only. No date for B2. The level question is hidden until the level check (5.9) |

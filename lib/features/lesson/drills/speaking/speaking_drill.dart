@@ -4,6 +4,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../../../app/providers.dart';
 import '../../../../app/theme.dart';
+import '../../../../core/lip_sync/use_lip_sync.dart';
 import '../../../../core/widgets/bottom_panel.dart';
 import '../../../../core/widgets/pompon/pompon.dart';
 import '../../../../core/widgets/pompon/pompon_orb.dart';
@@ -13,10 +14,12 @@ import '../../../../core/widgets/word_chip.dart';
 import '../../../../data/models/models.dart';
 import '../../drill_layout.dart';
 import '../../drill_text.dart';
+import 'checked_words.dart';
 import 'compare_takes.dart';
 import 'mic_controls.dart';
 import 'phrase_to_say.dart';
 import 'use_recorder.dart';
+import 'use_speech_check.dart';
 
 /// Say it out loud, then hear Pompon and yourself. For shadowing, "Say it
 /// back" and, with only the English to go by, "Say it in French".
@@ -50,6 +53,11 @@ class SpeakingDrill extends HookConsumerWidget {
     ]);
 
     final (french, asset) = spokenLine(exercise);
+    final check = useSpeechCheck(
+      ref.watch(speechCheckerProvider),
+      recorder.take,
+      french,
+    );
     void playPompon() => audio.play(french: french, assetPath: asset);
     void toggleMic() {
       audio.stop(); // or the mic would record Pompon
@@ -60,13 +68,22 @@ class SpeakingDrill extends HookConsumerWidget {
       return DrillLayout(
         label: 'Listen to both',
         question: Text(
-          'Hear Pompon, then you. How close was it?',
+          switch (check) {
+            (result: final result?, isChecking: _) => checkedLine(result),
+            (result: _, isChecking: true) => 'Let me think about that…',
+            _ => 'Hear Pompon, then you. How close was it?',
+          },
           style: AppText.button,
         ),
+        // Never sad about a word: he only shows when it went well.
+        reaction: check.result?.isClear ?? false
+            ? PomponReaction.happy
+            : PomponReaction.none,
         compact: false,
         answers: CompareTakes(
           french: french,
           seconds: take.seconds,
+          check: check.result,
           onPlayPompon: playPompon,
           onPlayMine: () => audio.playRecording(take.path),
           onAgain: () {
@@ -162,16 +179,17 @@ class SpeakingDrill extends HookConsumerWidget {
   }
 }
 
-/// Pompon, whose rings breathe while he listens.
-class _Orb extends HookWidget {
+/// Pompon, who says the line and whose rings breathe while he listens.
+class _Orb extends HookConsumerWidget {
   const _Orb({required this.size, required this.listening});
 
   final double size;
   final bool listening;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final pompon = usePomponController();
+    useLipSync(pompon, ref.watch(audioServiceProvider).speaking);
     useEffect(() {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!context.mounted) return;

@@ -1,4 +1,7 @@
+import '../../core/text/time_text.dart';
 import '../../data/models/models.dart';
+import '../../domain/course/course_map.dart';
+import '../../domain/course/level_time.dart';
 
 /// What reaching a level means for the learner, in their words.
 extension GoalWords on CefrLevel {
@@ -20,4 +23,18 @@ extension GoalWords on CefrLevel {
     CefrLevel.c1 => 'Speak with ease, at work or anywhere',
     CefrLevel.c2 => 'Follow and say almost anything',
   };
+}
+
+extension PlanWords on LearnerPlan {
+  /// "20 minutes a day".
+  String get pace => '${minutesInWords(minutesPerDay)} a day';
+}
+
+extension NextLevelWords on CourseMap {
+  /// "A1 in about 3 months". Null when nobody can say.
+  String? nextLevelWith(LearnerPlan plan) =>
+      switch (daysToFinishLevel(minutesPerDay: plan.minutesPerDay)) {
+        final days? => '${current.code.code} in ${aboutDays(days)}',
+        null => null,
+      };
 }
