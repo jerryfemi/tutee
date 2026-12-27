@@ -331,6 +331,7 @@
           "type": "fixTheMistake",
           "wrong": "Bon journée !",
           "answer": "Bonne journée !",
+          "options": ["Bonne", "Bien", "Bons", "Beau"],
           "why": "Journée is a feminine word, so bon becomes bonne.",
           "itemId": "bonne-journee"
         },
@@ -362,6 +363,7 @@
           "type": "fixTheMistake",
           "wrong": "Un café, si vous plaît.",
           "answer": "Un café, s'il vous plaît.",
+          "options": ["s'il", "se", "ce", "le"],
           "why": "It's s'il, short for si il: \"if it pleases you\".",
           "itemId": "sil-vous-plait"
         },
