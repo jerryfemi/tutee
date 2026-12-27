@@ -14,6 +14,7 @@
     {
       "id": "a1-u01-l1",
       "title": "Hello and goodbye",
+      "phaseSizes": [3, 12, 10, 10, 8, 3],
       "items": [
         {
           "id": "bonjour",
