@@ -12,6 +12,9 @@ _UserProgress _$UserProgressFromJson(
   plan: json['plan'] == null
       ? null
       : LearnerPlan.fromJson(json['plan'] as Map<String, dynamic>),
+  settings: json['settings'] == null
+      ? const LearnerSettings()
+      : LearnerSettings.fromJson(json['settings'] as Map<String, dynamic>),
   completedLessonIds:
       (json['completedLessonIds'] as List<dynamic>?)
           ?.map((e) => e as String)
@@ -48,6 +51,7 @@ _UserProgress _$UserProgressFromJson(
 Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
     <String, dynamic>{
       'plan': ?instance.plan?.toJson(),
+      'settings': instance.settings.toJson(),
       'completedLessonIds': instance.completedLessonIds.toList(),
       'completedUnitIds': instance.completedUnitIds.toList(),
       'lessonRuns': instance.lessonRuns.map((k, e) => MapEntry(k, e.toJson())),

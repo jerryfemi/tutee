@@ -4,6 +4,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 
 import 'cefr_level.dart';
 import 'learner_plan.dart';
+import 'learner_settings.dart';
 import 'lesson_run.dart';
 
 part 'user_progress.freezed.dart';
@@ -19,6 +20,7 @@ abstract class UserProgress with _$UserProgress {
     /// What the learner chose when they first opened the app. Null before that,
     /// and for progress saved before the app asked.
     LearnerPlan? plan,
+    @Default(LearnerSettings()) LearnerSettings settings,
     @Default(<String>{}) Set<String> completedLessonIds,
     @Default(<String>{}) Set<String> completedUnitIds,
 
