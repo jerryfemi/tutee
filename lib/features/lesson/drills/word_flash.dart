@@ -8,16 +8,13 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../core/icons/app_icons.dart';
-import '../../../core/text/french_text.dart';
-import '../../../core/widgets/option_tile.dart';
-import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/text_link.dart';
 import '../../../data/models/models.dart';
 import '../../../domain/drills/speed_round.dart';
 import '../drill_layout.dart';
 import '../use_countdown.dart';
-
-typedef _Result = ({SpeedWord word, String? pick, double timeLeft});
+import 'word_flash_ring.dart';
+import 'word_flash_sheets.dart';
 
 /// Words flash up in a ring that runs out; tap the meaning in time. Belongs on
 /// [AppColors.primary].
@@ -38,7 +35,7 @@ class WordFlash extends HookConsumerWidget {
     );
     // The word just answered, while its result shows. No pick means the time
     // ran out. The ring stays where it stopped.
-    final result = useState<_Result?>(null);
+    final result = useState<WordFlashResult?>(null);
 
     final untimed = ref.watch(
       progressProvider.select((p) => p.value?.untimedWordFlash ?? false),
@@ -118,7 +115,7 @@ class WordFlash extends HookConsumerWidget {
           child: Padding(
             padding: const EdgeInsets.all(AppSpace.phoneGutter),
             child: Center(
-              child: _Ring(
+              child: WordFlashRing(
                 countdown: switch (result.value) {
                   null => countdown,
                   final shown => AlwaysStoppedAnimation(shown.timeLeft),
@@ -139,9 +136,9 @@ class WordFlash extends HookConsumerWidget {
         ),
         LessonSheet(
           child: word == null
-              ? _Summary(round.value)
+              ? WordFlashSummary(round.value)
               : started.value
-              ? _Options(
+              ? WordFlashOptions(
                   // New tiles for each word, so colours don't carry over.
                   key: ValueKey(word),
                   word: word,
@@ -149,25 +146,11 @@ class WordFlash extends HookConsumerWidget {
                   result: result.value,
                   onPick: answer,
                 )
-              : Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Text('Word flash', style: AppText.heading2),
-                    Text(
-                      untimed || needsTime
-                          ? 'Tap what each word means. Take your time.'
-                          : 'Tap what each word means before the ring runs '
-                                'out. You have ${exercise.secondsPerWord} '
-                                'seconds for each.',
-                      style: AppText.note.copyWith(color: AppColors.textMuted),
-                    ),
-                    const SizedBox(height: AppSpace.lg),
-                    SquishyButton(
-                      label: 'Start',
-                      icon: AppIcons.play,
-                      onPressed: () => started.value = true,
-                    ),
-                  ],
+              : WordFlashStart(
+                  seconds: untimed || needsTime
+                      ? null
+                      : exercise.secondsPerWord,
+                  onStart: () => started.value = true,
                 ),
         ),
       ],
@@ -196,157 +179,4 @@ class _Streak extends StatelessWidget {
       ],
     );
   }
-}
-
-class _Options extends StatelessWidget {
-  const _Options({
-    super.key,
-    required this.word,
-    required this.answer,
-    required this.result,
-    required this.onPick,
-  });
-
-  final SpeedWord word;
-  final String answer;
-  final _Result? result;
-  final ValueChanged<String> onPick;
-
-  @override
-  Widget build(BuildContext context) {
-    OptionTileState stateOf(String option) => switch (result) {
-      null => OptionTileState.idle,
-      _ when option == answer => OptionTileState.correct,
-      (word: _, :final pick, timeLeft: _) when option == pick =>
-        OptionTileState.retry,
-      _ => OptionTileState.idle,
-    };
-
-    return Column(
-      children: [
-        for (final (i, option) in word.options.indexed) ...[
-          if (i > 0) const SizedBox(height: AppSpace.md),
-          OptionTile(
-            option,
-            state: stateOf(option),
-            onPressed: result == null ? () => onPick(option) : null,
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-/// How it went, and the words worth another look.
-class _Summary extends StatelessWidget {
-  const _Summary(this.round);
-
-  final SpeedRound round;
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          '${round.points} points · best streak ${round.bestStreak}',
-          style: AppText.title,
-        ),
-        if (round.missed.isNotEmpty) ...[
-          const SizedBox(height: AppSpace.sm),
-          Text('Worth another look', style: AppText.label),
-        ],
-        for (final french in round.missed) ...[
-          const SizedBox(height: AppSpace.xs),
-          Text(
-            '$french · ${round.pairs[french]}'.withFrenchSpacing,
-            style: AppText.note.copyWith(color: AppColors.textMuted),
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-/// The word inside a ring that empties as the time runs out.
-class _Ring extends StatelessWidget {
-  const _Ring({
-    required this.countdown,
-    required this.title,
-    required this.caption,
-  });
-
-  final Animation<double> countdown;
-  final String title;
-  final String caption;
-
-  static const _size = 236.0;
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox.square(
-      dimension: _size,
-      child: CustomPaint(
-        painter: _RingPainter(countdown),
-        child: Padding(
-          padding: const EdgeInsets.all(AppSpace.xxl),
-          child: Semantics(
-            container: true,
-            liveRegion: true, // each new word is read out
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Flexible(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text.rich(
-                      TextSpan(
-                        text: title.withFrenchSpacing,
-                        locale: const Locale('fr', 'FR'),
-                      ),
-                      style: AppText.heading1.copyWith(
-                        color: AppColors.onPrimary,
-                      ),
-                    ),
-                  ),
-                ),
-                Text(
-                  caption,
-                  style: AppText.label.copyWith(color: AppColors.onPrimary),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _RingPainter extends CustomPainter {
-  _RingPainter(this.countdown) : super(repaint: countdown);
-
-  final Animation<double> countdown;
-
-  static const _stroke = 12.0;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final circle = Offset.zero & size;
-    canvas.drawOval(circle, Paint()..color = AppColors.primaryEdge);
-    canvas.drawArc(
-      circle.deflate(_stroke / 2 + AppSpace.xs),
-      -pi / 2, // from the top
-      2 * pi * countdown.value,
-      false,
-      Paint()
-        ..color = AppColors.onPrimary
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = _stroke
-        ..strokeCap = StrokeCap.round,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_RingPainter old) => old.countdown != countdown;
 }

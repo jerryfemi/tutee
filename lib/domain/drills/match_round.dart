@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
-import '../../data/models/exercise.dart';
+import '../../data/models/models.dart';
 import 'mix.dart';
 
 part 'match_round.freezed.dart';

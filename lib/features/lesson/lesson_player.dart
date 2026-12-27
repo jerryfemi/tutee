@@ -14,14 +14,11 @@ import '../../core/widgets/feedback_panel.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/status_view.dart';
-import '../../core/widgets/text_link.dart';
 import '../../data/models/models.dart';
+import 'drill_answers.dart';
 import 'drill_layout.dart';
 import 'drill_question.dart';
-import 'drills/choice_answers.dart';
-import 'drills/match_answers.dart';
-import 'drills/odd_one_out_answers.dart';
-import 'drills/stand_in_answers.dart';
+import 'drill_text.dart';
 import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
 
@@ -51,7 +48,7 @@ class LessonPlayer extends HookConsumerWidget {
         .firstOrNull;
 
     void listen({bool slow = false}) {
-      if (_sound(exercise, item) case (final french, final asset)?) {
+      if (drillSound(exercise, item) case (final french, final asset)?) {
         audio.play(french: french, assetPath: asset, slow: slow);
       }
     }
@@ -124,49 +121,25 @@ class LessonPlayer extends HookConsumerWidget {
         blueDrill ??
         DrillLayout(
           label: drillLabel(exercise),
-          question: DrillQuestion(exercise, onListen: listen),
-          answered: answered,
-          answers: KeyedSubtree(
+          question: DrillQuestion(
+            exercise,
+            answered: answered,
+            onListen: listen,
+          ),
+          compact: answered || exercise.isTyped,
+          answers: DrillAnswers(
             key: drillKey,
-            child: switch (exercise) {
-              MultipleChoiceExercise(:final options) => ChoiceAnswers(
-                exercise: exercise,
-                options: options,
-                onAnswer: answer,
-              ),
-              ListenAndChooseExercise(:final options) => Column(
-                children: [
-                  ChoiceAnswers(
-                    exercise: exercise,
-                    options: options,
-                    onAnswer: answer,
-                  ),
-                  if (!answered) ...[
-                    const SizedBox(height: AppSpace.sm),
-                    TextLink(
-                      'Play it slower',
-                      icon: AppIcons.slower,
-                      onPressed: () => listen(slow: true),
-                    ),
-                  ],
-                ],
-              ),
-              OddOneOutExercise() => OddOneOutAnswers(
-                exercise: exercise,
-                onAnswer: answer,
-              ),
-              MatchExercise() => MatchAnswers(
-                exercise: exercise,
-                onAnswer: answer,
-              ),
-              _ => StandInAnswers(
-                exercise: exercise,
-                answered: answered,
-                onAnswer: answer,
-              ),
-            },
+            exercise: exercise,
+            answered: answered,
+            onListen: listen,
+            onAnswer: answer,
           ),
         );
+
+    // Tapped answers are already marked on their tiles.
+    final rightAnswer = exercise.isTapped
+        ? null
+        : exercise.correctAnswers.firstOrNull;
 
     // The colour of whatever touches the bottom edge, for phones with a bar
     // there.
@@ -227,11 +200,11 @@ class LessonPlayer extends HookConsumerWidget {
                       child: SingleChildScrollView(
                         child: FeedbackPanel(
                           grade: result,
-                          // Tapped answers are already marked on their tiles.
-                          answer: exercise.isTapped
+                          answer: rightAnswer,
+                          onListen: rightAnswer == null
                               ? null
-                              : exercise.correctAnswers.firstOrNull,
-                          line: _why(exercise, item, result),
+                              : () => audio.play(french: rightAnswer),
+                          line: drillReason(exercise, item, result),
                           onNext: next,
                         ),
                       ),
@@ -251,25 +224,3 @@ class LessonPlayer extends HookConsumerWidget {
     );
   }
 }
-
-/// The French to hear and its recording, for drills that play it themselves.
-(String, String?)? _sound(Exercise? exercise, LessonItem? item) =>
-    switch (exercise) {
-      WordCardExercise() when item != null => (item.french, item.audio),
-      ListenAndChooseExercise(:final french, :final answer, :final audio) => (
-        french ?? answer,
-        audio,
-      ),
-      _ => null,
-    };
-
-/// Why the answer is what it is. Without a reason of its own, a right answer
-/// repeats what the word means, and a miss also says when to use it.
-String? _why(Exercise exercise, LessonItem? item, AnswerGrade grade) =>
-    switch (exercise) {
-      OddOneOutExercise(why: final why?) => why,
-      FixTheMistakeExercise(:final why) => why,
-      _ when !exercise.isTapped || item == null => null,
-      _ when grade.passes => '${item.french} · ${item.english}',
-      _ => ['${item.french} · ${item.english}', ?item.note].join('\n'),
-    };

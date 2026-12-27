@@ -3,34 +3,52 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/widgets/feedback_panel.dart';
-import '../../core/widgets/french_text_field.dart';
 import '../../core/widgets/option_tile.dart';
-import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/word_pick_tile.dart';
-import '../../core/widgets/word_tile.dart';
-import '../../data/models/exercise.dart';
+import '../../data/models/models.dart';
+import '../lesson/drills/build_answers.dart';
+import '../lesson/drills/fix_answers.dart';
+import '../lesson/drills/typed_answers.dart';
 
-/// Three small drills for trying the answer pieces on the test bench. The real
-/// drills come in Phase 3.
+/// The answer pieces and the drills made from them, to try on the test bench.
 class AnswerPiecesDemo extends StatelessWidget {
   const AnswerPiecesDemo({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const Column(
+    return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        OptionTile('Selected', state: OptionTileState.selected),
-        SizedBox(height: AppSpace.md),
-        OptionTile('Matched', state: OptionTileState.matched),
-        SizedBox(height: AppSpace.md),
-        _GridTiles(),
-        SizedBox(height: AppSpace.xl),
-        _PickDemo(),
-        SizedBox(height: AppSpace.xxl),
-        _TypeDemo(),
-        SizedBox(height: AppSpace.xxl),
-        _BuildDemo(),
+        const OptionTile('Selected', state: OptionTileState.selected),
+        const SizedBox(height: AppSpace.md),
+        const OptionTile('Matched', state: OptionTileState.matched),
+        const SizedBox(height: AppSpace.md),
+        const _GridTiles(),
+        const SizedBox(height: AppSpace.xl),
+        const _PickDemo(),
+        const SizedBox(height: AppSpace.xxl),
+        _DrillDemo(
+          'Type "It\'s going well." (then try it without the ç)',
+          answer: _type.answer,
+          drill: (onAnswer) =>
+              TypedAnswers(exercise: _type, onAnswer: onAnswer),
+        ),
+        const SizedBox(height: AppSpace.xxl),
+        _DrillDemo(
+          'Fix the sentence',
+          answer: _fix.answer,
+          drill: (onAnswer) => FixAnswers(exercise: _fix, onAnswer: onAnswer),
+        ),
+        const SizedBox(height: AppSpace.xxl),
+        _DrillDemo(
+          'Build "Where do you live?"',
+          answer: _build.answer,
+          drill: (onAnswer) => BuildAnswers(
+            exercise: _build,
+            tiles: _build.tiles,
+            onAnswer: onAnswer,
+          ),
+        ),
       ],
     );
   }
@@ -84,140 +102,65 @@ class _PickDemo extends HookWidget {
   }
 }
 
-/// Typing uses a Check button.
-class _TypeDemo extends HookWidget {
-  const _TypeDemo();
+/// A real drill from a lesson, with a way to do it again.
+class _DrillDemo extends HookWidget {
+  const _DrillDemo(this.title, {required this.answer, required this.drill});
 
-  static const _drill = Exercise.translate(
-    id: 'demo-type',
-    english: "It's going well.",
-    answer: 'Ça va bien.',
-  );
+  final String title;
+  final String answer;
+  final Widget Function(ValueChanged<AnswerGrade> onAnswer) drill;
 
   @override
   Widget build(BuildContext context) {
-    final controller = useTextEditingController();
-    final typed = useValueListenable(controller).text.trim();
     final grade = useState<AnswerGrade?>(null);
-
-    void check() {
-      if (typed.isNotEmpty) grade.value = _drill.grade(typed);
-    }
+    final turn = useState(0);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('Type "It\'s going well." (then try it without the ç)',
-            style: AppText.title),
+        Text(title, style: AppText.title),
         const SizedBox(height: AppSpace.md),
-        FrenchTextField(
-          controller: controller,
-          grade: grade.value,
-          onSubmitted: check,
+        KeyedSubtree(
+          key: ValueKey(turn.value),
+          child: drill((result) => grade.value = result),
         ),
-        const SizedBox(height: AppSpace.lg),
-        if (grade.value case final result?)
+        if (grade.value case final result?) ...[
+          const SizedBox(height: AppSpace.lg),
           _Result(
             grade: result,
-            answer: 'Ça va bien.',
+            answer: answer,
             onReset: () {
-              controller.clear();
               grade.value = null;
+              turn.value++;
             },
-          )
-        else
-          SquishyButton(
-              label: 'Check', onPressed: typed.isEmpty ? null : check),
+          ),
+        ],
       ],
     );
   }
 }
 
-/// Tap words in order; tap a placed word to take it back.
-class _BuildDemo extends HookWidget {
-  const _BuildDemo();
+const _type = TranslateExercise(
+  id: 'demo-type',
+  english: "It's going well.",
+  answer: 'Ça va bien.',
+);
 
-  static const _tiles = ['habites', 'où', 'tu', '?'];
-  static const _drill = Exercise.buildSentence(
-    id: 'demo-build',
-    english: 'Where do you live?',
-    tiles: _tiles,
-    answer: 'Où tu habites ?',
-    alsoCorrect: ['Tu habites où ?'],
-  );
+const _build = BuildSentenceExercise(
+  id: 'demo-build',
+  english: 'Where do you live?',
+  tiles: ['habites', 'où', 'tu', '?'],
+  answer: 'Où tu habites ?',
+  alsoCorrect: ['Tu habites où ?'],
+);
 
-  @override
-  Widget build(BuildContext context) {
-    final placed = useState(const <int>[]);
-    final grade = useState<AnswerGrade?>(null);
-    final open = grade.value == null;
-
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text('Build "Where do you live?"', style: AppText.title),
-        const SizedBox(height: AppSpace.md),
-        Container(
-          constraints: const BoxConstraints(minHeight: 72),
-          padding: const EdgeInsets.all(AppSpace.md),
-          decoration: BoxDecoration(
-            color: AppColors.primarySoft,
-            borderRadius: BorderRadius.circular(AppRadius.md),
-          ),
-          child: Wrap(
-            spacing: AppSpace.sm,
-            runSpacing: AppSpace.sm,
-            children: [
-              for (final i in placed.value)
-                WordTile(
-                  _tiles[i],
-                  onPressed: open
-                      ? () => placed.value = [
-                            for (final p in placed.value)
-                              if (p != i) p,
-                          ]
-                      : null,
-                ),
-            ],
-          ),
-        ),
-        const SizedBox(height: AppSpace.lg),
-        Wrap(
-          spacing: AppSpace.sm,
-          runSpacing: AppSpace.sm,
-          alignment: WrapAlignment.center,
-          children: [
-            for (final (i, word) in _tiles.indexed)
-              WordTile(
-                word,
-                used: placed.value.contains(i),
-                onPressed:
-                    open ? () => placed.value = [...placed.value, i] : null,
-              ),
-          ],
-        ),
-        const SizedBox(height: AppSpace.lg),
-        if (grade.value case final result?)
-          _Result(
-            grade: result,
-            answer: 'Où tu habites ?',
-            onReset: () {
-              placed.value = const [];
-              grade.value = null;
-            },
-          )
-        else
-          SquishyButton(
-            label: 'Check',
-            onPressed: placed.value.length < _tiles.length
-                ? null
-                : () => grade.value = _drill
-                    .grade([for (final i in placed.value) _tiles[i]].join(' ')),
-          ),
-      ],
-    );
-  }
-}
+const _fix = FixTheMistakeExercise(
+  id: 'demo-fix',
+  wrong: 'Bon journée !',
+  answer: 'Bonne journée !',
+  why: 'Journée is a feminine word, so bon becomes bonne.',
+  options: ['Bonne', 'Bien', 'Bons', 'Beau'],
+);
 
 class _Result extends StatelessWidget {
   const _Result({

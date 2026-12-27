@@ -6,46 +6,38 @@ import '../../core/text/french_text.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../data/models/models.dart';
 
-/// The line above Pompon's question, naming the drill.
-String drillLabel(Exercise exercise) => switch (exercise) {
-  WordCardExercise() => 'New word',
-  ShadowingExercise() => 'Say it with Pompon',
-  MultipleChoiceExercise() => 'Pick one',
-  ListenAndChooseExercise(:final prompt) => prompt,
-  OddOneOutExercise() => 'Odd one out',
-  MatchExercise() => 'Match pairs',
-  DictationExercise() => 'Write what you hear',
-  FillGapExercise() => 'Fill the gap',
-  BuildSentenceExercise() => 'Build it',
-  FixTheMistakeExercise() => 'Fix it',
-  TranslateExercise() => 'Say it in writing',
-  RepeatAfterMeExercise() => 'Say it back',
-  SayItExercise() => 'Say it in French',
-  _ => 'Coming soon',
-};
-
 /// What Pompon asks, inside his speech bubble.
 class DrillQuestion extends StatelessWidget {
-  const DrillQuestion(this.exercise, {super.key, required this.onListen});
+  const DrillQuestion(
+    this.exercise, {
+    super.key,
+    required this.answered,
+    required this.onListen,
+  });
 
   final Exercise exercise;
-  final VoidCallback onListen;
+
+  /// Fills the gap in the sentence.
+  final bool answered;
+  final void Function({bool slow}) onListen;
 
   @override
   Widget build(BuildContext context) {
+    if (exercise case FillGapExercise(:final prompt, :final answer)) {
+      return _GapSentence(prompt, filling: answered ? answer : null);
+    }
     final text = switch (exercise) {
-      ListenAndChooseExercise() => null,
+      ListenAndChooseExercise() || DictationExercise() => null,
       OddOneOutExercise() => "Which one doesn't belong?",
       ShadowingExercise(:final french) => french,
       MultipleChoiceExercise(:final prompt) ||
       MatchExercise(:final prompt) ||
-      FillGapExercise(:final prompt) ||
       RepeatAfterMeExercise(:final prompt) => prompt,
-      DictationExercise(:final answer) => answer,
       BuildSentenceExercise(:final english) ||
       TranslateExercise(:final english) ||
       SayItExercise(:final english) => english,
-      FixTheMistakeExercise(:final wrong) => wrong,
+      FixTheMistakeExercise(:final wrong, :final options) =>
+        options.isEmpty ? wrong : 'One word is off. Tap it.',
       _ => 'This drill is still being built.',
     };
     if (text != null) {
@@ -61,8 +53,60 @@ class DrillQuestion extends StatelessWidget {
           onPressed: onListen,
         ),
         const SizedBox(width: AppSpace.lg),
-        const Flexible(child: _Waveform()),
+        if (exercise is DictationExercise)
+          SquishyIconButton(
+            icon: AppIcons.slower,
+            label: 'Play it slower',
+            onPressed: () => onListen(slow: true),
+          )
+        else
+          const Flexible(child: _Waveform()),
       ],
+    );
+  }
+}
+
+/// A sentence with an empty box where "___" is, or the word that fills it.
+class _GapSentence extends StatelessWidget {
+  const _GapSentence(this.sentence, {this.filling});
+
+  final String sentence;
+  final String? filling;
+
+  @override
+  Widget build(BuildContext context) {
+    final parts = sentence.withFrenchSpacing.split('___');
+    return Text.rich(
+      TextSpan(
+        children: [
+          for (final (i, part) in parts.indexed) ...[
+            if (i > 0)
+              if (filling case final word?)
+                TextSpan(
+                  text: word,
+                  style: const TextStyle(color: AppColors.successText),
+                )
+              else
+                WidgetSpan(
+                  alignment: PlaceholderAlignment.middle,
+                  child: Semantics(
+                    label: 'gap',
+                    child: Container(
+                      width: 72,
+                      height: 34,
+                      decoration: BoxDecoration(
+                        color: AppColors.primarySoft,
+                        borderRadius: BorderRadius.circular(AppRadius.sm),
+                        border: Border.all(color: AppColors.primary, width: 2),
+                      ),
+                    ),
+                  ),
+                ),
+            TextSpan(text: part),
+          ],
+        ],
+      ),
+      style: AppText.frenchSmall,
     );
   }
 }

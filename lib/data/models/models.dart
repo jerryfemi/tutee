@@ -1,3 +1,4 @@
+export 'answer_checking.dart';
 export 'cefr_level.dart';
 export 'exercise.dart';
 export 'json_utils.dart';

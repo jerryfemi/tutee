@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import 'answer_checking.dart';
 import 'exercise.dart';
 import 'unit.dart';
 
