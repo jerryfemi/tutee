@@ -145,6 +145,57 @@ final class AudioServiceProvider
 
 String _$audioServiceHash() => r'48c52200e719db9f6005ed57002eac9787b41d91';
 
+/// Lives only while a speaking drill is open, so the mic is let go after.
+
+@ProviderFor(recordingService)
+final recordingServiceProvider = RecordingServiceProvider._();
+
+/// Lives only while a speaking drill is open, so the mic is let go after.
+
+final class RecordingServiceProvider
+    extends
+        $FunctionalProvider<
+          RecordingService,
+          RecordingService,
+          RecordingService
+        >
+    with $Provider<RecordingService> {
+  /// Lives only while a speaking drill is open, so the mic is let go after.
+  RecordingServiceProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'recordingServiceProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$recordingServiceHash();
+
+  @$internal
+  @override
+  $ProviderElement<RecordingService> $createElement($ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  RecordingService create(Ref ref) {
+    return recordingService(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(RecordingService value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<RecordingService>(value),
+    );
+  }
+}
+
+String _$recordingServiceHash() => r'4c4a33d38ae73d75d0876ac384d0d87bd0f7ed71';
+
 @ProviderFor(syllabus)
 final syllabusProvider = SyllabusProvider._();
 
@@ -272,7 +323,7 @@ final class ProgressNotifierProvider
   ProgressNotifier create() => ProgressNotifier();
 }
 
-String _$progressNotifierHash() => r'4919743cf5f9ffeeba9ff3e6f21d9277e4f16b76';
+String _$progressNotifierHash() => r'c09211b2c2880bd7a4887869d32d86000aca24a3';
 
 abstract class _$ProgressNotifier extends $AsyncNotifier<UserProgress> {
   FutureOr<UserProgress> build();
@@ -285,6 +336,56 @@ abstract class _$ProgressNotifier extends $AsyncNotifier<UserProgress> {
             as $ClassProviderElement<
               AnyNotifier<AsyncValue<UserProgress>, UserProgress>,
               AsyncValue<UserProgress>,
+              Object?,
+              Object?
+            >;
+    return element.handleCreate(ref, build);
+  }
+}
+
+/// Every review card the learner has.
+
+@ProviderFor(CardsNotifier)
+final cardsProvider = CardsNotifierProvider._();
+
+/// Every review card the learner has.
+final class CardsNotifierProvider
+    extends $AsyncNotifierProvider<CardsNotifier, List<VocabCard>> {
+  /// Every review card the learner has.
+  CardsNotifierProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'cardsProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$cardsNotifierHash();
+
+  @$internal
+  @override
+  CardsNotifier create() => CardsNotifier();
+}
+
+String _$cardsNotifierHash() => r'05680bbbbd49a0f3bf2e82a9e0e9b3e831772a58';
+
+/// Every review card the learner has.
+
+abstract class _$CardsNotifier extends $AsyncNotifier<List<VocabCard>> {
+  FutureOr<List<VocabCard>> build();
+  @$mustCallSuper
+  @override
+  WhenComplete runBuild() {
+    final ref = this.ref as $Ref<AsyncValue<List<VocabCard>>, List<VocabCard>>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<AsyncValue<List<VocabCard>>, List<VocabCard>>,
+              AsyncValue<List<VocabCard>>,
               Object?,
               Object?
             >;

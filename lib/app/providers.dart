@@ -1,9 +1,11 @@
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../core/services/audio_service.dart';
+import '../core/services/recording_service.dart';
 import '../data/models/models.dart';
 import '../data/repositories/content_repository.dart';
 import '../data/repositories/progress_repository.dart';
+import '../domain/srs/lesson_cards.dart';
 
 part 'providers.g.dart';
 
@@ -29,6 +31,14 @@ AudioService audioService(Ref ref) {
   return service;
 }
 
+/// Lives only while a speaking drill is open, so the mic is let go after.
+@riverpod
+RecordingService recordingService(Ref ref) {
+  final service = RecordingService();
+  ref.onDispose(service.dispose);
+  return service;
+}
+
 // ---- Content ------------------------------------------------------------------
 
 @riverpod
@@ -48,16 +58,38 @@ class ProgressNotifier extends _$ProgressNotifier {
       ref.watch(progressRepositoryProvider).loadProgress();
 
   /// Keeps the learner's place after every answer. A finished run marks the
-  /// lesson done.
+  /// lesson done and adds its words to the review cards.
   Future<void> saveLessonRun(Lesson lesson, LessonRun run) async {
     // Wait for saved progress first, so a quick tap can't overwrite it.
     final current = await future;
-    final updated = run.isFinished(lesson)
-        ? current.completeLesson(lesson.id)
+    final now = DateTime.now();
+    final finished = run.isFinished(lesson);
+    final updated = finished
+        ? current.finishLesson(lesson.id, run, now: now)
         : current.copyWith(
             lessonRuns: {...current.lessonRuns, lesson.id: run},
           );
     state = AsyncData(updated);
+    final cards = ref.read(cardsProvider.notifier);
     await ref.read(progressRepositoryProvider).saveProgress(updated);
+    if (finished) await cards.addLesson(lesson, run, now: now);
+  }
+}
+
+/// Every review card the learner has.
+@Riverpod(keepAlive: true)
+class CardsNotifier extends _$CardsNotifier {
+  @override
+  Future<List<VocabCard>> build() =>
+      ref.watch(progressRepositoryProvider).loadCards();
+
+  Future<void> addLesson(
+    Lesson lesson,
+    LessonRun run, {
+    required DateTime now,
+  }) async {
+    final updated = withLessonCards(await future, lesson, run, now: now);
+    state = AsyncData(updated);
+    await ref.read(progressRepositoryProvider).saveCards(updated);
   }
 }
