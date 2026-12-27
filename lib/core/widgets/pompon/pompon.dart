@@ -25,7 +25,19 @@ abstract final class Visemes {
   static const consonants = 'C, D, G, K, N, S, T, X, Y, Z';
 
   static const all = [
-    idle, aei, ee, o, u, bmp, fv, l, r, th, chjsh, qwoo, consonants,
+    idle,
+    aei,
+    ee,
+    o,
+    u,
+    bmp,
+    fv,
+    l,
+    r,
+    th,
+    chjsh,
+    qwoo,
+    consonants,
   ];
 }
 
@@ -92,7 +104,6 @@ class Pompon extends StatefulWidget {
 class _PomponState extends State<Pompon> {
   rive.File? _file;
   rive.RiveWidgetController? _rive;
-  rive.ViewModelInstance? _vm;
   rive.ViewModelInstanceBoolean? _talk;
   rive.ViewModelInstanceEnum? _visemes;
   bool _failed = false;
@@ -106,12 +117,16 @@ class _PomponState extends State<Pompon> {
 
   Future<void> _load() async {
     try {
-      final file =
-          await rive.File.asset(Pompon.asset, riveFactory: Pompon.renderer);
+      final file = await rive.File.asset(
+        Pompon.asset,
+        riveFactory: Pompon.renderer,
+      );
       if (file == null) throw StateError('Could not read ${Pompon.asset}');
       final controller = rive.RiveWidgetController(
         file,
-        stateMachineSelector: rive.StateMachineSelector.byName(Pompon.stateMachine),
+        stateMachineSelector: rive.StateMachineSelector.byName(
+          Pompon.stateMachine,
+        ),
       );
       final vm = controller.viewModelInstance;
       if (!mounted) {
@@ -123,12 +138,13 @@ class _PomponState extends State<Pompon> {
       setState(() {
         _file = file;
         _rive = controller;
-        _vm = vm;
         _talk = vm?.boolean('talkPoseBool');
         _visemes = vm?.enumerator('visemes');
       });
       if (_talk == null || _visemes == null) {
-        debugPrint('Pompon: talkPoseBool or visemes not found in the Rive file.');
+        debugPrint(
+          'Pompon: talkPoseBool or visemes not found in the Rive file.',
+        );
       }
       _sync();
     } catch (e) {
