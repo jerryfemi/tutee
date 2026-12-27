@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 import 'exercise.dart';
@@ -23,20 +25,56 @@ abstract class LessonRun with _$LessonRun {
 
     /// Missed and still to come back, oldest first.
     @Default(<String>[]) List<String> missedIds,
+
+    /// Missed at least once, even if right later.
+    @Default(<String>{}) Set<String> everMissedIds,
+
+    /// Left out, for example a speaking drill without a mic. Also in
+    /// [doneIds], but not part of the score.
+    @Default(<String>{}) Set<String> skippedIds,
+
+    /// Time spent on the lesson so far.
+    @Default(Duration.zero) Duration time,
   }) = _LessonRun;
 
   factory LessonRun.fromJson(Map<String, dynamic> json) =>
       _$LessonRunFromJson(json);
 
-  LessonRun answer(String exerciseId, AnswerGrade grade) {
-    final otherMissed = [
-      for (final id in missedIds)
-        if (id != exerciseId) id,
-    ];
+  /// The most time one exercise counts for, in case the learner walks away.
+  static const maxTimePerExercise = Duration(minutes: 1);
+
+  LessonRun answer(
+    String exerciseId,
+    AnswerGrade grade, {
+    Duration took = Duration.zero,
+  }) {
+    final run = _addTime(took);
+    final otherMissed = _missedExcept(exerciseId);
     return grade.passes
-        ? copyWith(doneIds: {...doneIds, exerciseId}, missedIds: otherMissed)
-        : copyWith(missedIds: [...otherMissed, exerciseId]);
+        ? run.copyWith(
+            doneIds: {...doneIds, exerciseId},
+            missedIds: otherMissed,
+          )
+        : run.copyWith(
+            missedIds: [...otherMissed, exerciseId],
+            everMissedIds: {...everMissedIds, exerciseId},
+          );
   }
+
+  LessonRun skip(String exerciseId, {Duration took = Duration.zero}) =>
+      _addTime(took).copyWith(
+        doneIds: {...doneIds, exerciseId},
+        missedIds: _missedExcept(exerciseId),
+        skippedIds: {...skippedIds, exerciseId},
+      );
+
+  LessonRun _addTime(Duration took) => copyWith(
+      time: time + (took > maxTimePerExercise ? maxTimePerExercise : took));
+
+  List<String> _missedExcept(String exerciseId) => [
+        for (final id in missedIds)
+          if (id != exerciseId) id,
+      ];
 
   /// The exercise to show now, or null when the lesson is finished.
   Exercise? next(Lesson lesson) {
@@ -61,4 +99,18 @@ abstract class LessonRun with _$LessonRun {
     final done = lesson.exercises.where((e) => doneIds.contains(e.id)).length;
     return done / lesson.exercises.length;
   }
+
+  /// Percent right first time, from 0 to 100. Cards and skipped drills don't
+  /// count. Null when nothing was left to score.
+  int? score(Lesson lesson) {
+    final scored = lesson.exercises
+        .where((e) => !e.isCard && !skippedIds.contains(e.id))
+        .toList();
+    if (scored.isEmpty) return null;
+    final right = scored.where((e) => !everMissedIds.contains(e.id)).length;
+    return (right * 100 / scored.length).round();
+  }
+
+  /// At least 1, so a quick lesson still counts.
+  int get minutes => max(1, (time.inSeconds / 60).round());
 }
