@@ -18,6 +18,12 @@ _UserProgress _$UserProgressFromJson(Map<String, dynamic> json) =>
               ?.map((e) => e as String)
               .toSet() ??
           const <String>{},
+      lessonRuns:
+          (json['lessonRuns'] as Map<String, dynamic>?)?.map(
+            (k, e) =>
+                MapEntry(k, LessonRun.fromJson(e as Map<String, dynamic>)),
+          ) ??
+          const <String, LessonRun>{},
       currentUnitId: json['currentUnitId'] as String? ?? 'a1-u01',
       minutesStudied: (json['minutesStudied'] as num?)?.toInt() ?? 0,
       streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
@@ -30,6 +36,7 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
     <String, dynamic>{
       'completedLessonIds': instance.completedLessonIds.toList(),
       'completedUnitIds': instance.completedUnitIds.toList(),
+      'lessonRuns': instance.lessonRuns.map((k, e) => MapEntry(k, e.toJson())),
       'currentUnitId': instance.currentUnitId,
       'minutesStudied': instance.minutesStudied,
       'streakDays': instance.streakDays,
