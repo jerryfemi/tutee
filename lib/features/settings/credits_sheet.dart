@@ -1,0 +1,38 @@
+import 'package:flutter/material.dart';
+
+import '../../app/theme.dart';
+import '../../core/widgets/app_sheet.dart';
+import '../../core/widgets/squishy_button.dart';
+
+/// The people whose work is in the app. Their licences ask for this. Pompon's
+/// is still missing: see Phase 8 in docs/PLAN.md.
+Future<void> showCreditsSheet(BuildContext context) => showAppSheet<void>(
+  context,
+  builder: (context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Text('Credits', style: AppText.heading2, textAlign: TextAlign.center),
+      for (final (title, text) in _credits) ...[
+        const SizedBox(height: AppSpace.lg),
+        Text(title, style: AppText.title),
+        Text(text, style: AppText.note.copyWith(color: AppColors.textMuted)),
+      ],
+      const SizedBox(height: AppSpace.xl),
+      SquishyButton(label: 'Close', onPressed: () => Navigator.pop(context)),
+    ],
+  ),
+);
+
+const _credits = [
+  (
+    'Icons',
+    'Solar by 480 Design, licensed under CC BY 4.0. Some lines were made '
+        'thicker.\ncreativecommons.org/licenses/by/4.0',
+  ),
+  (
+    'Letters',
+    'Fredoka by the Fredoka Project Authors and Nunito by the Nunito Project '
+        'Authors, both under the SIL Open Font License 1.1.\n'
+        'openfontlicense.org',
+  ),
+];
