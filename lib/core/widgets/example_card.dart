@@ -34,7 +34,8 @@ class ExampleCard extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(french.withFrenchSpacing, style: AppText.title),
-                if (english case final english?)
+                if (english case final english?
+                    when ref.watch(showEnglishProvider))
                   Text(
                     english,
                     style: AppText.caption.copyWith(color: AppColors.textMuted),
