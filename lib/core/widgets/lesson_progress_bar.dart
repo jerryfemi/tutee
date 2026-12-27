@@ -2,18 +2,23 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 
-/// How much of a lesson is done, in one part per phase. With "reduce motion"
+/// How much of a lesson, unit or level is done. A lesson has one part per
+/// phase. With "reduce motion"
 /// on, it jumps to the new value instead of filling up.
 class LessonProgressBar extends StatelessWidget {
   const LessonProgressBar({
     super.key,
     required this.value,
+    this.label = 'Lesson progress',
     this.parts = const [],
     this.onBlue = false,
   });
 
   /// The whole lesson, from 0 to 1. Read out to screen readers.
   final double value;
+
+  /// What screen readers call it.
+  final String label;
 
   /// How full each phase is, from 0 to 1. Empty shows [value] as one bar.
   final List<double> parts;
@@ -26,7 +31,7 @@ class LessonProgressBar extends StatelessWidget {
     final shown = parts.isEmpty ? [value] : parts;
 
     return Semantics(
-      label: 'Lesson progress',
+      label: label,
       value: '${(value * 100).round()}%',
       child: Row(
         children: [
