@@ -24,6 +24,11 @@ void main() {
         expect(drills.length, inInclusiveRange(30, 60));
       });
 
+      test('its six phases cover every exercise', () {
+        expect(lesson.phaseSizes, hasLength(6));
+        expect(lesson.phaseSizes.reduce((a, b) => a + b), drills.length);
+      });
+
       test('every item has what its word card shows', () {
         for (final item in lesson.items) {
           expect(item.pronunciation, isNotEmpty, reason: item.id);
