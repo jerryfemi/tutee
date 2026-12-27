@@ -32,6 +32,8 @@ class HomeScreen extends ConsumerWidget {
               HomeGreeting(
                 isFirstDay: home.isFirstDay,
                 hasLesson: next != null,
+                name: home.progress.plan?.name,
+                minutesLeft: home.progress.minutesLeftOn(home.now),
                 streak: StreakPill(
                   days: home.progress.streakOn(home.now),
                   onPressed: () => showStreakSheet(
