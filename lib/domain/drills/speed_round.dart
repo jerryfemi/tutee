@@ -91,9 +91,12 @@ abstract class SpeedRound with _$SpeedRound {
   }
 
   /// It's a game, so a few misses are fine: two thirds right passes.
-  AnswerGrade get grade => right * 3 >= words.length * 2
-      ? AnswerGrade.correct
-      : AnswerGrade.tryAgain;
+  AnswerGrade get grade {
+    if (missed.isEmpty) return AnswerGrade.correct;
+    return right * 3 >= words.length * 2
+        ? AnswerGrade.mostlyRight
+        : AnswerGrade.tryAgain;
+  }
 }
 
 /// A word and the meanings to choose from.

@@ -40,6 +40,13 @@ class FeedbackPanel extends StatelessWidget {
           'Perfect!',
           null,
         ),
+      AnswerGrade.mostlyRight => (
+          AppColors.successSoft,
+          AppColors.successText,
+          AppIcons.done,
+          'Well done!',
+          null,
+        ),
       AnswerGrade.missedAccent => (
           AppColors.primarySoft,
           AppColors.primaryText,

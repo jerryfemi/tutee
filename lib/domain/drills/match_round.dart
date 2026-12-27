@@ -49,6 +49,9 @@ abstract class MatchRound with _$MatchRound {
   bool get isDone => found.length == pairs.length;
 
   /// One slip is fine. More, and the drill comes back later.
-  AnswerGrade get grade =>
-      misses <= 1 ? AnswerGrade.correct : AnswerGrade.tryAgain;
+  AnswerGrade get grade => switch (misses) {
+        0 => AnswerGrade.correct,
+        1 => AnswerGrade.mostlyRight,
+        _ => AnswerGrade.tryAgain,
+      };
 }

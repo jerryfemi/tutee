@@ -14,7 +14,6 @@ String drillLabel(Exercise exercise) => switch (exercise) {
   ListenAndChooseExercise(:final prompt) => prompt,
   OddOneOutExercise() => 'Odd one out',
   MatchExercise() => 'Match pairs',
-  SpeedRoundExercise() => 'Word flash',
   DictationExercise() => 'Write what you hear',
   FillGapExercise() => 'Fill the gap',
   BuildSentenceExercise() => 'Build it',
@@ -42,7 +41,6 @@ class DrillQuestion extends StatelessWidget {
       MatchExercise(:final prompt) ||
       FillGapExercise(:final prompt) ||
       RepeatAfterMeExercise(:final prompt) => prompt,
-      SpeedRoundExercise() => 'What do these mean?',
       DictationExercise(:final answer) => answer,
       BuildSentenceExercise(:final english) ||
       TranslateExercise(:final english) ||

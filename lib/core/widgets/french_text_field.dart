@@ -52,7 +52,7 @@ class FrenchTextField extends HookWidget {
 
     final outline = switch (grade) {
       null => AppColors.border,
-      AnswerGrade.correct => AppColors.successStrong,
+      AnswerGrade.correct || AnswerGrade.mostlyRight => AppColors.successStrong,
       AnswerGrade.missedAccent => AppColors.primary,
       AnswerGrade.tryAgain => AppColors.accentEdge,
     };
