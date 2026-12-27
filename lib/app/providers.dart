@@ -1,3 +1,4 @@
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../core/services/audio_service.dart';
@@ -27,6 +28,11 @@ ProgressRepository progressRepository(Ref ref) => ProgressRepository();
 @Riverpod(keepAlive: true)
 AudioService audioService(Ref ref) {
   final service = AudioService();
+  ref.listen(
+    progressProvider.select((p) => p.value?.settings.speed),
+    (_, speed) => service.pace = (speed ?? SpeakingSpeed.normal).pace,
+    fireImmediately: true,
+  );
   ref.onDispose(service.dispose);
   return service;
 }
@@ -81,6 +87,9 @@ class ProgressNotifier extends _$ProgressNotifier {
   Future<void> setPlan(LearnerPlan plan) =>
       _change((p) => p.copyWith(plan: plan));
 
+  Future<void> setSettings(LearnerSettings settings) =>
+      _change((p) => p.copyWith(settings: settings));
+
   Future<void> setUntimedWordFlash(bool untimed) =>
       _change((p) => p.copyWith(untimedWordFlash: untimed));
 
@@ -95,6 +104,12 @@ class ProgressNotifier extends _$ProgressNotifier {
     await ref.read(progressRepositoryProvider).saveProgress(updated);
   }
 }
+
+/// Whether Pompon's French lines have English under them.
+@riverpod
+bool showEnglish(Ref ref) =>
+    ref.watch(progressProvider.select((p) => p.value?.settings.showEnglish)) ??
+    true;
 
 /// Every review card the learner has.
 @Riverpod(keepAlive: true)
