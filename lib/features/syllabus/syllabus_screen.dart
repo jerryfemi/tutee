@@ -3,6 +3,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
+import '../../core/icons/app_icons.dart';
 import '../../core/widgets/async_view.dart';
 
 /// Every level and unit of the course. Units without content yet are greyed out.
@@ -29,12 +30,14 @@ class SyllabusScreen extends ConsumerWidget {
                     ListTile(
                       enabled: unit.isAvailable,
                       leading: CircleAvatar(
-                        child: Text(unit.isCapstone ? '★' : '${unit.number}'),
+                        child: unit.isCapstone
+                            ? const AppIcon(AppIcons.star)
+                            : Text('${unit.number}'),
                       ),
                       title: Text(unit.title),
                       subtitle: Text(unit.focus),
                       trailing: unit.isAvailable
-                          ? const Icon(Icons.chevron_right)
+                          ? const AppIcon(AppIcons.chevron)
                           : const Text('Soon'),
                       onTap: () => context.push('/unit/${unit.id}'),
                     ),
