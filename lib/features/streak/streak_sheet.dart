@@ -79,7 +79,7 @@ class StreakSummary extends StatelessWidget {
           switch ((studied, days)) {
             (true, _) => 'Done for today. See you tomorrow!',
             (false, 0) => 'Finish one lesson today to start one.',
-            (false, _) => 'One lesson today keeps it going.',
+            (false, _) => 'A lesson or a review today keeps it going.',
           },
           style: AppText.note,
         ),
