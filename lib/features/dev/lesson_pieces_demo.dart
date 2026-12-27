@@ -2,36 +2,78 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
-import '../../core/widgets/confirm_dialog.dart';
+import '../../core/icons/app_icons.dart';
+import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
+import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/speech_bubble.dart';
 import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/text_link.dart';
 
-/// The lesson player's own pieces: the progress bar and the quit question.
+/// The lesson player's own pieces: Pompon asking, the progress bar and the
+/// quit question.
 class LessonPiecesDemo extends HookWidget {
   const LessonPiecesDemo({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final step = useState(1);
+    final step = useState(3);
+    final parts = [
+      for (var i = 0; i < 6; i++) ((step.value - i * 2) / 2).clamp(0.0, 1.0),
+    ];
 
     return Column(
       children: [
-        LessonProgressBar(step.value / 4),
+        SpeechBubble(
+          label: 'Pick one',
+          child: Text('What do you say?', style: AppText.button),
+        ),
+        const SizedBox(height: AppSpace.md),
+        const StandingPompon(height: 160),
+        const SizedBox(height: AppSpace.xl),
+        LessonProgressBar(value: step.value / 12, parts: parts),
         const SizedBox(height: AppSpace.lg),
         SquishyButton(
           label: 'Fill the bar',
-          onPressed: () => step.value = (step.value + 1) % 5,
+          onPressed: () => step.value = (step.value + 1) % 13,
         ),
         const SizedBox(height: AppSpace.md),
         SquishyButton(
           label: 'Ask before leaving',
           variant: SquishyVariant.soft,
-          onPressed: () => showConfirmDialog(
+          onPressed: () => showConfirmSheet(
             context,
             title: 'Leave the lesson?',
             message: 'Your place is saved.',
             stayLabel: 'Keep going',
-            confirmLabel: 'Leave',
+            confirmLabel: 'Leave for now',
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        TextLink('Play it slower', icon: AppIcons.slower, onPressed: () {}),
+        const SizedBox(height: AppSpace.md),
+        Container(
+          padding: const EdgeInsets.all(AppSpace.phoneGutter),
+          decoration: BoxDecoration(
+            color: AppColors.primary,
+            borderRadius: BorderRadius.circular(AppRadius.lg),
+          ),
+          child: Column(
+            children: [
+              LessonProgressBar(
+                value: step.value / 12,
+                parts: parts,
+                onBlue: true,
+              ),
+              const SizedBox(height: AppSpace.lg),
+              SquishyIconButton(
+                icon: AppIcons.listen,
+                label: 'Listen',
+                variant: SquishyVariant.onBlue,
+                size: 88,
+                onPressed: () {},
+              ),
+            ],
           ),
         ),
       ],
