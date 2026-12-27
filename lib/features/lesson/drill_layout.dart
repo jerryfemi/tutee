@@ -8,21 +8,21 @@ import '../../core/widgets/speech_bubble.dart';
 
 /// Pompon asks at the top; the answers sit in a white sheet near the thumb.
 ///
-/// He is as big as the space allows. Once [answered], he steps aside to make
-/// room for the feedback.
+/// He is as big as the space allows. When [compact], he steps aside to make
+/// room for the keyboard or the feedback.
 class DrillLayout extends HookWidget {
   const DrillLayout({
     super.key,
     required this.label,
     required this.question,
     required this.answers,
-    required this.answered,
+    required this.compact,
   });
 
   final String label;
   final Widget question;
   final Widget answers;
-  final bool answered;
+  final bool compact;
 
   static const _tallest = 240.0;
   static const _smallest = 72.0;
@@ -53,7 +53,7 @@ class DrillLayout extends HookWidget {
             padding: const EdgeInsets.symmetric(
               horizontal: AppSpace.phoneGutter,
             ),
-            child: answered
+            child: compact
                 ? Align(
                     alignment: Alignment.bottomCenter,
                     child: Row(
