@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -6,6 +8,7 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/lip_sync/spoken_line.dart';
 import 'package:tutee/core/services/audio_service.dart';
 import 'package:tutee/core/services/recording_service.dart';
+import 'package:tutee/core/services/speech_checker.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/option_tile.dart';
 import 'package:tutee/core/widgets/word_pick_tile.dart';
@@ -37,6 +40,21 @@ class FakeAudio extends Fake implements AudioService {
 
   @override
   Future<void> dispose() async {}
+}
+
+/// Waits for [answer], like a real checker would.
+class FakeChecker implements SpeechChecker {
+  final asked = <(String, String)>[];
+  late Completer<SpeechCheck?> answer = Completer();
+
+  @override
+  Future<SpeechCheck?> check({
+    required String recording,
+    required String french,
+  }) {
+    asked.add((recording, french));
+    return answer.future;
+  }
 }
 
 Future<void> tapOn(WidgetTester tester, Finder finder) async {
@@ -93,6 +111,7 @@ Future<List<AnswerGrade>> showDrill(
   Widget Function(ValueChanged<AnswerGrade>) drill, {
   FakeAudio? audio,
   FakeRecording? recording,
+  FakeChecker? checker,
 }) async {
   final grades = <AnswerGrade>[];
   await tester.pumpWidget(
@@ -102,6 +121,7 @@ Future<List<AnswerGrade>> showDrill(
         recordingServiceProvider.overrideWithValue(
           recording ?? FakeRecording(),
         ),
+        speechCheckerProvider.overrideWithValue(checker),
       ],
       child: MaterialApp(
         theme: AppTheme.light(),
