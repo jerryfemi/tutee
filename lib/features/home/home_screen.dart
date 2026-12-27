@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../app/theme.dart';
+import '../../core/icons/app_icons.dart';
 import '../../core/widgets/pompon/pompon_orb.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
@@ -44,20 +45,20 @@ class HomeScreen extends HookConsumerWidget {
                 const SizedBox(height: AppSpace.xxl),
                 SquishyButton(
                   label: 'Continue learning',
-                  icon: Icons.play_arrow_rounded,
+                  icon: AppIcons.play,
                   onPressed: () => context.push('/unit/$currentUnit'),
                 ),
                 const SizedBox(height: AppSpace.md),
                 SquishyButton(
                   label: 'Talk with Pompon',
-                  icon: Icons.mic_rounded,
+                  icon: AppIcons.mic,
                   variant: SquishyVariant.soft,
                   onPressed: () => context.push('/unit/$currentUnit/tutor'),
                 ),
                 const SizedBox(height: AppSpace.md),
                 SquishyButton(
                   label: 'Review words',
-                  icon: Icons.style_rounded,
+                  icon: AppIcons.cards,
                   variant: SquishyVariant.soft,
                   onPressed: () => context.push('/review'),
                 ),
