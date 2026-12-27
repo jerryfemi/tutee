@@ -27,7 +27,11 @@ abstract class UserProgress with _$UserProgress {
     @Default(0) int bestStreak,
     DateTime? lastStudyDate,
 
-    /// The latest days with a finished lesson, as "2026-01-31".
+    /// The last time a lesson was finished. A review only moves
+    /// [lastStudyDate].
+    DateTime? lastLessonDate,
+
+    /// The latest days with a finished lesson or review, as "2026-01-31".
     @Default(<String>{}) Set<String> studyDays,
 
     /// The level the road showed last, to celebrate the move to the next one.
@@ -48,10 +52,21 @@ abstract class UserProgress with _$UserProgress {
     LessonRun run, {
     required DateTime now,
   }) =>
-      copyWith(
+      _study(minutes: run.minutes, now: now).copyWith(
         completedLessonIds: {...completedLessonIds, lessonId},
         lessonRuns: {...lessonRuns}..remove(lessonId),
-        minutesStudied: minutesStudied + run.minutes,
+        lastLessonDate: now,
+      );
+
+  /// Adds the minutes of a review and counts the day towards the streak.
+  UserProgress finishReview({required int minutes, required DateTime now}) =>
+      // Progress saved before [lastLessonDate] existed only had lessons.
+      _study(minutes: minutes, now: now)
+          .copyWith(lastLessonDate: lastLessonDate ?? lastStudyDate);
+
+  UserProgress _study({required int minutes, required DateTime now}) =>
+      copyWith(
+        minutesStudied: minutesStudied + minutes,
         streakDays: _streakAfterStudy(now),
         bestStreak: max(longestStreak, _streakAfterStudy(now)),
         lastStudyDate: now,
@@ -84,6 +99,11 @@ abstract class UserProgress with _$UserProgress {
     // Older progress kept no days, but the streak says which they were.
     final ago = _daysSinceLastStudy(day);
     return ago != null && ago <= 0 && -ago < streakDays;
+  }
+
+  bool finishedLessonOn(DateTime day) {
+    final last = lastLessonDate ?? lastStudyDate;
+    return last != null && _dayKey(last) == _dayKey(day);
   }
 
   static String _dayKey(DateTime day) =>

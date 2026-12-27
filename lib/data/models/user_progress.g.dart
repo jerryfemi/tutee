@@ -31,6 +31,9 @@ _UserProgress _$UserProgressFromJson(
   lastStudyDate: json['lastStudyDate'] == null
       ? null
       : DateTime.parse(json['lastStudyDate'] as String),
+  lastLessonDate: json['lastLessonDate'] == null
+      ? null
+      : DateTime.parse(json['lastLessonDate'] as String),
   studyDays:
       (json['studyDays'] as List<dynamic>?)?.map((e) => e as String).toSet() ??
       const <String>{},
@@ -48,6 +51,7 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
       'streakDays': instance.streakDays,
       'bestStreak': instance.bestStreak,
       'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),
+      'lastLessonDate': ?instance.lastLessonDate?.toIso8601String(),
       'studyDays': instance.studyDays.toList(),
       'lastSeenLevel': ?_$CefrLevelEnumMap[instance.lastSeenLevel],
       'untimedWordFlash': instance.untimedWordFlash,
