@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
+import '../icons/app_icons.dart';
 
 /// Colour variants from the design guide.
 enum SquishyVariant { primary, coral, soft }
@@ -124,7 +125,7 @@ class SquishyButton extends StatelessWidget {
 
   final String label;
   final VoidCallback? onPressed;
-  final IconData? icon;
+  final AppIcons? icon;
   final SquishyVariant variant;
   final bool expand;
 
@@ -139,8 +140,8 @@ class SquishyButton extends StatelessWidget {
       mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        if (icon != null) ...[
-          Icon(icon, color: p.content, size: 24),
+        if (icon case final icon?) ...[
+          AppIcon(icon, color: p.content, size: 24),
           const SizedBox(width: AppSpace.sm),
         ],
         Flexible(
@@ -177,7 +178,7 @@ class SquishyIconButton extends StatelessWidget {
     this.size = 56,
   });
 
-  final IconData icon;
+  final AppIcons icon;
   final String label;
   final VoidCallback? onPressed;
   final SquishyVariant variant;
@@ -198,7 +199,7 @@ class SquishyIconButton extends StatelessWidget {
         child: SizedBox(
           width: size,
           height: size,
-          child: Icon(icon, color: p.content, size: 24),
+          child: AppIcon(icon, color: p.content, size: 24),
         ),
       ),
     );
