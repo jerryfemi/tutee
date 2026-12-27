@@ -323,6 +323,9 @@ abstract class Suspect with _$Suspect {
 enum AnswerGrade {
   correct,
 
+  /// Passed a drill with several parts, such as matching, with a slip or two.
+  mostlyRight,
+
   /// Right words with an accent missing or different. Counts as right, with a
   /// nudge.
   missedAccent,
