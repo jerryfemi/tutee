@@ -1,0 +1,54 @@
+# Builds an Android APK on every merge to main.
+# Download it from the run's page, under "Artifacts".
+#
+# The APK is signed with a debug key, because the project has no release key yet.
+# It installs on a phone, but the Play Store won't take it.
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+  # The "Run workflow" button, for building any branch that has this file.
+  workflow_dispatch:
+  # Checks a change to this file before it is merged.
+  pull_request:
+    paths: ['.github/workflows/android.yml']
+
+permissions:
+  contents: read
+
+# A newer merge replaces a build that is still running.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          channel: stable
+          flutter-version: 3.47.2
+          cache: true
+
+      - run: flutter pub get --enforce-lockfile
+
+      # The run number is the build number, so each build is newer than the last.
+      - run: flutter build apk --release --build-number=${{ github.run_number }}
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: tutee-android-${{ github.run_number }}
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 30
