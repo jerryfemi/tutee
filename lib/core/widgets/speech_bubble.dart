@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../text/french_text.dart';
 
@@ -15,7 +17,8 @@ class SpeechBubble extends StatelessWidget {
     required this.child,
   });
 
-  /// A short French line, and what it means.
+  /// A short French line, and what it means unless the learner turned that
+  /// off.
   SpeechBubble.line(
     String french,
     String english, {
@@ -68,22 +71,23 @@ class SpeechBubble extends StatelessWidget {
   }
 }
 
-class _Line extends StatelessWidget {
+class _Line extends ConsumerWidget {
   const _Line(this.french, this.english);
 
   final String french;
   final String english;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(french.withFrenchSpacing, style: AppText.title),
-        Text(
-          english,
-          style: AppText.caption.copyWith(color: AppColors.textMuted),
-        ),
+        if (ref.watch(showEnglishProvider))
+          Text(
+            english,
+            style: AppText.caption.copyWith(color: AppColors.textMuted),
+          ),
       ],
     );
   }
