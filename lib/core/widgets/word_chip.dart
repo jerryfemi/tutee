@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
 import '../text/french_text.dart';
+import 'focus_ring.dart';
 
 /// How one word of the learner's sentence went.
 enum WordChipState { good, retry, neutral }
@@ -10,10 +11,18 @@ enum WordChipState { good, retry, neutral }
 /// One word in a soft pill. Good and retry always carry an icon as well as a
 /// colour, so nobody has to tell them apart by colour alone.
 class WordChip extends StatelessWidget {
-  const WordChip(this.word, {super.key, this.state = WordChipState.neutral});
+  const WordChip(
+    this.word, {
+    super.key,
+    this.state = WordChipState.neutral,
+    this.onPressed,
+  });
 
   final String word;
   final WordChipState state;
+
+  /// To look the word up. The chip gets tall enough for a thumb.
+  final VoidCallback? onPressed;
 
   @override
   Widget build(BuildContext context) {
@@ -41,8 +50,10 @@ class WordChip extends StatelessWidget {
         ),
     };
 
-    return Semantics(
+    final chip = Semantics(
       label: spoken,
+      button: onPressed == null ? null : true,
+      onTap: onPressed,
       excludeSemantics: true,
       child: DecoratedBox(
         decoration: BoxDecoration(
@@ -67,6 +78,22 @@ class WordChip extends StatelessWidget {
               ),
             ],
           ),
+        ),
+      ),
+    );
+    if (onPressed == null) return chip;
+
+    final radius = BorderRadius.circular(AppRadius.full);
+    return FocusRing(
+      borderRadius: radius,
+      child: InkWell(
+        onTap: onPressed,
+        excludeFromSemantics: true,
+        focusColor: Colors.transparent, // the ring shows it
+        borderRadius: radius,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: AppSpace.minTouch),
+          child: Center(widthFactor: 1, heightFactor: 1, child: chip),
         ),
       ),
     );
