@@ -14,6 +14,7 @@ import '../../core/widgets/word_chip.dart';
 import 'answer_pieces_demo.dart';
 import 'finish_pieces_demo.dart';
 import 'lesson_pieces_demo.dart';
+import 'page_pieces_demo.dart';
 import 'status_states_demo.dart';
 
 /// A test bench for the design system: every component and every Pompon state
@@ -193,6 +194,10 @@ class ComponentsScreen extends HookWidget {
               Text('After a lesson', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const FinishPiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Page pieces', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const PagePiecesDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Waiting and errors', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
