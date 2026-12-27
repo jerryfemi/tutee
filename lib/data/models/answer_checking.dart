@@ -65,6 +65,16 @@ extension ExerciseChecking on Exercise {
   /// Cards only show or say something, so there is nothing to get right.
   bool get isCard => this is WordCardExercise || this is ShadowingExercise;
 
+  /// Said out loud. The learner judges it themselves for now, so there is no
+  /// feedback after it.
+  bool get isSpoken =>
+      this is ShadowingExercise ||
+      this is RepeatAfterMeExercise ||
+      this is SayItExercise;
+
+  /// Whether it counts in the lesson's score: only what the app can check.
+  bool get isScored => !isCard && !isSpoken;
+
   /// True when the learner taps one of the given answers instead of typing.
   bool get isTapped => switch (this) {
     ListenAndChooseExercise() ||
