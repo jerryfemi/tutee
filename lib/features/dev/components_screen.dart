@@ -12,6 +12,7 @@ import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/word_chip.dart';
 import 'answer_pieces_demo.dart';
+import 'lesson_pieces_demo.dart';
 import 'status_states_demo.dart';
 
 /// A test bench for the design system: every component and every Pompon state
@@ -166,6 +167,10 @@ class ComponentsScreen extends HookWidget {
               Text('Answer pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const AnswerPiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Lesson pieces', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const LessonPiecesDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Waiting and errors', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
