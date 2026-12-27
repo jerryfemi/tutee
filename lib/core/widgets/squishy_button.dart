@@ -14,6 +14,9 @@ enum SquishyVariant {
 
   /// White, for a blue screen.
   onBlue,
+
+  /// White, for a coral screen.
+  onCoral,
 }
 
 class _Palette {
@@ -33,6 +36,8 @@ _Palette _paletteFor(SquishyVariant v) => switch (v) {
         const _Palette(AppColors.surface, AppColors.iconButtonEdge, AppColors.primaryText),
       SquishyVariant.onBlue =>
         const _Palette(AppColors.surface, AppColors.primaryEdge, AppColors.primaryText),
+      SquishyVariant.onCoral =>
+        const _Palette(AppColors.surface, AppColors.accentEdge, AppColors.text),
     };
 
 /// The pressable surface behind every squishy control: a face sitting on a
