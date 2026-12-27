@@ -5,42 +5,99 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/srs/sm2.dart';
 
+Json _readJson(String path) =>
+    jsonDecode(File(path).readAsStringSync()) as Json;
+
 void main() {
   group('Content files', () {
     test('syllabus.json parses and has all six levels', () {
-      final raw = File('assets/content/syllabus.json').readAsStringSync();
-      final syllabus = Syllabus.fromJson(jsonDecode(raw) as Json);
+      final syllabus =
+          Syllabus.fromJson(_readJson('assets/content/syllabus.json'));
       expect(syllabus.levels.map((l) => l.level), CefrLevel.values);
       expect(syllabus.findUnit('a1-u01')?.isAvailable, isTrue);
     });
 
-    test('A1 unit 1 parses with lessons, exercises and a role-play', () {
-      final raw = File('assets/content/a1/unit_01.json').readAsStringSync();
-      final unit = Unit.fromJson(jsonDecode(raw) as Json);
-      expect(unit.lessons, isNotEmpty);
-      expect(unit.lessons.every((l) => l.exercises.isNotEmpty), isTrue);
-      expect(unit.roleplay, isNotNull);
+    test('every unit listed in the syllabus parses and its answers are valid',
+        () {
+      final syllabus =
+          Syllabus.fromJson(_readJson('assets/content/syllabus.json'));
+      final written = [
+        for (final level in syllabus.levels)
+          for (final unit in level.units) ?unit.contentPath,
+      ];
+      expect(written, isNotEmpty);
+
+      for (final path in written) {
+        final unit = Unit.fromJson(_readJson(path));
+        final itemIds = unit.allItems.map((i) => i.id).toSet();
+        for (final lesson in unit.lessons) {
+          for (final e in lesson.exercises) {
+            if (e.itemId != null) {
+              expect(itemIds, contains(e.itemId), reason: e.id);
+            }
+            if (e
+                case MultipleChoiceExercise(:final options, :final answer) ||
+                    ListenAndChooseExercise(:final options, :final answer)) {
+              expect(options, contains(answer), reason: e.id);
+            }
+          }
+        }
+      }
     });
   });
 
-  group('Exercise.check', () {
-    test('ignores case, spaces and punctuation', () {
-      const e = Exercise(
+  group('Exercise', () {
+    test('each drill type becomes its own class', () {
+      final e = Exercise.fromJson({
+        'id': 'x',
+        'type': 'speedRound',
+        'pairs': {'jamais': 'never'},
+      });
+      expect(e, isA<SpeedRoundExercise>());
+      expect((e as SpeedRoundExercise).secondsPerWord, 3);
+    });
+
+    test('an unknown drill type is an error, not a silent multiple choice', () {
+      expect(
+        () => Exercise.fromJson({'id': 'x', 'type': 'notADrill'}),
+        throwsA(anything),
+      );
+    });
+
+    test('check ignores case, spaces and punctuation, but not accents', () {
+      const e = Exercise.fillGap(
         id: 'x',
-        type: ExerciseType.fillGap,
         prompt: '',
         answer: 'Ça va bien, merci.',
       );
       expect(e.check('  ça va bien merci '), isTrue);
-      expect(e.check('ça va mal'), isFalse);
+      expect(e.check('ca va bien merci'), isFalse);
     });
+
+    test('check accepts the other correct answers', () {
+      const e = Exercise.sayIt(
+        id: 'x',
+        english: 'Where do you live?',
+        answer: 'Où tu habites ?',
+        alsoCorrect: ['Tu habites où ?'],
+      );
+      expect(e.check('tu habites où'), isTrue);
+    });
+  });
+
+  test('progress survives being saved and loaded', () {
+    final progress = const UserProgress().completeLesson('a1-u01-l1');
+    final loaded =
+        UserProgress.fromJson(jsonDecode(jsonEncode(progress.toJson())) as Json);
+    expect(loaded, progress);
   });
 
   group('SM-2 scheduling', () {
     final now = DateTime(2026, 1, 1);
 
     test('a new card answered "good" comes back tomorrow, then in 3 days', () {
-      final first = scheduleReview(const SrsState(), ReviewGrade.good, now: now);
+      final first =
+          scheduleReview(const SrsState(), ReviewGrade.good, now: now);
       expect(first.intervalDays, 1);
       final second = scheduleReview(first, ReviewGrade.good, now: now);
       expect(second.intervalDays, 3);
