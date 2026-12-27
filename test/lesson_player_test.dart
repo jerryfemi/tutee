@@ -8,6 +8,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/feedback_panel.dart';
 import 'package:tutee/core/widgets/lesson_progress_bar.dart';
 import 'package:tutee/data/models/models.dart';
@@ -89,13 +90,15 @@ void main() {
     }
 
     // Everything else is done, so the missed one is back.
-    expect(find.text('Lesson done.'), findsNothing);
+    expect(find.text('Done for today'), findsNothing);
     expect(progress(tester), lessThan(1));
     await tapOn(tester, tile(first.answer));
     expect(progress(tester), 1);
     await tap(tester, 'Next');
 
-    expect(find.text('Lesson done.'), findsOneWidget);
+    expect(find.text('You can greet anyone in French.'), findsOneWidget);
+    expect(find.text('9'), findsOneWidget);
+    expect(find.text('+7'), findsOneWidget);
     final saved = await ProgressRepository().loadProgress();
     expect(saved.completedLessonIds, {_lessonId});
     expect(saved.lessonRuns, isEmpty);
@@ -103,7 +106,9 @@ void main() {
     final cards = await ProgressRepository().loadCards();
     expect(cards.map((c) => c.id), lesson.items.map((i) => i.id));
 
-    await tap(tester, 'Back to the unit');
+    await tap(tester, 'Done for today');
+    expect(find.text('Premier jour !'.withFrenchSpacing), findsOneWidget);
+    await tap(tester, 'Keep going');
     expect(find.text('Unit page'), findsOneWidget);
   });
 
@@ -114,7 +119,12 @@ void main() {
       await playRight(tester, e);
       expect(tester.takeException(), isNull, reason: e.id);
     }
-    expect(find.text('Lesson done.'), findsOneWidget);
+    // The two screens after it have to fit too.
+    await tap(tester, 'Next lesson');
+    expect(tester.takeException(), isNull, reason: 'lesson complete');
+    expect(find.text('Premier jour !'.withFrenchSpacing), findsOneWidget);
+    await tester.ensureVisible(find.text('Keep going'));
+    expect(tester.takeException(), isNull, reason: 'streak');
   });
 
   testWidgets('new words and listening drills are heard, and can be slower',
