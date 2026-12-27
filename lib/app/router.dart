@@ -10,7 +10,11 @@ import '../features/tutor/tutor_screen.dart';
 
 /// All routes. On Flutter web these become real URLs, e.g.
 /// /unit/a1-u01/lesson/a1-u01-l1
-final appRouter = GoRouter(
+final appRouter = buildRouter();
+
+/// A router of its own for each test.
+GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
+  initialLocation: initialLocation,
   routes: [
     GoRoute(
       path: '/',

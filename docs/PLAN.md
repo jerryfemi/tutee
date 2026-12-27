@@ -38,6 +38,7 @@ lib/
     app.dart                MaterialApp.router with the Tutee theme
     router.dart             All routes, including /dev/components
     providers.dart          @riverpod providers: repositories, content, progress
+    course_providers.dart   Written units, and the lesson to do next
     theme.dart              ThemeData built from the tokens
     theme/tokens.dart       Colours, radius, spacing, motion, shadows (from the token file)
     theme/typography.dart   Fredoka and Nunito text styles
@@ -54,7 +55,8 @@ lib/
     widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
-                                  TextLink, showConfirmSheet
+                                  TextLink, showAppSheet, showConfirmSheet, PhonePage,
+                                  HeroCard, RowTile, RowBadge
     text/french_text.dart         Non-breaking spaces before ? ! : ;
   data/
     models/                 Freezed: Syllabus, Unit, Lesson, LessonItem, RoleplayScenario,
@@ -64,6 +66,8 @@ lib/
   domain/
     srs/sm2.dart            Spaced-repetition scheduling (tested)
     srs/lesson_cards.dart   Turns a finished lesson into review cards
+    course/                 The next lesson, and how long lessons take
+    today_plan.dart         What is on today's plan
     streak.dart             Which streak screen a day of study gets, if any
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
@@ -101,7 +105,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 3.8, or Phase 4** while a real beginner is being found (3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 4.3** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -145,7 +149,10 @@ Proves the lesson format before writing 50 more units in it.
 
 ### Phase 4: App shell and first-version screens
 - [ ] **4.1 Navigation.** Redesign the tab bar (the current design is a placeholder), then build Home, Road, Practice, Me; phone layout centred on desktop.
-- [ ] **4.2 Home.** One Continue button, today's plan, streak.
+- [x] **4.2 Home.** One Continue button, today's plan, streak.
+  - **Continue opens the first unfinished lesson** in course order (`NextLesson`).
+  - **Minutes are a guess:** 20 seconds per exercise (`LessonTime`).
+  - **Only real things are on the plan.** "Talk to Pompon" and "9 minutes left today" join when live calls (Phase 7) and the daily goal (4.5) exist.
 - [ ] **4.3 Road.** Level stops, dotted road, level details, level-up animation.
 - [ ] **4.4 Review.** Due cards with again, hard, good, easy; My words with search.
 - [ ] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, your level, goal and daily time.
@@ -236,3 +243,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Pompon has reactions, added to his Rive file by `tool/pompon/`. Sad and happy are in the leave question, oops in the error screen |
 | 2026-12-27 | Step 3.6 done: speaking drills. Listen, record, compare with Pompon, and decide for yourself. The mic stops when the app is left, and every one can be skipped |
 | 2026-12-27 | Step 3.7 done: lesson complete, then a streak screen once a day. Lessons can say their `outcome`; progress keeps the best streak and the days studied |
+| 2026-12-27 | Step 4.2 done: Home, with Continue, today's plan, and the streak with its sheet |

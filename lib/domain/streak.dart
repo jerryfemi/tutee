@@ -14,6 +14,15 @@ enum StreakKind {
 
 const streakMilestones = {3, 7, 14, 30, 50, 100, 365};
 
+/// Whether the learner studied on each day of this week, from Monday.
+List<bool> studyWeek(UserProgress progress, DateTime now) {
+  final monday = now.day - (now.weekday - 1);
+  return [
+    for (var i = 0; i < 7; i++)
+      progress.studiedOn(DateTime(now.year, now.month, monday + i)),
+  ];
+}
+
 /// What the streak screen shows for a new day of study.
 class StreakDay {
   const StreakDay({
@@ -33,7 +42,6 @@ class StreakDay {
   }) {
     if (before.studiedOn(now)) return null;
     final days = after.streakDays;
-    final monday = now.day - (now.weekday - 1);
     return StreakDay(
       kind: switch (days) {
         _ when before.lastStudyDate == null => StreakKind.first,
@@ -43,10 +51,7 @@ class StreakDay {
       },
       days: days,
       best: after.longestStreak,
-      week: [
-        for (var i = 0; i < 7; i++)
-          after.studiedOn(DateTime(now.year, now.month, monday + i)),
-      ],
+      week: studyWeek(after, now),
       today: now.weekday - 1,
     );
   }

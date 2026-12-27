@@ -1,0 +1,94 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:tutee/app/providers.dart';
+import 'package:tutee/app/router.dart';
+import 'package:tutee/app/theme.dart';
+import 'package:tutee/data/models/models.dart';
+import 'package:tutee/data/repositories/content_repository.dart';
+import 'package:tutee/data/repositories/progress_repository.dart';
+
+import 'lesson_helpers.dart';
+
+/// Reads the real course from the project folder.
+class _FileBundle extends CachingAssetBundle {
+  @override
+  Future<ByteData> load(String key) async =>
+      ByteData.sublistView(File(key).readAsBytesSync());
+
+  // Not through load, which hands large files to another isolate.
+  @override
+  Future<String> loadString(String key, {bool cache = true}) async =>
+      File(key).readAsStringSync();
+}
+
+ContentRepository fileContent() => ContentRepository(bundle: _FileBundle());
+
+/// Lesson 1's cards, all due since yesterday.
+List<VocabCard> dueCards() {
+  final unit = Unit.fromJson(
+    jsonDecode(File('assets/content/a1/unit_01.json').readAsStringSync())
+        as Json,
+  );
+  final yesterday = DateTime.now().subtract(const Duration(days: 1));
+  return [
+    for (final item in unit.lessons.first.items)
+      VocabCard(
+        id: item.id,
+        deck: Deck.lesson,
+        french: item.french,
+        english: item.english,
+        srs: SrsState(due: yesterday, intervalDays: 1, repetitions: 1),
+      ),
+  ];
+}
+
+/// Opens the whole app at [location], with [progress] and [cards] saved on the
+/// device. Returns its router, to see where the learner ends up.
+Future<GoRouter> openApp(
+  WidgetTester tester, {
+  String location = '/',
+  UserProgress progress = const UserProgress(),
+  List<VocabCard> cards = const [],
+  Size size = const Size(390, 844),
+  double textScale = 1,
+  FakeAudio? audio,
+}) async {
+  tester.platformDispatcher.textScaleFactorTestValue = textScale;
+  addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+  tester.view
+    ..physicalSize = size
+    ..devicePixelRatio = 1;
+  addTearDown(tester.view.reset);
+
+  SharedPreferences.setMockInitialValues({});
+  final saved = ProgressRepository();
+  await saved.saveProgress(progress);
+  await saved.saveCards(cards);
+
+  final router = buildRouter(initialLocation: location);
+  addTearDown(router.dispose);
+  await tester.pumpWidget(
+    ProviderScope(
+      overrides: [
+        contentRepositoryProvider.overrideWithValue(fileContent()),
+        audioServiceProvider.overrideWithValue(audio ?? FakeAudio()),
+        recordingServiceProvider.overrideWithValue(FakeRecording()),
+      ],
+      child: MaterialApp.router(theme: AppTheme.light(), routerConfig: router),
+    ),
+  );
+  await tester.pumpAndSettle();
+  return router;
+}
+
+extension Location on GoRouter {
+  /// The screen on top, also when it was pushed.
+  String get location => state.uri.path;
+}

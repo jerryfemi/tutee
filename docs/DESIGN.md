@@ -33,6 +33,12 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Speaking:** the learner compares their take with Pompon's and decides. Never call it right or wrong: nothing checks it yet. The mic button is coral only while it records.
 - New words and listening drills play by themselves, and can be played slower.
 
+## Main screens
+- **`PhonePage`** scrolls and keeps its phone shape on a wide screen.
+- **`HeroCard`** is the one strong block of colour, with the main button in it.
+- **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
+- **Sheets** go through `showAppSheet`.
+
 ## Icons
 Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger. No emoji.
 

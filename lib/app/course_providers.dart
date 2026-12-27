@@ -1,0 +1,27 @@
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+
+import '../data/models/models.dart';
+import '../domain/course/next_lesson.dart';
+import 'providers.dart';
+
+part 'course_providers.g.dart';
+
+/// Every unit that is written, in course order.
+@riverpod
+Future<List<Unit>> writtenUnits(Ref ref) async {
+  final syllabus = await ref.watch(syllabusProvider.future);
+  return [
+    for (final level in syllabus.levels)
+      for (final unit in level.units)
+        if (unit.isAvailable) await ref.watch(unitProvider(unit.id).future),
+  ];
+}
+
+/// Null when every written lesson is done.
+@riverpod
+Future<NextLesson?> nextLesson(Ref ref) async {
+  // Both watched before waiting, so neither is let go of in between.
+  final units = ref.watch(writtenUnitsProvider.future);
+  final progress = ref.watch(progressProvider.future);
+  return NextLesson.find(await units, await progress);
+}

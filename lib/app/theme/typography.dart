@@ -32,6 +32,8 @@ abstract final class AppText {
   static final display = _fredoka(56, 62, FontWeight.w600);
   static final heading1 = _fredoka(40, 46, FontWeight.w600);
   static final heading2 = _fredoka(28, 34, FontWeight.w600);
+  static final heading3 = _fredoka(20, 26, FontWeight.w600);
+
   /// The day streak.
   static final bigNumber = _fredoka(132, 132, FontWeight.w600);
 

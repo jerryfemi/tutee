@@ -6,10 +6,13 @@ import 'pop_in.dart';
 
 /// Monday to Sunday, with a tick on each day studied.
 class WeekRow extends StatelessWidget {
-  const WeekRow({super.key, required this.studied});
+  const WeekRow({super.key, required this.studied, this.today});
 
   /// Seven days, from Monday. A tick pops in when its day turns true.
   final List<bool> studied;
+
+  /// Rings this day, from 0 for Monday, until it is studied.
+  final int? today;
 
   static const _short = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
   static const _full = [
@@ -38,7 +41,7 @@ class WeekRow extends StatelessWidget {
           children: [
             for (final (i, done) in studied.indexed)
               Expanded(
-                child: _Day(name: _short[i], done: done),
+                child: _Day(name: _short[i], done: done, isToday: i == today),
               ),
           ],
         ),
@@ -48,10 +51,11 @@ class WeekRow extends StatelessWidget {
 }
 
 class _Day extends StatelessWidget {
-  const _Day({required this.name, required this.done});
+  const _Day({required this.name, required this.done, required this.isToday});
 
   final String name;
   final bool done;
+  final bool isToday;
 
   static const _size = 32.0;
 
@@ -62,9 +66,12 @@ class _Day extends StatelessWidget {
         Container(
           width: _size,
           height: _size,
-          decoration: const BoxDecoration(
+          decoration: BoxDecoration(
             color: AppColors.primarySoft,
             shape: BoxShape.circle,
+            border: isToday && !done
+                ? Border.all(color: AppColors.primary, width: 2)
+                : null,
           ),
           child: done
               ? const PopIn(
