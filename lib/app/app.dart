@@ -1,20 +1,29 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import 'reminder_providers.dart';
 import 'router.dart';
 import 'theme.dart';
 
-class TuteeApp extends StatelessWidget {
-  const TuteeApp({super.key});
+class TuteeApp extends ConsumerWidget {
+  const TuteeApp({super.key, this.router});
+
+  /// For tests that start on another screen.
+  final GoRouter? router;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    // Kept up to date for as long as the app is open.
+    ref.listen(plannedRemindersProvider, (_, _) {});
+
     return MaterialApp.router(
       title: 'Tutee',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
       // Dark theme isn't designed yet, so the app stays light for now.
       themeMode: ThemeMode.light,
-      routerConfig: appRouter,
+      routerConfig: router ?? appRouter,
     );
   }
 }
