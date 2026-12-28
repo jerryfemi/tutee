@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/services/app_lines.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/features/account/account_sheets.dart';
@@ -9,6 +10,12 @@ import 'support/app_helpers.dart';
 import 'support/lesson_helpers.dart';
 
 void main() {
+  test('someone who chose the fastest speed before keeps it', () {
+    final settings = LearnerSettings.fromJson({'speed': 'natural'});
+    expect(settings.speed, SpeakingSpeed.fast);
+    expect(settings.toJson()['speed'], 'natural');
+  });
+
   Future<UserProgress> saved() => ProgressRepository().loadProgress();
 
   testWidgets('the plan and the speed can be changed', (tester) async {
@@ -23,7 +30,7 @@ void main() {
 
     await tap(tester, 'Speaking speed');
     await tap(tester, 'Slow');
-    expect(audio.played, hasLength(1));
+    expect(audio.played.single.$1, AppLines.speedSample.french);
     await tap(tester, 'Done');
     expect(find.text('Slow'), findsOneWidget);
 
