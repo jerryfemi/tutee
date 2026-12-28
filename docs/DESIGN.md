@@ -39,7 +39,8 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **`HeroCard`** is the one strong block of colour, with the main button in it.
 - **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
 - **The tab bar** floats. The open tab stands on a round blue button that springs across. Pages scroll under it and end above it.
-- **`Celebration`** is the blue end screen of a lesson or a review. Confetti is for lessons only.
+- **Practice** has Pompon's pick of the day in the blue card, then everything else as `PracticeTile`s: on an edge, because they are buttons. A locked one lies flat, and says what opens it when pressed.
+- **`Celebration`** is the blue end screen of a lesson, a practice or a review. Confetti is for lessons only.
 - **Sheets** go through `showAppSheet`.
 - **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 - **Settings** pages use `SettingsPage`. A row that turns something on has an `AppSwitch`, and the whole row can be tapped.
