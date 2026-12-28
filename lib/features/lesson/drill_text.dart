@@ -56,6 +56,8 @@ String? drillHint(Exercise exercise) {
   while (letters < answer.length && fitsAnother()) {
     letters++;
   }
+  // A digit or a single letter would give the whole answer away.
+  if (letters >= answer.length) return null;
   return answer.substring(0, letters).replaceFirst(RegExp(r'[\s,.!?]+$'), '');
 }
 
