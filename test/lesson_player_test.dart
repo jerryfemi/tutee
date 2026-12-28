@@ -116,19 +116,38 @@ void main() {
     expect(find.text('Unit page'), findsOneWidget);
   });
 
-  testWidgets('every drill fits a small phone with large text',
+  for (final played in unit.lessons) {
+    testWidgets('${played.id} plays through on a small phone with large text',
+        (tester) async {
+      await openLesson(
+        tester,
+        id: played.id,
+        size: const Size(320, 568),
+        textScale: 1.6,
+      );
+      for (final e in played.exercises) {
+        await playRight(tester, e);
+        expect(tester.takeException(), isNull, reason: e.id);
+      }
+      // The two screens after it have to fit too.
+      expect(find.text(played.outcome!), findsOneWidget);
+      await tap(
+        tester,
+        played == unit.lessons.last ? 'Done for today' : 'Next lesson',
+      );
+      expect(tester.takeException(), isNull, reason: 'lesson complete');
+      expect(find.text('Premier jour !'.withFrenchSpacing), findsOneWidget);
+      await tester.ensureVisible(find.text('Keep going'));
+      expect(tester.takeException(), isNull, reason: 'streak');
+    });
+  }
+
+  testWidgets('a word from an earlier lesson is explained too',
       (tester) async {
-    await openLesson(tester, size: const Size(320, 568), textScale: 1.6);
-    for (final e in lesson.exercises) {
-      await playRight(tester, e);
-      expect(tester.takeException(), isNull, reason: e.id);
-    }
-    // The two screens after it have to fit too.
-    await tap(tester, 'Next lesson');
-    expect(tester.takeException(), isNull, reason: 'lesson complete');
-    expect(find.text('Premier jour !'.withFrenchSpacing), findsOneWidget);
-    await tester.ensureVisible(find.text('Keep going'));
-    expect(tester.takeException(), isNull, reason: 'streak');
+    await openLesson(tester, id: 'a1-u01-l2');
+    // "Bonsoir", from Lesson 1.
+    await tapOn(tester, tile('Good night'));
+    expect(find.textContaining('Bonsoir · Good evening'), findsOneWidget);
   });
 
   testWidgets('new words and listening drills are heard, and can be slower',
