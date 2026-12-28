@@ -7,46 +7,68 @@ const longPause = '<long pause>';
 /// Quieter than this counts as silence, out of 32768.
 const _quiet = 180;
 
-/// A pause at least this long separates two lines.
-const _gapSeconds = 0.7;
+/// Shorter silences are part of speaking, such as before a p or a t.
+const _shortestGap = 0.35;
+
+/// A pause between lines is at least this many times longer than any inside
+/// them. Otherwise it is a guess which is which.
+const _clearlyLonger = 1.5;
 const _windowSeconds = 0.02;
 
 /// Room kept around each line, so soft sounds aren't cut off.
 const _edgeSeconds = 0.15;
 
-/// Cuts [wav] (16-bit, one channel) at its long pauses, into one WAV a line.
-List<Uint8List> splitAtPauses(Uint8List wav) {
+/// Cuts [wav] (16-bit, one channel) into [count] lines, one WAV each, at its
+/// longest pauses. How long the voice waits differs per recording.
+///
+/// Null when it isn't clear where, so no file gets the wrong words.
+List<Uint8List>? splitAtPauses(Uint8List wav, int count) {
   final (rate, samples) = _read(wav);
-  final window = (rate * _windowSeconds).round();
-  final edge = (rate * _edgeSeconds).round();
-  final gap = (_gapSeconds / _windowSeconds).round();
+  final sounds = _sounds(samples, (rate * _windowSeconds).round());
+  final shortest = (rate * _shortestGap).round();
 
-  final lines = <(int, int)>[];
-  int? start;
-  var end = 0, silent = 0;
-  for (var at = 0; at < samples.length; at += window) {
-    final next = min(at + window, samples.length);
-    if (_isSilent(samples, at, next)) {
-      silent++;
-      if (start != null && silent >= gap) {
-        lines.add((start, end));
-        start = null;
-      }
-    } else {
-      silent = 0;
-      start ??= at;
-      end = next;
-    }
+  int gapAfter(int i) => sounds[i + 1].$1 - sounds[i].$2;
+  final gaps = [
+    for (var i = 0; i < sounds.length - 1; i++)
+      if (gapAfter(i) >= shortest) i,
+  ]..sort((a, b) => gapAfter(b).compareTo(gapAfter(a)));
+  if (sounds.isEmpty || gaps.length < count - 1) return null;
+  if (count > 1 && gaps.length >= count) {
+    final between = gapAfter(gaps[count - 2]);
+    final inside = gapAfter(gaps[count - 1]);
+    if (between < inside * _clearlyLonger) return null;
   }
-  if (start != null) lines.add((start, end));
+  final cuts = gaps.take(count - 1).toList()..sort();
 
+  final edge = (rate * _edgeSeconds).round();
+  final firsts = [0, for (final cut in cuts) cut + 1];
+  final lasts = [...cuts, sounds.length - 1];
   return [
-    for (final (from, to) in lines)
+    for (var i = 0; i < count; i++)
       _write(
         rate,
-        samples.sublist(max(0, from - edge), min(samples.length, to + edge)),
+        samples.sublist(
+          max(0, sounds[firsts[i]].$1 - edge),
+          min(samples.length, sounds[lasts[i]].$2 + edge),
+        ),
       ),
   ];
+}
+
+/// Where each stretch of sound starts and ends.
+List<(int, int)> _sounds(Int16List samples, int window) {
+  final sounds = <(int, int)>[];
+  int? start;
+  for (var at = 0; at < samples.length; at += window) {
+    final silent = _isSilent(samples, at, min(at + window, samples.length));
+    if (!silent) start ??= at;
+    if (silent && start != null) {
+      sounds.add((start, at));
+      start = null;
+    }
+  }
+  if (start != null) sounds.add((start, samples.length));
+  return sounds;
 }
 
 bool _isSilent(Int16List samples, int from, int to) {
