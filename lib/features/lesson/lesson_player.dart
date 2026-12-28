@@ -6,6 +6,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/confirm_sheet.dart';
@@ -55,9 +56,13 @@ class LessonPlayer extends HookConsumerWidget {
     final audio = ref.watch(audioServiceProvider);
 
     final exercise = shown.value;
-    final item = lesson.items
-        .where((item) => item.id == exercise?.itemId)
-        .firstOrNull;
+    // A drill can bring back a word from an earlier lesson.
+    final earlierItems = ref.watch(lessonItemsProvider).value;
+    final item =
+        lesson.items
+            .where((item) => item.id == exercise?.itemId)
+            .firstOrNull ??
+        earlierItems?[exercise?.itemId];
 
     void listen({bool slow = false}) {
       if (drillSound(exercise, item) case (final french, final asset)?) {
