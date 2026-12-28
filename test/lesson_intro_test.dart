@@ -11,7 +11,7 @@ void main() {
 
   testWidgets('says what a lesson is about, then starts it', (tester) async {
     await openApp(tester, location: lesson1);
-    expect(find.text('Lesson 1 of 4'), findsOneWidget);
+    expect(find.text('Lesson 1 of 5'), findsOneWidget);
     expect(find.text('15 min'), findsOneWidget);
     expect(find.text('9 new words'), findsOneWidget);
     expect(find.text('You speak'), findsOneWidget);
