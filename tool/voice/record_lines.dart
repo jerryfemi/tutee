@@ -3,16 +3,18 @@
 //   GEMINI_API_KEY=... dart run tool/voice/record_lines.dart a1-u01-l1
 //
 // Lines that already have a file are skipped, so it can be run again after
-// adding lines, or when Google's daily limit stopped it.
+// adding lines, or when Google's daily limit stopped it. The free tier takes
+// 3 lines a minute, so it waits in between.
 //
 //   --again         record every line again, after changing PomponVoice
-//   --voice=Fola    try another voice
+//   --voice=<id>    try another voice, such as en-us-fola
 //   --out=<folder>  save there instead of in the app, to compare voices
 //
 // Needs ffmpeg. Never write the key in a file in this repository.
 
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'gemini_voice.dart';
 import 'pompon_voice.dart';
@@ -48,13 +50,29 @@ Future<void> main(List<String> args) async {
   );
   try {
     for (final line in waiting) {
-      await saveMp3(await gemini.say(line.french), line.path);
+      await saveMp3(await _say(gemini, line.french), line.path);
       stdout.writeln('${line.french}  ->  ${line.path}');
     }
   } on GeminiException catch (e) {
     _stop(e.outOfRequests ? 'No requests left. Run it again later.\n$e' : '$e');
   } finally {
     gemini.close();
+  }
+}
+
+/// Longer than this is the daily limit, not the one per minute.
+const _longestWait = Duration(minutes: 2);
+
+/// Waits and tries once more when Google asks for a short break.
+Future<Uint8List> _say(GeminiVoice gemini, String french) async {
+  try {
+    return await gemini.say(french);
+  } on GeminiException catch (e) {
+    final wait = e.retryIn;
+    if (!e.outOfRequests || wait == null || wait > _longestWait) rethrow;
+    stdout.writeln('Waiting ${wait.inSeconds} s for Google');
+    await Future<void>.delayed(wait);
+    return gemini.say(french);
   }
 }
 
