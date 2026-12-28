@@ -96,15 +96,19 @@ void main() {
       ]);
     });
 
-    test('says when there are no requests left', () async {
-      final (server, _) = await _fakeGemini(429, {'error': 'quota'});
+    test('says when to try again after too many requests', () async {
+      final (server, _) = await _fakeGemini(429, {
+        'error': 'Rate limit exceeded. Please retry in 41s.',
+      });
       addTearDown(server.close);
       final voice = _voiceAt(server);
       addTearDown(voice.close);
       await expectLater(
         voice.say('Bonsoir'),
         throwsA(
-          isA<GeminiException>().having((e) => e.outOfRequests, 'out', isTrue),
+          isA<GeminiException>()
+              .having((e) => e.outOfRequests, 'out', isTrue)
+              .having((e) => e.retryIn?.inSeconds, 'wait', 42),
         ),
       );
     });
