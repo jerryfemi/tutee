@@ -7,6 +7,7 @@ import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/phone_page.dart';
 import '../../domain/today_plan.dart';
+import '../practice/open_practice.dart';
 import '../streak/streak_pill.dart';
 import '../streak/streak_sheet.dart';
 import 'continue_card.dart';
@@ -65,9 +66,14 @@ class HomeScreen extends ConsumerWidget {
                       const SizedBox(height: AppSpace.md),
                       PlanRow(
                         step,
-                        onTap: step.task == PlanTask.review
-                            ? () => context.push('/review')
-                            : learn,
+                        day: home.now,
+                        onTap: switch (step) {
+                          PlanStep(task: PlanTask.review) => () =>
+                              context.push('/review'),
+                          PlanStep(:final theme?) => () =>
+                              openPractice(context, home.practice, theme),
+                          _ => learn,
+                        },
                       ),
                     ],
                   ],
