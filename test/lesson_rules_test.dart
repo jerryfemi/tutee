@@ -148,6 +148,11 @@ void _newWords(Lesson lesson) {
     expect(lesson.items.length, inInclusiveRange(6, 10));
   });
 
+  // Without one, it can't be chosen in Practice.
+  test('says what its words are about', () {
+    expect(lesson.topic, isNotEmpty);
+  });
+
   test('every item has what its word card shows', () {
     for (final item in lesson.items) {
       expect(item.pronunciation, isNotEmpty, reason: item.id);
