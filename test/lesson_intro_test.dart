@@ -75,6 +75,11 @@ void main() {
       expect(pick('Bonne nuit', ['Bonne journée']), 'Bonne n');
     });
 
+    test('never gives the whole answer away', () {
+      expect(pick('7', ['5', '8']), isNull);
+      expect(pick('é', ['è', 'ê']), isNull);
+    });
+
     test('is not for speaking, which has its own', () {
       expect(
         drillHint(const SayItExercise(id: 'x', english: 'Hi', answer: 'Salut')),
