@@ -68,17 +68,16 @@ Future<void> main(List<String> args) async {
   }
 }
 
-/// Records [lines] together. Saves nothing when the pauses don't match, because
-/// the wrong words would end up in a file.
+/// Records [lines] together, then cuts them apart.
 Future<void> _record(GeminiVoice gemini, List<SpokenLine> lines) async {
   final wav = await _say(
     gemini,
     lines.map((line) => line.french).join('\n$longPause\n'),
   );
-  final parts = lines.length == 1 ? [wav] : splitAtPauses(wav);
-  if (parts.length != lines.length) {
+  final parts = lines.length == 1 ? [wav] : splitAtPauses(wav, lines.length);
+  if (parts == null) {
     return _stop(
-      'Heard ${parts.length} lines instead of ${lines.length}. '
+      'No clear pauses in "${lines.first.french}" and the lines after it. '
       'Run it again with --one-by-one.',
     );
   }
