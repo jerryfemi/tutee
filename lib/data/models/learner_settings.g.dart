@@ -27,5 +27,5 @@ Map<String, dynamic> _$LearnerSettingsToJson(_LearnerSettings instance) =>
 const _$SpeakingSpeedEnumMap = {
   SpeakingSpeed.slow: 'slow',
   SpeakingSpeed.normal: 'normal',
-  SpeakingSpeed.natural: 'natural',
+  SpeakingSpeed.fast: 'natural',
 };
