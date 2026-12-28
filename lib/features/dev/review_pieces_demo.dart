@@ -6,10 +6,9 @@ import '../../core/widgets/squishy_button.dart';
 import '../../data/models/models.dart';
 import '../../domain/srs/sm2.dart';
 import '../review/grade_buttons.dart';
-import '../review/practice_hero.dart';
 import '../review/review_card.dart';
 
-/// A review card with its answer and grades, and the top of Practice.
+/// A review card with its answer and grades.
 class ReviewPiecesDemo extends HookWidget {
   const ReviewPiecesDemo({super.key});
 
@@ -50,10 +49,6 @@ class ReviewPiecesDemo extends HookWidget {
             label: 'Show answer',
             onPressed: () => open.value = true,
           ),
-        const SizedBox(height: AppSpace.lg),
-        ReviewHero(due: 12, onStart: () {}),
-        const SizedBox(height: AppSpace.md),
-        const AllFreshHero(),
       ],
     );
   }
