@@ -74,9 +74,14 @@ Finder tile(String text) => find.byWidgetPredicate(
       (w is WordPickTile && w.word == text),
 );
 
-/// A word that hasn't been placed in the sentence yet.
+/// A word that hasn't been placed in the sentence yet. Capitals don't matter.
 Finder bankTile(String word) => find
-    .byWidgetPredicate((w) => w is WordTile && w.word == word && !w.used)
+    .byWidgetPredicate(
+      (w) =>
+          w is WordTile &&
+          w.word.toLowerCase() == word.toLowerCase() &&
+          !w.used,
+    )
     .last;
 
 /// A mic that always hears something, or none at all.
@@ -158,7 +163,7 @@ Future<void> playRight(WidgetTester tester, Exercise e) async {
     case MultipleChoiceExercise(:final answer) ||
         ListenAndChooseExercise(:final answer) ||
         OddOneOutExercise(:final answer) ||
-        FillGapExercise(:final answer):
+        FillGapExercise(:final answer) when e.isTapped:
       await tapOn(tester, tile(answer));
     case MatchExercise(:final pairs):
       for (final MapEntry(:key, :value) in pairs.entries) {
@@ -166,7 +171,10 @@ Future<void> playRight(WidgetTester tester, Exercise e) async {
         await tapOn(tester, tile(value));
       }
     case SpeedRoundExercise(:final pairs):
-      await tap(tester, 'No timer'); // settling would run it out
+      // Settling would run the timer out. The choice is remembered.
+      if (find.text('No timer').evaluate().isNotEmpty) {
+        await tap(tester, 'No timer');
+      }
       await tap(tester, 'Start');
       for (var i = 0; i < pairs.length; i++) {
         final word = pairs.keys.firstWhere(
@@ -176,7 +184,9 @@ Future<void> playRight(WidgetTester tester, Exercise e) async {
         await tester.pump(AppMotion.flashRight);
         await tester.pumpAndSettle();
       }
-    case DictationExercise(:final answer) || TranslateExercise(:final answer):
+    case DictationExercise(:final answer) ||
+        TranslateExercise(:final answer) ||
+        FillGapExercise(:final answer):
       await tester.enterText(find.byType(TextField), answer);
       await tester.pumpAndSettle();
       await tap(tester, 'Check');
