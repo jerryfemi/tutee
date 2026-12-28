@@ -91,8 +91,11 @@ A lesson is **12–15 minutes** and **30–60 exercises**. It teaches **6–10 n
 - Every new item appears **at least 5 times** in the lesson, in at least **3 different drill types**.
 - Recognise before produce: pick it before you have to type or say it.
 - Never more than 3 of the same drill type in a row.
-- `test/lesson_rules_test.dart` checks these rules. Add each lesson to its list once it is fully written.
+- `test/lesson_rules_test.dart` checks these rules for every lesson of the units in its list. Add a unit once it is written.
 - `phaseSizes` in the lesson file says how many exercises each of the six phases has. The progress bar uses it.
+- **A review lesson has no `items`.** It has six parts too, one per topic, and brings back every item of its unit.
+- Only use drills that have a screen. The test fails on one that doesn't.
+- `dictation` can't tell words apart that sound the same: *enchanté / enchantée*, *amis / amies*. Dictate something else.
 - The first lesson has nothing to review yet, so its warm-up is easy guesses.
 - Everything taught becomes a review card when the lesson is done.
 - Mistakes come back later in the same lesson, and again in review.
@@ -126,7 +129,7 @@ About 60-100 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| a1-u01 | Bonjour! | Greetings, names, être | [x] | 1 of 5 (Lesson 1, waiting for a French check; Lessons 2-4 are thin samples: rewrite) | [ ] | [ ] |
+| a1-u01 | Bonjour! | Greetings, names, être | [x] | 5 of 5, waiting for a French check. Lesson 5 still needs its games: `chatFill`, `guessGame`, `detective` | [ ] | [ ] |
 | a1-u02 | Alphabet & numbers | Spelling, numbers 0-20 | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u03 | Countries & jobs | Nationalities, noun gender | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u04 | Family & people | avoir, adjective agreement | [x] | 0 of 5 | [ ] | [ ] |
@@ -282,3 +285,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-23 | Created: drill catalogue (25 types), lesson and unit structure, all levels and units, side tracks, ideas inbox. Noted that A1 Unit 1 is a thin sample and must be rewritten to the new lesson structure. |
 | 2026-12-27 | All 25 drill types now have a data model (24 in `exercise.dart`, role-play in `roleplay_scenario.dart`). Screens still to build. |
 | 2026-12-27 | Lesson 1 of A1 Unit 1 rewritten to the full structure: 9 items, 46 exercises. |
+| 2026-12-28 | Lessons 2-4 of A1 Unit 1 rewritten to the full structure: 28 items, 138 exercises. Lesson 5 added as a review: 37 exercises, without its games. In Unit 1, Lesson 4 teaches *être*, so Lesson 5 is the one that mixes everything. |
