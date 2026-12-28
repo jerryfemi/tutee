@@ -10,37 +10,46 @@ import 'package:tutee/features/lesson/drill_text.dart';
 ///
 /// Every lesson of a unit listed here must follow them. A lesson without items
 /// of its own is a review of the lessons before it.
-const _units = ['assets/content/a1/unit_01.json'];
+const _paths = [
+  'assets/content/a1/unit_01.json',
+  'assets/content/a1/unit_02.json',
+];
 
 void main() {
-  for (final path in _units) {
-    final unit = Unit.fromJson(
-      jsonDecode(File(path).readAsStringSync()) as Json,
-    );
+  final units = [
+    for (final path in _paths)
+      Unit.fromJson(jsonDecode(File(path).readAsStringSync()) as Json),
+  ];
 
+  // The words of every lesson so far, in course order.
+  final taught = <String>{};
+  for (final unit in units) {
     for (final lesson in unit.lessons) {
+      taught.addAll(lesson.items.map((i) => i.id));
+      final byNow = {...taught};
       group(lesson.id, () {
-        _everyLesson(unit, lesson);
+        _everyLesson(lesson, taught: byNow);
         lesson.items.isEmpty ? _review(unit, lesson) : _newWords(lesson);
       });
     }
-
-    test('${unit.id}: item ids are unique', () {
-      final ids = unit.allItems.map((i) => i.id);
-      expect(ids.toSet(), hasLength(ids.length));
-    });
-
-    test('${unit.id}: each recording says one thing', () {
-      final lines = <String, String>{};
-      for (final (audio, french) in _recordings(unit)) {
-        expect(lines.putIfAbsent(audio, () => french), french, reason: audio);
-      }
-    });
   }
+
+  // Review cards go by item id, so one can't be used in two units.
+  test('item ids are unique in the whole course', () {
+    final ids = [for (final unit in units) ...unit.allItems.map((i) => i.id)];
+    expect(ids.toSet(), hasLength(ids.length));
+  });
+
+  test('each recording says one thing', () {
+    final lines = <String, String>{};
+    for (final (audio, french) in units.expand(_recordings)) {
+      expect(lines.putIfAbsent(audio, () => french), french, reason: audio);
+    }
+  });
 }
 
 /// What holds for a lesson with new words and for a review.
-void _everyLesson(Unit unit, Lesson lesson) {
+void _everyLesson(Lesson lesson, {required Set<String> taught}) {
   final drills = lesson.exercises;
 
   test('has 30-60 exercises', () {
@@ -127,10 +136,6 @@ void _everyLesson(Unit unit, Lesson lesson) {
   });
 
   test('it only practises words that were taught by then', () {
-    final taught = {
-      for (final l in unit.lessons.take(unit.lessons.indexOf(lesson) + 1))
-        for (final item in l.items) item.id,
-    };
     expect(taught, containsAll({for (final e in drills) ?e.itemId}));
   });
 }
