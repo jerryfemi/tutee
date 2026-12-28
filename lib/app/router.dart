@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../data/models/models.dart';
+import '../domain/practice/practice_theme.dart';
 import '../features/account/log_in_screen.dart';
 import '../features/account/new_password_screen.dart';
 import '../features/account/reset_password_screen.dart';
@@ -13,8 +14,9 @@ import '../features/dev/components_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_screen.dart';
 import '../features/onboarding/onboarding_screen.dart';
+import '../features/practice/practice_screen.dart';
+import '../features/practice/practice_session_screen.dart';
 import '../features/reminders/reminders_screen.dart';
-import '../features/review/practice_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/road/level_screen.dart';
 import '../features/road/road_screen.dart';
@@ -55,6 +57,16 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       // An unknown level goes back to the whole road.
       redirect: (context, state) => _level(state) == null ? '/road' : null,
       builder: (context, state) => LevelScreen(level: _level(state)!),
+    ),
+    GoRoute(
+      path: '/practice/:theme',
+      // An unknown choice goes back to all of them.
+      redirect: (context, state) =>
+          _practice(state) == null ? '/practice' : null,
+      builder: (context, state) => PracticeSessionScreen(
+        theme: _practice(state)!,
+        topic: state.uri.queryParameters['name'],
+      ),
     ),
     GoRoute(
       path: '/unit/:unitId',
@@ -134,3 +146,10 @@ FutureOr<String?> _welcome(BuildContext context, GoRouterState state) {
 /// "/road/a1" is about A1.
 CefrLevel? _level(GoRouterState state) =>
     CefrLevel.values.asNameMap()[state.pathParameters['level']];
+
+/// "/practice/verbs" is about verbs. A topic needs its name too.
+PracticeTheme? _practice(GoRouterState state) {
+  final theme = PracticeTheme.values.asNameMap()[state.pathParameters['theme']];
+  final named = state.uri.queryParameters.containsKey('name');
+  return named == (theme == PracticeTheme.topic) ? theme : null;
+}
