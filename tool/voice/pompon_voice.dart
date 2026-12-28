@@ -3,7 +3,8 @@
 /// After changing any of this, record everything again with `--again`, so that
 /// he keeps one voice in the whole app.
 abstract final class PomponVoice {
-  static const name = 'Puck';
+  /// "Concierge 2" in Google AI Studio: a young man from Paris.
+  static const name = 'fr-fr-concierge-2';
   static const model = 'gemini-3.8-flash-tts';
   static const language = 'fr-FR';
 
