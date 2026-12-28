@@ -13,6 +13,7 @@ class SpeechBubble extends StatelessWidget {
   const SpeechBubble({
     super.key,
     this.label,
+    this.corner,
     this.tail = BubbleTail.left,
     required this.child,
   });
@@ -25,16 +26,20 @@ class SpeechBubble extends StatelessWidget {
     super.key,
     this.tail = BubbleTail.left,
   }) : label = null,
+       corner = null,
        child = _Line(french, english);
 
   /// A short line above, such as "Pick one".
   final String? label;
+
+  /// Something small at the other end of [label].
+  final Widget? corner;
   final BubbleTail tail;
   final Widget child;
 
   @override
   Widget build(BuildContext context) {
-    Radius corner(BubbleTail side) =>
+    Radius cornerOf(BubbleTail side) =>
         Radius.circular(tail == side ? AppRadius.xs : AppRadius.md);
 
     return Container(
@@ -48,8 +53,8 @@ class SpeechBubble extends StatelessWidget {
         borderRadius: BorderRadius.only(
           topLeft: const Radius.circular(AppRadius.md),
           topRight: const Radius.circular(AppRadius.md),
-          bottomRight: corner(BubbleTail.right),
-          bottomLeft: corner(BubbleTail.left),
+          bottomRight: cornerOf(BubbleTail.right),
+          bottomLeft: cornerOf(BubbleTail.left),
         ),
         boxShadow: AppShadows.float,
       ),
@@ -58,9 +63,20 @@ class SpeechBubble extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           if (label case final label?) ...[
-            Text(
-              label,
-              style: AppText.label.copyWith(color: AppColors.primaryText),
+            SizedBox(
+              width: double.infinity,
+              // The corner goes under a long label.
+              child: Wrap(
+                alignment: WrapAlignment.spaceBetween,
+                spacing: AppSpace.sm,
+                children: [
+                  Text(
+                    label,
+                    style: AppText.label.copyWith(color: AppColors.primaryText),
+                  ),
+                  ?corner,
+                ],
+              ),
             ),
             const SizedBox(height: AppSpace.xs),
           ],
