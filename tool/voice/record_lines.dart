@@ -7,7 +7,7 @@
 // 3 lines a minute, so it waits in between.
 //
 //   --again         record every line again, after changing PomponVoice
-//   --voice=<id>    try another voice, such as en-us-fola
+//   --voice=<id>    try another voice, such as puck
 //   --out=<folder>  save there instead of in the app, to compare voices
 //
 // Needs ffmpeg. Never write the key in a file in this repository.
