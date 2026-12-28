@@ -3,13 +3,21 @@ import 'package:flutter/material.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
+import '../../domain/practice/practice_theme.dart';
 import '../../domain/today_plan.dart';
+import '../practice/practice_words.dart';
 
 /// One step of today's plan. It turns mint once it is done.
 class PlanRow extends StatelessWidget {
-  const PlanRow(this.step, {super.key, required this.onTap});
+  const PlanRow(
+    this.step, {
+    super.key,
+    required this.day,
+    required this.onTap,
+  });
 
   final PlanStep step;
+  final DateTime day;
 
   /// Null when there is nowhere to go for it.
   final VoidCallback? onTap;
@@ -17,6 +25,7 @@ class PlanRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final PlanStep(:task, :done, :count) = step;
+    final theme = step.theme ?? PracticeTheme.mix;
     final (icon, title, note) = switch (task) {
       PlanTask.firstWord => (
         AppIcons.mic,
@@ -37,6 +46,16 @@ class PlanRow extends StatelessWidget {
         AppIcons.cards,
         'Review $count ${count == 1 ? 'word' : 'words'}',
         'So they stick',
+      ),
+      PlanTask.practice when done => (
+        theme.icon,
+        "Pompon's practice",
+        'Done for today',
+      ),
+      PlanTask.practice => (
+        theme.icon,
+        'Practise ${theme.object}',
+        "Pompon's pick for ${dayName(day)}",
       ),
       PlanTask.lesson when done => (
         AppIcons.streak,
