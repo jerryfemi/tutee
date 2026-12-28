@@ -9,6 +9,9 @@ enum BadgeTone {
   locked,
   coral,
 
+  /// White, for something soft blue that isn't open yet.
+  waiting,
+
   /// White, for a blue row.
   onBlue,
 }
@@ -34,6 +37,7 @@ class RowBadge extends StatelessWidget {
       BadgeTone.soft => (AppColors.primarySoft, AppColors.primaryText),
       BadgeTone.done => (AppColors.successStrong, AppColors.onPrimary),
       BadgeTone.locked => (AppColors.primarySoft, AppColors.textMuted),
+      BadgeTone.waiting => (AppColors.surface, AppColors.textMuted),
       BadgeTone.coral => (AppColors.surface, AppColors.accentText),
       BadgeTone.onBlue => (AppColors.surface, AppColors.primaryText),
     };
