@@ -341,3 +341,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-28 | Step 4.4b done: practice by choice. Pompon's pick of the day, verbs, speaking, listening, topics and my mistakes |
 | 2026-12-28 | Step 5.2 done: Lesson 1 has Pompon's own voice, 12 clips |
 | 2026-12-28 | Unit 1 Lessons 2 and 3 have Pompon's voice. The fastest speaking speed is now Fast, 1.25 times his recorded tempo, and the speed sheet plays his own voice |
+| 2026-12-28 | Every merge to main publishes the APK at one public link for testers: `https://github.com/jerryfemi/tutee/releases/latest/download/tutee.apk` |
