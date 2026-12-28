@@ -228,6 +228,11 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.4b Intonation.** Draw the melody of the learner's voice over Pompon's, so they see where his rises. Worked out on the device from the two recordings. Needs his recorded voice (5.2). Used by `shadowing` and `intonation`.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
+  - **Written:** Lessons 2-5. A French speaker must check them, like Lesson 1.
+  - **Still to do:** the games in Lesson 5 (`chatFill` after 5.5, `guessGame` and `detective` in 5.7), the unit check, and the recordings (5.2).
+- [ ] **5.6b Unit 2.** Alphabet, numbers to 20, *avoir* and ages, following the new A1 order in CURRICULUM.md.
+  - **Written:** Lessons 1-5. A French speaker must check them.
+  - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
 - [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
@@ -320,3 +325,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | GitHub builds an Android APK and an unsigned iPhone IPA on every merge to main |
 | 2026-12-27 | A script records lesson lines with Gemini (5.2) |
 | 2026-12-28 | Step 5.1 done: Pompon's voice is `fr-fr-concierge-2`, from Paris |
+| 2026-12-28 | Step 5.6 started: Unit 1 Lessons 2-5 are written, 175 exercises. A drill on a word from an earlier lesson now explains that word too |
+| 2026-12-28 | Unit 2 written, 236 exercises, and the A1 units have a new order for verbs and sentence tools (CURRICULUM.md, section 4). A hint no longer shows when it would be the whole answer |

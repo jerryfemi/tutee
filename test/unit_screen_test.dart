@@ -22,7 +22,7 @@ void main() {
       location: '/unit/a1-u01',
       progress: lesson1Done,
     );
-    expect(find.text('1 of 4 lessons'), findsOneWidget);
+    expect(find.text('1 of 5 lessons'), findsOneWidget);
     expect(find.text('Lesson 2 · Now'), findsOneWidget);
     await tap(tester, 'Hello and goodbye');
     expect(router.location, '/unit/a1-u01/lesson/a1-u01-l1');

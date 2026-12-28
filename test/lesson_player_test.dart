@@ -20,8 +20,13 @@ import 'support/lesson_helpers.dart';
 const _lessonId = 'a1-u01-l1';
 
 void main() {
-  final unit = Unit.fromJson(jsonDecode(
-          File('assets/content/a1/unit_01.json').readAsStringSync()) as Json);
+  Unit written(String path) =>
+      Unit.fromJson(jsonDecode(File(path).readAsStringSync()) as Json);
+  final units = [
+    written('assets/content/a1/unit_01.json'),
+    written('assets/content/a1/unit_02.json'),
+  ];
+  final unit = units.first;
   final lesson = unit.lessons.firstWhere((l) => l.id == _lessonId);
 
   late FakeAudio audio;
@@ -34,6 +39,7 @@ void main() {
   /// was saved on the device carries over, as after a restart.
   Future<void> openLesson(
     WidgetTester tester, {
+    String unitId = 'a1-u01',
     String id = _lessonId,
     Size size = const Size(390, 844),
     double textScale = 1,
@@ -54,13 +60,14 @@ void main() {
       ),
       GoRoute(
         path: '/lesson',
-        builder: (_, _) => LessonScreen(unitId: unit.id, lessonId: id),
+        builder: (_, _) => LessonScreen(unitId: unitId, lessonId: id),
       ),
     ]);
     await tester.pumpWidget(ProviderScope(
       key: UniqueKey(),
       overrides: [
-        unitProvider(unit.id).overrideWith((_) async => unit),
+        for (final unit in units)
+          unitProvider(unit.id).overrideWith((_) async => unit),
         audioServiceProvider.overrideWithValue(audio),
         recordingServiceProvider.overrideWithValue(FakeRecording()),
       ],
@@ -116,19 +123,42 @@ void main() {
     expect(find.text('Unit page'), findsOneWidget);
   });
 
-  testWidgets('every drill fits a small phone with large text',
+  for (final (unit, played) in [
+    for (final unit in units)
+      for (final lesson in unit.lessons) (unit, lesson),
+  ]) {
+    testWidgets('${played.id} plays through on a small phone with large text',
+        (tester) async {
+      await openLesson(
+        tester,
+        unitId: unit.id,
+        id: played.id,
+        size: const Size(320, 568),
+        textScale: 1.6,
+      );
+      for (final e in played.exercises) {
+        await playRight(tester, e);
+        expect(tester.takeException(), isNull, reason: e.id);
+      }
+      // The two screens after it have to fit too.
+      expect(find.text(played.outcome!), findsOneWidget);
+      await tap(
+        tester,
+        played == unit.lessons.last ? 'Done for today' : 'Next lesson',
+      );
+      expect(tester.takeException(), isNull, reason: 'lesson complete');
+      expect(find.text('Premier jour !'.withFrenchSpacing), findsOneWidget);
+      await tester.ensureVisible(find.text('Keep going'));
+      expect(tester.takeException(), isNull, reason: 'streak');
+    });
+  }
+
+  testWidgets('a word from an earlier lesson is explained too',
       (tester) async {
-    await openLesson(tester, size: const Size(320, 568), textScale: 1.6);
-    for (final e in lesson.exercises) {
-      await playRight(tester, e);
-      expect(tester.takeException(), isNull, reason: e.id);
-    }
-    // The two screens after it have to fit too.
-    await tap(tester, 'Next lesson');
-    expect(tester.takeException(), isNull, reason: 'lesson complete');
-    expect(find.text('Premier jour !'.withFrenchSpacing), findsOneWidget);
-    await tester.ensureVisible(find.text('Keep going'));
-    expect(tester.takeException(), isNull, reason: 'streak');
+    await openLesson(tester, id: 'a1-u01-l2');
+    // "Bonsoir", from Lesson 1.
+    await tapOn(tester, tile('Good night'));
+    expect(find.textContaining('Bonsoir · Good evening'), findsOneWidget);
   });
 
   testWidgets('new words and listening drills are heard, and can be slower',

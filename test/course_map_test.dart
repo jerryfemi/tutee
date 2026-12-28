@@ -17,7 +17,7 @@ void main() {
     unit1,
   ], UserProgress(completedLessonIds: done));
 
-  final everyLesson = {for (var i = 1; i <= 4; i++) 'a1-u01-l$i'};
+  final everyLesson = {for (var i = 1; i <= 5; i++) 'a1-u01-l$i'};
 
   test('a new learner is on the first unit, and the rest is ahead', () {
     final map = course({});

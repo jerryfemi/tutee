@@ -1,0 +1,2432 @@
+{
+  "id": "a1-u02",
+  "level": "A1",
+  "number": 2,
+  "title": "Alphabet & numbers",
+  "summary": "Spell your name, count to twenty, and say how old you are.",
+  "goals": [
+    "Say the alphabet and spell your name",
+    "Ask how something is spelled, and ask someone to repeat",
+    "Count from 0 to 20",
+    "Ask how old someone is and say your age",
+    "Use the verb avoir (to have) in the present"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u02-l1",
+      "title": "Spell your name",
+      "outcome": "You can spell your name in French.",
+      "phaseSizes": [4, 13, 10, 11, 8, 4],
+      "items": [
+        {
+          "id": "alphabet-a-g",
+          "type": "word",
+          "french": "A, B, C, D, E, F, G",
+          "english": "The letters A to G",
+          "pronunciation": "ah, bay, say, day, uh, ef, ZHAY",
+          "audio": "assets/audio/a1/u02/a_b_c_d_e_f_g.mp3",
+          "note": "E is the surprise: it sounds like \"uh\". Push a little on the last letter. French does that at the end of every group of words.",
+          "exampleFrench": "Ada : A, D, A.",
+          "exampleEnglish": "Ada: A, D, A."
+        },
+        {
+          "id": "alphabet-h-n",
+          "type": "word",
+          "french": "H, I, J, K, L, M, N",
+          "english": "The letters H to N",
+          "pronunciation": "ash, ee, zhee, kah, el, em, EN",
+          "audio": "assets/audio/a1/u02/h_i_j_k_l_m_n.mp3",
+          "note": "I sounds like the English letter E. J is zhee and G is zhay, the other way round from English.",
+          "exampleFrench": "Kofi : K, O, F, I.",
+          "exampleEnglish": "Kofi: K, O, F, I."
+        },
+        {
+          "id": "alphabet-o-u",
+          "type": "word",
+          "french": "O, P, Q, R, S, T, U",
+          "english": "The letters O to U",
+          "pronunciation": "oh, pay, kew, air, ess, tay, EW",
+          "audio": "assets/audio/a1/u02/o_p_q_r_s_t_u.mp3",
+          "note": "The r comes from the back of the throat, like a soft gargle. For u, say \"ee\" with your lips rounded.",
+          "exampleFrench": "Fatou : F, A, T, O, U.",
+          "exampleEnglish": "Fatou: F, A, T, O, U."
+        },
+        {
+          "id": "alphabet-v-z",
+          "type": "word",
+          "french": "V, W, X, Y, Z",
+          "english": "The letters V to Z",
+          "pronunciation": "vay, doo-bluh-vay, eeks, ee-grek, ZED",
+          "audio": "assets/audio/a1/u02/v_w_x_y_z.mp3",
+          "note": "W is \"double V\", not \"double U\". Y is \"Greek I\".",
+          "exampleFrench": "Awa : A, W, A.",
+          "exampleEnglish": "Awa: A, W, A."
+        },
+        {
+          "id": "e-accent-aigu",
+          "type": "phrase",
+          "french": "E accent aigu",
+          "english": "é",
+          "pronunciation": "uh ak-sahn tay-GEW",
+          "audio": "assets/audio/a1/u02/e_accent_aigu.mp3",
+          "note": "An e with this mark sounds like \"ay\". When you spell a name, say the letter first, then its accent.",
+          "exampleFrench": "Zoé : Z, O, E accent aigu.",
+          "exampleEnglish": "Zoé: Z, O, E with an acute accent."
+        },
+        {
+          "id": "comment-ca-secrit",
+          "type": "phrase",
+          "french": "Comment ça s'écrit ?",
+          "english": "How is it spelled?",
+          "pronunciation": "koh-mahn sah say-KREE",
+          "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3",
+          "note": "To answer, start with ça s'écrit, then say the letters. The last t is silent.",
+          "exampleFrench": "Awa ? Comment ça s'écrit ?",
+          "exampleEnglish": "Awa? How is it spelled?"
+        },
+        {
+          "id": "prenom",
+          "type": "word",
+          "french": "Prénom",
+          "english": "First name",
+          "pronunciation": "pray-NOHN",
+          "audio": "assets/audio/a1/u02/prenom.mp3",
+          "note": "Nom on its own is usually the family name. Forms ask for both.",
+          "exampleFrench": "Prénom : Fatou. Nom : Diop.",
+          "exampleEnglish": "First name: Fatou. Last name: Diop."
+        },
+        {
+          "id": "repetez",
+          "type": "phrase",
+          "french": "Répétez, s'il vous plaît",
+          "english": "Say it again, please",
+          "pronunciation": "ray-pay-TAY seel voo PLEH",
+          "audio": "assets/audio/a1/u02/repetez_sil_vous_plait.mp3",
+          "note": "The verb is répéter, to repeat. This is the vous form. To a friend, say répète, s'il te plaît.",
+          "exampleFrench": "Désolé, répétez, s'il vous plaît.",
+          "exampleEnglish": "Sorry, say it again, please."
+        },
+        {
+          "id": "facile",
+          "type": "word",
+          "french": "Facile",
+          "english": "Easy",
+          "pronunciation": "fa-SEEL",
+          "audio": "assets/audio/a1/u02/facile.mp3",
+          "note": "It stays the same for a man, a woman or a thing. The final e is silent.",
+          "exampleFrench": "C'est facile !",
+          "exampleEnglish": "It's easy!"
+        },
+        {
+          "id": "difficile",
+          "type": "word",
+          "french": "Difficile",
+          "english": "Difficult",
+          "pronunciation": "dee-fee-SEEL",
+          "audio": "assets/audio/a1/u02/difficile.mp3",
+          "note": "The opposite of facile. Every i sounds like \"ee\".",
+          "exampleFrench": "C'est difficile.",
+          "exampleEnglish": "It's difficult."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u02-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "S'il vous plaît": "Please",
+            "Merci": "Thank you",
+            "Désolé": "Sorry",
+            "Enchanté": "Nice to meet you",
+            "Et vous ?": "And you?",
+            "Ça va ?": "How are you?"
+          }
+        },
+        {
+          "id": "a1-u02-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Comment vous appelez-vous ?",
+          "answer": "What's your name?",
+          "options": ["How are you?", "Where are you from?", "What's your name?"],
+          "itemId": "comment-vous-appelez-vous",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e3",
+          "type": "buildSentence",
+          "english": "Good evening, my name is Awa. And you? (polite)",
+          "tiles": ["m'appelle", "vous", "bonsoir", "Awa", "et", "je"],
+          "answer": "Bonsoir, je m'appelle Awa. Et vous ?",
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u02-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: on the phone, someone says \"Awa : A, W, A.\" What are they doing?",
+          "answer": "Spelling a name",
+          "options": ["Spelling a name", "Counting", "Saying goodbye"],
+          "itemId": "comment-ca-secrit"
+        },
+        {
+          "id": "a1-u02-l1-e5",
+          "type": "wordCard",
+          "itemId": "alphabet-a-g"
+        },
+        {
+          "id": "a1-u02-l1-e6",
+          "type": "wordCard",
+          "itemId": "alphabet-h-n"
+        },
+        {
+          "id": "a1-u02-l1-e7",
+          "type": "wordCard",
+          "itemId": "alphabet-o-u"
+        },
+        {
+          "id": "a1-u02-l1-e8",
+          "type": "shadowing",
+          "french": "O, P, Q, R, S, T, U",
+          "itemId": "alphabet-o-u",
+          "audio": "assets/audio/a1/u02/o_p_q_r_s_t_u.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e9",
+          "type": "wordCard",
+          "itemId": "alphabet-v-z"
+        },
+        {
+          "id": "a1-u02-l1-e10",
+          "type": "wordCard",
+          "itemId": "e-accent-aigu"
+        },
+        {
+          "id": "a1-u02-l1-e11",
+          "type": "wordCard",
+          "itemId": "comment-ca-secrit"
+        },
+        {
+          "id": "a1-u02-l1-e12",
+          "type": "shadowing",
+          "french": "Comment ça s'écrit ?",
+          "itemId": "comment-ca-secrit",
+          "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e13",
+          "type": "wordCard",
+          "itemId": "prenom"
+        },
+        {
+          "id": "a1-u02-l1-e14",
+          "type": "wordCard",
+          "itemId": "repetez"
+        },
+        {
+          "id": "a1-u02-l1-e15",
+          "type": "wordCard",
+          "itemId": "facile"
+        },
+        {
+          "id": "a1-u02-l1-e16",
+          "type": "shadowing",
+          "french": "C'est facile !",
+          "itemId": "facile",
+          "audio": "assets/audio/a1/u02/cest_facile.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e17",
+          "type": "wordCard",
+          "itemId": "difficile"
+        },
+        {
+          "id": "a1-u02-l1-e18",
+          "type": "listenAndChoose",
+          "prompt": "Which letter did you hear?",
+          "french": "I",
+          "answer": "I",
+          "options": ["E", "I", "A"],
+          "itemId": "alphabet-h-n",
+          "audio": "assets/audio/a1/u02/i.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e19",
+          "type": "match",
+          "prompt": "Match each letter to its French sound.",
+          "pairs": {
+            "A": "ah",
+            "E": "uh",
+            "I": "ee",
+            "O": "oh",
+            "U": "ew"
+          },
+          "itemId": "alphabet-o-u"
+        },
+        {
+          "id": "a1-u02-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which letter did you hear?",
+          "french": "G",
+          "answer": "G",
+          "options": ["J", "G", "D"],
+          "itemId": "alphabet-a-g",
+          "audio": "assets/audio/a1/u02/g.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "How does French say the letter J?",
+          "answer": "zhee",
+          "options": ["zhee", "zhay", "jay"],
+          "itemId": "alphabet-h-n"
+        },
+        {
+          "id": "a1-u02-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "Which name did you hear spelled?",
+          "french": "A, W, A",
+          "answer": "Awa",
+          "options": ["Ada", "Eva", "Awa"],
+          "itemId": "alphabet-v-z",
+          "audio": "assets/audio/a1/u02/a_w_a.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "What does French call the letter W?",
+          "answer": "Double V",
+          "options": ["Double U", "Double V", "Grec V"],
+          "itemId": "alphabet-v-z"
+        },
+        {
+          "id": "a1-u02-l1-e24",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Comment ça s'écrit ?": "How is it spelled?",
+            "Répétez, s'il vous plaît": "Say it again, please",
+            "Prénom": "First name",
+            "Facile": "Easy",
+            "Difficile": "Difficult"
+          }
+        },
+        {
+          "id": "a1-u02-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want?",
+          "french": "Répétez, s'il vous plaît",
+          "answer": "To hear it again",
+          "options": ["To hear it again", "Your first name", "To leave"],
+          "itemId": "repetez",
+          "audio": "assets/audio/a1/u02/repetez_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e26",
+          "type": "multipleChoice",
+          "prompt": "A form asks for your prénom. You are Fatou Diop. What do you write?",
+          "answer": "Fatou",
+          "options": ["Diop", "Fatou Diop", "Fatou"],
+          "itemId": "prenom"
+        },
+        {
+          "id": "a1-u02-l1-e27",
+          "type": "listenAndChoose",
+          "prompt": "Which name did you hear spelled?",
+          "french": "Z, O, E accent aigu",
+          "answer": "Zoé",
+          "options": ["Zola", "Zoé", "Léo"],
+          "itemId": "e-accent-aigu",
+          "audio": "assets/audio/a1/u02/z_o_e_accent_aigu.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e28",
+          "type": "fillGap",
+          "prompt": "A, B, ___, E, F, G",
+          "answer": "C, D",
+          "options": ["C, D", "D, C", "S, D"],
+          "itemId": "alphabet-a-g"
+        },
+        {
+          "id": "a1-u02-l1-e29",
+          "type": "buildSentence",
+          "english": "Good evening! How is it spelled, please? (polite)",
+          "tiles": ["s'écrit", "vous", "comment", "s'il", "bonsoir", "ça", "plaît"],
+          "answer": "Bonsoir ! Comment ça s'écrit, s'il vous plaît ?",
+          "itemId": "comment-ca-secrit"
+        },
+        {
+          "id": "a1-u02-l1-e30",
+          "type": "fillGap",
+          "prompt": "H, I, J, ___, M, N",
+          "answer": "K, L",
+          "options": ["L, K", "Q, L", "K, L"],
+          "itemId": "alphabet-h-n"
+        },
+        {
+          "id": "a1-u02-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "Répète, s'il vous plaît.",
+          "answer": "Répétez, s'il vous plaît.",
+          "options": ["répétez", "répéter", "répètes"],
+          "why": "You say vous here, so the verb ends in -ez: répétez.",
+          "itemId": "repetez"
+        },
+        {
+          "id": "a1-u02-l1-e32",
+          "type": "translate",
+          "english": "It's easy!",
+          "answer": "C'est facile !",
+          "alsoCorrect": ["C'est simple !"],
+          "itemId": "facile"
+        },
+        {
+          "id": "a1-u02-l1-e33",
+          "type": "fillGap",
+          "prompt": "O, P, ___, S, T, U",
+          "answer": "Q, R",
+          "options": ["R, Q", "Q, R", "K, R"],
+          "itemId": "alphabet-o-u"
+        },
+        {
+          "id": "a1-u02-l1-e34",
+          "type": "buildSentence",
+          "english": "It's difficult. Say it again, please. (polite)",
+          "tiles": ["vous", "difficile", "répétez", "c'est", "s'il", "plaît"],
+          "answer": "C'est difficile. Répétez, s'il vous plaît.",
+          "alsoCorrect": ["Répétez, s'il vous plaît. C'est difficile."],
+          "itemId": "difficile"
+        },
+        {
+          "id": "a1-u02-l1-e35",
+          "type": "fillGap",
+          "prompt": "V, W, ___, Z",
+          "answer": "X, Y",
+          "options": ["Y, X", "X, I", "X, Y"],
+          "itemId": "alphabet-v-z"
+        },
+        {
+          "id": "a1-u02-l1-e36",
+          "type": "translate",
+          "english": "First name",
+          "answer": "Prénom",
+          "alsoCorrect": ["Le prénom", "Un prénom"],
+          "itemId": "prenom"
+        },
+        {
+          "id": "a1-u02-l1-e37",
+          "type": "dictation",
+          "answer": "C'est facile !",
+          "itemId": "facile",
+          "audio": "assets/audio/a1/u02/cest_facile.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e38",
+          "type": "fillGap",
+          "prompt": "Zoé : Z, O, E accent ___",
+          "answer": "aigu",
+          "itemId": "e-accent-aigu"
+        },
+        {
+          "id": "a1-u02-l1-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Comment ça s'écrit ?",
+          "itemId": "comment-ca-secrit",
+          "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "A, B, C, D, E, F, G",
+          "itemId": "alphabet-a-g",
+          "audio": "assets/audio/a1/u02/a_b_c_d_e_f_g.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e41",
+          "type": "sayIt",
+          "english": "Spell the name \"Awa\".",
+          "answer": "A, W, A",
+          "itemId": "alphabet-v-z"
+        },
+        {
+          "id": "a1-u02-l1-e42",
+          "type": "sayIt",
+          "english": "It's difficult!",
+          "answer": "C'est difficile !",
+          "itemId": "difficile"
+        },
+        {
+          "id": "a1-u02-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Répétez, s'il vous plaît",
+          "itemId": "repetez",
+          "audio": "assets/audio/a1/u02/repetez_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e44",
+          "type": "sayIt",
+          "english": "Spell \"Julien\".",
+          "answer": "J, U, L, I, E, N",
+          "itemId": "alphabet-h-n"
+        },
+        {
+          "id": "a1-u02-l1-e45",
+          "type": "sayIt",
+          "english": "Spell \"Léa\". Don't forget the accent.",
+          "answer": "L, E accent aigu, A",
+          "itemId": "e-accent-aigu"
+        },
+        {
+          "id": "a1-u02-l1-e46",
+          "type": "sayIt",
+          "english": "It's spelled… (spell your own first name)",
+          "answer": "Ça s'écrit…",
+          "itemId": "comment-ca-secrit"
+        },
+        {
+          "id": "a1-u02-l1-e47",
+          "type": "listenAndChoose",
+          "prompt": "Which name did you hear spelled?",
+          "french": "F, A, T, O, U",
+          "answer": "Fatou",
+          "options": ["Fatou", "Fatima", "Fanta"],
+          "itemId": "alphabet-o-u",
+          "audio": "assets/audio/a1/u02/f_a_t_o_u.mp3"
+        },
+        {
+          "id": "a1-u02-l1-e48",
+          "type": "multipleChoice",
+          "prompt": "How does French say the letter E?",
+          "answer": "uh",
+          "options": ["ee", "ay", "uh"],
+          "itemId": "alphabet-a-g"
+        },
+        {
+          "id": "a1-u02-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "Someone spells \"E accent aigu\". What do you write?",
+          "answer": "é",
+          "options": ["é", "è", "ê"],
+          "itemId": "e-accent-aigu"
+        },
+        {
+          "id": "a1-u02-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Comment ça s'écrit ?": "How is it spelled?",
+            "Répétez, s'il vous plaît": "Say it again, please",
+            "Prénom": "First name",
+            "Facile": "Easy",
+            "Difficile": "Difficult",
+            "E accent aigu": "é"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l2",
+      "title": "One to ten",
+      "outcome": "You can count to ten in French.",
+      "phaseSizes": [4, 13, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un",
+          "type": "word",
+          "french": "Un",
+          "english": "One",
+          "pronunciation": "uhn",
+          "audio": "assets/audio/a1/u02/un.mp3",
+          "note": "Let it come through your nose, and stop before you say a full n. It also means \"a\", as in un café.",
+          "exampleFrench": "Un café, s'il vous plaît.",
+          "exampleEnglish": "One coffee, please."
+        },
+        {
+          "id": "deux",
+          "type": "word",
+          "french": "Deux",
+          "english": "Two",
+          "pronunciation": "duh",
+          "audio": "assets/audio/a1/u02/deux.mp3",
+          "note": "The x is silent. Before a vowel you hear a z: deux ans (two years) is duh ZAHN.",
+          "exampleFrench": "Deux cafés, s'il vous plaît.",
+          "exampleEnglish": "Two coffees, please."
+        },
+        {
+          "id": "trois",
+          "type": "word",
+          "french": "Trois",
+          "english": "Three",
+          "pronunciation": "trwah",
+          "audio": "assets/audio/a1/u02/trois.mp3",
+          "note": "The s is silent. Say the r at the back of your throat.",
+          "exampleFrench": "Trois cafés, s'il vous plaît.",
+          "exampleEnglish": "Three coffees, please."
+        },
+        {
+          "id": "quatre",
+          "type": "word",
+          "french": "Quatre",
+          "english": "Four",
+          "pronunciation": "KAT-ruh",
+          "audio": "assets/audio/a1/u02/quatre.mp3",
+          "note": "The end is very light. In fast speech you often hear just \"kat\".",
+          "exampleFrench": "Quatre amis.",
+          "exampleEnglish": "Four friends."
+        },
+        {
+          "id": "cinq",
+          "type": "word",
+          "french": "Cinq",
+          "english": "Five",
+          "pronunciation": "sank",
+          "audio": "assets/audio/a1/u02/cinq.mp3",
+          "note": "Through your nose, then a clear k at the end.",
+          "exampleFrench": "Trois, quatre, cinq.",
+          "exampleEnglish": "Three, four, five."
+        },
+        {
+          "id": "six",
+          "type": "word",
+          "french": "Six",
+          "english": "Six",
+          "pronunciation": "seess",
+          "audio": "assets/audio/a1/u02/six.mp3",
+          "note": "On its own it rhymes with \"peace\". Before a consonant, as in six cafés, the x is silent: see.",
+          "exampleFrench": "Six cafés, s'il vous plaît.",
+          "exampleEnglish": "Six coffees, please."
+        },
+        {
+          "id": "sept",
+          "type": "word",
+          "french": "Sept",
+          "english": "Seven",
+          "pronunciation": "set",
+          "audio": "assets/audio/a1/u02/sept.mp3",
+          "note": "The p is silent, but you do hear the t.",
+          "exampleFrench": "Cinq, six, sept.",
+          "exampleEnglish": "Five, six, seven."
+        },
+        {
+          "id": "huit",
+          "type": "word",
+          "french": "Huit",
+          "english": "Eight",
+          "pronunciation": "weet",
+          "audio": "assets/audio/a1/u02/huit.mp3",
+          "note": "The h is silent. Round your lips for the start, then go straight to \"eet\".",
+          "exampleFrench": "Six, sept, huit.",
+          "exampleEnglish": "Six, seven, eight."
+        },
+        {
+          "id": "neuf",
+          "type": "word",
+          "french": "Neuf",
+          "english": "Nine",
+          "pronunciation": "nuhf",
+          "audio": "assets/audio/a1/u02/neuf.mp3",
+          "note": "The f is clear. In neuf ans (nine years), it sounds like a v.",
+          "exampleFrench": "Sept, huit, neuf.",
+          "exampleEnglish": "Seven, eight, nine."
+        },
+        {
+          "id": "dix",
+          "type": "word",
+          "french": "Dix",
+          "english": "Ten",
+          "pronunciation": "deess",
+          "audio": "assets/audio/a1/u02/dix.mp3",
+          "note": "It works like six: deess on its own, dee before a consonant, as in dix cafés.",
+          "exampleFrench": "Huit, neuf, dix !",
+          "exampleEnglish": "Eight, nine, ten!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u02-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Prénom": "First name",
+            "Facile": "Easy",
+            "Difficile": "Difficult",
+            "Comment ça s'écrit ?": "How is it spelled?",
+            "Moi aussi": "Me too",
+            "Très bien": "Very well"
+          }
+        },
+        {
+          "id": "a1-u02-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Which name did you hear spelled?",
+          "french": "K, O, F, I",
+          "answer": "Kofi",
+          "options": ["Sofia", "Kofi", "Fiona"],
+          "itemId": "alphabet-h-n",
+          "audio": "assets/audio/a1/u02/k_o_f_i.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e3",
+          "type": "fillGap",
+          "prompt": "Tu ___ de Dakar ?",
+          "answer": "es",
+          "options": ["suis", "est", "es"],
+          "itemId": "tu-es"
+        },
+        {
+          "id": "a1-u02-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a waiter calls out \"Trois cafés !\" and carries three cups. What is trois?",
+          "answer": "3",
+          "options": ["2", "3", "10"],
+          "itemId": "trois"
+        },
+        {
+          "id": "a1-u02-l2-e5",
+          "type": "wordCard",
+          "itemId": "un"
+        },
+        {
+          "id": "a1-u02-l2-e6",
+          "type": "wordCard",
+          "itemId": "deux"
+        },
+        {
+          "id": "a1-u02-l2-e7",
+          "type": "wordCard",
+          "itemId": "trois"
+        },
+        {
+          "id": "a1-u02-l2-e8",
+          "type": "shadowing",
+          "french": "Un, deux, trois",
+          "itemId": "trois",
+          "audio": "assets/audio/a1/u02/un_deux_trois.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e9",
+          "type": "wordCard",
+          "itemId": "quatre"
+        },
+        {
+          "id": "a1-u02-l2-e10",
+          "type": "wordCard",
+          "itemId": "cinq"
+        },
+        {
+          "id": "a1-u02-l2-e11",
+          "type": "wordCard",
+          "itemId": "six"
+        },
+        {
+          "id": "a1-u02-l2-e12",
+          "type": "shadowing",
+          "french": "Quatre, cinq, six",
+          "itemId": "six",
+          "audio": "assets/audio/a1/u02/quatre_cinq_six.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e13",
+          "type": "wordCard",
+          "itemId": "sept"
+        },
+        {
+          "id": "a1-u02-l2-e14",
+          "type": "wordCard",
+          "itemId": "huit"
+        },
+        {
+          "id": "a1-u02-l2-e15",
+          "type": "wordCard",
+          "itemId": "neuf"
+        },
+        {
+          "id": "a1-u02-l2-e16",
+          "type": "shadowing",
+          "french": "Sept, huit, neuf",
+          "itemId": "neuf",
+          "audio": "assets/audio/a1/u02/sept_huit_neuf.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e17",
+          "type": "wordCard",
+          "itemId": "dix"
+        },
+        {
+          "id": "a1-u02-l2-e18",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Trois",
+          "answer": "3",
+          "options": ["3", "2", "4"],
+          "itemId": "trois",
+          "audio": "assets/audio/a1/u02/trois.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e19",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Un": "1",
+            "Deux": "2",
+            "Trois": "3",
+            "Quatre": "4",
+            "Cinq": "5"
+          }
+        },
+        {
+          "id": "a1-u02-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Six",
+          "answer": "6",
+          "options": ["10", "6", "7"],
+          "itemId": "six",
+          "audio": "assets/audio/a1/u02/six.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e21",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Six": "6",
+            "Sept": "7",
+            "Huit": "8",
+            "Neuf": "9",
+            "Dix": "10"
+          }
+        },
+        {
+          "id": "a1-u02-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Deux",
+          "answer": "2",
+          "options": ["2", "10", "9"],
+          "itemId": "deux",
+          "audio": "assets/audio/a1/u02/deux.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "How many days are there in a week?",
+          "answer": "Sept",
+          "options": ["Cinq", "Huit", "Sept"],
+          "itemId": "sept"
+        },
+        {
+          "id": "a1-u02-l2-e24",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Huit",
+          "answer": "8",
+          "options": ["1", "8", "7"],
+          "itemId": "huit",
+          "audio": "assets/audio/a1/u02/huit.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e25",
+          "type": "oddOneOut",
+          "options": ["Deux", "Quatre", "Six", "Neuf"],
+          "answer": "Neuf",
+          "why": "The others are even numbers.",
+          "itemId": "neuf"
+        },
+        {
+          "id": "a1-u02-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Which numbers did you hear?",
+          "french": "Quatre, cinq",
+          "answer": "4, 5",
+          "options": ["4, 5", "4, 7", "3, 5"],
+          "itemId": "quatre",
+          "audio": "assets/audio/a1/u02/quatre_cinq.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e27",
+          "type": "multipleChoice",
+          "prompt": "How many fingers do you have on one hand, counting the thumb?",
+          "answer": "Cinq",
+          "options": ["Quatre", "Dix", "Cinq"],
+          "itemId": "cinq"
+        },
+        {
+          "id": "a1-u02-l2-e28",
+          "type": "fillGap",
+          "prompt": "Un, deux, ___, quatre",
+          "answer": "trois",
+          "options": ["dix", "trois", "cinq"],
+          "itemId": "trois"
+        },
+        {
+          "id": "a1-u02-l2-e29",
+          "type": "buildSentence",
+          "english": "One, two, three, four",
+          "tiles": ["trois", "un", "quatre", "deux"],
+          "answer": "Un, deux, trois, quatre",
+          "itemId": "un"
+        },
+        {
+          "id": "a1-u02-l2-e30",
+          "type": "fillGap",
+          "prompt": "Trois, quatre, ___, six",
+          "answer": "cinq",
+          "itemId": "cinq"
+        },
+        {
+          "id": "a1-u02-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Deux et deux, ça fait cinq.",
+          "answer": "Deux et deux, ça fait quatre.",
+          "options": ["quatre", "trois", "six", "sept"],
+          "why": "2 and 2 make 4. Ça fait means \"that makes\".",
+          "itemId": "quatre"
+        },
+        {
+          "id": "a1-u02-l2-e32",
+          "type": "translate",
+          "english": "Two coffees, please. (polite)",
+          "answer": "Deux cafés, s'il vous plaît.",
+          "alsoCorrect": ["2 cafés, s'il vous plaît."],
+          "itemId": "deux"
+        },
+        {
+          "id": "a1-u02-l2-e33",
+          "type": "fillGap",
+          "prompt": "Sept, ___, neuf",
+          "answer": "huit",
+          "options": ["six", "dix", "huit"],
+          "itemId": "huit"
+        },
+        {
+          "id": "a1-u02-l2-e34",
+          "type": "buildSentence",
+          "english": "Five and five, that makes ten.",
+          "tiles": ["cinq", "fait", "et", "dix", "cinq", "ça"],
+          "answer": "Cinq et cinq, ça fait dix.",
+          "itemId": "dix"
+        },
+        {
+          "id": "a1-u02-l2-e35",
+          "type": "fillGap",
+          "prompt": "Six, ___, huit",
+          "answer": "sept",
+          "itemId": "sept"
+        },
+        {
+          "id": "a1-u02-l2-e36",
+          "type": "buildSentence",
+          "english": "Count down from ten to six.",
+          "tiles": ["huit", "dix", "six", "neuf", "sept"],
+          "answer": "Dix, neuf, huit, sept, six",
+          "itemId": "six"
+        },
+        {
+          "id": "a1-u02-l2-e37",
+          "type": "fillGap",
+          "prompt": "Sept, huit, ___, dix",
+          "answer": "neuf",
+          "itemId": "neuf"
+        },
+        {
+          "id": "a1-u02-l2-e38",
+          "type": "translate",
+          "english": "One coffee, please. (polite)",
+          "answer": "Un café, s'il vous plaît.",
+          "alsoCorrect": ["1 café, s'il vous plaît."],
+          "itemId": "un"
+        },
+        {
+          "id": "a1-u02-l2-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quatre",
+          "itemId": "quatre",
+          "audio": "assets/audio/a1/u02/quatre.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e40",
+          "type": "sayIt",
+          "english": "Count from one to five.",
+          "answer": "Un, deux, trois, quatre, cinq",
+          "itemId": "un"
+        },
+        {
+          "id": "a1-u02-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Huit",
+          "itemId": "huit",
+          "audio": "assets/audio/a1/u02/huit.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e42",
+          "type": "sayIt",
+          "english": "Count from six to ten.",
+          "answer": "Six, sept, huit, neuf, dix",
+          "itemId": "dix"
+        },
+        {
+          "id": "a1-u02-l2-e43",
+          "type": "sayIt",
+          "english": "Two coffees, please. (polite)",
+          "answer": "Deux cafés, s'il vous plaît.",
+          "itemId": "deux"
+        },
+        {
+          "id": "a1-u02-l2-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un, deux, trois",
+          "itemId": "trois",
+          "audio": "assets/audio/a1/u02/un_deux_trois.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e45",
+          "type": "sayIt",
+          "english": "Seven",
+          "answer": "Sept",
+          "itemId": "sept"
+        },
+        {
+          "id": "a1-u02-l2-e46",
+          "type": "sayIt",
+          "english": "Count down from five to one.",
+          "answer": "Cinq, quatre, trois, deux, un",
+          "itemId": "cinq"
+        },
+        {
+          "id": "a1-u02-l2-e47",
+          "type": "listenAndChoose",
+          "prompt": "Which numbers did you hear?",
+          "french": "Dix, deux, six",
+          "answer": "10, 2, 6",
+          "options": ["10, 2, 6", "2, 10, 6", "6, 2, 10"],
+          "itemId": "dix",
+          "audio": "assets/audio/a1/u02/dix_deux_six.mp3"
+        },
+        {
+          "id": "a1-u02-l2-e48",
+          "type": "fillGap",
+          "prompt": "Quatre, cinq, ___",
+          "answer": "six",
+          "itemId": "six"
+        },
+        {
+          "id": "a1-u02-l2-e49",
+          "type": "speedRound",
+          "pairs": {
+            "Un": "1",
+            "Deux": "2",
+            "Trois": "3",
+            "Quatre": "4",
+            "Cinq": "5",
+            "Six": "6",
+            "Sept": "7",
+            "Huit": "8",
+            "Neuf": "9",
+            "Dix": "10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l3",
+      "title": "Up to twenty",
+      "outcome": "You can count to twenty in French.",
+      "phaseSizes": [4, 13, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "zero",
+          "type": "word",
+          "french": "Zéro",
+          "english": "Zero",
+          "pronunciation": "zay-ROH",
+          "audio": "assets/audio/a1/u02/zero.mp3",
+          "note": "You need it for phone numbers. Many people say them two digits at a time, but one by one is fine too.",
+          "exampleFrench": "Zéro, un, deux.",
+          "exampleEnglish": "Zero, one, two."
+        },
+        {
+          "id": "onze",
+          "type": "word",
+          "french": "Onze",
+          "english": "Eleven",
+          "pronunciation": "ohnz",
+          "audio": "assets/audio/a1/u02/onze.mp3",
+          "note": "From 11 to 16, every number ends in a z sound.",
+          "exampleFrench": "Dix, onze, douze.",
+          "exampleEnglish": "Ten, eleven, twelve."
+        },
+        {
+          "id": "douze",
+          "type": "word",
+          "french": "Douze",
+          "english": "Twelve",
+          "pronunciation": "dooz",
+          "audio": "assets/audio/a1/u02/douze.mp3",
+          "note": "It starts like deux, two. Keep them apart: duh, dooz.",
+          "exampleFrench": "Onze, douze, treize.",
+          "exampleEnglish": "Eleven, twelve, thirteen."
+        },
+        {
+          "id": "treize",
+          "type": "word",
+          "french": "Treize",
+          "english": "Thirteen",
+          "pronunciation": "trez",
+          "audio": "assets/audio/a1/u02/treize.mp3",
+          "note": "You can hear trois in the first two letters.",
+          "exampleFrench": "Douze, treize.",
+          "exampleEnglish": "Twelve, thirteen."
+        },
+        {
+          "id": "quatorze",
+          "type": "word",
+          "french": "Quatorze",
+          "english": "Fourteen",
+          "pronunciation": "ka-TORZ",
+          "audio": "assets/audio/a1/u02/quatorze.mp3",
+          "note": "It starts like quatre, four.",
+          "exampleFrench": "Treize, quatorze.",
+          "exampleEnglish": "Thirteen, fourteen."
+        },
+        {
+          "id": "quinze",
+          "type": "word",
+          "french": "Quinze",
+          "english": "Fifteen",
+          "pronunciation": "kanz",
+          "audio": "assets/audio/a1/u02/quinze.mp3",
+          "note": "Qu is always a k sound here, never \"kw\".",
+          "exampleFrench": "Quatorze, quinze.",
+          "exampleEnglish": "Fourteen, fifteen."
+        },
+        {
+          "id": "seize",
+          "type": "word",
+          "french": "Seize",
+          "english": "Sixteen",
+          "pronunciation": "sez",
+          "audio": "assets/audio/a1/u02/seize.mp3",
+          "note": "It rhymes with treize.",
+          "exampleFrench": "Quinze, seize.",
+          "exampleEnglish": "Fifteen, sixteen."
+        },
+        {
+          "id": "dix-sept-a-dix-neuf",
+          "type": "grammar",
+          "french": "Dix-sept, dix-huit, dix-neuf",
+          "english": "Seventeen to nineteen",
+          "pronunciation": "dee-SET, deez-WEET, deez-NUHF",
+          "audio": "assets/audio/a1/u02/dix_sept_dix_huit_dix_neuf.mp3",
+          "note": "Ten-seven, ten-eight, ten-nine. The x sounds like s in 17, and like z in 18 and 19.",
+          "exampleFrench": "Seize, dix-sept.",
+          "exampleEnglish": "Sixteen, seventeen."
+        },
+        {
+          "id": "vingt",
+          "type": "word",
+          "french": "Vingt",
+          "english": "Twenty",
+          "pronunciation": "van",
+          "audio": "assets/audio/a1/u02/vingt.mp3",
+          "note": "The g and the t are silent, and the n comes through your nose. In vingt ans (twenty years), you do hear the t.",
+          "exampleFrench": "Dix-neuf, vingt !",
+          "exampleEnglish": "Nineteen, twenty!"
+        },
+        {
+          "id": "compter",
+          "type": "word",
+          "french": "Compter",
+          "english": "To count",
+          "pronunciation": "kohn-TAY",
+          "audio": "assets/audio/a1/u02/compter.mp3",
+          "note": "Je compte is I count, tu comptes is you count. Both sound the same: kohnt.",
+          "exampleFrench": "Je compte de un à dix.",
+          "exampleEnglish": "I count from one to ten."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u02-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Trois": "3",
+            "Six": "6",
+            "Deux": "2",
+            "Dix": "10",
+            "Sept": "7",
+            "Quatre": "4",
+            "Neuf": "9",
+            "Huit": "8"
+          }
+        },
+        {
+          "id": "a1-u02-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Comment ça s'écrit ?",
+          "answer": "How is it spelled?",
+          "options": ["How are you?", "How is it spelled?", "What's your name?"],
+          "itemId": "comment-ca-secrit",
+          "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e3",
+          "type": "buildSentence",
+          "english": "Five and three, that makes eight.",
+          "tiles": ["ça", "trois", "cinq", "huit", "et", "fait"],
+          "answer": "Cinq et trois, ça fait huit.",
+          "alsoCorrect": ["Trois et cinq, ça fait huit."],
+          "itemId": "huit"
+        },
+        {
+          "id": "a1-u02-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: dix-sept is dix and sept together. Which number is it?",
+          "answer": "17",
+          "options": ["17", "7", "70"],
+          "itemId": "dix-sept-a-dix-neuf"
+        },
+        {
+          "id": "a1-u02-l3-e5",
+          "type": "wordCard",
+          "itemId": "zero"
+        },
+        {
+          "id": "a1-u02-l3-e6",
+          "type": "wordCard",
+          "itemId": "onze"
+        },
+        {
+          "id": "a1-u02-l3-e7",
+          "type": "wordCard",
+          "itemId": "douze"
+        },
+        {
+          "id": "a1-u02-l3-e8",
+          "type": "shadowing",
+          "french": "Onze, douze",
+          "itemId": "douze",
+          "audio": "assets/audio/a1/u02/onze_douze.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e9",
+          "type": "wordCard",
+          "itemId": "treize"
+        },
+        {
+          "id": "a1-u02-l3-e10",
+          "type": "wordCard",
+          "itemId": "quatorze"
+        },
+        {
+          "id": "a1-u02-l3-e11",
+          "type": "wordCard",
+          "itemId": "quinze"
+        },
+        {
+          "id": "a1-u02-l3-e12",
+          "type": "shadowing",
+          "french": "Treize, quatorze, quinze",
+          "itemId": "quinze",
+          "audio": "assets/audio/a1/u02/treize_quatorze_quinze.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e13",
+          "type": "wordCard",
+          "itemId": "seize"
+        },
+        {
+          "id": "a1-u02-l3-e14",
+          "type": "wordCard",
+          "itemId": "dix-sept-a-dix-neuf"
+        },
+        {
+          "id": "a1-u02-l3-e15",
+          "type": "wordCard",
+          "itemId": "vingt"
+        },
+        {
+          "id": "a1-u02-l3-e16",
+          "type": "shadowing",
+          "french": "Dix-sept, dix-huit, dix-neuf",
+          "itemId": "dix-sept-a-dix-neuf",
+          "audio": "assets/audio/a1/u02/dix_sept_dix_huit_dix_neuf.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e17",
+          "type": "wordCard",
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l3-e18",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Douze",
+          "answer": "12",
+          "options": ["2", "10", "12"],
+          "itemId": "douze",
+          "audio": "assets/audio/a1/u02/douze.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e19",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Onze": "11",
+            "Douze": "12",
+            "Treize": "13",
+            "Quatorze": "14",
+            "Quinze": "15"
+          }
+        },
+        {
+          "id": "a1-u02-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Treize",
+          "answer": "13",
+          "options": ["3", "16", "13"],
+          "itemId": "treize",
+          "audio": "assets/audio/a1/u02/treize.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "How many months are there in a year?",
+          "answer": "Douze",
+          "options": ["Douze", "Dix", "Vingt"],
+          "itemId": "douze"
+        },
+        {
+          "id": "a1-u02-l3-e22",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Zéro": "0",
+            "Seize": "16",
+            "Dix-sept": "17",
+            "Dix-huit": "18",
+            "Vingt": "20"
+          }
+        },
+        {
+          "id": "a1-u02-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Dix-huit",
+          "answer": "18",
+          "options": ["8", "18", "10"],
+          "itemId": "dix-sept-a-dix-neuf",
+          "audio": "assets/audio/a1/u02/dix_huit.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Your teacher says \"Comptez !\" What do you do?",
+          "answer": "Count",
+          "options": ["Count", "Spell your name", "Say hello"],
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Quinze",
+          "answer": "15",
+          "options": ["5", "15", "14"],
+          "itemId": "quinze",
+          "audio": "assets/audio/a1/u02/quinze.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e26",
+          "type": "multipleChoice",
+          "prompt": "Dix et dix, ça fait…",
+          "answer": "Vingt",
+          "options": ["Douze", "Onze", "Vingt"],
+          "itemId": "vingt"
+        },
+        {
+          "id": "a1-u02-l3-e27",
+          "type": "oddOneOut",
+          "options": ["Onze", "Treize", "Seize", "Dix-neuf"],
+          "answer": "Seize",
+          "why": "The others are odd numbers.",
+          "itemId": "seize"
+        },
+        {
+          "id": "a1-u02-l3-e28",
+          "type": "fillGap",
+          "prompt": "Dix, ___, douze",
+          "answer": "onze",
+          "options": ["quinze", "onze", "un"],
+          "itemId": "onze"
+        },
+        {
+          "id": "a1-u02-l3-e29",
+          "type": "fillGap",
+          "prompt": "Je ___ de un à vingt.",
+          "answer": "compte",
+          "options": ["comptes", "compter", "compte"],
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l3-e30",
+          "type": "buildSentence",
+          "english": "Twelve, thirteen, fourteen, fifteen",
+          "tiles": ["quatorze", "douze", "quinze", "treize"],
+          "answer": "Douze, treize, quatorze, quinze",
+          "itemId": "treize"
+        },
+        {
+          "id": "a1-u02-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Dix et six, ça fait quinze.",
+          "answer": "Dix et six, ça fait seize.",
+          "options": ["seize", "treize", "onze", "vingt"],
+          "why": "10 and 6 make 16: seize.",
+          "itemId": "seize"
+        },
+        {
+          "id": "a1-u02-l3-e32",
+          "type": "fillGap",
+          "prompt": "Treize, ___, quinze",
+          "answer": "quatorze",
+          "itemId": "quatorze"
+        },
+        {
+          "id": "a1-u02-l3-e33",
+          "type": "translate",
+          "english": "I count from one to ten.",
+          "answer": "Je compte de un à dix.",
+          "alsoCorrect": ["Je compte de 1 à 10.", "Moi, je compte de un à dix."],
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l3-e34",
+          "type": "fillGap",
+          "prompt": "Dix-sept, ___, dix-neuf",
+          "answer": "dix-huit",
+          "options": ["dix-huit", "huit", "seize"],
+          "itemId": "dix-sept-a-dix-neuf"
+        },
+        {
+          "id": "a1-u02-l3-e35",
+          "type": "buildSentence",
+          "english": "Ten and five, that makes fifteen.",
+          "tiles": ["fait", "cinq", "quinze", "dix", "ça", "et"],
+          "answer": "Dix et cinq, ça fait quinze.",
+          "alsoCorrect": ["Cinq et dix, ça fait quinze."],
+          "itemId": "quinze"
+        },
+        {
+          "id": "a1-u02-l3-e36",
+          "type": "fillGap",
+          "prompt": "___, un, deux, trois",
+          "answer": "zéro",
+          "itemId": "zero"
+        },
+        {
+          "id": "a1-u02-l3-e37",
+          "type": "fixTheMistake",
+          "wrong": "Tu compte de un à vingt ?",
+          "answer": "Tu comptes de un à vingt ?",
+          "options": ["comptes", "comptez", "compter"],
+          "why": "With tu, there is an s at the end. You don't hear it.",
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l3-e38",
+          "type": "fillGap",
+          "prompt": "Dix-huit, dix-neuf, ___",
+          "answer": "vingt",
+          "itemId": "vingt"
+        },
+        {
+          "id": "a1-u02-l3-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Treize, quatorze, quinze",
+          "itemId": "treize",
+          "audio": "assets/audio/a1/u02/treize_quatorze_quinze.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e40",
+          "type": "sayIt",
+          "english": "Count from eleven to sixteen.",
+          "answer": "Onze, douze, treize, quatorze, quinze, seize",
+          "itemId": "onze"
+        },
+        {
+          "id": "a1-u02-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Dix-sept, dix-huit, dix-neuf",
+          "itemId": "dix-sept-a-dix-neuf",
+          "audio": "assets/audio/a1/u02/dix_sept_dix_huit_dix_neuf.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e42",
+          "type": "sayIt",
+          "english": "Say this number, one digit at a time: 0 7 3 5",
+          "answer": "Zéro, sept, trois, cinq",
+          "itemId": "zero"
+        },
+        {
+          "id": "a1-u02-l3-e43",
+          "type": "sayIt",
+          "english": "I count from one to twenty.",
+          "answer": "Je compte de un à vingt.",
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l3-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Seize",
+          "itemId": "seize",
+          "audio": "assets/audio/a1/u02/seize.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e45",
+          "type": "sayIt",
+          "english": "Count from seventeen to twenty.",
+          "answer": "Dix-sept, dix-huit, dix-neuf, vingt",
+          "itemId": "vingt"
+        },
+        {
+          "id": "a1-u02-l3-e46",
+          "type": "sayIt",
+          "english": "Fourteen",
+          "answer": "Quatorze",
+          "itemId": "quatorze"
+        },
+        {
+          "id": "a1-u02-l3-e47",
+          "type": "listenAndChoose",
+          "prompt": "Which numbers did you hear?",
+          "french": "Douze, deux, vingt",
+          "answer": "12, 2, 20",
+          "options": ["2, 12, 20", "12, 2, 20", "12, 10, 20"],
+          "itemId": "vingt",
+          "audio": "assets/audio/a1/u02/douze_deux_vingt.mp3"
+        },
+        {
+          "id": "a1-u02-l3-e48",
+          "type": "fillGap",
+          "prompt": "Dix, onze, ___, treize",
+          "answer": "douze",
+          "itemId": "douze"
+        },
+        {
+          "id": "a1-u02-l3-e49",
+          "type": "speedRound",
+          "pairs": {
+            "Zéro": "0",
+            "Onze": "11",
+            "Douze": "12",
+            "Treize": "13",
+            "Quatorze": "14",
+            "Quinze": "15",
+            "Seize": "16",
+            "Dix-neuf": "19",
+            "Vingt": "20"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l4",
+      "title": "How old are you?",
+      "outcome": "You can ask someone's age and say yours.",
+      "phaseSizes": [4, 13, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai",
+          "type": "grammar",
+          "french": "J'ai",
+          "english": "I have",
+          "pronunciation": "zhay",
+          "audio": "assets/audio/a1/u02/jai.mp3",
+          "note": "The verb is avoir, to have. Je loses its e before a vowel: j'ai.",
+          "exampleFrench": "J'ai un café.",
+          "exampleEnglish": "I have a coffee."
+        },
+        {
+          "id": "jai-vingt-ans",
+          "type": "phrase",
+          "french": "J'ai vingt ans",
+          "english": "I'm twenty (years old)",
+          "pronunciation": "zhay van TAHN",
+          "audio": "assets/audio/a1/u02/jai_vingt_ans.mp3",
+          "note": "French has its age: \"I have twenty years\". Always say ans. If you are older than twenty, practise with a number you know: the bigger ones come in Unit 5.",
+          "exampleFrench": "Je m'appelle Ada. J'ai vingt ans.",
+          "exampleEnglish": "My name is Ada. I'm twenty."
+        },
+        {
+          "id": "tu-as",
+          "type": "grammar",
+          "french": "Tu as",
+          "english": "You have (to a friend)",
+          "pronunciation": "tew AH",
+          "audio": "assets/audio/a1/u02/tu_as.mp3",
+          "note": "The s is silent. Friends often shorten it to t'as when they speak.",
+          "exampleFrench": "Tu as dix-huit ans ?",
+          "exampleEnglish": "Are you eighteen?"
+        },
+        {
+          "id": "tu-as-quel-age",
+          "type": "phrase",
+          "french": "Tu as quel âge ?",
+          "english": "How old are you? (to a friend)",
+          "pronunciation": "tew ah kel AZH",
+          "audio": "assets/audio/a1/u02/tu_as_quel_age.mp3",
+          "note": "Word for word: you have what age? The polite one is Vous avez quel âge ?",
+          "exampleFrench": "J'ai seize ans. Tu as quel âge ?",
+          "exampleEnglish": "I'm sixteen. How old are you?"
+        },
+        {
+          "id": "il-a",
+          "type": "grammar",
+          "french": "Il a",
+          "english": "He has",
+          "pronunciation": "eel AH",
+          "audio": "assets/audio/a1/u02/il_a.mp3",
+          "note": "She has is elle a. The verb is the same.",
+          "exampleFrench": "Il a dix ans.",
+          "exampleEnglish": "He is ten."
+        },
+        {
+          "id": "nous-avons",
+          "type": "grammar",
+          "french": "Nous avons",
+          "english": "We have",
+          "pronunciation": "noo za-VOHN",
+          "audio": "assets/audio/a1/u02/nous_avons.mp3",
+          "note": "Before a vowel, the s of nous sounds like a z and joins the next word.",
+          "exampleFrench": "Nous avons quinze ans.",
+          "exampleEnglish": "We are fifteen."
+        },
+        {
+          "id": "vous-avez",
+          "type": "grammar",
+          "french": "Vous avez",
+          "english": "You have (polite, or several people)",
+          "pronunciation": "voo za-VAY",
+          "audio": "assets/audio/a1/u02/vous_avez.mp3",
+          "note": "Here too, the s of vous sounds like a z.",
+          "exampleFrench": "Vous avez quel âge ?",
+          "exampleEnglish": "How old are you?"
+        },
+        {
+          "id": "ils-ont",
+          "type": "grammar",
+          "french": "Ils ont",
+          "english": "They have",
+          "pronunciation": "eel ZOHN",
+          "audio": "assets/audio/a1/u02/ils_ont.mp3",
+          "note": "Listen for the z: ils ont is \"they have\", and ils sont, with an s sound, is \"they are\". For only women, elles ont.",
+          "exampleFrench": "Ils ont douze ans.",
+          "exampleEnglish": "They are twelve."
+        },
+        {
+          "id": "jai-une-question",
+          "type": "phrase",
+          "french": "J'ai une question",
+          "english": "I have a question",
+          "pronunciation": "zhay ewn kess-TYOHN",
+          "audio": "assets/audio/a1/u02/jai_une_question.mp3",
+          "note": "Handy in any class. The qu is a k sound, and the t is a real t.",
+          "exampleFrench": "Bonjour, j'ai une question.",
+          "exampleEnglish": "Hello, I have a question."
+        },
+        {
+          "id": "pret",
+          "type": "word",
+          "french": "Prêt",
+          "english": "Ready (a man)",
+          "pronunciation": "preh",
+          "audio": "assets/audio/a1/u02/pret.mp3",
+          "note": "A woman says prête, and there you do hear the t. It goes with être: je suis prêt.",
+          "exampleFrench": "Tu es prêt ?",
+          "exampleEnglish": "Are you ready?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u02-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Onze": "11",
+            "Seize": "16",
+            "Vingt": "20",
+            "Douze": "12",
+            "Dix-huit": "18",
+            "Quinze": "15",
+            "Six": "6",
+            "Treize": "13"
+          }
+        },
+        {
+          "id": "a1-u02-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Dix-neuf",
+          "answer": "19",
+          "options": ["9", "17", "19"],
+          "itemId": "dix-sept-a-dix-neuf",
+          "audio": "assets/audio/a1/u02/dix_neuf.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e3",
+          "type": "fillGap",
+          "prompt": "Elle ___ de Dakar.",
+          "answer": "est",
+          "options": ["est", "es", "suis"],
+          "itemId": "elle-est"
+        },
+        {
+          "id": "a1-u02-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Ada says \"J'ai vingt ans.\" What is she telling you?",
+          "answer": "Her age",
+          "options": ["Her name", "Her age", "Where she is from"],
+          "itemId": "jai-vingt-ans"
+        },
+        {
+          "id": "a1-u02-l4-e5",
+          "type": "wordCard",
+          "itemId": "jai"
+        },
+        {
+          "id": "a1-u02-l4-e6",
+          "type": "wordCard",
+          "itemId": "jai-vingt-ans"
+        },
+        {
+          "id": "a1-u02-l4-e7",
+          "type": "shadowing",
+          "french": "J'ai vingt ans",
+          "itemId": "jai-vingt-ans",
+          "audio": "assets/audio/a1/u02/jai_vingt_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e8",
+          "type": "wordCard",
+          "itemId": "tu-as"
+        },
+        {
+          "id": "a1-u02-l4-e9",
+          "type": "wordCard",
+          "itemId": "tu-as-quel-age"
+        },
+        {
+          "id": "a1-u02-l4-e10",
+          "type": "shadowing",
+          "french": "Tu as quel âge ?",
+          "itemId": "tu-as-quel-age",
+          "audio": "assets/audio/a1/u02/tu_as_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e11",
+          "type": "wordCard",
+          "itemId": "il-a"
+        },
+        {
+          "id": "a1-u02-l4-e12",
+          "type": "wordCard",
+          "itemId": "nous-avons"
+        },
+        {
+          "id": "a1-u02-l4-e13",
+          "type": "wordCard",
+          "itemId": "vous-avez"
+        },
+        {
+          "id": "a1-u02-l4-e14",
+          "type": "shadowing",
+          "french": "Vous avez quel âge ?",
+          "itemId": "vous-avez",
+          "audio": "assets/audio/a1/u02/vous_avez_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e15",
+          "type": "wordCard",
+          "itemId": "ils-ont"
+        },
+        {
+          "id": "a1-u02-l4-e16",
+          "type": "wordCard",
+          "itemId": "jai-une-question"
+        },
+        {
+          "id": "a1-u02-l4-e17",
+          "type": "wordCard",
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l4-e18",
+          "type": "listenAndChoose",
+          "prompt": "How old is she?",
+          "french": "Elle a seize ans.",
+          "answer": "16",
+          "options": ["16", "6", "13"],
+          "itemId": "il-a",
+          "audio": "assets/audio/a1/u02/elle_a_seize_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e19",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'ai": "I have",
+            "Tu as": "You have",
+            "Il a": "He has",
+            "Nous avons": "We have",
+            "Ils ont": "They have"
+          }
+        },
+        {
+          "id": "a1-u02-l4-e20",
+          "type": "multipleChoice",
+          "prompt": "What does \"J'ai vingt ans\" say, word for word?",
+          "answer": "I have twenty years",
+          "options": ["I am twenty years", "I count twenty years", "I have twenty years"],
+          "itemId": "jai-vingt-ans"
+        },
+        {
+          "id": "a1-u02-l4-e21",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Ils ont",
+          "answer": "Ils ont",
+          "options": ["Ils sont", "Ils ont"],
+          "itemId": "ils-ont",
+          "audio": "assets/audio/a1/u02/ils_ont.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Tu as quel âge ?",
+          "answer": "How old are you?",
+          "options": ["How old are you?", "How are you?", "What's your name?"],
+          "itemId": "tu-as-quel-age",
+          "audio": "assets/audio/a1/u02/tu_as_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "You need someone's age for a form. You don't know them. What do you ask?",
+          "answer": "Vous avez quel âge ?",
+          "options": ["Tu as quel âge ?", "Vous avez quel âge ?", "Comment allez-vous ?"],
+          "itemId": "vous-avez"
+        },
+        {
+          "id": "a1-u02-l4-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of avoir.",
+          "pairs": {
+            "Tu": "as",
+            "Elle": "a",
+            "Nous": "avons",
+            "Vous": "avez",
+            "Ils": "ont"
+          }
+        },
+        {
+          "id": "a1-u02-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Nous avons",
+          "answer": "Nous avons",
+          "options": ["Vous avez", "Nous sommes", "Nous avons"],
+          "itemId": "nous-avons",
+          "audio": "assets/audio/a1/u02/nous_avons.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e26",
+          "type": "multipleChoice",
+          "prompt": "In class, there is something you don't understand. What do you say?",
+          "answer": "J'ai une question.",
+          "options": ["J'ai une question.", "J'ai vingt ans.", "Je suis prêt."],
+          "itemId": "jai-une-question"
+        },
+        {
+          "id": "a1-u02-l4-e27",
+          "type": "multipleChoice",
+          "prompt": "Ada, a woman, is ready to go. What does she say?",
+          "answer": "Je suis prête.",
+          "options": ["Je suis prêt.", "Il est prêt.", "Je suis prête."],
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l4-e28",
+          "type": "fillGap",
+          "prompt": "Tu ___ quel âge ?",
+          "answer": "as",
+          "options": ["es", "as", "a"],
+          "itemId": "tu-as"
+        },
+        {
+          "id": "a1-u02-l4-e29",
+          "type": "fixTheMistake",
+          "wrong": "Il est vingt ans.",
+          "answer": "Il a vingt ans.",
+          "options": ["a", "as", "ont", "sont"],
+          "why": "In French you have your age, so use avoir: il a.",
+          "itemId": "il-a"
+        },
+        {
+          "id": "a1-u02-l4-e30",
+          "type": "buildSentence",
+          "english": "I'm twenty. And you? (to a friend)",
+          "tiles": ["ans", "et", "vingt", "j'ai", "toi"],
+          "answer": "J'ai vingt ans. Et toi ?",
+          "itemId": "jai-vingt-ans"
+        },
+        {
+          "id": "a1-u02-l4-e31",
+          "type": "fillGap",
+          "prompt": "Nous ___ une question.",
+          "answer": "avons",
+          "itemId": "nous-avons"
+        },
+        {
+          "id": "a1-u02-l4-e32",
+          "type": "translate",
+          "english": "How old are you? (to a friend)",
+          "answer": "Tu as quel âge ?",
+          "alsoCorrect": ["Quel âge as-tu ?", "Quel âge tu as ?", "T'as quel âge ?", "Quel âge est-ce que tu as ?"],
+          "itemId": "tu-as-quel-age"
+        },
+        {
+          "id": "a1-u02-l4-e33",
+          "type": "fixTheMistake",
+          "wrong": "Ils sont quinze ans.",
+          "answer": "Ils ont quinze ans.",
+          "options": ["ont", "avons", "a", "avez"],
+          "why": "Ils sont means \"they are\". For an age, you need \"they have\": ils ont.",
+          "itemId": "ils-ont"
+        },
+        {
+          "id": "a1-u02-l4-e34",
+          "type": "buildSentence",
+          "english": "Are you ready, madam? (polite)",
+          "tiles": ["prête", "vous", "madame", "êtes"],
+          "answer": "Vous êtes prête, madame ?",
+          "alsoCorrect": ["Madame, vous êtes prête ?"],
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l4-e35",
+          "type": "fillGap",
+          "prompt": "Vous ___ une question ?",
+          "answer": "avez",
+          "options": ["avons", "êtes", "avez"],
+          "itemId": "vous-avez"
+        },
+        {
+          "id": "a1-u02-l4-e36",
+          "type": "translate",
+          "english": "I have a question.",
+          "answer": "J'ai une question.",
+          "itemId": "jai-une-question"
+        },
+        {
+          "id": "a1-u02-l4-e37",
+          "type": "dictation",
+          "answer": "Tu as quel âge ?",
+          "itemId": "tu-as-quel-age",
+          "audio": "assets/audio/a1/u02/tu_as_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e38",
+          "type": "fillGap",
+          "prompt": "Elle ___ prête.",
+          "answer": "est",
+          "options": ["est", "a", "as"],
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l4-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai vingt ans",
+          "itemId": "jai-vingt-ans",
+          "audio": "assets/audio/a1/u02/jai_vingt_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e40",
+          "type": "sayIt",
+          "english": "How old are you? (to a friend)",
+          "answer": "Tu as quel âge ?",
+          "alsoCorrect": ["Quel âge as-tu ?", "T'as quel âge ?"],
+          "itemId": "tu-as-quel-age"
+        },
+        {
+          "id": "a1-u02-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils ont dix ans.",
+          "itemId": "ils-ont",
+          "audio": "assets/audio/a1/u02/ils_ont_dix_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e42",
+          "type": "sayIt",
+          "english": "He is eighteen.",
+          "answer": "Il a dix-huit ans.",
+          "itemId": "il-a"
+        },
+        {
+          "id": "a1-u02-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez quel âge ?",
+          "itemId": "vous-avez",
+          "audio": "assets/audio/a1/u02/vous_avez_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e44",
+          "type": "sayIt",
+          "english": "We have a question.",
+          "answer": "Nous avons une question.",
+          "alsoCorrect": ["On a une question."],
+          "itemId": "nous-avons"
+        },
+        {
+          "id": "a1-u02-l4-e45",
+          "type": "sayIt",
+          "english": "Are you sixteen? (to a friend)",
+          "answer": "Tu as seize ans ?",
+          "alsoCorrect": ["Est-ce que tu as seize ans ?"],
+          "itemId": "tu-as"
+        },
+        {
+          "id": "a1-u02-l4-e46",
+          "type": "sayIt",
+          "english": "I have a question. I'm ready!",
+          "answer": "J'ai une question. Je suis prêt !",
+          "alsoCorrect": ["J'ai une question. Je suis prête !"],
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l4-e47",
+          "type": "listenAndChoose",
+          "prompt": "How old is Kofi?",
+          "french": "Kofi a quatorze ans.",
+          "answer": "14",
+          "options": ["4", "14", "15"],
+          "itemId": "quatorze",
+          "audio": "assets/audio/a1/u02/kofi_a_quatorze_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l4-e48",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je suis": "I am",
+            "J'ai": "I have",
+            "Ils sont": "They are",
+            "Ils ont": "They have"
+          },
+          "itemId": "jai"
+        },
+        {
+          "id": "a1-u02-l4-e49",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai": "I have",
+            "Tu as": "You have (a friend)",
+            "Il a": "He has",
+            "Nous avons": "We have",
+            "Vous avez": "You have (polite, or several)",
+            "Ils ont": "They have",
+            "J'ai une question": "I have a question",
+            "Tu as quel âge ?": "How old are you?",
+            "Prêt": "Ready"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l5",
+      "title": "Signing up for class",
+      "outcome": "You can sign up for a class in French.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u02-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Prénom": "First name",
+            "Facile": "Easy",
+            "Difficile": "Difficult",
+            "Répétez, s'il vous plaît": "Say it again, please",
+            "Comment ça s'écrit ?": "How is it spelled?",
+            "Prêt": "Ready"
+          }
+        },
+        {
+          "id": "a1-u02-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Which name did you hear spelled?",
+          "french": "J, U, L, I, E",
+          "answer": "Julie",
+          "options": ["Gilles", "Julie", "Jules"],
+          "itemId": "alphabet-h-n",
+          "audio": "assets/audio/a1/u02/j_u_l_i_e.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e3",
+          "type": "match",
+          "prompt": "Match each letter to its French sound.",
+          "pairs": {
+            "G": "zhay",
+            "J": "zhee",
+            "E": "uh",
+            "I": "ee"
+          },
+          "itemId": "alphabet-a-g"
+        },
+        {
+          "id": "a1-u02-l5-e4",
+          "type": "fillGap",
+          "prompt": "O, P, ___, S",
+          "answer": "Q, R",
+          "options": ["Q, R", "R, Q", "K, R"],
+          "itemId": "alphabet-o-u"
+        },
+        {
+          "id": "a1-u02-l5-e5",
+          "type": "listenAndChoose",
+          "prompt": "Which name did you hear spelled?",
+          "french": "E, V, A",
+          "answer": "Eva",
+          "options": ["Awa", "Ava", "Eva"],
+          "itemId": "alphabet-v-z",
+          "audio": "assets/audio/a1/u02/e_v_a.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "How do you spell \"Léa\" out loud?",
+          "answer": "L, E accent aigu, A",
+          "options": ["L, E accent aigu, A", "L, E, A", "L, I, A"],
+          "itemId": "e-accent-aigu"
+        },
+        {
+          "id": "a1-u02-l5-e7",
+          "type": "multipleChoice",
+          "prompt": "You are signing up for a French class in Dakar. Madame Sarr is at the desk. What do you say?",
+          "answer": "Bonjour, madame !",
+          "options": ["Salut !", "Bonjour, madame !", "Bonne nuit, madame !"],
+          "itemId": "bonjour"
+        },
+        {
+          "id": "a1-u02-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame Sarr want to know?",
+          "french": "Comment vous appelez-vous ?",
+          "answer": "Your name",
+          "options": ["Your age", "How you are", "Your name"],
+          "itemId": "comment-vous-appelez-vous",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e9",
+          "type": "buildSentence",
+          "english": "Hello, my name is Kofi.",
+          "tiles": ["Kofi", "bonjour", "je", "m'appelle"],
+          "answer": "Bonjour, je m'appelle Kofi.",
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u02-l5-e10",
+          "type": "listenAndChoose",
+          "prompt": "And now?",
+          "french": "Comment ça s'écrit ?",
+          "answer": "How your name is spelled",
+          "options": ["How your name is spelled", "Where you are from", "How old you are"],
+          "itemId": "comment-ca-secrit",
+          "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e11",
+          "type": "multipleChoice",
+          "prompt": "She wrote \"Cofi\". Spell it for her.",
+          "answer": "K, O, F, I",
+          "options": ["C, O, F, I", "K, U, F, I", "K, O, F, I"],
+          "itemId": "alphabet-h-n"
+        },
+        {
+          "id": "a1-u02-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Répète, madame.",
+          "answer": "Répétez, madame.",
+          "options": ["répétez", "répètes", "répéter"],
+          "why": "You say vous to someone you call madame, so the verb ends in -ez.",
+          "itemId": "repetez"
+        },
+        {
+          "id": "a1-u02-l5-e13",
+          "type": "translate",
+          "english": "It's difficult!",
+          "answer": "C'est difficile !",
+          "alsoCorrect": ["C'est dur !"],
+          "itemId": "difficile"
+        },
+        {
+          "id": "a1-u02-l5-e14",
+          "type": "speedRound",
+          "pairs": {
+            "Un": "1",
+            "Deux": "2",
+            "Trois": "3",
+            "Cinq": "5",
+            "Six": "6",
+            "Sept": "7",
+            "Huit": "8",
+            "Dix": "10"
+          }
+        },
+        {
+          "id": "a1-u02-l5-e15",
+          "type": "listenAndChoose",
+          "prompt": "Which phone number did you hear?",
+          "french": "Zéro, sept, cinq, huit",
+          "answer": "0 7 5 8",
+          "options": ["0 6 5 8", "0 7 5 8", "0 7 15 8"],
+          "itemId": "zero",
+          "audio": "assets/audio/a1/u02/zero_sept_cinq_huit.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e16",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Quatre": "4",
+            "Quatorze": "14",
+            "Quinze": "15",
+            "Treize": "13",
+            "Vingt": "20"
+          }
+        },
+        {
+          "id": "a1-u02-l5-e17",
+          "type": "fillGap",
+          "prompt": "Onze, ___, treize",
+          "answer": "douze",
+          "itemId": "douze"
+        },
+        {
+          "id": "a1-u02-l5-e18",
+          "type": "fixTheMistake",
+          "wrong": "Dix et sept, ça fait seize.",
+          "answer": "Dix et sept, ça fait dix-sept.",
+          "options": ["dix-sept", "sept", "quinze", "vingt"],
+          "why": "10 and 7 make 17, and the word says so: dix-sept.",
+          "itemId": "dix-sept-a-dix-neuf"
+        },
+        {
+          "id": "a1-u02-l5-e19",
+          "type": "buildSentence",
+          "english": "Count down from twelve to nine.",
+          "tiles": ["neuf", "onze", "douze", "dix"],
+          "answer": "Douze, onze, dix, neuf",
+          "itemId": "onze"
+        },
+        {
+          "id": "a1-u02-l5-e20",
+          "type": "fillGap",
+          "prompt": "Je ___ de un à vingt.",
+          "answer": "compte",
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame Sarr ask you?",
+          "french": "Vous avez quel âge ?",
+          "answer": "How old you are",
+          "options": ["What your name is", "How old you are", "How you are"],
+          "itemId": "vous-avez",
+          "audio": "assets/audio/a1/u02/vous_avez_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Vous avez quel âge ?": "J'ai seize ans.",
+            "Comment ça s'écrit ?": "A, W, A.",
+            "Comment allez-vous ?": "Très bien, merci.",
+            "Vous êtes de Dakar ?": "Je suis de Lagos."
+          }
+        },
+        {
+          "id": "a1-u02-l5-e23",
+          "type": "fixTheMistake",
+          "wrong": "Elle est dix-neuf ans.",
+          "answer": "Elle a dix-neuf ans.",
+          "options": ["a", "as", "ai", "sont"],
+          "why": "In French you have your age, so use avoir: elle a.",
+          "itemId": "il-a"
+        },
+        {
+          "id": "a1-u02-l5-e24",
+          "type": "fillGap",
+          "prompt": "Nous ___ vingt ans.",
+          "answer": "avons",
+          "options": ["avons", "sommes", "avez"],
+          "itemId": "nous-avons"
+        },
+        {
+          "id": "a1-u02-l5-e25",
+          "type": "buildSentence",
+          "english": "I'm twenty. How old are you? (to a friend)",
+          "tiles": ["quel", "vingt", "j'ai", "âge", "ans", "as", "tu"],
+          "answer": "J'ai vingt ans. Tu as quel âge ?",
+          "itemId": "tu-as-quel-age"
+        },
+        {
+          "id": "a1-u02-l5-e26",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Ils ont dix ans.",
+          "answer": "Ils ont dix ans.",
+          "options": ["Il a dix ans.", "Ils sont dix.", "Ils ont dix ans."],
+          "itemId": "ils-ont",
+          "audio": "assets/audio/a1/u02/ils_ont_dix_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e27",
+          "type": "translate",
+          "english": "Hello, I have a question.",
+          "answer": "Bonjour, j'ai une question.",
+          "alsoCorrect": ["Salut, j'ai une question."],
+          "itemId": "jai-une-question"
+        },
+        {
+          "id": "a1-u02-l5-e28",
+          "type": "sayIt",
+          "english": "How is it spelled?",
+          "answer": "Comment ça s'écrit ?",
+          "alsoCorrect": ["Ça s'écrit comment ?"],
+          "itemId": "comment-ca-secrit"
+        },
+        {
+          "id": "a1-u02-l5-e29",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je m'appelle Awa. Ça s'écrit A, W, A.",
+          "itemId": "je-mappelle",
+          "audio": "assets/audio/a1/u02/je_mappelle_awa_ca_secrit_a_w_a.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e30",
+          "type": "sayIt",
+          "english": "Say it again, please. (polite)",
+          "answer": "Répétez, s'il vous plaît.",
+          "alsoCorrect": ["Répétez, s'il vous plaît, madame."],
+          "itemId": "repetez"
+        },
+        {
+          "id": "a1-u02-l5-e31",
+          "type": "sayIt",
+          "english": "It's spelled… (spell your own first name)",
+          "answer": "Ça s'écrit…",
+          "itemId": "comment-ca-secrit"
+        },
+        {
+          "id": "a1-u02-l5-e32",
+          "type": "sayIt",
+          "english": "How old are you? (to a friend)",
+          "answer": "Tu as quel âge ?",
+          "alsoCorrect": ["Quel âge as-tu ?", "T'as quel âge ?"],
+          "itemId": "tu-as-quel-age"
+        },
+        {
+          "id": "a1-u02-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai vingt ans",
+          "itemId": "jai-vingt-ans",
+          "audio": "assets/audio/a1/u02/jai_vingt_ans.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e34",
+          "type": "sayIt",
+          "english": "Count from one to ten.",
+          "answer": "Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix",
+          "itemId": "compter"
+        },
+        {
+          "id": "a1-u02-l5-e35",
+          "type": "sayIt",
+          "english": "She is fifteen.",
+          "answer": "Elle a quinze ans.",
+          "itemId": "il-a"
+        },
+        {
+          "id": "a1-u02-l5-e36",
+          "type": "sayIt",
+          "english": "I'm ready!",
+          "answer": "Je suis prêt !",
+          "alsoCorrect": ["Je suis prête !"],
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l5-e37",
+          "type": "multipleChoice",
+          "prompt": "Madame Sarr says \"Vous êtes prêt ?\" What does she want to know?",
+          "answer": "If you're ready",
+          "options": ["If you're ready", "If you're tired", "If you have a question"],
+          "itemId": "pret"
+        },
+        {
+          "id": "a1-u02-l5-e38",
+          "type": "dictation",
+          "answer": "Vous avez quel âge ?",
+          "itemId": "vous-avez",
+          "audio": "assets/audio/a1/u02/vous_avez_quel_age.mp3"
+        },
+        {
+          "id": "a1-u02-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Seize": "16",
+            "Dix-huit": "18",
+            "Zéro": "0",
+            "Prénom": "First name",
+            "J'ai": "I have",
+            "Tu as": "You have",
+            "Vous avez": "You have (polite, or several)",
+            "Ils ont": "They have"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u02-rp",
+    "title": "Signing up for a class",
+    "setting": "The front desk of a language school in Dakar. You want to join a French class.",
+    "aiRole": "Madame Sarr, the friendly receptionist, who fills in the form for you",
+    "learnerGoal": "Greet Madame Sarr, say and spell your name, say your age, and ask her to repeat something.",
+    "openingLine": "Bonjour ! Comment vous appelez-vous ?",
+    "targetPhrases": [
+      "Bonjour, madame",
+      "Je m'appelle…",
+      "Ça s'écrit…",
+      "Répétez, s'il vous plaît",
+      "J'ai … ans",
+      "J'ai une question"
+    ],
+    "maxTurns": 8
+  }
+}

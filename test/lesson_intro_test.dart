@@ -11,7 +11,7 @@ void main() {
 
   testWidgets('says what a lesson is about, then starts it', (tester) async {
     await openApp(tester, location: lesson1);
-    expect(find.text('Lesson 1 of 4'), findsOneWidget);
+    expect(find.text('Lesson 1 of 5'), findsOneWidget);
     expect(find.text('15 min'), findsOneWidget);
     expect(find.text('9 new words'), findsOneWidget);
     expect(find.text('You speak'), findsOneWidget);
@@ -73,6 +73,11 @@ void main() {
 
     test('never fits another option', () {
       expect(pick('Bonne nuit', ['Bonne journée']), 'Bonne n');
+    });
+
+    test('never gives the whole answer away', () {
+      expect(pick('7', ['5', '8']), isNull);
+      expect(pick('é', ['è', 'ê']), isNull);
     });
 
     test('is not for speaking, which has its own', () {

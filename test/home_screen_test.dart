@@ -32,7 +32,7 @@ void main() {
   testWidgets('later it continues where the learner stopped', (tester) async {
     final router = await openApp(tester, progress: inLesson2, cards: waitingCards());
     expect(find.text("What's your name?"), findsOneWidget);
-    expect(find.text('1 min left'), findsOneWidget);
+    expect(find.text('15 min left'), findsOneWidget);
     expect(find.text('Review 9 words'), findsOneWidget);
     await tester.tap(find.text('Continue'));
     await tester.pumpAndSettle();
@@ -66,7 +66,10 @@ void main() {
     await openApp(
       tester,
       progress: UserProgress(
-        completedLessonIds: {for (var i = 1; i <= 4; i++) 'a1-u01-l$i'},
+        completedLessonIds: {
+          for (final unit in ['a1-u01', 'a1-u02'])
+            for (var i = 1; i <= 5; i++) '$unit-l$i',
+        },
         streakDays: 1,
         lastStudyDate: DateTime.now(),
       ),
