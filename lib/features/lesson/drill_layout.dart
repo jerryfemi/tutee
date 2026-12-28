@@ -11,6 +11,7 @@ import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/size_to_space.dart';
 import '../../core/widgets/speech_bubble.dart';
+import 'drill_tag.dart';
 
 /// Pompon asks at the top; the answers sit in a white sheet near the thumb.
 ///
@@ -20,6 +21,7 @@ class DrillLayout extends HookConsumerWidget {
   const DrillLayout({
     super.key,
     required this.label,
+    this.tag,
     required this.question,
     required this.answers,
     required this.compact,
@@ -27,6 +29,9 @@ class DrillLayout extends HookConsumerWidget {
   });
 
   final String label;
+
+  /// What a practice is about. Lessons have none.
+  final DrillTag? tag;
   final Widget question;
   final Widget answers;
   final bool compact;
@@ -57,7 +62,11 @@ class DrillLayout extends HookConsumerWidget {
         controller: controller,
       ),
     );
-    final bubble = SpeechBubble(label: label, child: question);
+    final bubble = SpeechBubble(
+      label: label,
+      corner: tag,
+      child: question,
+    );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

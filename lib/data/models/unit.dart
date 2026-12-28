@@ -48,6 +48,10 @@ abstract class Lesson with _$Lesson {
     /// use, speak, wrap-up). Empty until a lesson is fully written.
     @Default(<int>[]) List<int> phaseSizes,
 
+    /// What its words are about, in a word or two, e.g. "Greetings". Lessons
+    /// can share one. The learner can practise it on its own.
+    String? topic,
+
     /// What the learner can do afterwards, such as "You can greet anyone in
     /// French."
     String? outcome,

@@ -97,6 +97,8 @@ A lesson is **12–15 minutes** and **30–60 exercises**. It teaches **6–10 n
 - Only use drills that have a screen. The test fails on one that doesn't.
 - `dictation` can't tell words apart that sound the same: *enchanté / enchantée*, *amis / amies*. Dictate something else.
 - The first lesson has nothing to review yet, so its warm-up is easy guesses.
+- **`topic` on a lesson** says what its words are about, in a word or two: "Greetings". Lessons can share one, as both number lessons do. It becomes a choice in Practice.
+- **`verb` on an item** is the verb as in the dictionary: *être* for "Je suis". Every item that is a form of a verb, or is built around one, has it. Practising verbs uses only those.
 - Everything taught becomes a review card when the lesson is done.
 - Mistakes come back later in the same lesson, and again in review.
 - A missing accent when typing counts as right, with a nudge. When tapping, accents count.
@@ -308,3 +310,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-28 | Lessons 2-4 of A1 Unit 1 rewritten to the full structure: 28 items, 138 exercises. Lesson 5 added as a review: 37 exercises, without its games. In Unit 1, Lesson 4 teaches *être*, so Lesson 5 is the one that mixes everything. |
 | 2026-12-28 | New A1 order: each unit has its own verbs, sentence tools and adjectives. *Avoir* moves from Unit 4 to 2, *ne… pas* from 8 to 6, *je vais* + verb from 10 to 5, *aimer* from 10 to 4, and *mon / ma / mes* is new in Unit 4. |
 | 2026-12-28 | A1 Unit 2 written: 40 items, 236 exercises. Like Unit 1, Lesson 4 teaches a verb and Lesson 5 is the review. 17, 18 and 19 are one item, because they follow one pattern. |
+| 2026-12-28 | Lessons have a `topic` and items a `verb`, for practising by choice. Units 1 and 2 are labelled. |

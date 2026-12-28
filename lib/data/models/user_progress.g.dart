@@ -44,6 +44,17 @@ _UserProgress _$UserProgressFromJson(
   studyDays:
       (json['studyDays'] as List<dynamic>?)?.map((e) => e as String).toSet() ??
       const <String>{},
+  mistakeIds:
+      (json['mistakeIds'] as List<dynamic>?)?.map((e) => e as String).toSet() ??
+      const <String>{},
+  practisedIds:
+      (json['practisedIds'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toSet() ??
+      const <String>{},
+  lastPickDate: json['lastPickDate'] == null
+      ? null
+      : DateTime.parse(json['lastPickDate'] as String),
   lastSeenLevel: $enumDecodeNullable(_$CefrLevelEnumMap, json['lastSeenLevel']),
   untimedWordFlash: json['untimedWordFlash'] as bool? ?? false,
 );
@@ -63,6 +74,9 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
       'lastStudyDate': ?instance.lastStudyDate?.toIso8601String(),
       'lastLessonDate': ?instance.lastLessonDate?.toIso8601String(),
       'studyDays': instance.studyDays.toList(),
+      'mistakeIds': instance.mistakeIds.toList(),
+      'practisedIds': instance.practisedIds.toList(),
+      'lastPickDate': ?instance.lastPickDate?.toIso8601String(),
       'lastSeenLevel': ?_$CefrLevelEnumMap[instance.lastSeenLevel],
       'untimedWordFlash': instance.untimedWordFlash,
     };

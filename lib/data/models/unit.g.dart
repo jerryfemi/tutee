@@ -55,6 +55,7 @@ _Lesson _$LessonFromJson(Map<String, dynamic> json) => _Lesson(
           ?.map((e) => (e as num).toInt())
           .toList() ??
       const <int>[],
+  topic: json['topic'] as String?,
   outcome: json['outcome'] as String?,
 );
 
@@ -64,5 +65,6 @@ Map<String, dynamic> _$LessonToJson(_Lesson instance) => <String, dynamic>{
   'items': instance.items.map((e) => e.toJson()).toList(),
   'exercises': instance.exercises.map((e) => e.toJson()).toList(),
   'phaseSizes': instance.phaseSizes,
+  'topic': ?instance.topic,
   'outcome': ?instance.outcome,
 };

@@ -41,6 +41,7 @@ lib/
     providers.dart          @riverpod providers: repositories, content, progress
     reminder_providers.dart Plans the reminders again when something changes them
     now_provider.dart       The time, refreshed when the app is opened again
+    practice_providers.dart What the learner can choose to practise
     course_providers.dart   Written units, and the lesson to do next
     theme.dart              ThemeData built from the tokens
     theme/tokens.dart       Colours, radius, spacing, motion, shadows (from the token file)
@@ -84,6 +85,7 @@ lib/
     srs/lesson_cards.dart   Turns a finished lesson into review cards
     course/                 The next lesson, the learner's place on the road, and
                             how long lessons and the next level take
+    practice/               What can be practised, Pompon's pick, and one session
     today_plan.dart         What is on today's plan
     reminder_plan.dart      Which reminders to send, and when
     account_rules.dart      What an email and a password need
@@ -97,6 +99,7 @@ lib/
     settings/                     The Me tab for now, and its pages
     reminders/                    Which reminders to get, and what they say
     account/                      Sign up and log in pages (look only) and their sheets
+    practice/                     The Practice tab, its sheets, and one practice
     home/ road/ unit/ lesson/ streak/ tutor/ review/
     dev/components_screen.dart    Test bench for components and Pompon's states
 
@@ -193,7 +196,15 @@ Proves the lesson format before writing 50 more units in it.
   - **At most 20 words at a time,** longest waiting first. A forgotten one returns until it is remembered.
   - **Hard and easy change the next date too,** not only later ones as in plain SM-2.
   - **A finished review counts for the streak.** The plan on Home still asks for a lesson.
-  - **Still to do:** My words with search (the design isn't approved yet), Mistakes and Past chats (they need live calls).
+  - **Still to do:** My words with search (the design isn't approved yet), and Past chats (they need live calls).
+- [x] **4.4b Practice by choice.** The learner picks what to do today, or follows Pompon's pick.
+  - **The choices:** verbs, speaking, listening, words by topic, and my mistakes. Reviewing words is a row under Pompon's pick.
+  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan.
+  - **Only finished lessons are practised.** `PracticeBook._finishedLessons` is the one place that decides it. *To talk about: practising things not reached on the Road.*
+  - **A practice has 15 drills,** about 5 minutes. Missed ones come first, then what practice hasn't shown yet, then what it showed longest ago. See `practiceSession`.
+  - **A choice needs 8 drills to open,** so verbs open after Lesson 2. My mistakes needs one.
+  - **My mistakes** keeps what was missed in a lesson or a practice (`mistakeIds`). Right first time clears it. Mistakes made before this was built weren't kept.
+  - **It counts like a review:** for the streak and the minutes, not as a lesson. It doesn't change when words come back for review.
 - [x] **4.5 Onboarding.** Welcome, meet Pompon and mic permission, name, goal and daily time.
   - **The first launch opens `/welcome`.** Learners with saved progress never see it.
   - **Everyone starts at lesson 1.** "How much French do you have?" is hidden, because the answer changed nothing. It comes back with the level check (5.9). `LevelStep` and `LearnerPlan.start` are kept for it.
@@ -327,4 +338,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-28 | Step 5.1 done: Pompon's voice is `fr-fr-concierge-2`, from Paris |
 | 2026-12-28 | Step 5.6 started: Unit 1 Lessons 2-5 are written, 175 exercises. A drill on a word from an earlier lesson now explains that word too |
 | 2026-12-28 | Unit 2 written, 236 exercises, and the A1 units have a new order for verbs and sentence tools (CURRICULUM.md, section 4). A hint no longer shows when it would be the whole answer |
+| 2026-12-28 | Step 4.4b done: practice by choice. Pompon's pick of the day, verbs, speaking, listening, topics and my mistakes |
 | 2026-12-28 | Step 5.2 done: Lesson 1 has Pompon's own voice, 12 clips |

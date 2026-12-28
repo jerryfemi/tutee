@@ -95,6 +95,17 @@ class ProgressNotifier extends _$ProgressNotifier {
   Future<void> finishReview({required int minutes, required DateTime now}) =>
       _change((p) => p.finishReview(minutes: minutes, now: now));
 
+  /// Keeps what was missed and done after every answer in a practice, so
+  /// leaving halfway loses nothing.
+  Future<void> savePractice(LessonRun run) =>
+      _change((p) => p.withPractice(run));
+
+  Future<void> finishPractice(
+    LessonRun run, {
+    required bool isPick,
+    required DateTime now,
+  }) => _change((p) => p.finishPractice(run, isPick: isPick, now: now));
+
   Future<void> setPlan(LearnerPlan plan) =>
       _change((p) => p.copyWith(plan: plan));
 

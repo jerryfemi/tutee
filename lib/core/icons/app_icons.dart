@@ -55,7 +55,13 @@ enum AppIcons {
   mail,
   eye,
   eyeOff,
-  bell;
+  bell,
+  // What to practise
+  running,
+  headphones,
+  tag,
+  hand,
+  calendar;
 
   String get solidAsset => 'assets/icons/solid/$name.svg';
   String get duotoneAsset => 'assets/icons/duotone/$name.svg';

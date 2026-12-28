@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
@@ -9,20 +7,26 @@ import '../../core/widgets/hero_card.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/squishy_button.dart';
-import 'review_words.dart';
+import '../../domain/practice/practice_theme.dart';
+import 'practice_words.dart';
 
-/// Words are waiting.
-class ReviewHero extends StatelessWidget {
-  const ReviewHero({super.key, required this.due, required this.onStart});
+/// What Pompon would practise today.
+class PickCard extends StatelessWidget {
+  const PickCard({
+    super.key,
+    required this.theme,
+    required this.day,
+    required this.minutes,
+    required this.onStart,
+  });
 
-  final int due;
+  final PracticeTheme theme;
+  final DateTime day;
+  final int minutes;
   final VoidCallback onStart;
-
-  static const _secondsPerCard = 20;
 
   @override
   Widget build(BuildContext context) {
-    final minutes = max(1, (due * _secondsPerCard / 60).round());
     TextStyle onBlue(TextStyle style) =>
         style.copyWith(color: AppColors.onPrimary);
 
@@ -30,15 +34,19 @@ class ReviewHero extends StatelessWidget {
       children: [
         _WithPompon(
           children: [
-            Text('Ready to review', style: onBlue(AppText.label)),
-            Text(wordsText(due), style: onBlue(AppText.heading1)),
+            Text("${dayName(day)}, Pompon's pick", style: onBlue(AppText.label)),
             Text(
-              'About $minutes ${minutes == 1 ? 'minute' : 'minutes'}',
+              theme.french.withFrenchSpacing,
+              style: onBlue(AppText.heading2),
+            ),
+            Text(
+              '${theme.title} · about $minutes '
+              '${minutes == 1 ? 'minute' : 'minutes'}',
               style: onBlue(AppText.label),
             ),
           ],
         ),
-        const SizedBox(height: AppSpace.lg),
+        const SizedBox(height: AppSpace.md),
         SquishyButton(
           label: 'Start',
           icon: AppIcons.play,
@@ -50,12 +58,19 @@ class ReviewHero extends StatelessWidget {
   }
 }
 
-/// Nothing is due.
-class AllFreshHero extends StatelessWidget {
-  const AllFreshHero({super.key});
+/// Today's pick is finished.
+class PickDoneCard extends StatelessWidget {
+  const PickDoneCard({super.key, required this.tomorrow});
+
+  /// Null when nothing is planned.
+  final PracticeTheme? tomorrow;
 
   @override
   Widget build(BuildContext context) {
+    final note = switch (tomorrow) {
+      final theme? => 'Nice work! Tomorrow: ${theme.object}.',
+      null => 'Nice work!',
+    };
     return HeroCard(
       color: AppColors.successSoft,
       children: [
@@ -63,12 +78,13 @@ class AllFreshHero extends StatelessWidget {
           reaction: PomponReaction.happy,
           children: [
             Text(
-              "C'est tout frais !".withFrenchSpacing,
-              style: AppText.heading2,
+              "Today's practice is done",
+              style: AppText.label.copyWith(color: AppColors.successText),
             ),
+            Text('Bien joué !'.withFrenchSpacing, style: AppText.heading2),
             Text(
-              'Your words are all fresh. Nothing to review right now.',
-              style: AppText.note.copyWith(color: AppColors.successText),
+              note,
+              style: AppText.caption.copyWith(color: AppColors.successText),
             ),
           ],
         ),
@@ -99,7 +115,7 @@ class _WithPompon extends StatelessWidget {
         ),
         const SizedBox(width: AppSpace.sm),
         ExcludeSemantics(
-          child: StandingPompon(height: 112, reaction: reaction),
+          child: StandingPompon(height: 96, reaction: reaction),
         ),
       ],
     );

@@ -28,6 +28,10 @@ abstract class LessonItem with _$LessonItem {
     String? exampleFrench,
     String? exampleEnglish,
 
+    /// The verb it is a form of or built around, as in the dictionary, e.g.
+    /// "être" for "Je suis". Its drills are then part of practising verbs.
+    String? verb,
+
     /// For dialogue lines: who says it, e.g. "Serveur".
     String? speaker,
   }) = _LessonItem;

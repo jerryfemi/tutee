@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:hooks_riverpod/misc.dart' show Override;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:tutee/app/app.dart';
 import 'package:tutee/app/providers.dart';
@@ -31,12 +32,15 @@ class _FileBundle extends CachingAssetBundle {
 
 ContentRepository fileContent() => ContentRepository(bundle: _FileBundle());
 
+/// A1's written unit [number], as it is in the app.
+Unit writtenUnit(int number) => Unit.fromJson(
+  jsonDecode(File('assets/content/a1/unit_0$number.json').readAsStringSync())
+      as Json,
+);
+
 /// Lesson 1's cards, all due since yesterday.
 List<VocabCard> waitingCards() {
-  final unit = Unit.fromJson(
-    jsonDecode(File('assets/content/a1/unit_01.json').readAsStringSync())
-        as Json,
-  );
+  final unit = writtenUnit(1);
   final yesterday = DateTime.now().subtract(const Duration(days: 1));
   return [
     for (final item in unit.lessons.first.items)
@@ -63,6 +67,7 @@ Future<GoRouter> openApp(
   FakeRecording? recording,
   FakeNotifications? notifications,
   ContentRepository? content,
+  List<Override> overrides = const [],
 }) async {
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
@@ -90,6 +95,7 @@ Future<GoRouter> openApp(
         notificationServiceProvider.overrideWithValue(
           notifications ?? FakeNotifications(),
         ),
+        ...overrides,
       ],
       child: TuteeApp(router: router),
     ),

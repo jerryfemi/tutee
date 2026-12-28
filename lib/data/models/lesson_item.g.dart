@@ -16,6 +16,7 @@ _LessonItem _$LessonItemFromJson(Map<String, dynamic> json) => _LessonItem(
   note: json['note'] as String?,
   exampleFrench: json['exampleFrench'] as String?,
   exampleEnglish: json['exampleEnglish'] as String?,
+  verb: json['verb'] as String?,
   speaker: json['speaker'] as String?,
 );
 
@@ -30,6 +31,7 @@ Map<String, dynamic> _$LessonItemToJson(_LessonItem instance) =>
       'note': ?instance.note,
       'exampleFrench': ?instance.exampleFrench,
       'exampleEnglish': ?instance.exampleEnglish,
+      'verb': ?instance.verb,
       'speaker': ?instance.speaker,
     };
 

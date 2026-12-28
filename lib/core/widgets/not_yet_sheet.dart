@@ -9,6 +9,7 @@ import 'squishy_button.dart';
 /// Explains what opens something locked, and offers the way there.
 Future<void> showNotYetSheet(
   BuildContext context, {
+  String title = 'Not yet, but soon',
   required String message,
   required String continueLabel,
   required VoidCallback onContinue,
@@ -29,7 +30,7 @@ Future<void> showNotYetSheet(
             const Center(child: StandingPompon(height: 108)),
             const SizedBox(height: AppSpace.xs),
             Text(
-              'Not yet, but soon',
+              title,
               style: AppText.heading2,
               textAlign: TextAlign.center,
             ),

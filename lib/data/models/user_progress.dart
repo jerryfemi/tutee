@@ -43,6 +43,17 @@ abstract class UserProgress with _$UserProgress {
     /// The latest days with a finished lesson or review, as "2026-01-31".
     @Default(<String>{}) Set<String> studyDays,
 
+    /// Exercises missed in a lesson or in practice, oldest first. One leaves
+    /// once it is right first time.
+    @Default(<String>{}) Set<String> mistakeIds,
+
+    /// The latest exercises done in practice, oldest first, so that practice
+    /// brings something else next time.
+    @Default(<String>{}) Set<String> practisedIds,
+
+    /// The last time the learner finished Pompon's pick of the day.
+    DateTime? lastPickDate,
+
     /// The level the road showed last, to celebrate the move to the next one.
     CefrLevel? lastSeenLevel,
 
@@ -65,7 +76,37 @@ abstract class UserProgress with _$UserProgress {
         completedLessonIds: {...completedLessonIds, lessonId},
         lessonRuns: {...lessonRuns}..remove(lessonId),
         lastLessonDate: now,
+        mistakeIds: _mistakesAfter(run),
       );
+
+  /// Keeps what an unfinished practice has shown so far: what to fix, and what
+  /// was done.
+  UserProgress withPractice(LessonRun run) {
+    final done = [...practisedIds.difference(run.doneIds), ...run.doneIds];
+    return copyWith(
+      mistakeIds: _mistakesAfter(run),
+      practisedIds: {...done.skip(max(0, done.length - _keptPractised))},
+    );
+  }
+
+  /// Adds the minutes of a practice and counts the day towards the streak.
+  /// [isPick] when it was Pompon's pick of the day.
+  UserProgress finishPractice(
+    LessonRun run, {
+    required bool isPick,
+    required DateTime now,
+  }) => withPractice(run)
+      .finishReview(minutes: run.minutes, now: now)
+      .copyWith(lastPickDate: isPick ? now : lastPickDate);
+
+  /// A miss is one to fix. Right first time fixes it, and skipping changes
+  /// nothing.
+  Set<String> _mistakesAfter(LessonRun run) {
+    final fixed = run.doneIds
+        .difference(run.everMissedIds)
+        .difference(run.skippedIds);
+    return {...mistakeIds.difference(fixed), ...run.everMissedIds};
+  }
 
   /// Adds the minutes of a review and counts the day towards the streak.
   UserProgress finishReview({required int minutes, required DateTime now}) =>
@@ -88,6 +129,9 @@ abstract class UserProgress with _$UserProgress {
 
   /// Enough for the week on the streak screen, and to spare.
   static const _keptStudyDays = 14;
+
+  /// More than a few weeks of practice.
+  static const _keptPractised = 500;
 
   int _streakAfterStudy(DateTime now) => switch (_daysSinceLastStudy(now)) {
         null => 1,
@@ -129,6 +173,11 @@ abstract class UserProgress with _$UserProgress {
     final last = lastLessonDate ?? lastStudyDate;
     return last != null && _dayKey(last) == _dayKey(day);
   }
+
+  bool finishedPickOn(DateTime day) => switch (lastPickDate) {
+        final last? => _dayKey(last) == _dayKey(day),
+        null => false,
+      };
 
   static String _dayKey(DateTime day) =>
       day.toIso8601String().substring(0, 10);
