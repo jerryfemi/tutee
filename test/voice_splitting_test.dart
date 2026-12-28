@@ -44,18 +44,27 @@ List<List<String>> _grouped(List<String> french) => [
 ];
 
 void main() {
-  test('a recording is cut at its long pauses, with room at the edges', () {
-    final lines = splitAtPauses(_wav([-300, 600, -1000, 400, -1200, 500]));
-    expect(lines.map(_milliseconds), [900, 700, 650]);
+  test('a recording is cut at its pauses, with room at the edges', () {
+    final wav = _wav([-300, 600, -1000, 400, -1200, 500]);
+    expect(splitAtPauses(wav, 3)!.map(_milliseconds), [900, 700, 650]);
   });
 
-  test('a short pause stays inside its line', () {
-    expect(splitAtPauses(_wav([400, -300, 400])), hasLength(1));
+  test('the longest pauses count, so a line can have a short one', () {
+    final wav = _wav([400, -500, 400, -800, 500]);
+    expect(splitAtPauses(wav, 2)!.map(_milliseconds), [1450, 650]);
+  });
+
+  test('without enough pauses nothing is cut', () {
+    expect(splitAtPauses(_wav([400, -200, 400]), 2), isNull);
+  });
+
+  test('pauses of about the same length are not guessed at', () {
+    expect(splitAtPauses(_wav([400, -900, 400, -1000, 400]), 2), isNull);
   });
 
   test('a cut line can be read again', () {
-    final line = splitAtPauses(_wav([600, -1000, 400])).first;
-    expect(splitAtPauses(line), hasLength(1));
+    final line = splitAtPauses(_wav([600, -1000, 400]), 2)!.first;
+    expect(splitAtPauses(line, 1), hasLength(1));
   });
 
   test('lines with a pause inside get their own recording', () {
