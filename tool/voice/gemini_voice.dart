@@ -10,6 +10,12 @@ class GeminiException implements Exception {
 
   bool get outOfRequests => status == HttpStatus.tooManyRequests;
 
+  /// How long Google asks us to wait, when it says so in seconds.
+  Duration? get retryIn {
+    final seconds = RegExp(r'retry in (\d+)(\.\d+)?s').firstMatch(message)?[1];
+    return seconds == null ? null : Duration(seconds: int.parse(seconds) + 1);
+  }
+
   @override
   String toString() => 'Gemini answered $status: $message';
 }
