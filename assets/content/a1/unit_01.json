@@ -483,191 +483,1776 @@
     {
       "id": "a1-u01-l2",
       "title": "What's your name?",
+      "outcome": "You can say your name and ask someone theirs.",
+      "phaseSizes": [4, 12, 9, 10, 7, 3],
       "items": [
         {
           "id": "je-mappelle",
           "type": "phrase",
-          "french": "Je m'appelle Ada.",
-          "english": "My name is Ada.",
+          "french": "Je m'appelle…",
+          "english": "My name is…",
+          "pronunciation": "zhuh mah-PELL",
           "audio": "assets/audio/a1/u01/je_mappelle.mp3",
-          "note": "Literally \"I call myself Ada.\""
+          "note": "Your name goes right after it. Word for word, it says \"I call myself\".",
+          "exampleFrench": "Je m'appelle Ada.",
+          "exampleEnglish": "My name is Ada."
+        },
+        {
+          "id": "moi-cest",
+          "type": "phrase",
+          "french": "Moi, c'est…",
+          "english": "I'm… (giving your name)",
+          "pronunciation": "mwah SEH",
+          "audio": "assets/audio/a1/u01/moi_cest.mp3",
+          "note": "A relaxed way to give your name. You'll hear it a lot at parties.",
+          "exampleFrench": "Moi, c'est Kofi.",
+          "exampleEnglish": "I'm Kofi."
+        },
+        {
+          "id": "tu",
+          "type": "grammar",
+          "french": "Tu",
+          "english": "You (to one person you know well)",
+          "pronunciation": "tew",
+          "audio": "assets/audio/a1/u01/tu.mp3",
+          "note": "For a friend, someone in your family, or a child. The u is not \"oo\": say \"ee\" with your lips rounded.",
+          "exampleFrench": "Tu t'appelles Awa ?",
+          "exampleEnglish": "Is your name Awa?"
+        },
+        {
+          "id": "vous",
+          "type": "grammar",
+          "french": "Vous",
+          "english": "You (polite, or several people)",
+          "pronunciation": "voo",
+          "audio": "assets/audio/a1/u01/vous.mp3",
+          "note": "For a stranger, someone older, or at work. Also for two people or more, even friends. When unsure, start with vous.",
+          "exampleFrench": "Et vous, monsieur ?",
+          "exampleEnglish": "And you, sir?"
         },
         {
           "id": "comment-tu-tappelles",
           "type": "phrase",
           "french": "Comment tu t'appelles ?",
-          "english": "What's your name? (informal)",
-          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+          "english": "What's your name? (to a friend)",
+          "pronunciation": "koh-mahn tew tah-PELL",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3",
+          "note": "For anyone you say tu to. The last s is silent.",
+          "exampleFrench": "Salut ! Comment tu t'appelles ?",
+          "exampleEnglish": "Hi! What's your name?"
         },
         {
           "id": "comment-vous-appelez-vous",
           "type": "phrase",
           "french": "Comment vous appelez-vous ?",
-          "english": "What's your name? (formal)",
-          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+          "english": "What's your name? (polite)",
+          "pronunciation": "koh-mahn voo zap-lay VOO",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3",
+          "note": "For anyone you say vous to. The s of the first vous sounds like a z, because a vowel follows.",
+          "exampleFrench": "Bonjour, comment vous appelez-vous ?",
+          "exampleEnglish": "Hello, what's your name?"
+        },
+        {
+          "id": "et-toi",
+          "type": "phrase",
+          "french": "Et toi ?",
+          "english": "And you? (to a friend)",
+          "pronunciation": "ay TWAH",
+          "audio": "assets/audio/a1/u01/et_toi.mp3",
+          "note": "Sends the question back. After et, tu becomes toi. The t of et is always silent.",
+          "exampleFrench": "Je m'appelle Ada. Et toi ?",
+          "exampleEnglish": "My name is Ada. And you?"
+        },
+        {
+          "id": "et-vous",
+          "type": "phrase",
+          "french": "Et vous ?",
+          "english": "And you? (polite)",
+          "pronunciation": "ay VOO",
+          "audio": "assets/audio/a1/u01/et_vous.mp3",
+          "note": "The same question for someone you say vous to. Vous doesn't change.",
+          "exampleFrench": "Je m'appelle Ada. Et vous ?",
+          "exampleEnglish": "My name is Ada. And you?"
         },
         {
           "id": "enchante",
           "type": "word",
           "french": "Enchanté",
           "english": "Nice to meet you",
+          "pronunciation": "ahn-shahn-TAY",
           "audio": "assets/audio/a1/u01/enchante.mp3",
-          "note": "A woman writes Enchantée. It sounds the same."
-        },
-        {
-          "id": "tu-vous",
-          "type": "grammar",
-          "french": "tu / vous",
-          "english": "you (informal) / you (formal or plural)",
-          "note": "Use tu with friends, family, children and people your age. Use vous with strangers, older people, at work, and for more than one person. When unsure, start with vous."
+          "note": "Said when you hear someone's name for the first time. A woman writes enchantée. It sounds the same.",
+          "exampleFrench": "Enchanté, madame.",
+          "exampleEnglish": "Nice to meet you, ma'am."
         }
       ],
       "exercises": [
         {
           "id": "a1-u01-l2-e1",
-          "type": "multipleChoice",
-          "prompt": "Asking an older stranger their name:",
-          "answer": "Comment vous appelez-vous ?",
-          "options": ["Comment tu t'appelles ?", "Comment vous appelez-vous ?"],
-          "itemId": "comment-vous-appelez-vous"
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Bonsoir",
+          "answer": "Good evening",
+          "options": ["Good night", "Good evening", "Goodbye"],
+          "itemId": "bonsoir",
+          "audio": "assets/audio/a1/u01/bonsoir.mp3"
         },
         {
           "id": "a1-u01-l2-e2",
-          "type": "fillGap",
-          "prompt": "Je m'_____ Ada.",
-          "answer": "appelle",
-          "itemId": "je-mappelle",
-          "hint": "From the verb s'appeler"
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Salut": "Hi",
+            "À bientôt": "See you soon",
+            "Merci": "Thank you",
+            "Bonne nuit": "Good night"
+          }
         },
         {
           "id": "a1-u01-l2-e3",
+          "type": "multipleChoice",
+          "prompt": "You are leaving a shop. What do you say?",
+          "answer": "Au revoir",
+          "options": ["Bonjour", "Au revoir", "S'il vous plaît"],
+          "itemId": "au-revoir"
+        },
+        {
+          "id": "a1-u01-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a stranger says \"Bonjour, je m'appelle Awa.\" What are they telling you?",
+          "answer": "Their name",
+          "options": ["Their age", "Their job", "Their name"],
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u01-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u01-l2-e6",
+          "type": "wordCard",
+          "itemId": "moi-cest"
+        },
+        {
+          "id": "a1-u01-l2-e7",
+          "type": "shadowing",
+          "french": "Je m'appelle Ada.",
+          "itemId": "je-mappelle",
+          "audio": "assets/audio/a1/u01/je_mappelle_ada.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e8",
+          "type": "wordCard",
+          "itemId": "tu"
+        },
+        {
+          "id": "a1-u01-l2-e9",
+          "type": "wordCard",
+          "itemId": "vous"
+        },
+        {
+          "id": "a1-u01-l2-e10",
+          "type": "wordCard",
+          "itemId": "comment-tu-tappelles"
+        },
+        {
+          "id": "a1-u01-l2-e11",
+          "type": "shadowing",
+          "french": "Comment tu t'appelles ?",
+          "itemId": "comment-tu-tappelles",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e12",
+          "type": "wordCard",
+          "itemId": "comment-vous-appelez-vous"
+        },
+        {
+          "id": "a1-u01-l2-e13",
+          "type": "shadowing",
+          "french": "Comment vous appelez-vous ?",
+          "itemId": "comment-vous-appelez-vous",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e14",
+          "type": "wordCard",
+          "itemId": "et-toi"
+        },
+        {
+          "id": "a1-u01-l2-e15",
+          "type": "wordCard",
+          "itemId": "et-vous"
+        },
+        {
+          "id": "a1-u01-l2-e16",
+          "type": "wordCard",
+          "itemId": "enchante"
+        },
+        {
+          "id": "a1-u01-l2-e17",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Et toi ?",
+          "answer": "And you?",
+          "options": ["And you?", "My name is…", "Nice to meet you"],
+          "itemId": "et-toi",
+          "audio": "assets/audio/a1/u01/et_toi.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e18",
+          "type": "multipleChoice",
+          "prompt": "You are talking to a child. Which word for \"you\"?",
+          "answer": "Tu",
+          "options": ["Tu", "Vous"],
+          "itemId": "tu"
+        },
+        {
+          "id": "a1-u01-l2-e19",
+          "type": "multipleChoice",
+          "prompt": "You are talking to two friends at once. Which word for \"you\"?",
+          "answer": "Vous",
+          "options": ["Tu", "Vous"],
+          "itemId": "vous"
+        },
+        {
+          "id": "a1-u01-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je m'appelle…": "My name is…",
+            "Enchanté": "Nice to meet you",
+            "Et toi ?": "And you? (to a friend)",
+            "Et vous ?": "And you? (polite)"
+          }
+        },
+        {
+          "id": "a1-u01-l2-e21",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Comment tu t'appelles ?",
+          "answer": "Comment tu t'appelles ?",
+          "options": ["Comment vous appelez-vous ?", "Comment tu t'appelles ?", "Je m'appelle…"],
+          "itemId": "comment-tu-tappelles",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "Who is this question for?",
+          "french": "Comment vous appelez-vous ?",
+          "answer": "Someone you don't know",
+          "options": ["A close friend", "Someone you don't know", "A child"],
+          "itemId": "comment-vous-appelez-vous",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "At a party, someone says \"Moi, c'est Kofi.\" What are they telling you?",
+          "answer": "Their name",
+          "options": ["Their name", "How they are", "Where they live"],
+          "itemId": "moi-cest"
+        },
+        {
+          "id": "a1-u01-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Someone has just told you their name. What do you say?",
+          "answer": "Enchanté",
+          "options": ["Bonne nuit", "Enchanté", "S'il vous plaît"],
+          "itemId": "enchante"
+        },
+        {
+          "id": "a1-u01-l2-e25",
+          "type": "oddOneOut",
+          "options": ["Tu", "Toi", "Vous", "Merci"],
+          "answer": "Merci",
+          "why": "The others all mean \"you\"."
+        },
+        {
+          "id": "a1-u01-l2-e26",
+          "type": "fillGap",
+          "prompt": "Je ___ Ada.",
+          "answer": "m'appelle",
+          "options": ["t'appelles", "m'appelle", "vous appelez"],
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u01-l2-e27",
+          "type": "fillGap",
+          "prompt": "Moi, ___ Kofi.",
+          "answer": "c'est",
+          "options": ["c'est", "m'appelle", "est"],
+          "itemId": "moi-cest"
+        },
+        {
+          "id": "a1-u01-l2-e28",
+          "type": "buildSentence",
+          "english": "Good evening, what's your name? (polite)",
+          "tiles": ["vous", "bonsoir", "appelez-vous", "comment"],
+          "answer": "Bonsoir, comment vous appelez-vous ?",
+          "itemId": "comment-vous-appelez-vous"
+        },
+        {
+          "id": "a1-u01-l2-e29",
+          "type": "fixTheMistake",
+          "wrong": "Je m'appelles Moussa.",
+          "answer": "Je m'appelle Moussa.",
+          "options": ["m'appelle", "t'appelle", "appelle", "m'appelez"],
+          "why": "With je, there is no s at the end: je m'appelle.",
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u01-l2-e30",
+          "type": "translate",
+          "english": "My name is Fatou. And you? (to a friend)",
+          "answer": "Je m'appelle Fatou. Et toi ?",
+          "alsoCorrect": [
+            "Moi, c'est Fatou. Et toi ?",
+            "Moi, je m'appelle Fatou. Et toi ?",
+            "Je suis Fatou. Et toi ?",
+            "Mon nom est Fatou. Et toi ?"
+          ],
+          "itemId": "et-toi"
+        },
+        {
+          "id": "a1-u01-l2-e31",
+          "type": "fillGap",
+          "prompt": "Comment tu ___ ?",
+          "answer": "t'appelles",
+          "options": ["m'appelle", "vous appelez", "t'appelles"],
+          "itemId": "comment-tu-tappelles"
+        },
+        {
+          "id": "a1-u01-l2-e32",
+          "type": "buildSentence",
+          "english": "I'm Kofi. And you? (polite)",
+          "tiles": ["c'est", "vous", "moi", "Kofi", "et"],
+          "answer": "Moi, c'est Kofi. Et vous ?",
+          "itemId": "moi-cest"
+        },
+        {
+          "id": "a1-u01-l2-e33",
+          "type": "fixTheMistake",
+          "wrong": "Je m'appelle Awa. Et toi, madame ?",
+          "answer": "Je m'appelle Awa. Et vous, madame ?",
+          "options": ["vous", "tu", "te", "votre"],
+          "why": "Someone you call madame is someone you say vous to.",
+          "itemId": "et-vous"
+        },
+        {
+          "id": "a1-u01-l2-e34",
+          "type": "translate",
+          "english": "Nice to meet you!",
+          "answer": "Enchanté !",
+          "alsoCorrect": ["Enchantée !"],
+          "itemId": "enchante"
+        },
+        {
+          "id": "a1-u01-l2-e35",
+          "type": "dictation",
+          "answer": "Et toi ?",
+          "itemId": "et-toi",
+          "audio": "assets/audio/a1/u01/et_toi.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e36",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Comment tu t'appelles ?",
+          "itemId": "comment-tu-tappelles",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e37",
+          "type": "sayIt",
+          "english": "My name is… (say your own name)",
+          "answer": "Je m'appelle…",
+          "alsoCorrect": ["Moi, c'est…"],
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u01-l2-e38",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Comment vous appelez-vous ?",
+          "itemId": "comment-vous-appelez-vous",
+          "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e39",
           "type": "repeatAfterMe",
           "prompt": "Listen, then say it.",
           "answer": "Enchanté",
           "itemId": "enchante",
           "audio": "assets/audio/a1/u01/enchante.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e40",
+          "type": "sayIt",
+          "english": "What's your name? (to a friend)",
+          "answer": "Comment tu t'appelles ?",
+          "alsoCorrect": [
+            "Tu t'appelles comment ?",
+            "Comment t'appelles-tu ?",
+            "Comment est-ce que tu t'appelles ?"
+          ],
+          "itemId": "comment-tu-tappelles"
+        },
+        {
+          "id": "a1-u01-l2-e41",
+          "type": "sayIt",
+          "english": "And you? (to someone older)",
+          "answer": "Et vous ?",
+          "itemId": "et-vous"
+        },
+        {
+          "id": "a1-u01-l2-e42",
+          "type": "sayIt",
+          "english": "What's your name? (to a stranger)",
+          "answer": "Comment vous appelez-vous ?",
+          "alsoCorrect": ["Vous vous appelez comment ?", "Comment est-ce que vous vous appelez ?"],
+          "itemId": "comment-vous-appelez-vous"
+        },
+        {
+          "id": "a1-u01-l2-e43",
+          "type": "multipleChoice",
+          "prompt": "Madame Koné, about 70, moves in next door. How do you ask her name?",
+          "answer": "Comment vous appelez-vous ?",
+          "options": ["Comment tu t'appelles ?", "Comment vous appelez-vous ?", "Et toi ?"],
+          "itemId": "comment-vous-appelez-vous"
+        },
+        {
+          "id": "a1-u01-l2-e44",
+          "type": "dictation",
+          "answer": "Comment tu t'appelles ?",
+          "itemId": "comment-tu-tappelles",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "a1-u01-l2-e45",
+          "type": "speedRound",
+          "pairs": {
+            "Je m'appelle…": "My name is…",
+            "Comment tu t'appelles ?": "What's your name?",
+            "Tu": "You (a friend)",
+            "Vous": "You (polite, or several)",
+            "Et toi ?": "And you? (a friend)",
+            "Et vous ?": "And you? (polite)",
+            "Enchanté": "Nice to meet you",
+            "Moi, c'est…": "I'm…"
+          }
         }
       ]
     },
     {
       "id": "a1-u01-l3",
       "title": "How are you?",
+      "outcome": "You can ask how someone is, and answer.",
+      "phaseSizes": [4, 12, 9, 10, 8, 3],
       "items": [
         {
           "id": "ca-va",
           "type": "phrase",
           "french": "Ça va ?",
-          "english": "How are you? / Are you OK?",
+          "english": "How are you? (casual)",
+          "pronunciation": "sah VAH",
           "audio": "assets/audio/a1/u01/ca_va.mp3",
-          "note": "Informal. The answer can be the same words: Ça va !"
+          "note": "For people you say tu to. Your voice goes up at the end. The answer can be the same words: Ça va ! The ç sounds like s.",
+          "exampleFrench": "Salut, Kofi ! Ça va ?",
+          "exampleEnglish": "Hi, Kofi! How are you?"
         },
         {
           "id": "ca-va-bien",
-          "type": "sentence",
-          "french": "Ça va bien, merci. Et toi ?",
-          "english": "I'm fine, thanks. And you?",
-          "audio": "assets/audio/a1/u01/ca_va_bien.mp3"
+          "type": "phrase",
+          "french": "Ça va bien",
+          "english": "I'm doing well",
+          "pronunciation": "sah vah BYAN",
+          "audio": "assets/audio/a1/u01/ca_va_bien.mp3",
+          "note": "Word for word, \"it goes well\". The n of bien is not a full n: let the sound come through your nose.",
+          "exampleFrench": "Ça va bien, merci. Et toi ?",
+          "exampleEnglish": "I'm fine, thanks. And you?"
         },
         {
           "id": "comment-allez-vous",
           "type": "phrase",
           "french": "Comment allez-vous ?",
-          "english": "How are you? (formal)",
-          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+          "english": "How are you? (polite)",
+          "pronunciation": "koh-mahn tah-lay-VOO",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3",
+          "note": "For anyone you say vous to. Here you do hear the t of comment, because a vowel follows.",
+          "exampleFrench": "Bonjour, madame. Comment allez-vous ?",
+          "exampleEnglish": "Hello, ma'am. How are you?"
         },
         {
           "id": "tres-bien",
-          "type": "sentence",
-          "french": "Très bien, merci. Et vous ?",
-          "english": "Very well, thank you. And you?",
-          "audio": "assets/audio/a1/u01/tres_bien.mp3"
+          "type": "phrase",
+          "french": "Très bien",
+          "english": "Very well",
+          "pronunciation": "treh BYAN",
+          "audio": "assets/audio/a1/u01/tres_bien.mp3",
+          "note": "Works with everyone. It also means \"very good\".",
+          "exampleFrench": "Très bien, merci. Et vous ?",
+          "exampleEnglish": "Very well, thank you. And you?"
         },
         {
           "id": "pas-mal",
           "type": "phrase",
           "french": "Pas mal",
           "english": "Not bad",
-          "audio": "assets/audio/a1/u01/pas_mal.mp3"
+          "pronunciation": "pah MAL",
+          "audio": "assets/audio/a1/u01/pas_mal.mp3",
+          "note": "Casual, and quite positive. The s of pas is silent.",
+          "exampleFrench": "Pas mal, et toi ?",
+          "exampleEnglish": "Not bad, and you?"
+        },
+        {
+          "id": "pas-tres-bien",
+          "type": "phrase",
+          "french": "Pas très bien",
+          "english": "Not very well",
+          "pronunciation": "pah treh BYAN",
+          "audio": "assets/audio/a1/u01/pas_tres_bien.mp3",
+          "note": "For when you feel ill or sad. Pas in front turns très bien around.",
+          "exampleFrench": "Pas très bien. Et toi ?",
+          "exampleEnglish": "Not very well. And you?"
+        },
+        {
+          "id": "je-suis-fatigue",
+          "type": "phrase",
+          "french": "Je suis fatigué",
+          "english": "I'm tired",
+          "pronunciation": "zhuh swee fah-tee-GAY",
+          "audio": "assets/audio/a1/u01/je_suis_fatigue.mp3",
+          "note": "Je suis means \"I am\". A woman writes fatiguée. It sounds the same.",
+          "exampleFrench": "Je suis fatigué. Bonne nuit !",
+          "exampleEnglish": "I'm tired. Good night!"
+        },
+        {
+          "id": "desole",
+          "type": "word",
+          "french": "Désolé",
+          "english": "Sorry",
+          "pronunciation": "day-zoh-LAY",
+          "audio": "assets/audio/a1/u01/desole.mp3",
+          "note": "To say sorry, or to give bad news gently. A woman writes désolée. It sounds the same.",
+          "exampleFrench": "Désolé, je suis fatigué.",
+          "exampleEnglish": "Sorry, I'm tired."
+        },
+        {
+          "id": "moi-aussi",
+          "type": "phrase",
+          "french": "Moi aussi",
+          "english": "Me too",
+          "pronunciation": "mwah oh-SEE",
+          "audio": "assets/audio/a1/u01/moi_aussi.mp3",
+          "note": "Say it when the same is true for you.",
+          "exampleFrench": "Je suis fatigué. Moi aussi !",
+          "exampleEnglish": "I'm tired. Me too!"
         }
       ],
       "exercises": [
         {
           "id": "a1-u01-l3-e1",
-          "type": "multipleChoice",
-          "prompt": "A friend says \"Ça va ?\" Pick a good answer.",
-          "answer": "Ça va bien, merci. Et toi ?",
-          "options": [
-            "Ça va bien, merci. Et toi ?",
-            "Je m'appelle Ada.",
-            "Au revoir"
-          ]
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Enchanté",
+          "answer": "Nice to meet you",
+          "options": ["And you?", "Nice to meet you", "Thank you"],
+          "itemId": "enchante",
+          "audio": "assets/audio/a1/u01/enchante.mp3"
         },
         {
           "id": "a1-u01-l3-e2",
-          "type": "listenAndChoose",
-          "prompt": "What did you hear?",
-          "answer": "Comment allez-vous ?",
-          "options": ["Comment allez-vous ?", "Comment vous appelez-vous ?"],
+          "type": "fillGap",
+          "prompt": "Comment ___ t'appelles ?",
+          "answer": "tu",
+          "options": ["vous", "tu", "je"],
+          "itemId": "comment-tu-tappelles"
+        },
+        {
+          "id": "a1-u01-l3-e3",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Et toi ?": "And you? (to a friend)",
+            "Et vous ?": "And you? (polite)",
+            "Bonne journée": "Have a nice day",
+            "Je m'appelle…": "My name is…"
+          }
+        },
+        {
+          "id": "a1-u01-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a friend smiles and asks \"Ça va ?\" What do they want to know?",
+          "answer": "How you are",
+          "options": ["Your name", "How you are", "Where you live"],
+          "itemId": "ca-va"
+        },
+        {
+          "id": "a1-u01-l3-e5",
+          "type": "wordCard",
+          "itemId": "ca-va"
+        },
+        {
+          "id": "a1-u01-l3-e6",
+          "type": "wordCard",
+          "itemId": "ca-va-bien"
+        },
+        {
+          "id": "a1-u01-l3-e7",
+          "type": "shadowing",
+          "french": "Ça va bien",
+          "itemId": "ca-va-bien",
+          "audio": "assets/audio/a1/u01/ca_va_bien.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e8",
+          "type": "wordCard",
+          "itemId": "tres-bien"
+        },
+        {
+          "id": "a1-u01-l3-e9",
+          "type": "wordCard",
+          "itemId": "pas-mal"
+        },
+        {
+          "id": "a1-u01-l3-e10",
+          "type": "wordCard",
+          "itemId": "pas-tres-bien"
+        },
+        {
+          "id": "a1-u01-l3-e11",
+          "type": "shadowing",
+          "french": "Pas très bien",
+          "itemId": "pas-tres-bien",
+          "audio": "assets/audio/a1/u01/pas_tres_bien.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e12",
+          "type": "wordCard",
+          "itemId": "comment-allez-vous"
+        },
+        {
+          "id": "a1-u01-l3-e13",
+          "type": "shadowing",
+          "french": "Comment allez-vous ?",
           "itemId": "comment-allez-vous",
           "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e14",
+          "type": "wordCard",
+          "itemId": "je-suis-fatigue"
+        },
+        {
+          "id": "a1-u01-l3-e15",
+          "type": "wordCard",
+          "itemId": "desole"
+        },
+        {
+          "id": "a1-u01-l3-e16",
+          "type": "wordCard",
+          "itemId": "moi-aussi"
+        },
+        {
+          "id": "a1-u01-l3-e17",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Pas mal",
+          "answer": "Not bad",
+          "options": ["Very well", "Me too", "Not bad"],
+          "itemId": "pas-mal",
+          "audio": "assets/audio/a1/u01/pas_mal.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e18",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Comment allez-vous ?",
+          "answer": "Comment allez-vous ?",
+          "options": [
+            "Comment allez-vous ?",
+            "Comment vous appelez-vous ?",
+            "Comment tu t'appelles ?"
+          ],
+          "itemId": "comment-allez-vous",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e19",
+          "type": "multipleChoice",
+          "prompt": "You greet an older neighbour. How do you ask how she is?",
+          "answer": "Comment allez-vous ?",
+          "options": ["Et toi ?", "Comment allez-vous ?", "Comment tu t'appelles ?"],
+          "itemId": "comment-allez-vous"
+        },
+        {
+          "id": "a1-u01-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Ça va bien": "I'm doing well",
+            "Pas mal": "Not bad",
+            "Pas très bien": "Not very well",
+            "Désolé": "Sorry",
+            "Moi aussi": "Me too"
+          }
+        },
+        {
+          "id": "a1-u01-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "You see a good friend. How do you ask how they are?",
+          "answer": "Ça va ?",
+          "options": ["Ça va ?", "Enchanté !", "Comment vous appelez-vous ?"],
+          "itemId": "ca-va"
+        },
+        {
+          "id": "a1-u01-l3-e22",
+          "type": "oddOneOut",
+          "options": ["Très bien", "Ça va bien", "Pas mal", "Désolé"],
+          "answer": "Désolé",
+          "why": "The others answer \"How are you?\".",
+          "itemId": "desole"
+        },
+        {
+          "id": "a1-u01-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Je suis fatigué",
+          "answer": "I'm tired",
+          "options": ["I'm sorry", "I'm tired", "I'm doing well"],
+          "itemId": "je-suis-fatigue",
+          "audio": "assets/audio/a1/u01/je_suis_fatigue.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "A friend says \"Je suis fatigué.\" So are you. What do you say?",
+          "answer": "Moi aussi",
+          "options": ["Moi aussi", "Et toi ?", "Très bien"],
+          "itemId": "moi-aussi"
+        },
+        {
+          "id": "a1-u01-l3-e25",
+          "type": "match",
+          "prompt": "Match how you feel to what you say.",
+          "pairs": {
+            "You feel great": "Très bien",
+            "You feel OK": "Pas mal",
+            "You feel ill": "Pas très bien",
+            "You need to sleep": "Je suis fatigué"
+          }
+        },
+        {
+          "id": "a1-u01-l3-e26",
+          "type": "fillGap",
+          "prompt": "Ça va ___, merci. Et toi ?",
+          "answer": "bien",
+          "options": ["bon", "bonne", "bien"],
+          "itemId": "ca-va-bien"
+        },
+        {
+          "id": "a1-u01-l3-e27",
+          "type": "buildSentence",
+          "english": "I'm fine, thanks. And you? (to a friend)",
+          "tiles": ["merci", "bien", "toi", "ça", "et", "va"],
+          "answer": "Ça va bien, merci. Et toi ?",
+          "alsoCorrect": ["Merci, ça va bien. Et toi ?"],
+          "itemId": "ca-va-bien"
+        },
+        {
+          "id": "a1-u01-l3-e28",
+          "type": "fixTheMistake",
+          "wrong": "Bonjour, comment allez-tu ?",
+          "answer": "Bonjour, comment allez-vous ?",
+          "options": ["allez-vous", "allez-toi", "va-vous", "vas-vous"],
+          "why": "Allez goes with vous, never with tu.",
+          "itemId": "comment-allez-vous"
+        },
+        {
+          "id": "a1-u01-l3-e29",
+          "type": "translate",
+          "english": "Not bad, and you? (to a friend)",
+          "answer": "Pas mal, et toi ?",
+          "itemId": "pas-mal"
+        },
+        {
+          "id": "a1-u01-l3-e30",
+          "type": "dictation",
+          "answer": "Ça va ?",
+          "itemId": "ca-va",
+          "audio": "assets/audio/a1/u01/ca_va.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e31",
+          "type": "fillGap",
+          "prompt": "« Je suis fatigué. » « Moi ___ ! »",
+          "answer": "aussi",
+          "options": ["merci", "aussi", "bien"],
+          "itemId": "moi-aussi"
+        },
+        {
+          "id": "a1-u01-l3-e32",
+          "type": "buildSentence",
+          "english": "Sorry, I'm tired.",
+          "tiles": ["suis", "désolé", "fatigué", "je"],
+          "answer": "Désolé, je suis fatigué.",
+          "alsoCorrect": ["Je suis fatigué, désolé."],
+          "itemId": "desole"
+        },
+        {
+          "id": "a1-u01-l3-e33",
+          "type": "fixTheMistake",
+          "wrong": "Très bien, merci. Et tu ?",
+          "answer": "Très bien, merci. Et toi ?",
+          "options": ["toi", "te", "ton", "tes"],
+          "why": "After et, tu becomes toi.",
+          "itemId": "tres-bien"
+        },
+        {
+          "id": "a1-u01-l3-e34",
+          "type": "translate",
+          "english": "Very well, thank you. And you? (polite)",
+          "answer": "Très bien, merci. Et vous ?",
+          "alsoCorrect": [
+            "Merci, très bien. Et vous ?",
+            "Je vais très bien, merci. Et vous ?",
+            "Ça va très bien, merci. Et vous ?"
+          ],
+          "itemId": "tres-bien"
+        },
+        {
+          "id": "a1-u01-l3-e35",
+          "type": "dictation",
+          "answer": "Pas très bien",
+          "itemId": "pas-tres-bien",
+          "audio": "assets/audio/a1/u01/pas_tres_bien.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e36",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Comment allez-vous ?",
+          "itemId": "comment-allez-vous",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e37",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça va bien",
+          "itemId": "ca-va-bien",
+          "audio": "assets/audio/a1/u01/ca_va_bien.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e38",
+          "type": "sayIt",
+          "english": "How are you? (to a friend)",
+          "answer": "Ça va ?",
+          "alsoCorrect": ["Comment ça va ?", "Comment vas-tu ?", "Tu vas bien ?"],
+          "itemId": "ca-va"
+        },
+        {
+          "id": "a1-u01-l3-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis fatigué",
+          "itemId": "je-suis-fatigue",
+          "audio": "assets/audio/a1/u01/je_suis_fatigue.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e40",
+          "type": "sayIt",
+          "english": "Not bad, and you? (to a friend)",
+          "answer": "Pas mal, et toi ?",
+          "itemId": "pas-mal"
+        },
+        {
+          "id": "a1-u01-l3-e41",
+          "type": "sayIt",
+          "english": "How are you? (to a stranger)",
+          "answer": "Comment allez-vous ?",
+          "alsoCorrect": ["Vous allez bien ?"],
+          "itemId": "comment-allez-vous"
+        },
+        {
+          "id": "a1-u01-l3-e42",
+          "type": "sayIt",
+          "english": "Me too!",
+          "answer": "Moi aussi !",
+          "itemId": "moi-aussi"
+        },
+        {
+          "id": "a1-u01-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Désolé",
+          "itemId": "desole",
+          "audio": "assets/audio/a1/u01/desole.mp3"
+        },
+        {
+          "id": "a1-u01-l3-e44",
+          "type": "multipleChoice",
+          "prompt": "A friend asks \"Ça va ?\" but you feel ill. Pick a good answer.",
+          "answer": "Pas très bien, et toi ?",
+          "options": ["Très bien, merci !", "Enchanté, et toi ?", "Pas très bien, et toi ?"],
+          "itemId": "pas-tres-bien"
+        },
+        {
+          "id": "a1-u01-l3-e45",
+          "type": "translate",
+          "english": "Sorry, sir.",
+          "answer": "Désolé, monsieur.",
+          "alsoCorrect": ["Désolée, monsieur.", "Pardon, monsieur.", "Excusez-moi, monsieur."],
+          "itemId": "desole"
+        },
+        {
+          "id": "a1-u01-l3-e46",
+          "type": "speedRound",
+          "pairs": {
+            "Ça va ?": "How are you? (casual)",
+            "Comment allez-vous ?": "How are you? (polite)",
+            "Ça va bien": "I'm doing well",
+            "Très bien": "Very well",
+            "Pas mal": "Not bad",
+            "Pas très bien": "Not very well",
+            "Je suis fatigué": "I'm tired",
+            "Désolé": "Sorry",
+            "Moi aussi": "Me too"
+          }
         }
       ]
     },
     {
       "id": "a1-u01-l4",
       "title": "The verb être (to be)",
+      "outcome": "You can say who you are and where you are from.",
+      "phaseSizes": [4, 13, 8, 11, 8, 3],
       "items": [
         {
-          "id": "etre-table",
+          "id": "je-suis",
           "type": "grammar",
-          "french": "je suis · tu es · il/elle est · nous sommes · vous êtes · ils/elles sont",
-          "english": "I am · you are · he/she is · we are · you are · they are",
-          "note": "Être is irregular: learn these six forms by heart. You'll use them in almost every sentence."
+          "french": "Je suis",
+          "english": "I am",
+          "pronunciation": "zhuh SWEE",
+          "audio": "assets/audio/a1/u01/je_suis.mp3",
+          "note": "You know it from je suis fatigué. The last s is silent, though before a vowel you may hear a z.",
+          "exampleFrench": "Je suis Ada.",
+          "exampleEnglish": "I'm Ada."
         },
         {
-          "id": "je-suis",
-          "type": "sentence",
-          "french": "Je suis étudiante.",
-          "english": "I am a student. (woman speaking)",
-          "audio": "assets/audio/a1/u01/je_suis.mp3",
-          "note": "A man says Je suis étudiant. No article before a job."
+          "id": "je-suis-de",
+          "type": "phrase",
+          "french": "Je suis de…",
+          "english": "I'm from…",
+          "pronunciation": "zhuh SWEE duh",
+          "audio": "assets/audio/a1/u01/je_suis_de.mp3",
+          "note": "Your town goes right after it. Before a vowel, de becomes d': Je suis d'Abidjan.",
+          "exampleFrench": "Je suis de Lagos.",
+          "exampleEnglish": "I'm from Lagos."
+        },
+        {
+          "id": "etudiant",
+          "type": "word",
+          "french": "Étudiant",
+          "english": "Student (a man)",
+          "pronunciation": "ay-tew-DYAHN",
+          "audio": "assets/audio/a1/u01/etudiant.mp3",
+          "note": "A woman is an étudiante, and there you do hear the last t. French leaves out \"a\" here: Je suis étudiant.",
+          "exampleFrench": "Je suis étudiant.",
+          "exampleEnglish": "I'm a student."
         },
         {
           "id": "tu-es",
-          "type": "sentence",
-          "french": "Tu es nigériane ?",
-          "english": "Are you Nigerian? (to a woman)",
+          "type": "grammar",
+          "french": "Tu es",
+          "english": "You are (to a friend)",
+          "pronunciation": "tew EH",
           "audio": "assets/audio/a1/u01/tu_es.mp3",
-          "note": "To a man: Tu es nigérian ?"
+          "note": "The s is silent. To ask a question, say the same words and let your voice go up.",
+          "exampleFrench": "Tu es de Paris ?",
+          "exampleEnglish": "Are you from Paris?"
+        },
+        {
+          "id": "il-est",
+          "type": "grammar",
+          "french": "Il est",
+          "english": "He is",
+          "pronunciation": "eel EH",
+          "audio": "assets/audio/a1/u01/il_est.mp3",
+          "note": "Est sounds just like es in tu es. The s and the t are silent.",
+          "exampleFrench": "Il est de Montréal.",
+          "exampleEnglish": "He is from Montréal."
+        },
+        {
+          "id": "elle-est",
+          "type": "grammar",
+          "french": "Elle est",
+          "english": "She is",
+          "pronunciation": "el EH",
+          "audio": "assets/audio/a1/u01/elle_est.mp3",
+          "note": "The same verb form as for il.",
+          "exampleFrench": "Elle est de Paris.",
+          "exampleEnglish": "She is from Paris."
         },
         {
           "id": "nous-sommes",
-          "type": "sentence",
-          "french": "Nous sommes amis.",
-          "english": "We are friends.",
-          "audio": "assets/audio/a1/u01/nous_sommes.mp3"
+          "type": "grammar",
+          "french": "Nous sommes",
+          "english": "We are",
+          "pronunciation": "noo SOM",
+          "audio": "assets/audio/a1/u01/nous_sommes.mp3",
+          "note": "You hear the m, but not the last s. Before a vowel, as in nous sommes amis, you may hear a z.",
+          "exampleFrench": "Nous sommes amis.",
+          "exampleEnglish": "We are friends."
+        },
+        {
+          "id": "vous-etes",
+          "type": "grammar",
+          "french": "Vous êtes",
+          "english": "You are (polite, or several people)",
+          "pronunciation": "voo ZET",
+          "audio": "assets/audio/a1/u01/vous_etes.mp3",
+          "note": "The s of vous sounds like a z, because a vowel follows.",
+          "exampleFrench": "Vous êtes de Dakar ?",
+          "exampleEnglish": "Are you from Dakar?"
+        },
+        {
+          "id": "ils-sont",
+          "type": "grammar",
+          "french": "Ils sont",
+          "english": "They are (men, or men and women)",
+          "pronunciation": "eel SOHN",
+          "audio": "assets/audio/a1/u01/ils_sont.mp3",
+          "note": "One man in the group is enough for ils. Ils sounds just like il, so listen for sont.",
+          "exampleFrench": "Ils sont de Lagos.",
+          "exampleEnglish": "They are from Lagos."
+        },
+        {
+          "id": "elles-sont",
+          "type": "grammar",
+          "french": "Elles sont",
+          "english": "They are (only women)",
+          "pronunciation": "el SOHN",
+          "audio": "assets/audio/a1/u01/elles_sont.mp3",
+          "note": "Only when everyone in the group is a woman. The s of elles is silent.",
+          "exampleFrench": "Elles sont de Dakar.",
+          "exampleEnglish": "They are from Dakar."
         }
       ],
       "exercises": [
         {
           "id": "a1-u01-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ça va ?": "How are you?",
+            "Très bien": "Very well",
+            "Moi aussi": "Me too",
+            "Désolé": "Sorry",
+            "Enchanté": "Nice to meet you",
+            "Et toi ?": "And you?"
+          }
+        },
+        {
+          "id": "a1-u01-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Comment tu t'appelles ?",
+          "answer": "What's your name?",
+          "options": ["How are you?", "What's your name?", "Where are you from?"],
+          "itemId": "comment-tu-tappelles",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e3",
+          "type": "buildSentence",
+          "english": "Hi! I'm doing well, and you?",
+          "tiles": ["va", "toi", "salut", "bien", "et", "ça"],
+          "answer": "Salut ! Ça va bien, et toi ?",
+          "itemId": "ca-va-bien"
+        },
+        {
+          "id": "a1-u01-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Je suis fatigué means \"I'm tired\". So what does \"je suis\" mean?",
+          "answer": "I am",
+          "options": ["I have", "I am", "I go"],
+          "itemId": "je-suis"
+        },
+        {
+          "id": "a1-u01-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-suis"
+        },
+        {
+          "id": "a1-u01-l4-e6",
+          "type": "wordCard",
+          "itemId": "je-suis-de"
+        },
+        {
+          "id": "a1-u01-l4-e7",
+          "type": "shadowing",
+          "french": "Je suis de Lagos.",
+          "itemId": "je-suis-de",
+          "audio": "assets/audio/a1/u01/je_suis_de_lagos.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e8",
+          "type": "wordCard",
+          "itemId": "etudiant"
+        },
+        {
+          "id": "a1-u01-l4-e9",
+          "type": "wordCard",
+          "itemId": "tu-es"
+        },
+        {
+          "id": "a1-u01-l4-e10",
+          "type": "shadowing",
+          "french": "Tu es de Paris ?",
+          "itemId": "tu-es",
+          "audio": "assets/audio/a1/u01/tu_es_de_paris.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e11",
+          "type": "wordCard",
+          "itemId": "il-est"
+        },
+        {
+          "id": "a1-u01-l4-e12",
+          "type": "wordCard",
+          "itemId": "elle-est"
+        },
+        {
+          "id": "a1-u01-l4-e13",
+          "type": "wordCard",
+          "itemId": "nous-sommes"
+        },
+        {
+          "id": "a1-u01-l4-e14",
+          "type": "shadowing",
+          "french": "Nous sommes amis.",
+          "itemId": "nous-sommes",
+          "audio": "assets/audio/a1/u01/nous_sommes_amis.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e15",
+          "type": "wordCard",
+          "itemId": "vous-etes"
+        },
+        {
+          "id": "a1-u01-l4-e16",
+          "type": "wordCard",
+          "itemId": "ils-sont"
+        },
+        {
+          "id": "a1-u01-l4-e17",
+          "type": "wordCard",
+          "itemId": "elles-sont"
+        },
+        {
+          "id": "a1-u01-l4-e18",
+          "type": "listenAndChoose",
+          "prompt": "Who is it about?",
+          "french": "Elle est de Paris.",
+          "answer": "A woman",
+          "options": ["A man", "A woman", "Several people"],
+          "itemId": "elle-est",
+          "audio": "assets/audio/a1/u01/elle_est_de_paris.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e19",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je suis": "I am",
+            "Tu es": "You are",
+            "Il est": "He is",
+            "Elle est": "She is",
+            "Ils sont": "They are"
+          }
+        },
+        {
+          "id": "a1-u01-l4-e20",
+          "type": "multipleChoice",
+          "prompt": "How do you say \"we are\"?",
+          "answer": "Nous sommes",
+          "options": ["Vous êtes", "Ils sont", "Nous sommes"],
+          "itemId": "nous-sommes"
+        },
+        {
+          "id": "a1-u01-l4-e21",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Vous êtes",
+          "answer": "Vous êtes",
+          "options": ["Tu es", "Vous êtes", "Nous sommes"],
+          "itemId": "vous-etes",
+          "audio": "assets/audio/a1/u01/vous_etes.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You are talking about two women. How do you start?",
+          "answer": "Elles sont",
+          "options": ["Ils sont", "Elle est", "Elles sont"],
+          "itemId": "elles-sont"
+        },
+        {
+          "id": "a1-u01-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Je suis de Lagos.",
+          "answer": "I'm from Lagos.",
+          "options": ["I'm from Lagos.", "I like Lagos.", "I'm going to Lagos."],
+          "itemId": "je-suis-de",
+          "audio": "assets/audio/a1/u01/je_suis_de_lagos.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Ada, a woman, is a student. What does she say?",
+          "answer": "Je suis étudiante.",
+          "options": ["Je suis étudiant.", "Je suis étudiante.", "Tu es étudiante."],
+          "itemId": "etudiant"
+        },
+        {
+          "id": "a1-u01-l4-e25",
+          "type": "match",
+          "prompt": "Match who it is to the right words.",
+          "pairs": {
+            "A man": "Il est",
+            "A woman": "Elle est",
+            "A man and a woman": "Ils sont",
+            "Two women": "Elles sont",
+            "You and me": "Nous sommes"
+          }
+        },
+        {
+          "id": "a1-u01-l4-e26",
           "type": "fillGap",
-          "prompt": "Nous _____ amis.",
+          "prompt": "Elle ___ étudiante.",
+          "answer": "est",
+          "options": ["es", "est", "sont"],
+          "itemId": "elle-est"
+        },
+        {
+          "id": "a1-u01-l4-e27",
+          "type": "fillGap",
+          "prompt": "Nous ___ amis.",
           "answer": "sommes",
           "itemId": "nous-sommes"
         },
         {
-          "id": "a1-u01-l4-e2",
-          "type": "fillGap",
-          "prompt": "Vous _____ française ?",
-          "answer": "êtes"
+          "id": "a1-u01-l4-e28",
+          "type": "fixTheMistake",
+          "wrong": "Tu est de Lagos ?",
+          "answer": "Tu es de Lagos ?",
+          "options": ["es", "suis", "êtes", "sont"],
+          "why": "Es goes with tu, est with il and elle. They sound the same.",
+          "itemId": "tu-es"
         },
         {
-          "id": "a1-u01-l4-e3",
-          "type": "multipleChoice",
-          "prompt": "Elle ___ étudiante.",
+          "id": "a1-u01-l4-e29",
+          "type": "buildSentence",
+          "english": "Good evening, are you from Paris? (polite)",
+          "tiles": ["de", "vous", "bonsoir", "Paris", "êtes"],
+          "answer": "Bonsoir, vous êtes de Paris ?",
+          "itemId": "vous-etes"
+        },
+        {
+          "id": "a1-u01-l4-e30",
+          "type": "fillGap",
+          "prompt": "Il ___ de Montréal.",
           "answer": "est",
-          "options": ["es", "est", "sont"]
+          "options": ["suis", "sommes", "est"],
+          "itemId": "il-est"
+        },
+        {
+          "id": "a1-u01-l4-e31",
+          "type": "translate",
+          "english": "She is from Dakar.",
+          "answer": "Elle est de Dakar.",
+          "alsoCorrect": ["Elle vient de Dakar."],
+          "itemId": "elle-est"
+        },
+        {
+          "id": "a1-u01-l4-e32",
+          "type": "dictation",
+          "answer": "Je suis étudiant.",
+          "itemId": "etudiant",
+          "audio": "assets/audio/a1/u01/je_suis_etudiant.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e33",
+          "type": "fixTheMistake",
+          "wrong": "Ils est de Lagos.",
+          "answer": "Ils sont de Lagos.",
+          "options": ["sont", "sommes", "es", "êtes"],
+          "why": "Ils means more than one person, so est becomes sont.",
+          "itemId": "ils-sont"
+        },
+        {
+          "id": "a1-u01-l4-e34",
+          "type": "fillGap",
+          "prompt": "Vous ___ de Dakar ?",
+          "answer": "êtes",
+          "options": ["sommes", "êtes", "es"],
+          "itemId": "vous-etes"
+        },
+        {
+          "id": "a1-u01-l4-e35",
+          "type": "buildSentence",
+          "english": "They are students, and you? (about two women, to a friend)",
+          "tiles": ["toi", "elles", "étudiantes", "et", "sont"],
+          "answer": "Elles sont étudiantes, et toi ?",
+          "itemId": "elles-sont"
+        },
+        {
+          "id": "a1-u01-l4-e36",
+          "type": "translate",
+          "english": "I'm a student.",
+          "answer": "Je suis étudiant.",
+          "alsoCorrect": ["Je suis étudiante."],
+          "itemId": "etudiant"
+        },
+        {
+          "id": "a1-u01-l4-e37",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis de Lagos.",
+          "itemId": "je-suis-de",
+          "audio": "assets/audio/a1/u01/je_suis_de_lagos.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e38",
+          "type": "sayIt",
+          "english": "I'm from… (say your own town)",
+          "answer": "Je suis de…",
+          "alsoCorrect": ["Je suis d'…", "Je viens de…"],
+          "itemId": "je-suis-de"
+        },
+        {
+          "id": "a1-u01-l4-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous êtes de Paris ?",
+          "itemId": "vous-etes",
+          "audio": "assets/audio/a1/u01/vous_etes_de_paris.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e40",
+          "type": "sayIt",
+          "english": "We are friends.",
+          "answer": "Nous sommes amis.",
+          "alsoCorrect": ["Nous sommes amies.", "On est amis."],
+          "itemId": "nous-sommes"
+        },
+        {
+          "id": "a1-u01-l4-e41",
+          "type": "sayIt",
+          "english": "Are you a student? (to a friend)",
+          "answer": "Tu es étudiant ?",
+          "alsoCorrect": ["Tu es étudiante ?", "Est-ce que tu es étudiant ?"],
+          "itemId": "etudiant"
+        },
+        {
+          "id": "a1-u01-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elles sont de Dakar.",
+          "itemId": "elles-sont",
+          "audio": "assets/audio/a1/u01/elles_sont_de_dakar.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e43",
+          "type": "sayIt",
+          "english": "He is from Lagos.",
+          "answer": "Il est de Lagos.",
+          "alsoCorrect": ["Il vient de Lagos."],
+          "itemId": "il-est"
+        },
+        {
+          "id": "a1-u01-l4-e44",
+          "type": "sayIt",
+          "english": "They are from Lagos. (a man and a woman)",
+          "answer": "Ils sont de Lagos.",
+          "alsoCorrect": ["Ils viennent de Lagos."],
+          "itemId": "ils-sont"
+        },
+        {
+          "id": "a1-u01-l4-e45",
+          "type": "dictation",
+          "answer": "Vous êtes de Paris ?",
+          "itemId": "vous-etes",
+          "audio": "assets/audio/a1/u01/vous_etes_de_paris.mp3"
+        },
+        {
+          "id": "a1-u01-l4-e46",
+          "type": "match",
+          "prompt": "Match each word to its form of être.",
+          "pairs": {
+            "Je": "suis",
+            "Tu": "es",
+            "Elle": "est",
+            "Nous": "sommes",
+            "Vous": "êtes"
+          }
+        },
+        {
+          "id": "a1-u01-l4-e47",
+          "type": "speedRound",
+          "pairs": {
+            "Je suis": "I am",
+            "Tu es": "You are (a friend)",
+            "Il est": "He is",
+            "Elle est": "She is",
+            "Nous sommes": "We are",
+            "Vous êtes": "You are (polite, or several)",
+            "Ils sont": "They are",
+            "Elles sont": "They are (only women)",
+            "Étudiant": "Student"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l5",
+      "title": "At the party",
+      "outcome": "You can have a first chat in French.",
+      "phaseSizes": [4, 8, 7, 6, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u01-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Bonjour": "Hello",
+            "Salut": "Hi",
+            "Bonsoir": "Good evening",
+            "Bonne nuit": "Good night",
+            "Au revoir": "Goodbye",
+            "À bientôt": "See you soon",
+            "Bonne journée": "Have a nice day",
+            "S'il vous plaît": "Please"
+          }
+        },
+        {
+          "id": "a1-u01-l5-e2",
+          "type": "oddOneOut",
+          "options": ["Bonjour", "Bonsoir", "Ça va ?", "Bonne nuit"],
+          "answer": "Bonne nuit",
+          "why": "The others are for when you meet someone.",
+          "itemId": "bonne-nuit"
+        },
+        {
+          "id": "a1-u01-l5-e3",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je m'appelle…": "My name is…",
+            "Moi, c'est…": "I'm…",
+            "Enchanté": "Nice to meet you",
+            "Désolé": "Sorry",
+            "Moi aussi": "Me too"
+          }
+        },
+        {
+          "id": "a1-u01-l5-e4",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Pas très bien",
+          "answer": "Not very well",
+          "options": ["Very well", "Not bad", "Not very well"],
+          "itemId": "pas-tres-bien",
+          "audio": "assets/audio/a1/u01/pas_tres_bien.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e5",
+          "type": "multipleChoice",
+          "prompt": "You are at a friend's party. Camille, who is your age, comes over. What do you say?",
+          "answer": "Salut !",
+          "options": ["Bonne nuit !", "Salut !", "Au revoir !"],
+          "itemId": "salut"
+        },
+        {
+          "id": "a1-u01-l5-e6",
+          "type": "listenAndChoose",
+          "prompt": "What does Camille want to know?",
+          "french": "Comment tu t'appelles ?",
+          "answer": "Your name",
+          "options": ["How you are", "Where you are from", "Your name"],
+          "itemId": "comment-tu-tappelles",
+          "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e7",
+          "type": "buildSentence",
+          "english": "Hi! My name is Ada. And you? (to a friend)",
+          "tiles": ["Ada", "toi", "salut", "m'appelle", "et", "je"],
+          "answer": "Salut ! Je m'appelle Ada. Et toi ?",
+          "itemId": "je-mappelle"
+        },
+        {
+          "id": "a1-u01-l5-e8",
+          "type": "fillGap",
+          "prompt": "Moi, ___ Camille.",
+          "answer": "c'est",
+          "options": ["m'appelle", "c'est", "suis"],
+          "itemId": "moi-cest"
+        },
+        {
+          "id": "a1-u01-l5-e9",
+          "type": "multipleChoice",
+          "prompt": "Camille's grandfather is there too. How do you ask his name?",
+          "answer": "Comment vous appelez-vous ?",
+          "options": ["Comment vous appelez-vous ?", "Comment tu t'appelles ?", "Ça va ?"],
+          "itemId": "comment-vous-appelez-vous"
+        },
+        {
+          "id": "a1-u01-l5-e10",
+          "type": "fixTheMistake",
+          "wrong": "Comment tu t'appelle ?",
+          "answer": "Comment tu t'appelles ?",
+          "options": ["t'appelles", "m'appelle", "appelles", "t'appelez"],
+          "why": "With tu, there is an s at the end. You don't hear it.",
+          "itemId": "comment-tu-tappelles"
+        },
+        {
+          "id": "a1-u01-l5-e11",
+          "type": "translate",
+          "english": "Nice to meet you, sir.",
+          "answer": "Enchanté, monsieur.",
+          "alsoCorrect": ["Enchantée, monsieur."],
+          "itemId": "enchante"
+        },
+        {
+          "id": "a1-u01-l5-e12",
+          "type": "dictation",
+          "answer": "Et vous ?",
+          "itemId": "et-vous",
+          "audio": "assets/audio/a1/u01/et_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e13",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Comment allez-vous ?",
+          "answer": "Comment allez-vous ?",
+          "options": [
+            "Comment vous appelez-vous ?",
+            "Comment allez-vous ?",
+            "Comment tu t'appelles ?"
+          ],
+          "itemId": "comment-allez-vous",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e14",
+          "type": "match",
+          "prompt": "Match each line to a good reply.",
+          "pairs": {
+            "Comment allez-vous ?": "Très bien, et vous ?",
+            "Comment tu t'appelles ?": "Moi, c'est Kofi.",
+            "Tu es de Paris ?": "Je suis de Lagos.",
+            "Je suis fatigué.": "Moi aussi !"
+          }
+        },
+        {
+          "id": "a1-u01-l5-e15",
+          "type": "fillGap",
+          "prompt": "Ça va bien, ___. Et toi ?",
+          "answer": "merci",
+          "options": ["bonsoir", "enchanté", "merci"],
+          "itemId": "merci"
+        },
+        {
+          "id": "a1-u01-l5-e16",
+          "type": "buildSentence",
+          "english": "Not very well. I'm tired.",
+          "tiles": ["fatigué", "très", "je", "pas", "suis", "bien"],
+          "answer": "Pas très bien. Je suis fatigué.",
+          "alsoCorrect": ["Je suis fatigué. Pas très bien."],
+          "itemId": "je-suis-fatigue"
+        },
+        {
+          "id": "a1-u01-l5-e17",
+          "type": "multipleChoice",
+          "prompt": "The grandfather asks \"Comment allez-vous ?\" Pick the polite answer.",
+          "answer": "Très bien, merci. Et vous ?",
+          "options": ["Pas mal, et toi ?", "Très bien, merci. Et vous ?", "Ça va, et toi ?"],
+          "itemId": "et-vous"
+        },
+        {
+          "id": "a1-u01-l5-e18",
+          "type": "fixTheMistake",
+          "wrong": "Désolé, je es fatigué.",
+          "answer": "Désolé, je suis fatigué.",
+          "options": ["suis", "est", "êtes", "sommes"],
+          "why": "Je goes with suis. Es goes with tu.",
+          "itemId": "desole"
+        },
+        {
+          "id": "a1-u01-l5-e19",
+          "type": "translate",
+          "english": "Not bad, thanks. And you? (to a friend)",
+          "answer": "Pas mal, merci. Et toi ?",
+          "alsoCorrect": ["Merci, pas mal. Et toi ?"],
+          "itemId": "pas-mal"
+        },
+        {
+          "id": "a1-u01-l5-e20",
+          "type": "listenAndChoose",
+          "prompt": "Who is it about?",
+          "french": "Elles sont de Dakar.",
+          "answer": "Several women",
+          "options": ["One woman", "Several men", "Several women"],
+          "itemId": "elles-sont",
+          "audio": "assets/audio/a1/u01/elles_sont_de_dakar.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e21",
+          "type": "fillGap",
+          "prompt": "Vous ___ de Paris ?",
+          "answer": "êtes",
+          "itemId": "vous-etes"
+        },
+        {
+          "id": "a1-u01-l5-e22",
+          "type": "buildSentence",
+          "english": "He is a student and she is from Montréal.",
+          "tiles": ["est", "elle", "étudiant", "Montréal", "il", "et", "est", "de"],
+          "answer": "Il est étudiant et elle est de Montréal.",
+          "alsoCorrect": ["Elle est de Montréal et il est étudiant."],
+          "itemId": "etudiant"
+        },
+        {
+          "id": "a1-u01-l5-e23",
+          "type": "fixTheMistake",
+          "wrong": "Nous sont amis.",
+          "answer": "Nous sommes amis.",
+          "options": ["sommes", "êtes", "est", "suis"],
+          "why": "Nous goes with sommes. Sont goes with ils and elles.",
+          "itemId": "nous-sommes"
+        },
+        {
+          "id": "a1-u01-l5-e24",
+          "type": "multipleChoice",
+          "prompt": "Kofi, a man, and Ada, a woman, are from Lagos. How do you say it?",
+          "answer": "Ils sont de Lagos.",
+          "options": ["Il est de Lagos.", "Elles sont de Lagos.", "Ils sont de Lagos."],
+          "itemId": "ils-sont"
+        },
+        {
+          "id": "a1-u01-l5-e25",
+          "type": "translate",
+          "english": "I'm from Lagos. And you? (to a friend)",
+          "answer": "Je suis de Lagos. Et toi ?",
+          "alsoCorrect": ["Moi, je suis de Lagos. Et toi ?", "Je viens de Lagos. Et toi ?"],
+          "itemId": "je-suis-de"
+        },
+        {
+          "id": "a1-u01-l5-e26",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Salut ! Je m'appelle Ada. Et toi ?",
+          "itemId": "je-mappelle",
+          "audio": "assets/audio/a1/u01/salut_je_mappelle_ada_et_toi.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e27",
+          "type": "sayIt",
+          "english": "Hi! What's your name? (to a friend)",
+          "answer": "Salut ! Comment tu t'appelles ?",
+          "alsoCorrect": ["Salut ! Tu t'appelles comment ?"],
+          "itemId": "comment-tu-tappelles"
+        },
+        {
+          "id": "a1-u01-l5-e28",
+          "type": "sayIt",
+          "english": "Nice to meet you!",
+          "answer": "Enchanté !",
+          "alsoCorrect": ["Enchantée !"],
+          "itemId": "enchante"
+        },
+        {
+          "id": "a1-u01-l5-e29",
+          "type": "sayIt",
+          "english": "How are you? (to a friend)",
+          "answer": "Ça va ?",
+          "alsoCorrect": ["Comment ça va ?", "Tu vas bien ?"],
+          "itemId": "ca-va"
+        },
+        {
+          "id": "a1-u01-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Comment allez-vous ?",
+          "itemId": "comment-allez-vous",
+          "audio": "assets/audio/a1/u01/comment_allez_vous.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e31",
+          "type": "sayIt",
+          "english": "I'm fine, thanks. And you? (to a friend)",
+          "answer": "Ça va bien, merci. Et toi ?",
+          "alsoCorrect": ["Ça va, merci. Et toi ?"],
+          "itemId": "ca-va-bien"
+        },
+        {
+          "id": "a1-u01-l5-e32",
+          "type": "sayIt",
+          "english": "Are you from Paris? (to a friend)",
+          "answer": "Tu es de Paris ?",
+          "alsoCorrect": ["Est-ce que tu es de Paris ?"],
+          "itemId": "tu-es"
+        },
+        {
+          "id": "a1-u01-l5-e33",
+          "type": "sayIt",
+          "english": "I'm from… (say your own town)",
+          "answer": "Je suis de…",
+          "alsoCorrect": ["Je suis d'…", "Je viens de…"],
+          "itemId": "je-suis-de"
+        },
+        {
+          "id": "a1-u01-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au revoir, à bientôt !",
+          "itemId": "au-revoir",
+          "audio": "assets/audio/a1/u01/au_revoir_a_bientot.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e35",
+          "type": "multipleChoice",
+          "prompt": "It's late and you are leaving. What do you say to Camille?",
+          "answer": "Salut, à bientôt !",
+          "options": ["Bonjour, enchanté !", "Salut, à bientôt !", "Ça va, et toi ?"],
+          "itemId": "a-bientot"
+        },
+        {
+          "id": "a1-u01-l5-e36",
+          "type": "dictation",
+          "answer": "À bientôt",
+          "itemId": "a-bientot",
+          "audio": "assets/audio/a1/u01/a_bientot.mp3"
+        },
+        {
+          "id": "a1-u01-l5-e37",
+          "type": "speedRound",
+          "pairs": {
+            "Je suis": "I am",
+            "Tu es": "You are (a friend)",
+            "Il est": "He is",
+            "Elle est": "She is",
+            "Nous sommes": "We are",
+            "Vous êtes": "You are (polite, or several)",
+            "Ils sont": "They are",
+            "Elles sont": "They are (only women)"
+          }
         }
       ]
     }
