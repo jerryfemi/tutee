@@ -75,7 +75,10 @@ void main() {
           {
             'type': 'model_output',
             'content': [
-              {'type': 'audio', 'data': base64Encode([1, 2, 3])},
+              {
+                'type': 'audio',
+                'data': base64Encode([1, 2, 3]),
+              },
             ],
           },
         ],
