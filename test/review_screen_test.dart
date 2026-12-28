@@ -31,8 +31,7 @@ void main() {
       cards: waitingCards().take(2).toList(),
       audio: audio,
     );
-    expect(find.text('Ready to review'), findsOneWidget);
-    await tap(tester, 'Start');
+    await tap(tester, 'Review 2 words');
     expect(audio.played.last.$1, 'Bonjour');
     expect(find.text('Hello / Good morning'), findsNothing);
 
@@ -55,10 +54,7 @@ void main() {
     expect(find.text('2'), findsOneWidget);
     await tap(tester, 'Keep going');
     expect(router.location, '/practice');
-    expect(
-      find.text("C'est tout frais !".withFrenchSpacing),
-      findsOneWidget,
-    );
+    expect(find.text('Next review tomorrow'), findsOneWidget);
 
     final saved = await ProgressRepository().loadProgress();
     expect(saved.streakDays, 2);
@@ -71,10 +67,10 @@ void main() {
       progress: progress,
       cards: waitingCards(),
     );
-    await tap(tester, 'Start');
+    await tap(tester, 'Review 9 words');
     await grade(tester, 'Easy');
     await tapOn(tester, find.byTooltip('Stop reviewing'));
-    expect(find.text('8 words'), findsOneWidget);
+    expect(find.text('Review 8 words'), findsOneWidget);
     // Not a finished review, so not a day of study.
     final saved = await ProgressRepository().loadProgress();
     expect(saved.streakDays, 1);
@@ -96,7 +92,7 @@ void main() {
       textScale: 2,
     );
     expect(tester.takeException(), isNull);
-    await tap(tester, 'Start');
+    await tap(tester, 'Review 9 words');
     expect(tester.takeException(), isNull);
     await tap(tester, 'Show answer');
     expect(tester.takeException(), isNull);
