@@ -9,7 +9,9 @@ part 'learner_settings.g.dart';
 enum SpeakingSpeed {
   slow(0.75),
   normal(1),
-  natural(1.15);
+  /// Saved as `natural`, its first name, so nobody loses their choice.
+  @JsonValue('natural')
+  fast(1.25);
 
   const SpeakingSpeed(this.pace);
 

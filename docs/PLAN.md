@@ -229,7 +229,7 @@ Proves the lesson format before writing 50 more units in it.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** `fr-fr-concierge-2` ("Concierge 2" in AI Studio), a young man from Paris. Chosen by ear over Puck and Fola, which are American voices. It is one setting: `tool/voice/pompon_voice.dart`.
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time. The free tier allows 10 recordings a day, so short lines share one. **Lesson 1 is recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time. The free tier allows 10 recordings a day, so short lines share one. **Lessons 1 to 3 of Unit 1 are recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
 - [ ] **5.3 Lip-sync** from the audio, tested on the orb. *A first version is in: `useLipSync` guesses the shapes from the spelling, and the timing from the voice. This step replaces `mouthShapesFor` with shapes timed from Pompon's recordings; the rest stays.*
 - [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
   - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
@@ -340,3 +340,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-28 | Unit 2 written, 236 exercises, and the A1 units have a new order for verbs and sentence tools (CURRICULUM.md, section 4). A hint no longer shows when it would be the whole answer |
 | 2026-12-28 | Step 4.4b done: practice by choice. Pompon's pick of the day, verbs, speaking, listening, topics and my mistakes |
 | 2026-12-28 | Step 5.2 done: Lesson 1 has Pompon's own voice, 12 clips |
+| 2026-12-28 | Unit 1 Lessons 2 and 3 have Pompon's voice. The fastest speaking speed is now Fast, 1.25 times his recorded tempo, and the speed sheet plays his own voice |

@@ -3,6 +3,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
 import '../../app/theme.dart';
+import '../../core/services/app_lines.dart';
 import '../../core/widgets/app_sheet.dart';
 import '../../core/widgets/choice_tile.dart';
 import '../../core/widgets/squishy_button.dart';
@@ -16,8 +17,6 @@ Future<void> showSpeedSheet(BuildContext context) =>
 class _Speeds extends ConsumerWidget {
   const _Speeds();
 
-  static const _sample = 'Bonjour ! Comment ça va ?';
-
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final settings =
@@ -27,7 +26,10 @@ class _Speeds extends ConsumerWidget {
       await ref
           .read(progressProvider.notifier)
           .setSettings(settings.copyWith(speed: speed));
-      await ref.read(audioServiceProvider).play(french: _sample);
+      const sample = AppLines.speedSample;
+      await ref
+          .read(audioServiceProvider)
+          .play(french: sample.french, assetPath: sample.audio);
     }
 
     return Column(

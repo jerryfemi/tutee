@@ -7,6 +7,7 @@
 // 3 recordings a minute and 10 a day, so short lines share one recording,
 // which is cut at the pauses.
 //
+//   app             instead of a lesson: the lines in AppLines
 //   --again         record every line again, after changing PomponVoice
 //   --voice=<id>    try another voice, such as puck
 //   --one-by-one    a recording for each line, if the cut ones sound wrong
@@ -17,6 +18,8 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
+
+import 'package:tutee/core/services/app_lines.dart';
 
 import 'gemini_voice.dart';
 import 'line_groups.dart';
@@ -30,14 +33,14 @@ Future<void> main(List<String> args) async {
   final apiKey = Platform.environment['GEMINI_API_KEY'] ?? '';
   final voice = _option(args, 'voice') ?? PomponVoice.name;
   final out = _option(args, 'out');
-  if (lessonId == null) return _stop('Which lesson? For example a1-u01-l1');
+  if (lessonId == null) return _stop('Which lesson? For example a1-u01-l1, or app');
   if (apiKey.isEmpty) return _stop('GEMINI_API_KEY is not set');
   if (voice != PomponVoice.name && out == null) {
     return _stop('Add --out=<folder>, so the app keeps one voice');
   }
 
   final lines = [
-    for (final line in spokenLinesIn(_lesson(lessonId)))
+    for (final line in _linesOf(lessonId))
       SpokenLine(french: line.french, path: _pathIn(out, line.path)),
   ];
   final waiting = args.contains('--again')
@@ -110,6 +113,14 @@ String? _option(List<String> args, String name) => args
 
 String _pathIn(String? folder, String path) =>
     folder == null ? path : '$folder/${path.split('/').last}';
+
+/// The lines of a lesson, or with `app` the ones outside the lessons.
+List<SpokenLine> _linesOf(String id) => id == 'app'
+    ? [
+        for (final line in AppLines.all)
+          SpokenLine(french: line.french, path: line.audio),
+      ]
+    : spokenLinesIn(_lesson(id));
 
 /// The lesson `a1-u01-l1` is in assets/content/a1/unit_01.json.
 Object? _lesson(String id) {
