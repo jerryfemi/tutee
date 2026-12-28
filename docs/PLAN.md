@@ -230,6 +230,9 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
   - **Written:** Lessons 2-5. A French speaker must check them, like Lesson 1.
   - **Still to do:** the games in Lesson 5 (`chatFill` after 5.5, `guessGame` and `detective` in 5.7), the unit check, and the recordings (5.2).
+- [ ] **5.6b Unit 2.** Alphabet, numbers to 20, *avoir* and ages, following the new A1 order in CURRICULUM.md.
+  - **Written:** Lessons 1-5. A French speaker must check them.
+  - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
 - [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
@@ -322,3 +325,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-27 | Daily goals of 1 and 2 hours, and an estimated time for the next level only. No date for B2. The level question is hidden until the level check (5.9) |
 | 2026-12-27 | GitHub builds an Android APK and an unsigned iPhone IPA on every merge to main |
 | 2026-12-28 | Step 5.6 started: Unit 1 Lessons 2-5 are written, 175 exercises. A drill on a word from an earlier lesson now explains that word too |
+| 2026-12-28 | Unit 2 written, 236 exercises, and the A1 units have a new order for verbs and sentence tools (CURRICULUM.md, section 4). A hint no longer shows when it would be the whole answer |

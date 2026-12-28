@@ -130,16 +130,35 @@ About 60-100 guided hours in total to reach this level.
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
 | a1-u01 | Bonjour! | Greetings, names, être | [x] | 5 of 5, waiting for a French check. Lesson 5 still needs its games: `chatFill`, `guessGame`, `detective` | [ ] | [ ] |
-| a1-u02 | Alphabet & numbers | Spelling, numbers 0-20 | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u03 | Countries & jobs | Nationalities, noun gender | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u04 | Family & people | avoir, adjective agreement | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u05 | Time & dates | Numbers to 100, days, telling time | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u06 | Daily routine | Regular -er verbs | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u07 | At the café | Articles, ordering politely | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u08 | Shopping | Prices, ne… pas | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u09 | Home & town | il y a, directions | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u10 | Hobbies & plans | aimer, aller + verb | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u02 | Alphabet & numbers | Spelling, numbers 0-20, *avoir* and ages | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u03 | Countries & jobs | Nationalities, first -er verbs, *un / une* | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u04 | Family & people | *mon / ma / mes*, adjectives, *aimer* | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u05 | Time & dates | Numbers to 100, days, telling time, *je vais* + verb | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u06 | Daily routine | Everyday verbs, *ne… pas* | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u07 | At the café | Articles, ordering politely, *avoir faim* | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u08 | Shopping | Prices, *pouvoir*, *trop cher* | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u09 | Home & town | *il y a*, directions, *in / on / under* | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u10 | Hobbies & plans | *faire du sport*, everything together | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u11 | DELF A1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each unit.** Verbs, adjectives and set phrases are what lets a beginner make sentences of their own, so every unit teaches some, early. Keep to this order when writing a unit: later ones count on it.
+
+| Unit | Verbs | Tools and phrases | Adjectives |
+|---|---|---|---|
+| 1 | *être* | *Je m'appelle…*, *Je suis de…* | *fatigué, désolé* |
+| 2 | *avoir, compter, répéter* | *J'ai vingt ans*, *J'ai une question*, *Comment ça s'écrit ?* | *facile, difficile, prêt* |
+| 3 | *parler, habiter, travailler* | *un / une*, the endings of -er verbs with *je, tu, il* | nationalities |
+| 4 | *aimer, chercher, regarder* | *mon / ma / mes, ton / ta / tes*, adjective agreement | *grand, petit, jeune* |
+| 5 | *aller, commencer, arriver* | *je vais* + verb, to talk about plans | *prochain, dernier* |
+| 6 | *faire, manger, écouter* | *ne… pas*, all six forms of -er verbs | *libre, occupé* |
+| 7 | *vouloir, prendre, boire* | *je voudrais*, *avoir faim*, *avoir soif* | *chaud, froid, bon* |
+| 8 | *pouvoir, acheter, payer* | *Ça coûte combien ?*, *trop cher* | *cher, nouveau* |
+| 9 | *devoir, tourner, trouver* | *il y a*, *dans, sur, sous* | *beau, calme, vieux* |
+| 10 | *jouer, savoir, sortir* | *faire du sport*, a mix of everything | *content, drôle* |
+
+- **Adjectives before the noun:** not only *grand* and *petit*. *Bon, beau, jeune, vieux, nouveau* go there too.
+- **Rhythm:** French pushes lightly on the last syllable of a group of words. Notes and sound guides say so from the start.
+- **r and u:** taught with the alphabet in Unit 2, then practised in every speaking drill that has one.
 
 ### A2: Handle routine tasks, talk about past and future
 
@@ -262,6 +281,7 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 
 | Date | Source | Idea | Where it could go | Used? |
 |---|---|---|---|---|
+| 2026-12-28 | Oyindamola | Learn through verbs, adjectives and set phrases early | The A1 order in section 4 | Yes, from Unit 2 |
 | 2026-12-23 | Instagram, @lesfritesfolles, "Useful French words" | Question words + *jamais/toujours*, shown as an English/French list, ending with a challenge to answer in the comments | Question words mini-lesson (A1). Teach the full picture: "what" is also *quoi* and *qu'est-ce que*; *quel* changes to *quelle, quels, quelles*. In-app version of "answer in comments" = `interviewPompon` | not yet |
 
 ---
@@ -286,3 +306,5 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-27 | All 25 drill types now have a data model (24 in `exercise.dart`, role-play in `roleplay_scenario.dart`). Screens still to build. |
 | 2026-12-27 | Lesson 1 of A1 Unit 1 rewritten to the full structure: 9 items, 46 exercises. |
 | 2026-12-28 | Lessons 2-4 of A1 Unit 1 rewritten to the full structure: 28 items, 138 exercises. Lesson 5 added as a review: 37 exercises, without its games. In Unit 1, Lesson 4 teaches *être*, so Lesson 5 is the one that mixes everything. |
+| 2026-12-28 | New A1 order: each unit has its own verbs, sentence tools and adjectives. *Avoir* moves from Unit 4 to 2, *ne… pas* from 8 to 6, *je vais* + verb from 10 to 5, *aimer* from 10 to 4, and *mon / ma / mes* is new in Unit 4. |
+| 2026-12-28 | A1 Unit 2 written: 40 items, 236 exercises. Like Unit 1, Lesson 4 teaches a verb and Lesson 5 is the review. 17, 18 and 19 are one item, because they follow one pattern. |

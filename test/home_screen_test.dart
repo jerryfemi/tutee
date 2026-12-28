@@ -66,7 +66,10 @@ void main() {
     await openApp(
       tester,
       progress: UserProgress(
-        completedLessonIds: {for (var i = 1; i <= 5; i++) 'a1-u01-l$i'},
+        completedLessonIds: {
+          for (final unit in ['a1-u01', 'a1-u02'])
+            for (var i = 1; i <= 5; i++) '$unit-l$i',
+        },
         streakDays: 1,
         lastStudyDate: DateTime.now(),
       ),

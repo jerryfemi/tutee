@@ -20,8 +20,13 @@ import 'support/lesson_helpers.dart';
 const _lessonId = 'a1-u01-l1';
 
 void main() {
-  final unit = Unit.fromJson(jsonDecode(
-          File('assets/content/a1/unit_01.json').readAsStringSync()) as Json);
+  Unit written(String path) =>
+      Unit.fromJson(jsonDecode(File(path).readAsStringSync()) as Json);
+  final units = [
+    written('assets/content/a1/unit_01.json'),
+    written('assets/content/a1/unit_02.json'),
+  ];
+  final unit = units.first;
   final lesson = unit.lessons.firstWhere((l) => l.id == _lessonId);
 
   late FakeAudio audio;
@@ -34,6 +39,7 @@ void main() {
   /// was saved on the device carries over, as after a restart.
   Future<void> openLesson(
     WidgetTester tester, {
+    String unitId = 'a1-u01',
     String id = _lessonId,
     Size size = const Size(390, 844),
     double textScale = 1,
@@ -54,13 +60,14 @@ void main() {
       ),
       GoRoute(
         path: '/lesson',
-        builder: (_, _) => LessonScreen(unitId: unit.id, lessonId: id),
+        builder: (_, _) => LessonScreen(unitId: unitId, lessonId: id),
       ),
     ]);
     await tester.pumpWidget(ProviderScope(
       key: UniqueKey(),
       overrides: [
-        unitProvider(unit.id).overrideWith((_) async => unit),
+        for (final unit in units)
+          unitProvider(unit.id).overrideWith((_) async => unit),
         audioServiceProvider.overrideWithValue(audio),
         recordingServiceProvider.overrideWithValue(FakeRecording()),
       ],
@@ -116,11 +123,15 @@ void main() {
     expect(find.text('Unit page'), findsOneWidget);
   });
 
-  for (final played in unit.lessons) {
+  for (final (unit, played) in [
+    for (final unit in units)
+      for (final lesson in unit.lessons) (unit, lesson),
+  ]) {
     testWidgets('${played.id} plays through on a small phone with large text',
         (tester) async {
       await openLesson(
         tester,
+        unitId: unit.id,
         id: played.id,
         size: const Size(320, 568),
         textScale: 1.6,

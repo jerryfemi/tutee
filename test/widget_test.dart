@@ -35,9 +35,11 @@ void main() {
       ];
       expect(written, isNotEmpty);
 
+      // A unit can bring back words from the ones before it.
+      final itemIds = <String>{};
       for (final path in written) {
         final unit = Unit.fromJson(_readJson(path));
-        final itemIds = unit.allItems.map((i) => i.id).toSet();
+        itemIds.addAll(unit.allItems.map((i) => i.id));
         for (final lesson in unit.lessons) {
           for (final e in lesson.exercises) {
             if (e.itemId != null) {
