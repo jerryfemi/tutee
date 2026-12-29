@@ -46,5 +46,5 @@ class RoadPainter extends CustomPainter {
   bool shouldRepaint(RoadPainter old) =>
       old.position != position ||
       old.shape.width != shape.width ||
-      old.shape.step != shape.step;
+      old.shape.height != shape.height;
 }
