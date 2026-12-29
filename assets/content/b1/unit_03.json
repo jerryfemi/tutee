@@ -1760,7 +1760,7 @@
           "prompt": "Avant de partir, je ___ que j'ai mon passeport.",
           "answer": "vérifie",
           "options": [
-            "crois",
+            "demande",
             "mens",
             "vérifie"
           ],
@@ -2650,7 +2650,7 @@
         {
           "id": "b1-u03-l5-e9",
           "type": "fillGap",
-          "prompt": "C'est une ___ info : l'école est ouverte.",
+          "prompt": "Ne le crois pas, c'est une ___ info.",
           "answer": "fausse",
           "options": [
             "vraie",
