@@ -22,6 +22,20 @@ enum ScreenSize {
         _ => desktop,
       };
 
+  /// Whether a full screen, such as a lesson, shows its two halves next to each
+  /// other. An upright tablet keeps them above each other, like a phone, and so
+  /// does very large text.
+  static bool fitsTwoHalves(BuildContext context) {
+    final window = MediaQuery.sizeOf(context);
+    final needed = MediaQuery.textScalerOf(context)
+        .scale(AppLayout.twoHalvesFrom);
+    return window.width > window.height && window.width >= needed;
+  }
+
+  /// The tallest Pompon gets, standing and in his orb.
+  double get tallestPompon => this == phone ? 240 : 320;
+  double get largestOrb => this == phone ? 290 : 400;
+
   /// The empty edge on both sides of a page.
   double get gutter => this == phone ? AppSpace.phoneGutter : AppSpace.xxl;
 }
