@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 import '../../data/models/models.dart';
+import '../services/sound.dart';
 import '../text/french_text.dart';
 import 'app_sheet.dart';
 import 'example_card.dart';
@@ -32,7 +33,7 @@ Future<void> showWordSheet(BuildContext context, LessonItem item) =>
                     ],
                   ),
                 ),
-                SpeakerButton(french: item.french, assetPath: item.audio),
+                SpeakerButton(Sound.french(item.french, asset: item.audio)),
               ],
             ),
             const SizedBox(height: AppSpace.md),
