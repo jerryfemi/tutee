@@ -1983,16 +1983,16 @@
           "exampleEnglish": "Carry on talking, I'm listening."
         },
         {
-          "id": "arreter-de",
+          "id": "refuser-de",
           "type": "phrase",
-          "french": "Arrêter de",
-          "english": "To stop (doing)",
-          "verb": "arrêter",
-          "pronunciation": "a-reh-TAY duh",
-          "audio": "assets/audio/a2/u10/arreter_de.mp3",
-          "note": "An order to a friend: arrête de crier !",
-          "exampleFrench": "J'ai arrêté de fumer.",
-          "exampleEnglish": "I've stopped smoking."
+          "french": "Refuser de",
+          "english": "To refuse to",
+          "verb": "refuser",
+          "pronunciation": "ruh-few-ZAY duh",
+          "audio": "assets/audio/b1/u09/refuser_de.mp3",
+          "note": "The opposite is accepter de.",
+          "exampleFrench": "Il refuse de m'écouter.",
+          "exampleEnglish": "He refuses to listen to me."
         },
         {
           "id": "essayer-de",
@@ -2135,7 +2135,7 @@
         {
           "id": "b1-u09-l4-e16",
           "type": "wordCard",
-          "itemId": "arreter-de"
+          "itemId": "refuser-de"
         },
         {
           "id": "b1-u09-l4-e17",
@@ -2176,7 +2176,7 @@
             "S'habituer à": "To get used to",
             "Profiter de": "To make the most of",
             "Réussir à": "To manage to",
-            "Arrêter de": "To stop",
+            "Refuser de": "To refuse to",
             "Essayer de": "To try to"
           }
         },
@@ -2226,7 +2226,7 @@
             "S'habituer": "à quelque chose",
             "S'occuper": "de quelqu'un",
             "Continuer": "à parler",
-            "Arrêter": "de fumer"
+            "Refuser": "de répondre"
           },
           "itemId": "continuer-a"
         },
@@ -2271,16 +2271,16 @@
         {
           "id": "b1-u09-l4-e29",
           "type": "listenAndChoose",
-          "prompt": "What has she stopped doing?",
-          "french": "J'ai arrêté de boire du café le soir, et je dors mieux.",
-          "answer": "Drinking coffee at night",
+          "prompt": "What does the child refuse to do?",
+          "french": "Ma fille refuse de manger des légumes, même les carottes.",
+          "answer": "Eat vegetables",
           "options": [
-            "Working late",
-            "Sleeping",
-            "Drinking coffee at night"
+            "Sleep",
+            "Go to school",
+            "Eat vegetables"
           ],
-          "itemId": "arreter-de",
-          "audio": "assets/audio/b1/u09/jai_arrete_de_boire_du_cafe_le_soir_et_je_dors_mieux.mp3"
+          "itemId": "refuser-de",
+          "audio": "assets/audio/b1/u09/ma_fille_refuse_de_manger_des_legumes_meme_les_carottes.mp3"
         },
         {
           "id": "b1-u09-l4-e30",
@@ -2326,14 +2326,14 @@
         {
           "id": "b1-u09-l4-e33",
           "type": "fillGap",
-          "prompt": "Arrête ___ regarder ton téléphone !",
+          "prompt": "Elle refuse ___ répondre à mes questions.",
           "answer": "de",
           "options": [
             "de",
             "à",
             "que"
           ],
-          "itemId": "arreter-de"
+          "itemId": "refuser-de"
         },
         {
           "id": "b1-u09-l4-e34",
@@ -2482,8 +2482,8 @@
         {
           "id": "b1-u09-l4-e48",
           "type": "sayIt",
-          "english": "What did you have to get used to this year? What did you stop, and what did you carry on?",
-          "answer": "Je me suis habitué à… J'ai arrêté de…",
+          "english": "What did you have to get used to this year? What do you carry on doing, and what do you refuse to do?",
+          "answer": "Je me suis habitué à… Je refuse de…",
           "itemId": "continuer-a"
         },
         {
@@ -2496,13 +2496,13 @@
         {
           "id": "b1-u09-l4-e50",
           "type": "multipleChoice",
-          "prompt": "\"J'essaie d'arrêter de fumer.\" Does the person still smoke?",
-          "answer": "Probably, but they're trying to stop",
+          "prompt": "\"J'ai refusé de signer.\" Is there a signature?",
+          "answer": "No",
           "options": [
-            "Probably, but they're trying to stop",
-            "They've never smoked"
+            "No",
+            "Yes"
           ],
-          "itemId": "arreter-de"
+          "itemId": "refuser-de"
         },
         {
           "id": "b1-u09-l4-e51",
@@ -2757,10 +2757,10 @@
           "pairs": {
             "Prêter": "emprunter",
             "Lourd": "léger",
-            "Continuer à parler": "arrêter de parler",
+            "Refuser": "accepter",
             "Se souvenir": "oublier"
           },
-          "itemId": "arreter-de"
+          "itemId": "refuser-de"
         },
         {
           "id": "b1-u09-l5-e19",
