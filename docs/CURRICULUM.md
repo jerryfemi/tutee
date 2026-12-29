@@ -201,16 +201,16 @@ About 350-400 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| b1-u01 | Telling stories | Passé composé vs imparfait | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u02 | Opinions | Agreeing, disagreeing, justifying | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u03 | Media & news | Understanding the news | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u04 | Feelings | Subjunctive introduction | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u05 | Environment | Cities and the planet | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u06 | What if | Conditional, si + imparfait | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u07 | Job interview | CV and interviews | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u08 | Francophone world | Culture across French-speaking countries | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u09 | Linking ideas | qui/que/dont, y, en | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u10 | Complaints | Formal emails | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u01 | Telling stories | Passé composé vs imparfait | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u02 | Opinions | Agreeing, disagreeing, justifying | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u03 | Media & news | Understanding the news | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u04 | Feelings | Subjunctive introduction | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u05 | Environment | Cities and the planet | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u06 | What if | Conditional, si + imparfait | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u07 | Job interview | CV and interviews | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u08 | Francophone world | Culture across French-speaking countries | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u09 | Linking ideas | qui/que/dont, y, en | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u10 | Complaints | Formal emails | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | b1-u11 | DELF B1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
 **The verbs and sentence tools of each B1 unit.** Later units count on this order. B1 moves from single sentences to linked ones: telling, explaining, arguing.
@@ -223,8 +223,8 @@ About 350-400 guided hours in total to reach this level.
 | 4 | *vouloir que, avoir peur que, regretter* | the subjunctive: *il faut que tu sois*, *je suis content que* | *déçu, inquiet, fier, jaloux* |
 | 5 | *protéger, polluer, trier, gaspiller, réduire* | *en triant*, *de plus en plus*, *la plupart* | *la planète, les déchets, propre, durable* |
 | 6 | *être, avoir, faire, pouvoir* in the conditional | *si j'étais…, je…*, *à ta place*, *au cas où* | dreams, choices, *le hasard* |
-| 7 | *postuler, embaucher, gérer, améliorer* | *avant de*, *après avoir*, *être capable de* | *un poste, une qualité, un défaut* |
-| 8 | *découvrir, accueillir, appartenir, mélanger* | *en, au, aux* with countries, *chacun*, *partout* | *une langue, une coutume, un quartier* |
+| 7 | *postuler, embaucher, gérer, s'adapter* | *avant de*, *après avoir*, *être capable de* | *un poste, une qualité, un défaut* |
+| 8 | *découvrir, accueillir, appartenir, mélanger* | *en, au, aux* with countries, *chacun*, *partout* | *une langue, une coutume, une recette* |
 | 9 | *se servir de, s'habituer à, avoir besoin de* | *qui, que, où, dont*, *y*, *en*, *ce qui, ce que*, *celui* | everyday things to describe |
 | 10 | *se plaindre, rembourser, exiger, livrer* | *je vous écris pour*, *cependant*, *malgré*, how to open and close a formal email | *une facture, une commande, une pièce jointe* |
 
@@ -413,3 +413,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | A1 Units 6 to 10 written: 200 items and 1198 exercises. No French speaker has checked them. Every teaching lesson of A1 is now written; the practice exam, unit checks, games and role-plays wait for their screens. |
 | 2026-12-29 | A2 written: 400 items and 2419 exercises. No French speaker has checked them. Not in the outline before: health words with *au, à la, aux*, and *ne… plus* with *personne* in Unit 10. |
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B1 (section 4). |
+| 2026-12-29 | B1 written: 400 items and 2438 exercises. No French speaker has checked them. Two words of the order moved: *améliorer* and *un quartier* are taught in Unit 5, not in Units 7 and 8. |
