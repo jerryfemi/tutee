@@ -19,7 +19,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Navigation | go_router (real URLs on web) |
 | Look | Bleu Paris tokens: cobalt, coral, mint on sky white. Fredoka + Nunito. Squishy buttons on a solid edge. Same on every platform |
 | Icons | Solar by 480 Design (CC BY 4.0, credit required). Solid everywhere, two-tone at 40px and larger. Copied in one by one, no icon package |
-| Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool`, `visemes` and `reaction`). `tool/pompon/` adds the reactions to the file, without the Rive editor. His orb rings show his state; no status text pills |
+| Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool`, `visemes` and `reaction`). `tool/pompon/` adds the reactions to the file and makes his mouth quick enough for speech, without the Rive editor. His orb rings show his state; no status text pills |
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
@@ -53,7 +53,7 @@ lib/
                                   `playing` which sound is on, for the play buttons
     services/sound.dart           What a play button plays: a French line or a recording
     lip_sync/use_lip_sync.dart    Hook: moves a Pompon's mouth with `speaking`
-    lip_sync/                     Mouth shapes from French spelling, and their timing
+    lip_sync/                     Mouth shapes from French spelling, and when each is heard
     services/recording_service.dart  Records the learner; nothing leaves the device
     services/notification_service.dart  Reminders, shown by the phone itself
     services/speech_checker.dart  What will mark each spoken word (5.4)
@@ -138,7 +138,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 5.3. Pompon's lips follow his recordings.** (3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 5.5. The chat bubble.** (5.4 is waiting for the backend and a choice of speech checker. 3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -233,7 +233,13 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** `fr-fr-concierge-2` ("Concierge 2" in AI Studio), a young man from Paris. Chosen by ear over Puck and Fola, which are American voices. It is one setting: `tool/voice/pompon_voice.dart`.
 - [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time. The free tier allows 10 recordings a day, so short lines share one. **Lessons 1 to 3 of Unit 1 are recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
-- [ ] **5.3 Lip-sync** from the audio, tested on the orb. *A first version is in: `useLipSync` guesses the shapes from the spelling, and the timing from the voice. This step replaces `mouthShapesFor` with shapes timed from Pompon's recordings; the rest stays.*
+- [x] **5.3 Lip-sync** from the audio, tested on the orb.
+  - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
+  - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
+  - **His mouth follows the player's position,** so it stays right at any speed.
+  - **The Rive file was too slow for speech:** a change of shape took half a second, and he stopped talking by himself. `tool/pompon/quick_mouth.dart` fixes both.
+  - **The device's voice still uses a guess,** because there is nothing to listen to beforehand.
+  - *Still to do: look at it on a real phone, also with wireless headphones, which play sound late.*
 - [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
   - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
   - **First, a test on real recordings:** does Azure mark a beginner's French fairly? It gives French words a score, but doesn't name the sound that went wrong.
@@ -347,3 +353,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Play buttons show a stop icon while their sound plays, and pressing again stops it. Found by the first tester on Android |
 | 2026-12-28 | Every merge to main publishes the APK at one public link for testers: `https://github.com/jerryfemi/tutee/releases/latest/download/tutee.apk` |
 | 2026-12-29 | Every merge to main puts the web app online at `https://jerryfemi.github.io/tutee/`, to try it on any phone or computer. GitHub Pages must be switched on once |
+| 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
