@@ -1,43 +1,42 @@
-// Records Pompon's lines for a lesson, with Gemini.
+// Records Pompon's lines for a lesson, on this computer and for free.
 //
-//   GEMINI_API_KEY=... dart run tool/voice/record_lines.dart a1-u01-l1
+//   dart run tool/voice/record_lines.dart a1-u01-l1
 //
 // Lines that already have a file are skipped, so it can be run again after
-// adding lines, or when Google's daily limit stopped it. The free tier takes
-// 3 recordings a minute and 10 a day, so short lines share one recording,
-// which is cut at the pauses.
+// adding lines.
 //
 //   app             instead of a lesson: the lines in AppLines
 //   --again         record every line again, after changing PomponVoice
-//   --voice=<id>    try another voice, such as puck
-//   --one-by-one    a recording for each line, if the cut ones sound wrong
+//   --take=<n>      say it another way, 2 or more. To replace one bad clip,
+//                   delete its file and use this
+//   --voice=<name>  try another voice from huggingface.co/kyutai/tts-voices
 //   --out=<folder>  save there instead of in the app, to compare voices
 //
 // It also times Pompon's mouth for the new recordings (see time_mouths.dart).
 //
-// Needs ffmpeg. Never write the key in a file in this repository.
+// Needs ffmpeg, uv and about 10 GB of memory. The first run downloads the
+// voice. A lesson takes about a minute without a graphics card.
 
 import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 
 import 'package:tutee/core/services/app_lines.dart';
 
-import 'gemini_voice.dart';
-import 'line_groups.dart';
+import 'kyutai_voice.dart';
 import 'mouth_file.dart';
 import 'pompon_voice.dart';
 import 'save_mp3.dart';
-import 'split_lines.dart';
 import 'spoken_line.dart';
 
 Future<void> main(List<String> args) async {
   final lessonId = args.where((a) => !a.startsWith('--')).firstOrNull;
-  final apiKey = Platform.environment['GEMINI_API_KEY'] ?? '';
   final voice = _option(args, 'voice') ?? PomponVoice.name;
+  final take = int.tryParse(_option(args, 'take') ?? '1');
   final out = _option(args, 'out');
-  if (lessonId == null) return _stop('Which lesson? For example a1-u01-l1, or app');
-  if (apiKey.isEmpty) return _stop('GEMINI_API_KEY is not set');
+  if (lessonId == null) {
+    return _stop('Which lesson? For example a1-u01-l1, or app');
+  }
+  if (take == null) return _stop('--take is a number, such as 2');
   if (voice != PomponVoice.name && out == null) {
     return _stop('Add --out=<folder>, so the app keeps one voice');
   }
@@ -50,64 +49,18 @@ Future<void> main(List<String> args) async {
       ? lines
       : lines.where((line) => !File(line.path).existsSync()).toList();
   stdout.writeln('${waiting.length} of ${lines.length} lines to record');
+  if (waiting.isEmpty) return;
 
-  final gemini = GeminiVoice(
-    apiKey: apiKey,
-    model: PomponVoice.model,
+  final spoken = await sayLines(
+    [for (final line in waiting) line.french],
     voice: voice,
-    language: PomponVoice.language,
-    style: PomponVoice.style,
+    take: take,
   );
-  try {
-    final groups = args.contains('--one-by-one')
-        ? [
-            for (final line in waiting) [line],
-          ]
-        : groupLines(waiting);
-    for (final group in groups) {
-      await _record(gemini, group);
-    }
-  } on GeminiException catch (e) {
-    _stop(e.outOfRequests ? 'No requests left. Run it again later.\n$e' : '$e');
-  } finally {
-    gemini.close();
-    if (out == null) await saveMouths(waiting);
-  }
-}
-
-/// Records [lines] together, then cuts them apart.
-Future<void> _record(GeminiVoice gemini, List<SpokenLine> lines) async {
-  final wav = await _say(
-    gemini,
-    lines.map((line) => line.french).join('\n$longPause\n'),
-  );
-  final parts = lines.length == 1 ? [wav] : splitAtPauses(wav, lines.length);
-  if (parts == null) {
-    return _stop(
-      'No clear pauses in "${lines.first.french}" and the lines after it. '
-      'Run it again with --one-by-one.',
-    );
-  }
-  for (final (i, line) in lines.indexed) {
-    await saveMp3(parts[i], line.path);
+  for (final (i, line) in waiting.indexed) {
+    await saveMp3(spoken[i], line.path);
     stdout.writeln('${line.french}  ->  ${line.path}');
   }
-}
-
-/// Longer than this is the daily limit, not the one per minute.
-const _longestWait = Duration(minutes: 2);
-
-/// Waits and tries once more when Google asks for a short break.
-Future<Uint8List> _say(GeminiVoice gemini, String text) async {
-  try {
-    return await gemini.say(text);
-  } on GeminiException catch (e) {
-    final wait = e.retryIn;
-    if (!e.outOfRequests || wait == null || wait > _longestWait) rethrow;
-    stdout.writeln('Waiting ${wait.inSeconds} s for Google');
-    await Future<void>.delayed(wait);
-    return gemini.say(text);
-  }
+  if (out == null) await saveMouths(waiting);
 }
 
 String? _option(List<String> args, String name) => args

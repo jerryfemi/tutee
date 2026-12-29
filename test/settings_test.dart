@@ -80,6 +80,7 @@ void main() {
     await tap(tester, 'Credits');
     expect(find.textContaining('ElmerVergara'), findsOneWidget);
     expect(find.textContaining('We added his reactions'), findsOneWidget);
+    expect(find.textContaining('Kyutai TTS'), findsOneWidget);
   });
 
   testWidgets('deleting an account is never the easy choice', (tester) async {
