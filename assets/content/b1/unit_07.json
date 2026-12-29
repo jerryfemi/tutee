@@ -1,0 +1,3020 @@
+{
+  "id": "b1-u07",
+  "level": "B1",
+  "number": 7,
+  "title": "Job interview",
+  "summary": "Look for a job, talk about your strengths, and do well at the interview.",
+  "goals": [
+    "Apply for a job and talk about your background",
+    "Order events: avant de, après avoir",
+    "Talk about your strengths and weaknesses",
+    "Answer the classic interview questions",
+    "Ask about the pay, the hours and the team"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u07-l1",
+      "title": "Apply!",
+      "topic": "Looking for a job",
+      "outcome": "You can say you are applying for a job and talk about the people involved.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "postuler",
+          "type": "word",
+          "french": "Postuler",
+          "english": "To apply (for a job)",
+          "verb": "postuler",
+          "pronunciation": "poss-tew-LAY",
+          "audio": "assets/audio/b1/u07/postuler.mp3",
+          "note": "Postuler à une offre: to apply for a job that is on offer.",
+          "exampleFrench": "J'ai postulé hier.",
+          "exampleEnglish": "I applied yesterday."
+        },
+        {
+          "id": "embaucher",
+          "type": "word",
+          "french": "Embaucher",
+          "english": "To hire",
+          "verb": "embaucher",
+          "pronunciation": "ahn-boh-SHAY",
+          "audio": "assets/audio/b1/u07/embaucher.mp3",
+          "note": "What every candidate waits for. The opposite is licencier.",
+          "exampleFrench": "Ils embauchent en ce moment.",
+          "exampleEnglish": "They're hiring at the moment."
+        },
+        {
+          "id": "un-poste",
+          "type": "word",
+          "french": "Un poste",
+          "english": "A position / A job",
+          "pronunciation": "uhn POST",
+          "audio": "assets/audio/b1/u07/un_poste.mp3",
+          "note": "Un poste is one job in a company. La poste, feminine, is the post office!",
+          "exampleFrench": "Le poste est encore libre.",
+          "exampleEnglish": "The position is still open."
+        },
+        {
+          "id": "un-candidat",
+          "type": "word",
+          "french": "Un candidat",
+          "english": "A candidate",
+          "pronunciation": "uhn kahn-dee-DAH",
+          "audio": "assets/audio/b1/u07/un_candidat.mp3",
+          "note": "A woman: une candidate, and you hear the t.",
+          "exampleFrench": "Il y a vingt candidats.",
+          "exampleEnglish": "There are twenty candidates."
+        },
+        {
+          "id": "une-offre",
+          "type": "word",
+          "french": "Une offre",
+          "english": "An offer",
+          "pronunciation": "ewn OFR",
+          "audio": "assets/audio/b1/u07/une_offre.mp3",
+          "note": "Une offre d'emploi is a job advert. From offrir.",
+          "exampleFrench": "J'ai vu votre offre en ligne.",
+          "exampleEnglish": "I saw your advert online."
+        },
+        {
+          "id": "une-equipe",
+          "type": "word",
+          "french": "Une équipe",
+          "english": "A team",
+          "pronunciation": "ewn ay-KEEP",
+          "audio": "assets/audio/b1/u07/une_equipe.mp3",
+          "note": "At work and in sport.",
+          "exampleFrench": "J'aime travailler en équipe.",
+          "exampleEnglish": "I like working in a team."
+        },
+        {
+          "id": "un-contrat",
+          "type": "word",
+          "french": "Un contrat",
+          "english": "A contract",
+          "pronunciation": "uhn kohn-TRAH",
+          "audio": "assets/audio/b1/u07/un_contrat.mp3",
+          "note": "Two kinds matter in France: un CDI has no end date, un CDD does.",
+          "exampleFrench": "J'ai signé mon contrat.",
+          "exampleEnglish": "I signed my contract."
+        },
+        {
+          "id": "gerer",
+          "type": "word",
+          "french": "Gérer",
+          "english": "To manage",
+          "verb": "gérer",
+          "pronunciation": "zhay-RAY",
+          "audio": "assets/audio/b1/u07/gerer.mp3",
+          "note": "A shop, a team, or your stress. Je gère, with the other accent.",
+          "exampleFrench": "Elle gère un hôtel.",
+          "exampleEnglish": "She manages a hotel."
+        },
+        {
+          "id": "remplir",
+          "type": "word",
+          "french": "Remplir",
+          "english": "To fill in / To fill",
+          "verb": "remplir",
+          "pronunciation": "rahn-PLEER",
+          "audio": "assets/audio/b1/u07/remplir.mp3",
+          "note": "A form, or a glass. Like finir: je remplis.",
+          "exampleFrench": "Il faut remplir ce papier.",
+          "exampleEnglish": "You have to fill in this form."
+        },
+        {
+          "id": "une-formation",
+          "type": "word",
+          "french": "Une formation",
+          "english": "A training course",
+          "pronunciation": "ewn for-ma-SYOHN",
+          "audio": "assets/audio/b1/u07/une_formation.mp3",
+          "note": "Not \"formation\". It's what you learn for a job.",
+          "exampleFrench": "Je suis une formation de cuisine.",
+          "exampleEnglish": "I'm doing a cookery course."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u07-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "À ta place, je…": "If I were you, I would…",
+            "Une occasion": "An opportunity",
+            "Économiser": "To save",
+            "Oser": "To dare",
+            "Le hasard": "Chance",
+            "Devenir": "To become"
+          }
+        },
+        {
+          "id": "b1-u07-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What would the person like to change?",
+          "french": "Si j'avais le choix, je travaillerais plus près de chez moi.",
+          "answer": "The place of work",
+          "options": [
+            "The place of work",
+            "The boss",
+            "The hours"
+          ],
+          "itemId": "un-choix",
+          "audio": "assets/audio/b1/u07/si_javais_le_choix_je_travaillerais_plus_pres_de_chez_moi.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Si on aurait plus d'argent, on partirait.",
+          "answer": "Si on avait plus d'argent, on partirait.",
+          "options": [
+            "avaient",
+            "aura",
+            "avait"
+          ],
+          "why": "After si, never the conditional: si on avait.",
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u07-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Le restaurant cherche un cuisinier. J'ai postulé !\" What did the person do?",
+          "answer": "Applied for the job",
+          "options": [
+            "Bought the restaurant",
+            "Ate there",
+            "Applied for the job"
+          ],
+          "itemId": "postuler"
+        },
+        {
+          "id": "b1-u07-l1-e5",
+          "type": "wordCard",
+          "itemId": "postuler"
+        },
+        {
+          "id": "b1-u07-l1-e6",
+          "type": "shadowing",
+          "french": "Postuler",
+          "itemId": "postuler",
+          "audio": "assets/audio/b1/u07/postuler.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e7",
+          "type": "wordCard",
+          "itemId": "embaucher"
+        },
+        {
+          "id": "b1-u07-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-poste"
+        },
+        {
+          "id": "b1-u07-l1-e9",
+          "type": "shadowing",
+          "french": "Un poste",
+          "itemId": "un-poste",
+          "audio": "assets/audio/b1/u07/un_poste.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-candidat"
+        },
+        {
+          "id": "b1-u07-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-offre"
+        },
+        {
+          "id": "b1-u07-l1-e12",
+          "type": "shadowing",
+          "french": "Une offre",
+          "itemId": "une-offre",
+          "audio": "assets/audio/b1/u07/une_offre.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e13",
+          "type": "wordCard",
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l1-e14",
+          "type": "wordCard",
+          "itemId": "un-contrat"
+        },
+        {
+          "id": "b1-u07-l1-e15",
+          "type": "shadowing",
+          "french": "Un contrat",
+          "itemId": "un-contrat",
+          "audio": "assets/audio/b1/u07/un_contrat.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e16",
+          "type": "wordCard",
+          "itemId": "gerer"
+        },
+        {
+          "id": "b1-u07-l1-e17",
+          "type": "wordCard",
+          "itemId": "remplir"
+        },
+        {
+          "id": "b1-u07-l1-e18",
+          "type": "shadowing",
+          "french": "Remplir",
+          "itemId": "remplir",
+          "audio": "assets/audio/b1/u07/remplir.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e19",
+          "type": "wordCard",
+          "itemId": "une-formation"
+        },
+        {
+          "id": "b1-u07-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What news does she give?",
+          "french": "Ça y est, ils m'ont embauchée ! Je commence lundi.",
+          "answer": "She got the job",
+          "options": [
+            "She got the job",
+            "She lost her job",
+            "She has an interview"
+          ],
+          "itemId": "embaucher",
+          "audio": "assets/audio/b1/u07/ca_y_est_ils_mont_embauchee_je_commence_lundi.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Postuler": "To apply",
+            "Embaucher": "To hire",
+            "Gérer": "To manage",
+            "Remplir": "To fill in",
+            "Une offre": "An offer"
+          }
+        },
+        {
+          "id": "b1-u07-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Le poste\" or \"la poste\": where do you send a letter?",
+          "answer": "À la poste",
+          "options": [
+            "À la poste",
+            "Au poste"
+          ],
+          "itemId": "un-poste"
+        },
+        {
+          "id": "b1-u07-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "How many people want the job?",
+          "french": "Il y a déjà plus de cent candidats pour ce poste.",
+          "answer": "More than 100",
+          "options": [
+            "Nobody",
+            "About 10",
+            "More than 100"
+          ],
+          "itemId": "un-candidat",
+          "audio": "assets/audio/b1/u07/il_y_a_deja_plus_de_cent_candidats_pour_ce_poste.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "What do you sign when you start a new job?",
+          "answer": "Un contrat",
+          "options": [
+            "Une offre",
+            "Un contrat",
+            "Une équipe"
+          ],
+          "itemId": "un-contrat"
+        },
+        {
+          "id": "b1-u07-l1-e25",
+          "type": "match",
+          "prompt": "Match each word to what it is.",
+          "pairs": {
+            "Une équipe": "des gens qui travaillent ensemble",
+            "Un contrat": "un papier à signer",
+            "Une formation": "des cours pour un métier"
+          },
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he do?",
+          "french": "Mon frère gère un magasin de sport avec trois employés.",
+          "answer": "Runs a shop",
+          "options": [
+            "Sells his shop",
+            "Runs a shop",
+            "Plays sport"
+          ],
+          "itemId": "gerer",
+          "audio": "assets/audio/b1/u07/mon_frere_gere_un_magasin_de_sport_avec_trois_employes.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une équipe",
+            "Embaucher",
+            "Remplir",
+            "Postuler"
+          ],
+          "answer": "Une équipe",
+          "why": "The others are verbs.",
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "You need a new skill for your job. What can you do?",
+          "answer": "Suivre une formation",
+          "options": [
+            "Remplir un verre",
+            "Suivre une voiture",
+            "Suivre une formation"
+          ],
+          "itemId": "une-formation"
+        },
+        {
+          "id": "b1-u07-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What must she do with the paper?",
+          "french": "Vous remplissez cette page et vous signez en bas.",
+          "answer": "Fill it in and sign",
+          "options": [
+            "Fill it in and sign",
+            "Take it home",
+            "Read it and throw it away"
+          ],
+          "itemId": "remplir",
+          "audio": "assets/audio/b1/u07/vous_remplissez_cette_page_et_vous_signez_en_bas.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e30",
+          "type": "fillGap",
+          "prompt": "J'ai ___ à une offre d'emploi très intéressante.",
+          "answer": "postulé",
+          "options": [
+            "géré",
+            "postulé",
+            "embauché"
+          ],
+          "itemId": "postuler"
+        },
+        {
+          "id": "b1-u07-l1-e31",
+          "type": "buildSentence",
+          "english": "I saw your job offer on the internet.",
+          "tiles": [
+            "j'ai",
+            "Internet",
+            "sur",
+            "d'emploi",
+            "votre",
+            "vu",
+            "offre"
+          ],
+          "answer": "J'ai vu votre offre d'emploi sur Internet.",
+          "itemId": "une-offre"
+        },
+        {
+          "id": "b1-u07-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle a signer son contrat hier.",
+          "answer": "Elle a signé son contrat hier.",
+          "options": [
+            "signé",
+            "signe",
+            "signez"
+          ],
+          "why": "After a, use the past form: signé. It sounds the same.",
+          "itemId": "un-contrat"
+        },
+        {
+          "id": "b1-u07-l1-e33",
+          "type": "fillGap",
+          "prompt": "Notre ___ compte dix personnes.",
+          "answer": "équipe",
+          "options": [
+            "contrat",
+            "équipe",
+            "poste"
+          ],
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l1-e34",
+          "type": "translate",
+          "english": "They're hiring at the moment. (use ils)",
+          "answer": "Ils embauchent en ce moment.",
+          "alsoCorrect": [
+            "En ce moment, ils embauchent.",
+            "Ils embauchent actuellement."
+          ],
+          "itemId": "embaucher"
+        },
+        {
+          "id": "b1-u07-l1-e35",
+          "type": "buildSentence",
+          "english": "The position is still open.",
+          "tiles": [
+            "le",
+            "encore",
+            "poste",
+            "libre",
+            "est"
+          ],
+          "answer": "Le poste est encore libre.",
+          "itemId": "un-poste"
+        },
+        {
+          "id": "b1-u07-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle gèrent une équipe de cinq personnes.",
+          "answer": "Elle gère une équipe de cinq personnes.",
+          "options": [
+            "gères",
+            "gère",
+            "gérer"
+          ],
+          "why": "One person: elle gère.",
+          "itemId": "gerer"
+        },
+        {
+          "id": "b1-u07-l1-e37",
+          "type": "fillGap",
+          "prompt": "Pouvez-vous ___ cette page, s'il vous plaît ?",
+          "answer": "remplir",
+          "options": [
+            "rempli",
+            "remplissez",
+            "remplir"
+          ],
+          "itemId": "remplir"
+        },
+        {
+          "id": "b1-u07-l1-e38",
+          "type": "buildSentence",
+          "english": "She did a training course before looking for a job.",
+          "tiles": [
+            "du",
+            "formation",
+            "travail",
+            "elle",
+            "a",
+            "une",
+            "de",
+            "chercher",
+            "avant",
+            "fait"
+          ],
+          "answer": "Elle a fait une formation avant de chercher du travail.",
+          "itemId": "une-formation"
+        },
+        {
+          "id": "b1-u07-l1-e39",
+          "type": "translate",
+          "english": "The other candidates are younger.",
+          "answer": "Les autres candidats sont plus jeunes.",
+          "itemId": "un-candidat"
+        },
+        {
+          "id": "b1-u07-l1-e40",
+          "type": "dictation",
+          "answer": "J'ai répondu à leur offre d'emploi.",
+          "itemId": "une-offre",
+          "audio": "assets/audio/b1/u07/jai_repondu_a_leur_offre_demploi.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais postuler pour ce poste.",
+          "itemId": "postuler",
+          "audio": "assets/audio/b1/u07/je_voudrais_postuler_pour_ce_poste.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e42",
+          "type": "sayIt",
+          "english": "I like working in a team.",
+          "answer": "J'aime travailler en équipe.",
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a rempli tous les papiers.",
+          "itemId": "remplir",
+          "audio": "assets/audio/b1/u07/il_a_rempli_tous_les_papiers.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e44",
+          "type": "sayIt",
+          "english": "I signed my contract.",
+          "answer": "J'ai signé mon contrat.",
+          "itemId": "un-contrat"
+        },
+        {
+          "id": "b1-u07-l1-e45",
+          "type": "sayIt",
+          "english": "She manages a shop.",
+          "answer": "Elle gère un magasin.",
+          "alsoCorrect": [
+            "Elle gère une boutique."
+          ],
+          "itemId": "gerer"
+        },
+        {
+          "id": "b1-u07-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils ont embauché le dernier candidat.",
+          "itemId": "un-candidat",
+          "audio": "assets/audio/b1/u07/ils_ont_embauche_le_dernier_candidat.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e47",
+          "type": "sayIt",
+          "english": "I'm doing a training course.",
+          "answer": "Je suis une formation.",
+          "alsoCorrect": [
+            "Je fais une formation.",
+            "Je suis en formation."
+          ],
+          "itemId": "une-formation"
+        },
+        {
+          "id": "b1-u07-l1-e48",
+          "type": "sayIt",
+          "english": "What job would you like, and why would you be good at it?",
+          "answer": "Je voudrais postuler comme…",
+          "itemId": "un-poste"
+        },
+        {
+          "id": "b1-u07-l1-e49",
+          "type": "dictation",
+          "answer": "On embauche deux personnes cet été.",
+          "itemId": "embaucher",
+          "audio": "assets/audio/b1/u07/on_embauche_deux_personnes_cet_ete.mp3"
+        },
+        {
+          "id": "b1-u07-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Offre d'emploi\" at the top of a page. What is it?",
+          "answer": "A job advert",
+          "options": [
+            "A job advert",
+            "A discount",
+            "A present"
+          ],
+          "itemId": "une-offre"
+        },
+        {
+          "id": "b1-u07-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Postuler": "To apply",
+            "Un poste": "A position",
+            "Un candidat": "A candidate",
+            "Une équipe": "A team",
+            "Un contrat": "A contract",
+            "Gérer": "To manage",
+            "Remplir": "To fill in",
+            "Une formation": "A training course"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-l2",
+      "title": "Before and after",
+      "topic": "Your background",
+      "outcome": "You can tell your story in order, with avant de and après avoir.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "avant-de",
+          "type": "grammar",
+          "french": "Avant de partir",
+          "english": "Before leaving",
+          "pronunciation": "ah-vahn duh par-TEER",
+          "audio": "assets/audio/b1/u07/avant_de_partir.mp3",
+          "note": "Avant de and a whole verb, when the same person does both.",
+          "exampleFrench": "Lis tout avant de signer.",
+          "exampleEnglish": "Read everything before signing."
+        },
+        {
+          "id": "apres-avoir",
+          "type": "grammar",
+          "french": "Après avoir mangé",
+          "english": "After eating",
+          "verb": "avoir",
+          "pronunciation": "ah-preh za-vwar mahn-ZHAY",
+          "audio": "assets/audio/b1/u07/apres_avoir_mange.mp3",
+          "note": "Après avoir and the past form. French looks back: \"after having eaten\".",
+          "exampleFrench": "Après avoir mangé, il a dormi.",
+          "exampleEnglish": "After eating, he slept."
+        },
+        {
+          "id": "apres-etre",
+          "type": "grammar",
+          "french": "Après être arrivé",
+          "english": "After arriving",
+          "verb": "être",
+          "pronunciation": "ah-preh zeh-truh a-ree-VAY",
+          "audio": "assets/audio/b1/u07/apres_etre_arrive.mp3",
+          "note": "For the être verbs. It agrees: après être arrivée.",
+          "exampleFrench": "Après être rentré, j'ai lu.",
+          "exampleEnglish": "After getting home, I read."
+        },
+        {
+          "id": "les-etudes",
+          "type": "word",
+          "french": "Les études",
+          "english": "Studies",
+          "pronunciation": "lay zay-TEWD",
+          "audio": "assets/audio/b1/u07/les_etudes.mp3",
+          "note": "Faire des études de médecine: to study medicine.",
+          "exampleFrench": "J'ai fini mes études en juin.",
+          "exampleEnglish": "I finished my studies in June."
+        },
+        {
+          "id": "un-stage",
+          "type": "word",
+          "french": "Un stage",
+          "english": "An internship / A work placement",
+          "pronunciation": "uhn STAHZH",
+          "audio": "assets/audio/a2/u10/un_stage.mp3",
+          "note": "Not a stage in a theatre: that is la scène.",
+          "exampleFrench": "J'ai fait un stage dans une banque.",
+          "exampleEnglish": "I did an internship at a bank."
+        },
+        {
+          "id": "quitter",
+          "type": "word",
+          "french": "Quitter",
+          "english": "To leave (a place or a person)",
+          "verb": "quitter",
+          "pronunciation": "kee-TAY",
+          "audio": "assets/audio/b1/u07/quitter.mp3",
+          "note": "Always with what you leave: quitter son travail.",
+          "exampleFrench": "Pourquoi avez-vous quitté votre poste ?",
+          "exampleEnglish": "Why did you leave your job?"
+        },
+        {
+          "id": "obtenir",
+          "type": "word",
+          "french": "Obtenir",
+          "english": "To get / To obtain",
+          "verb": "obtenir",
+          "pronunciation": "op-tuh-NEER",
+          "audio": "assets/audio/b1/u07/obtenir.mp3",
+          "note": "Like tenir: j'obtiens, j'ai obtenu. For a job or a diploma.",
+          "exampleFrench": "Elle a obtenu son diplôme.",
+          "exampleEnglish": "She got her diploma."
+        },
+        {
+          "id": "pendant-que",
+          "type": "phrase",
+          "french": "Pendant que",
+          "english": "While",
+          "pronunciation": "pahn-DAHN kuh",
+          "audio": "assets/audio/b1/u01/pendant_que.mp3",
+          "note": "Pendant and a thing, pendant que and a sentence.",
+          "exampleFrench": "Je travaillais pendant que tu dormais.",
+          "exampleEnglish": "I was working while you were sleeping."
+        },
+        {
+          "id": "des-que",
+          "type": "phrase",
+          "french": "Dès que",
+          "english": "As soon as",
+          "pronunciation": "DEH kuh",
+          "audio": "assets/audio/b1/u01/des_que.mp3",
+          "note": "With the future, French uses the future twice.",
+          "exampleFrench": "Je vous appellerai dès que je saurai.",
+          "exampleEnglish": "I'll call you as soon as I know."
+        },
+        {
+          "id": "puis",
+          "type": "word",
+          "french": "Puis",
+          "english": "Then",
+          "pronunciation": "PWEE",
+          "audio": "assets/audio/a2/u01/puis.mp3",
+          "note": "Like ensuite, and very common in writing.",
+          "exampleFrench": "J'ai étudié, puis j'ai voyagé.",
+          "exampleEnglish": "I studied, then I travelled."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u07-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Postuler": "To apply",
+            "Embaucher": "To hire",
+            "Un poste": "A position",
+            "Une équipe": "A team",
+            "Un contrat": "A contract",
+            "Remplir": "To fill in"
+          }
+        },
+        {
+          "id": "b1-u07-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the woman want to learn?",
+          "french": "Je suis une formation pour apprendre à gérer une équipe.",
+          "answer": "To manage a team",
+          "options": [
+            "To speak in public",
+            "To manage a team",
+            "To sell"
+          ],
+          "itemId": "une-formation",
+          "audio": "assets/audio/b1/u07/je_suis_une_formation_pour_apprendre_a_gerer_une_equipe.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e3",
+          "type": "fillGap",
+          "prompt": "L'entreprise a reçu cent ___.",
+          "answer": "candidats",
+          "options": [
+            "postes",
+            "contrats",
+            "candidats"
+          ],
+          "itemId": "un-candidat"
+        },
+        {
+          "id": "b1-u07-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Lisez bien le contrat avant de signer.\" What comes first?",
+          "answer": "Reading",
+          "options": [
+            "Signing",
+            "Reading"
+          ],
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l2-e5",
+          "type": "wordCard",
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l2-e6",
+          "type": "shadowing",
+          "french": "Avant de partir",
+          "itemId": "avant-de",
+          "audio": "assets/audio/b1/u07/avant_de_partir.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e7",
+          "type": "wordCard",
+          "itemId": "apres-avoir"
+        },
+        {
+          "id": "b1-u07-l2-e8",
+          "type": "wordCard",
+          "itemId": "apres-etre"
+        },
+        {
+          "id": "b1-u07-l2-e9",
+          "type": "shadowing",
+          "french": "Après être arrivé",
+          "itemId": "apres-etre",
+          "audio": "assets/audio/b1/u07/apres_etre_arrive.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e10",
+          "type": "wordCard",
+          "itemId": "les-etudes"
+        },
+        {
+          "id": "b1-u07-l2-e11",
+          "type": "wordCard",
+          "itemId": "un-stage"
+        },
+        {
+          "id": "b1-u07-l2-e12",
+          "type": "shadowing",
+          "french": "Un stage",
+          "itemId": "un-stage",
+          "audio": "assets/audio/a2/u10/un_stage.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e13",
+          "type": "wordCard",
+          "itemId": "quitter"
+        },
+        {
+          "id": "b1-u07-l2-e14",
+          "type": "wordCard",
+          "itemId": "obtenir"
+        },
+        {
+          "id": "b1-u07-l2-e15",
+          "type": "shadowing",
+          "french": "Obtenir",
+          "itemId": "obtenir",
+          "audio": "assets/audio/b1/u07/obtenir.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e16",
+          "type": "wordCard",
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u07-l2-e17",
+          "type": "wordCard",
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u07-l2-e18",
+          "type": "shadowing",
+          "french": "Dès que",
+          "itemId": "des-que",
+          "audio": "assets/audio/b1/u01/des_que.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e19",
+          "type": "wordCard",
+          "itemId": "puis"
+        },
+        {
+          "id": "b1-u07-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did he do first?",
+          "french": "Après avoir travaillé deux ans dans un café, j'ai ouvert mon restaurant.",
+          "answer": "Worked in a café",
+          "options": [
+            "Opened a restaurant",
+            "Travelled for two years",
+            "Worked in a café"
+          ],
+          "itemId": "apres-avoir",
+          "audio": "assets/audio/b1/u07/apres_avoir_travaille_deux_ans_dans_un_cafe_jai_ouvert_mon_restaurant.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Avant de partir": "Before leaving",
+            "Quitter": "To leave",
+            "Obtenir": "To get, to obtain",
+            "Pendant que": "While",
+            "Dès que": "As soon as"
+          }
+        },
+        {
+          "id": "b1-u07-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Après être rentrée, Louise a dîné.\" What did she do second?",
+          "answer": "She had dinner",
+          "options": [
+            "She had dinner",
+            "She came home"
+          ],
+          "itemId": "apres-etre"
+        },
+        {
+          "id": "b1-u07-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where did she learn the job?",
+          "french": "J'ai fait un stage de six mois dans un journal.",
+          "answer": "At a newspaper",
+          "options": [
+            "At a bank",
+            "At a newspaper",
+            "At school"
+          ],
+          "itemId": "un-stage",
+          "audio": "assets/audio/b1/u07/jai_fait_un_stage_de_six_mois_dans_un_journal.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je t'appelle dès que j'arrive.\" When will the phone ring?",
+          "answer": "Right after the arrival",
+          "options": [
+            "Right after the arrival",
+            "Before the arrival",
+            "The next day"
+          ],
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u07-l2-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Avant de manger": "après avoir mangé",
+            "Quitter un poste": "obtenir un poste",
+            "Avant de partir": "après être parti"
+          },
+          "itemId": "quitter"
+        },
+        {
+          "id": "b1-u07-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What did she study?",
+          "french": "J'ai fait des études de droit, puis j'ai changé de métier.",
+          "answer": "Law",
+          "options": [
+            "Languages",
+            "Medicine",
+            "Law"
+          ],
+          "itemId": "les-etudes",
+          "audio": "assets/audio/b1/u07/jai_fait_des_etudes_de_droit_puis_jai_change_de_metier.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un stage",
+            "Puis",
+            "Pendant que",
+            "Dès que"
+          ],
+          "answer": "Un stage",
+          "why": "The others link ideas.",
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u07-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "You worked in Rome, then in Nice. How do you say it?",
+          "answer": "J'ai travaillé à Rome, puis à Nice.",
+          "options": [
+            "J'ai travaillé à Nice, puis à Rome.",
+            "J'ai travaillé à Rome, puis à Nice."
+          ],
+          "itemId": "puis"
+        },
+        {
+          "id": "b1-u07-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did he get?",
+          "french": "Après trois entretiens, il a enfin obtenu le poste.",
+          "answer": "The job",
+          "options": [
+            "A bigger office",
+            "A diploma",
+            "The job"
+          ],
+          "itemId": "obtenir",
+          "audio": "assets/audio/b1/u07/apres_trois_entretiens_il_a_enfin_obtenu_le_poste.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e30",
+          "type": "fillGap",
+          "prompt": "Réfléchis bien avant ___ répondre.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l2-e31",
+          "type": "buildSentence",
+          "english": "After finishing my studies, I went abroad.",
+          "tiles": [
+            "fini",
+            "avoir",
+            "études",
+            "à",
+            "mes",
+            "parti",
+            "l'étranger",
+            "suis",
+            "après",
+            "je"
+          ],
+          "answer": "Après avoir fini mes études, je suis parti à l'étranger.",
+          "alsoCorrect": [
+            "Je suis parti à l'étranger après avoir fini mes études."
+          ],
+          "itemId": "apres-avoir"
+        },
+        {
+          "id": "b1-u07-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Après avoir arrivé, il a téléphoné.",
+          "answer": "Après être arrivé, il a téléphoné.",
+          "options": [
+            "est",
+            "été",
+            "être"
+          ],
+          "why": "Arriver takes être: après être arrivé.",
+          "itemId": "apres-etre"
+        },
+        {
+          "id": "b1-u07-l2-e33",
+          "type": "fillGap",
+          "prompt": "J'ai fait un ___ de trois mois dans un hôtel.",
+          "answer": "stage",
+          "options": [
+            "études",
+            "stage",
+            "poste"
+          ],
+          "itemId": "un-stage"
+        },
+        {
+          "id": "b1-u07-l2-e34",
+          "type": "translate",
+          "english": "I left my job.",
+          "answer": "J'ai quitté mon travail.",
+          "alsoCorrect": [
+            "J'ai quitté mon poste.",
+            "J'ai quitté mon emploi."
+          ],
+          "itemId": "quitter"
+        },
+        {
+          "id": "b1-u07-l2-e35",
+          "type": "buildSentence",
+          "english": "I'll write to you as soon as I know. (to a friend)",
+          "tiles": [
+            "dès",
+            "t'écrirai",
+            "saurai",
+            "que",
+            "je",
+            "je"
+          ],
+          "answer": "Je t'écrirai dès que je saurai.",
+          "alsoCorrect": [
+            "Dès que je saurai, je t'écrirai."
+          ],
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u07-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Avant de mange, lave-toi les mains.",
+          "answer": "Avant de manger, lave-toi les mains.",
+          "options": [
+            "manger",
+            "mangé",
+            "mangez"
+          ],
+          "why": "After avant de, the verb stays whole: manger.",
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l2-e37",
+          "type": "fillGap",
+          "prompt": "Il lisait ___ je préparais le dîner.",
+          "answer": "pendant que",
+          "options": [
+            "dès",
+            "pendant",
+            "pendant que"
+          ],
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u07-l2-e38",
+          "type": "buildSentence",
+          "english": "She got her diploma, then she found a job.",
+          "tiles": [
+            "puis",
+            "son",
+            "un",
+            "elle",
+            "travail",
+            "elle",
+            "a",
+            "diplôme",
+            "a",
+            "obtenu",
+            "trouvé"
+          ],
+          "answer": "Elle a obtenu son diplôme, puis elle a trouvé un travail.",
+          "itemId": "puis"
+        },
+        {
+          "id": "b1-u07-l2-e39",
+          "type": "translate",
+          "english": "I finished my studies in June.",
+          "answer": "J'ai fini mes études en juin.",
+          "alsoCorrect": [
+            "J'ai terminé mes études en juin.",
+            "En juin, j'ai fini mes études."
+          ],
+          "itemId": "les-etudes"
+        },
+        {
+          "id": "b1-u07-l2-e40",
+          "type": "dictation",
+          "answer": "Il a obtenu ce poste grâce à son stage.",
+          "itemId": "obtenir",
+          "audio": "assets/audio/b1/u07/il_a_obtenu_ce_poste_grace_a_son_stage.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Après avoir quitté l'école, j'ai voyagé.",
+          "itemId": "apres-avoir",
+          "audio": "assets/audio/b1/u07/apres_avoir_quitte_lecole_jai_voyage.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e42",
+          "type": "sayIt",
+          "english": "Before leaving, close the door. (to a friend)",
+          "answer": "Avant de partir, ferme la porte.",
+          "alsoCorrect": [
+            "Ferme la porte avant de partir."
+          ],
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Dès que tu arrives, on mange.",
+          "itemId": "des-que",
+          "audio": "assets/audio/b1/u07/des_que_tu_arrives_on_mange.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e44",
+          "type": "sayIt",
+          "english": "I did an internship at a bank.",
+          "answer": "J'ai fait un stage dans une banque.",
+          "itemId": "un-stage"
+        },
+        {
+          "id": "b1-u07-l2-e45",
+          "type": "sayIt",
+          "english": "She got the position.",
+          "answer": "Elle a obtenu le poste.",
+          "alsoCorrect": [
+            "Elle a eu le poste."
+          ],
+          "itemId": "obtenir"
+        },
+        {
+          "id": "b1-u07-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Après être tombé, il s'est relevé tout de suite.",
+          "itemId": "apres-etre",
+          "audio": "assets/audio/b1/u07/apres_etre_tombe_il_sest_releve_tout_de_suite.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e47",
+          "type": "sayIt",
+          "english": "I was sleeping while you were working. (to a friend)",
+          "answer": "Je dormais pendant que tu travaillais.",
+          "alsoCorrect": [
+            "Pendant que tu travaillais, je dormais."
+          ],
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u07-l2-e48",
+          "type": "sayIt",
+          "english": "Tell your story in order: school, first job, today.",
+          "answer": "Après avoir…, j'ai…, puis…",
+          "itemId": "puis"
+        },
+        {
+          "id": "b1-u07-l2-e49",
+          "type": "dictation",
+          "answer": "Elle a quitté Rome après ses études.",
+          "itemId": "les-etudes",
+          "audio": "assets/audio/b1/u07/elle_a_quitte_rome_apres_ses_etudes.mp3"
+        },
+        {
+          "id": "b1-u07-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai déjeuné avant de venir.\" Is the person hungry?",
+          "answer": "Probably not",
+          "options": [
+            "Probably",
+            "Probably not"
+          ],
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Avant de partir": "Before leaving",
+            "Après avoir mangé": "After eating",
+            "Après être arrivé": "After arriving",
+            "Les études": "Studies",
+            "Un stage": "An internship",
+            "Quitter": "To leave",
+            "Dès que": "As soon as",
+            "Puis": "Then"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-l3",
+      "title": "My strengths",
+      "topic": "Describing yourself",
+      "outcome": "You can talk about your strengths and weaknesses with examples.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-qualite",
+          "type": "word",
+          "french": "Une qualité",
+          "english": "A strength / A quality",
+          "pronunciation": "ewn ka-lee-TAY",
+          "audio": "assets/audio/b1/u07/une_qualite.mp3",
+          "note": "For a person: a good side.",
+          "exampleFrench": "Sa plus grande qualité, c'est la patience.",
+          "exampleEnglish": "His greatest strength is patience."
+        },
+        {
+          "id": "un-defaut",
+          "type": "word",
+          "french": "Un défaut",
+          "english": "A weakness / A fault",
+          "pronunciation": "uhn day-FOH",
+          "audio": "assets/audio/b1/u07/un_defaut.mp3",
+          "note": "The question everyone fears: quels sont vos défauts ?",
+          "exampleFrench": "Personne n'est sans défaut.",
+          "exampleEnglish": "Nobody is without faults."
+        },
+        {
+          "id": "etre-capable-de",
+          "type": "phrase",
+          "french": "Être capable de",
+          "english": "To be able to / Capable of",
+          "verb": "être",
+          "pronunciation": "eh-truh ka-PABL duh",
+          "audio": "assets/audio/b1/u07/etre_capable_de.mp3",
+          "note": "What you can do, with proof.",
+          "exampleFrench": "Je suis capable de travailler vite.",
+          "exampleEnglish": "I'm able to work fast."
+        },
+        {
+          "id": "sorganiser",
+          "type": "word",
+          "french": "S'organiser",
+          "english": "To get organised",
+          "verb": "s'organiser",
+          "pronunciation": "sor-ga-nee-ZAY",
+          "audio": "assets/audio/b1/u07/sorganiser.mp3",
+          "note": "Je m'organise. The adjective is organisé.",
+          "exampleFrench": "Il faut bien s'organiser.",
+          "exampleEnglish": "You have to be well organised."
+        },
+        {
+          "id": "autonome",
+          "type": "word",
+          "french": "Autonome",
+          "english": "Independent (at work)",
+          "pronunciation": "oh-toh-NOM",
+          "audio": "assets/audio/b1/u07/autonome.mp3",
+          "note": "You can work without help all the time.",
+          "exampleFrench": "Elle est déjà très autonome.",
+          "exampleEnglish": "She's already very independent."
+        },
+        {
+          "id": "ponctuel",
+          "type": "word",
+          "french": "Ponctuel",
+          "english": "Punctual",
+          "pronunciation": "pohnk-tew-EL",
+          "audio": "assets/audio/b1/u07/ponctuel.mp3",
+          "note": "A woman: ponctuelle, with the same sound.",
+          "exampleFrench": "Je suis toujours ponctuel.",
+          "exampleEnglish": "I'm always punctual."
+        },
+        {
+          "id": "une-competence",
+          "type": "word",
+          "french": "Une compétence",
+          "english": "A skill",
+          "pronunciation": "ewn kohn-pay-TAHNSS",
+          "audio": "assets/audio/b1/u07/une_competence.mp3",
+          "note": "Often plural on a CV: mes compétences.",
+          "exampleFrench": "Quelles sont vos compétences ?",
+          "exampleEnglish": "What are your skills?"
+        },
+        {
+          "id": "sadapter",
+          "type": "word",
+          "french": "S'adapter",
+          "english": "To adapt",
+          "verb": "s'adapter",
+          "pronunciation": "sa-dap-TAY",
+          "audio": "assets/audio/b1/u07/sadapter.mp3",
+          "note": "With à: s'adapter à une situation.",
+          "exampleFrench": "Je m'adapte facilement.",
+          "exampleEnglish": "I adapt easily."
+        },
+        {
+          "id": "le-stress",
+          "type": "word",
+          "french": "Le stress",
+          "english": "Stress",
+          "pronunciation": "luh STRESS",
+          "audio": "assets/audio/b1/u07/le_stress.mp3",
+          "note": "Stressé is how you feel, stressant is what does it to you.",
+          "exampleFrench": "Comment gérez-vous le stress ?",
+          "exampleEnglish": "How do you manage stress?"
+        },
+        {
+          "id": "progresser",
+          "type": "word",
+          "french": "Progresser",
+          "english": "To make progress",
+          "verb": "progresser",
+          "pronunciation": "proh-greh-SAY",
+          "audio": "assets/audio/b1/u07/progresser.mp3",
+          "note": "What you're doing in French right now.",
+          "exampleFrench": "J'ai beaucoup progressé.",
+          "exampleEnglish": "I've made a lot of progress."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u07-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Avant de partir": "Before leaving",
+            "Quitter": "To leave",
+            "Dès que": "As soon as",
+            "Un stage": "An internship",
+            "Obtenir": "To get, to obtain",
+            "Une formation": "A training course"
+          }
+        },
+        {
+          "id": "b1-u07-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "When will he answer?",
+          "french": "Je vous donnerai une réponse dès que j'aurai vu les autres candidats.",
+          "answer": "After seeing the others",
+          "options": [
+            "After seeing the others",
+            "Right now",
+            "Before seeing the others"
+          ],
+          "itemId": "des-que",
+          "audio": "assets/audio/b1/u07/je_vous_donnerai_une_reponse_des_que_jaurai_vu_les_autres_candidats.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Après avoir partis, ils ont pleuré.",
+          "answer": "Après être partis, ils ont pleuré.",
+          "options": [
+            "sont",
+            "être",
+            "été"
+          ],
+          "why": "Partir takes être: après être partis.",
+          "itemId": "apres-etre"
+        },
+        {
+          "id": "b1-u07-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Mon défaut ? Je parle trop !\" What is she talking about?",
+          "answer": "A weakness",
+          "options": [
+            "A skill",
+            "A weakness",
+            "A job"
+          ],
+          "itemId": "un-defaut"
+        },
+        {
+          "id": "b1-u07-l3-e5",
+          "type": "wordCard",
+          "itemId": "une-qualite"
+        },
+        {
+          "id": "b1-u07-l3-e6",
+          "type": "shadowing",
+          "french": "Une qualité",
+          "itemId": "une-qualite",
+          "audio": "assets/audio/b1/u07/une_qualite.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e7",
+          "type": "wordCard",
+          "itemId": "un-defaut"
+        },
+        {
+          "id": "b1-u07-l3-e8",
+          "type": "wordCard",
+          "itemId": "etre-capable-de"
+        },
+        {
+          "id": "b1-u07-l3-e9",
+          "type": "shadowing",
+          "french": "Être capable de",
+          "itemId": "etre-capable-de",
+          "audio": "assets/audio/b1/u07/etre_capable_de.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e10",
+          "type": "wordCard",
+          "itemId": "sorganiser"
+        },
+        {
+          "id": "b1-u07-l3-e11",
+          "type": "wordCard",
+          "itemId": "autonome"
+        },
+        {
+          "id": "b1-u07-l3-e12",
+          "type": "shadowing",
+          "french": "Autonome",
+          "itemId": "autonome",
+          "audio": "assets/audio/b1/u07/autonome.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e13",
+          "type": "wordCard",
+          "itemId": "ponctuel"
+        },
+        {
+          "id": "b1-u07-l3-e14",
+          "type": "wordCard",
+          "itemId": "une-competence"
+        },
+        {
+          "id": "b1-u07-l3-e15",
+          "type": "shadowing",
+          "french": "Une compétence",
+          "itemId": "une-competence",
+          "audio": "assets/audio/b1/u07/une_competence.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e16",
+          "type": "wordCard",
+          "itemId": "sadapter"
+        },
+        {
+          "id": "b1-u07-l3-e17",
+          "type": "wordCard",
+          "itemId": "le-stress"
+        },
+        {
+          "id": "b1-u07-l3-e18",
+          "type": "shadowing",
+          "french": "Le stress",
+          "itemId": "le-stress",
+          "audio": "assets/audio/b1/u07/le_stress.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e19",
+          "type": "wordCard",
+          "itemId": "progresser"
+        },
+        {
+          "id": "b1-u07-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is his greatest strength?",
+          "french": "Ma plus grande qualité, je crois, c'est que j'écoute les gens.",
+          "answer": "He listens",
+          "options": [
+            "He speaks well",
+            "He's fast",
+            "He listens"
+          ],
+          "itemId": "une-qualite",
+          "audio": "assets/audio/b1/u07/ma_plus_grande_qualite_je_crois_cest_que_jecoute_les_gens.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un défaut": "A weakness",
+            "Une compétence": "A skill",
+            "S'adapter": "To adapt",
+            "Progresser": "To make progress",
+            "Autonome": "Independent"
+          }
+        },
+        {
+          "id": "b1-u07-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "The meeting is at nine, and she arrives at nine. What is she?",
+          "answer": "Ponctuelle",
+          "options": [
+            "Stressée",
+            "En retard",
+            "Ponctuelle"
+          ],
+          "itemId": "ponctuel"
+        },
+        {
+          "id": "b1-u07-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What can she do?",
+          "french": "Je suis capable de gérer deux projets en même temps.",
+          "answer": "Manage two projects at once",
+          "options": [
+            "Manage two projects at once",
+            "Speak two languages",
+            "Work two jobs"
+          ],
+          "itemId": "etre-capable-de",
+          "audio": "assets/audio/b1/u07/je_suis_capable_de_gerer_deux_projets_en_meme_temps.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il travaille seul, sans poser de questions toutes les cinq minutes.\" What is he?",
+          "answer": "Autonome",
+          "options": [
+            "Ponctuel",
+            "Bruyant",
+            "Autonome"
+          ],
+          "itemId": "autonome"
+        },
+        {
+          "id": "b1-u07-l3-e25",
+          "type": "match",
+          "prompt": "A strength or a weakness? Match.",
+          "pairs": {
+            "Je suis toujours à l'heure": "ponctuel",
+            "Je travaille sans aide": "autonome",
+            "J'aime être seul": "pas fait pour une équipe"
+          },
+          "itemId": "ponctuel"
+        },
+        {
+          "id": "b1-u07-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "How does she work with children at home?",
+          "french": "Avec trois enfants, il faut bien s'organiser, sinon c'est la catastrophe.",
+          "answer": "She plans well",
+          "options": [
+            "She has help",
+            "She works at night",
+            "She plans well"
+          ],
+          "itemId": "sorganiser",
+          "audio": "assets/audio/b1/u07/avec_trois_enfants_il_faut_bien_sorganiser_sinon_cest_la_catastrophe.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une qualité",
+            "Progresser",
+            "S'adapter",
+            "S'organiser"
+          ],
+          "answer": "Une qualité",
+          "why": "The others are verbs.",
+          "itemId": "progresser"
+        },
+        {
+          "id": "b1-u07-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "New town, new language, new job, and Karim is fine. What is he good at?",
+          "answer": "Il s'adapte bien.",
+          "options": [
+            "Il hésite trop.",
+            "Il quitte tout.",
+            "Il s'adapte bien."
+          ],
+          "itemId": "sadapter"
+        },
+        {
+          "id": "b1-u07-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she do against stress?",
+          "french": "Pour gérer le stress, je vais courir tous les matins.",
+          "answer": "She runs",
+          "options": [
+            "She runs",
+            "She eats",
+            "She sleeps"
+          ],
+          "itemId": "le-stress",
+          "audio": "assets/audio/b1/u07/pour_gerer_le_stress_je_vais_courir_tous_les_matins.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e30",
+          "type": "fillGap",
+          "prompt": "La patience est une grande ___.",
+          "answer": "qualité",
+          "options": [
+            "stress",
+            "qualité",
+            "défaut"
+          ],
+          "itemId": "une-qualite"
+        },
+        {
+          "id": "b1-u07-l3-e31",
+          "type": "buildSentence",
+          "english": "My weakness is that I talk too much.",
+          "tiles": [
+            "je",
+            "que",
+            "c'est",
+            "parle",
+            "défaut",
+            "mon",
+            "trop"
+          ],
+          "answer": "Mon défaut, c'est que je parle trop.",
+          "itemId": "un-defaut"
+        },
+        {
+          "id": "b1-u07-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle est capables de tout faire.",
+          "answer": "Elle est capable de tout faire.",
+          "options": [
+            "capacité",
+            "capablent",
+            "capable"
+          ],
+          "why": "One person: capable, with no s.",
+          "itemId": "etre-capable-de"
+        },
+        {
+          "id": "b1-u07-l3-e33",
+          "type": "fillGap",
+          "prompt": "Vous devrez vous ___ à de nouveaux horaires.",
+          "answer": "adapter",
+          "options": [
+            "adapter",
+            "adaptez",
+            "progresser"
+          ],
+          "itemId": "sadapter"
+        },
+        {
+          "id": "b1-u07-l3-e34",
+          "type": "translate",
+          "english": "I'm always punctual.",
+          "answer": "Je suis toujours ponctuel.",
+          "alsoCorrect": [
+            "Je suis toujours ponctuelle.",
+            "Je suis toujours à l'heure."
+          ],
+          "itemId": "ponctuel"
+        },
+        {
+          "id": "b1-u07-l3-e35",
+          "type": "buildSentence",
+          "english": "She has made a lot of progress in six months.",
+          "tiles": [
+            "elle",
+            "en",
+            "a",
+            "six",
+            "mois",
+            "beaucoup",
+            "progressé"
+          ],
+          "answer": "Elle a beaucoup progressé en six mois.",
+          "alsoCorrect": [
+            "En six mois, elle a beaucoup progressé."
+          ],
+          "itemId": "progresser"
+        },
+        {
+          "id": "b1-u07-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je m'organisez bien.",
+          "answer": "Je m'organise bien.",
+          "options": [
+            "m'organises",
+            "m'organiser",
+            "m'organise"
+          ],
+          "why": "With je, the verb ends in -e: je m'organise.",
+          "itemId": "sorganiser"
+        },
+        {
+          "id": "b1-u07-l3-e37",
+          "type": "fillGap",
+          "prompt": "Parlez-moi de vos ___ : que savez-vous faire ?",
+          "answer": "compétences",
+          "options": [
+            "compétences",
+            "défauts",
+            "candidats"
+          ],
+          "itemId": "une-competence"
+        },
+        {
+          "id": "b1-u07-l3-e38",
+          "type": "buildSentence",
+          "english": "We need someone independent. (casual)",
+          "tiles": [
+            "de",
+            "d'autonome",
+            "quelqu'un",
+            "on",
+            "besoin",
+            "a"
+          ],
+          "answer": "On a besoin de quelqu'un d'autonome.",
+          "itemId": "autonome"
+        },
+        {
+          "id": "b1-u07-l3-e39",
+          "type": "translate",
+          "english": "This job is stressful, but I manage my stress.",
+          "answer": "Ce travail est stressant, mais je gère mon stress.",
+          "alsoCorrect": [
+            "Ce travail est stressant, mais je gère le stress."
+          ],
+          "itemId": "le-stress"
+        },
+        {
+          "id": "b1-u07-l3-e40",
+          "type": "dictation",
+          "answer": "On progresse en faisant des erreurs.",
+          "itemId": "progresser",
+          "audio": "assets/audio/b1/u07/on_progresse_en_faisant_des_erreurs.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis capable de m'adapter à tout.",
+          "itemId": "etre-capable-de",
+          "audio": "assets/audio/b1/u07/je_suis_capable_de_madapter_a_tout.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e42",
+          "type": "sayIt",
+          "english": "I adapt easily.",
+          "answer": "Je m'adapte facilement.",
+          "itemId": "sadapter"
+        },
+        {
+          "id": "b1-u07-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon plus grand défaut ? Je suis trop curieux.",
+          "itemId": "un-defaut",
+          "audio": "assets/audio/b1/u07/mon_plus_grand_defaut_je_suis_trop_curieux.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e44",
+          "type": "sayIt",
+          "english": "You have to be well organised.",
+          "answer": "Il faut bien s'organiser.",
+          "alsoCorrect": [
+            "Il faut être bien organisé.",
+            "On doit bien s'organiser."
+          ],
+          "itemId": "sorganiser"
+        },
+        {
+          "id": "b1-u07-l3-e45",
+          "type": "sayIt",
+          "english": "What are your skills? (polite)",
+          "answer": "Quelles sont vos compétences ?",
+          "alsoCorrect": [
+            "C'est quoi, vos compétences ?"
+          ],
+          "itemId": "une-competence"
+        },
+        {
+          "id": "b1-u07-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le stress, ça se gère.",
+          "itemId": "le-stress",
+          "audio": "assets/audio/b1/u07/le_stress_ca_se_gere.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e47",
+          "type": "sayIt",
+          "english": "It's my greatest strength.",
+          "answer": "C'est ma plus grande qualité.",
+          "itemId": "une-qualite"
+        },
+        {
+          "id": "b1-u07-l3-e48",
+          "type": "sayIt",
+          "english": "Name one strength and one weakness, with an example for each.",
+          "answer": "Ma plus grande qualité, c'est… Mon défaut, c'est…",
+          "itemId": "un-defaut"
+        },
+        {
+          "id": "b1-u07-l3-e49",
+          "type": "dictation",
+          "answer": "Elle est autonome et ponctuelle.",
+          "itemId": "autonome",
+          "audio": "assets/audio/b1/u07/elle_est_autonome_et_ponctuelle.mp3"
+        },
+        {
+          "id": "b1-u07-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Votre français a bien progressé !\" What is this?",
+          "answer": "A compliment",
+          "options": [
+            "A criticism",
+            "A question",
+            "A compliment"
+          ],
+          "itemId": "progresser"
+        },
+        {
+          "id": "b1-u07-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une qualité": "A strength",
+            "Un défaut": "A weakness",
+            "Être capable de": "To be able to",
+            "S'organiser": "To get organised",
+            "Autonome": "Independent",
+            "Ponctuel": "Punctual",
+            "Une compétence": "A skill",
+            "S'adapter": "To adapt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-l4",
+      "title": "Do you have any questions?",
+      "topic": "At the interview",
+      "outcome": "You can answer and ask questions in an interview.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "parlez-moi-de-vous",
+          "type": "phrase",
+          "french": "Parlez-moi de vous",
+          "english": "Tell me about yourself",
+          "verb": "parler",
+          "pronunciation": "par-lay-mwa duh VOO",
+          "audio": "assets/audio/b1/u07/parlez_moi_de_vous.mp3",
+          "note": "The first thing they say. Keep the answer short and about work.",
+          "exampleFrench": "Alors, parlez-moi de vous.",
+          "exampleEnglish": "So, tell me about yourself."
+        },
+        {
+          "id": "en-tant-que",
+          "type": "phrase",
+          "french": "En tant que",
+          "english": "As (in the role of)",
+          "pronunciation": "ahn TAHN kuh",
+          "audio": "assets/audio/b1/u07/en_tant_que.mp3",
+          "note": "En tant que and a role, with no un or une.",
+          "exampleFrench": "J'ai travaillé en tant que serveur.",
+          "exampleEnglish": "I worked as a waiter."
+        },
+        {
+          "id": "je-minteresse-a",
+          "type": "phrase",
+          "french": "Je m'intéresse à…",
+          "english": "I'm interested in…",
+          "verb": "s'intéresser",
+          "pronunciation": "zhuh man-tay-ress ah",
+          "audio": "assets/audio/b1/u07/je_minteresse_a.mp3",
+          "note": "S'intéresser à. The question: à quoi vous intéressez-vous ?",
+          "exampleFrench": "Je m'intéresse à la photo.",
+          "exampleEnglish": "I'm interested in photography."
+        },
+        {
+          "id": "les-horaires",
+          "type": "word",
+          "french": "Les horaires",
+          "english": "The hours / The timetable",
+          "pronunciation": "lay zo-REHR",
+          "audio": "assets/audio/b1/u07/les_horaires.mp3",
+          "note": "Working hours, or the times of buses.",
+          "exampleFrench": "Quels sont les horaires ?",
+          "exampleEnglish": "What are the hours?"
+        },
+        {
+          "id": "a-plein-temps",
+          "type": "phrase",
+          "french": "À plein temps",
+          "english": "Full-time",
+          "pronunciation": "ah plan TAHN",
+          "audio": "assets/audio/b1/u07/a_plein_temps.mp3",
+          "note": "The opposite: à mi-temps, half-time.",
+          "exampleFrench": "C'est un poste à plein temps.",
+          "exampleEnglish": "It's a full-time position."
+        },
+        {
+          "id": "disponible",
+          "type": "word",
+          "french": "Disponible",
+          "english": "Available",
+          "pronunciation": "dees-poh-NEEBL",
+          "audio": "assets/audio/b1/u07/disponible.mp3",
+          "note": "For a person or a thing. Informally: dispo.",
+          "exampleFrench": "Je suis disponible dès demain.",
+          "exampleEnglish": "I'm available from tomorrow."
+        },
+        {
+          "id": "une-tache",
+          "type": "word",
+          "french": "Une tâche",
+          "english": "A task",
+          "pronunciation": "ewn TAHSH",
+          "audio": "assets/audio/b1/u07/une_tache.mp3",
+          "note": "With the hat, a task. Une tache, without it, is a stain!",
+          "exampleFrench": "Quelles seront mes tâches ?",
+          "exampleEnglish": "What will my tasks be?"
+        },
+        {
+          "id": "convaincre",
+          "type": "word",
+          "french": "Convaincre",
+          "english": "To convince",
+          "verb": "convaincre",
+          "pronunciation": "kohn-VAN-kruh",
+          "audio": "assets/audio/b1/u02/convaincre.mp3",
+          "note": "Il m'a convaincu: he convinced me.",
+          "exampleFrench": "Vous m'avez convaincu !",
+          "exampleEnglish": "You've convinced me!"
+        },
+        {
+          "id": "je-suis-pris",
+          "type": "phrase",
+          "french": "Je suis pris",
+          "english": "I got the job / I've been accepted",
+          "verb": "prendre",
+          "pronunciation": "zhuh swee PREE",
+          "audio": "assets/audio/b1/u07/je_suis_pris.mp3",
+          "note": "\"I am taken.\" A woman says prise. It can also mean \"I'm busy\".",
+          "exampleFrench": "C'est bon, je suis pris !",
+          "exampleEnglish": "It's OK, I got the job!"
+        },
+        {
+          "id": "je-vous-tiens-au-courant",
+          "type": "phrase",
+          "french": "Je vous tiens au courant",
+          "english": "I'll keep you informed",
+          "verb": "tenir",
+          "pronunciation": "zhuh voo tyan oh koo-RAHN",
+          "audio": "assets/audio/b1/u07/je_vous_tiens_au_courant.mp3",
+          "note": "From tenir. To a friend: je te tiens au courant.",
+          "exampleFrench": "On vous tient au courant.",
+          "exampleEnglish": "We'll keep you informed."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u07-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une qualité": "A strength",
+            "Un défaut": "A weakness",
+            "S'adapter": "To adapt",
+            "Autonome": "Independent",
+            "Après avoir mangé": "After eating",
+            "Puis": "Then"
+          }
+        },
+        {
+          "id": "b1-u07-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the boss like about Amina?",
+          "french": "Amina est très autonome, et en plus, elle est toujours ponctuelle.",
+          "answer": "She works alone well",
+          "options": [
+            "She works alone well",
+            "She speaks well",
+            "She's funny"
+          ],
+          "itemId": "autonome",
+          "audio": "assets/audio/b1/u07/amina_est_tres_autonome_et_en_plus_elle_est_toujours_ponctuelle.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je suis ___ de travailler sous pression.",
+          "answer": "capable",
+          "options": [
+            "qualité",
+            "compétence",
+            "capable"
+          ],
+          "itemId": "etre-capable-de"
+        },
+        {
+          "id": "b1-u07-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Merci d'être venu. On vous tient au courant.\" What will happen?",
+          "answer": "They'll contact you later",
+          "options": [
+            "You start today",
+            "You got the job",
+            "They'll contact you later"
+          ],
+          "itemId": "je-vous-tiens-au-courant"
+        },
+        {
+          "id": "b1-u07-l4-e5",
+          "type": "wordCard",
+          "itemId": "parlez-moi-de-vous"
+        },
+        {
+          "id": "b1-u07-l4-e6",
+          "type": "shadowing",
+          "french": "Parlez-moi de vous",
+          "itemId": "parlez-moi-de-vous",
+          "audio": "assets/audio/b1/u07/parlez_moi_de_vous.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e7",
+          "type": "wordCard",
+          "itemId": "en-tant-que"
+        },
+        {
+          "id": "b1-u07-l4-e8",
+          "type": "wordCard",
+          "itemId": "je-minteresse-a"
+        },
+        {
+          "id": "b1-u07-l4-e9",
+          "type": "shadowing",
+          "french": "Je m'intéresse à…",
+          "itemId": "je-minteresse-a",
+          "audio": "assets/audio/b1/u07/je_minteresse_a.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e10",
+          "type": "wordCard",
+          "itemId": "les-horaires"
+        },
+        {
+          "id": "b1-u07-l4-e11",
+          "type": "wordCard",
+          "itemId": "a-plein-temps"
+        },
+        {
+          "id": "b1-u07-l4-e12",
+          "type": "shadowing",
+          "french": "À plein temps",
+          "itemId": "a-plein-temps",
+          "audio": "assets/audio/b1/u07/a_plein_temps.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e13",
+          "type": "wordCard",
+          "itemId": "disponible"
+        },
+        {
+          "id": "b1-u07-l4-e14",
+          "type": "wordCard",
+          "itemId": "une-tache"
+        },
+        {
+          "id": "b1-u07-l4-e15",
+          "type": "shadowing",
+          "french": "Une tâche",
+          "itemId": "une-tache",
+          "audio": "assets/audio/b1/u07/une_tache.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e16",
+          "type": "wordCard",
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u07-l4-e17",
+          "type": "wordCard",
+          "itemId": "je-suis-pris"
+        },
+        {
+          "id": "b1-u07-l4-e18",
+          "type": "shadowing",
+          "french": "Je suis pris",
+          "itemId": "je-suis-pris",
+          "audio": "assets/audio/b1/u07/je_suis_pris.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e19",
+          "type": "wordCard",
+          "itemId": "je-vous-tiens-au-courant"
+        },
+        {
+          "id": "b1-u07-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he say about his experience?",
+          "french": "J'ai travaillé pendant cinq ans en tant que chauffeur.",
+          "answer": "He was a driver",
+          "options": [
+            "He was a guide",
+            "He was a driver",
+            "He was a cook"
+          ],
+          "itemId": "en-tant-que",
+          "audio": "assets/audio/b1/u07/jai_travaille_pendant_cinq_ans_en_tant_que_chauffeur.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je vous tiens au courant": "I'll keep you informed",
+            "Disponible": "Available",
+            "Une tâche": "A task",
+            "Convaincre": "To convince",
+            "À plein temps": "Full-time"
+          }
+        },
+        {
+          "id": "b1-u07-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "It's the start of the interview. What does Monsieur Delmas say?",
+          "answer": "Parlez-moi de vous.",
+          "options": [
+            "Je suis pris.",
+            "Parlez-moi de vous.",
+            "Vous êtes disponible hier ?"
+          ],
+          "itemId": "parlez-moi-de-vous"
+        },
+        {
+          "id": "b1-u07-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "When can she start?",
+          "french": "Je suis disponible à partir du premier mars.",
+          "answer": "On 1 March",
+          "options": [
+            "On 1 March",
+            "On 1 May",
+            "Tomorrow"
+          ],
+          "itemId": "disponible",
+          "audio": "assets/audio/b1/u07/je_suis_disponible_a_partir_du_premier_mars.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Alors, ton entretien ? — Je suis prise !\" How did it go?",
+          "answer": "She got the job",
+          "options": [
+            "She didn't get it",
+            "She doesn't know",
+            "She got the job"
+          ],
+          "itemId": "je-suis-pris"
+        },
+        {
+          "id": "b1-u07-l4-e25",
+          "type": "match",
+          "prompt": "Match the question to the answer.",
+          "pairs": {
+            "Quels sont les horaires ?": "De neuf heures à dix-sept heures.",
+            "Vous êtes disponible quand ?": "Dès lundi.",
+            "À quoi vous intéressez-vous ?": "À la musique et aux voyages."
+          },
+          "itemId": "les-horaires"
+        },
+        {
+          "id": "b1-u07-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What kind of job is it?",
+          "french": "C'est un poste à plein temps, trente-cinq heures par semaine.",
+          "answer": "Full-time",
+          "options": [
+            "Mornings only",
+            "Full-time",
+            "Weekends only"
+          ],
+          "itemId": "a-plein-temps",
+          "audio": "assets/audio/b1/u07/cest_un_poste_a_plein_temps_trente_cinq_heures_par_semaine.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Embaucher",
+            "Convaincre",
+            "Gérer",
+            "Une tâche"
+          ],
+          "answer": "Une tâche",
+          "why": "The others are verbs.",
+          "itemId": "une-tache"
+        },
+        {
+          "id": "b1-u07-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il m'a convaincue de rester.\" Did she stay?",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u07-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he like?",
+          "french": "Je m'intéresse beaucoup à l'histoire, surtout à celle de ma région.",
+          "answer": "History",
+          "options": [
+            "Sport",
+            "History",
+            "Science"
+          ],
+          "itemId": "je-minteresse-a",
+          "audio": "assets/audio/b1/u07/je_minteresse_beaucoup_a_lhistoire_surtout_a_celle_de_ma_region.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'ai travaillé en tant ___ guide.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "comme"
+          ],
+          "itemId": "en-tant-que"
+        },
+        {
+          "id": "b1-u07-l4-e31",
+          "type": "buildSentence",
+          "english": "What are the working hours?",
+          "tiles": [
+            "horaires",
+            "les",
+            "de",
+            "sont",
+            "quels",
+            "travail"
+          ],
+          "answer": "Quels sont les horaires de travail ?",
+          "itemId": "les-horaires"
+        },
+        {
+          "id": "b1-u07-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je m'intéresse de la mode.",
+          "answer": "Je m'intéresse à la mode.",
+          "options": [
+            "en",
+            "pour",
+            "à"
+          ],
+          "why": "The phrase is s'intéresser à.",
+          "itemId": "je-minteresse-a"
+        },
+        {
+          "id": "b1-u07-l4-e33",
+          "type": "fillGap",
+          "prompt": "Je cherche un travail à ___ temps.",
+          "answer": "plein",
+          "options": [
+            "plein",
+            "tout",
+            "grand"
+          ],
+          "itemId": "a-plein-temps"
+        },
+        {
+          "id": "b1-u07-l4-e34",
+          "type": "translate",
+          "english": "I'm available on Monday.",
+          "answer": "Je suis disponible lundi.",
+          "alsoCorrect": [
+            "Je suis disponible le lundi.",
+            "Lundi, je suis disponible."
+          ],
+          "itemId": "disponible"
+        },
+        {
+          "id": "b1-u07-l4-e35",
+          "type": "buildSentence",
+          "english": "My first task was to answer the phone.",
+          "tiles": [
+            "répondre",
+            "au",
+            "première",
+            "ma",
+            "était",
+            "de",
+            "téléphone",
+            "tâche"
+          ],
+          "answer": "Ma première tâche était de répondre au téléphone.",
+          "itemId": "une-tache"
+        },
+        {
+          "id": "b1-u07-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il a convaincre son patron.",
+          "answer": "Il a convaincu son patron.",
+          "options": [
+            "convainc",
+            "convaincs",
+            "convaincu"
+          ],
+          "why": "After a, use the past form: convaincu.",
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u07-l4-e37",
+          "type": "fillGap",
+          "prompt": "On vous ___ au courant la semaine prochaine.",
+          "answer": "tient",
+          "options": [
+            "tiens",
+            "tenir",
+            "tient"
+          ],
+          "itemId": "je-vous-tiens-au-courant"
+        },
+        {
+          "id": "b1-u07-l4-e38",
+          "type": "buildSentence",
+          "english": "Tell me about yourself and your experience. (polite)",
+          "tiles": [
+            "et",
+            "de",
+            "expérience",
+            "parlez-moi",
+            "votre",
+            "de",
+            "vous"
+          ],
+          "answer": "Parlez-moi de vous et de votre expérience.",
+          "alsoCorrect": [
+            "Parlez-moi de votre expérience et de vous."
+          ],
+          "itemId": "parlez-moi-de-vous"
+        },
+        {
+          "id": "b1-u07-l4-e39",
+          "type": "translate",
+          "english": "I got the job! (use pris or prise)",
+          "answer": "Je suis pris !",
+          "alsoCorrect": [
+            "Je suis prise !"
+          ],
+          "itemId": "je-suis-pris"
+        },
+        {
+          "id": "b1-u07-l4-e40",
+          "type": "dictation",
+          "answer": "Votre expérience m'a convaincu.",
+          "itemId": "convaincre",
+          "audio": "assets/audio/b1/u07/votre_experience_ma_convaincu.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je m'intéresse à votre entreprise depuis longtemps.",
+          "itemId": "je-minteresse-a",
+          "audio": "assets/audio/b1/u07/je_minteresse_a_votre_entreprise_depuis_longtemps.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e42",
+          "type": "sayIt",
+          "english": "What will my tasks be?",
+          "answer": "Quelles seront mes tâches ?",
+          "alsoCorrect": [
+            "Quelles vont être mes tâches ?"
+          ],
+          "itemId": "une-tache"
+        },
+        {
+          "id": "b1-u07-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En tant que parent, je comprends.",
+          "itemId": "en-tant-que",
+          "audio": "assets/audio/b1/u07/en_tant_que_parent_je_comprends.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e44",
+          "type": "sayIt",
+          "english": "I'll keep you informed. (polite)",
+          "answer": "Je vous tiens au courant.",
+          "alsoCorrect": [
+            "Je vous tiendrai au courant."
+          ],
+          "itemId": "je-vous-tiens-au-courant"
+        },
+        {
+          "id": "b1-u07-l4-e45",
+          "type": "sayIt",
+          "english": "It's a full-time job.",
+          "answer": "C'est un travail à plein temps.",
+          "alsoCorrect": [
+            "C'est un poste à plein temps.",
+            "C'est un emploi à plein temps."
+          ],
+          "itemId": "a-plein-temps"
+        },
+        {
+          "id": "b1-u07-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les horaires me conviennent.",
+          "itemId": "les-horaires",
+          "audio": "assets/audio/b1/u07/les_horaires_me_conviennent.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e47",
+          "type": "sayIt",
+          "english": "Tell me about yourself. (polite)",
+          "answer": "Parlez-moi de vous.",
+          "itemId": "parlez-moi-de-vous"
+        },
+        {
+          "id": "b1-u07-l4-e48",
+          "type": "sayIt",
+          "english": "You're at the interview. \"Pourquoi vous, et pas un autre candidat ?\" Answer.",
+          "answer": "Je suis… J'ai travaillé en tant que… Je m'intéresse à…",
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u07-l4-e49",
+          "type": "dictation",
+          "answer": "Désolé, je suis pris toute la journée.",
+          "itemId": "je-suis-pris",
+          "audio": "assets/audio/b1/u07/desole_je_suis_pris_toute_la_journee.mp3"
+        },
+        {
+          "id": "b1-u07-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "Someone says \"Désolé, ce soir je suis pris.\" What do they mean?",
+          "answer": "They're busy",
+          "options": [
+            "They're tired",
+            "They're busy",
+            "They got a job"
+          ],
+          "itemId": "je-suis-pris"
+        },
+        {
+          "id": "b1-u07-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Parlez-moi de vous": "Tell me about yourself",
+            "En tant que": "As, in the role of",
+            "Je m'intéresse à…": "I'm interested in…",
+            "Les horaires": "The hours",
+            "Disponible": "Available",
+            "Je vous tiens au courant": "I'll keep you informed",
+            "Convaincre": "To convince",
+            "Je suis pris": "I got the job"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-l5",
+      "title": "The interview",
+      "outcome": "You can go through a whole job interview in French.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u07-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Postuler": "To apply",
+            "Embaucher": "To hire",
+            "Une offre": "An offer",
+            "Un poste": "A position",
+            "Un candidat": "A candidate",
+            "Un contrat": "A contract",
+            "Gérer": "To manage",
+            "Remplir": "To fill in"
+          }
+        },
+        {
+          "id": "b1-u07-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "How does the interview start?",
+          "french": "Bonjour, asseyez-vous. Parlez-moi de vous et de vos études.",
+          "answer": "With your background",
+          "options": [
+            "With a test",
+            "With your background",
+            "With the pay"
+          ],
+          "itemId": "parlez-moi-de-vous",
+          "audio": "assets/audio/b1/u07/bonjour_asseyez_vous_parlez_moi_de_vous_et_de_vos_etudes.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e3",
+          "type": "buildSentence",
+          "english": "After finishing my studies, I did an internship.",
+          "tiles": [
+            "avoir",
+            "mes",
+            "fait",
+            "stage",
+            "fini",
+            "après",
+            "j'ai",
+            "un",
+            "études"
+          ],
+          "answer": "Après avoir fini mes études, j'ai fait un stage.",
+          "alsoCorrect": [
+            "J'ai fait un stage après avoir fini mes études."
+          ],
+          "itemId": "apres-avoir"
+        },
+        {
+          "id": "b1-u07-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Je suis capable à travailler en équipe.",
+          "answer": "Je suis capable de travailler en équipe.",
+          "options": [
+            "de",
+            "pour",
+            "que"
+          ],
+          "why": "The phrase is être capable de.",
+          "itemId": "etre-capable-de"
+        },
+        {
+          "id": "b1-u07-l5-e5",
+          "type": "fillGap",
+          "prompt": "J'ai travaillé en ___ que vendeur.",
+          "answer": "tant",
+          "options": [
+            "tout",
+            "tant",
+            "temps"
+          ],
+          "itemId": "en-tant-que"
+        },
+        {
+          "id": "b1-u07-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Quel est votre plus grand défaut ?\" What does Monsieur Delmas ask for?",
+          "answer": "A weakness",
+          "options": [
+            "A strength",
+            "A skill",
+            "A weakness"
+          ],
+          "itemId": "un-defaut"
+        },
+        {
+          "id": "b1-u07-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Avant de partir": "Before leaving",
+            "Pendant que": "While",
+            "Dès que": "As soon as",
+            "Puis": "Then",
+            "Une qualité": "A strength",
+            "Une compétence": "A skill",
+            "Une tâche": "A task"
+          }
+        },
+        {
+          "id": "b1-u07-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why did you leave, he asks. What is the candidate's answer?",
+          "french": "J'ai quitté mon ancien poste parce que je voulais progresser.",
+          "answer": "To make progress",
+          "options": [
+            "To move house",
+            "To earn more",
+            "To make progress"
+          ],
+          "itemId": "quitter",
+          "audio": "assets/audio/b1/u07/jai_quitte_mon_ancien_poste_parce_que_je_voulais_progresser.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e9",
+          "type": "fillGap",
+          "prompt": "Il faut savoir s'___ à toutes les situations.",
+          "answer": "adapter",
+          "options": [
+            "adapter",
+            "adapte",
+            "adapté"
+          ],
+          "itemId": "sadapter"
+        },
+        {
+          "id": "b1-u07-l5-e10",
+          "type": "match",
+          "prompt": "Match each strength to an example.",
+          "pairs": {
+            "Ponctuel": "Je n'arrive jamais en retard.",
+            "Autonome": "Je sais travailler seul.",
+            "Organisé": "Je prépare tout la veille."
+          },
+          "itemId": "ponctuel"
+        },
+        {
+          "id": "b1-u07-l5-e11",
+          "type": "buildSentence",
+          "english": "I'm interested in this position because I love travelling.",
+          "tiles": [
+            "ce",
+            "j'adore",
+            "poste",
+            "je",
+            "m'intéresse",
+            "que",
+            "à",
+            "parce",
+            "voyager"
+          ],
+          "answer": "Je m'intéresse à ce poste parce que j'adore voyager.",
+          "alsoCorrect": [
+            "Parce que j'adore voyager, je m'intéresse à ce poste."
+          ],
+          "itemId": "je-minteresse-a"
+        },
+        {
+          "id": "b1-u07-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Après avoir arrivée à Nice, elle a trouvé un emploi.",
+          "answer": "Après être arrivée à Nice, elle a trouvé un emploi.",
+          "options": [
+            "être",
+            "été",
+            "est"
+          ],
+          "why": "Arriver takes être: après être arrivée.",
+          "itemId": "apres-etre"
+        },
+        {
+          "id": "b1-u07-l5-e13",
+          "type": "translate",
+          "english": "What are the hours?",
+          "answer": "Quels sont les horaires ?",
+          "alsoCorrect": [
+            "C'est quoi, les horaires ?"
+          ],
+          "itemId": "les-horaires"
+        },
+        {
+          "id": "b1-u07-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the job include?",
+          "french": "Vous allez gérer une petite équipe de quatre personnes.",
+          "answer": "Managing four people",
+          "options": [
+            "Working alone",
+            "Managing four people",
+            "Selling tickets"
+          ],
+          "itemId": "gerer",
+          "audio": "assets/audio/b1/u07/vous_allez_gerer_une_petite_equipe_de_quatre_personnes.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "He asks \"Vous êtes disponible quand ?\" What does he want to know?",
+          "answer": "When you can start",
+          "options": [
+            "How old you are",
+            "Where you live",
+            "When you can start"
+          ],
+          "itemId": "disponible"
+        },
+        {
+          "id": "b1-u07-l5-e16",
+          "type": "fillGap",
+          "prompt": "C'est un ___ de deux ans, avec un bon salaire.",
+          "answer": "contrat",
+          "options": [
+            "contrat",
+            "candidat",
+            "défaut"
+          ],
+          "itemId": "un-contrat"
+        },
+        {
+          "id": "b1-u07-l5-e17",
+          "type": "buildSentence",
+          "english": "I got my diploma while I was working.",
+          "tiles": [
+            "mon",
+            "pendant",
+            "diplôme",
+            "obtenu",
+            "j'ai",
+            "que",
+            "je",
+            "travaillais"
+          ],
+          "answer": "J'ai obtenu mon diplôme pendant que je travaillais.",
+          "alsoCorrect": [
+            "Pendant que je travaillais, j'ai obtenu mon diplôme."
+          ],
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u07-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Postuler": "à une offre",
+            "Signer": "un contrat",
+            "Suivre": "une formation",
+            "Remplir": "un papier"
+          },
+          "itemId": "remplir"
+        },
+        {
+          "id": "b1-u07-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Lisez tout avant de signez.",
+          "answer": "Lisez tout avant de signer.",
+          "options": [
+            "signer",
+            "signe",
+            "signé"
+          ],
+          "why": "After avant de, the verb stays whole: signer.",
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u07-l5-e20",
+          "type": "translate",
+          "english": "I have experience, and I adapt easily.",
+          "answer": "J'ai de l'expérience, et je m'adapte facilement.",
+          "itemId": "sadapter"
+        },
+        {
+          "id": "b1-u07-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of you?",
+          "french": "Franchement, vous m'avez convaincu. Vous commencez lundi !",
+          "answer": "You got the job",
+          "options": [
+            "He'll call you",
+            "He's not sure",
+            "You got the job"
+          ],
+          "itemId": "convaincre",
+          "audio": "assets/audio/b1/u07/franchement_vous_mavez_convaincu_vous_commencez_lundi.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e22",
+          "type": "match",
+          "prompt": "Match the question to the answer.",
+          "pairs": {
+            "C'est à plein temps ?": "Oui, trente-cinq heures.",
+            "Il y a combien de personnes dans l'équipe ?": "Nous sommes huit.",
+            "Quelles seront mes tâches ?": "Répondre aux clients."
+          },
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l5-e23",
+          "type": "fillGap",
+          "prompt": "Je vous tiens au ___ avant vendredi.",
+          "answer": "courant",
+          "options": [
+            "stress",
+            "poste",
+            "courant"
+          ],
+          "itemId": "je-vous-tiens-au-courant"
+        },
+        {
+          "id": "b1-u07-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Disponible",
+            "Un stage",
+            "Autonome",
+            "Ponctuel"
+          ],
+          "answer": "Un stage",
+          "why": "The others describe a person.",
+          "itemId": "un-stage"
+        },
+        {
+          "id": "b1-u07-l5-e25",
+          "type": "buildSentence",
+          "english": "The company is hiring for a full-time position.",
+          "tiles": [
+            "l'entreprise",
+            "poste",
+            "pour",
+            "plein",
+            "temps",
+            "embauche",
+            "à",
+            "un"
+          ],
+          "answer": "L'entreprise embauche pour un poste à plein temps.",
+          "itemId": "a-plein-temps"
+        },
+        {
+          "id": "b1-u07-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Il gère bien son stress.\" How is he before an interview?",
+          "answer": "Calm",
+          "options": [
+            "Panicked",
+            "Calm",
+            "Absent"
+          ],
+          "itemId": "le-stress"
+        },
+        {
+          "id": "b1-u07-l5-e27",
+          "type": "dictation",
+          "answer": "Quelles compétences avez-vous obtenues ?",
+          "itemId": "une-competence",
+          "audio": "assets/audio/b1/u07/quelles_competences_avez_vous_obtenues.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai répondu à votre offre la semaine dernière.",
+          "itemId": "une-offre",
+          "audio": "assets/audio/b1/u07/jai_repondu_a_votre_offre_la_semaine_derniere.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e29",
+          "type": "sayIt",
+          "english": "I know how to get organised.",
+          "answer": "Je sais m'organiser.",
+          "itemId": "sorganiser"
+        },
+        {
+          "id": "b1-u07-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai suivi une formation, puis j'ai postulé.",
+          "itemId": "une-formation",
+          "audio": "assets/audio/b1/u07/jai_suivi_une_formation_puis_jai_postule.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e31",
+          "type": "sayIt",
+          "english": "I like working in a team.",
+          "answer": "J'aime travailler en équipe.",
+          "itemId": "une-equipe"
+        },
+        {
+          "id": "b1-u07-l5-e32",
+          "type": "sayIt",
+          "english": "I'm independent.",
+          "answer": "Je suis autonome.",
+          "itemId": "autonome"
+        },
+        {
+          "id": "b1-u07-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est ma plus grande qualité, et mon plus grand défaut.",
+          "itemId": "une-qualite",
+          "audio": "assets/audio/b1/u07/cest_ma_plus_grande_qualite_et_mon_plus_grand_defaut.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e34",
+          "type": "sayIt",
+          "english": "I'll call you as soon as I arrive. (to a friend)",
+          "answer": "Je t'appellerai dès que j'arriverai.",
+          "alsoCorrect": [
+            "Dès que j'arriverai, je t'appellerai.",
+            "Je t'appelle dès que j'arrive."
+          ],
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u07-l5-e35",
+          "type": "sayIt",
+          "english": "I got the job! (use pris or prise)",
+          "answer": "Je suis pris !",
+          "alsoCorrect": [
+            "Je suis prise !"
+          ],
+          "itemId": "je-suis-pris"
+        },
+        {
+          "id": "b1-u07-l5-e36",
+          "type": "sayIt",
+          "english": "Monsieur Delmas says \"Vous avez des questions ?\" Ask him two.",
+          "answer": "J'aurais une question. Quels sont… ?",
+          "itemId": "une-tache"
+        },
+        {
+          "id": "b1-u07-l5-e37",
+          "type": "dictation",
+          "answer": "Vous avez beaucoup progressé, bravo !",
+          "itemId": "progresser",
+          "audio": "assets/audio/b1/u07/vous_avez_beaucoup_progresse_bravo.mp3"
+        },
+        {
+          "id": "b1-u07-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"On a embauché l'autre candidat.\" Did you get the job?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "embaucher"
+        },
+        {
+          "id": "b1-u07-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Quitter": "To leave",
+            "Obtenir": "To get, to obtain",
+            "Les études": "Studies",
+            "Convaincre": "To convince",
+            "Disponible": "Available",
+            "Progresser": "To make progress",
+            "Autonome": "Independent",
+            "Après être arrivé": "After arriving"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u07-rp",
+    "title": "The interview",
+    "setting": "An office on the fourth floor. A small company that organises trips is looking for someone, and you are the last candidate of the day.",
+    "aiRole": "Monsieur Delmas, the manager, serious at first but fair, who likes concrete examples",
+    "learnerGoal": "Introduce yourself, talk about your experience, one strength and one weakness, and ask two questions about the job.",
+    "openingLine": "Bonjour, asseyez-vous. Alors, parlez-moi un peu de vous. Pourquoi ce poste vous intéresse-t-il ?",
+    "targetPhrases": [
+      "J'ai travaillé comme…",
+      "Je suis capable de…",
+      "Après avoir fini mes études, …",
+      "Ma plus grande qualité, c'est…",
+      "J'aurais une question."
+    ],
+    "maxTurns": 8
+  }
+}
