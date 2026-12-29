@@ -82,6 +82,7 @@ flutter:
   assets:
     - assets/content/
     - assets/content/a1/
+    - assets/content/a2/
     - assets/audio/app/
     - assets/audio/a1/u01/
     - assets/audio/a1/u02/
@@ -93,6 +94,7 @@ flutter:
     - assets/audio/a1/u08/
     - assets/audio/a1/u09/
     - assets/audio/a1/u10/
+    - assets/audio/a2/u01/
     - assets/rive/
     - assets/icons/solid/
     - assets/icons/duotone/
