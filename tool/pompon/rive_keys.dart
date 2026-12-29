@@ -15,6 +15,7 @@ abstract final class RiveType {
   static const exitState = 64;
   static const transition = 65;
   static const listener = 114;
+  static const listenerAction = 487;
   static const viewModelInstanceEnum = 432;
   static const viewModel = 435;
   static const dataEnum = 438;
@@ -22,6 +23,7 @@ abstract final class RiveType {
   static const dataEnumValue = 445;
   static const dataBind = 447;
   static const bindableEnum = 474;
+  static const bindableBool = 472;
   static const comparator = 479;
   static const condition = 482;
   static const enumComparator = 485;
@@ -47,6 +49,7 @@ abstract final class RiveKey {
   static const transitionMs = 158;
   static const transitionInterpolation = 349;
   static const transitionInterpolator = 350;
+  static const listenerKind = 225;
   static const instancePropertyId = 554;
   static const viewModelName = 557;
   static const instanceEnum = 560;
