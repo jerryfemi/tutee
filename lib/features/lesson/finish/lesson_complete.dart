@@ -65,7 +65,11 @@ class _Results extends StatelessWidget {
           const SizedBox(height: AppSpace.lg),
           Text('Back for review tomorrow', style: AppText.label),
           const SizedBox(height: AppSpace.sm),
-          LessonWords(items, shown: 2),
+          LessonWords(
+            items,
+            // About one row on every screen.
+            shown: ScreenSize.of(context) == ScreenSize.phone ? 2 : 5,
+          ),
         ],
         const SizedBox(height: AppSpace.lg),
         if (onNext != null) ...[
