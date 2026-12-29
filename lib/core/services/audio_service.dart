@@ -1,22 +1,33 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:just_audio/just_audio.dart';
 
+import '../../app/theme.dart';
 import '../lip_sync/spoken_line.dart';
 import '../lip_sync/voice_pace.dart';
+import 'sound.dart';
 
-/// Plays French pronunciation.
+/// Plays French pronunciation, and the learner's own recordings.
 ///
 /// 1. If the item has a pre-generated MP3 in assets/audio/, play that
 ///    (best quality, same voice as the AI tutor).
 /// 2. Otherwise fall back to the browser's built-in French text-to-speech,
 ///    so every word has sound even before its MP3 exists.
 class AudioService {
-  AudioService();
+  AudioService([AudioPlayer? player, FlutterTts? tts])
+    : _player = player ?? AudioPlayer(),
+      _tts = tts ?? FlutterTts();
 
-  final AudioPlayer _player = AudioPlayer();
-  final FlutterTts _tts = FlutterTts();
+  final AudioPlayer _player;
+  final FlutterTts _tts;
   bool _ttsReady = false;
+
+  /// What is playing at this moment, for the play buttons. Set as soon as one
+  /// is pressed. Null when it is quiet.
+  ValueListenable<Sound?> get playing => _playing;
+  final _playing = ValueNotifier<Sound?>(null);
 
   /// What Pompon is saying at this moment, for his mouth. Null when he is
   /// quiet, and while the learner's own recording plays.
@@ -24,71 +35,117 @@ class AudioService {
   final _speaking = ValueNotifier<SpokenLine?>(null);
   final _voicePace = VoicePace();
 
+  /// Counts every play and stop. One that is no longer the latest gives up.
+  int _turn = 0;
+
   /// The learner's choice of speed: 1 is Pompon's usual one.
   double pace = 1;
 
-  /// [slow] is for hearing each sound, at the same pitch.
-  Future<void> play({
-    required String french,
-    String? assetPath,
-    bool slow = false,
-  }) async {
-    await stop();
-    if (assetPath != null) {
+  /// Plays [sound] instead of whatever was playing.
+  Future<void> play(Sound sound) async {
+    final turn = await _switchTo(sound);
+    try {
+      switch (sound) {
+        case FrenchSound():
+          await _playFrench(sound, turn);
+        case RecordedSound(:final path):
+          await _playRecording(path, turn);
+      }
+    } catch (e) {
+      debugPrint('Could not play $sound: $e');
+      _finish(turn);
+    }
+  }
+
+  Future<void> stop() => _switchTo(null);
+
+  /// Silences the last sound and makes [sound] the current one.
+  Future<int> _switchTo(Sound? sound) async {
+    final turn = ++_turn;
+    // Screens call this while they build, when buttons can't change yet.
+    await null;
+    if (turn == _turn) {
+      _speaking.value = null;
+      _playing.value = sound;
+    }
+    await _player.stop();
+    await _tts.stop();
+    return turn;
+  }
+
+  /// Back to quiet, unless something else has started since.
+  void _finish(int turn) {
+    if (turn != _turn) return;
+    _speaking.value = null;
+    _playing.value = null;
+  }
+
+  Future<void> _playFrench(FrenchSound sound, int turn) async {
+    if (sound.asset case final asset?) {
       try {
-        final speed = (slow ? 0.7 : 1) * pace;
-        final length = await _player.setAsset(assetPath);
+        final speed = (sound.slow ? 0.7 : 1) * pace; // at the same pitch
+        if (turn != _turn) return;
+        final length = await _player.setAsset(asset);
         await _player.setSpeed(speed);
-        final line = SpokenLine(
-          french: french,
+        if (turn != _turn) return;
+        _speaking.value = SpokenLine(
+          french: sound.french,
           length: (length ?? Duration.zero) * (1 / speed),
         );
-        _speaking.value = line;
         await _player.play(); // until it ends or is stopped
-        if (identical(_speaking.value, line)) _speaking.value = null;
-        return;
+        return _finish(turn);
       } catch (e) {
-        debugPrint('Audio asset missing or failed ($assetPath): $e');
+        debugPrint('Audio asset missing or failed ($asset): $e');
       }
     }
-    await _speak(french, slow: slow);
+    await _speak(sound, turn);
   }
 
-  /// Plays what RecordingService.stop returned: a file, or a blob URL in a
-  /// browser.
-  Future<void> playRecording(String path) async {
-    await stop();
-    try {
-      await _player.setSpeed(1);
-      await (kIsWeb ? _player.setUrl(path) : _player.setFilePath(path));
-      await _player.play();
-    } catch (e) {
-      debugPrint('Could not play the recording: $e');
-    }
+  Future<void> _playRecording(String path, int turn) async {
+    if (turn != _turn) return;
+    await _player.setSpeed(1);
+    await (kIsWeb ? _player.setUrl(path) : _player.setFilePath(path));
+    if (turn != _turn) return;
+    await _player.play();
+    _finish(turn);
   }
 
-  Future<void> _speak(String text, {required bool slow}) async {
+  Future<void> _speak(FrenchSound sound, int turn) async {
     if (!_ttsReady) {
       await _tts.setLanguage('fr-FR');
       await _pickFrenchVoice();
       _ttsReady = true;
     }
     // Already a little slow, for learners.
-    final rate = (slow ? 0.25 : 0.45) * pace;
+    final rate = (sound.slow ? 0.25 : 0.45) * pace;
     await _tts.setSpeechRate(rate);
-    _followVoice(text, rate);
-    await _tts.speak(text);
+    if (turn != _turn) return;
+    _followVoice(sound, rate, turn);
+    await _tts.speak(sound.french);
   }
 
-  /// Keeps [speaking] in step with the device's voice. It starts when the
-  /// sound does, so a device without a voice leaves Pompon's mouth still.
-  void _followVoice(String text, double rate) {
+  /// Keeps [speaking] and [playing] in step with the device's voice. His mouth
+  /// starts when the sound does, so a device without a voice leaves it still.
+  void _followVoice(FrenchSound sound, double rate, int turn) {
+    final text = sound.french;
     // Normal speed is 1 in browsers, but 0.5 on phones.
     final speed = kIsWeb ? rate : rate * 2;
     final time = Stopwatch();
+    // Some devices have no voice and never say so.
+    final silence = Timer(AppMotion.voiceStart, () => _finish(turn));
+
+    // The voice reports the end of the last line late, sometimes after this
+    // one was asked for. Until this one is heard, an end isn't its own.
+    void end() {
+      if (time.isRunning) _finish(turn);
+    }
+
     _tts
       ..setStartHandler(() {
+        silence.cancel();
+        if (turn != _turn) return;
         time.start();
+        _playing.value = sound;
         _speaking.value = SpokenLine(
           french: text,
           length: _voicePace.lengthOf(text, speed: speed),
@@ -99,13 +156,13 @@ class AudioService {
       })
       ..setCompletionHandler(() {
         // Null when it was stopped halfway, which says nothing about its pace.
-        if (_speaking.value != null) {
+        if (time.isRunning && _speaking.value != null) {
           _voicePace.learn(text, speed: speed, took: time.elapsed);
         }
-        _speaking.value = null;
+        end();
       })
-      ..setCancelHandler(() => _speaking.value = null)
-      ..setErrorHandler((_) => _speaking.value = null);
+      ..setCancelHandler(end)
+      ..setErrorHandler((_) => end());
   }
 
   /// Setting the language alone isn't enough on some browsers: they keep the
@@ -150,15 +207,11 @@ class AudioService {
     await _tts.setVoice(best);
   }
 
-  Future<void> stop() async {
-    await _player.stop();
-    _speaking.value = null;
-    await _tts.stop();
-  }
-
   Future<void> dispose() async {
+    _finish(++_turn);
     await _player.dispose();
     await _tts.stop();
     _speaking.dispose();
+    _playing.dispose();
   }
 }
