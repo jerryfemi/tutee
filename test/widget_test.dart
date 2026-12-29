@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/icons/app_icons.dart';
 import 'package:tutee/core/text/french_text.dart';
@@ -12,6 +13,8 @@ import 'package:tutee/core/widgets/word_chip.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/srs/sm2.dart';
 import 'package:tutee/features/dev/answer_pieces_demo.dart';
+
+import 'support/lesson_helpers.dart';
 
 Json _readJson(String path) =>
     jsonDecode(File(path).readAsStringSync()) as Json;
@@ -103,10 +106,13 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
-    await tester.pumpWidget(MaterialApp(
-      theme: AppTheme.light(),
-      home: const Scaffold(
-        body: SingleChildScrollView(child: AnswerPiecesDemo()),
+    await tester.pumpWidget(ProviderScope(
+      overrides: [audioServiceProvider.overrideWithValue(FakeAudio())],
+      child: MaterialApp(
+        theme: AppTheme.light(),
+        home: const Scaffold(
+          body: SingleChildScrollView(child: AnswerPiecesDemo()),
+        ),
       ),
     ));
 
