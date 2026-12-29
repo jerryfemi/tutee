@@ -1,0 +1,3035 @@
+{
+  "id": "b1-u06",
+  "level": "B1",
+  "number": 6,
+  "title": "What if",
+  "summary": "Dream, imagine and give advice with the conditional.",
+  "goals": [
+    "Say what you would do: je ferais, j'irais",
+    "Imagine another life: si j'étais riche…",
+    "Make polite requests and suggestions",
+    "Give advice by putting yourself in someone's place",
+    "Talk about luck and choices"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u06-l1",
+      "title": "I would like, I would go",
+      "topic": "The conditional",
+      "outcome": "You can say what you would do.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-ferais",
+          "type": "grammar",
+          "french": "Je ferais",
+          "english": "I would do / I would make",
+          "verb": "faire",
+          "pronunciation": "zhuh fuh-REH",
+          "audio": "assets/audio/b1/u06/je_ferais.mp3",
+          "note": "The conditional is easy: the start of the future (fer-) and the endings of the imparfait (-ais, -ait).",
+          "exampleFrench": "Je ferais le tour du monde.",
+          "exampleEnglish": "I'd go round the world."
+        },
+        {
+          "id": "je-serais",
+          "type": "grammar",
+          "french": "Je serais",
+          "english": "I would be",
+          "verb": "être",
+          "pronunciation": "zhuh suh-REH",
+          "audio": "assets/audio/b1/u06/je_serais.mp3",
+          "note": "Je serai is \"I will be\", je serais is \"I would be\". Many people say them the same way.",
+          "exampleFrench": "Je serais très heureux.",
+          "exampleEnglish": "I'd be very happy."
+        },
+        {
+          "id": "jaurais",
+          "type": "grammar",
+          "french": "J'aurais",
+          "english": "I would have",
+          "verb": "avoir",
+          "pronunciation": "zhoh-REH",
+          "audio": "assets/audio/b1/u06/jaurais.mp3",
+          "note": "From avoir. Tu aurais… ? is a polite way to ask for a thing.",
+          "exampleFrench": "Tu aurais un stylo ?",
+          "exampleEnglish": "Would you have a pen?"
+        },
+        {
+          "id": "jirais",
+          "type": "grammar",
+          "french": "J'irais",
+          "english": "I would go",
+          "verb": "aller",
+          "pronunciation": "zhee-REH",
+          "audio": "assets/audio/b1/u06/jirais.mp3",
+          "note": "From aller, with the same start as j'irai.",
+          "exampleFrench": "J'irais vivre au bord de la mer.",
+          "exampleEnglish": "I'd go and live by the sea."
+        },
+        {
+          "id": "on-pourrait",
+          "type": "grammar",
+          "french": "On pourrait",
+          "english": "We could",
+          "verb": "pouvoir",
+          "pronunciation": "ohn poo-REH",
+          "audio": "assets/audio/b1/u06/on_pourrait.mp3",
+          "note": "From pouvoir. The best way to suggest something.",
+          "exampleFrench": "On pourrait partir en juin.",
+          "exampleEnglish": "We could leave in June."
+        },
+        {
+          "id": "ca-serait",
+          "type": "phrase",
+          "french": "Ça serait bien",
+          "english": "That would be nice",
+          "verb": "être",
+          "pronunciation": "sah suh-reh BYAN",
+          "audio": "assets/audio/b1/u06/ca_serait_bien.mp3",
+          "note": "More formally: ce serait bien.",
+          "exampleFrench": "Ça serait bien de se revoir.",
+          "exampleEnglish": "It'd be nice to see each other again."
+        },
+        {
+          "id": "vous-voudriez",
+          "type": "grammar",
+          "french": "Vous voudriez… ?",
+          "english": "Would you like…? (polite)",
+          "verb": "vouloir",
+          "pronunciation": "voo voo-dree-YAY",
+          "audio": "assets/audio/b1/u06/vous_voudriez.mp3",
+          "note": "From vouloir, like je voudrais.",
+          "exampleFrench": "Vous voudriez un café ?",
+          "exampleEnglish": "Would you like a coffee?"
+        },
+        {
+          "id": "ils-viendraient",
+          "type": "grammar",
+          "french": "Ils viendraient",
+          "english": "They would come",
+          "verb": "venir",
+          "pronunciation": "eel vyan-DREH",
+          "audio": "assets/audio/b1/u06/ils_viendraient.mp3",
+          "note": "The -aient ending is silent after the \"eh\", as in the imparfait.",
+          "exampleFrench": "Ils viendraient avec plaisir.",
+          "exampleEnglish": "They'd come with pleasure."
+        },
+        {
+          "id": "avec-le-temps",
+          "type": "phrase",
+          "french": "Avec le temps",
+          "english": "With time / Over time",
+          "pronunciation": "ah-vek luh TAHN",
+          "audio": "assets/audio/b1/u06/avec_le_temps.mp3",
+          "note": "For things that slowly change.",
+          "exampleFrench": "Avec le temps, on oublie.",
+          "exampleEnglish": "With time, you forget."
+        },
+        {
+          "id": "le-tour",
+          "type": "phrase",
+          "french": "Le tour du monde",
+          "english": "A trip round the world",
+          "pronunciation": "luh toor dew MOHND",
+          "audio": "assets/audio/b1/u06/le_tour_du_monde.mp3",
+          "note": "Un tour is a trip or a turn. C'est mon tour: it's my turn. La tour is a tower.",
+          "exampleFrench": "Il a fait le tour du monde à vélo.",
+          "exampleEnglish": "He cycled round the world."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u06-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Réduire": "To reduce",
+            "La plupart des gens": "Most people",
+            "Une solution": "A solution",
+            "Améliorer": "To improve",
+            "Éviter": "To avoid",
+            "De plus en plus": "More and more"
+          }
+        },
+        {
+          "id": "b1-u06-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she suggest?",
+          "french": "Au lieu de prendre la voiture, on devrait utiliser les transports en commun.",
+          "answer": "Public transport",
+          "options": [
+            "A new car",
+            "Walking",
+            "Public transport"
+          ],
+          "itemId": "les-transports",
+          "audio": "assets/audio/b1/u06/au_lieu_de_prendre_la_voiture_on_devrait_utiliser_les_transports_en.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "J'ai appris le français en regarder des films.",
+          "answer": "J'ai appris le français en regardant des films.",
+          "options": [
+            "regardé",
+            "regardant",
+            "regardez"
+          ],
+          "why": "After en, use the -ant form: en regardant.",
+          "itemId": "en-faisant"
+        },
+        {
+          "id": "b1-u06-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Avec un million d'euros, je ferais le tour du monde.\" Has the person got a million?",
+          "answer": "No, it's a dream",
+          "options": [
+            "Yes",
+            "No, it's a dream"
+          ],
+          "itemId": "je-ferais"
+        },
+        {
+          "id": "b1-u06-l1-e5",
+          "type": "wordCard",
+          "itemId": "je-ferais"
+        },
+        {
+          "id": "b1-u06-l1-e6",
+          "type": "shadowing",
+          "french": "Je ferais",
+          "itemId": "je-ferais",
+          "audio": "assets/audio/b1/u06/je_ferais.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e7",
+          "type": "wordCard",
+          "itemId": "je-serais"
+        },
+        {
+          "id": "b1-u06-l1-e8",
+          "type": "wordCard",
+          "itemId": "jaurais"
+        },
+        {
+          "id": "b1-u06-l1-e9",
+          "type": "shadowing",
+          "french": "J'aurais",
+          "itemId": "jaurais",
+          "audio": "assets/audio/b1/u06/jaurais.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e10",
+          "type": "wordCard",
+          "itemId": "jirais"
+        },
+        {
+          "id": "b1-u06-l1-e11",
+          "type": "wordCard",
+          "itemId": "on-pourrait"
+        },
+        {
+          "id": "b1-u06-l1-e12",
+          "type": "shadowing",
+          "french": "On pourrait",
+          "itemId": "on-pourrait",
+          "audio": "assets/audio/b1/u06/on_pourrait.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e13",
+          "type": "wordCard",
+          "itemId": "ca-serait"
+        },
+        {
+          "id": "b1-u06-l1-e14",
+          "type": "wordCard",
+          "itemId": "vous-voudriez"
+        },
+        {
+          "id": "b1-u06-l1-e15",
+          "type": "shadowing",
+          "french": "Vous voudriez… ?",
+          "itemId": "vous-voudriez",
+          "audio": "assets/audio/b1/u06/vous_voudriez.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e16",
+          "type": "wordCard",
+          "itemId": "ils-viendraient"
+        },
+        {
+          "id": "b1-u06-l1-e17",
+          "type": "wordCard",
+          "itemId": "avec-le-temps"
+        },
+        {
+          "id": "b1-u06-l1-e18",
+          "type": "shadowing",
+          "french": "Avec le temps",
+          "itemId": "avec-le-temps",
+          "audio": "assets/audio/b1/u06/avec_le_temps.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e19",
+          "type": "wordCard",
+          "itemId": "le-tour"
+        },
+        {
+          "id": "b1-u06-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where would he live?",
+          "french": "Moi, j'irais vivre à la montagne, loin de tout.",
+          "answer": "In the mountains",
+          "options": [
+            "In a big town",
+            "By the sea",
+            "In the mountains"
+          ],
+          "itemId": "jirais",
+          "audio": "assets/audio/b1/u06/moi_jirais_vivre_a_la_montagne_loin_de_tout.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je ferais": "I would do",
+            "Je serais": "I would be",
+            "J'aurais": "I would have",
+            "On pourrait": "We could",
+            "Ils viendraient": "They would come"
+          }
+        },
+        {
+          "id": "b1-u06-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You want to suggest a picnic, politely. What do you say?",
+          "answer": "On pourrait faire un pique-nique.",
+          "options": [
+            "On pourrait faire un pique-nique.",
+            "Il faut faire un pique-nique.",
+            "On a fait un pique-nique."
+          ],
+          "itemId": "on-pourrait"
+        },
+        {
+          "id": "b1-u06-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she ask for?",
+          "french": "Excuse-moi, tu aurais une minute ?",
+          "answer": "A minute",
+          "options": [
+            "A coin",
+            "A pen",
+            "A minute"
+          ],
+          "itemId": "jaurais",
+          "audio": "assets/audio/b1/u06/excuse_moi_tu_aurais_une_minute.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je serai là\" or \"Je serais là\": which one is a promise?",
+          "answer": "Je serai là.",
+          "options": [
+            "Je serai là.",
+            "Je serais là."
+          ],
+          "itemId": "je-serais"
+        },
+        {
+          "id": "b1-u06-l1-e25",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Je": "ferais un gâteau",
+            "Vous": "voudriez un verre",
+            "Ils": "viendraient demain",
+            "Nous": "pourrions sortir"
+          },
+          "itemId": "ils-viendraient"
+        },
+        {
+          "id": "b1-u06-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the waiter ask?",
+          "french": "Vous voudriez une table à l'intérieur ou en terrasse ?",
+          "answer": "Inside or outside",
+          "options": [
+            "Inside or outside",
+            "Two or four people",
+            "Now or later"
+          ],
+          "itemId": "vous-voudriez",
+          "audio": "assets/audio/b1/u06/vous_voudriez_une_table_a_linterieur_ou_en_terrasse.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "J'irais",
+            "Avec le temps",
+            "On pourrait",
+            "Je serais"
+          ],
+          "answer": "Avec le temps",
+          "why": "The others are verbs.",
+          "itemId": "avec-le-temps"
+        },
+        {
+          "id": "b1-u06-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Elle a fait le tour du monde.\" How far did she go?",
+          "answer": "All around the world",
+          "options": [
+            "Up a tower",
+            "All around the world",
+            "Around the block"
+          ],
+          "itemId": "le-tour"
+        },
+        {
+          "id": "b1-u06-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of the idea?",
+          "french": "Un week-end à la mer ? Oh oui, ça serait bien !",
+          "answer": "He likes it",
+          "options": [
+            "He can't go",
+            "He doesn't like it",
+            "He likes it"
+          ],
+          "itemId": "ca-serait",
+          "audio": "assets/audio/b1/u06/un_week_end_a_la_mer_oh_oui_ca_serait_bien.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e30",
+          "type": "fillGap",
+          "prompt": "Avec plus de temps, je ___ du sport.",
+          "answer": "ferais",
+          "options": [
+            "faisais",
+            "fais",
+            "ferais"
+          ],
+          "itemId": "je-ferais"
+        },
+        {
+          "id": "b1-u06-l1-e31",
+          "type": "buildSentence",
+          "english": "We could go to the cinema tonight. (casual)",
+          "tiles": [
+            "on",
+            "aller",
+            "ce",
+            "pourrait",
+            "cinéma",
+            "au",
+            "soir"
+          ],
+          "answer": "On pourrait aller au cinéma ce soir.",
+          "alsoCorrect": [
+            "Ce soir, on pourrait aller au cinéma."
+          ],
+          "itemId": "on-pourrait"
+        },
+        {
+          "id": "b1-u06-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu aurait un euro, s'il te plaît ?",
+          "answer": "Tu aurais un euro, s'il te plaît ?",
+          "options": [
+            "aurais",
+            "auront",
+            "auriez"
+          ],
+          "why": "With tu, the ending is -ais: tu aurais.",
+          "itemId": "jaurais"
+        },
+        {
+          "id": "b1-u06-l1-e33",
+          "type": "fillGap",
+          "prompt": "___-vous un peu plus de thé, Madame ?",
+          "answer": "Voudriez",
+          "options": [
+            "Voulu",
+            "Voudriez",
+            "Voudrais"
+          ],
+          "itemId": "vous-voudriez"
+        },
+        {
+          "id": "b1-u06-l1-e34",
+          "type": "translate",
+          "english": "That would be nice!",
+          "answer": "Ça serait bien !",
+          "alsoCorrect": [
+            "Ce serait bien !",
+            "Ça serait sympa !",
+            "Ce serait sympa !"
+          ],
+          "itemId": "ca-serait"
+        },
+        {
+          "id": "b1-u06-l1-e35",
+          "type": "buildSentence",
+          "english": "I'd go and live by the sea.",
+          "tiles": [
+            "de",
+            "mer",
+            "j'irais",
+            "au",
+            "vivre",
+            "la",
+            "bord"
+          ],
+          "answer": "J'irais vivre au bord de la mer.",
+          "itemId": "jirais"
+        },
+        {
+          "id": "b1-u06-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mes parents viendrait avec nous.",
+          "answer": "Mes parents viendraient avec nous.",
+          "options": [
+            "viendraient",
+            "viendriez",
+            "viendrais"
+          ],
+          "why": "Several people: ils viendraient. It sounds the same.",
+          "itemId": "ils-viendraient"
+        },
+        {
+          "id": "b1-u06-l1-e37",
+          "type": "fillGap",
+          "prompt": "Avec le ___, tout devient plus facile.",
+          "answer": "temps",
+          "options": [
+            "tour",
+            "monde",
+            "temps"
+          ],
+          "itemId": "avec-le-temps"
+        },
+        {
+          "id": "b1-u06-l1-e38",
+          "type": "buildSentence",
+          "english": "My dream is to go round the world.",
+          "tiles": [
+            "mon",
+            "c'est",
+            "monde",
+            "de",
+            "tour",
+            "du",
+            "rêve",
+            "le",
+            "faire"
+          ],
+          "answer": "Mon rêve, c'est de faire le tour du monde.",
+          "itemId": "le-tour"
+        },
+        {
+          "id": "b1-u06-l1-e39",
+          "type": "translate",
+          "english": "I would be happy.",
+          "answer": "Je serais heureux.",
+          "alsoCorrect": [
+            "Je serais heureuse.",
+            "Je serais content.",
+            "Je serais contente."
+          ],
+          "itemId": "je-serais"
+        },
+        {
+          "id": "b1-u06-l1-e40",
+          "type": "dictation",
+          "answer": "On pourrait faire le tour du quartier.",
+          "itemId": "le-tour",
+          "audio": "assets/audio/b1/u06/on_pourrait_faire_le_tour_du_quartier.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu aurais cinq minutes ?",
+          "itemId": "jaurais",
+          "audio": "assets/audio/b1/u06/tu_aurais_cinq_minutes.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e42",
+          "type": "sayIt",
+          "english": "We could go out. (casual)",
+          "answer": "On pourrait sortir.",
+          "itemId": "on-pourrait"
+        },
+        {
+          "id": "b1-u06-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ferais tout pour toi.",
+          "itemId": "je-ferais",
+          "audio": "assets/audio/b1/u06/je_ferais_tout_pour_toi.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e44",
+          "type": "sayIt",
+          "english": "I'd go with you. (to a friend)",
+          "answer": "J'irais avec toi.",
+          "itemId": "jirais"
+        },
+        {
+          "id": "b1-u06-l1-e45",
+          "type": "sayIt",
+          "english": "Would you like a coffee? (polite)",
+          "answer": "Vous voudriez un café ?",
+          "alsoCorrect": [
+            "Voudriez-vous un café ?",
+            "Est-ce que vous voudriez un café ?"
+          ],
+          "itemId": "vous-voudriez"
+        },
+        {
+          "id": "b1-u06-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça serait bien, ils viendraient aussi.",
+          "itemId": "ils-viendraient",
+          "audio": "assets/audio/b1/u06/ca_serait_bien_ils_viendraient_aussi.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e47",
+          "type": "sayIt",
+          "english": "It'd be nice.",
+          "answer": "Ça serait bien.",
+          "alsoCorrect": [
+            "Ce serait bien.",
+            "Ça serait sympa.",
+            "Ce serait sympa."
+          ],
+          "itemId": "ca-serait"
+        },
+        {
+          "id": "b1-u06-l1-e48",
+          "type": "sayIt",
+          "english": "You have one free year and all the money you need. What would you do?",
+          "answer": "Je ferais… J'irais…",
+          "itemId": "je-ferais"
+        },
+        {
+          "id": "b1-u06-l1-e49",
+          "type": "dictation",
+          "answer": "Je serais plus calme à la campagne.",
+          "itemId": "je-serais",
+          "audio": "assets/audio/b1/u06/je_serais_plus_calme_a_la_campagne.mp3"
+        },
+        {
+          "id": "b1-u06-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Avec le temps, il a changé.\" Did he change in one day?",
+          "answer": "No, slowly",
+          "options": [
+            "Yes, overnight",
+            "No, slowly"
+          ],
+          "itemId": "avec-le-temps"
+        },
+        {
+          "id": "b1-u06-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je ferais": "I would do",
+            "Je serais": "I would be",
+            "J'aurais": "I would have",
+            "J'irais": "I would go",
+            "On pourrait": "We could",
+            "Ça serait bien": "That would be nice",
+            "Avec le temps": "With time",
+            "Le tour du monde": "A trip round the world"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-l2",
+      "title": "If I were rich",
+      "topic": "If…",
+      "outcome": "You can imagine another life with si.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "si-jetais",
+          "type": "phrase",
+          "french": "Si j'étais riche",
+          "english": "If I were rich",
+          "verb": "être",
+          "pronunciation": "see zhay-teh REESH",
+          "audio": "assets/audio/b1/u06/si_jetais_riche.mp3",
+          "note": "After si, use the imparfait. The conditional goes in the other half, never after si.",
+          "exampleFrench": "Si j'étais riche, j'aurais un bateau.",
+          "exampleEnglish": "If I were rich, I'd have a boat."
+        },
+        {
+          "id": "si-javais",
+          "type": "phrase",
+          "french": "Si j'avais le temps",
+          "english": "If I had the time",
+          "verb": "avoir",
+          "pronunciation": "see zha-veh luh TAHN",
+          "audio": "assets/audio/b1/u06/si_javais_le_temps.mp3",
+          "note": "The same pattern with avoir.",
+          "exampleFrench": "Si j'avais le temps, je lirais plus.",
+          "exampleEnglish": "If I had the time, I'd read more."
+        },
+        {
+          "id": "si-tu-pouvais",
+          "type": "phrase",
+          "french": "Si tu pouvais…",
+          "english": "If you could…",
+          "verb": "pouvoir",
+          "pronunciation": "see tew poo-VEH",
+          "audio": "assets/audio/b1/u06/si_tu_pouvais.mp3",
+          "note": "Pouvoir in the imparfait.",
+          "exampleFrench": "Si tu pouvais choisir, tu irais où ?",
+          "exampleEnglish": "If you could choose, where would you go?"
+        },
+        {
+          "id": "riche",
+          "type": "word",
+          "french": "Riche",
+          "english": "Rich",
+          "pronunciation": "reesh",
+          "audio": "assets/audio/b1/u06/riche.mp3",
+          "note": "Its opposite is pauvre, which you know from le pauvre !",
+          "exampleFrench": "Il est devenu riche très jeune.",
+          "exampleEnglish": "He became rich very young."
+        },
+        {
+          "id": "imaginer",
+          "type": "word",
+          "french": "Imaginer",
+          "english": "To imagine",
+          "verb": "imaginer",
+          "pronunciation": "ee-ma-zhee-NAY",
+          "audio": "assets/audio/b1/u06/imaginer.mp3",
+          "note": "As an order, to start a dream: Imagine !",
+          "exampleFrench": "Imagine une ville sans voitures.",
+          "exampleEnglish": "Imagine a town without cars."
+        },
+        {
+          "id": "vivre",
+          "type": "word",
+          "french": "Vivre",
+          "english": "To live",
+          "verb": "vivre",
+          "pronunciation": "VEE-vruh",
+          "audio": "assets/audio/b1/u06/vivre.mp3",
+          "note": "Vivre is about life, habiter about the address. Je vis, il vit, ils vivent.",
+          "exampleFrench": "Je voudrais vivre à l'étranger.",
+          "exampleEnglish": "I'd like to live abroad."
+        },
+        {
+          "id": "un-bateau",
+          "type": "word",
+          "french": "Un bateau",
+          "english": "A boat",
+          "pronunciation": "uhn ba-TOH",
+          "audio": "assets/audio/b1/u06/un_bateau.mp3",
+          "note": "Several: des bateaux.",
+          "exampleFrench": "On est partis en bateau.",
+          "exampleEnglish": "We left by boat."
+        },
+        {
+          "id": "un-choix",
+          "type": "word",
+          "french": "Un choix",
+          "english": "A choice",
+          "pronunciation": "uhn SHWAH",
+          "audio": "assets/audio/b1/u06/un_choix.mp3",
+          "note": "The x is always there, and always silent. The verb is choisir.",
+          "exampleFrench": "Tu n'as pas le choix.",
+          "exampleEnglish": "You have no choice."
+        },
+        {
+          "id": "choisir",
+          "type": "word",
+          "french": "Choisir",
+          "english": "To choose",
+          "verb": "choisir",
+          "pronunciation": "shwa-ZEER",
+          "audio": "assets/audio/b1/u06/choisir.mp3",
+          "note": "Like finir: je choisis, nous choisissons.",
+          "exampleFrench": "C'est difficile de choisir.",
+          "exampleEnglish": "It's hard to choose."
+        },
+        {
+          "id": "devenir",
+          "type": "word",
+          "french": "Devenir",
+          "english": "To become",
+          "verb": "devenir",
+          "pronunciation": "duh-vuh-NEER",
+          "audio": "assets/audio/b1/u06/devenir.mp3",
+          "note": "You know je suis devenu. With si: si tu devenais célèbre…",
+          "exampleFrench": "Elle veut devenir pilote.",
+          "exampleEnglish": "She wants to become a pilot."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u06-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je ferais": "I would do",
+            "J'irais": "I would go",
+            "On pourrait": "We could",
+            "J'aurais": "I would have",
+            "Avec le temps": "With time",
+            "Bruyant": "Noisy"
+          }
+        },
+        {
+          "id": "b1-u06-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What would they do?",
+          "french": "Avec une voiture, on pourrait voir la mer tous les week-ends.",
+          "answer": "See the sea",
+          "options": [
+            "Work more",
+            "Sell the car",
+            "See the sea"
+          ],
+          "itemId": "on-pourrait",
+          "audio": "assets/audio/b1/u06/avec_une_voiture_on_pourrait_voir_la_mer_tous_les_week_ends.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e3",
+          "type": "fillGap",
+          "prompt": "Vous ___ un verre d'eau ?",
+          "answer": "voudriez",
+          "options": [
+            "voudrais",
+            "voudraient",
+            "voudriez"
+          ],
+          "itemId": "vous-voudriez"
+        },
+        {
+          "id": "b1-u06-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Si j'étais riche, je ne travaillerais plus.\" Is this person rich?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "si-jetais"
+        },
+        {
+          "id": "b1-u06-l2-e5",
+          "type": "wordCard",
+          "itemId": "si-jetais"
+        },
+        {
+          "id": "b1-u06-l2-e6",
+          "type": "shadowing",
+          "french": "Si j'étais riche",
+          "itemId": "si-jetais",
+          "audio": "assets/audio/b1/u06/si_jetais_riche.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e7",
+          "type": "wordCard",
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u06-l2-e8",
+          "type": "wordCard",
+          "itemId": "si-tu-pouvais"
+        },
+        {
+          "id": "b1-u06-l2-e9",
+          "type": "shadowing",
+          "french": "Si tu pouvais…",
+          "itemId": "si-tu-pouvais",
+          "audio": "assets/audio/b1/u06/si_tu_pouvais.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e10",
+          "type": "wordCard",
+          "itemId": "riche"
+        },
+        {
+          "id": "b1-u06-l2-e11",
+          "type": "wordCard",
+          "itemId": "imaginer"
+        },
+        {
+          "id": "b1-u06-l2-e12",
+          "type": "shadowing",
+          "french": "Imaginer",
+          "itemId": "imaginer",
+          "audio": "assets/audio/b1/u06/imaginer.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e13",
+          "type": "wordCard",
+          "itemId": "vivre"
+        },
+        {
+          "id": "b1-u06-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-bateau"
+        },
+        {
+          "id": "b1-u06-l2-e15",
+          "type": "shadowing",
+          "french": "Un bateau",
+          "itemId": "un-bateau",
+          "audio": "assets/audio/b1/u06/un_bateau.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-choix"
+        },
+        {
+          "id": "b1-u06-l2-e17",
+          "type": "wordCard",
+          "itemId": "choisir"
+        },
+        {
+          "id": "b1-u06-l2-e18",
+          "type": "shadowing",
+          "french": "Choisir",
+          "itemId": "choisir",
+          "audio": "assets/audio/b1/u06/choisir.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e19",
+          "type": "wordCard",
+          "itemId": "devenir"
+        },
+        {
+          "id": "b1-u06-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What would she do with more time?",
+          "french": "Si j'avais le temps, j'apprendrais à jouer du piano.",
+          "answer": "Learn the piano",
+          "options": [
+            "Sleep more",
+            "Learn the piano",
+            "See her friends"
+          ],
+          "itemId": "si-javais",
+          "audio": "assets/audio/b1/u06/si_javais_le_temps_japprendrais_a_jouer_du_piano.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Si tu pouvais…": "If you could…",
+            "Imaginer": "To imagine",
+            "Vivre": "To live",
+            "Un choix": "A choice",
+            "Devenir": "To become"
+          }
+        },
+        {
+          "id": "b1-u06-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Which half has the imparfait?",
+          "answer": "The half with si",
+          "options": [
+            "The half with si",
+            "Both halves",
+            "The other half"
+          ],
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u06-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What would she choose?",
+          "french": "Si je pouvais choisir, je vivrais dans une petite maison près d'un lac.",
+          "answer": "A small house",
+          "options": [
+            "A big flat",
+            "A boat",
+            "A small house"
+          ],
+          "itemId": "choisir",
+          "audio": "assets/audio/b1/u06/si_je_pouvais_choisir_je_vivrais_dans_une_petite_maison_pres_dun_lac.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "It goes on the sea, and it isn't a plane. What is it?",
+          "answer": "Un bateau",
+          "options": [
+            "Un train",
+            "Un choix",
+            "Un bateau"
+          ],
+          "itemId": "un-bateau"
+        },
+        {
+          "id": "b1-u06-l2-e25",
+          "type": "match",
+          "prompt": "Match each if to its answer.",
+          "pairs": {
+            "Si j'étais riche,": "j'achèterais un bateau.",
+            "Si j'avais faim,": "je mangerais.",
+            "Si tu venais,": "on s'amuserait."
+          },
+          "itemId": "si-jetais"
+        },
+        {
+          "id": "b1-u06-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Can he stay?",
+          "french": "Je n'ai pas le choix, il faut que je parte.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "un-choix",
+          "audio": "assets/audio/b1/u06/je_nai_pas_le_choix_il_faut_que_je_parte.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Choisir",
+            "Riche",
+            "Devenir",
+            "Vivre"
+          ],
+          "answer": "Riche",
+          "why": "The others are verbs.",
+          "itemId": "riche"
+        },
+        {
+          "id": "b1-u06-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Imagine : plus d'école !\" What does Zoé want you to do?",
+          "answer": "Dream a little",
+          "options": [
+            "Dream a little",
+            "Close the book",
+            "Go to school"
+          ],
+          "itemId": "imaginer"
+        },
+        {
+          "id": "b1-u06-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the boy want to be?",
+          "french": "Quand je serai grand, je veux devenir médecin, comme maman.",
+          "answer": "A doctor",
+          "options": [
+            "A doctor",
+            "A teacher",
+            "A pilot"
+          ],
+          "itemId": "devenir",
+          "audio": "assets/audio/b1/u06/quand_je_serai_grand_je_veux_devenir_medecin_comme_maman.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e30",
+          "type": "fillGap",
+          "prompt": "Si j'___ des ailes, je volerais.",
+          "answer": "avais",
+          "options": [
+            "aurais",
+            "aurai",
+            "avais"
+          ],
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u06-l2-e31",
+          "type": "buildSentence",
+          "english": "If I were rich, I would buy a boat.",
+          "tiles": [
+            "j'étais",
+            "si",
+            "j'achèterais",
+            "un",
+            "bateau",
+            "riche"
+          ],
+          "answer": "Si j'étais riche, j'achèterais un bateau.",
+          "alsoCorrect": [
+            "J'achèterais un bateau si j'étais riche."
+          ],
+          "itemId": "un-bateau"
+        },
+        {
+          "id": "b1-u06-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Si on serait riches, on voyagerait.",
+          "answer": "Si on était riches, on voyagerait.",
+          "options": [
+            "sera",
+            "était",
+            "étaient"
+          ],
+          "why": "After si, never the conditional: si on était.",
+          "itemId": "si-jetais"
+        },
+        {
+          "id": "b1-u06-l2-e33",
+          "type": "fillGap",
+          "prompt": "Si tu ___ choisir, tu vivrais où ?",
+          "answer": "pouvais",
+          "options": [
+            "peux",
+            "pourrais",
+            "pouvais"
+          ],
+          "itemId": "si-tu-pouvais"
+        },
+        {
+          "id": "b1-u06-l2-e34",
+          "type": "translate",
+          "english": "You have the choice. (to a friend)",
+          "answer": "Tu as le choix.",
+          "itemId": "un-choix"
+        },
+        {
+          "id": "b1-u06-l2-e35",
+          "type": "buildSentence",
+          "english": "Imagine a world without the internet!",
+          "tiles": [
+            "un",
+            "sans",
+            "imagine",
+            "Internet",
+            "monde"
+          ],
+          "answer": "Imagine un monde sans Internet !",
+          "itemId": "imaginer"
+        },
+        {
+          "id": "b1-u06-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle voudrait devient actrice.",
+          "answer": "Elle voudrait devenir actrice.",
+          "options": [
+            "devenait",
+            "devenue",
+            "devenir"
+          ],
+          "why": "After voudrait, the verb stays whole: devenir.",
+          "itemId": "devenir"
+        },
+        {
+          "id": "b1-u06-l2-e37",
+          "type": "fillGap",
+          "prompt": "C'est difficile de ___ entre les deux.",
+          "answer": "choisir",
+          "options": [
+            "choisis",
+            "choisir",
+            "choix"
+          ],
+          "itemId": "choisir"
+        },
+        {
+          "id": "b1-u06-l2-e38",
+          "type": "buildSentence",
+          "english": "I'd like to live abroad for a year.",
+          "tiles": [
+            "à",
+            "an",
+            "un",
+            "pendant",
+            "vivre",
+            "l'étranger",
+            "je",
+            "voudrais"
+          ],
+          "answer": "Je voudrais vivre à l'étranger pendant un an.",
+          "alsoCorrect": [
+            "Je voudrais vivre pendant un an à l'étranger."
+          ],
+          "itemId": "vivre"
+        },
+        {
+          "id": "b1-u06-l2-e39",
+          "type": "translate",
+          "english": "He's rich, but he isn't happy.",
+          "answer": "Il est riche, mais il n'est pas heureux.",
+          "itemId": "riche"
+        },
+        {
+          "id": "b1-u06-l2-e40",
+          "type": "dictation",
+          "answer": "Si j'avais le choix, je resterais ici.",
+          "itemId": "si-javais",
+          "audio": "assets/audio/b1/u06/si_javais_le_choix_je_resterais_ici.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Si j'étais toi, je dirais oui.",
+          "itemId": "si-jetais",
+          "audio": "assets/audio/b1/u06/si_jetais_toi_je_dirais_oui.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e42",
+          "type": "sayIt",
+          "english": "If I had the time…",
+          "answer": "Si j'avais le temps…",
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u06-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Si tu pouvais devenir célèbre, tu le ferais ?",
+          "itemId": "si-tu-pouvais",
+          "audio": "assets/audio/b1/u06/si_tu_pouvais_devenir_celebre_tu_le_ferais.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e44",
+          "type": "sayIt",
+          "english": "I have no choice.",
+          "answer": "Je n'ai pas le choix.",
+          "alsoCorrect": [
+            "J'ai pas le choix."
+          ],
+          "itemId": "un-choix"
+        },
+        {
+          "id": "b1-u06-l2-e45",
+          "type": "sayIt",
+          "english": "I'd like to live by the sea.",
+          "answer": "Je voudrais vivre au bord de la mer.",
+          "alsoCorrect": [
+            "J'aimerais vivre au bord de la mer.",
+            "Je voudrais vivre près de la mer."
+          ],
+          "itemId": "vivre"
+        },
+        {
+          "id": "b1-u06-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Imagine un bateau rien que pour nous.",
+          "itemId": "imaginer",
+          "audio": "assets/audio/b1/u06/imagine_un_bateau_rien_que_pour_nous.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e47",
+          "type": "sayIt",
+          "english": "It's hard to choose.",
+          "answer": "C'est difficile de choisir.",
+          "alsoCorrect": [
+            "C'est dur de choisir."
+          ],
+          "itemId": "choisir"
+        },
+        {
+          "id": "b1-u06-l2-e48",
+          "type": "sayIt",
+          "english": "If you could become someone else for one day, who would you choose?",
+          "answer": "Si je pouvais… je serais…",
+          "itemId": "devenir"
+        },
+        {
+          "id": "b1-u06-l2-e49",
+          "type": "dictation",
+          "answer": "Il est riche, il a deux bateaux.",
+          "itemId": "un-bateau",
+          "audio": "assets/audio/b1/u06/il_est_riche_il_a_deux_bateaux.mp3"
+        },
+        {
+          "id": "b1-u06-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Si on vivait à la mer, on serait plus calmes.\" Where do they live now?",
+          "answer": "Not by the sea",
+          "options": [
+            "Not by the sea",
+            "By the sea"
+          ],
+          "itemId": "vivre"
+        },
+        {
+          "id": "b1-u06-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Si j'étais riche": "If I were rich",
+            "Si j'avais le temps": "If I had the time",
+            "Si tu pouvais…": "If you could…",
+            "Imaginer": "To imagine",
+            "Vivre": "To live",
+            "Choisir": "To choose",
+            "Un bateau": "A boat",
+            "Devenir": "To become"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-l3",
+      "title": "In your place",
+      "topic": "Advice and suggestions",
+      "outcome": "You can give advice, suggest something and plan for problems.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "a-ta-place",
+          "type": "phrase",
+          "french": "À ta place, je…",
+          "english": "If I were you, I would…",
+          "pronunciation": "ah tah PLASS zhuh",
+          "audio": "assets/audio/b1/u06/a_ta_place_je.mp3",
+          "note": "\"In your place.\" The conditional follows. Polite: à votre place.",
+          "exampleFrench": "À ta place, je dirais non.",
+          "exampleEnglish": "If I were you, I'd say no."
+        },
+        {
+          "id": "et-si",
+          "type": "phrase",
+          "french": "Et si on… ?",
+          "english": "What if we…? / How about…?",
+          "pronunciation": "ay see OHN",
+          "audio": "assets/audio/b1/u06/et_si_on.mp3",
+          "note": "The imparfait follows: Et si on partait ? Not a dream, a real suggestion.",
+          "exampleFrench": "Et si on allait danser ?",
+          "exampleEnglish": "How about going dancing?"
+        },
+        {
+          "id": "au-cas-ou",
+          "type": "phrase",
+          "french": "Au cas où",
+          "english": "Just in case",
+          "pronunciation": "oh kah OO",
+          "audio": "assets/audio/b1/u06/au_cas_ou.mp3",
+          "note": "Alone at the end, or before the conditional: au cas où il pleuvrait.",
+          "exampleFrench": "Prends un pull, au cas où.",
+          "exampleEnglish": "Take a jumper, just in case."
+        },
+        {
+          "id": "tu-ferais-mieux-de",
+          "type": "phrase",
+          "french": "Tu ferais mieux de…",
+          "english": "You'd better…",
+          "verb": "faire",
+          "pronunciation": "tew fuh-reh MYUH duh",
+          "audio": "assets/audio/b1/u06/tu_ferais_mieux_de.mp3",
+          "note": "Quite firm. Among friends.",
+          "exampleFrench": "Tu ferais mieux de dormir.",
+          "exampleEnglish": "You'd better get some sleep."
+        },
+        {
+          "id": "ca-vaut-la-peine",
+          "type": "phrase",
+          "french": "Ça vaut la peine",
+          "english": "It's worth it",
+          "verb": "valoir",
+          "pronunciation": "sah voh la PEN",
+          "audio": "assets/audio/b1/u06/ca_vaut_la_peine.mp3",
+          "note": "Also: ça vaut le coup, more familiar.",
+          "exampleFrench": "C'est loin, mais ça vaut la peine.",
+          "exampleEnglish": "It's far, but it's worth it."
+        },
+        {
+          "id": "tu-risques-de",
+          "type": "phrase",
+          "french": "Tu risques de…",
+          "english": "You might… (something bad)",
+          "verb": "risquer",
+          "pronunciation": "tew REESK duh",
+          "audio": "assets/audio/b1/u06/tu_risques_de.mp3",
+          "note": "For something that could go wrong.",
+          "exampleFrench": "Tu risques de rater ton train.",
+          "exampleEnglish": "You might miss your train."
+        },
+        {
+          "id": "sinon",
+          "type": "word",
+          "french": "Sinon",
+          "english": "Otherwise / If not",
+          "pronunciation": "see-NOHN",
+          "audio": "assets/audio/b1/u06/sinon.mp3",
+          "note": "One word, not two. It opens the second half.",
+          "exampleFrench": "Dépêche-toi, sinon on part sans toi.",
+          "exampleEnglish": "Hurry up, otherwise we'll leave without you."
+        },
+        {
+          "id": "oser",
+          "type": "word",
+          "french": "Oser",
+          "english": "To dare",
+          "verb": "oser",
+          "pronunciation": "oh-ZAY",
+          "audio": "assets/audio/b1/u06/oser.mp3",
+          "note": "A verb can follow with nothing in between: je n'ose pas demander.",
+          "exampleFrench": "Je n'ose pas lui parler.",
+          "exampleEnglish": "I don't dare to talk to him."
+        },
+        {
+          "id": "une-occasion",
+          "type": "word",
+          "french": "Une occasion",
+          "english": "An opportunity",
+          "pronunciation": "ewn o-ka-ZYOHN",
+          "audio": "assets/audio/b1/u06/une_occasion.mp3",
+          "note": "D'occasion means second-hand: une voiture d'occasion.",
+          "exampleFrench": "C'est une occasion unique !",
+          "exampleEnglish": "It's a unique opportunity!"
+        },
+        {
+          "id": "hesiter",
+          "type": "word",
+          "french": "Hésiter",
+          "english": "To hesitate",
+          "verb": "hésiter",
+          "pronunciation": "ay-zee-TAY",
+          "audio": "assets/audio/b1/u06/hesiter.mp3",
+          "note": "With entre: hésiter entre deux choses.",
+          "exampleFrench": "N'hésite pas à m'appeler.",
+          "exampleEnglish": "Don't hesitate to call me."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u06-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Si j'étais riche": "If I were rich",
+            "Un choix": "A choice",
+            "Choisir": "To choose",
+            "Devenir": "To become",
+            "On pourrait": "We could",
+            "Imaginer": "To imagine"
+          }
+        },
+        {
+          "id": "b1-u06-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Would he change his life?",
+          "french": "Même si j'étais riche, je continuerais à travailler.",
+          "answer": "No, he'd keep working",
+          "options": [
+            "Yes, he'd stop working",
+            "No, he'd keep working"
+          ],
+          "itemId": "si-jetais",
+          "audio": "assets/audio/b1/u06/meme_si_jetais_riche_je_continuerais_a_travailler.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Si on aurait une voiture, on viendrait.",
+          "answer": "Si on avait une voiture, on viendrait.",
+          "options": [
+            "aura",
+            "avait",
+            "avaient"
+          ],
+          "why": "After si, never the conditional: si on avait.",
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u06-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je ne sais pas si je dois accepter. — À ta place, je dirais oui !\" What does the friend do?",
+          "answer": "Gives advice",
+          "options": [
+            "Gives an order",
+            "Says yes for you",
+            "Gives advice"
+          ],
+          "itemId": "a-ta-place"
+        },
+        {
+          "id": "b1-u06-l3-e5",
+          "type": "wordCard",
+          "itemId": "a-ta-place"
+        },
+        {
+          "id": "b1-u06-l3-e6",
+          "type": "shadowing",
+          "french": "À ta place, je…",
+          "itemId": "a-ta-place",
+          "audio": "assets/audio/b1/u06/a_ta_place_je.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e7",
+          "type": "wordCard",
+          "itemId": "et-si"
+        },
+        {
+          "id": "b1-u06-l3-e8",
+          "type": "shadowing",
+          "french": "Et si on… ?",
+          "itemId": "et-si",
+          "audio": "assets/audio/b1/u06/et_si_on.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e9",
+          "type": "wordCard",
+          "itemId": "au-cas-ou"
+        },
+        {
+          "id": "b1-u06-l3-e10",
+          "type": "wordCard",
+          "itemId": "tu-ferais-mieux-de"
+        },
+        {
+          "id": "b1-u06-l3-e11",
+          "type": "shadowing",
+          "french": "Tu ferais mieux de…",
+          "itemId": "tu-ferais-mieux-de",
+          "audio": "assets/audio/b1/u06/tu_ferais_mieux_de.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e12",
+          "type": "wordCard",
+          "itemId": "ca-vaut-la-peine"
+        },
+        {
+          "id": "b1-u06-l3-e13",
+          "type": "wordCard",
+          "itemId": "tu-risques-de"
+        },
+        {
+          "id": "b1-u06-l3-e14",
+          "type": "shadowing",
+          "french": "Tu risques de…",
+          "itemId": "tu-risques-de",
+          "audio": "assets/audio/b1/u06/tu_risques_de.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e15",
+          "type": "wordCard",
+          "itemId": "sinon"
+        },
+        {
+          "id": "b1-u06-l3-e16",
+          "type": "wordCard",
+          "itemId": "oser"
+        },
+        {
+          "id": "b1-u06-l3-e17",
+          "type": "shadowing",
+          "french": "Oser",
+          "itemId": "oser",
+          "audio": "assets/audio/b1/u06/oser.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e18",
+          "type": "wordCard",
+          "itemId": "une-occasion"
+        },
+        {
+          "id": "b1-u06-l3-e19",
+          "type": "wordCard",
+          "itemId": "hesiter"
+        },
+        {
+          "id": "b1-u06-l3-e20",
+          "type": "shadowing",
+          "french": "Hésiter",
+          "itemId": "hesiter",
+          "audio": "assets/audio/b1/u06/hesiter.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does she suggest?",
+          "french": "Il fait trop beau pour rester ici. Et si on allait à la plage ?",
+          "answer": "Going to the beach",
+          "options": [
+            "Staying here",
+            "Coming back later",
+            "Going to the beach"
+          ],
+          "itemId": "et-si",
+          "audio": "assets/audio/b1/u06/il_fait_trop_beau_pour_rester_ici_et_si_on_allait_a_la_plage.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "À ta place, je…": "If I were you, I would…",
+            "Sinon": "Otherwise",
+            "Oser": "To dare",
+            "Hésiter": "To hesitate",
+            "Une occasion": "An opportunity"
+          }
+        },
+        {
+          "id": "b1-u06-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "The museum is far and expensive, but wonderful. What do you say?",
+          "answer": "Ça vaut la peine.",
+          "options": [
+            "Ça m'est égal.",
+            "Ça vaut la peine.",
+            "Tu risques d'y aller."
+          ],
+          "itemId": "ca-vaut-la-peine"
+        },
+        {
+          "id": "b1-u06-l3-e24",
+          "type": "listenAndChoose",
+          "prompt": "Why does he take an umbrella?",
+          "french": "Il fait beau, mais je prends un parapluie, au cas où.",
+          "answer": "In case it rains",
+          "options": [
+            "Because it's raining",
+            "To give it back",
+            "In case it rains"
+          ],
+          "itemId": "au-cas-ou",
+          "audio": "assets/audio/b1/u06/il_fait_beau_mais_je_prends_un_parapluie_au_cas_ou.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e25",
+          "type": "multipleChoice",
+          "prompt": "Your friend coughs and wants to go running in the rain. What do you say?",
+          "answer": "Tu ferais mieux de rester au lit.",
+          "options": [
+            "Tu ferais mieux de courir vite.",
+            "Tu ferais mieux de rester au lit.",
+            "Tu ferais mieux de tousser."
+          ],
+          "itemId": "tu-ferais-mieux-de"
+        },
+        {
+          "id": "b1-u06-l3-e26",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Pars maintenant,": "sinon tu vas rater ton train.",
+            "Prends de l'argent,": "au cas où.",
+            "Si tu sors sans manteau,": "tu risques de tomber malade."
+          },
+          "itemId": "tu-risques-de"
+        },
+        {
+          "id": "b1-u06-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "What is his problem?",
+          "french": "Elle me plaît beaucoup, mais je n'ose pas l'inviter.",
+          "answer": "He's too shy to ask her",
+          "options": [
+            "He doesn't like her",
+            "She said no",
+            "He's too shy to ask her"
+          ],
+          "itemId": "oser",
+          "audio": "assets/audio/b1/u06/elle_me_plait_beaucoup_mais_je_nose_pas_linviter.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Hésiter",
+            "Risquer",
+            "Oser",
+            "Une occasion"
+          ],
+          "answer": "Une occasion",
+          "why": "The others are verbs.",
+          "itemId": "une-occasion"
+        },
+        {
+          "id": "b1-u06-l3-e29",
+          "type": "multipleChoice",
+          "prompt": "\"J'hésite entre le bleu et le vert.\" What is difficult?",
+          "answer": "Choosing",
+          "options": [
+            "Choosing",
+            "Paying",
+            "Painting"
+          ],
+          "itemId": "hesiter"
+        },
+        {
+          "id": "b1-u06-l3-e30",
+          "type": "listenAndChoose",
+          "prompt": "What happens if they don't hurry?",
+          "french": "Vite, sinon le magasin va fermer !",
+          "answer": "The shop closes",
+          "options": [
+            "The shop opens",
+            "They pay more",
+            "The shop closes"
+          ],
+          "itemId": "sinon",
+          "audio": "assets/audio/b1/u06/vite_sinon_le_magasin_va_fermer.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e31",
+          "type": "fillGap",
+          "prompt": "À ta ___, j'attendrais un peu.",
+          "answer": "place",
+          "options": [
+            "place",
+            "peine",
+            "faute"
+          ],
+          "itemId": "a-ta-place"
+        },
+        {
+          "id": "b1-u06-l3-e32",
+          "type": "buildSentence",
+          "english": "How about going to the cinema tonight? (casual)",
+          "tiles": [
+            "au",
+            "ce",
+            "si",
+            "soir",
+            "allait",
+            "et",
+            "cinéma",
+            "on"
+          ],
+          "answer": "Et si on allait au cinéma ce soir ?",
+          "itemId": "et-si"
+        },
+        {
+          "id": "b1-u06-l3-e33",
+          "type": "fixTheMistake",
+          "wrong": "Tu ferais mieux à dormir.",
+          "answer": "Tu ferais mieux de dormir.",
+          "options": [
+            "que",
+            "de",
+            "pour"
+          ],
+          "why": "The phrase is tu ferais mieux de.",
+          "itemId": "tu-ferais-mieux-de"
+        },
+        {
+          "id": "b1-u06-l3-e34",
+          "type": "fillGap",
+          "prompt": "Mets ton manteau, ___ tu vas avoir froid.",
+          "answer": "sinon",
+          "options": [
+            "au cas où",
+            "sinon",
+            "même si"
+          ],
+          "itemId": "sinon"
+        },
+        {
+          "id": "b1-u06-l3-e35",
+          "type": "translate",
+          "english": "It's worth it.",
+          "answer": "Ça vaut la peine.",
+          "alsoCorrect": [
+            "Ça vaut le coup."
+          ],
+          "itemId": "ca-vaut-la-peine"
+        },
+        {
+          "id": "b1-u06-l3-e36",
+          "type": "buildSentence",
+          "english": "You might be late if you walk. (to a friend)",
+          "tiles": [
+            "d'être",
+            "marches",
+            "tu",
+            "tu",
+            "risques",
+            "en",
+            "si",
+            "retard"
+          ],
+          "answer": "Tu risques d'être en retard si tu marches.",
+          "alsoCorrect": [
+            "Si tu marches, tu risques d'être en retard."
+          ],
+          "itemId": "tu-risques-de"
+        },
+        {
+          "id": "b1-u06-l3-e37",
+          "type": "fixTheMistake",
+          "wrong": "Je n'ose pas lui demande.",
+          "answer": "Je n'ose pas lui demander.",
+          "options": [
+            "demander",
+            "demandé",
+            "demandez"
+          ],
+          "why": "After oser, the verb stays whole: demander. It sounds almost the same.",
+          "itemId": "oser"
+        },
+        {
+          "id": "b1-u06-l3-e38",
+          "type": "fillGap",
+          "prompt": "Je te donne mon numéro, au ___ où tu te perdrais.",
+          "answer": "cas",
+          "options": [
+            "cas",
+            "moment",
+            "temps"
+          ],
+          "itemId": "au-cas-ou"
+        },
+        {
+          "id": "b1-u06-l3-e39",
+          "type": "buildSentence",
+          "english": "Don't hesitate, it's a unique opportunity! (to a friend)",
+          "tiles": [
+            "n'hésite",
+            "une",
+            "pas",
+            "c'est",
+            "occasion",
+            "unique"
+          ],
+          "answer": "N'hésite pas, c'est une occasion unique !",
+          "alsoCorrect": [
+            "C'est une occasion unique, n'hésite pas !"
+          ],
+          "itemId": "une-occasion"
+        },
+        {
+          "id": "b1-u06-l3-e40",
+          "type": "translate",
+          "english": "Don't hesitate to call me. (to a friend)",
+          "answer": "N'hésite pas à m'appeler.",
+          "itemId": "hesiter"
+        },
+        {
+          "id": "b1-u06-l3-e41",
+          "type": "dictation",
+          "answer": "À ta place, je n'hésiterais pas.",
+          "itemId": "hesiter",
+          "audio": "assets/audio/b1/u06/a_ta_place_je_nhesiterais_pas.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Et si on partait demain ?",
+          "itemId": "et-si",
+          "audio": "assets/audio/b1/u06/et_si_on_partait_demain.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e43",
+          "type": "sayIt",
+          "english": "Just in case.",
+          "answer": "Au cas où.",
+          "itemId": "au-cas-ou"
+        },
+        {
+          "id": "b1-u06-l3-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À ta place, je ferais la même chose.",
+          "itemId": "a-ta-place",
+          "audio": "assets/audio/b1/u06/a_ta_place_je_ferais_la_meme_chose.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e45",
+          "type": "sayIt",
+          "english": "You'd better go home. (to a friend)",
+          "answer": "Tu ferais mieux de rentrer.",
+          "alsoCorrect": [
+            "Tu ferais mieux de rentrer chez toi."
+          ],
+          "itemId": "tu-ferais-mieux-de"
+        },
+        {
+          "id": "b1-u06-l3-e46",
+          "type": "sayIt",
+          "english": "I don't dare.",
+          "answer": "Je n'ose pas.",
+          "alsoCorrect": [
+            "J'ose pas."
+          ],
+          "itemId": "oser"
+        },
+        {
+          "id": "b1-u06-l3-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça vaut la peine d'essayer.",
+          "itemId": "ca-vaut-la-peine",
+          "audio": "assets/audio/b1/u06/ca_vaut_la_peine_dessayer.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e48",
+          "type": "sayIt",
+          "english": "Hurry up, otherwise we'll be late! (to a friend)",
+          "answer": "Dépêche-toi, sinon on va être en retard !",
+          "alsoCorrect": [
+            "Dépêche-toi, sinon on sera en retard !"
+          ],
+          "itemId": "sinon"
+        },
+        {
+          "id": "b1-u06-l3-e49",
+          "type": "sayIt",
+          "english": "A friend wants to leave a good job to become a singer. What would you do in their place?",
+          "answer": "À ta place, je…",
+          "itemId": "tu-risques-de"
+        },
+        {
+          "id": "b1-u06-l3-e50",
+          "type": "dictation",
+          "answer": "Tu risques de rater une belle occasion.",
+          "itemId": "une-occasion",
+          "audio": "assets/audio/b1/u06/tu_risques_de_rater_une_belle_occasion.mp3"
+        },
+        {
+          "id": "b1-u06-l3-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Il a acheté une moto d'occasion.\" What is the motorbike like?",
+          "answer": "Second-hand",
+          "options": [
+            "Brand new",
+            "Second-hand",
+            "Very big"
+          ],
+          "itemId": "une-occasion"
+        },
+        {
+          "id": "b1-u06-l3-e52",
+          "type": "speedRound",
+          "pairs": {
+            "À ta place, je…": "If I were you, I would…",
+            "Et si on… ?": "How about…?",
+            "Au cas où": "Just in case",
+            "Tu ferais mieux de…": "You'd better…",
+            "Ça vaut la peine": "It's worth it",
+            "Sinon": "Otherwise",
+            "Tu risques de…": "You might…",
+            "Oser": "To dare"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-l4",
+      "title": "Luck and dreams",
+      "topic": "Chance and money",
+      "outcome": "You can talk about luck, money and what matters to you.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-hasard",
+          "type": "word",
+          "french": "Le hasard",
+          "english": "Chance",
+          "pronunciation": "luh a-ZAR",
+          "audio": "assets/audio/b1/u06/le_hasard.mp3",
+          "note": "Not a danger! Par hasard: by chance.",
+          "exampleFrench": "On s'est rencontrés par hasard.",
+          "exampleEnglish": "We met by chance."
+        },
+        {
+          "id": "avoir-de-la-chance",
+          "type": "phrase",
+          "french": "Tu as de la chance",
+          "english": "You're lucky",
+          "verb": "avoir",
+          "pronunciation": "tew ah duh la SHAHNSS",
+          "audio": "assets/audio/b1/u06/tu_as_de_la_chance.mp3",
+          "note": "\"You have some luck.\" Bonne chance ! is \"Good luck!\"",
+          "exampleFrench": "Tu as de la chance d'habiter ici.",
+          "exampleEnglish": "You're lucky to live here."
+        },
+        {
+          "id": "largent",
+          "type": "word",
+          "french": "L'argent",
+          "english": "Money",
+          "pronunciation": "lar-ZHAHN",
+          "audio": "assets/audio/b1/u06/largent.mp3",
+          "note": "The same word as silver. Informally: le fric, les sous.",
+          "exampleFrench": "L'argent ne fait pas le bonheur.",
+          "exampleEnglish": "Money doesn't buy happiness."
+        },
+        {
+          "id": "le-bonheur",
+          "type": "word",
+          "french": "Le bonheur",
+          "english": "Happiness",
+          "pronunciation": "luh bo-NUHR",
+          "audio": "assets/audio/b1/u06/le_bonheur.mp3",
+          "note": "From bon and an old word for luck.",
+          "exampleFrench": "Le bonheur, c'est simple.",
+          "exampleEnglish": "Happiness is simple."
+        },
+        {
+          "id": "depenser",
+          "type": "word",
+          "french": "Dépenser",
+          "english": "To spend (money)",
+          "verb": "dépenser",
+          "pronunciation": "day-pahn-SAY",
+          "audio": "assets/audio/b1/u06/depenser.mp3",
+          "note": "For money. For time: passer.",
+          "exampleFrench": "Il dépense tout son salaire.",
+          "exampleEnglish": "He spends all his salary."
+        },
+        {
+          "id": "economiser",
+          "type": "word",
+          "french": "Économiser",
+          "english": "To save (money)",
+          "verb": "économiser",
+          "pronunciation": "ay-ko-no-mee-ZAY",
+          "audio": "assets/audio/b1/u06/economiser.mp3",
+          "note": "Also for water and energy. To put money aside: mettre de côté.",
+          "exampleFrench": "J'économise pour un voyage.",
+          "exampleEnglish": "I'm saving for a trip."
+        },
+        {
+          "id": "offrir",
+          "type": "word",
+          "french": "Offrir",
+          "english": "To give as a present",
+          "verb": "offrir",
+          "pronunciation": "oh-FREER",
+          "audio": "assets/audio/b1/u06/offrir.mp3",
+          "note": "You know je lui offre. The conditional: j'offrirais.",
+          "exampleFrench": "J'offrirais une maison à ma mère.",
+          "exampleEnglish": "I'd give my mother a house."
+        },
+        {
+          "id": "realiser-un-reve",
+          "type": "word",
+          "french": "Réaliser un rêve",
+          "english": "To make a dream come true",
+          "verb": "réaliser",
+          "pronunciation": "ray-a-lee-ZAY uhn REHV",
+          "audio": "assets/audio/b1/u06/realiser_un_reve.mp3",
+          "note": "Réaliser is to make real. In cinema, un réalisateur is a director.",
+          "exampleFrench": "Elle a réalisé son rêve.",
+          "exampleEnglish": "She made her dream come true."
+        },
+        {
+          "id": "il-manque",
+          "type": "phrase",
+          "french": "Il manque…",
+          "english": "There is… missing",
+          "verb": "manquer",
+          "pronunciation": "eel MAHNK",
+          "audio": "assets/audio/b1/u06/il_manque.mp3",
+          "note": "Only with il here: il manque deux chaises.",
+          "exampleFrench": "Il manque dix euros.",
+          "exampleEnglish": "Ten euros are missing."
+        },
+        {
+          "id": "ca-suffit",
+          "type": "phrase",
+          "french": "Ça suffit",
+          "english": "That's enough",
+          "verb": "suffire",
+          "pronunciation": "sah sew-FEE",
+          "audio": "assets/audio/b1/u06/ca_suffit.mp3",
+          "note": "Said with a loud voice, it means \"Stop it!\"",
+          "exampleFrench": "Un petit jardin, ça me suffit.",
+          "exampleEnglish": "A small garden is enough for me."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u06-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "À ta place, je…": "If I were you, I would…",
+            "Au cas où": "Just in case",
+            "Sinon": "Otherwise",
+            "Hésiter": "To hesitate",
+            "Riche": "Rich",
+            "Vivre": "To live"
+          }
+        },
+        {
+          "id": "b1-u06-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the advice?",
+          "french": "Tu ferais mieux de garder ton travail et de chanter le week-end.",
+          "answer": "Keep the job",
+          "options": [
+            "Keep the job",
+            "Stop singing",
+            "Leave the job"
+          ],
+          "itemId": "tu-ferais-mieux-de",
+          "audio": "assets/audio/b1/u06/tu_ferais_mieux_de_garder_ton_travail_et_de_chanter_le_week_end.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e3",
+          "type": "fillGap",
+          "prompt": "Et si on ___ la voiture ?",
+          "answer": "prenait",
+          "options": [
+            "prenait",
+            "prend",
+            "prendrait"
+          ],
+          "itemId": "et-si"
+        },
+        {
+          "id": "b1-u06-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you bump into an old friend in a town far from home. \"Quel hasard !\" What does the friend mean?",
+          "answer": "What a coincidence!",
+          "options": [
+            "What a pity!",
+            "What a danger!",
+            "What a coincidence!"
+          ],
+          "itemId": "le-hasard"
+        },
+        {
+          "id": "b1-u06-l4-e5",
+          "type": "wordCard",
+          "itemId": "le-hasard"
+        },
+        {
+          "id": "b1-u06-l4-e6",
+          "type": "shadowing",
+          "french": "Le hasard",
+          "itemId": "le-hasard",
+          "audio": "assets/audio/b1/u06/le_hasard.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e7",
+          "type": "wordCard",
+          "itemId": "avoir-de-la-chance"
+        },
+        {
+          "id": "b1-u06-l4-e8",
+          "type": "wordCard",
+          "itemId": "largent"
+        },
+        {
+          "id": "b1-u06-l4-e9",
+          "type": "shadowing",
+          "french": "L'argent",
+          "itemId": "largent",
+          "audio": "assets/audio/b1/u06/largent.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e10",
+          "type": "wordCard",
+          "itemId": "le-bonheur"
+        },
+        {
+          "id": "b1-u06-l4-e11",
+          "type": "wordCard",
+          "itemId": "depenser"
+        },
+        {
+          "id": "b1-u06-l4-e12",
+          "type": "shadowing",
+          "french": "Dépenser",
+          "itemId": "depenser",
+          "audio": "assets/audio/b1/u06/depenser.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e13",
+          "type": "wordCard",
+          "itemId": "economiser"
+        },
+        {
+          "id": "b1-u06-l4-e14",
+          "type": "wordCard",
+          "itemId": "offrir"
+        },
+        {
+          "id": "b1-u06-l4-e15",
+          "type": "shadowing",
+          "french": "Offrir",
+          "itemId": "offrir",
+          "audio": "assets/audio/b1/u06/offrir.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e16",
+          "type": "wordCard",
+          "itemId": "realiser-un-reve"
+        },
+        {
+          "id": "b1-u06-l4-e17",
+          "type": "wordCard",
+          "itemId": "il-manque"
+        },
+        {
+          "id": "b1-u06-l4-e18",
+          "type": "shadowing",
+          "french": "Il manque…",
+          "itemId": "il-manque",
+          "audio": "assets/audio/b1/u06/il_manque.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e19",
+          "type": "wordCard",
+          "itemId": "ca-suffit"
+        },
+        {
+          "id": "b1-u06-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "How did they meet?",
+          "french": "On s'est rencontrés par hasard, dans un train en panne.",
+          "answer": "By chance",
+          "options": [
+            "By chance",
+            "At work",
+            "Through a friend"
+          ],
+          "itemId": "le-hasard",
+          "audio": "assets/audio/b1/u06/on_sest_rencontres_par_hasard_dans_un_train_en_panne.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le bonheur": "Happiness",
+            "L'argent": "Money",
+            "Dépenser": "To spend",
+            "Économiser": "To save",
+            "Ça suffit": "That's enough"
+          }
+        },
+        {
+          "id": "b1-u06-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Your friend has the sea in front of their house. What do you say?",
+          "answer": "Tu as de la chance !",
+          "options": [
+            "Tu as de la chance !",
+            "Ça suffit !",
+            "Il manque la mer !"
+          ],
+          "itemId": "avoir-de-la-chance"
+        },
+        {
+          "id": "b1-u06-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he save for?",
+          "french": "J'économise cent euros par mois pour offrir un voyage à mes parents.",
+          "answer": "A trip for his parents",
+          "options": [
+            "A car",
+            "A trip for his parents",
+            "A house"
+          ],
+          "itemId": "economiser",
+          "audio": "assets/audio/b1/u06/jeconomise_cent_euros_par_mois_pour_offrir_un_voyage_a_mes_parents.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "There are six guests and five chairs. What do you say?",
+          "answer": "Il manque une chaise.",
+          "options": [
+            "Cinq chaises, ça suffit.",
+            "Il manque une chaise.",
+            "Il y a trop de chaises."
+          ],
+          "itemId": "il-manque"
+        },
+        {
+          "id": "b1-u06-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Dépenser": "économiser",
+            "Le bonheur": "la tristesse",
+            "Il manque du pain": "il y a trop de pain"
+          },
+          "itemId": "depenser"
+        },
+        {
+          "id": "b1-u06-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What dream did she make come true?",
+          "french": "À soixante ans, ma mère a réalisé son rêve : elle a ouvert un restaurant.",
+          "answer": "Opening a restaurant",
+          "options": [
+            "Writing a book",
+            "Going round the world",
+            "Opening a restaurant"
+          ],
+          "itemId": "realiser-un-reve",
+          "audio": "assets/audio/b1/u06/a_soixante_ans_ma_mere_a_realise_son_reve_elle_a_ouvert_un_restaurant.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Économiser",
+            "L'argent",
+            "Offrir",
+            "Dépenser"
+          ],
+          "answer": "L'argent",
+          "why": "The others are verbs.",
+          "itemId": "largent"
+        },
+        {
+          "id": "b1-u06-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "The children have been shouting for an hour. What does their father say?",
+          "answer": "Ça suffit !",
+          "options": [
+            "Ça suffit !",
+            "Ça vaut la peine !",
+            "Bonne chance !"
+          ],
+          "itemId": "ca-suffit"
+        },
+        {
+          "id": "b1-u06-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does happiness mean to her?",
+          "french": "Le bonheur, pour moi, c'est un bon repas avec ma famille.",
+          "answer": "A meal with her family",
+          "options": [
+            "A meal with her family",
+            "A lot of money",
+            "A long trip"
+          ],
+          "itemId": "le-bonheur",
+          "audio": "assets/audio/b1/u06/le_bonheur_pour_moi_cest_un_bon_repas_avec_ma_famille.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'ai trouvé ce livre par ___.",
+          "answer": "hasard",
+          "options": [
+            "bateau",
+            "argent",
+            "hasard"
+          ],
+          "itemId": "le-hasard"
+        },
+        {
+          "id": "b1-u06-l4-e31",
+          "type": "buildSentence",
+          "english": "Money doesn't buy happiness, but it helps.",
+          "tiles": [
+            "ne",
+            "fait",
+            "l'argent",
+            "pas",
+            "bonheur",
+            "mais",
+            "ça",
+            "le",
+            "aide"
+          ],
+          "answer": "L'argent ne fait pas le bonheur, mais ça aide.",
+          "itemId": "le-bonheur"
+        },
+        {
+          "id": "b1-u06-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu es de la chance !",
+          "answer": "Tu as de la chance !",
+          "options": [
+            "as",
+            "a",
+            "vas"
+          ],
+          "why": "French \"has\" luck: tu as de la chance.",
+          "itemId": "avoir-de-la-chance"
+        },
+        {
+          "id": "b1-u06-l4-e33",
+          "type": "fillGap",
+          "prompt": "Il ___ encore deux personnes, on attend un peu.",
+          "answer": "manque",
+          "options": [
+            "dépense",
+            "manque",
+            "suffit"
+          ],
+          "itemId": "il-manque"
+        },
+        {
+          "id": "b1-u06-l4-e34",
+          "type": "translate",
+          "english": "That's enough!",
+          "answer": "Ça suffit !",
+          "itemId": "ca-suffit"
+        },
+        {
+          "id": "b1-u06-l4-e35",
+          "type": "buildSentence",
+          "english": "I'd give a house to my parents.",
+          "tiles": [
+            "j'offrirais",
+            "maison",
+            "une",
+            "parents",
+            "à",
+            "mes"
+          ],
+          "answer": "J'offrirais une maison à mes parents.",
+          "alsoCorrect": [
+            "J'offrirais à mes parents une maison."
+          ],
+          "itemId": "offrir"
+        },
+        {
+          "id": "b1-u06-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il dépenses trop d'argent.",
+          "answer": "Il dépense trop d'argent.",
+          "options": [
+            "dépense",
+            "dépenser",
+            "dépensez"
+          ],
+          "why": "With il, the verb ends in -e: il dépense.",
+          "itemId": "depenser"
+        },
+        {
+          "id": "b1-u06-l4-e37",
+          "type": "fillGap",
+          "prompt": "Elle veut ___ son rêve : devenir pilote.",
+          "answer": "réaliser",
+          "options": [
+            "réaliser",
+            "réalise",
+            "dépenser"
+          ],
+          "itemId": "realiser-un-reve"
+        },
+        {
+          "id": "b1-u06-l4-e38",
+          "type": "buildSentence",
+          "english": "I'm saving for the holidays.",
+          "tiles": [
+            "pour",
+            "vacances",
+            "j'économise",
+            "les"
+          ],
+          "answer": "J'économise pour les vacances.",
+          "itemId": "economiser"
+        },
+        {
+          "id": "b1-u06-l4-e39",
+          "type": "translate",
+          "english": "I don't have any money.",
+          "answer": "Je n'ai pas d'argent.",
+          "alsoCorrect": [
+            "J'ai pas d'argent."
+          ],
+          "itemId": "largent"
+        },
+        {
+          "id": "b1-u06-l4-e40",
+          "type": "dictation",
+          "answer": "Un peu d'argent, ça me suffit.",
+          "itemId": "ca-suffit",
+          "audio": "assets/audio/b1/u06/un_peu_dargent_ca_me_suffit.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On s'est rencontrés par hasard.",
+          "itemId": "le-hasard",
+          "audio": "assets/audio/b1/u06/on_sest_rencontres_par_hasard.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e42",
+          "type": "sayIt",
+          "english": "You're lucky! (to a friend)",
+          "answer": "Tu as de la chance !",
+          "alsoCorrect": [
+            "T'as de la chance !"
+          ],
+          "itemId": "avoir-de-la-chance"
+        },
+        {
+          "id": "b1-u06-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aimerais réaliser mon rêve un jour.",
+          "itemId": "realiser-un-reve",
+          "audio": "assets/audio/b1/u06/jaimerais_realiser_mon_reve_un_jour.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e44",
+          "type": "sayIt",
+          "english": "One person is missing.",
+          "answer": "Il manque une personne.",
+          "alsoCorrect": [
+            "Il manque quelqu'un."
+          ],
+          "itemId": "il-manque"
+        },
+        {
+          "id": "b1-u06-l4-e45",
+          "type": "sayIt",
+          "english": "I spend too much.",
+          "answer": "Je dépense trop.",
+          "alsoCorrect": [
+            "Je dépense trop d'argent."
+          ],
+          "itemId": "depenser"
+        },
+        {
+          "id": "b1-u06-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le bonheur, c'est d'offrir.",
+          "itemId": "offrir",
+          "audio": "assets/audio/b1/u06/le_bonheur_cest_doffrir.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e47",
+          "type": "sayIt",
+          "english": "I'm saving for a trip.",
+          "answer": "J'économise pour un voyage.",
+          "itemId": "economiser"
+        },
+        {
+          "id": "b1-u06-l4-e48",
+          "type": "sayIt",
+          "english": "What is happiness for you? What would be enough for you?",
+          "answer": "Le bonheur, c'est… Ça me suffirait de…",
+          "itemId": "le-bonheur"
+        },
+        {
+          "id": "b1-u06-l4-e49",
+          "type": "dictation",
+          "answer": "L'argent, il en manque toujours.",
+          "itemId": "largent",
+          "audio": "assets/audio/b1/u06/largent_il_en_manque_toujours.mp3"
+        },
+        {
+          "id": "b1-u06-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tenter sa chance\" means to try your luck. What does Samir do with a lottery ticket?",
+          "answer": "Il tente sa chance.",
+          "options": [
+            "Il perd son passeport.",
+            "Il économise.",
+            "Il tente sa chance."
+          ],
+          "itemId": "avoir-de-la-chance"
+        },
+        {
+          "id": "b1-u06-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Réaliser un rêve": "To make a dream come true",
+            "Le bonheur": "Happiness",
+            "L'argent": "Money",
+            "Dépenser": "To spend",
+            "Économiser": "To save",
+            "Offrir": "To give as a present",
+            "Tu as de la chance": "You're lucky",
+            "Ça suffit": "That's enough"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-l5",
+      "title": "If you won a million",
+      "outcome": "You can dream out loud, and give advice in someone's place.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u06-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Si j'étais riche": "If I were rich",
+            "Si j'avais le temps": "If I had the time",
+            "Je ferais": "I would do",
+            "J'irais": "I would go",
+            "J'aurais": "I would have",
+            "Je serais": "I would be",
+            "Vivre": "To live"
+          }
+        },
+        {
+          "id": "b1-u06-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Samir has a plan. What would he buy first?",
+          "french": "Si je gagnais, j'achèterais un bateau tout rouge !",
+          "answer": "A red boat",
+          "options": [
+            "A red car",
+            "A red boat",
+            "A big house"
+          ],
+          "itemId": "un-bateau",
+          "audio": "assets/audio/b1/u06/si_je_gagnais_jacheterais_un_bateau_tout_rouge.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e3",
+          "type": "buildSentence",
+          "english": "If I had a million euros, I would go round the world.",
+          "tiles": [
+            "un",
+            "d'euros",
+            "j'avais",
+            "million",
+            "tour",
+            "le",
+            "ferais",
+            "je",
+            "du",
+            "monde",
+            "si"
+          ],
+          "answer": "Si j'avais un million d'euros, je ferais le tour du monde.",
+          "alsoCorrect": [
+            "Je ferais le tour du monde si j'avais un million d'euros."
+          ],
+          "itemId": "le-tour"
+        },
+        {
+          "id": "b1-u06-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Si tu serais riche, tu aiderais ta famille.",
+          "answer": "Si tu étais riche, tu aiderais ta famille.",
+          "options": [
+            "était",
+            "étais",
+            "seras"
+          ],
+          "why": "After si, never the conditional: si tu étais.",
+          "itemId": "si-jetais"
+        },
+        {
+          "id": "b1-u06-l5-e5",
+          "type": "fillGap",
+          "prompt": "Avec cet argent, on ___ ouvrir une école.",
+          "answer": "pourrait",
+          "options": [
+            "pouvoir",
+            "pourrais",
+            "pourrait"
+          ],
+          "itemId": "on-pourrait"
+        },
+        {
+          "id": "b1-u06-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Samir says \"Ça serait bien, hein ?\" What does he feel?",
+          "answer": "He loves the idea",
+          "options": [
+            "He's afraid",
+            "He's angry",
+            "He loves the idea"
+          ],
+          "itemId": "ca-serait"
+        },
+        {
+          "id": "b1-u06-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Au cas où": "Just in case",
+            "Sinon": "Otherwise",
+            "Hésiter": "To hesitate",
+            "Oser": "To dare",
+            "Une occasion": "An opportunity",
+            "Un choix": "A choice",
+            "Choisir": "To choose"
+          }
+        },
+        {
+          "id": "b1-u06-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What is your friend's advice?",
+          "french": "À ta place, je ne dirais rien à personne, sinon tout le monde voudra de l'argent.",
+          "answer": "Tell nobody",
+          "options": [
+            "Tell everybody",
+            "Tell nobody",
+            "Give it all away"
+          ],
+          "itemId": "a-ta-place",
+          "audio": "assets/audio/b1/u06/a_ta_place_je_ne_dirais_rien_a_personne_sinon_tout_le_monde_voudra_de.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e9",
+          "type": "fillGap",
+          "prompt": "Si tu ___ vivre dans un autre pays, tu irais où ?",
+          "answer": "pouvais",
+          "options": [
+            "pourrais",
+            "peux",
+            "pouvais"
+          ],
+          "itemId": "si-tu-pouvais"
+        },
+        {
+          "id": "b1-u06-l5-e10",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Et si on": "partait demain ?",
+            "Tu ferais mieux": "d'économiser.",
+            "Tu risques": "de tout perdre."
+          },
+          "itemId": "tu-risques-de"
+        },
+        {
+          "id": "b1-u06-l5-e11",
+          "type": "buildSentence",
+          "english": "It's expensive, but it's worth it.",
+          "tiles": [
+            "c'est",
+            "cher",
+            "la",
+            "peine",
+            "vaut",
+            "ça",
+            "mais"
+          ],
+          "answer": "C'est cher, mais ça vaut la peine.",
+          "itemId": "ca-vaut-la-peine"
+        },
+        {
+          "id": "b1-u06-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Ils viendrait tous vivre chez moi !",
+          "answer": "Ils viendraient tous vivre chez moi !",
+          "options": [
+            "viendriez",
+            "viendrais",
+            "viendraient"
+          ],
+          "why": "Several people: ils viendraient. It sounds the same.",
+          "itemId": "ils-viendraient"
+        },
+        {
+          "id": "b1-u06-l5-e13",
+          "type": "translate",
+          "english": "I would give a house to my mother. (use offrir)",
+          "answer": "J'offrirais une maison à ma mère.",
+          "alsoCorrect": [
+            "J'offrirais à ma mère une maison."
+          ],
+          "itemId": "offrir"
+        },
+        {
+          "id": "b1-u06-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Would money change her?",
+          "french": "Je ne deviendrais pas différente, je vivrais juste plus tranquillement.",
+          "answer": "Not really",
+          "options": [
+            "Not really",
+            "Completely",
+            "She doesn't know"
+          ],
+          "itemId": "devenir",
+          "audio": "assets/audio/b1/u06/je_ne_deviendrais_pas_differente_je_vivrais_juste_plus_tranquillement.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Je n'oserais jamais quitter mon travail\", says Samir. What stops him?",
+          "answer": "He's afraid to",
+          "options": [
+            "He's afraid to",
+            "His boss",
+            "The money he won"
+          ],
+          "itemId": "oser"
+        },
+        {
+          "id": "b1-u06-l5-e16",
+          "type": "fillGap",
+          "prompt": "On s'est retrouvés ici par ___.",
+          "answer": "hasard",
+          "options": [
+            "rêve",
+            "argent",
+            "hasard"
+          ],
+          "itemId": "le-hasard"
+        },
+        {
+          "id": "b1-u06-l5-e17",
+          "type": "buildSentence",
+          "english": "Imagine: no alarm clock, no boss! (to a friend)",
+          "tiles": [
+            "imagine",
+            "pas",
+            "pas",
+            "de",
+            "de",
+            "réveil",
+            "patron"
+          ],
+          "answer": "Imagine : pas de réveil, pas de patron !",
+          "alsoCorrect": [
+            "Imagine : pas de patron, pas de réveil !"
+          ],
+          "itemId": "imaginer"
+        },
+        {
+          "id": "b1-u06-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Dépenser": "économiser",
+            "Riche": "pauvre",
+            "Hésiter": "choisir tout de suite"
+          },
+          "itemId": "riche"
+        },
+        {
+          "id": "b1-u06-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Tu ferais mieux d'attends un peu.",
+          "answer": "Tu ferais mieux d'attendre un peu.",
+          "options": [
+            "d'attendre",
+            "d'attendu",
+            "d'attendez"
+          ],
+          "why": "After de, the verb stays whole: d'attendre.",
+          "itemId": "tu-ferais-mieux-de"
+        },
+        {
+          "id": "b1-u06-l5-e20",
+          "type": "translate",
+          "english": "You're lucky. (to a friend)",
+          "answer": "Tu as de la chance.",
+          "alsoCorrect": [
+            "T'as de la chance."
+          ],
+          "itemId": "avoir-de-la-chance"
+        },
+        {
+          "id": "b1-u06-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is missing?",
+          "french": "J'ai cinq bons numéros… Il manque un numéro !",
+          "answer": "One number",
+          "options": [
+            "Five numbers",
+            "The ticket",
+            "One number"
+          ],
+          "itemId": "il-manque",
+          "audio": "assets/audio/b1/u06/jai_cinq_bons_numeros_il_manque_un_numero.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e22",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Réaliser": "un rêve",
+            "Dépenser": "de l'argent",
+            "Faire": "le tour du monde",
+            "Saisir": "une occasion"
+          },
+          "itemId": "realiser-un-reve"
+        },
+        {
+          "id": "b1-u06-l5-e23",
+          "type": "fillGap",
+          "prompt": "___-vous un autre café, en attendant ?",
+          "answer": "Voudriez",
+          "options": [
+            "Voudrais",
+            "Voulu",
+            "Voudriez"
+          ],
+          "itemId": "vous-voudriez"
+        },
+        {
+          "id": "b1-u06-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Le bonheur",
+            "Une voiture",
+            "Une maison",
+            "Un bateau"
+          ],
+          "answer": "Le bonheur",
+          "why": "The others are things you can buy.",
+          "itemId": "le-bonheur"
+        },
+        {
+          "id": "b1-u06-l5-e25",
+          "type": "buildSentence",
+          "english": "I kept the ticket, just in case.",
+          "tiles": [
+            "le",
+            "où",
+            "gardé",
+            "au",
+            "billet",
+            "cas",
+            "j'ai"
+          ],
+          "answer": "J'ai gardé le billet, au cas où.",
+          "itemId": "au-cas-ou"
+        },
+        {
+          "id": "b1-u06-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Cinq cents euros, ça me suffit\", says Samir. What does he feel?",
+          "answer": "It's enough",
+          "options": [
+            "It's too little",
+            "It's enough",
+            "It's too late"
+          ],
+          "itemId": "ca-suffit"
+        },
+        {
+          "id": "b1-u06-l5-e27",
+          "type": "dictation",
+          "answer": "Avec le temps, l'argent disparaît.",
+          "itemId": "avec-le-temps",
+          "audio": "assets/audio/b1/u06/avec_le_temps_largent_disparait.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Et si on ouvrait un café ensemble ?",
+          "itemId": "et-si",
+          "audio": "assets/audio/b1/u06/et_si_on_ouvrait_un_cafe_ensemble.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e29",
+          "type": "sayIt",
+          "english": "I'd be so happy!",
+          "answer": "Je serais si heureux !",
+          "alsoCorrect": [
+            "Je serais si heureuse !",
+            "Je serais tellement heureux !",
+            "Je serais tellement heureuse !"
+          ],
+          "itemId": "je-serais"
+        },
+        {
+          "id": "b1-u06-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu aurais un stylo, au cas où ?",
+          "itemId": "jaurais",
+          "audio": "assets/audio/b1/u06/tu_aurais_un_stylo_au_cas_ou.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e31",
+          "type": "sayIt",
+          "english": "I'd go and live by the sea.",
+          "answer": "J'irais vivre au bord de la mer.",
+          "alsoCorrect": [
+            "J'irais vivre près de la mer."
+          ],
+          "itemId": "jirais"
+        },
+        {
+          "id": "b1-u06-l5-e32",
+          "type": "sayIt",
+          "english": "Don't hesitate! (to a friend)",
+          "answer": "N'hésite pas !",
+          "itemId": "hesiter"
+        },
+        {
+          "id": "b1-u06-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est difficile de choisir.",
+          "itemId": "choisir",
+          "audio": "assets/audio/b1/u06/cest_difficile_de_choisir.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e34",
+          "type": "sayIt",
+          "english": "I'd do the same thing.",
+          "answer": "Je ferais la même chose.",
+          "alsoCorrect": [
+            "Je ferais pareil."
+          ],
+          "itemId": "je-ferais"
+        },
+        {
+          "id": "b1-u06-l5-e35",
+          "type": "sayIt",
+          "english": "I have no choice.",
+          "answer": "Je n'ai pas le choix.",
+          "alsoCorrect": [
+            "J'ai pas le choix."
+          ],
+          "itemId": "un-choix"
+        },
+        {
+          "id": "b1-u06-l5-e36",
+          "type": "sayIt",
+          "english": "You win a million. Tell Samir your first three decisions.",
+          "answer": "Si je gagnais un million, …",
+          "itemId": "si-javais"
+        },
+        {
+          "id": "b1-u06-l5-e37",
+          "type": "dictation",
+          "answer": "J'économise, sinon je ne partirai jamais.",
+          "itemId": "economiser",
+          "audio": "assets/audio/b1/u06/jeconomise_sinon_je_ne_partirai_jamais.mp3"
+        },
+        {
+          "id": "b1-u06-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Samir's ticket wins two euros. \"C'est déjà ça !\" What does he mean?",
+          "answer": "Better than nothing",
+          "options": [
+            "It's a disaster",
+            "Better than nothing",
+            "He wants more"
+          ],
+          "itemId": "largent"
+        },
+        {
+          "id": "b1-u06-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Une occasion": "An opportunity",
+            "Ça vaut la peine": "It's worth it",
+            "Sinon": "Otherwise",
+            "Dépenser": "To spend",
+            "Le bonheur": "Happiness",
+            "Devenir": "To become",
+            "Un bateau": "A boat",
+            "Et si on… ?": "How about…?"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u06-rp",
+    "title": "If you won a million",
+    "setting": "A café terrace on a sunny afternoon. Samir has just bought a lottery ticket, and the dreaming begins.",
+    "aiRole": "Samir, a dreamer who already knows what colour his boat would be",
+    "learnerGoal": "Say what you would do with a million euros, react to Samir's plans, and tell him what you would do in his place.",
+    "openingLine": "Imagine : si on gagnait un million d'euros demain, tu ferais quoi en premier ?",
+    "targetPhrases": [
+      "Si j'avais…",
+      "Je ferais…",
+      "J'irais vivre à…",
+      "À ta place, je…",
+      "Et si on… ?"
+    ],
+    "maxTurns": 8
+  }
+}
