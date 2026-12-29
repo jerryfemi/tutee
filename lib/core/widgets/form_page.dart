@@ -8,12 +8,13 @@ import 'fill_or_scroll.dart';
 class FormPage extends StatelessWidget {
   const FormPage({
     super.key,
-    required this.header,
+    this.header,
     required this.children,
     required this.actions,
   });
 
-  final Widget header;
+  /// Scrolls with the rest. Null when the page has its own above this.
+  final Widget? header;
   final List<Widget> children;
 
   /// The main button, and sometimes a quiet one under it.
@@ -27,17 +28,19 @@ class FormPage extends StatelessWidget {
           constraints: const BoxConstraints(maxWidth: AppLayout.lesson),
           child: FillOrScroll(
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(
+              padding: EdgeInsets.fromLTRB(
                 AppSpace.phoneGutter,
-                AppSpace.phoneGutter,
+                header == null ? 0 : AppSpace.phoneGutter,
                 AppSpace.phoneGutter,
                 AppSpace.md,
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  header,
-                  const SizedBox(height: AppSpace.phoneGutter),
+                  if (header case final header?) ...[
+                    header,
+                    const SizedBox(height: AppSpace.phoneGutter),
+                  ],
                   ...children,
                   const Spacer(),
                   const SizedBox(height: AppSpace.lg),
