@@ -26,8 +26,9 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 
 ## Lessons
 - **Pompon asks, the thumb answers.** His question is in a speech bubble at the top, and the answers sit in a white sheet at the bottom. `DrillLayout` does this for every drill.
+- **Beside each other on a wide screen.** `StageAndPanel` puts what there is to look at on the left and the white panel on the right, as a card. An upright tablet keeps the phone's arrangement, with answers at most 560 wide. It also does the intro, new words, speaking and every celebration. The welcome uses `TwoHalves`, without a panel.
 - **Blue screens** are for meeting a word and for Word flash.
-- **Feedback** appears under the answers with the Next button. Pompon steps aside to make room, as he does for the keyboard when the answer is typed.
+- **Feedback** appears under the answers with the Next button. Above the panel, Pompon steps aside to make room, as he does for the keyboard when the answer is typed. Beside it he stays.
 - **The progress bar has one part per phase** of the lesson.
 - **After a lesson:** blue with confetti for the lesson, then coral for the streak, once a day. Coming back after a break is calm: soft cobalt, a wave, and never a word about missed days.
 - **When Pompon speaks, his mouth moves.** A Pompon on a screen with French sound uses `useLipSync`. After replacing a recording, run `tool/voice/time_mouths.dart`. He never mouths along to the learner's recording.
