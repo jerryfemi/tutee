@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/now_provider.dart';
 import '../../app/providers.dart';
 import '../../core/icons/app_icons.dart';
@@ -10,10 +12,13 @@ import '../../core/widgets/app_side_bar.dart';
 import '../../core/widgets/app_tab.dart';
 import '../../core/widgets/app_tab_bar.dart';
 import '../../domain/srs/due_cards.dart';
+import '../tour/tour.dart';
+import '../tour/tour_layer.dart';
 
 /// The four main screens, with the tab bar floating over them on a phone and
-/// the sidebar beside them on anything wider.
-class TabShell extends ConsumerWidget {
+/// the sidebar beside them on anything wider. The tour goes over the screens
+/// and leaves the tabs bright.
+class TabShell extends HookConsumerWidget {
   const TabShell({super.key, required this.shell});
 
   final StatefulNavigationShell shell;
@@ -23,6 +28,11 @@ class TabShell extends ConsumerWidget {
     final now = ref.watch(nowProvider);
     final cards = ref.watch(cardsProvider).value ?? const [];
     final due = dueCards(cards, now).length;
+    final tour = ref.watch(tourProvider);
+    final nextLesson = ref.watch(nextLessonProvider).value;
+    final anchors = useMemoized(
+      () => [for (final _ in TourStep.values) GlobalKey()],
+    );
 
     final size = ScreenSize.of(context);
     final onPhone = size == ScreenSize.phone;
@@ -31,17 +41,25 @@ class TabShell extends ConsumerWidget {
     void open(int i) =>
         shell.goBranch(i, initialLocation: i == shell.currentIndex);
 
+    void backToLesson() {
+      ref.read(tourProvider.notifier).end();
+      if (nextLesson != null) context.push(nextLesson.path);
+    }
+
     final tabs = [
-      const AppTab(AppIcons.home, 'Home'),
-      const AppTab(AppIcons.road, 'Road'),
+      AppTab(AppIcons.home, 'Home', anchor: anchors[0]),
+      AppTab(AppIcons.road, 'Road', anchor: anchors[1]),
       AppTab(
         AppIcons.cards,
         'Practice',
         count: due,
         countMeaning: due == 1 ? 'word to review' : 'words to review',
+        anchor: anchors[2],
       ),
-      const AppTab(AppIcons.me, 'Me'),
+      AppTab(AppIcons.me, 'Me', anchor: anchors[3]),
     ];
+    // The tour lights up the tab it talks about, without opening it.
+    final selected = tour?.index ?? shell.currentIndex;
 
     return Scaffold(
       // Screens reach under the tab bar, and scroll clear of it (see AppPage).
@@ -50,11 +68,14 @@ class TabShell extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (!onPhone)
-            AppSideBar(
-              tabs: tabs,
-              selected: shell.currentIndex,
-              onSelected: open,
-              slim: size == ScreenSize.tablet,
+            _OutOfReach(
+              when: tour != null,
+              child: AppSideBar(
+                tabs: tabs,
+                selected: selected,
+                onSelected: open,
+                slim: size == ScreenSize.tablet,
+              ),
             ),
           Expanded(
             // From in here, because only the body knows how tall the bar is.
@@ -63,19 +84,53 @@ class TabShell extends ConsumerWidget {
                 context: context,
                 // The sidebar already keeps clear of a camera on that side.
                 removeLeft: !onPhone,
-                child: shell,
+                child: Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    _OutOfReach(when: tour != null, child: shell),
+                    if (tour != null)
+                      TourLayer(
+                        step: tour,
+                        tab: anchors[tour.index],
+                        side: !onPhone,
+                        onNext: ref.read(tourProvider.notifier).next,
+                        onSkip: ref.read(tourProvider.notifier).end,
+                        onLesson: backToLesson,
+                      ),
+                  ],
+                ),
               ),
             ),
           ),
         ],
       ),
       bottomNavigationBar: onPhone
-          ? AppTabBar(
-              tabs: tabs,
-              selected: shell.currentIndex,
-              onSelected: open,
+          ? _OutOfReach(
+              when: tour != null,
+              child: AppTabBar(
+                tabs: tabs,
+                selected: selected,
+                onSelected: open,
+              ),
             )
           : null,
     );
   }
+}
+
+/// Keeps taps, the keyboard and screen readers away during the tour.
+class _OutOfReach extends StatelessWidget {
+  const _OutOfReach({required this.when, required this.child});
+
+  final bool when;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => IgnorePointer(
+    ignoring: when,
+    child: ExcludeFocus(
+      excluding: when,
+      child: ExcludeSemantics(excluding: when, child: child),
+    ),
+  );
 }

@@ -36,6 +36,7 @@ abstract final class AppColors {
   static const iconButtonEdge = Color(0xFFD5DEFF);
   static const focusRing = primaryText; // 7:1 on sky white
   static const focusFill = iconButtonEdge; // behind stock list rows
+  static const scrim = Color(0x801E1B2E); // night ink at 50%
   static const floatShadow = Color(0x1F2F5BFF); // cobalt at 12%
 
   // Pompon's own colours: keep them out of the interface palette.

@@ -56,6 +56,7 @@ class AppSideBar extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(bottom: AppSpace.sm),
                     child: _Item(
+                      key: tab.anchor,
                       tab: tab,
                       on: i == selected,
                       slim: slim,
@@ -74,6 +75,7 @@ class AppSideBar extends StatelessWidget {
 /// The open one is a blue button on its edge, the others lie flat.
 class _Item extends StatelessWidget {
   const _Item({
+    super.key,
     required this.tab,
     required this.on,
     required this.slim,

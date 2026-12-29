@@ -24,6 +24,12 @@ import 'lesson_header.dart';
 /// What the learner reads when they are about to leave.
 typedef LeaveWords = ({String title, String message});
 
+/// A screen between two exercises, such as the break in the first lesson.
+typedef LessonPause = ({
+  bool Function(LessonRun run) isDue,
+  Widget Function(LessonRun run, VoidCallback onContinue) builder,
+});
+
 /// Goes through exercises one at a time: answer, feedback, next. A lesson and a
 /// practice both play this way.
 class DrillPlayer extends HookConsumerWidget {
@@ -32,6 +38,7 @@ class DrillPlayer extends HookConsumerWidget {
     required this.lesson,
     this.saved = const LessonRun(),
     this.tag,
+    this.pause,
     required this.leaving,
     required this.onLeave,
     required this.onAnswered,
@@ -45,6 +52,9 @@ class DrillPlayer extends HookConsumerWidget {
 
   /// What is being practised, shown beside each question. Lessons have none.
   final DrillTag? tag;
+
+  /// Asked after every exercise. It is blue, and the progress stays above it.
+  final LessonPause? pause;
   final LeaveWords leaving;
   final VoidCallback onLeave;
 
@@ -61,6 +71,7 @@ class DrillPlayer extends HookConsumerWidget {
     final shown = useState(saved.next(lesson));
     final grade = useState<AnswerGrade?>(null);
     final turn = useState(0);
+    final pausing = useState(false);
     final timer = useMemoized(() => Stopwatch()..start(), [turn.value]);
     final audio = ref.watch(audioServiceProvider);
 
@@ -82,10 +93,20 @@ class DrillPlayer extends HookConsumerWidget {
       return audio.stop;
     }, [turn.value]);
 
-    void next() {
+    void goOn() {
       shown.value = run.value.next(lesson);
       grade.value = null;
+      pausing.value = false;
       turn.value++;
+    }
+
+    void next() {
+      if (pause?.isDue(run.value) ?? false) {
+        audio.stop();
+        pausing.value = true;
+      } else {
+        goOn();
+      }
     }
 
     void save(LessonRun updated) {
@@ -131,6 +152,7 @@ class DrillPlayer extends HookConsumerWidget {
     final drillKey = ValueKey(turn.value);
     // Drills with a screen of their own. The rest share Pompon's layout.
     final ownScreen = switch (exercise) {
+      _ when pausing.value => pause!.builder(run.value, goOn),
       WordCardExercise() when item != null => WordCard(
         key: drillKey,
         item: item,
@@ -154,7 +176,8 @@ class DrillPlayer extends HookConsumerWidget {
       ),
       _ => null,
     };
-    final onBlue = ownScreen is WordCard || ownScreen is WordFlash;
+    final onBlue =
+        pausing.value || ownScreen is WordCard || ownScreen is WordFlash;
 
     final drill =
         ownScreen ??
@@ -191,7 +214,7 @@ class DrillPlayer extends HookConsumerWidget {
                 onBlue: onBlue,
                 onLeave: leave,
                 onHint: switch (drillHint(exercise)) {
-                  final hint? when !answered => () => showHintSheet(
+                  final hint? when !answered && !pausing.value => () => showHintSheet(
                     context,
                     startsWith: hint,
                   ),
