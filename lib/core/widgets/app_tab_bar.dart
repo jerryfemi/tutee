@@ -64,6 +64,7 @@ class AppTabBar extends StatelessWidget {
                     for (final (i, tab) in tabs.indexed)
                       Expanded(
                         child: _Tab(
+                          key: tab.anchor,
                           tab: tab,
                           on: i == selected,
                           duration: duration,
@@ -123,6 +124,7 @@ class _Button extends StatelessWidget {
 
 class _Tab extends HookWidget {
   const _Tab({
+    super.key,
     required this.tab,
     required this.on,
     required this.duration,
