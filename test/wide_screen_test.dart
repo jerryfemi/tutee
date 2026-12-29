@@ -1,3 +1,4 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/app/theme.dart';
@@ -101,6 +102,30 @@ void main() {
         );
       }
       semantics.dispose();
+    });
+
+    testWidgets('an item clicked with a mouse turns blue, never black', (
+      tester,
+    ) async {
+      await openApp(tester, size: laptop);
+      final mouse = await tester.createGesture(kind: PointerDeviceKind.mouse);
+      await mouse.addPointer(location: Offset.zero);
+      addTearDown(mouse.removePointer);
+      final road = tester.getCenter(item('Road'));
+      await mouse.moveTo(road);
+      await tester.pumpAndSettle();
+      await mouse.down(road);
+      await mouse.up();
+
+      final ink = find.ancestor(
+        of: item('Road'),
+        matching: find.byType(Material),
+      );
+      for (var i = 0; i < 6; i++) {
+        await tester.pump(const Duration(milliseconds: 40));
+        expect(ink.first, isNot(paints..rrect(color: Colors.black)));
+      }
+      expect(ink.first, paints..rrect(color: AppColors.primary));
     });
 
     testWidgets('resizing the window keeps the open tab', (tester) async {
