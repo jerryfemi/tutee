@@ -55,6 +55,69 @@ def without_clank(samples, rate):
     return samples[: end * step]
 
 
+def without_noise(samples, rate):
+    """The line without the rumble under the voice and the breath around words.
+
+    After each sound the breath fades out quickly, to near silence. Levels are in dB below the loudest moment of the line.
+    """
+    margin = np.zeros(rate // 5)
+    line = np.concatenate([margin, samples, margin])
+
+    # Nothing in his voice is this low, so it is only rumble.
+    waves = np.fft.rfft(line)
+    pitch = np.fft.rfftfreq(len(line), 1 / rate)
+    line = np.fft.irfft(waves * np.clip((pitch - 50) / 30, 0, 1), len(line))
+
+    # How loud and how bright the sound is, every 10 ms.
+    step = rate // 100
+    count = len(line) // step - 1
+    parts = np.stack([line[i * step : (i + 2) * step] for i in range(count)])
+    loud = 20 * np.log10(np.sqrt((parts**2).mean(axis=1)) + 1e-7)
+    loud -= loud.max()
+    power = np.abs(np.fft.rfft(parts * np.hanning(2 * step), axis=1)) ** 2
+    power += 1e-12
+    tones = np.fft.rfftfreq(2 * step, 1 / rate)
+    bright = (power * tones).sum(axis=1) / power.sum(axis=1)
+
+    # Vowels are loud, "s" and "f" are bright, and a fading voice is dark.
+    # Breath is quiet and in between.
+    speech = (
+        (loud > -22)
+        | ((loud > -38) & (bright > 4200))
+        | ((loud > -34) & (bright < 700))
+    )
+    # Quieter by this many dB: 40 is near silence.
+    softer = np.full(count, 40.0)
+
+    def let_through(first, after, whole, slope):
+        """Keeps [whole] steps after [first], then fades by [slope] dB a step."""
+        for i in range(first, min(count, first + after)):
+            softer[i] = min(softer[i], max(0, i - first - whole) * slope)
+
+    last = -100
+    for i in range(count):
+        if speech[i]:
+            softer[max(0, i - 3) : i + 1] = 0
+            let_through(i, 14, 4, 4)
+            last = i
+        elif (
+            loud[i] > -34
+            and i - last <= 22
+            and loud[max(0, i - 3) : i].min(initial=0) < loud[i] - 14
+        ):
+            # The small burst that ends a "t", "k" or "p".
+            softer[max(0, i - 1) : i + 1] = 0
+            let_through(i, 10, 3, 5)
+
+    # Smoothed over 50 ms, so nothing clicks.
+    softer = np.convolve(softer, np.ones(5) / 5, "same")
+    times = np.arange(1, count + 1) * step
+    softer_now = np.interp(np.arange(len(line)), times, softer)
+    line *= 10 ** (-softer_now / 20)
+    kept = np.flatnonzero(softer < 30)
+    return line[kept[0] * step : (kept[-1] + 3) * step]
+
+
 def say(tts, voice, lines):
     """The sound of each line."""
     scripts = [tts.prepare_script([line], padding_between=1) for line in lines]
@@ -72,7 +135,7 @@ def say(tts, voice, lines):
             sys.exit(f'No end found for "{line}". Run it again.')
         seconds = (end + 1) / tts.mimi.frame_rate + TAIL_SECONDS
         line_sound = np.clip(samples[: int(seconds * rate)], -1, 1)
-        yield without_clank(line_sound, rate), rate
+        yield without_noise(without_clank(line_sound, rate), rate), rate
 
 
 def main():
