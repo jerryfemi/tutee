@@ -24,7 +24,7 @@ Future<void> saveMp3(Uint8List wav, String path) async {
     await _ffmpeg([
       '-i', input.path, //
       '-af', '$trimmed,volume=${gain}dB',
-      '-codec:a', 'libmp3lame', '-b:a', '48k',
+      '-codec:a', 'libmp3lame', '-b:a', '64k',
       output.path,
     ]);
     // Only a finished file reaches the app's folder.
