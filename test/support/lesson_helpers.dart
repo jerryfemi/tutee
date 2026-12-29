@@ -8,6 +8,7 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/lip_sync/spoken_line.dart';
 import 'package:tutee/core/services/audio_service.dart';
 import 'package:tutee/core/services/recording_service.dart';
+import 'package:tutee/core/services/sound.dart';
 import 'package:tutee/core/services/speech_checker.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/option_tile.dart';
@@ -25,18 +26,22 @@ class FakeAudio extends Fake implements AudioService {
   final speaking = ValueNotifier<SpokenLine?>(null);
 
   @override
-  Future<void> play({
-    required String french,
-    String? assetPath,
-    bool slow = false,
-  }) async => played.add((french, slow: slow));
+  final ValueNotifier<Sound?> playing = ValueNotifier(null);
+
+  /// Set it to have a sound go on until it is stopped or [playing] is null.
+  bool holds = false;
 
   @override
-  Future<void> playRecording(String path) async =>
-      played.add((path, slow: false));
+  Future<void> play(Sound sound) async {
+    played.add(switch (sound) {
+      FrenchSound(:final french, :final slow) => (french, slow: slow),
+      RecordedSound(:final path) => (path, slow: false),
+    });
+    if (holds) playing.value = sound;
+  }
 
   @override
-  Future<void> stop() async {}
+  Future<void> stop() async => playing.value = null;
 
   @override
   Future<void> dispose() async {}
