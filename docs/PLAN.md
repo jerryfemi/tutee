@@ -235,9 +235,10 @@ Proves the lesson format before writing 50 more units in it.
   - **Three sizes, from the width of the window:** phone below 600, tablet below 1100, then desktop. Only `ScreenSize` decides. No `isWide` flags.
   - **Only big pieces ask for the size:** the navigation, the greeting, the blue card and the road page. Everything else looks at the space it is given.
   - **No width limit on phones and tablets.** On a desktop, content stops growing at 1240 and backgrounds go on.
-  - **Done:** the sidebar (slim on a tablet and on a phone held sideways), Home and Road.
+  - **Done:** the sidebar (slim on a tablet and on a phone held sideways), Home and Road. Lessons from intro to lesson complete, the ends of a practice and a review, and the welcome.
+  - **Two halves next to each other** when the window is at least 720 wide and wider than it is tall, and text isn't very large. `ScreenSize.fitsTwoHalves` decides.
   - **Left out of the design:** "Next badge" (there are no badges) and dates on the road.
-  - **Next:** wide designs for the other screens, approved first. Until then Practice, Me, level, unit, lessons and the welcome keep their 480 column, and level and unit pages cover the sidebar.
+  - **Next:** wide designs for the other screens, approved first. Until then Practice, Me, level, unit, streak, review, account, and the name and goal questions keep one column of at most 560, and level and unit pages cover the sidebar.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** `fr-fr-concierge-2` ("Concierge 2" in AI Studio), a young man from Paris. Chosen by ear over Puck and Fola, which are American voices. It is one setting: `tool/voice/pompon_voice.dart`.
@@ -364,3 +365,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Every merge to main puts the web app online at `https://jerryfemi.github.io/tutee/`, to try it on any phone or computer. GitHub Pages must be switched on once |
 | 2026-12-29 | Step 4.8 started: a sidebar on tablets and desktops, and Home and Road laid out for them. Home also shows this week and the words you know, on phones too. This replaces "phone layout centred on desktop" |
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
+| 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
