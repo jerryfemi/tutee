@@ -7,6 +7,7 @@ import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
 import '../../core/widgets/speech_bubble.dart';
 import '../../data/models/models.dart';
+import '../home/side_cards.dart';
 import '../streak/streak_pill.dart';
 import '../streak/streak_sheet.dart';
 
@@ -72,6 +73,10 @@ class PagePiecesDemo extends StatelessWidget {
             ),
           ],
         ),
+        gap,
+        WeekCard(progress: progress, now: now),
+        gap,
+        const WordsCard(words: 27, waiting: 9),
         gap,
         SpeechBubble.line(
           'On continue ?',
