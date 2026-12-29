@@ -1,0 +1,3014 @@
+{
+  "id": "b1-u08",
+  "level": "B1",
+  "number": 8,
+  "title": "The French-speaking world",
+  "summary": "Travel from Dakar to Montreal, and talk about languages, food and customs.",
+  "goals": [
+    "Say where French is spoken: en Belgique, au Maroc, aux Antilles",
+    "Talk about languages and accents",
+    "Describe customs and ask about them",
+    "Compare two countries: alors que, tandis que",
+    "Welcome someone and share your own culture"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u08-l1",
+      "title": "From Dakar to Montreal",
+      "topic": "Countries",
+      "outcome": "You can say where French is spoken, with en, au and aux.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-belgique",
+          "type": "grammar",
+          "french": "En Belgique",
+          "english": "In Belgium / To Belgium",
+          "pronunciation": "ahn bel-ZHEEK",
+          "audio": "assets/audio/b1/u08/en_belgique.mp3",
+          "note": "En for feminine countries, most of which end in -e, and for those that start with a vowel.",
+          "exampleFrench": "En Belgique, on parle trois langues.",
+          "exampleEnglish": "In Belgium, three languages are spoken."
+        },
+        {
+          "id": "au-maroc",
+          "type": "grammar",
+          "french": "Au Maroc",
+          "english": "In Morocco / To Morocco",
+          "pronunciation": "oh ma-ROK",
+          "audio": "assets/audio/b1/u08/au_maroc.mp3",
+          "note": "Au for masculine countries: au Sénégal, au Canada, au Mali.",
+          "exampleFrench": "Il fait chaud au Maroc.",
+          "exampleEnglish": "It's hot in Morocco."
+        },
+        {
+          "id": "aux-antilles",
+          "type": "grammar",
+          "french": "Aux Antilles",
+          "english": "In the French Caribbean / To the French Caribbean",
+          "pronunciation": "oh zahn-TEE-yuh",
+          "audio": "assets/audio/b1/u08/aux_antilles.mp3",
+          "note": "Aux for plural places: aux Antilles, aux États-Unis.",
+          "exampleFrench": "Elle est née aux Antilles.",
+          "exampleEnglish": "She was born in the French Caribbean."
+        },
+        {
+          "id": "il-vient-du",
+          "type": "grammar",
+          "french": "Il vient du Sénégal",
+          "english": "He comes from Senegal",
+          "verb": "venir",
+          "pronunciation": "eel vyan dew say-nay-GAL",
+          "audio": "assets/audio/b1/u08/il_vient_du_senegal.mp3",
+          "note": "Where from: de Belgique, du Sénégal, des Antilles, d'Haïti.",
+          "exampleFrench": "Awa vient du Sénégal.",
+          "exampleEnglish": "Awa comes from Senegal."
+        },
+        {
+          "id": "une-langue",
+          "type": "word",
+          "french": "Une langue",
+          "english": "A language",
+          "pronunciation": "ewn LAHNG",
+          "audio": "assets/audio/b1/u08/une_langue.mp3",
+          "note": "Also the tongue in your mouth. Ma langue maternelle is my mother tongue.",
+          "exampleFrench": "Je parle deux langues.",
+          "exampleEnglish": "I speak two languages."
+        },
+        {
+          "id": "francophone",
+          "type": "word",
+          "french": "Francophone",
+          "english": "French-speaking",
+          "pronunciation": "frahn-ko-FON",
+          "audio": "assets/audio/b1/u08/francophone.mp3",
+          "note": "For a person, a country or a festival.",
+          "exampleFrench": "C'est un pays francophone.",
+          "exampleEnglish": "It's a French-speaking country."
+        },
+        {
+          "id": "un-continent",
+          "type": "word",
+          "french": "Un continent",
+          "english": "A continent",
+          "pronunciation": "uhn kohn-tee-NAHN",
+          "audio": "assets/audio/b1/u08/un_continent.mp3",
+          "note": "French is spoken on five of them.",
+          "exampleFrench": "L'Afrique est un grand continent.",
+          "exampleEnglish": "Africa is a big continent."
+        },
+        {
+          "id": "la-capitale",
+          "type": "word",
+          "french": "La capitale",
+          "english": "The capital",
+          "pronunciation": "la ka-pee-TAL",
+          "audio": "assets/audio/b1/u08/la_capitale.mp3",
+          "note": "Dakar, Bruxelles, Rabat, Port-au-Prince…",
+          "exampleFrench": "Dakar est la capitale du Sénégal.",
+          "exampleEnglish": "Dakar is the capital of Senegal."
+        },
+        {
+          "id": "partout",
+          "type": "word",
+          "french": "Partout",
+          "english": "Everywhere",
+          "pronunciation": "par-TOO",
+          "audio": "assets/audio/b1/u08/partout.mp3",
+          "note": "Its opposite is nulle part.",
+          "exampleFrench": "On parle français un peu partout.",
+          "exampleEnglish": "French is spoken almost everywhere."
+        },
+        {
+          "id": "decouvrir",
+          "type": "word",
+          "french": "Découvrir",
+          "english": "To discover",
+          "verb": "découvrir",
+          "pronunciation": "day-koo-VREER",
+          "audio": "assets/audio/b1/u08/decouvrir.mp3",
+          "note": "Like ouvrir: je découvre, j'ai découvert.",
+          "exampleFrench": "J'ai découvert un pays magnifique.",
+          "exampleEnglish": "I discovered a beautiful country."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u08-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un poste": "A position",
+            "Une équipe": "A team",
+            "Quitter": "To leave",
+            "Convaincre": "To convince",
+            "S'adapter": "To adapt",
+            "Dès que": "As soon as"
+          }
+        },
+        {
+          "id": "b1-u08-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the candidate ask about?",
+          "french": "J'aurais une dernière question : quels sont les horaires ?",
+          "answer": "The hours",
+          "options": [
+            "The team",
+            "The hours",
+            "The pay"
+          ],
+          "itemId": "les-horaires",
+          "audio": "assets/audio/b1/u08/jaurais_une_derniere_question_quels_sont_les_horaires.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Avant de pars, il a dit au revoir.",
+          "answer": "Avant de partir, il a dit au revoir.",
+          "options": [
+            "partir",
+            "parti",
+            "part"
+          ],
+          "why": "After avant de, the verb stays whole: partir.",
+          "itemId": "avant-de"
+        },
+        {
+          "id": "b1-u08-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Au Québec, on parle français partout.\" Where do you hear French in Quebec?",
+          "answer": "Everywhere",
+          "options": [
+            "Everywhere",
+            "Only at school",
+            "Nowhere"
+          ],
+          "itemId": "partout"
+        },
+        {
+          "id": "b1-u08-l1-e5",
+          "type": "wordCard",
+          "itemId": "en-belgique"
+        },
+        {
+          "id": "b1-u08-l1-e6",
+          "type": "shadowing",
+          "french": "En Belgique",
+          "itemId": "en-belgique",
+          "audio": "assets/audio/b1/u08/en_belgique.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e7",
+          "type": "wordCard",
+          "itemId": "au-maroc"
+        },
+        {
+          "id": "b1-u08-l1-e8",
+          "type": "wordCard",
+          "itemId": "aux-antilles"
+        },
+        {
+          "id": "b1-u08-l1-e9",
+          "type": "shadowing",
+          "french": "Aux Antilles",
+          "itemId": "aux-antilles",
+          "audio": "assets/audio/b1/u08/aux_antilles.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e10",
+          "type": "wordCard",
+          "itemId": "il-vient-du"
+        },
+        {
+          "id": "b1-u08-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-langue"
+        },
+        {
+          "id": "b1-u08-l1-e12",
+          "type": "shadowing",
+          "french": "Une langue",
+          "itemId": "une-langue",
+          "audio": "assets/audio/b1/u08/une_langue.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e13",
+          "type": "wordCard",
+          "itemId": "francophone"
+        },
+        {
+          "id": "b1-u08-l1-e14",
+          "type": "wordCard",
+          "itemId": "un-continent"
+        },
+        {
+          "id": "b1-u08-l1-e15",
+          "type": "shadowing",
+          "french": "Un continent",
+          "itemId": "un-continent",
+          "audio": "assets/audio/b1/u08/un_continent.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e16",
+          "type": "wordCard",
+          "itemId": "la-capitale"
+        },
+        {
+          "id": "b1-u08-l1-e17",
+          "type": "wordCard",
+          "itemId": "partout"
+        },
+        {
+          "id": "b1-u08-l1-e18",
+          "type": "shadowing",
+          "french": "Partout",
+          "itemId": "partout",
+          "audio": "assets/audio/b1/u08/partout.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e19",
+          "type": "wordCard",
+          "itemId": "decouvrir"
+        },
+        {
+          "id": "b1-u08-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where does Louise live now?",
+          "french": "Louise a quitté Paris. Maintenant, elle vit en Belgique, à Bruxelles.",
+          "answer": "In Belgium",
+          "options": [
+            "In Switzerland",
+            "In France",
+            "In Belgium"
+          ],
+          "itemId": "en-belgique",
+          "audio": "assets/audio/b1/u08/louise_a_quitte_paris_maintenant_elle_vit_en_belgique_a_bruxelles.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Partout": "Everywhere",
+            "Découvrir": "To discover",
+            "Une langue": "A language",
+            "La capitale": "The capital",
+            "Francophone": "French-speaking"
+          }
+        },
+        {
+          "id": "b1-u08-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You're going to Senegal. What do you say?",
+          "answer": "Je vais au Sénégal.",
+          "options": [
+            "Je vais aux Sénégal.",
+            "Je vais au Sénégal.",
+            "Je vais en Sénégal."
+          ],
+          "itemId": "au-maroc"
+        },
+        {
+          "id": "b1-u08-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where were they on holiday?",
+          "french": "On a passé deux semaines aux Antilles, au soleil.",
+          "answer": "In the Caribbean",
+          "options": [
+            "In Morocco",
+            "In the Caribbean",
+            "In Belgium"
+          ],
+          "itemId": "aux-antilles",
+          "audio": "assets/audio/b1/u08/on_a_passe_deux_semaines_aux_antilles_au_soleil.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il vient d'Haïti.\" What do you know?",
+          "answer": "Where he's from",
+          "options": [
+            "Where he's from",
+            "Where he's going"
+          ],
+          "itemId": "il-vient-du"
+        },
+        {
+          "id": "b1-u08-l1-e25",
+          "type": "match",
+          "prompt": "Match the word to the place.",
+          "pairs": {
+            "En": "Belgique",
+            "Au": "Maroc",
+            "Aux": "États-Unis"
+          },
+          "itemId": "en-belgique"
+        },
+        {
+          "id": "b1-u08-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "How many languages does she speak?",
+          "french": "Avec ma mère, je parle wolof, et avec mes amis, français ou anglais.",
+          "answer": "Three",
+          "options": [
+            "Three",
+            "Two",
+            "One"
+          ],
+          "itemId": "une-langue",
+          "audio": "assets/audio/b1/u08/avec_ma_mere_je_parle_wolof_et_avec_mes_amis_francais_ou_anglais.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "L'Asie",
+            "L'Europe",
+            "La capitale",
+            "L'Afrique"
+          ],
+          "answer": "La capitale",
+          "why": "The others are continents.",
+          "itemId": "un-continent"
+        },
+        {
+          "id": "b1-u08-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Rabat, Dakar and Brussels: what are they?",
+          "answer": "Des capitales",
+          "options": [
+            "Des continents",
+            "Des langues",
+            "Des capitales"
+          ],
+          "itemId": "la-capitale"
+        },
+        {
+          "id": "b1-u08-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did he discover in Montreal?",
+          "french": "À Montréal, j'ai découvert un froid que je ne connaissais pas !",
+          "answer": "A new kind of cold",
+          "options": [
+            "An old friend",
+            "A new kind of cold",
+            "A new dish"
+          ],
+          "itemId": "decouvrir",
+          "audio": "assets/audio/b1/u08/a_montreal_jai_decouvert_un_froid_que_je_ne_connaissais_pas.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e30",
+          "type": "fillGap",
+          "prompt": "Ma sœur habite ___ Maroc.",
+          "answer": "au",
+          "options": [
+            "en",
+            "aux",
+            "au"
+          ],
+          "itemId": "au-maroc"
+        },
+        {
+          "id": "b1-u08-l1-e31",
+          "type": "buildSentence",
+          "english": "In Belgium, French is not the only language.",
+          "tiles": [
+            "n'est",
+            "français",
+            "langue",
+            "le",
+            "pas",
+            "Belgique",
+            "seule",
+            "en",
+            "la"
+          ],
+          "answer": "En Belgique, le français n'est pas la seule langue.",
+          "alsoCorrect": [
+            "Le français n'est pas la seule langue en Belgique."
+          ],
+          "itemId": "en-belgique"
+        },
+        {
+          "id": "b1-u08-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle habite en Antilles.",
+          "answer": "Elle habite aux Antilles.",
+          "options": [
+            "à",
+            "au",
+            "aux"
+          ],
+          "why": "The Antilles are plural: aux Antilles.",
+          "itemId": "aux-antilles"
+        },
+        {
+          "id": "b1-u08-l1-e33",
+          "type": "fillGap",
+          "prompt": "Awa vient ___ Sénégal.",
+          "answer": "du",
+          "options": [
+            "du",
+            "des",
+            "de"
+          ],
+          "itemId": "il-vient-du"
+        },
+        {
+          "id": "b1-u08-l1-e34",
+          "type": "translate",
+          "english": "Dakar is the capital of Senegal.",
+          "answer": "Dakar est la capitale du Sénégal.",
+          "alsoCorrect": [
+            "La capitale du Sénégal est Dakar."
+          ],
+          "itemId": "la-capitale"
+        },
+        {
+          "id": "b1-u08-l1-e35",
+          "type": "buildSentence",
+          "english": "It's the biggest French-speaking country in the world.",
+          "tiles": [
+            "monde",
+            "du",
+            "francophone",
+            "pays",
+            "plus",
+            "c'est",
+            "le",
+            "grand"
+          ],
+          "answer": "C'est le plus grand pays francophone du monde.",
+          "itemId": "francophone"
+        },
+        {
+          "id": "b1-u08-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'ai découvrir une ville magnifique.",
+          "answer": "J'ai découvert une ville magnifique.",
+          "options": [
+            "découvrent",
+            "découvert",
+            "découvre"
+          ],
+          "why": "After ai, use the past form: découvert.",
+          "itemId": "decouvrir"
+        },
+        {
+          "id": "b1-u08-l1-e37",
+          "type": "fillGap",
+          "prompt": "L'Afrique est un ___, pas un pays.",
+          "answer": "continent",
+          "options": [
+            "continent",
+            "capitale",
+            "langue"
+          ],
+          "itemId": "un-continent"
+        },
+        {
+          "id": "b1-u08-l1-e38",
+          "type": "buildSentence",
+          "english": "I looked for my keys everywhere!",
+          "tiles": [
+            "partout",
+            "cherché",
+            "clés",
+            "mes",
+            "j'ai"
+          ],
+          "answer": "J'ai cherché mes clés partout !",
+          "alsoCorrect": [
+            "J'ai cherché partout mes clés !"
+          ],
+          "itemId": "partout"
+        },
+        {
+          "id": "b1-u08-l1-e39",
+          "type": "translate",
+          "english": "I speak two languages.",
+          "answer": "Je parle deux langues.",
+          "itemId": "une-langue"
+        },
+        {
+          "id": "b1-u08-l1-e40",
+          "type": "dictation",
+          "answer": "Il vient du Maroc, mais il vit en Belgique.",
+          "itemId": "il-vient-du",
+          "audio": "assets/audio/b1/u08/il_vient_du_maroc_mais_il_vit_en_belgique.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On parle français sur plusieurs continents.",
+          "itemId": "un-continent",
+          "audio": "assets/audio/b1/u08/on_parle_francais_sur_plusieurs_continents.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e42",
+          "type": "sayIt",
+          "english": "I live in Belgium.",
+          "answer": "J'habite en Belgique.",
+          "alsoCorrect": [
+            "Je vis en Belgique."
+          ],
+          "itemId": "en-belgique"
+        },
+        {
+          "id": "b1-u08-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aimerais découvrir un autre pays francophone.",
+          "itemId": "francophone",
+          "audio": "assets/audio/b1/u08/jaimerais_decouvrir_un_autre_pays_francophone.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e44",
+          "type": "sayIt",
+          "english": "He comes from Senegal.",
+          "answer": "Il vient du Sénégal.",
+          "itemId": "il-vient-du"
+        },
+        {
+          "id": "b1-u08-l1-e45",
+          "type": "sayIt",
+          "english": "It's hot in Morocco.",
+          "answer": "Il fait chaud au Maroc.",
+          "alsoCorrect": [
+            "Au Maroc, il fait chaud."
+          ],
+          "itemId": "au-maroc"
+        },
+        {
+          "id": "b1-u08-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle a de la famille aux Antilles.",
+          "itemId": "aux-antilles",
+          "audio": "assets/audio/b1/u08/elle_a_de_la_famille_aux_antilles.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e47",
+          "type": "sayIt",
+          "english": "How many languages do you speak? (to a friend)",
+          "answer": "Tu parles combien de langues ?",
+          "alsoCorrect": [
+            "Combien de langues tu parles ?",
+            "Combien de langues parles-tu ?",
+            "Combien de langues est-ce que tu parles ?"
+          ],
+          "itemId": "une-langue"
+        },
+        {
+          "id": "b1-u08-l1-e48",
+          "type": "sayIt",
+          "english": "Which French-speaking country would you like to discover, and why?",
+          "answer": "J'aimerais découvrir… parce que…",
+          "itemId": "decouvrir"
+        },
+        {
+          "id": "b1-u08-l1-e49",
+          "type": "dictation",
+          "answer": "Il y a de la musique partout.",
+          "itemId": "partout",
+          "audio": "assets/audio/b1/u08/il_y_a_de_la_musique_partout.mp3"
+        },
+        {
+          "id": "b1-u08-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Rabat est la capitale du Maroc.\" So where is Rabat?",
+          "answer": "In Morocco",
+          "options": [
+            "In Belgium",
+            "In Morocco",
+            "In Senegal"
+          ],
+          "itemId": "la-capitale"
+        },
+        {
+          "id": "b1-u08-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "En Belgique": "In Belgium",
+            "Au Maroc": "In Morocco",
+            "Aux Antilles": "In the French Caribbean",
+            "Une langue": "A language",
+            "Francophone": "French-speaking",
+            "La capitale": "The capital",
+            "Partout": "Everywhere",
+            "Découvrir": "To discover"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-l2",
+      "title": "Accents and words",
+      "topic": "Languages",
+      "outcome": "You can compare how people speak in different places.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-accent",
+          "type": "word",
+          "french": "Un accent",
+          "english": "An accent",
+          "pronunciation": "uhn nak-SAHN",
+          "audio": "assets/audio/b1/u08/un_accent.mp3",
+          "note": "Everyone has one! Also the marks on é, è and ê.",
+          "exampleFrench": "J'adore ton accent.",
+          "exampleEnglish": "I love your accent."
+        },
+        {
+          "id": "alors-que",
+          "type": "phrase",
+          "french": "Alors que",
+          "english": "Whereas / While",
+          "pronunciation": "ah-LOR kuh",
+          "audio": "assets/audio/b1/u08/alors_que.mp3",
+          "note": "To set two things side by side.",
+          "exampleFrench": "Il parle vite, alors que moi, je parle lentement.",
+          "exampleEnglish": "He speaks fast, whereas I speak slowly."
+        },
+        {
+          "id": "chacun",
+          "type": "word",
+          "french": "Chacun",
+          "english": "Each one / Everyone",
+          "pronunciation": "sha-KUHN",
+          "audio": "assets/audio/b1/u08/chacun.mp3",
+          "note": "Chaque goes with a noun, chacun stands alone. Feminine: chacune.",
+          "exampleFrench": "Chacun a son accent.",
+          "exampleEnglish": "Everyone has their own accent."
+        },
+        {
+          "id": "melanger",
+          "type": "word",
+          "french": "Mélanger",
+          "english": "To mix",
+          "verb": "mélanger",
+          "pronunciation": "may-lahn-ZHAY",
+          "audio": "assets/audio/b1/u08/melanger.mp3",
+          "note": "Languages, colours or salad. Nous mélangeons, with an e.",
+          "exampleFrench": "Elle mélange le français et le wolof.",
+          "exampleEnglish": "She mixes French and Wolof."
+        },
+        {
+          "id": "bilingue",
+          "type": "word",
+          "french": "Bilingue",
+          "english": "Bilingual",
+          "pronunciation": "bee-LANG",
+          "audio": "assets/audio/b1/u08/bilingue.mp3",
+          "note": "The same for a man and a woman.",
+          "exampleFrench": "Mes enfants sont bilingues.",
+          "exampleEnglish": "My children are bilingual."
+        },
+        {
+          "id": "une-expression",
+          "type": "word",
+          "french": "Une expression",
+          "english": "An expression / A saying",
+          "pronunciation": "ewn neks-preh-SYOHN",
+          "audio": "assets/audio/b1/u08/une_expression.mp3",
+          "note": "A set of words with its own meaning.",
+          "exampleFrench": "C'est une expression québécoise.",
+          "exampleEnglish": "It's a Quebec expression."
+        },
+        {
+          "id": "se-tutoyer",
+          "type": "word",
+          "french": "Se tutoyer",
+          "english": "To say tu to each other",
+          "verb": "se tutoyer",
+          "pronunciation": "suh tew-twa-YAY",
+          "audio": "assets/audio/b1/u08/se_tutoyer.mp3",
+          "note": "The opposite is se vouvoyer. In Quebec, tu comes sooner than in France.",
+          "exampleFrench": "On peut se tutoyer ?",
+          "exampleEnglish": "Can we say tu to each other?"
+        },
+        {
+          "id": "signifier",
+          "type": "word",
+          "french": "Signifier",
+          "english": "To mean",
+          "verb": "signifier",
+          "pronunciation": "see-nyee-FYAY",
+          "audio": "assets/audio/b1/u08/signifier.mp3",
+          "note": "The same as vouloir dire, a little more formal.",
+          "exampleFrench": "Que signifie ce mot ?",
+          "exampleEnglish": "What does this word mean?"
+        },
+        {
+          "id": "ressembler-a",
+          "type": "phrase",
+          "french": "Ressembler à",
+          "english": "To look like / To resemble",
+          "verb": "ressembler",
+          "pronunciation": "ruh-sahn-BLAY ah",
+          "audio": "assets/audio/b1/u08/ressembler_a.mp3",
+          "note": "With à: il ressemble à son père.",
+          "exampleFrench": "Ça ressemble à de l'italien.",
+          "exampleEnglish": "It looks like Italian."
+        },
+        {
+          "id": "une-difference",
+          "type": "word",
+          "french": "Une différence",
+          "english": "A difference",
+          "pronunciation": "ewn dee-fay-RAHNSS",
+          "audio": "assets/audio/b1/u08/une_difference.mp3",
+          "note": "From différent.",
+          "exampleFrench": "Il n'y a pas beaucoup de différences.",
+          "exampleEnglish": "There aren't many differences."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u08-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "En Belgique": "In Belgium",
+            "Au Maroc": "In Morocco",
+            "Une langue": "A language",
+            "Partout": "Everywhere",
+            "La capitale": "The capital",
+            "Une compétence": "A skill"
+          }
+        },
+        {
+          "id": "b1-u08-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where is Karim going?",
+          "french": "Karim part au Sénégal pour six mois, il va travailler à Dakar.",
+          "answer": "To Senegal",
+          "options": [
+            "To Senegal",
+            "To Morocco",
+            "To Canada"
+          ],
+          "itemId": "au-maroc",
+          "audio": "assets/audio/b1/u08/karim_part_au_senegal_pour_six_mois_il_va_travailler_a_dakar.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e3",
+          "type": "fillGap",
+          "prompt": "Elle vient ___ Belgique, mais elle vit ici.",
+          "answer": "de",
+          "options": [
+            "des",
+            "de",
+            "du"
+          ],
+          "itemId": "il-vient-du"
+        },
+        {
+          "id": "b1-u08-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Au Québec, le petit déjeuner, c'est le déjeuner. Chaque pays a ses expressions !\" What changes from place to place?",
+          "answer": "The words",
+          "options": [
+            "The food",
+            "The weather",
+            "The words"
+          ],
+          "itemId": "une-expression"
+        },
+        {
+          "id": "b1-u08-l2-e5",
+          "type": "wordCard",
+          "itemId": "un-accent"
+        },
+        {
+          "id": "b1-u08-l2-e6",
+          "type": "shadowing",
+          "french": "Un accent",
+          "itemId": "un-accent",
+          "audio": "assets/audio/b1/u08/un_accent.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e7",
+          "type": "wordCard",
+          "itemId": "alors-que"
+        },
+        {
+          "id": "b1-u08-l2-e8",
+          "type": "wordCard",
+          "itemId": "chacun"
+        },
+        {
+          "id": "b1-u08-l2-e9",
+          "type": "shadowing",
+          "french": "Chacun",
+          "itemId": "chacun",
+          "audio": "assets/audio/b1/u08/chacun.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e10",
+          "type": "wordCard",
+          "itemId": "melanger"
+        },
+        {
+          "id": "b1-u08-l2-e11",
+          "type": "wordCard",
+          "itemId": "bilingue"
+        },
+        {
+          "id": "b1-u08-l2-e12",
+          "type": "shadowing",
+          "french": "Bilingue",
+          "itemId": "bilingue",
+          "audio": "assets/audio/b1/u08/bilingue.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e13",
+          "type": "wordCard",
+          "itemId": "une-expression"
+        },
+        {
+          "id": "b1-u08-l2-e14",
+          "type": "wordCard",
+          "itemId": "se-tutoyer"
+        },
+        {
+          "id": "b1-u08-l2-e15",
+          "type": "shadowing",
+          "french": "Se tutoyer",
+          "itemId": "se-tutoyer",
+          "audio": "assets/audio/b1/u08/se_tutoyer.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e16",
+          "type": "wordCard",
+          "itemId": "signifier"
+        },
+        {
+          "id": "b1-u08-l2-e17",
+          "type": "wordCard",
+          "itemId": "ressembler-a"
+        },
+        {
+          "id": "b1-u08-l2-e18",
+          "type": "shadowing",
+          "french": "Ressembler à",
+          "itemId": "ressembler-a",
+          "audio": "assets/audio/b1/u08/ressembler_a.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e19",
+          "type": "wordCard",
+          "itemId": "une-difference"
+        },
+        {
+          "id": "b1-u08-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he like about her?",
+          "french": "Tu viens de Marseille, non ? J'adore ton accent !",
+          "answer": "Her accent",
+          "options": [
+            "Her accent",
+            "Her town",
+            "Her coat"
+          ],
+          "itemId": "un-accent",
+          "audio": "assets/audio/b1/u08/tu_viens_de_marseille_non_jadore_ton_accent.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une expression": "An expression",
+            "Mélanger": "To mix",
+            "Bilingue": "Bilingual",
+            "Signifier": "To mean",
+            "Alors que": "Whereas"
+          }
+        },
+        {
+          "id": "b1-u08-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"On peut se tutoyer ?\" What will they say to each other from now on?",
+          "answer": "Tu",
+          "options": [
+            "Vous",
+            "Monsieur",
+            "Tu"
+          ],
+          "itemId": "se-tutoyer"
+        },
+        {
+          "id": "b1-u08-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the child do?",
+          "french": "Ma fille mélange tout : elle commence en français et elle finit en anglais.",
+          "answer": "Mixes two languages",
+          "options": [
+            "Forgets words",
+            "Mixes two languages",
+            "Speaks slowly"
+          ],
+          "itemId": "melanger",
+          "audio": "assets/audio/b1/u08/ma_fille_melange_tout_elle_commence_en_francais_et_elle_finit_en.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Chacun apporte un plat.\" There are ten guests. How many dishes?",
+          "answer": "Ten",
+          "options": [
+            "Ten",
+            "Two",
+            "One"
+          ],
+          "itemId": "chacun"
+        },
+        {
+          "id": "b1-u08-l2-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Se tutoyer": "se vouvoyer",
+            "Une différence": "un point commun",
+            "Mélanger": "séparer"
+          },
+          "itemId": "une-difference"
+        },
+        {
+          "id": "b1-u08-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who does he look like?",
+          "french": "C'est fou, tu ressembles beaucoup à ton grand-père.",
+          "answer": "His grandfather",
+          "options": [
+            "Nobody",
+            "His father",
+            "His grandfather"
+          ],
+          "itemId": "ressembler-a",
+          "audio": "assets/audio/b1/u08/cest_fou_tu_ressembles_beaucoup_a_ton_grand_pere.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Mélanger",
+            "Se tutoyer",
+            "Signifier",
+            "Bilingue"
+          ],
+          "answer": "Bilingue",
+          "why": "The others are verbs.",
+          "itemId": "bilingue"
+        },
+        {
+          "id": "b1-u08-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "You see a word you don't know. What do you ask?",
+          "answer": "Que signifie ce mot ?",
+          "options": [
+            "Que signifie ce mot ?",
+            "On peut se tutoyer ?",
+            "À qui ressemble ce mot ?"
+          ],
+          "itemId": "signifier"
+        },
+        {
+          "id": "b1-u08-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is different about her brother?",
+          "french": "Mon frère est resté au village, alors que moi, je vis dans la capitale.",
+          "answer": "He stayed in the village",
+          "options": [
+            "He lives in the capital",
+            "He stayed in the village",
+            "He went abroad"
+          ],
+          "itemId": "alors-que",
+          "audio": "assets/audio/b1/u08/mon_frere_est_reste_au_village_alors_que_moi_je_vis_dans_la_capitale.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e30",
+          "type": "fillGap",
+          "prompt": "J'aime l'hiver, ___ mon mari le déteste.",
+          "answer": "alors que",
+          "options": [
+            "afin que",
+            "alors que",
+            "dès que"
+          ],
+          "itemId": "alors-que"
+        },
+        {
+          "id": "b1-u08-l2-e31",
+          "type": "buildSentence",
+          "english": "This expression means that you are tired. (to a friend)",
+          "tiles": [
+            "expression",
+            "que",
+            "signifie",
+            "fatigué",
+            "tu",
+            "cette",
+            "es"
+          ],
+          "answer": "Cette expression signifie que tu es fatigué.",
+          "itemId": "signifier"
+        },
+        {
+          "id": "b1-u08-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle ressemble de sa mère.",
+          "answer": "Elle ressemble à sa mère.",
+          "options": [
+            "en",
+            "pour",
+            "à"
+          ],
+          "why": "The phrase is ressembler à.",
+          "itemId": "ressembler-a"
+        },
+        {
+          "id": "b1-u08-l2-e33",
+          "type": "fillGap",
+          "prompt": "___ a le droit de parler.",
+          "answer": "Chacun",
+          "options": [
+            "Aucun",
+            "Chacun",
+            "Chaque"
+          ],
+          "itemId": "chacun"
+        },
+        {
+          "id": "b1-u08-l2-e34",
+          "type": "translate",
+          "english": "Can we say tu to each other? (casual)",
+          "answer": "On peut se tutoyer ?",
+          "alsoCorrect": [
+            "On se tutoie ?",
+            "Est-ce qu'on peut se tutoyer ?"
+          ],
+          "itemId": "se-tutoyer"
+        },
+        {
+          "id": "b1-u08-l2-e35",
+          "type": "buildSentence",
+          "english": "What is the difference between these two words?",
+          "tiles": [
+            "entre",
+            "ces",
+            "deux",
+            "quelle",
+            "est",
+            "la",
+            "mots",
+            "différence"
+          ],
+          "answer": "Quelle est la différence entre ces deux mots ?",
+          "itemId": "une-difference"
+        },
+        {
+          "id": "b1-u08-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mes sœurs sont bilingue.",
+          "answer": "Mes sœurs sont bilingues.",
+          "options": [
+            "bilingual",
+            "bilinguent",
+            "bilingues"
+          ],
+          "why": "Two sisters: bilingues, with an s. It sounds the same.",
+          "itemId": "bilingue"
+        },
+        {
+          "id": "b1-u08-l2-e37",
+          "type": "fillGap",
+          "prompt": "On peut ___ le riz et les légumes.",
+          "answer": "mélanger",
+          "options": [
+            "mélanger",
+            "mélange",
+            "signifier"
+          ],
+          "itemId": "melanger"
+        },
+        {
+          "id": "b1-u08-l2-e38",
+          "type": "buildSentence",
+          "english": "I don't always understand the Quebec accent.",
+          "tiles": [
+            "comprends",
+            "ne",
+            "je",
+            "l'accent",
+            "québécois",
+            "pas",
+            "toujours"
+          ],
+          "answer": "Je ne comprends pas toujours l'accent québécois.",
+          "itemId": "un-accent"
+        },
+        {
+          "id": "b1-u08-l2-e39",
+          "type": "translate",
+          "english": "It's a very old expression.",
+          "answer": "C'est une très vieille expression.",
+          "alsoCorrect": [
+            "C'est une expression très ancienne."
+          ],
+          "itemId": "une-expression"
+        },
+        {
+          "id": "b1-u08-l2-e40",
+          "type": "dictation",
+          "answer": "Chacun parle avec son accent.",
+          "itemId": "chacun",
+          "audio": "assets/audio/b1/u08/chacun_parle_avec_son_accent.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au bureau, tout le monde se tutoie.",
+          "itemId": "se-tutoyer",
+          "audio": "assets/audio/b1/u08/au_bureau_tout_le_monde_se_tutoie.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e42",
+          "type": "sayIt",
+          "english": "What does this word mean? (use signifier)",
+          "answer": "Que signifie ce mot ?",
+          "alsoCorrect": [
+            "Qu'est-ce que ce mot signifie ?",
+            "Ce mot signifie quoi ?"
+          ],
+          "itemId": "signifier"
+        },
+        {
+          "id": "b1-u08-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est bilingue, alors que ses parents parlent une seule langue.",
+          "itemId": "alors-que",
+          "audio": "assets/audio/b1/u08/il_est_bilingue_alors_que_ses_parents_parlent_une_seule_langue.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e44",
+          "type": "sayIt",
+          "english": "You look like your mother. (to a friend)",
+          "answer": "Tu ressembles à ta mère.",
+          "itemId": "ressembler-a"
+        },
+        {
+          "id": "b1-u08-l2-e45",
+          "type": "sayIt",
+          "english": "I love your accent! (to a friend)",
+          "answer": "J'adore ton accent !",
+          "itemId": "un-accent"
+        },
+        {
+          "id": "b1-u08-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quelle belle expression !",
+          "itemId": "une-expression",
+          "audio": "assets/audio/b1/u08/quelle_belle_expression.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e47",
+          "type": "sayIt",
+          "english": "My children are bilingual.",
+          "answer": "Mes enfants sont bilingues.",
+          "itemId": "bilingue"
+        },
+        {
+          "id": "b1-u08-l2-e48",
+          "type": "sayIt",
+          "english": "Compare your language and French. What looks alike, and what is different?",
+          "answer": "Ça ressemble à… alors que…",
+          "itemId": "une-difference"
+        },
+        {
+          "id": "b1-u08-l2-e49",
+          "type": "dictation",
+          "answer": "Ne mélange pas ces deux mots.",
+          "itemId": "melanger",
+          "audio": "assets/audio/b1/u08/ne_melange_pas_ces_deux_mots.mp3"
+        },
+        {
+          "id": "b1-u08-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Les deux frères se ressemblent comme deux gouttes d'eau.\" What are they like?",
+          "answer": "Almost identical",
+          "options": [
+            "Very wet",
+            "Very different",
+            "Almost identical"
+          ],
+          "itemId": "ressembler-a"
+        },
+        {
+          "id": "b1-u08-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un accent": "An accent",
+            "Alors que": "Whereas",
+            "Chacun": "Each one",
+            "Bilingue": "Bilingual",
+            "Une expression": "An expression",
+            "Se tutoyer": "To say tu to each other",
+            "Signifier": "To mean",
+            "Une différence": "A difference"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-l3",
+      "title": "That's how we do it",
+      "topic": "Customs",
+      "outcome": "You can describe a custom and be a good guest.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-coutume",
+          "type": "word",
+          "french": "Une coutume",
+          "english": "A custom",
+          "pronunciation": "ewn koo-TEWM",
+          "audio": "assets/audio/b1/u08/une_coutume.mp3",
+          "note": "What people do in one place. An old one is une tradition.",
+          "exampleFrench": "Chaque pays a ses coutumes.",
+          "exampleEnglish": "Every country has its customs."
+        },
+        {
+          "id": "une-tradition",
+          "type": "word",
+          "french": "Une tradition",
+          "english": "A tradition",
+          "pronunciation": "ewn tra-dee-SYOHN",
+          "audio": "assets/audio/b1/u08/une_tradition.mp3",
+          "note": "Handed down in the family or the country.",
+          "exampleFrench": "C'est une tradition familiale.",
+          "exampleEnglish": "It's a family tradition."
+        },
+        {
+          "id": "respecter",
+          "type": "word",
+          "french": "Respecter",
+          "english": "To respect",
+          "verb": "respecter",
+          "pronunciation": "ress-pek-TAY",
+          "audio": "assets/audio/b1/u08/respecter.mp3",
+          "note": "People, rules or the environment.",
+          "exampleFrench": "Il faut respecter les anciens.",
+          "exampleEnglish": "You must respect the elders."
+        },
+        {
+          "id": "accueillir",
+          "type": "word",
+          "french": "Accueillir",
+          "english": "To welcome",
+          "verb": "accueillir",
+          "pronunciation": "ah-kuh-YEER",
+          "audio": "assets/audio/b1/u08/accueillir.mp3",
+          "note": "Tricky to write: u, then e. J'accueille, il accueille.",
+          "exampleFrench": "Ils nous ont bien accueillis.",
+          "exampleEnglish": "They gave us a warm welcome."
+        },
+        {
+          "id": "une-invitation",
+          "type": "word",
+          "french": "Une invitation",
+          "english": "An invitation",
+          "pronunciation": "ewn nan-vee-ta-SYOHN",
+          "audio": "assets/audio/a2/u09/une_invitation.mp3",
+          "note": "From inviter. Your guests are les invités.",
+          "exampleFrench": "Merci pour l'invitation !",
+          "exampleEnglish": "Thank you for the invitation!"
+        },
+        {
+          "id": "se-serrer-la-main",
+          "type": "phrase",
+          "french": "Se serrer la main",
+          "english": "To shake hands",
+          "verb": "se serrer",
+          "pronunciation": "suh seh-RAY la MAN",
+          "audio": "assets/audio/b1/u08/se_serrer_la_main.mp3",
+          "note": "Between friends in France, it's often la bise, kisses on the cheek.",
+          "exampleFrench": "On se serre la main au bureau.",
+          "exampleEnglish": "We shake hands at the office."
+        },
+        {
+          "id": "poli",
+          "type": "word",
+          "french": "Poli",
+          "english": "Polite",
+          "pronunciation": "poh-LEE",
+          "audio": "assets/audio/b1/u08/poli.mp3",
+          "note": "A woman: polie. The opposite is impoli.",
+          "exampleFrench": "Ce n'est pas très poli.",
+          "exampleEnglish": "That's not very polite."
+        },
+        {
+          "id": "etonner",
+          "type": "word",
+          "french": "Étonner",
+          "english": "To surprise / To amaze",
+          "verb": "étonner",
+          "pronunciation": "ay-toh-NAY",
+          "audio": "assets/audio/b1/u08/etonner.mp3",
+          "note": "Ça m'étonne: that surprises me.",
+          "exampleFrench": "Ce qui m'a étonné, c'est le silence.",
+          "exampleEnglish": "What surprised me was the silence."
+        },
+        {
+          "id": "jai-lhabitude",
+          "type": "phrase",
+          "french": "J'ai l'habitude",
+          "english": "I'm used to it",
+          "verb": "avoir",
+          "pronunciation": "zhay la-bee-TEWD",
+          "audio": "assets/audio/b1/u08/jai_lhabitude.mp3",
+          "note": "With de and a verb: j'ai l'habitude de manger tard.",
+          "exampleFrench": "J'ai l'habitude de dîner tard.",
+          "exampleEnglish": "I'm used to having dinner late."
+        },
+        {
+          "id": "un-peuple",
+          "type": "word",
+          "french": "Un peuple",
+          "english": "A people / A nation",
+          "pronunciation": "uhn PUPL",
+          "audio": "assets/audio/b1/u08/un_peuple.mp3",
+          "note": "All the people of one culture. Not les gens, which is just \"people\".",
+          "exampleFrench": "C'est un peuple de musiciens.",
+          "exampleEnglish": "They're a nation of musicians."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u08-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un accent": "An accent",
+            "Chacun": "Each one",
+            "Alors que": "Whereas",
+            "Mélanger": "To mix",
+            "Une langue": "A language",
+            "Découvrir": "To discover"
+          }
+        },
+        {
+          "id": "b1-u08-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher explain?",
+          "french": "Au Canada, « bienvenue » signifie parfois « de rien ».",
+          "answer": "A word used differently",
+          "options": [
+            "A new rule",
+            "A word used differently",
+            "A greeting in the snow"
+          ],
+          "itemId": "signifier",
+          "audio": "assets/audio/b1/u08/au_canada_bienvenue_signifie_parfois_de_rien.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Chacun pays a son histoire.",
+          "answer": "Chaque pays a son histoire.",
+          "options": [
+            "Chaque",
+            "Chaques",
+            "Chacune"
+          ],
+          "why": "Before a noun, use chaque. Chacun stands alone.",
+          "itemId": "chacun"
+        },
+        {
+          "id": "b1-u08-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Chez nous, on enlève ses chaussures à l'entrée. C'est la coutume.\" What is this about?",
+          "answer": "How people do things",
+          "options": [
+            "A shoe shop",
+            "How people do things",
+            "A law"
+          ],
+          "itemId": "une-coutume"
+        },
+        {
+          "id": "b1-u08-l3-e5",
+          "type": "wordCard",
+          "itemId": "une-coutume"
+        },
+        {
+          "id": "b1-u08-l3-e6",
+          "type": "shadowing",
+          "french": "Une coutume",
+          "itemId": "une-coutume",
+          "audio": "assets/audio/b1/u08/une_coutume.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e7",
+          "type": "wordCard",
+          "itemId": "une-tradition"
+        },
+        {
+          "id": "b1-u08-l3-e8",
+          "type": "wordCard",
+          "itemId": "respecter"
+        },
+        {
+          "id": "b1-u08-l3-e9",
+          "type": "shadowing",
+          "french": "Respecter",
+          "itemId": "respecter",
+          "audio": "assets/audio/b1/u08/respecter.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e10",
+          "type": "wordCard",
+          "itemId": "accueillir"
+        },
+        {
+          "id": "b1-u08-l3-e11",
+          "type": "wordCard",
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "b1-u08-l3-e12",
+          "type": "shadowing",
+          "french": "Une invitation",
+          "itemId": "une-invitation",
+          "audio": "assets/audio/a2/u09/une_invitation.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e13",
+          "type": "wordCard",
+          "itemId": "se-serrer-la-main"
+        },
+        {
+          "id": "b1-u08-l3-e14",
+          "type": "wordCard",
+          "itemId": "poli"
+        },
+        {
+          "id": "b1-u08-l3-e15",
+          "type": "shadowing",
+          "french": "Poli",
+          "itemId": "poli",
+          "audio": "assets/audio/b1/u08/poli.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e16",
+          "type": "wordCard",
+          "itemId": "etonner"
+        },
+        {
+          "id": "b1-u08-l3-e17",
+          "type": "wordCard",
+          "itemId": "jai-lhabitude"
+        },
+        {
+          "id": "b1-u08-l3-e18",
+          "type": "shadowing",
+          "french": "J'ai l'habitude",
+          "itemId": "jai-lhabitude",
+          "audio": "assets/audio/b1/u08/jai_lhabitude.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-peuple"
+        },
+        {
+          "id": "b1-u08-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "How were they received?",
+          "french": "La famille d'Amina nous a accueillis avec du thé et des gâteaux.",
+          "answer": "With tea and cakes",
+          "options": [
+            "With music",
+            "With tea and cakes",
+            "Coldly"
+          ],
+          "itemId": "accueillir",
+          "audio": "assets/audio/b1/u08/la_famille_damina_nous_a_accueillis_avec_du_the_et_des_gateaux.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une coutume": "A custom",
+            "Respecter": "To respect",
+            "Accueillir": "To welcome",
+            "Poli": "Polite",
+            "Étonner": "To surprise"
+          }
+        },
+        {
+          "id": "b1-u08-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Two people meet for the first time at work. What do they often do in France?",
+          "answer": "Ils se serrent la main.",
+          "options": [
+            "Ils dansent.",
+            "Ils se tournent le dos.",
+            "Ils se serrent la main."
+          ],
+          "itemId": "se-serrer-la-main"
+        },
+        {
+          "id": "b1-u08-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What do they do every year?",
+          "french": "C'est une tradition chez nous : tous les cousins se retrouvent en août.",
+          "answer": "The cousins meet",
+          "options": [
+            "They cook for the village",
+            "They go abroad",
+            "The cousins meet"
+          ],
+          "itemId": "une-tradition",
+          "audio": "assets/audio/b1/u08/cest_une_tradition_chez_nous_tous_les_cousins_se_retrouvent_en_aout.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Le bruit ne me réveille plus, j'ai l'habitude.\" What about the noise?",
+          "answer": "The person is used to it",
+          "options": [
+            "The person is used to it",
+            "It has stopped",
+            "The person can't sleep"
+          ],
+          "itemId": "jai-lhabitude"
+        },
+        {
+          "id": "b1-u08-l3-e25",
+          "type": "match",
+          "prompt": "Match each situation to the word.",
+          "pairs": {
+            "Dire bonjour et merci": "être poli",
+            "Ouvrir sa porte à quelqu'un": "accueillir",
+            "Suivre les règles": "respecter"
+          },
+          "itemId": "poli"
+        },
+        {
+          "id": "b1-u08-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What surprised him?",
+          "french": "Ce qui m'a étonné, c'est que les magasins ferment à midi.",
+          "answer": "Shops close at noon",
+          "options": [
+            "Shops open late",
+            "Shops are expensive",
+            "Shops close at noon"
+          ],
+          "itemId": "etonner",
+          "audio": "assets/audio/b1/u08/ce_qui_ma_etonne_cest_que_les_magasins_ferment_a_midi.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La foule",
+            "Une invitation",
+            "Les gens",
+            "Un peuple"
+          ],
+          "answer": "Une invitation",
+          "why": "The others are groups of people.",
+          "itemId": "un-peuple"
+        },
+        {
+          "id": "b1-u08-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "You get a card: \"Samedi, on fête mes trente ans. Viens !\" What is it?",
+          "answer": "Une invitation",
+          "options": [
+            "Un contrat",
+            "Une tradition",
+            "Une invitation"
+          ],
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "b1-u08-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What must visitors do?",
+          "french": "Dans ce lieu, il faut respecter le silence, s'il vous plaît.",
+          "answer": "Be quiet",
+          "options": [
+            "Pay",
+            "Shake hands",
+            "Be quiet"
+          ],
+          "itemId": "respecter",
+          "audio": "assets/audio/b1/u08/dans_ce_lieu_il_faut_respecter_le_silence_sil_vous_plait.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e30",
+          "type": "fillGap",
+          "prompt": "Merci pour l'___, on viendra avec plaisir.",
+          "answer": "invitation",
+          "options": [
+            "invitation",
+            "accueil",
+            "habitude"
+          ],
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "b1-u08-l3-e31",
+          "type": "buildSentence",
+          "english": "In my country, it's a very old tradition.",
+          "tiles": [
+            "tradition",
+            "c'est",
+            "mon",
+            "une",
+            "dans",
+            "très",
+            "vieille",
+            "pays"
+          ],
+          "answer": "Dans mon pays, c'est une très vieille tradition.",
+          "alsoCorrect": [
+            "C'est une très vieille tradition dans mon pays."
+          ],
+          "itemId": "une-tradition"
+        },
+        {
+          "id": "b1-u08-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'ai l'habitude à me lever tôt.",
+          "answer": "J'ai l'habitude de me lever tôt.",
+          "options": [
+            "pour",
+            "en",
+            "de"
+          ],
+          "why": "The phrase is avoir l'habitude de.",
+          "itemId": "jai-lhabitude"
+        },
+        {
+          "id": "b1-u08-l3-e33",
+          "type": "fillGap",
+          "prompt": "Ils nous ont ___ comme des amis.",
+          "answer": "accueillis",
+          "options": [
+            "étonnés",
+            "mélangés",
+            "accueillis"
+          ],
+          "itemId": "accueillir"
+        },
+        {
+          "id": "b1-u08-l3-e34",
+          "type": "translate",
+          "english": "Every country has its customs.",
+          "answer": "Chaque pays a ses coutumes.",
+          "itemId": "une-coutume"
+        },
+        {
+          "id": "b1-u08-l3-e35",
+          "type": "buildSentence",
+          "english": "We shook hands before leaving. (casual)",
+          "tiles": [
+            "la",
+            "main",
+            "avant",
+            "on",
+            "serré",
+            "de",
+            "s'est",
+            "partir"
+          ],
+          "answer": "On s'est serré la main avant de partir.",
+          "alsoCorrect": [
+            "Avant de partir, on s'est serré la main."
+          ],
+          "itemId": "se-serrer-la-main"
+        },
+        {
+          "id": "b1-u08-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ma nièce est très poli.",
+          "answer": "Ma nièce est très polie.",
+          "options": [
+            "polie",
+            "polis",
+            "polies"
+          ],
+          "why": "Nièce is feminine: polie. It sounds the same.",
+          "itemId": "poli"
+        },
+        {
+          "id": "b1-u08-l3-e37",
+          "type": "fillGap",
+          "prompt": "C'est un ___ qui aime la fête et la danse.",
+          "answer": "peuple",
+          "options": [
+            "tradition",
+            "peuple",
+            "coutume"
+          ],
+          "itemId": "un-peuple"
+        },
+        {
+          "id": "b1-u08-l3-e38",
+          "type": "buildSentence",
+          "english": "You must respect the customs of the country.",
+          "tiles": [
+            "du",
+            "faut",
+            "pays",
+            "les",
+            "coutumes",
+            "il",
+            "respecter"
+          ],
+          "answer": "Il faut respecter les coutumes du pays.",
+          "itemId": "respecter"
+        },
+        {
+          "id": "b1-u08-l3-e39",
+          "type": "translate",
+          "english": "That surprises me.",
+          "answer": "Ça m'étonne.",
+          "alsoCorrect": [
+            "Cela m'étonne.",
+            "Ça me surprend."
+          ],
+          "itemId": "etonner"
+        },
+        {
+          "id": "b1-u08-l3-e40",
+          "type": "dictation",
+          "answer": "On se serre la main ou on se fait la bise ?",
+          "itemId": "se-serrer-la-main",
+          "audio": "assets/audio/b1/u08/on_se_serre_la_main_ou_on_se_fait_la_bise.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Chaque peuple a ses traditions.",
+          "itemId": "un-peuple",
+          "audio": "assets/audio/b1/u08/chaque_peuple_a_ses_traditions.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e42",
+          "type": "sayIt",
+          "english": "Thank you for the invitation.",
+          "answer": "Merci pour l'invitation.",
+          "alsoCorrect": [
+            "Merci de l'invitation."
+          ],
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "b1-u08-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils savent accueillir les visiteurs.",
+          "itemId": "accueillir",
+          "audio": "assets/audio/b1/u08/ils_savent_accueillir_les_visiteurs.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e44",
+          "type": "sayIt",
+          "english": "I'm used to it.",
+          "answer": "J'ai l'habitude.",
+          "alsoCorrect": [
+            "J'en ai l'habitude."
+          ],
+          "itemId": "jai-lhabitude"
+        },
+        {
+          "id": "b1-u08-l3-e45",
+          "type": "sayIt",
+          "english": "That's not very polite.",
+          "answer": "Ce n'est pas très poli.",
+          "alsoCorrect": [
+            "C'est pas très poli."
+          ],
+          "itemId": "poli"
+        },
+        {
+          "id": "b1-u08-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cette coutume m'a beaucoup étonné.",
+          "itemId": "etonner",
+          "audio": "assets/audio/b1/u08/cette_coutume_ma_beaucoup_etonne.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e47",
+          "type": "sayIt",
+          "english": "It's a family tradition.",
+          "answer": "C'est une tradition familiale.",
+          "alsoCorrect": [
+            "C'est une tradition de famille."
+          ],
+          "itemId": "une-tradition"
+        },
+        {
+          "id": "b1-u08-l3-e48",
+          "type": "sayIt",
+          "english": "A friend visits your country for the first time. Which customs should they know?",
+          "answer": "Chez nous, on a l'habitude de… Il faut respecter…",
+          "itemId": "une-coutume"
+        },
+        {
+          "id": "b1-u08-l3-e49",
+          "type": "dictation",
+          "answer": "Il faut respecter les invités.",
+          "itemId": "respecter",
+          "audio": "assets/audio/b1/u08/il_faut_respecter_les_invites.mp3"
+        },
+        {
+          "id": "b1-u08-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ça ne m'étonne pas de lui !\" What does the speaker think?",
+          "answer": "It's just like him",
+          "options": [
+            "It's a big surprise",
+            "It's just like him",
+            "He's polite"
+          ],
+          "itemId": "etonner"
+        },
+        {
+          "id": "b1-u08-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une coutume": "A custom",
+            "Une tradition": "A tradition",
+            "Accueillir": "To welcome",
+            "Une invitation": "An invitation",
+            "Se serrer la main": "To shake hands",
+            "Poli": "Polite",
+            "J'ai l'habitude": "I'm used to it",
+            "Un peuple": "A people"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-l4",
+      "title": "At Awa's table",
+      "topic": "Food and belonging",
+      "outcome": "You can share a dish, tell where it comes from, and say what home means to you.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "appartenir-a",
+          "type": "phrase",
+          "french": "Appartenir à",
+          "english": "To belong to",
+          "verb": "appartenir",
+          "pronunciation": "ah-par-tuh-NEER ah",
+          "audio": "assets/audio/b1/u08/appartenir_a.mp3",
+          "note": "Like tenir: il appartient. Informally: c'est à moi.",
+          "exampleFrench": "Cette maison appartient à ma tante.",
+          "exampleEnglish": "This house belongs to my aunt."
+        },
+        {
+          "id": "une-recette",
+          "type": "word",
+          "french": "Une recette",
+          "english": "A recipe",
+          "pronunciation": "ewn ruh-SET",
+          "audio": "assets/audio/b1/u08/une_recette.mp3",
+          "note": "From grandmothers, or from the internet.",
+          "exampleFrench": "C'est la recette de ma grand-mère.",
+          "exampleEnglish": "It's my grandmother's recipe."
+        },
+        {
+          "id": "une-epice",
+          "type": "word",
+          "french": "Une épice",
+          "english": "A spice",
+          "pronunciation": "ewn nay-PEESS",
+          "audio": "assets/audio/b1/u08/une_epice.mp3",
+          "note": "With spices: épicé. That's a little different from piquant, hot.",
+          "exampleFrench": "Il y a beaucoup d'épices dedans.",
+          "exampleEnglish": "There are a lot of spices in it."
+        },
+        {
+          "id": "gouter",
+          "type": "word",
+          "french": "Goûter",
+          "english": "To taste",
+          "verb": "goûter",
+          "pronunciation": "goo-TAY",
+          "audio": "assets/audio/b1/u08/gouter.mp3",
+          "note": "Goûte is an offer you should accept. Le goûter is the four o'clock snack.",
+          "exampleFrench": "Goûte, c'est délicieux !",
+          "exampleEnglish": "Taste it, it's delicious!"
+        },
+        {
+          "id": "partager",
+          "type": "word",
+          "french": "Partager",
+          "english": "To share",
+          "verb": "partager",
+          "pronunciation": "par-ta-ZHAY",
+          "audio": "assets/audio/b1/u03/partager.mp3",
+          "note": "Nous partageons, with an e. A meal, a flat, an idea.",
+          "exampleFrench": "On partage tout ici.",
+          "exampleEnglish": "We share everything here."
+        },
+        {
+          "id": "typique",
+          "type": "word",
+          "french": "Typique",
+          "english": "Typical",
+          "pronunciation": "tee-PEEK",
+          "audio": "assets/audio/b1/u08/typique.mp3",
+          "note": "Typique de and a place.",
+          "exampleFrench": "C'est un plat typique du Sénégal.",
+          "exampleEnglish": "It's a typical dish from Senegal."
+        },
+        {
+          "id": "une-culture",
+          "type": "word",
+          "french": "Une culture",
+          "english": "A culture",
+          "pronunciation": "ewn kewl-TEWR",
+          "audio": "assets/audio/b1/u08/une_culture.mp3",
+          "note": "Also what you know about art, books and history.",
+          "exampleFrench": "La cuisine fait partie de la culture.",
+          "exampleEnglish": "Food is part of culture."
+        },
+        {
+          "id": "les-racines",
+          "type": "word",
+          "french": "Les racines",
+          "english": "Roots",
+          "pronunciation": "lay ra-SEEN",
+          "audio": "assets/audio/b1/u08/les_racines.mp3",
+          "note": "Of a tree, and of a person.",
+          "exampleFrench": "Je n'oublie pas mes racines.",
+          "exampleEnglish": "I don't forget my roots."
+        },
+        {
+          "id": "jai-le-mal-du-pays",
+          "type": "phrase",
+          "french": "J'ai le mal du pays",
+          "english": "I'm homesick",
+          "verb": "avoir",
+          "pronunciation": "zhay luh mal dew peh-EE",
+          "audio": "assets/audio/b1/u08/jai_le_mal_du_pays.mp3",
+          "note": "Literally \"the ache of the country\".",
+          "exampleFrench": "Parfois, j'ai le mal du pays.",
+          "exampleEnglish": "Sometimes I'm homesick."
+        },
+        {
+          "id": "faire-connaitre",
+          "type": "phrase",
+          "french": "Faire connaître",
+          "english": "To make known",
+          "verb": "faire",
+          "pronunciation": "fehr ko-NEHTR",
+          "audio": "assets/audio/b1/u08/faire_connaitre.mp3",
+          "note": "To make something known. For two people, it's présenter.",
+          "exampleFrench": "Il fait connaître la musique de son île.",
+          "exampleEnglish": "He introduces people to the music of his island."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u08-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une coutume": "A custom",
+            "Accueillir": "To welcome",
+            "Respecter": "To respect",
+            "Poli": "Polite",
+            "Partout": "Everywhere",
+            "Bilingue": "Bilingual"
+          }
+        },
+        {
+          "id": "b1-u08-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the person used to?",
+          "french": "J'ai l'habitude de manger avec la main, c'est meilleur.",
+          "answer": "Eating by hand",
+          "options": [
+            "Eating by hand",
+            "Eating late",
+            "Eating alone"
+          ],
+          "itemId": "jai-lhabitude",
+          "audio": "assets/audio/b1/u08/jai_lhabitude_de_manger_avec_la_main_cest_meilleur.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e3",
+          "type": "fillGap",
+          "prompt": "On s'est serré la ___.",
+          "answer": "main",
+          "options": [
+            "main",
+            "tête",
+            "langue"
+          ],
+          "itemId": "se-serrer-la-main"
+        },
+        {
+          "id": "b1-u08-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Goûte, c'est la recette de ma mère.\" What should you do?",
+          "answer": "Try some",
+          "options": [
+            "Write it down",
+            "Wash it",
+            "Try some"
+          ],
+          "itemId": "gouter"
+        },
+        {
+          "id": "b1-u08-l4-e5",
+          "type": "wordCard",
+          "itemId": "appartenir-a"
+        },
+        {
+          "id": "b1-u08-l4-e6",
+          "type": "shadowing",
+          "french": "Appartenir à",
+          "itemId": "appartenir-a",
+          "audio": "assets/audio/b1/u08/appartenir_a.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e7",
+          "type": "wordCard",
+          "itemId": "une-recette"
+        },
+        {
+          "id": "b1-u08-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-epice"
+        },
+        {
+          "id": "b1-u08-l4-e9",
+          "type": "shadowing",
+          "french": "Une épice",
+          "itemId": "une-epice",
+          "audio": "assets/audio/b1/u08/une_epice.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e10",
+          "type": "wordCard",
+          "itemId": "gouter"
+        },
+        {
+          "id": "b1-u08-l4-e11",
+          "type": "wordCard",
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u08-l4-e12",
+          "type": "shadowing",
+          "french": "Partager",
+          "itemId": "partager",
+          "audio": "assets/audio/b1/u03/partager.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e13",
+          "type": "wordCard",
+          "itemId": "typique"
+        },
+        {
+          "id": "b1-u08-l4-e14",
+          "type": "wordCard",
+          "itemId": "une-culture"
+        },
+        {
+          "id": "b1-u08-l4-e15",
+          "type": "shadowing",
+          "french": "Une culture",
+          "itemId": "une-culture",
+          "audio": "assets/audio/b1/u08/une_culture.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e16",
+          "type": "wordCard",
+          "itemId": "les-racines"
+        },
+        {
+          "id": "b1-u08-l4-e17",
+          "type": "wordCard",
+          "itemId": "jai-le-mal-du-pays"
+        },
+        {
+          "id": "b1-u08-l4-e18",
+          "type": "shadowing",
+          "french": "J'ai le mal du pays",
+          "itemId": "jai-le-mal-du-pays",
+          "audio": "assets/audio/b1/u08/jai_le_mal_du_pays.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e19",
+          "type": "wordCard",
+          "itemId": "faire-connaitre"
+        },
+        {
+          "id": "b1-u08-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Who does the restaurant belong to?",
+          "french": "Ce restaurant appartient à deux sœurs marocaines.",
+          "answer": "Two sisters",
+          "options": [
+            "The town",
+            "Two sisters",
+            "A chef from Paris"
+          ],
+          "itemId": "appartenir-a",
+          "audio": "assets/audio/b1/u08/ce_restaurant_appartient_a_deux_soeurs_marocaines.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Goûter": "To taste",
+            "Partager": "To share",
+            "Une recette": "A recipe",
+            "Une épice": "A spice",
+            "Les racines": "Roots"
+          }
+        },
+        {
+          "id": "b1-u08-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Awa thinks of Dakar and feels sad. What does she have?",
+          "answer": "Le mal du pays",
+          "options": [
+            "Le mal de tête",
+            "Le mal de mer",
+            "Le mal du pays"
+          ],
+          "itemId": "jai-le-mal-du-pays"
+        },
+        {
+          "id": "b1-u08-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is in the dish?",
+          "french": "Il y a du poisson, du riz, des légumes et beaucoup d'épices.",
+          "answer": "Fish and rice",
+          "options": [
+            "Fish and rice",
+            "Meat and pasta",
+            "Eggs and cheese"
+          ],
+          "itemId": "une-epice",
+          "audio": "assets/audio/b1/u08/il_y_a_du_poisson_du_riz_des_legumes_et_beaucoup_depices.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"C'est un plat typique de ma région.\" Where can you eat it?",
+          "answer": "Mostly in that region",
+          "options": [
+            "Nowhere",
+            "Mostly in that region",
+            "Everywhere in the world"
+          ],
+          "itemId": "typique"
+        },
+        {
+          "id": "b1-u08-l4-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Partager": "un repas",
+            "Goûter": "un plat",
+            "Suivre": "une recette",
+            "Appartenir": "à un groupe"
+          },
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u08-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the singer do?",
+          "french": "Avec ses chansons, elle fait connaître la culture de son pays.",
+          "answer": "Makes her culture known",
+          "options": [
+            "Teaches English",
+            "Makes her culture known",
+            "Sells food"
+          ],
+          "itemId": "faire-connaitre",
+          "audio": "assets/audio/b1/u08/avec_ses_chansons_elle_fait_connaitre_la_culture_de_son_pays.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une épice",
+            "Une recette",
+            "Les racines",
+            "Un plat"
+          ],
+          "answer": "Les racines",
+          "why": "The others belong in the kitchen.",
+          "itemId": "les-racines"
+        },
+        {
+          "id": "b1-u08-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Music, food, stories, art and language. What are they all part of?",
+          "answer": "Une culture",
+          "options": [
+            "Une culture",
+            "Une épice",
+            "Une recette"
+          ],
+          "itemId": "une-culture"
+        },
+        {
+          "id": "b1-u08-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she ask for?",
+          "french": "C'est délicieux ! Tu me donnes la recette ?",
+          "answer": "The recipe",
+          "options": [
+            "More bread",
+            "The bill",
+            "The recipe"
+          ],
+          "itemId": "une-recette",
+          "audio": "assets/audio/b1/u08/cest_delicieux_tu_me_donnes_la_recette.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e30",
+          "type": "fillGap",
+          "prompt": "Ce livre ___ à la bibliothèque.",
+          "answer": "appartient",
+          "options": [
+            "partage",
+            "appartiens",
+            "appartient"
+          ],
+          "itemId": "appartenir-a"
+        },
+        {
+          "id": "b1-u08-l4-e31",
+          "type": "buildSentence",
+          "english": "It's a typical dish that we share with our friends.",
+          "tiles": [
+            "un",
+            "partage",
+            "amis",
+            "plat",
+            "nos",
+            "typique",
+            "avec",
+            "c'est",
+            "qu'on"
+          ],
+          "answer": "C'est un plat typique qu'on partage avec nos amis.",
+          "itemId": "typique"
+        },
+        {
+          "id": "b1-u08-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Nous partagons un appartement.",
+          "answer": "Nous partageons un appartement.",
+          "options": [
+            "partager",
+            "partageons",
+            "partagez"
+          ],
+          "why": "Before -ons, keep the e: partageons.",
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u08-l4-e33",
+          "type": "fillGap",
+          "prompt": "Ajoute une ___, par exemple du poivre.",
+          "answer": "épice",
+          "options": [
+            "épice",
+            "recette",
+            "racine"
+          ],
+          "itemId": "une-epice"
+        },
+        {
+          "id": "b1-u08-l4-e34",
+          "type": "translate",
+          "english": "Taste this! (to a friend)",
+          "answer": "Goûte ça !",
+          "alsoCorrect": [
+            "Goûte-moi ça !"
+          ],
+          "itemId": "gouter"
+        },
+        {
+          "id": "b1-u08-l4-e35",
+          "type": "buildSentence",
+          "english": "This film introduces people to the culture of the island.",
+          "tiles": [
+            "l'île",
+            "la",
+            "film",
+            "ce",
+            "connaître",
+            "culture",
+            "de",
+            "fait"
+          ],
+          "answer": "Ce film fait connaître la culture de l'île.",
+          "itemId": "faire-connaitre"
+        },
+        {
+          "id": "b1-u08-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'ai la mal du pays.",
+          "answer": "J'ai le mal du pays.",
+          "options": [
+            "le",
+            "un",
+            "les"
+          ],
+          "why": "Mal is masculine: le mal du pays.",
+          "itemId": "jai-le-mal-du-pays"
+        },
+        {
+          "id": "b1-u08-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il vit à Montréal, mais ses ___ sont en Haïti.",
+          "answer": "racines",
+          "options": [
+            "recettes",
+            "épices",
+            "racines"
+          ],
+          "itemId": "les-racines"
+        },
+        {
+          "id": "b1-u08-l4-e38",
+          "type": "buildSentence",
+          "english": "This recipe belongs to my family.",
+          "tiles": [
+            "à",
+            "cette",
+            "recette",
+            "famille",
+            "appartient",
+            "ma"
+          ],
+          "answer": "Cette recette appartient à ma famille.",
+          "itemId": "une-recette"
+        },
+        {
+          "id": "b1-u08-l4-e39",
+          "type": "translate",
+          "english": "I love discovering other cultures.",
+          "answer": "J'adore découvrir d'autres cultures.",
+          "alsoCorrect": [
+            "J'aime beaucoup découvrir d'autres cultures."
+          ],
+          "itemId": "une-culture"
+        },
+        {
+          "id": "b1-u08-l4-e40",
+          "type": "dictation",
+          "answer": "Mes racines sont partout.",
+          "itemId": "les-racines",
+          "audio": "assets/audio/b1/u08/mes_racines_sont_partout.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Goûte, et dis-moi ce que tu en penses.",
+          "itemId": "gouter",
+          "audio": "assets/audio/b1/u08/goute_et_dis_moi_ce_que_tu_en_penses.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e42",
+          "type": "sayIt",
+          "english": "It's my grandmother's recipe.",
+          "answer": "C'est la recette de ma grand-mère.",
+          "itemId": "une-recette"
+        },
+        {
+          "id": "b1-u08-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aimerais faire connaître mon pays.",
+          "itemId": "faire-connaitre",
+          "audio": "assets/audio/b1/u08/jaimerais_faire_connaitre_mon_pays.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e44",
+          "type": "sayIt",
+          "english": "Sometimes I'm homesick.",
+          "answer": "Parfois, j'ai le mal du pays.",
+          "alsoCorrect": [
+            "J'ai parfois le mal du pays.",
+            "Quelquefois, j'ai le mal du pays."
+          ],
+          "itemId": "jai-le-mal-du-pays"
+        },
+        {
+          "id": "b1-u08-l4-e45",
+          "type": "sayIt",
+          "english": "We share everything. (casual)",
+          "answer": "On partage tout.",
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u08-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce plat est typique de la région.",
+          "itemId": "typique",
+          "audio": "assets/audio/b1/u08/ce_plat_est_typique_de_la_region.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e47",
+          "type": "sayIt",
+          "english": "This house belongs to my aunt.",
+          "answer": "Cette maison appartient à ma tante.",
+          "alsoCorrect": [
+            "Cette maison est à ma tante."
+          ],
+          "itemId": "appartenir-a"
+        },
+        {
+          "id": "b1-u08-l4-e48",
+          "type": "sayIt",
+          "english": "Describe a dish from your country: what's in it, when you eat it, who with.",
+          "answer": "C'est un plat typique de… Dedans, il y a…",
+          "itemId": "une-epice"
+        },
+        {
+          "id": "b1-u08-l4-e49",
+          "type": "dictation",
+          "answer": "Chaque culture a sa façon de partager.",
+          "itemId": "une-culture",
+          "audio": "assets/audio/b1/u08/chaque_culture_a_sa_facon_de_partager.mp3"
+        },
+        {
+          "id": "b1-u08-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il a pris racine dans ce pays.\" What happened?",
+          "answer": "He settled there",
+          "options": [
+            "He left it",
+            "He planted trees",
+            "He settled there"
+          ],
+          "itemId": "les-racines"
+        },
+        {
+          "id": "b1-u08-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Appartenir à": "To belong to",
+            "Une recette": "A recipe",
+            "Goûter": "To taste",
+            "Partager": "To share",
+            "Typique": "Typical",
+            "Une culture": "A culture",
+            "J'ai le mal du pays": "I'm homesick",
+            "Faire connaître": "To make known"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-l5",
+      "title": "The big dinner",
+      "outcome": "You can share your culture and ask about someone else's.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u08-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "En Belgique": "In Belgium",
+            "Aux Antilles": "In the French Caribbean",
+            "Une langue": "A language",
+            "Un continent": "A continent",
+            "La capitale": "The capital",
+            "Partout": "Everywhere",
+            "Un accent": "An accent",
+            "Bilingue": "Bilingual"
+          }
+        },
+        {
+          "id": "b1-u08-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Awa introduces herself. Where is she from?",
+          "french": "Je m'appelle Awa, je viens du Sénégal, mais je vis ici depuis dix ans.",
+          "answer": "Senegal",
+          "options": [
+            "Morocco",
+            "Senegal",
+            "Canada"
+          ],
+          "itemId": "il-vient-du",
+          "audio": "assets/audio/b1/u08/je_mappelle_awa_je_viens_du_senegal_mais_je_vis_ici_depuis_dix_ans.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e3",
+          "type": "buildSentence",
+          "english": "Taste this dish, it's a recipe from my country. (to a friend)",
+          "tiles": [
+            "plat",
+            "de",
+            "ce",
+            "recette",
+            "c'est",
+            "mon",
+            "une",
+            "pays",
+            "goûte"
+          ],
+          "answer": "Goûte ce plat, c'est une recette de mon pays.",
+          "itemId": "gouter"
+        },
+        {
+          "id": "b1-u08-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Mon oncle habite en Maroc.",
+          "answer": "Mon oncle habite au Maroc.",
+          "options": [
+            "du",
+            "au",
+            "aux"
+          ],
+          "why": "Morocco is masculine: au Maroc.",
+          "itemId": "au-maroc"
+        },
+        {
+          "id": "b1-u08-l5-e5",
+          "type": "fillGap",
+          "prompt": "___ a apporté quelque chose à manger.",
+          "answer": "Chacun",
+          "options": [
+            "Chacun",
+            "Partout",
+            "Chaque"
+          ],
+          "itemId": "chacun"
+        },
+        {
+          "id": "b1-u08-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Awa asks \"On se tutoie ?\" What do you answer?",
+          "answer": "Oui, bien sûr !",
+          "options": [
+            "Au Sénégal !",
+            "Merci pour l'invitation !",
+            "Oui, bien sûr !"
+          ],
+          "itemId": "se-tutoyer"
+        },
+        {
+          "id": "b1-u08-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Une coutume": "A custom",
+            "Une tradition": "A tradition",
+            "Accueillir": "To welcome",
+            "Respecter": "To respect",
+            "Étonner": "To surprise",
+            "Poli": "Polite",
+            "Une invitation": "An invitation"
+          }
+        },
+        {
+          "id": "b1-u08-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa miss?",
+          "french": "Quand il neige en avril, j'ai un peu le mal du pays.",
+          "answer": "Home",
+          "options": [
+            "Snow",
+            "Her job",
+            "Home"
+          ],
+          "itemId": "jai-le-mal-du-pays",
+          "audio": "assets/audio/b1/u08/quand_il_neige_en_avril_jai_un_peu_le_mal_du_pays.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e9",
+          "type": "fillGap",
+          "prompt": "Ici, on mange tôt, ___ chez nous, on mange à vingt et une heures.",
+          "answer": "alors que",
+          "options": [
+            "alors que",
+            "dès que",
+            "pour que"
+          ],
+          "itemId": "alors-que"
+        },
+        {
+          "id": "b1-u08-l5-e10",
+          "type": "match",
+          "prompt": "Match each country to the word before it.",
+          "pairs": {
+            "En": "Suisse",
+            "Au": "Canada",
+            "Aux": "États-Unis"
+          },
+          "itemId": "en-belgique"
+        },
+        {
+          "id": "b1-u08-l5-e11",
+          "type": "buildSentence",
+          "english": "What surprises me is that people say tu to each other.",
+          "tiles": [
+            "c'est",
+            "se",
+            "ce",
+            "m'étonne",
+            "que",
+            "tutoient",
+            "les",
+            "gens",
+            "qui"
+          ],
+          "answer": "Ce qui m'étonne, c'est que les gens se tutoient.",
+          "itemId": "etonner"
+        },
+        {
+          "id": "b1-u08-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Ce plat ressemble du couscous.",
+          "answer": "Ce plat ressemble au couscous.",
+          "options": [
+            "le",
+            "au",
+            "en"
+          ],
+          "why": "Ressembler à, and à + le makes au.",
+          "itemId": "ressembler-a"
+        },
+        {
+          "id": "b1-u08-l5-e13",
+          "type": "translate",
+          "english": "There are a lot of spices.",
+          "answer": "Il y a beaucoup d'épices.",
+          "itemId": "une-epice"
+        },
+        {
+          "id": "b1-u08-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "How did the neighbours receive her?",
+          "french": "Quand je suis arrivée, mes voisins m'ont accueillie avec une soupe chaude.",
+          "answer": "With hot soup",
+          "options": [
+            "With a letter",
+            "With music",
+            "With hot soup"
+          ],
+          "itemId": "accueillir",
+          "audio": "assets/audio/b1/u08/quand_je_suis_arrivee_mes_voisins_mont_accueillie_avec_une_soupe.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Ici, on partage tout, même les desserts\", says Awa. What will happen to your cake?",
+          "answer": "Everyone will have some",
+          "options": [
+            "You'll eat it alone",
+            "Everyone will have some",
+            "Nobody will touch it"
+          ],
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u08-l5-e16",
+          "type": "fillGap",
+          "prompt": "Que ___ ce mot en wolof ?",
+          "answer": "signifie",
+          "options": [
+            "ressemble",
+            "signifie",
+            "appartient"
+          ],
+          "itemId": "signifier"
+        },
+        {
+          "id": "b1-u08-l5-e17",
+          "type": "buildSentence",
+          "english": "It's a typical dish from my region.",
+          "tiles": [
+            "plat",
+            "un",
+            "typique",
+            "ma",
+            "région",
+            "de",
+            "c'est"
+          ],
+          "answer": "C'est un plat typique de ma région.",
+          "itemId": "typique"
+        },
+        {
+          "id": "b1-u08-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Respecter": "une coutume",
+            "Se serrer": "la main",
+            "Découvrir": "un pays",
+            "Suivre": "une recette"
+          },
+          "itemId": "se-serrer-la-main"
+        },
+        {
+          "id": "b1-u08-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "J'ai l'habitude à manger épicé.",
+          "answer": "J'ai l'habitude de manger épicé.",
+          "options": [
+            "en",
+            "pour",
+            "de"
+          ],
+          "why": "The phrase is avoir l'habitude de.",
+          "itemId": "jai-lhabitude"
+        },
+        {
+          "id": "b1-u08-l5-e20",
+          "type": "translate",
+          "english": "I don't forget my roots.",
+          "answer": "Je n'oublie pas mes racines.",
+          "alsoCorrect": [
+            "J'oublie pas mes racines."
+          ],
+          "itemId": "les-racines"
+        },
+        {
+          "id": "b1-u08-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa do with her music?",
+          "french": "Je chante dans un groupe, pour faire connaître la musique de Dakar.",
+          "answer": "Makes Dakar's music known",
+          "options": [
+            "Makes Dakar's music known",
+            "Teaches singing",
+            "Sells records"
+          ],
+          "itemId": "faire-connaitre",
+          "audio": "assets/audio/b1/u08/je_chante_dans_un_groupe_pour_faire_connaitre_la_musique_de_dakar.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un pays francophone": "un pays où on parle français",
+            "Une personne bilingue": "une personne qui parle deux langues",
+            "Un peuple": "les gens d'une même culture"
+          },
+          "itemId": "un-peuple"
+        },
+        {
+          "id": "b1-u08-l5-e23",
+          "type": "fillGap",
+          "prompt": "Ce tissu ___ à ma grand-mère.",
+          "answer": "appartenait",
+          "options": [
+            "partageait",
+            "appartenait",
+            "signifiait"
+          ],
+          "itemId": "appartenir-a"
+        },
+        {
+          "id": "b1-u08-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un plat",
+            "Une épice",
+            "Une recette",
+            "Un accent"
+          ],
+          "answer": "Un accent",
+          "why": "The others belong in the kitchen.",
+          "itemId": "un-accent"
+        },
+        {
+          "id": "b1-u08-l5-e25",
+          "type": "buildSentence",
+          "english": "Thank you for the invitation, I discovered a new culture.",
+          "tiles": [
+            "une",
+            "nouvelle",
+            "découvert",
+            "j'ai",
+            "merci",
+            "culture",
+            "l'invitation",
+            "pour"
+          ],
+          "answer": "Merci pour l'invitation, j'ai découvert une nouvelle culture.",
+          "itemId": "une-culture"
+        },
+        {
+          "id": "b1-u08-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"On a mélangé nos deux traditions pour le mariage.\" What was the wedding like?",
+          "answer": "A bit of both",
+          "options": [
+            "Only hers",
+            "Only his",
+            "A bit of both"
+          ],
+          "itemId": "melanger"
+        },
+        {
+          "id": "b1-u08-l5-e27",
+          "type": "dictation",
+          "answer": "Quelles sont les différences entre vos pays ?",
+          "itemId": "une-difference",
+          "audio": "assets/audio/b1/u08/quelles_sont_les_differences_entre_vos_pays.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le français est une langue de cinq continents.",
+          "itemId": "un-continent",
+          "audio": "assets/audio/b1/u08/le_francais_est_une_langue_de_cinq_continents.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e29",
+          "type": "sayIt",
+          "english": "It's a French-speaking country.",
+          "answer": "C'est un pays francophone.",
+          "itemId": "francophone"
+        },
+        {
+          "id": "b1-u08-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une coutume qu'on respecte encore.",
+          "itemId": "respecter",
+          "audio": "assets/audio/b1/u08/cest_une_coutume_quon_respecte_encore.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e31",
+          "type": "sayIt",
+          "english": "What does this expression mean? (use signifier)",
+          "answer": "Que signifie cette expression ?",
+          "alsoCorrect": [
+            "Qu'est-ce que cette expression signifie ?",
+            "Cette expression signifie quoi ?"
+          ],
+          "itemId": "une-expression"
+        },
+        {
+          "id": "b1-u08-l5-e32",
+          "type": "sayIt",
+          "english": "It's very polite.",
+          "answer": "C'est très poli.",
+          "itemId": "poli"
+        },
+        {
+          "id": "b1-u08-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Merci pour l'invitation et pour la recette !",
+          "itemId": "une-recette",
+          "audio": "assets/audio/b1/u08/merci_pour_linvitation_et_pour_la_recette.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e34",
+          "type": "sayIt",
+          "english": "We speak French everywhere here. (casual)",
+          "answer": "On parle français partout ici.",
+          "alsoCorrect": [
+            "Ici, on parle français partout."
+          ],
+          "itemId": "partout"
+        },
+        {
+          "id": "b1-u08-l5-e35",
+          "type": "sayIt",
+          "english": "Dakar is the capital of Senegal.",
+          "answer": "Dakar est la capitale du Sénégal.",
+          "alsoCorrect": [
+            "La capitale du Sénégal est Dakar."
+          ],
+          "itemId": "la-capitale"
+        },
+        {
+          "id": "b1-u08-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Awa about one custom from your country, and ask about one from hers.",
+          "answer": "Chez nous, … Et chez toi, comment… ?",
+          "itemId": "une-coutume"
+        },
+        {
+          "id": "b1-u08-l5-e37",
+          "type": "dictation",
+          "answer": "C'est une tradition aux Antilles.",
+          "itemId": "aux-antilles",
+          "audio": "assets/audio/b1/u08/cest_une_tradition_aux_antilles.mp3"
+        },
+        {
+          "id": "b1-u08-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Awa says \"Ma porte est toujours ouverte.\" What does she mean?",
+          "answer": "You're always welcome",
+          "options": [
+            "You're always welcome",
+            "Her door is broken",
+            "She's going out"
+          ],
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "b1-u08-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Au Maroc": "In Morocco",
+            "Découvrir": "To discover",
+            "Chacun": "Each one",
+            "Alors que": "Whereas",
+            "Ressembler à": "To look like",
+            "Goûter": "To taste",
+            "Partager": "To share",
+            "Une langue": "A language"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u08-rp",
+    "title": "The big dinner",
+    "setting": "A shared dinner in Montreal. Everyone has brought a dish from home, and your neighbour at the table comes from Dakar.",
+    "aiRole": "Awa, from Senegal, who has lived in Montreal for ten years and loves comparing the two",
+    "learnerGoal": "Say where you come from and which languages you speak, describe one dish and one custom from your country, and ask Awa about hers.",
+    "openingLine": "Bienvenue ! Goûte ça, c'est un plat de chez moi. Et toi, qu'est-ce que tu as apporté ?",
+    "targetPhrases": [
+      "Chez nous, …",
+      "On parle… et…",
+      "C'est une coutume de…",
+      "Alors que chez vous, …",
+      "Chacun apporte…"
+    ],
+    "maxTurns": 8
+  }
+}
