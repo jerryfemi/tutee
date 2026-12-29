@@ -213,6 +213,21 @@ About 350-400 guided hours in total to reach this level.
 | b1-u10 | Complaints | Formal emails | [x] | 0 of 5 | [ ] | [ ] |
 | b1-u11 | DELF B1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
+**The verbs and sentence tools of each B1 unit.** Later units count on this order. B1 moves from single sentences to linked ones: telling, explaining, arguing.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *se passer, décider, courir, se rendre compte* | *imparfait* for the scene, *passé composé* for the event, *pendant que*, *être en train de*, *venir de* | *soudain, la peur, un voleur, un accident* |
+| 2 | *croire, trouver que, convaincre, douter* | *je suis d'accord*, *avoir raison*, *puisque, donc, d'un côté* | *un avis, évident, vrai, faux* |
+| 3 | *annoncer, vérifier, partager, publier* | *il dit que*, *il demande si*, *il paraît que* | *une info, un article, une source, fiable* |
+| 4 | *vouloir que, avoir peur que, regretter* | the subjunctive: *il faut que tu sois*, *je suis content que* | *déçu, inquiet, fier, jaloux* |
+| 5 | *protéger, polluer, trier, gaspiller, réduire* | *en triant*, *de plus en plus*, *la plupart* | *la planète, les déchets, propre, durable* |
+| 6 | *être, avoir, faire, pouvoir* in the conditional | *si j'étais…, je…*, *à ta place*, *au cas où* | dreams, choices, *le hasard* |
+| 7 | *postuler, embaucher, gérer, améliorer* | *avant de*, *après avoir*, *être capable de* | *un poste, une qualité, un défaut* |
+| 8 | *découvrir, accueillir, appartenir, mélanger* | *en, au, aux* with countries, *chacun*, *partout* | *une langue, une coutume, un quartier* |
+| 9 | *se servir de, s'habituer à, avoir besoin de* | *qui, que, où, dont*, *y*, *en*, *ce qui, ce que*, *celui* | everyday things to describe |
+| 10 | *se plaindre, rembourser, exiger, livrer* | *je vous écris pour*, *cependant*, *malgré*, how to open and close a formal email | *une facture, une commande, une pièce jointe* |
+
 ### B2: Work, study and debate in French
 
 About 560-650 guided hours in total to reach this level.
@@ -397,3 +412,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | Rules for adding other languages later, in section 7. |
 | 2026-12-29 | A1 Units 6 to 10 written: 200 items and 1198 exercises. No French speaker has checked them. Every teaching lesson of A1 is now written; the practice exam, unit checks, games and role-plays wait for their screens. |
 | 2026-12-29 | A2 written: 400 items and 2419 exercises. No French speaker has checked them. Not in the outline before: health words with *au, à la, aux*, and *ne… plus* with *personne* in Unit 10. |
+| 2026-12-29 | Order of verbs, grammar and vocabulary settled for B1 (section 4). |
