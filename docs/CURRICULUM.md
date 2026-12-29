@@ -267,14 +267,14 @@ About 700-800 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| c1-u01 | Register | Formal and familiar French | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u02 | Idioms | Expressions | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u03 | Academic reading | Summaries | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u04 | Abstract topics | Ethics and ideas | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u05 | Nuance | Advanced connectors | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u06 | Native speed | Radio and podcasts | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u07 | Speeches & meetings | Formal speaking | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u08 | Long writing | Argumentative texts | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u01 | Register | Formal and familiar French | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u02 | Idioms | Expressions | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u03 | Academic reading | Summaries | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u04 | Abstract topics | Ethics and ideas | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u05 | Nuance | Advanced connectors | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u06 | Native speed | Radio and podcasts | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u07 | Speeches & meetings | Formal speaking | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u08 | Long writing | Argumentative texts | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | c1-u09 | DALF C1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
 **The verbs and sentence tools of each C1 unit.** Later units count on this order. C1 is about choosing the right words for the person, the place and the shade of meaning.
@@ -284,9 +284,9 @@ About 700-800 guided hours in total to reach this level.
 | 1 | *bosser, piger, se marrer, solliciter* | *t'inquiète*, dropped *ne*, *verlan*; *auriez-vous l'obligeance de*, *je vous saurais gré de* | the same thing said three ways |
 | 2 | *poser un lapin, avoir le cafard, couper les cheveux en quatre* | fixed phrases with animals, food, the body and money | when an idiom fits, and when it doesn't |
 | 3 | *mettre en évidence, étayer, réfuter, synthétiser* | *selon l'auteur*, *il en ressort que*, *à l'inverse* | *une thèse, un ouvrage, un échantillon, un biais* |
-| 4 | *éprouver, incarner un idéal, transgresser, relever de* | *en soi*, *au nom de*, *dans quelle mesure* | *la conscience, la dignité, le bien et le mal* |
-| 5 | *concéder, en convenir, sous-entendre* | *quoique, quand bien même, d'autant que, si tant est que, ne serait-ce que, de sorte que* | degrees of certainty |
-| 6 | *diffuser, animer, zapper* | *du coup, en gros, genre, carrément*; swallowed sounds: *chais pas, t'as, y a* | *un auditeur, une chronique, un reportage* |
+| 4 | *éprouver, incarner un idéal, transgresser, relever de* | *en soi*, *au détriment de*, *dans quelle mesure* | *la conscience, la dignité, le bien et le mal* |
+| 5 | *concéder, en convenir, sous-entendre* | *quoique, quand bien même, étant donné que, si tant est que, ne serait-ce que, de sorte que* | degrees of certainty |
+| 6 | *diffuser, décrocher, zapper* | *du coup, en gros, genre, carrément*; swallowed sounds: *chais pas, t'as, y a* | *un auditeur, une chronique, un reportage* |
 | 7 | *convoquer, trancher, déléguer, rendre hommage* | *je cède la parole à*, *permettez-moi de*, *à l'unanimité* | *l'ordre du jour, un compte rendu, un vœu* |
 | 8 | *plaider, déplorer, inciter, remédier à* | *force est de constater*, *n'en déplaise à*, *il n'en demeure pas moins que* | *une lettre ouverte, une tribune, un paragraphe* |
 
@@ -455,3 +455,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | B1 written: 400 items and 2438 exercises. No French speaker has checked them. Two words of the order moved: *améliorer* and *un quartier* are taught in Unit 5, not in Units 7 and 8. |
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B2 (section 4). |
 | 2026-12-29 | B2 written: 400 items and 2430 exercises. No French speaker has checked them. Three words of the order changed: *si bien que* is taught in place of *de sorte que*, *souligner* in place of *interpréter*, and *emprunter* is left out (*un prêt* is taught). |
+| 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |
