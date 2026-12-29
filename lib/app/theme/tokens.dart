@@ -88,6 +88,10 @@ abstract final class AppMotion {
   static const soundLevel = Duration(milliseconds: 100);
   /// A device voice that is silent for this long is not coming.
   static const voiceStart = Duration(seconds: 4);
+
+  /// How early Pompon's mouth moves, because a change of shape takes 60 ms
+  /// (tool/pompon/quick_mouth.dart).
+  static const mouthLead = Duration(milliseconds: 40);
   /// The tab bar's button moving to another tab, a little past it and back.
   static const tabSlide = Duration(milliseconds: 360);
   static const spring = Cubic(0.34, 1.4, 0.64, 1);

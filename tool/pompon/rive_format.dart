@@ -5,13 +5,17 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 class RiveObject {
-  const RiveObject(this.type, this.start, this.end);
+  const RiveObject(this.type, this.start, this.end, this.numbers);
   final int type;
   final int start;
   final int end;
+
+  /// Its whole numbers, by key.
+  final Map<int, int> numbers;
 }
 
-/// Where every object starts and ends. Values are skipped, not decoded.
+/// Where every object starts and ends. Of the values, only whole numbers are
+/// decoded.
 List<RiveObject> readObjects(Uint8List riv) {
   if (ascii.decode(riv.sublist(0, 4)) != 'RIVE') {
     throw const FormatException('Not a Rive file');
@@ -40,6 +44,7 @@ List<RiveObject> readObjects(Uint8List riv) {
   while (at < riv.length) {
     final start = at;
     final type = uint();
+    final numbers = <int, int>{};
     for (var key = uint(); key != 0; key = uint()) {
       if (_textKeys.contains(key)) {
         final length = uint();
@@ -47,10 +52,10 @@ List<RiveObject> readObjects(Uint8List riv) {
       } else if (_fourByteKeys.contains(key)) {
         at += 4;
       } else {
-        uint();
+        numbers[key] = uint();
       }
     }
-    objects.add(RiveObject(type, start, at));
+    objects.add(RiveObject(type, start, at, numbers));
   }
   return objects;
 }
