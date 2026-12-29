@@ -121,7 +121,24 @@ abstract final class AppShadows {
 abstract final class AppLayout {
   static const phoneWidth = 390.0;
 
+  /// The narrowest window that counts as a tablet, and as a desktop. Only
+  /// ScreenSize reads these.
+  static const tabletFrom = 600.0;
+  static const desktopFrom = 1100.0;
+
+  /// The room a page needs to put its side beside its main part.
+  static const twoColumnsFrom = 880.0;
+  static const sideColumn = 300.0;
+
+  /// The narrowest a side card may be next to another one.
+  static const sideCardFrom = 260.0;
+
+  /// The room the road needs to run across instead of up.
+  static const roadAcrossFrom = 600.0;
+
   /// Lessons stay phone-shaped on a wide screen.
   static const lesson = 480.0;
+
+  /// Content stops growing here. Backgrounds go on to the edges.
   static const desktopMaxContent = 1240.0;
 }

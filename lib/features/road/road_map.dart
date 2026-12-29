@@ -33,6 +33,7 @@ class RoadMap extends HookWidget {
   final VoidCallback? onArrived;
 
   static const _step = 100.0;
+  static const _nameHeight = 76.0;
   static const _pompon = 74.0;
 
   @override
@@ -60,18 +61,28 @@ class RoadMap extends HookWidget {
       return null;
     }, const []);
 
-    // Larger text needs more room between the names.
-    final step = MediaQuery.textScalerOf(
-      context,
-    ).scale(_step).clamp(_step, 2 * _step);
+    // Larger text needs more room for the names.
+    final grow = (MediaQuery.textScalerOf(context).scale(_step) / _step).clamp(
+      1.0,
+      2.0,
+    );
 
     return LayoutBuilder(
       builder: (context, box) {
-        final shape = RoadShape(
-          width: box.maxWidth,
-          step: step,
-          stops: course.levels.length,
-        );
+        final width = box.maxWidth;
+        final stops = course.levels.length;
+        final shape = width < AppLayout.roadAcrossFrom * grow
+            ? RoadUp(
+                width: width,
+                stops: stops,
+                step: _step * grow,
+                gutter: AppSpace.phoneGutter,
+              )
+            : RoadAcross(
+                width: width,
+                stops: stops,
+                nameHeight: _nameHeight * grow,
+              );
         return SizedBox(
           height: shape.height,
           child: AnimatedBuilder(
@@ -122,7 +133,6 @@ class RoadMap extends HookWidget {
   }) {
     final centre = shape.centre(i);
     const gap = RoadStop.size / 2 + AppSpace.md;
-    final left = shape.isLeft(i);
     return [
       Positioned(
         key: key,
@@ -135,41 +145,30 @@ class RoadMap extends HookWidget {
           onPressed: () => onLevel(level),
         ),
       ),
-      Positioned(
-        left: left ? centre.dx + gap : AppSpace.phoneGutter,
-        right: left ? AppSpace.phoneGutter : shape.width - centre.dx + gap,
-        top: centre.dy - shape.step / 2,
-        height: shape.step,
+      Positioned.fromRect(
+        rect: shape.nameBox(i, gap: gap),
         child: StopName(
           level: level,
           before: i == 0 ? null : course.levels[i - 1],
           state: state,
           isGoal: level.code == course.progress.plan?.goal,
-          alignRight: !left,
+          align: shape.nameAlign(i),
         ),
       ),
     ];
   }
 
-  /// On the outer side of his stop, crossing over as he walks.
+  /// On the side of his stop without its name, crossing over as he walks.
   Widget _walkingPompon(
     RoadShape shape,
     double position, {
     required bool happy,
   }) {
-    final onRoad = shape.at(position);
-    final stop = position.floor();
-    final side = position == stop
-        ? (shape.isLeft(stop) ? -1.0 : 1.0)
-        : (shape.isLeft(stop) ? -1 : 1) * (1 - 2 * (position - stop));
     const reach = RoadStop.size / 2 + _pompon / 2 - AppSpace.md;
-    final x = (onRoad.dx + side * reach).clamp(
-      _pompon / 2,
-      shape.width - _pompon / 2,
-    );
+    final centre = shape.walker(position, reach: reach, size: _pompon);
     return Positioned(
-      left: x - _pompon / 2,
-      top: onRoad.dy - _pompon * 0.7,
+      left: centre.dx - _pompon / 2,
+      top: centre.dy - _pompon / 2,
       width: _pompon,
       child: IgnorePointer(
         child: ExcludeSemantics(

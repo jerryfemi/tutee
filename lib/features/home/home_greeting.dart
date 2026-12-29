@@ -1,17 +1,16 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/text/french_text.dart';
 import '../../core/text/time_text.dart';
-import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/speech_bubble.dart';
+import 'use_hello_wave.dart';
 
-/// The soft blue top of Home: hello, the streak, and Pompon waving.
-class HomeGreeting extends HookWidget {
+/// The top of Home: hello and the streak. On a phone it is soft blue, with
+/// Pompon waving. On a wider screen he stands in the ContinueCard.
+class HomeGreeting extends StatelessWidget {
   const HomeGreeting({
     super.key,
     required this.isFirstDay,
@@ -35,12 +34,6 @@ class HomeGreeting extends HookWidget {
 
   @override
   Widget build(BuildContext context) {
-    final waving = useState(true);
-    useEffect(() {
-      final timer = Timer(AppMotion.wave, () => waving.value = false);
-      return timer.cancel;
-    }, const []);
-
     final hello = isFirstDay ? 'Bienvenue' : 'Salut';
     final note = switch (minutesLeft) {
       _ when isFirstDay => 'Welcome! Your first lesson is ready.',
@@ -53,6 +46,46 @@ class HomeGreeting extends HookWidget {
       (_, true) => ('On continue ?', 'Shall we carry on?'),
       (_, false) => ('On révise ?', 'Shall we review?'),
     };
+
+    final title = Row(
+      children: [
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                '${[hello, ?name].join(', ')} !'.withFrenchSpacing,
+                style: AppText.heading2,
+              ),
+              Text(
+                note,
+                style: AppText.caption.copyWith(
+                  color: AppColors.textMuted,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(width: AppSpace.sm),
+        streak,
+      ],
+    );
+
+    final size = ScreenSize.of(context);
+    if (size != ScreenSize.phone) {
+      return SafeArea(
+        bottom: false,
+        child: Padding(
+          padding: EdgeInsets.fromLTRB(
+            size.gutter,
+            AppSpace.xxl,
+            size.gutter,
+            AppSpace.sm,
+          ),
+          child: title,
+        ),
+      );
+    }
 
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: AppSpace.phoneGutter),
@@ -67,29 +100,7 @@ class HomeGreeting extends HookWidget {
         child: Column(
           children: [
             const SizedBox(height: AppSpace.phoneGutter),
-            Row(
-              children: [
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        '${[hello, ?name].join(', ')} !'.withFrenchSpacing,
-                        style: AppText.heading2,
-                      ),
-                      Text(
-                        note,
-                        style: AppText.caption.copyWith(
-                          color: AppColors.textMuted,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(width: AppSpace.sm),
-                streak,
-              ],
-            ),
+            title,
             const SizedBox(height: AppSpace.lg),
             Row(
               crossAxisAlignment: CrossAxisAlignment.end,
@@ -105,14 +116,7 @@ class HomeGreeting extends HookWidget {
                   ),
                 ),
                 const SizedBox(width: AppSpace.sm),
-                ExcludeSemantics(
-                  child: StandingPompon(
-                    height: 150,
-                    reaction: waving.value
-                        ? PomponReaction.wave
-                        : PomponReaction.none,
-                  ),
-                ),
+                const _Pompon(),
               ],
             ),
           ],
@@ -120,4 +124,13 @@ class HomeGreeting extends HookWidget {
       ),
     );
   }
+}
+
+class _Pompon extends HookWidget {
+  const _Pompon();
+
+  @override
+  Widget build(BuildContext context) => ExcludeSemantics(
+    child: StandingPompon(height: 150, reaction: useHelloWave()),
+  );
 }

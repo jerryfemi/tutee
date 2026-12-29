@@ -44,6 +44,7 @@ lib/
     practice_providers.dart What the learner can choose to practise
     course_providers.dart   Written units, and the lesson to do next
     theme.dart              ThemeData built from the tokens
+    theme/screen_size.dart  Phone, tablet or desktop: the only place that decides
     theme/tokens.dart       Colours, radius, spacing, motion, shadows (from the token file)
     theme/typography.dart   Fredoka and Nunito text styles
   core/
@@ -71,7 +72,8 @@ lib/
                                   AppSwitch, showWordSheet, showMicHelp, PomponSays,
                                   FormPage, Wordmark,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
-                                  showNotYetSheet, AppTabBar, BottomPanel,
+                                  showNotYetSheet, AppPage, AppTabBar, AppSideBar,
+                                  BottomPanel,
                                   Celebration, ExampleCard
     text/french_text.dart         Non-breaking spaces before ? ! : ;
     text/time_text.dart           Minutes in words, and guesses like "about 3 months"
@@ -96,7 +98,7 @@ lib/
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
-    shell/                        The four tabs around their screens
+    shell/                        The four tabs around their screens, or the sidebar
     onboarding/                   The welcome, one file per step
     plan/                         The learner's goal and minutes a day
     settings/                     The Me tab for now, and its pages
@@ -181,7 +183,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
-- [x] **4.1 Navigation.** A new tab bar for Home, Road, Practice and Me; phone layout centred on desktop.
+- [x] **4.1 Navigation.** A new tab bar for Home, Road, Practice and Me; a sidebar on wider screens (4.8).
   - **Each tab keeps its place.** Tapping the open tab goes back to its start. Lessons, units and levels cover the bar.
   - **Practice shows how many words wait** in a small badge.
   - **`nowProvider`** is refreshed when the learner comes back to the app, so an open tab never shows yesterday's streak.
@@ -229,6 +231,13 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **4.7 Sign up and log in screens.** Look only; connected in 6.2.
   - **The app doesn't link to them yet.** Open them from "Account pages" on the test bench, or at `/sign-up`, `/log-in`, `/reset-password` and `/new-password`.
   - **For 6.2:** replace each `showAccountsNotReady` with the real thing, add "Log in" to the welcome and "Account" to Settings, and save progress made before signing up. The backend checks the rules in `AccountRules` again.
+- [ ] **4.8 Tablet and desktop.** Every screen uses the room it has. *Done when: no screen is a phone column on a wide window, unless its design says so.*
+  - **Three sizes, from the width of the window:** phone below 600, tablet below 1100, then desktop. Only `ScreenSize` decides. No `isWide` flags.
+  - **Only big pieces ask for the size:** the navigation, the greeting, the blue card and the road page. Everything else looks at the space it is given.
+  - **No width limit on phones and tablets.** On a desktop, content stops growing at 1240 and backgrounds go on.
+  - **Done:** the sidebar (slim on a tablet and on a phone held sideways), Home and Road.
+  - **Left out of the design:** "Next badge" (there are no badges) and dates on the road.
+  - **Next:** wide designs for the other screens, approved first. Until then Practice, Me, level, unit, lessons and the welcome keep their 480 column, and level and unit pages cover the sidebar.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** `fr-fr-concierge-2` ("Concierge 2" in AI Studio), a young man from Paris. Chosen by ear over Puck and Fola, which are American voices. It is one setting: `tool/voice/pompon_voice.dart`.
@@ -353,4 +362,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Play buttons show a stop icon while their sound plays, and pressing again stops it. Found by the first tester on Android |
 | 2026-12-28 | Every merge to main publishes the APK at one public link for testers: `https://github.com/jerryfemi/tutee/releases/latest/download/tutee.apk` |
 | 2026-12-29 | Every merge to main puts the web app online at `https://jerryfemi.github.io/tutee/`, to try it on any phone or computer. GitHub Pages must be switched on once |
+| 2026-12-29 | Step 4.8 started: a sidebar on tablets and desktops, and Home and Road laid out for them. Home also shows this week and the words you know, on phones too. This replaces "phone layout centred on desktop" |
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |

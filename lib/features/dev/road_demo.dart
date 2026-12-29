@@ -6,6 +6,7 @@ import '../../core/icons/app_icons.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../data/models/models.dart';
 import '../../domain/course/course_map.dart';
+import '../road/here_card.dart';
 import '../road/road_map.dart';
 
 /// The road, and Pompon walking to a new level.
@@ -32,6 +33,12 @@ class RoadDemo extends HookWidget {
           label: 'Next level',
           icon: AppIcons.next,
           onPressed: () => here.value = here.value % 5 + 1,
+        ),
+        const SizedBox(height: AppSpace.md),
+        HereCard(
+          level: roadAt(here.value).current,
+          onLook: () {},
+          onContinue: () {},
         ),
       ],
     );

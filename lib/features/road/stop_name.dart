@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../../domain/course/course_map.dart';
 
-/// What a level is called, beside its stop.
+/// What a level is called, next to its stop.
 class StopName extends StatelessWidget {
   const StopName({
     super.key,
@@ -11,7 +11,7 @@ class StopName extends StatelessWidget {
     required this.before,
     required this.state,
     this.isGoal = false,
-    required this.alignRight,
+    required this.align,
   });
 
   final LevelProgress level;
@@ -20,11 +20,17 @@ class StopName extends StatelessWidget {
   final LevelProgress? before;
   final CourseState state;
   final bool isGoal;
-  final bool alignRight;
+
+  /// Which side of its room the name stands against: its stop's.
+  final Alignment align;
 
   @override
   Widget build(BuildContext context) {
-    final align = alignRight ? TextAlign.right : TextAlign.left;
+    final textAlign = switch (align.x) {
+      < 0 => TextAlign.left,
+      > 0 => TextAlign.right,
+      _ => TextAlign.center,
+    };
     final (note, color) = switch (state) {
       CourseState.done => ('Done', AppColors.successText),
       CourseState.now => (
@@ -39,20 +45,24 @@ class StopName extends StatelessWidget {
     };
     return ExcludeSemantics(
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        mainAxisAlignment: switch (align.y) {
+          < 0 => MainAxisAlignment.start,
+          > 0 => MainAxisAlignment.end,
+          _ => MainAxisAlignment.center,
+        },
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Text(
             level.summary.name,
             style: AppText.heading3,
-            textAlign: align,
+            textAlign: textAlign,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
           ),
           Text(
             note,
             style: AppText.caption.copyWith(color: color),
-            textAlign: align,
+            textAlign: textAlign,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           ),

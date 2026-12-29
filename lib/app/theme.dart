@@ -4,6 +4,7 @@ import '../core/icons/app_icons.dart';
 import 'theme/tokens.dart';
 import 'theme/typography.dart';
 
+export 'theme/screen_size.dart';
 export 'theme/tokens.dart';
 export 'theme/typography.dart';
 

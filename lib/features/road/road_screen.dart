@@ -6,12 +6,13 @@ import '../../app/course_providers.dart';
 import '../../app/now_provider.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
+import '../../core/widgets/app_page.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/not_yet_sheet.dart';
-import '../../core/widgets/phone_page.dart';
 import '../../domain/course/course_map.dart';
 import '../streak/streak_pill.dart';
 import '../streak/streak_sheet.dart';
+import 'here_card.dart';
 import 'road_map.dart';
 
 /// Every level from A1 to C2, and how far the learner has come.
@@ -57,26 +58,27 @@ class RoadScreen extends ConsumerWidget {
               : '${here.code.code} · Unit ${here.now!.summary.number} '
                     'of ${here.units.length}';
 
-          return PhonePage(
-            children: [
-              _Title(
-                place: switch (progress.plan?.goal) {
-                  final goal? => '$place · Goal: ${goal.code}',
-                  null => place,
-                },
-                streak: StreakPill(
-                  days: progress.streakOn(now),
-                  onPressed: () => showStreakSheet(
-                    context,
-                    progress: progress,
-                    now: now,
-                    onContinue: next == null
-                        ? null
-                        : () => context.push(next.path),
-                  ),
+          final size = ScreenSize.of(context);
+          final learn = next == null ? null : () => context.push(next.path);
+
+          return AppPage(
+            edgeToEdge: true,
+            header: _Title(
+              place: switch (progress.plan?.goal) {
+                final goal? => '$place · Goal: ${goal.code}',
+                null => place,
+              },
+              streak: StreakPill(
+                days: progress.streakOn(now),
+                onPressed: () => showStreakSheet(
+                  context,
+                  progress: progress,
+                  now: now,
+                  onContinue: learn,
                 ),
               ),
-              const SizedBox(height: AppSpace.lg),
+            ),
+            main: [
               RoadMap(
                 // Walks again if the learner moves up while this stays open.
                 key: ValueKey(course.currentIndex),
@@ -86,6 +88,20 @@ class RoadScreen extends ConsumerWidget {
                     ref.read(progressProvider.notifier).sawLevel(here.code),
                 onLevel: open,
               ),
+              if (size != ScreenSize.phone)
+                Padding(
+                  padding: EdgeInsets.fromLTRB(
+                    size.gutter,
+                    AppSpace.xxl,
+                    size.gutter,
+                    0,
+                  ),
+                  child: HereCard(
+                    level: here,
+                    onLook: () => look(here),
+                    onContinue: learn,
+                  ),
+                ),
             ],
           );
         },
@@ -102,13 +118,14 @@ class _Title extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final gutter = ScreenSize.of(context).gutter;
     return SafeArea(
       bottom: false,
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(
-          AppSpace.phoneGutter,
-          AppSpace.phoneGutter,
-          AppSpace.phoneGutter,
+        padding: EdgeInsets.fromLTRB(
+          gutter,
+          gutter,
+          gutter,
           0,
         ),
         child: Row(

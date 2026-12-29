@@ -36,7 +36,10 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - New words and listening drills play by themselves, and can be played slower.
 
 ## Main screens
-- **`PhonePage`** scrolls and keeps its phone shape on a wide screen.
+- **`AppPage`** scrolls and uses the room it has: its side cards stand beside the main part, or below it. **`PhonePage`** keeps a phone's shape, for screens without a wide design yet.
+- **Sizes** come from `ScreenSize`: phone, tablet or desktop. Only big pieces ask for it. Smaller ones use a `LayoutBuilder`.
+- **`AppSideBar`** replaces the tab bar from tablet up: slim with labels under the icons, or full on a desktop. Lessons and the welcome hide both.
+- **The road** runs up a phone and across a wide screen.
 - **`HeroCard`** is the one strong block of colour, with the main button in it.
 - **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
 - **The tab bar** floats. The open tab stands on a round blue button that springs across. Pages scroll under it and end above it.

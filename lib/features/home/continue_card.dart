@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
-import '../../core/widgets/hero_card.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../domain/course/next_lesson.dart';
+import 'home_hero.dart';
 
 /// The next lesson, one tap away.
 class ContinueCard extends StatelessWidget {
@@ -19,26 +19,22 @@ class ContinueCard extends StatelessWidget {
     final label = AppText.label.copyWith(color: AppColors.onPrimary);
     final minutes = next.minutesLeft;
 
-    return HeroCard(
+    return HomeHero(
+      above: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        children: [
+          Text(
+            '${next.unit.level.code} · Unit ${next.unit.number}',
+            style: label,
+          ),
+          Text(
+            next.isStarted ? '$minutes min left' : '$minutes min',
+            style: label,
+          ),
+        ],
+      ),
+      title: next.lesson.title,
       children: [
-        Wrap(
-          alignment: WrapAlignment.spaceBetween,
-          children: [
-            Text(
-              '${next.unit.level.code} · Unit ${next.unit.number}',
-              style: label,
-            ),
-            Text(
-              next.isStarted ? '$minutes min left' : '$minutes min',
-              style: label,
-            ),
-          ],
-        ),
-        const SizedBox(height: AppSpace.md),
-        Text(
-          next.lesson.title,
-          style: AppText.heading2.copyWith(color: AppColors.onPrimary),
-        ),
         const SizedBox(height: AppSpace.md),
         if (next.isStarted) ...[
           LessonProgressBar(value: next.progress, onBlue: true),
@@ -63,12 +59,9 @@ class AllDoneCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return HeroCard(
+    return HomeHero(
+      title: "You're all caught up",
       children: [
-        Text(
-          "You're all caught up",
-          style: AppText.heading2.copyWith(color: AppColors.onPrimary),
-        ),
         const SizedBox(height: AppSpace.xs),
         Text(
           'New lessons are being written. Keep your words fresh until then.',
