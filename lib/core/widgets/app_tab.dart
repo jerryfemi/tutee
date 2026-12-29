@@ -5,7 +5,13 @@ import '../icons/app_icons.dart';
 
 /// One of the main screens, as both the tab bar and the sidebar show it.
 class AppTab {
-  const AppTab(this.icon, this.label, {this.count = 0, this.countMeaning = ''});
+  const AppTab(
+    this.icon,
+    this.label, {
+    this.count = 0,
+    this.countMeaning = '',
+    this.anchor,
+  });
 
   final AppIcons icon;
   final String label;
@@ -15,6 +21,9 @@ class AppTab {
 
   /// What [count] counts, for screen readers.
   final String countMeaning;
+
+  /// Goes on the tab itself, wherever it is, so that something can point at it.
+  final Key? anchor;
 
   /// Read out after [label]. Null when nothing is waiting.
   String? get waiting => count > 0 ? '$count $countMeaning' : null;
