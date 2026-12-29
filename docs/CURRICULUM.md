@@ -259,11 +259,72 @@ These run alongside the units and feed the review deck.
 | **Slang and informal French** | A2–B2 | ~150 expressions | Each card: slang, meaning, formal version, when it's OK to use | planned |
 | **Themed word packs** | A1–B2 | ~30 words each | Food, travel, work, tech, emotions, body and health, money | planned |
 | **False friends** | A2–B1 | ~40 pairs | *librairie* = bookshop, *actuellement* = currently | planned |
-| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | planned |
+| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | planned. Nasal vowels are worked out below, waiting for approval |
 | **Conversation fillers** | A2–B1 | ~25 items | *euh, bon, du coup, en fait, bref, genre* | planned |
 | **Texting and registers** | A2–B1 | ~30 items | *mdr, slt, stp, jsp*; tu vs vous; formal emails | planned |
 | **French around the world** | B1–C2 | ~8 lessons | France, Canada, West and Central Africa: accents and local words | planned |
 | **Exam prep (DELF/DALF)** | A1–C1 | One mock per level | Listening, reading, writing, speaking, timed | planned |
+
+### Nasal vowels: five sound stops (proposal)
+
+> **Proposal, waiting for Oyindamola's yes.** Nothing here is written, built or recorded yet. A French speaker must check every pair.
+
+**The problem.** *Bon* is not "bonn", and it is not *beau*. An English speaker tends to hear and say a vowel plus an n. Today Units 1 and 2 only mention the nose in a few word notes, and nothing practises it.
+
+**The idea.** A **sound stop** is a short lesson on one sound: about 5 minutes and 15-20 drills. It sits on the unit page between two normal lessons, one per unit from Unit 1 to Unit 5, and uses words the learner just met.
+
+| Stop | Where | Sound | Pairs to tell apart | Words they know by then |
+|---|---|---|---|---|
+| 1 | Unit 1, after Lesson 4 | **on**, against *o* | *beau / bon*, *mot / mon*, *dos / don*, *pot / pont* | *bonjour, bonsoir, ils sont* |
+| 2 | Unit 2, after Lesson 3 | **in**, against *è* | *mais / main*, *paix / pain*, *lait / lin*, *fait / faim* | *bien, à bientôt, un, cinq, quinze, vingt* |
+| 3 | Unit 3, with nationalities and *un / une* | **When you do hear the n** | *bon / bonne*, *un / une*, *américain / américaine*, *ivoirien / ivoirienne* | *bonne nuit, bonne journée, prénom* |
+| 4 | Unit 4, with family and adjectives | **an**, against *a*, then against *on* | *chat / champ*, *gras / grand*, then *blanc / blond*, *vent / vont* | *enchanté, comment, étudiant, vingt ans, grand, enfant* |
+| 5 | Unit 5, with numbers to 100 | **All three together** | *cent / saint / sont*, *vent / vin / vont*, *banc / bain / bon* | *trente, cinquante, cent, onze, quinze* |
+
+**Why this order**
+- *On* comes first because *bonjour* is the first word of the course.
+- *An* against *on* is easy to mix up, so *an* waits until *on* is firm.
+- *Bon / bonne* comes with nationalities, because there the n is grammar: it tells a man from a woman.
+
+**What each stop teaches about the mouth.** The nose is only half of it. The lips and jaw tell the three apart.
+
+| Sound | Mouth | Usual spellings |
+|---|---|---|
+| **on** | Lips small and round, as for *beau* | *on, om* |
+| **an** | Jaw open, lips loose | *an, am, en, em* |
+| **in** | Lips spread a little, as if starting to smile | *in, im, ain, ein, un*, and *en* after i: *bien* |
+
+- **Two checks anyone can do.** Hold the vowel and pinch your nose: a nasal vowel changes, a plain one doesn't. Then feel your tongue: if its tip touches behind your teeth, you have added an n.
+- **When is it nasal?** When the n or m ends the word, or a consonant follows: *bon, bonjour*. Before a vowel, or when doubled, you hear the n and the vowel is plain: *une, bonne*. There are exceptions, so say "usually".
+- **Three sounds, not four.** Many speakers in Paris say *un* with the *in* sound. Others keep it apart, so both are right.
+
+**How a stop runs**
+
+| Part | Drills | What happens |
+|---|---|---|
+| 1. Hear | 6 | One card about the mouth, then `soundAlike`: hear *C'est bon*, pick *bon* or *beau* |
+| 2. See | 4 | Sound and spelling: `fillGap` (*b___jour*: *on, an, in*), `oddOneOut` (*pont, bonne, mon*) |
+| 3. Say | 5 | `shadowing`, then `repeatAfterMe`: the plain word, the nasal one, then both |
+| 4. Use | 3 | The sound inside phrases they know: `dictation`, `repeatAfterMe` |
+
+- **Listening comes first, and is really checked.** The app knows which word it played, so right and wrong are certain. This works without the backend.
+- **Pairs live in short sentences** where they can: *C'est beau / C'est bon*. It is more natural, and very short words often come out badly when recorded.
+- **After an answer, both words can be played** one after the other.
+- **Pair words are not vocabulary.** *Don* and *lin* show their meaning but don't become review cards.
+- **It comes back.** After a stop, each normal lesson has two `soundAlike` drills on that sound in its warm-up. Five short stops are not enough by themselves.
+- **Speaking can be skipped,** as everywhere else.
+
+**Checking what the learner says**
+1. **Until there is a checker:** they hear Pompon, themselves, then Pompon again, with one thing to listen for: "Does yours end in an n?" The app never calls it right or wrong.
+2. **With a checker (PLAN 5.4):** say what was heard, not only that something was off: "That sounded like *beau*. Let it come through your nose." Only once it passes the test in PLAN 5.7b.
+
+**One way to write the sounds.** The guides now use *an* for *in* (*van*, *byan*), which an English reader says with an n, and both *on* and *ohn* for *on*. Suggested everywhere, also in Units 1 and 2: **oh(n)**, **ah(n)**, **a(n)**, where (n) means "through your nose, don't say the n". So *bonjour* is *boh(n)-ZHOOR* and *bien* is *bya(n)*.
+
+**What this rests on**
+- [A study of 14 English-speaking learners](https://kuppl.ku.edu/sites/kuppl/files/documents/publications/Robertson%26Jongman%202024%20L2%20French%20perception%20of%20nasal%20vowels.pdf): beginners tend to take a nasal vowel for a vowel plus n. Advanced learners may tell them apart by the vowel itself. Hence stop 3 and the mouth table.
+- [A review of listening training](https://www.cambridge.org/core/product/6ABB8C1F32D88D53EA8D05A4565E76F6/core-reader): picking between similar words clearly improves hearing.
+- [A review of its effect on speaking](https://www.cambridge.org/core/product/E38D8F5CE65DC708137B0E95F97C6BC7/core-reader): speaking improves too, but less, and more when the sound is explained first. New words gain little, hence the card first and the warm-ups later.
+- The order, the lengths and the number of drills are our own judgement. Step 3.8, with a real beginner, should test them.
 
 ### Top 1,000 words: packs
 
@@ -283,6 +344,7 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 
 | Date | Source | Idea | Where it could go | Used? |
 |---|---|---|---|---|
+| 2026-12-29 | Oyindamola | A lesson for nasal pronunciation, with something that checks what you said | Five sound stops, section 5 | Proposed |
 | 2026-12-28 | Oyindamola | Learn through verbs, adjectives and set phrases early | The A1 order in section 4 | Yes, from Unit 2 |
 | 2026-12-23 | Instagram, @lesfritesfolles, "Useful French words" | Question words + *jamais/toujours*, shown as an English/French list, ending with a challenge to answer in the comments | Question words mini-lesson (A1). Teach the full picture: "what" is also *quoi* and *qu'est-ce que*; *quel* changes to *quelle, quels, quelles*. In-app version of "answer in comments" = `interviewPompon` | not yet |
 
@@ -311,3 +373,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-28 | New A1 order: each unit has its own verbs, sentence tools and adjectives. *Avoir* moves from Unit 4 to 2, *ne… pas* from 8 to 6, *je vais* + verb from 10 to 5, *aimer* from 10 to 4, and *mon / ma / mes* is new in Unit 4. |
 | 2026-12-28 | A1 Unit 2 written: 40 items, 236 exercises. Like Unit 1, Lesson 4 teaches a verb and Lesson 5 is the review. 17, 18 and 19 are one item, because they follow one pattern. |
 | 2026-12-28 | Lessons have a `topic` and items a `verb`, for practising by choice. Units 1 and 2 are labelled. |
+| 2026-12-29 | Proposed, not approved: five short sound stops for the nasal vowels, one in each of A1 Units 1 to 5 (section 5). |
