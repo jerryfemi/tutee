@@ -122,7 +122,9 @@ class _Item extends StatelessWidget {
                 onTap: onTap,
                 borderRadius: radius,
                 focusColor: Colors.transparent, // the ring shows it
-                hoverColor: on ? Colors.transparent : AppColors.primarySoft,
+                // Never transparent: Flutter swaps the colour under the mouse
+                // at full strength, and transparent is black without its alpha.
+                hoverColor: on ? AppColors.primary : AppColors.primarySoft,
                 child: Padding(
                   padding: EdgeInsets.symmetric(
                     horizontal: slim ? AppSpace.xs : AppSpace.lg,
