@@ -273,6 +273,12 @@ Proves the lesson format before writing 50 more units in it.
   - **Written:** Lessons 1-5. A French speaker must check them.
   - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
+- [ ] **5.7b Nasal sound stops.** *Proposal, waiting for Oyindamola's yes. Don't build it before that.* Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
+  - **Stops 1 and 2 don't need the backend.** Stops 3 to 5 are written with their units.
+  - **The app needs:** the `soundAlike` screen (moved forward from 5.7), with a recording for each option so both can be played; a kind of lesson with 15-20 drills in four parts, and its own rules in `test/lesson_rules_test.dart`; and pair words that don't become review cards.
+  - **Recordings:** in Pompon's voice, once Oyindamola is happy with it. Listen to every pair: if *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
+  - **Telling the learner which sound they said** needs more than Azure. For French it [gives scores without naming the sounds](https://learn.microsoft.com/en-ca/azure/ai-services/speech-service/how-to-pronunciation-assessment). Test a second candidate beside it in 5.4: [wav2vec2-french-phonemizer](https://huggingface.co/Cnam-LMSSC/wav2vec2-french-phonemizer), free (MIT), which writes down the sounds it hears, nasal vowels included. *Its published results are on French speech in general, not on learners, and it would run on our own server, which costs something.*
+  - **The test for both:** the pairs said well and said wrong, by several people, West African accents included. Suggested pass mark: a good take is called wrong at most 1 time in 20. Until one passes, the learner judges by ear.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
 - [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
 
@@ -415,3 +421,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
 | 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
+| 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
