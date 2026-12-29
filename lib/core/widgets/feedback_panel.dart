@@ -3,8 +3,10 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../../data/models/models.dart';
 import '../icons/app_icons.dart';
+import '../services/sound.dart';
 import '../text/french_text.dart';
 import 'pop_in.dart';
+import 'speaker_button.dart';
 import 'squishy_button.dart';
 
 /// What the learner sees after answering, along the bottom of the screen, with
@@ -17,7 +19,6 @@ class FeedbackPanel extends StatelessWidget {
     this.nextLabel = 'Next',
     this.answer,
     this.line,
-    this.onListen,
   });
 
   final AnswerGrade grade;
@@ -25,14 +26,12 @@ class FeedbackPanel extends StatelessWidget {
   final String nextLabel;
 
   /// The right answer, in full. Null when it is already on screen, as with
-  /// tapped options, or when there isn't one answer, as with matching.
+  /// tapped options, or when there isn't one answer, as with matching. It can
+  /// be heard too.
   final String? answer;
 
   /// A short reason, such as "In French you have an age."
   final String? line;
-
-  /// Plays [answer] out loud.
-  final VoidCallback? onListen;
 
   @override
   Widget build(BuildContext context) {
@@ -126,13 +125,11 @@ class FeedbackPanel extends StatelessWidget {
                           child: Text(answer.withFrenchSpacing,
                               style: AppText.frenchSmall),
                         ),
-                        if (onListen != null)
-                          IconButton(
-                            tooltip: 'Hear it',
-                            icon: const AppIcon(AppIcons.listen,
-                                size: 24, color: AppColors.primaryText),
-                            onPressed: onListen,
-                          ),
+                        SpeakerButton(
+                          Sound.french(answer),
+                          label: 'Hear it',
+                          color: AppColors.primaryText,
+                        ),
                       ],
                     ),
                   ),
