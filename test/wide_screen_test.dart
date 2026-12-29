@@ -4,6 +4,7 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/widgets/app_side_bar.dart';
 import 'package:tutee/core/widgets/app_tab_bar.dart';
 import 'package:tutee/core/widgets/pompon/pompon.dart';
+import 'package:tutee/core/widgets/squishy_button.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/features/home/continue_card.dart';
 import 'package:tutee/features/home/side_cards.dart';
@@ -217,6 +218,35 @@ void main() {
       await tester.pumpAndSettle();
       await tap(tester, 'Continue');
       expect(router.location, '/unit/a1-u01/lesson/a1-u01-l1');
+    });
+
+    testWidgets('its buttons stand below each other when short of room', (
+      tester,
+    ) async {
+      Future<List<Rect>> buttons(Size size, {double textScale = 1}) async {
+        await openApp(
+          tester,
+          location: '/road',
+          size: size,
+          textScale: textScale,
+        );
+        final found = find.descendant(
+          of: find.byType(HereCard),
+          matching: find.byType(SquishyButton),
+        );
+        return [tester.getRect(found.first), tester.getRect(found.last)];
+      }
+
+      var [look, go] = await buttons(upright);
+      expect(go.left, greaterThan(look.right));
+      for (final (size, textScale) in [
+        (const Size(600, 900), 1.0),
+        (upright, 2.0),
+      ]) {
+        [look, go] = await buttons(size, textScale: textScale);
+        expect(go.top, greaterThan(look.bottom));
+        expect(go.width, look.width);
+      }
     });
 
     test('names across never touch each other or the edge', () {
