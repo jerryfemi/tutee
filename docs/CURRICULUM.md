@@ -246,6 +246,21 @@ About 560-650 guided hours in total to reach this level.
 | b2-u10 | Essays & talks | Essay and oral presentation | [x] | 0 of 5 | [ ] | [ ] |
 | b2-u11 | DELF B2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
+**The verbs and sentence tools of each B2 unit.** Later units count on this order. B2 is about arguing: a point, its limits, and what others say.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *soutenir, admettre, nuancer, contredire* | the subjunctive after doubt and condition: *bien que, à condition que, à moins que, je ne pense pas que* | *un argument, un enjeu, un point commun* |
+| 2 | *lutter, dénoncer, voter, manifester* | *faute de*, *d'autant plus que*, *tandis que* | *l'égalité, la pauvreté, le logement, un droit* |
+| 3 | *avouer, nier, reprocher, prétendre* | the *plus-que-parfait*; *il a dit qu'il viendrait*; *la veille*, *ce jour-là* | quarrels, secrets, witnesses |
+| 4 | *concevoir, tester, prouver, mettre au point* | *lequel, auquel*; *j'aurai fini*; *de sorte que* | *un chercheur, une découverte, les données* |
+| 5 | *investir, licencier, emprunter, rapporter* | *par rapport à*, *en hausse*, fractions, *avoir beau* | *la croissance, une grève, un impôt, une dette* |
+| 6 | *mettre en place, constater, procéder à* | the passive; nouns instead of verbs; *lors de, en raison de, toutefois* | *une mesure, un rapport, une décision* |
+| 7 | *enseigner, redoubler, encourager, échouer* | *quel que soit*, *n'importe qui*, *plus…, plus…* | *un élève, l'autorité, une matière* |
+| 8 | *décevoir, bouleverser, se dérouler, interpréter* | *le plus beau film que j'aie vu*; *ce qui m'a frappé*; *ayant* | *une intrigue, un personnage, un chef-d'œuvre* |
+| 9 | *regretter, rater, s'en vouloir* | the *conditionnel passé*: *j'aurais dû*, *si j'avais su* | what might have been |
+| 10 | *aborder, illustrer, démontrer, conclure* | *dans un premier temps, d'une part, or, en somme* | the plan of an essay and of a talk |
+
 ### C1: Speak fluently with nuance, in academic and work settings
 
 About 700-800 guided hours in total to reach this level.
@@ -414,3 +429,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | A2 written: 400 items and 2419 exercises. No French speaker has checked them. Not in the outline before: health words with *au, à la, aux*, and *ne… plus* with *personne* in Unit 10. |
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B1 (section 4). |
 | 2026-12-29 | B1 written: 400 items and 2438 exercises. No French speaker has checked them. Two words of the order moved: *améliorer* and *un quartier* are taught in Unit 5, not in Units 7 and 8. |
+| 2026-12-29 | Order of verbs, grammar and vocabulary settled for B2 (section 4). |
