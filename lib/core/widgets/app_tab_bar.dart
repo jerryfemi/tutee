@@ -5,21 +5,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
-import '../icons/app_icons.dart';
+import 'app_tab.dart';
 import 'focus_ring.dart';
-
-class AppTab {
-  const AppTab(this.icon, this.label, {this.count = 0, this.countMeaning = ''});
-
-  final AppIcons icon;
-  final String label;
-
-  /// Shown in a small badge when there is anything waiting.
-  final int count;
-
-  /// What [count] counts, for screen readers.
-  final String countMeaning;
-}
 
 /// A floating white bar. The open tab sits on a round blue button that stands
 /// out of the bar and springs across to the next one.
@@ -55,45 +42,39 @@ class AppTabBar extends StatelessWidget {
         AppSpace.lg,
         max(below, AppSpace.lg),
       ),
-      child: Align(
-        heightFactor: 1,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: AppLayout.phoneWidth),
-          child: SizedBox(
-            height: _rise + _height,
-            child: LayoutBuilder(
-              builder: (context, box) {
-                final each = box.maxWidth / tabs.length;
-                return Stack(
-                  clipBehavior: Clip.none,
+      child: SizedBox(
+        height: _rise + _height,
+        child: LayoutBuilder(
+          builder: (context, box) {
+            final each = box.maxWidth / tabs.length;
+            return Stack(
+              clipBehavior: Clip.none,
+              children: [
+                const Positioned.fill(top: _rise, child: _Bar()),
+                AnimatedPositioned(
+                  duration: duration,
+                  curve: AppMotion.spring,
+                  left: each * (selected + 0.5) - _button / 2,
+                  top: 0,
+                  child: const _Button(),
+                ),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const Positioned.fill(top: _rise, child: _Bar()),
-                    AnimatedPositioned(
-                      duration: duration,
-                      curve: AppMotion.spring,
-                      left: each * (selected + 0.5) - _button / 2,
-                      top: 0,
-                      child: const _Button(),
-                    ),
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        for (final (i, tab) in tabs.indexed)
-                          Expanded(
-                            child: _Tab(
-                              tab: tab,
-                              on: i == selected,
-                              duration: duration,
-                              onTap: () => onSelected(i),
-                            ),
-                          ),
-                      ],
-                    ),
+                    for (final (i, tab) in tabs.indexed)
+                      Expanded(
+                        child: _Tab(
+                          tab: tab,
+                          on: i == selected,
+                          duration: duration,
+                          onTap: () => onSelected(i),
+                        ),
+                      ),
                   ],
-                );
-              },
-            ),
-          ),
+                ),
+              ],
+            );
+          },
         ),
       ),
     );
@@ -153,20 +134,18 @@ class _Tab extends HookWidget {
   final Duration duration;
   final VoidCallback onTap;
 
-  static const _icon = 26.0;
-
   @override
   Widget build(BuildContext context) {
     final pressed = useState(false);
     // In the middle of the button, or of the space above the label.
     final iconTop = on
-        ? (AppTabBar._button - _icon) / 2
+        ? (AppTabBar._button - TabIcon.size) / 2
         : AppTabBar._rise + AppSpace.md;
 
     return MergeSemantics(
       child: Semantics(
         selected: on,
-        value: tab.count > 0 ? '${tab.count} ${tab.countMeaning}' : null,
+        value: tab.waiting,
         child: FocusRing(
           borderRadius: BorderRadius.circular(AppRadius.lg),
           child: InkWell(
@@ -186,7 +165,7 @@ class _Tab extends HookWidget {
                   child: AnimatedScale(
                     scale: pressed.value ? 0.85 : 1,
                     duration: AppMotion.pressRelease,
-                    child: _icons(),
+                    child: TabIcon(tab, on: on, duration: duration),
                   ),
                 ),
                 Positioned(
@@ -209,25 +188,4 @@ class _Tab extends HookWidget {
       ),
     );
   }
-
-  Widget _icons() => Badge(
-    isLabelVisible: tab.count > 0 && !on,
-    backgroundColor: AppColors.accent,
-    textColor: AppColors.text,
-    textStyle: AppText.tiny,
-    label: ExcludeSemantics(
-      child: Text(
-        tab.count > 99 ? '99+' : '${tab.count}',
-        textScaler: TextScaler.noScaling,
-      ),
-    ),
-    child: TweenAnimationBuilder(
-      tween: ColorTween(
-        end: on ? AppColors.onPrimary : AppColors.textMuted,
-      ),
-      duration: duration,
-      builder: (context, color, _) =>
-          AppIcon(tab.icon, size: _icon, color: color),
-    ),
-  );
 }
