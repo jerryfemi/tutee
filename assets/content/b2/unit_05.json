@@ -1,0 +1,3018 @@
+{
+  "id": "b2-u05",
+  "level": "B2",
+  "number": 5,
+  "title": "Economy and work",
+  "summary": "Follow the news about money and jobs, read figures aloud, and defend a budget.",
+  "goals": [
+    "Talk about prices, growth and debt",
+    "Give and compare figures: un quart, un sur dix, par rapport à",
+    "Talk about strikes, layoffs and new businesses",
+    "Say that something was no use: avoir beau",
+    "Defend a budget and answer hard questions"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u05-l1",
+      "title": "Up and down",
+      "topic": "Prices and growth",
+      "outcome": "You can follow news about prices and the economy.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "leconomie",
+          "type": "word",
+          "french": "L'économie",
+          "english": "The economy",
+          "pronunciation": "lay-ko-no-MEE",
+          "audio": "assets/audio/b2/u05/leconomie.mp3",
+          "note": "In the plural, mes économies are my savings.",
+          "exampleFrench": "L'économie va mieux.",
+          "exampleEnglish": "The economy is doing better."
+        },
+        {
+          "id": "la-croissance",
+          "type": "word",
+          "french": "La croissance",
+          "english": "Growth",
+          "pronunciation": "la krwa-SAHNSS",
+          "audio": "assets/audio/b2/u05/la_croissance.mp3",
+          "note": "Of an economy, or of a child.",
+          "exampleFrench": "La croissance est faible cette année.",
+          "exampleEnglish": "Growth is weak this year."
+        },
+        {
+          "id": "une-hausse",
+          "type": "word",
+          "french": "Une hausse",
+          "english": "A rise",
+          "pronunciation": "ewn OHSS",
+          "audio": "assets/audio/b2/u05/une_hausse.mp3",
+          "note": "Une hausse des prix. En hausse: going up.",
+          "exampleFrench": "On annonce une hausse des prix.",
+          "exampleEnglish": "A rise in prices has been announced."
+        },
+        {
+          "id": "une-baisse",
+          "type": "word",
+          "french": "Une baisse",
+          "english": "A fall / A drop",
+          "pronunciation": "ewn BESS",
+          "audio": "assets/audio/b2/u05/une_baisse.mp3",
+          "note": "From baisser. En baisse: going down.",
+          "exampleFrench": "Le chômage est en baisse.",
+          "exampleEnglish": "Unemployment is going down."
+        },
+        {
+          "id": "un-chiffre",
+          "type": "word",
+          "french": "Un chiffre",
+          "english": "A figure / A digit",
+          "pronunciation": "uhn SHEEFR",
+          "audio": "assets/audio/b2/u05/un_chiffre.mp3",
+          "note": "12 is one number, un nombre, with two chiffres.",
+          "exampleFrench": "Regardez les chiffres.",
+          "exampleEnglish": "Look at the figures."
+        },
+        {
+          "id": "par-rapport-a",
+          "type": "phrase",
+          "french": "Par rapport à",
+          "english": "Compared with",
+          "pronunciation": "par ra-POR ah",
+          "audio": "assets/audio/b2/u05/par_rapport_a.mp3",
+          "note": "For figures, and for people.",
+          "exampleFrench": "C'est mieux par rapport à l'an dernier.",
+          "exampleEnglish": "It's better compared with last year."
+        },
+        {
+          "id": "une-crise",
+          "type": "word",
+          "french": "Une crise",
+          "english": "A crisis",
+          "pronunciation": "ewn KREEZ",
+          "audio": "assets/audio/b2/u05/une_crise.mp3",
+          "note": "La crise du logement, une crise de nerfs…",
+          "exampleFrench": "Le pays sort de la crise.",
+          "exampleEnglish": "The country is coming out of the crisis."
+        },
+        {
+          "id": "une-dette",
+          "type": "word",
+          "french": "Une dette",
+          "english": "A debt",
+          "pronunciation": "ewn DET",
+          "audio": "assets/audio/b2/u05/une_dette.mp3",
+          "note": "Avoir des dettes: to be in debt.",
+          "exampleFrench": "Il a remboursé toutes ses dettes.",
+          "exampleEnglish": "He paid back all his debts."
+        },
+        {
+          "id": "un-impot",
+          "type": "word",
+          "french": "Un impôt",
+          "english": "A tax",
+          "pronunciation": "uhn nam-POH",
+          "audio": "assets/audio/b2/u05/un_impot.mp3",
+          "note": "The t is silent. Payer ses impôts: to pay your taxes.",
+          "exampleFrench": "Les impôts vont augmenter.",
+          "exampleEnglish": "Taxes are going to go up."
+        },
+        {
+          "id": "stable",
+          "type": "word",
+          "french": "Stable",
+          "english": "Stable",
+          "pronunciation": "STABL",
+          "audio": "assets/audio/b2/u05/stable.mp3",
+          "note": "For prices, a job or a table that doesn't move.",
+          "exampleFrench": "Les prix restent stables.",
+          "exampleEnglish": "Prices remain stable."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u05-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "D'ici dix ans": "Within ten years",
+            "À long terme": "In the long term",
+            "Dépendre de": "To depend on",
+            "Si bien que": "So, as a result",
+            "Un risque": "A risk",
+            "Un résultat": "A result"
+          }
+        },
+        {
+          "id": "b2-u05-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will change by summer?",
+          "french": "D'ici l'été, la mairie aura terminé les travaux et la rue sera de nouveau ouverte.",
+          "answer": "The street will be open",
+          "options": [
+            "The works will start",
+            "The town hall will close",
+            "The street will be open"
+          ],
+          "itemId": "dici",
+          "audio": "assets/audio/b2/u05/dici_lete_la_mairie_aura_termine_les_travaux_et_la_rue_sera_de.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e3",
+          "type": "fillGap",
+          "prompt": "C'est un métier dont on ne peut pas se ___.",
+          "answer": "passer",
+          "options": [
+            "passer",
+            "servir",
+            "dépendre"
+          ],
+          "itemId": "se-passer-de"
+        },
+        {
+          "id": "b2-u05-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: the news says \"Hausse des prix du pain.\" What does bread do?",
+          "answer": "It costs more",
+          "options": [
+            "It disappears",
+            "It costs less",
+            "It costs more"
+          ],
+          "itemId": "une-hausse"
+        },
+        {
+          "id": "b2-u05-l1-e5",
+          "type": "wordCard",
+          "itemId": "leconomie"
+        },
+        {
+          "id": "b2-u05-l1-e6",
+          "type": "shadowing",
+          "french": "L'économie",
+          "itemId": "leconomie",
+          "audio": "assets/audio/b2/u05/leconomie.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e7",
+          "type": "wordCard",
+          "itemId": "la-croissance"
+        },
+        {
+          "id": "b2-u05-l1-e8",
+          "type": "wordCard",
+          "itemId": "une-hausse"
+        },
+        {
+          "id": "b2-u05-l1-e9",
+          "type": "shadowing",
+          "french": "Une hausse",
+          "itemId": "une-hausse",
+          "audio": "assets/audio/b2/u05/une_hausse.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e10",
+          "type": "wordCard",
+          "itemId": "une-baisse"
+        },
+        {
+          "id": "b2-u05-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-chiffre"
+        },
+        {
+          "id": "b2-u05-l1-e12",
+          "type": "shadowing",
+          "french": "Un chiffre",
+          "itemId": "un-chiffre",
+          "audio": "assets/audio/b2/u05/un_chiffre.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e13",
+          "type": "wordCard",
+          "itemId": "par-rapport-a"
+        },
+        {
+          "id": "b2-u05-l1-e14",
+          "type": "wordCard",
+          "itemId": "une-crise"
+        },
+        {
+          "id": "b2-u05-l1-e15",
+          "type": "shadowing",
+          "french": "Une crise",
+          "itemId": "une-crise",
+          "audio": "assets/audio/b2/u05/une_crise.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e16",
+          "type": "wordCard",
+          "itemId": "une-dette"
+        },
+        {
+          "id": "b2-u05-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-impot"
+        },
+        {
+          "id": "b2-u05-l1-e18",
+          "type": "shadowing",
+          "french": "Un impôt",
+          "itemId": "un-impot",
+          "audio": "assets/audio/b2/u05/un_impot.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e19",
+          "type": "wordCard",
+          "itemId": "stable"
+        },
+        {
+          "id": "b2-u05-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is happening to unemployment?",
+          "french": "Bonne nouvelle : le chômage est en baisse pour le troisième mois.",
+          "answer": "It's falling",
+          "options": [
+            "It isn't moving",
+            "It's rising",
+            "It's falling"
+          ],
+          "itemId": "une-baisse",
+          "audio": "assets/audio/b2/u05/bonne_nouvelle_le_chomage_est_en_baisse_pour_le_troisieme_mois.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une hausse": "A rise",
+            "Une crise": "A crisis",
+            "Une dette": "A debt",
+            "Un impôt": "A tax",
+            "Un chiffre": "A figure"
+          }
+        },
+        {
+          "id": "b2-u05-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You owe your brother 500 euros. What do you have?",
+          "answer": "Une dette",
+          "options": [
+            "Une dette",
+            "Un impôt",
+            "Une hausse"
+          ],
+          "itemId": "une-dette"
+        },
+        {
+          "id": "b2-u05-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the journalist say about growth?",
+          "french": "Cette année, la croissance reste faible : un pour cent seulement.",
+          "answer": "It's weak",
+          "options": [
+            "It's strong",
+            "It's weak",
+            "It's over"
+          ],
+          "itemId": "la-croissance",
+          "audio": "assets/audio/b2/u05/cette_annee_la_croissance_reste_faible_un_pour_cent_seulement.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Par rapport à Paris, les loyers de Lille sont bas.\" Where is it cheaper?",
+          "answer": "In Lille",
+          "options": [
+            "In Lille",
+            "In Paris"
+          ],
+          "itemId": "par-rapport-a"
+        },
+        {
+          "id": "b2-u05-l1-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Une hausse": "une baisse",
+            "La crise": "la croissance",
+            "Stable": "qui change tout le temps",
+            "Une dette": "des économies"
+          },
+          "itemId": "stable"
+        },
+        {
+          "id": "b2-u05-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What should you check?",
+          "french": "Avant de signer, regardez bien les chiffres de la dernière page.",
+          "answer": "The figures on the last page",
+          "options": [
+            "The figures on the last page",
+            "The date",
+            "The name of the firm"
+          ],
+          "itemId": "un-chiffre",
+          "audio": "assets/audio/b2/u05/avant_de_signer_regardez_bien_les_chiffres_de_la_derniere_page.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un impôt",
+            "Une dette",
+            "Une facture",
+            "Stable"
+          ],
+          "answer": "Stable",
+          "why": "The others are things to pay.",
+          "itemId": "stable"
+        },
+        {
+          "id": "b2-u05-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Each spring, people send part of their income to the State. What do they pay?",
+          "answer": "Leurs impôts",
+          "options": [
+            "Leurs chiffres",
+            "Leur croissance",
+            "Leurs impôts"
+          ],
+          "itemId": "un-impot"
+        },
+        {
+          "id": "b2-u05-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "How is the country doing?",
+          "french": "Après deux ans de crise, l'économie va enfin un peu mieux.",
+          "answer": "Better",
+          "options": [
+            "Better",
+            "Worse",
+            "The same"
+          ],
+          "itemId": "leconomie",
+          "audio": "assets/audio/b2/u05/apres_deux_ans_de_crise_leconomie_va_enfin_un_peu_mieux.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e30",
+          "type": "fillGap",
+          "prompt": "Les ventes ont augmenté de dix pour cent par ___ à mars.",
+          "answer": "rapport",
+          "options": [
+            "hausse",
+            "rapport",
+            "chiffre"
+          ],
+          "itemId": "par-rapport-a"
+        },
+        {
+          "id": "b2-u05-l1-e31",
+          "type": "buildSentence",
+          "english": "The government has announced a rise in taxes.",
+          "tiles": [
+            "hausse",
+            "gouvernement",
+            "le",
+            "a",
+            "des",
+            "impôts",
+            "annoncé",
+            "une"
+          ],
+          "answer": "Le gouvernement a annoncé une hausse des impôts.",
+          "itemId": "un-impot"
+        },
+        {
+          "id": "b2-u05-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les prix sont stable depuis janvier.",
+          "answer": "Les prix sont stables depuis janvier.",
+          "options": [
+            "stabilité",
+            "stables",
+            "stabiles"
+          ],
+          "why": "Several prices: stables, with an s. It sounds the same.",
+          "itemId": "stable"
+        },
+        {
+          "id": "b2-u05-l1-e33",
+          "type": "fillGap",
+          "prompt": "Enfin une bonne nouvelle : le prix de l'essence est en ___.",
+          "answer": "baisse",
+          "options": [
+            "baisse",
+            "hausse",
+            "crise"
+          ],
+          "itemId": "une-baisse"
+        },
+        {
+          "id": "b2-u05-l1-e34",
+          "type": "translate",
+          "english": "Look at the figures. (polite)",
+          "answer": "Regardez les chiffres.",
+          "itemId": "un-chiffre"
+        },
+        {
+          "id": "b2-u05-l1-e35",
+          "type": "buildSentence",
+          "english": "The housing crisis is getting worse in the big cities.",
+          "tiles": [
+            "du",
+            "villes",
+            "les",
+            "crise",
+            "grandes",
+            "logement",
+            "s'aggrave",
+            "la",
+            "dans"
+          ],
+          "answer": "La crise du logement s'aggrave dans les grandes villes.",
+          "alsoCorrect": [
+            "Dans les grandes villes, la crise du logement s'aggrave."
+          ],
+          "itemId": "une-crise"
+        },
+        {
+          "id": "b2-u05-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il a remboursé tout ses dettes.",
+          "answer": "Il a remboursé toutes ses dettes.",
+          "options": [
+            "tous",
+            "toute",
+            "toutes"
+          ],
+          "why": "Dettes is feminine and plural: toutes ses dettes.",
+          "itemId": "une-dette"
+        },
+        {
+          "id": "b2-u05-l1-e37",
+          "type": "fillGap",
+          "prompt": "Sans ___, on ne crée pas d'emplois.",
+          "answer": "croissance",
+          "options": [
+            "dette",
+            "crise",
+            "croissance"
+          ],
+          "itemId": "la-croissance"
+        },
+        {
+          "id": "b2-u05-l1-e38",
+          "type": "buildSentence",
+          "english": "The economy depends on the price of energy.",
+          "tiles": [
+            "du",
+            "dépend",
+            "de",
+            "l'économie",
+            "prix",
+            "l'énergie"
+          ],
+          "answer": "L'économie dépend du prix de l'énergie.",
+          "itemId": "leconomie"
+        },
+        {
+          "id": "b2-u05-l1-e39",
+          "type": "translate",
+          "english": "It's better compared with last year.",
+          "answer": "C'est mieux par rapport à l'année dernière.",
+          "alsoCorrect": [
+            "C'est mieux par rapport à l'an dernier."
+          ],
+          "itemId": "par-rapport-a"
+        },
+        {
+          "id": "b2-u05-l1-e40",
+          "type": "dictation",
+          "answer": "La hausse des prix inquiète tout le monde.",
+          "itemId": "une-hausse",
+          "audio": "assets/audio/b2/u05/la_hausse_des_prix_inquiete_tout_le_monde.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La croissance est faible, mais stable.",
+          "itemId": "la-croissance",
+          "audio": "assets/audio/b2/u05/la_croissance_est_faible_mais_stable.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e42",
+          "type": "sayIt",
+          "english": "Unemployment is going down. (use en baisse)",
+          "answer": "Le chômage est en baisse.",
+          "itemId": "une-baisse"
+        },
+        {
+          "id": "b2-u05-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Par rapport à la crise de 2008, c'est moins grave.",
+          "itemId": "une-crise",
+          "audio": "assets/audio/b2/u05/par_rapport_a_la_crise_de_2008_cest_moins_grave.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e44",
+          "type": "sayIt",
+          "english": "He paid back all his debts.",
+          "answer": "Il a remboursé toutes ses dettes.",
+          "itemId": "une-dette"
+        },
+        {
+          "id": "b2-u05-l1-e45",
+          "type": "sayIt",
+          "english": "Taxes are going to go up.",
+          "answer": "Les impôts vont augmenter.",
+          "itemId": "un-impot"
+        },
+        {
+          "id": "b2-u05-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'économie, ce ne sont pas que des chiffres.",
+          "itemId": "leconomie",
+          "audio": "assets/audio/b2/u05/leconomie_ce_ne_sont_pas_que_des_chiffres.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e47",
+          "type": "sayIt",
+          "english": "A rise of five per cent.",
+          "answer": "Une hausse de cinq pour cent.",
+          "itemId": "une-hausse"
+        },
+        {
+          "id": "b2-u05-l1-e48",
+          "type": "sayIt",
+          "english": "Which prices have gone up most where you live? Compare them with a few years ago.",
+          "answer": "Par rapport à… Il y a eu une hausse…",
+          "itemId": "par-rapport-a"
+        },
+        {
+          "id": "b2-u05-l1-e49",
+          "type": "dictation",
+          "answer": "Un nombre à trois chiffres.",
+          "itemId": "un-chiffre",
+          "audio": "assets/audio/b2/u05/un_nombre_a_trois_chiffres.mp3"
+        },
+        {
+          "id": "b2-u05-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Un emploi stable\": what kind of job is it?",
+          "answer": "One you can count on",
+          "options": [
+            "One in a stable, with horses",
+            "One you can count on",
+            "One for a week"
+          ],
+          "itemId": "stable"
+        },
+        {
+          "id": "b2-u05-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "L'économie": "The economy",
+            "La croissance": "Growth",
+            "Une hausse": "A rise",
+            "Une baisse": "A fall",
+            "Un chiffre": "A figure",
+            "Par rapport à": "Compared with",
+            "Une crise": "A crisis",
+            "Une dette": "A debt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u05-l2",
+      "title": "One in ten",
+      "topic": "Figures and shares",
+      "outcome": "You can say how big a share is, and talk about investing and saving.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-quart",
+          "type": "phrase",
+          "french": "Un quart de",
+          "english": "A quarter of",
+          "pronunciation": "uhn KAR duh",
+          "audio": "assets/audio/b2/u05/un_quart_de.mp3",
+          "note": "Un tiers is a third, trois quarts are three quarters.",
+          "exampleFrench": "Un quart des salariés est absent.",
+          "exampleEnglish": "A quarter of the staff is absent."
+        },
+        {
+          "id": "un-tiers",
+          "type": "word",
+          "french": "Un tiers",
+          "english": "A third",
+          "pronunciation": "uhn TYEHR",
+          "audio": "assets/audio/b2/u05/un_tiers.mp3",
+          "note": "Two thirds: les deux tiers. The s is silent.",
+          "exampleFrench": "Un tiers du budget part en loyer.",
+          "exampleEnglish": "A third of the budget goes on rent."
+        },
+        {
+          "id": "un-sur-dix",
+          "type": "phrase",
+          "french": "Une personne sur dix",
+          "english": "One person in ten",
+          "pronunciation": "ewn pehr-SON sewr DEESS",
+          "audio": "assets/audio/b2/u05/une_personne_sur_dix.mp3",
+          "note": "French says \"one on ten\". Neuf sur dix: nine out of ten.",
+          "exampleFrench": "Une personne sur dix cherche un emploi.",
+          "exampleEnglish": "One person in ten is looking for a job."
+        },
+        {
+          "id": "le-double",
+          "type": "word",
+          "french": "Le double",
+          "english": "Twice as much",
+          "pronunciation": "luh DOOBL",
+          "audio": "assets/audio/b2/u05/le_double.mp3",
+          "note": "Doubler is the verb. Le triple: three times as much.",
+          "exampleFrench": "Ça coûte le double maintenant.",
+          "exampleEnglish": "It costs twice as much now."
+        },
+        {
+          "id": "investir",
+          "type": "word",
+          "french": "Investir",
+          "english": "To invest",
+          "verb": "investir",
+          "pronunciation": "an-vess-TEER",
+          "audio": "assets/audio/b2/u05/investir.mp3",
+          "note": "Like finir: j'investis. Investir dans une entreprise.",
+          "exampleFrench": "Ils ont investi dans l'énergie solaire.",
+          "exampleEnglish": "They invested in solar energy."
+        },
+        {
+          "id": "le-budget",
+          "type": "word",
+          "french": "Le budget",
+          "english": "The budget",
+          "pronunciation": "luh bew-DZHEH",
+          "audio": "assets/audio/b2/u05/le_budget.mp3",
+          "note": "From English, which had taken it from old French.",
+          "exampleFrench": "Le budget est serré.",
+          "exampleEnglish": "The budget is tight."
+        },
+        {
+          "id": "mettre-de-cote",
+          "type": "phrase",
+          "french": "Mettre de côté",
+          "english": "To put aside",
+          "verb": "mettre",
+          "pronunciation": "metr duh koh-TAY",
+          "audio": "assets/audio/b2/u05/mettre_de_cote.mp3",
+          "note": "Money for later.",
+          "exampleFrench": "Je mets cent euros de côté par mois.",
+          "exampleEnglish": "I put aside a hundred euros a month."
+        },
+        {
+          "id": "rapporter",
+          "type": "word",
+          "french": "Rapporter",
+          "english": "To bring in (money) / To bring back",
+          "verb": "rapporter",
+          "pronunciation": "ra-por-TAY",
+          "audio": "assets/audio/b2/u05/rapporter.mp3",
+          "note": "Ça rapporte ! means \"it pays well!\"",
+          "exampleFrench": "Ce magasin rapporte beaucoup.",
+          "exampleEnglish": "This shop brings in a lot."
+        },
+        {
+          "id": "un-pret",
+          "type": "word",
+          "french": "Un prêt",
+          "english": "A loan",
+          "pronunciation": "uhn PREH",
+          "audio": "assets/audio/b2/u05/un_pret.mp3",
+          "note": "From prêter. You ask the bank for one.",
+          "exampleFrench": "La banque a refusé le prêt.",
+          "exampleEnglish": "The bank refused the loan."
+        },
+        {
+          "id": "en-moyenne",
+          "type": "phrase",
+          "french": "En moyenne",
+          "english": "On average",
+          "pronunciation": "ahn mwa-YEN",
+          "audio": "assets/audio/b2/u05/en_moyenne.mp3",
+          "note": "La moyenne is also your average mark at school.",
+          "exampleFrench": "En moyenne, je dors sept heures.",
+          "exampleEnglish": "On average, I sleep seven hours."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u05-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une hausse": "A rise",
+            "Une baisse": "A fall",
+            "Un impôt": "A tax",
+            "Une dette": "A debt",
+            "Par rapport à": "Compared with",
+            "Un logiciel": "A piece of software"
+          }
+        },
+        {
+          "id": "b2-u05-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is the woman worried?",
+          "french": "Avec la hausse des loyers, il ne me reste presque rien à la fin du mois.",
+          "answer": "Her rent has gone up",
+          "options": [
+            "She pays no rent",
+            "Her rent has gone up",
+            "She has lost her job"
+          ],
+          "itemId": "une-hausse",
+          "audio": "assets/audio/b2/u05/avec_la_hausse_des_loyers_il_ne_me_reste_presque_rien_a_la_fin_du_mois.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Les impôts a baissé cette année.",
+          "answer": "Les impôts ont baissé cette année.",
+          "options": [
+            "ont",
+            "sont",
+            "as"
+          ],
+          "why": "Several taxes: ils ont baissé.",
+          "itemId": "un-impot"
+        },
+        {
+          "id": "b2-u05-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Une personne sur dix porte ce prénom.\" In a room of 100, how many people is that?",
+          "answer": "10",
+          "options": [
+            "1",
+            "10",
+            "50"
+          ],
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l2-e5",
+          "type": "wordCard",
+          "itemId": "un-quart"
+        },
+        {
+          "id": "b2-u05-l2-e6",
+          "type": "shadowing",
+          "french": "Un quart de",
+          "itemId": "un-quart",
+          "audio": "assets/audio/b2/u05/un_quart_de.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e7",
+          "type": "wordCard",
+          "itemId": "un-tiers"
+        },
+        {
+          "id": "b2-u05-l2-e8",
+          "type": "wordCard",
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l2-e9",
+          "type": "shadowing",
+          "french": "Une personne sur dix",
+          "itemId": "un-sur-dix",
+          "audio": "assets/audio/b2/u05/une_personne_sur_dix.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e10",
+          "type": "wordCard",
+          "itemId": "le-double"
+        },
+        {
+          "id": "b2-u05-l2-e11",
+          "type": "wordCard",
+          "itemId": "investir"
+        },
+        {
+          "id": "b2-u05-l2-e12",
+          "type": "shadowing",
+          "french": "Investir",
+          "itemId": "investir",
+          "audio": "assets/audio/b2/u05/investir.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e13",
+          "type": "wordCard",
+          "itemId": "le-budget"
+        },
+        {
+          "id": "b2-u05-l2-e14",
+          "type": "wordCard",
+          "itemId": "mettre-de-cote"
+        },
+        {
+          "id": "b2-u05-l2-e15",
+          "type": "shadowing",
+          "french": "Mettre de côté",
+          "itemId": "mettre-de-cote",
+          "audio": "assets/audio/b2/u05/mettre_de_cote.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e16",
+          "type": "wordCard",
+          "itemId": "rapporter"
+        },
+        {
+          "id": "b2-u05-l2-e17",
+          "type": "wordCard",
+          "itemId": "un-pret"
+        },
+        {
+          "id": "b2-u05-l2-e18",
+          "type": "shadowing",
+          "french": "Un prêt",
+          "itemId": "un-pret",
+          "audio": "assets/audio/b2/u05/un_pret.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e19",
+          "type": "wordCard",
+          "itemId": "en-moyenne"
+        },
+        {
+          "id": "b2-u05-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "How much of his pay goes on rent?",
+          "french": "Je gagne mille cinq cents euros, et un tiers part dans le loyer.",
+          "answer": "500 euros",
+          "options": [
+            "500 euros",
+            "1,000 euros",
+            "1,500 euros"
+          ],
+          "itemId": "un-tiers",
+          "audio": "assets/audio/b2/u05/je_gagne_mille_cinq_cents_euros_et_un_tiers_part_dans_le_loyer.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une personne sur dix": "One person in ten",
+            "Investir": "To invest",
+            "Un prêt": "A loan",
+            "Rapporter": "To bring in money",
+            "En moyenne": "On average"
+          }
+        },
+        {
+          "id": "b2-u05-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "25 out of 100: how much is it?",
+          "answer": "Un quart",
+          "options": [
+            "Un tiers",
+            "Le double",
+            "Un quart"
+          ],
+          "itemId": "un-quart"
+        },
+        {
+          "id": "b2-u05-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What has happened to the price?",
+          "french": "L'an dernier, je payais dix euros. Aujourd'hui, c'est vingt, le double !",
+          "answer": "10 has become 20",
+          "options": [
+            "10 has become 12",
+            "10 has become 20",
+            "20 has become 10"
+          ],
+          "itemId": "le-double",
+          "audio": "assets/audio/b2/u05/lan_dernier_je_payais_dix_euros_aujourdhui_cest_vingt_le_double.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "You want to buy a car in two years, so each month you keep 100 euros. What do you do?",
+          "answer": "Je mets de l'argent de côté.",
+          "options": [
+            "Je dépense tout.",
+            "Je mets de l'argent de côté.",
+            "Je demande un prêt."
+          ],
+          "itemId": "mettre-de-cote"
+        },
+        {
+          "id": "b2-u05-l2-e25",
+          "type": "match",
+          "prompt": "Match the share to the figure.",
+          "pairs": {
+            "Un quart": "25 %",
+            "Un tiers": "33 %",
+            "La moitié": "50 %",
+            "Neuf sur dix": "90 %"
+          },
+          "itemId": "un-quart"
+        },
+        {
+          "id": "b2-u05-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Did the bank agree?",
+          "french": "La banque nous a accordé un prêt sur vingt ans, on va pouvoir acheter !",
+          "answer": "Yes, for twenty years",
+          "options": [
+            "Yes, for two years",
+            "No",
+            "Yes, for twenty years"
+          ],
+          "itemId": "un-pret",
+          "audio": "assets/audio/b2/u05/la_banque_nous_a_accorde_un_pret_sur_vingt_ans_on_va_pouvoir_acheter.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Dépenser",
+            "Rapporter",
+            "Investir",
+            "Le budget"
+          ],
+          "answer": "Le budget",
+          "why": "The others are verbs.",
+          "itemId": "le-budget"
+        },
+        {
+          "id": "b2-u05-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Ce petit café rapporte bien.\" How is business?",
+          "answer": "Good",
+          "options": [
+            "Bad",
+            "Good",
+            "Closed"
+          ],
+          "itemId": "rapporter"
+        },
+        {
+          "id": "b2-u05-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "How long do people take to get to work?",
+          "french": "En moyenne, les habitants mettent quarante minutes pour aller travailler.",
+          "answer": "About 40 minutes",
+          "options": [
+            "About 40 minutes",
+            "About 14 minutes",
+            "Over an hour"
+          ],
+          "itemId": "en-moyenne",
+          "audio": "assets/audio/b2/u05/en_moyenne_les_habitants_mettent_quarante_minutes_pour_aller.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e30",
+          "type": "fillGap",
+          "prompt": "Un ménage ___ cinq n'a pas de voiture.",
+          "answer": "sur",
+          "options": [
+            "en",
+            "sur",
+            "de"
+          ],
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l2-e31",
+          "type": "buildSentence",
+          "english": "A quarter of the budget goes on transport.",
+          "tiles": [
+            "dans",
+            "du",
+            "budget",
+            "les",
+            "part",
+            "un",
+            "quart",
+            "transports"
+          ],
+          "answer": "Un quart du budget part dans les transports.",
+          "itemId": "un-quart"
+        },
+        {
+          "id": "b2-u05-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les deux tiers des employés est d'accord.",
+          "answer": "Les deux tiers des employés sont d'accord.",
+          "options": [
+            "es",
+            "sont",
+            "ont"
+          ],
+          "why": "Many people: ils sont.",
+          "itemId": "un-tiers"
+        },
+        {
+          "id": "b2-u05-l2-e33",
+          "type": "fillGap",
+          "prompt": "L'État a ___ un milliard dans les trains.",
+          "answer": "investi",
+          "options": [
+            "rapporté",
+            "investit",
+            "investi"
+          ],
+          "itemId": "investir"
+        },
+        {
+          "id": "b2-u05-l2-e34",
+          "type": "translate",
+          "english": "It costs twice as much.",
+          "answer": "Ça coûte le double.",
+          "alsoCorrect": [
+            "Ça coûte deux fois plus cher."
+          ],
+          "itemId": "le-double"
+        },
+        {
+          "id": "b2-u05-l2-e35",
+          "type": "buildSentence",
+          "english": "I put aside fifty euros each month for the holidays.",
+          "tiles": [
+            "je",
+            "chaque",
+            "côté",
+            "cinquante",
+            "mois",
+            "euros",
+            "de",
+            "pour",
+            "vacances",
+            "les",
+            "mets"
+          ],
+          "answer": "Je mets de côté cinquante euros chaque mois pour les vacances.",
+          "alsoCorrect": [
+            "Chaque mois, je mets de côté cinquante euros pour les vacances."
+          ],
+          "itemId": "mettre-de-cote"
+        },
+        {
+          "id": "b2-u05-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ces livres rapporte peu d'argent.",
+          "answer": "Ces livres rapportent peu d'argent.",
+          "options": [
+            "rapportent",
+            "rapporter",
+            "rapportes"
+          ],
+          "why": "Several books: ils rapportent. It sounds the same.",
+          "itemId": "rapporter"
+        },
+        {
+          "id": "b2-u05-l2-e37",
+          "type": "fillGap",
+          "prompt": "Nous avons demandé un ___ à la banque.",
+          "answer": "prêt",
+          "options": [
+            "prêt",
+            "tiers",
+            "budget"
+          ],
+          "itemId": "un-pret"
+        },
+        {
+          "id": "b2-u05-l2-e38",
+          "type": "buildSentence",
+          "english": "On average, women earn less than men.",
+          "tiles": [
+            "en",
+            "que",
+            "hommes",
+            "moins",
+            "gagnent",
+            "moyenne",
+            "femmes",
+            "les",
+            "les"
+          ],
+          "answer": "En moyenne, les femmes gagnent moins que les hommes.",
+          "alsoCorrect": [
+            "Les femmes gagnent moins que les hommes, en moyenne."
+          ],
+          "itemId": "en-moyenne"
+        },
+        {
+          "id": "b2-u05-l2-e39",
+          "type": "translate",
+          "english": "The budget is tight.",
+          "answer": "Le budget est serré.",
+          "itemId": "le-budget"
+        },
+        {
+          "id": "b2-u05-l2-e40",
+          "type": "dictation",
+          "answer": "Le budget a été voté hier soir.",
+          "itemId": "le-budget",
+          "audio": "assets/audio/b2/u05/le_budget_a_ete_vote_hier_soir.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Une personne sur trois met de l'argent de côté.",
+          "itemId": "mettre-de-cote",
+          "audio": "assets/audio/b2/u05/une_personne_sur_trois_met_de_largent_de_cote.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e42",
+          "type": "sayIt",
+          "english": "A third of the budget.",
+          "answer": "Un tiers du budget.",
+          "itemId": "un-tiers"
+        },
+        {
+          "id": "b2-u05-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce prêt nous a coûté cher.",
+          "itemId": "un-pret",
+          "audio": "assets/audio/b2/u05/ce_pret_nous_a_coute_cher.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e44",
+          "type": "sayIt",
+          "english": "One person in ten.",
+          "answer": "Une personne sur dix.",
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l2-e45",
+          "type": "sayIt",
+          "english": "On average, I sleep seven hours.",
+          "answer": "En moyenne, je dors sept heures.",
+          "alsoCorrect": [
+            "Je dors sept heures en moyenne."
+          ],
+          "itemId": "en-moyenne"
+        },
+        {
+          "id": "b2-u05-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le prix a presque doublé, mais pas le budget.",
+          "itemId": "le-budget",
+          "audio": "assets/audio/b2/u05/le_prix_a_presque_double_mais_pas_le_budget.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e47",
+          "type": "sayIt",
+          "english": "This shop brings in a lot.",
+          "answer": "Ce magasin rapporte beaucoup.",
+          "alsoCorrect": [
+            "Cette boutique rapporte beaucoup."
+          ],
+          "itemId": "rapporter"
+        },
+        {
+          "id": "b2-u05-l2-e48",
+          "type": "sayIt",
+          "english": "Describe your budget, or an imaginary one: how much goes where?",
+          "answer": "Un tiers part dans… Je mets de côté…",
+          "itemId": "un-quart"
+        },
+        {
+          "id": "b2-u05-l2-e49",
+          "type": "dictation",
+          "answer": "J'ai payé le double du prix normal.",
+          "itemId": "le-double",
+          "audio": "assets/audio/b2/u05/jai_paye_le_double_du_prix_normal.mp3"
+        },
+        {
+          "id": "b2-u05-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Investir du temps\" in someone. What do you give?",
+          "answer": "Your time",
+          "options": [
+            "A loan",
+            "Your money",
+            "Your time"
+          ],
+          "itemId": "investir"
+        },
+        {
+          "id": "b2-u05-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un quart de": "A quarter of",
+            "Un tiers": "A third",
+            "Le double": "Twice as much",
+            "Investir": "To invest",
+            "Mettre de côté": "To put aside",
+            "Rapporter": "To bring in money",
+            "Un prêt": "A loan",
+            "En moyenne": "On average"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u05-l3",
+      "title": "On strike",
+      "topic": "Work and conflict",
+      "outcome": "You can talk about layoffs, strikes and working conditions.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "licencier",
+          "type": "word",
+          "french": "Licencier",
+          "english": "To lay off / To dismiss",
+          "verb": "licencier",
+          "pronunciation": "lee-sahn-SYAY",
+          "audio": "assets/audio/b2/u05/licencier.mp3",
+          "note": "The opposite of embaucher. The noun: un licenciement.",
+          "exampleFrench": "L'usine a licencié cent personnes.",
+          "exampleEnglish": "The factory laid off a hundred people."
+        },
+        {
+          "id": "une-greve",
+          "type": "word",
+          "french": "Une grève",
+          "english": "A strike",
+          "pronunciation": "ewn GREV",
+          "audio": "assets/audio/b2/u05/une_greve.mp3",
+          "note": "Faire grève, être en grève. Named after a square in Paris.",
+          "exampleFrench": "Les conducteurs sont en grève.",
+          "exampleEnglish": "The drivers are on strike."
+        },
+        {
+          "id": "un-syndicat",
+          "type": "word",
+          "french": "Un syndicat",
+          "english": "A trade union",
+          "pronunciation": "uhn san-dee-KAH",
+          "audio": "assets/audio/b2/u05/un_syndicat.mp3",
+          "note": "It defends the workers. The c is hard, the t silent.",
+          "exampleFrench": "Le syndicat a refusé l'offre.",
+          "exampleEnglish": "The union refused the offer."
+        },
+        {
+          "id": "un-salarie",
+          "type": "word",
+          "french": "Un salarié",
+          "english": "An employee",
+          "pronunciation": "uhn sa-la-RYAY",
+          "audio": "assets/audio/b2/u05/un_salarie.mp3",
+          "note": "From le salaire: someone who is paid one.",
+          "exampleFrench": "L'entreprise a vingt salariés.",
+          "exampleEnglish": "The company has twenty employees."
+        },
+        {
+          "id": "demissionner",
+          "type": "word",
+          "french": "Démissionner",
+          "english": "To resign",
+          "verb": "démissionner",
+          "pronunciation": "day-mee-syo-NAY",
+          "audio": "assets/audio/b2/u05/demissionner.mp3",
+          "note": "You decide to go. With licencier, the boss decides.",
+          "exampleFrench": "Il a démissionné hier.",
+          "exampleEnglish": "He resigned yesterday."
+        },
+        {
+          "id": "avoir-beau",
+          "type": "phrase",
+          "french": "J'ai beau essayer",
+          "english": "However hard I try",
+          "verb": "avoir",
+          "pronunciation": "zhay boh eh-seh-YAY",
+          "audio": "assets/audio/b2/u05/jai_beau_essayer.mp3",
+          "note": "Avoir beau and a verb: a lot of effort, no result.",
+          "exampleFrench": "J'ai beau crier, personne ne m'entend.",
+          "exampleEnglish": "However much I shout, nobody hears me."
+        },
+        {
+          "id": "les-conditions-de-travail",
+          "type": "phrase",
+          "french": "Les conditions de travail",
+          "english": "Working conditions",
+          "pronunciation": "lay kohn-dee-SYOHN duh tra-VYE",
+          "audio": "assets/audio/b2/u05/les_conditions_de_travail.mp3",
+          "note": "Hours, noise, safety, breaks…",
+          "exampleFrench": "Les conditions de travail sont dures.",
+          "exampleEnglish": "Working conditions are hard."
+        },
+        {
+          "id": "epuise",
+          "type": "word",
+          "french": "Épuisé",
+          "english": "Exhausted",
+          "pronunciation": "ay-pwee-ZAY",
+          "audio": "assets/audio/b2/u05/epuise.mp3",
+          "note": "Much more than fatigué. A book can be épuisé too: out of print.",
+          "exampleFrench": "Je suis épuisée ce soir.",
+          "exampleEnglish": "I'm exhausted tonight."
+        },
+        {
+          "id": "la-concurrence",
+          "type": "word",
+          "french": "La concurrence",
+          "english": "Competition (in business)",
+          "pronunciation": "la kohn-kew-RAHNSS",
+          "audio": "assets/audio/b2/u05/la_concurrence.mp3",
+          "note": "Between companies. For sport or a prize: la compétition, un concours.",
+          "exampleFrench": "La concurrence est rude.",
+          "exampleEnglish": "Competition is fierce."
+        },
+        {
+          "id": "faire-faillite",
+          "type": "phrase",
+          "french": "Faire faillite",
+          "english": "To go bankrupt",
+          "verb": "faire",
+          "pronunciation": "fehr fa-YEET",
+          "audio": "assets/audio/b2/u05/faire_faillite.mp3",
+          "note": "A company with more debts than money.",
+          "exampleFrench": "Son restaurant a fait faillite.",
+          "exampleEnglish": "Their restaurant went bankrupt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u05-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un tiers": "A third",
+            "Un prêt": "A loan",
+            "Investir": "To invest",
+            "En moyenne": "On average",
+            "Rapporter": "To bring in money",
+            "La croissance": "Growth"
+          }
+        },
+        {
+          "id": "b2-u05-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the bank want to know?",
+          "french": "La banque veut savoir combien vous avez mis de côté avant de vous accorder un prêt.",
+          "answer": "How much you have saved",
+          "options": [
+            "How old you are",
+            "Where you work",
+            "How much you have saved"
+          ],
+          "itemId": "mettre-de-cote",
+          "audio": "assets/audio/b2/u05/la_banque_veut_savoir_combien_vous_avez_mis_de_cote_avant_de_vous.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e3",
+          "type": "fillGap",
+          "prompt": "Trois élèves ___ quatre ont réussi l'examen.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "de",
+            "par"
+          ],
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: no trains today, and the drivers are in the street with flags. What is it?",
+          "answer": "Une grève",
+          "options": [
+            "Un licenciement",
+            "Une grève",
+            "Une fête"
+          ],
+          "itemId": "une-greve"
+        },
+        {
+          "id": "b2-u05-l3-e5",
+          "type": "wordCard",
+          "itemId": "licencier"
+        },
+        {
+          "id": "b2-u05-l3-e6",
+          "type": "shadowing",
+          "french": "Licencier",
+          "itemId": "licencier",
+          "audio": "assets/audio/b2/u05/licencier.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e7",
+          "type": "wordCard",
+          "itemId": "une-greve"
+        },
+        {
+          "id": "b2-u05-l3-e8",
+          "type": "wordCard",
+          "itemId": "un-syndicat"
+        },
+        {
+          "id": "b2-u05-l3-e9",
+          "type": "shadowing",
+          "french": "Un syndicat",
+          "itemId": "un-syndicat",
+          "audio": "assets/audio/b2/u05/un_syndicat.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e10",
+          "type": "wordCard",
+          "itemId": "un-salarie"
+        },
+        {
+          "id": "b2-u05-l3-e11",
+          "type": "wordCard",
+          "itemId": "demissionner"
+        },
+        {
+          "id": "b2-u05-l3-e12",
+          "type": "shadowing",
+          "french": "Démissionner",
+          "itemId": "demissionner",
+          "audio": "assets/audio/b2/u05/demissionner.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e13",
+          "type": "wordCard",
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l3-e14",
+          "type": "wordCard",
+          "itemId": "les-conditions-de-travail"
+        },
+        {
+          "id": "b2-u05-l3-e15",
+          "type": "shadowing",
+          "french": "Les conditions de travail",
+          "itemId": "les-conditions-de-travail",
+          "audio": "assets/audio/b2/u05/les_conditions_de_travail.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e16",
+          "type": "wordCard",
+          "itemId": "epuise"
+        },
+        {
+          "id": "b2-u05-l3-e17",
+          "type": "wordCard",
+          "itemId": "la-concurrence"
+        },
+        {
+          "id": "b2-u05-l3-e18",
+          "type": "shadowing",
+          "french": "La concurrence",
+          "itemId": "la-concurrence",
+          "audio": "assets/audio/b2/u05/la_concurrence.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e19",
+          "type": "wordCard",
+          "itemId": "faire-faillite"
+        },
+        {
+          "id": "b2-u05-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What happened to Karim?",
+          "french": "L'entreprise de Karim allait mal. Il a été licencié avec dix collègues.",
+          "answer": "He lost his job",
+          "options": [
+            "He was promoted",
+            "He lost his job",
+            "He resigned"
+          ],
+          "itemId": "licencier",
+          "audio": "assets/audio/b2/u05/lentreprise_de_karim_allait_mal_il_a_ete_licencie_avec_dix_collegues.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une grève": "A strike",
+            "Un syndicat": "A trade union",
+            "Démissionner": "To resign",
+            "Épuisé": "Exhausted",
+            "Faire faillite": "To go bankrupt"
+          }
+        },
+        {
+          "id": "b2-u05-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai beau chercher, je ne trouve pas.\" Did the person look for it?",
+          "answer": "Yes, a lot",
+          "options": [
+            "Yes, a lot",
+            "No"
+          ],
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why is the restaurant closed?",
+          "french": "Le restaurant du coin a fait faillite : trop de dettes, pas assez de clients.",
+          "answer": "It ran out of money",
+          "options": [
+            "It moved",
+            "It's on holiday",
+            "It ran out of money"
+          ],
+          "itemId": "faire-faillite",
+          "audio": "assets/audio/b2/u05/le_restaurant_du_coin_a_fait_faillite_trop_de_dettes_pas_assez_de.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "She wrote to her boss: \"Je quitte l'entreprise le 30 juin.\" What did she do?",
+          "answer": "Elle a démissionné.",
+          "options": [
+            "Elle a démissionné.",
+            "Elle a été licenciée.",
+            "Elle a fait grève."
+          ],
+          "itemId": "demissionner"
+        },
+        {
+          "id": "b2-u05-l3-e25",
+          "type": "match",
+          "prompt": "Who does what? Match.",
+          "pairs": {
+            "Un patron": "licencie",
+            "Un salarié": "démissionne",
+            "Un syndicat": "défend les salariés"
+          },
+          "itemId": "un-salarie"
+        },
+        {
+          "id": "b2-u05-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the union want?",
+          "french": "Le syndicat demande des pauses plus longues et moins de travail de nuit.",
+          "answer": "Better working conditions",
+          "options": [
+            "A new factory",
+            "Fewer employees",
+            "Better working conditions"
+          ],
+          "itemId": "un-syndicat",
+          "audio": "assets/audio/b2/u05/le_syndicat_demande_des_pauses_plus_longues_et_moins_de_travail_de.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Démissionner",
+            "La concurrence",
+            "Licencier",
+            "Embaucher"
+          ],
+          "answer": "La concurrence",
+          "why": "The others are verbs.",
+          "itemId": "la-concurrence"
+        },
+        {
+          "id": "b2-u05-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "She has worked twelve hours a day for a month. How does she feel?",
+          "answer": "Épuisée",
+          "options": [
+            "Stable",
+            "Épuisée",
+            "Embauchée"
+          ],
+          "itemId": "epuise"
+        },
+        {
+          "id": "b2-u05-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What makes the job hard?",
+          "french": "Le salaire est correct, mais les conditions de travail sont terribles : le bruit, la chaleur, les horaires…",
+          "answer": "The noise, heat and hours",
+          "options": [
+            "The noise, heat and hours",
+            "The pay",
+            "The boss"
+          ],
+          "itemId": "les-conditions-de-travail",
+          "audio": "assets/audio/b2/u05/le_salaire_est_correct_mais_les_conditions_de_travail_sont_terribles.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e30",
+          "type": "fillGap",
+          "prompt": "J'ai ___ lui expliquer, il ne comprend pas.",
+          "answer": "beau",
+          "options": [
+            "beau",
+            "bien",
+            "tort"
+          ],
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l3-e31",
+          "type": "buildSentence",
+          "english": "The employees have been on strike since Monday.",
+          "tiles": [
+            "salariés",
+            "depuis",
+            "en",
+            "grève",
+            "sont",
+            "lundi",
+            "les"
+          ],
+          "answer": "Les salariés sont en grève depuis lundi.",
+          "alsoCorrect": [
+            "Depuis lundi, les salariés sont en grève."
+          ],
+          "itemId": "une-greve"
+        },
+        {
+          "id": "b2-u05-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "L'usine a licencier trente personnes.",
+          "answer": "L'usine a licencié trente personnes.",
+          "options": [
+            "licencie",
+            "licencié",
+            "licenciez"
+          ],
+          "why": "After a, use the past form: licencié. It sounds the same.",
+          "itemId": "licencier"
+        },
+        {
+          "id": "b2-u05-l3-e33",
+          "type": "fillGap",
+          "prompt": "Avec la ___, les petits magasins ferment.",
+          "answer": "concurrence",
+          "options": [
+            "pause",
+            "croissance",
+            "concurrence"
+          ],
+          "itemId": "la-concurrence"
+        },
+        {
+          "id": "b2-u05-l3-e34",
+          "type": "translate",
+          "english": "He resigned yesterday.",
+          "answer": "Il a démissionné hier.",
+          "alsoCorrect": [
+            "Hier, il a démissionné."
+          ],
+          "itemId": "demissionner"
+        },
+        {
+          "id": "b2-u05-l3-e35",
+          "type": "buildSentence",
+          "english": "The union is fighting for better working conditions.",
+          "tiles": [
+            "meilleures",
+            "de",
+            "se",
+            "conditions",
+            "bat",
+            "travail",
+            "de",
+            "syndicat",
+            "le",
+            "pour"
+          ],
+          "answer": "Le syndicat se bat pour de meilleures conditions de travail.",
+          "itemId": "les-conditions-de-travail"
+        },
+        {
+          "id": "b2-u05-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elles sont épuisé après cette semaine.",
+          "answer": "Elles sont épuisées après cette semaine.",
+          "options": [
+            "épuisés",
+            "épuisées",
+            "épuiser"
+          ],
+          "why": "Elles: épuisées, feminine and plural. It sounds the same.",
+          "itemId": "epuise"
+        },
+        {
+          "id": "b2-u05-l3-e37",
+          "type": "fillGap",
+          "prompt": "Trop de dettes : l'entreprise a fait ___.",
+          "answer": "faillite",
+          "options": [
+            "baisse",
+            "grève",
+            "faillite"
+          ],
+          "itemId": "faire-faillite"
+        },
+        {
+          "id": "b2-u05-l3-e38",
+          "type": "buildSentence",
+          "english": "This company treats its employees well.",
+          "tiles": [
+            "cette",
+            "traite",
+            "salariés",
+            "entreprise",
+            "bien",
+            "ses"
+          ],
+          "answer": "Cette entreprise traite bien ses salariés.",
+          "itemId": "un-salarie"
+        },
+        {
+          "id": "b2-u05-l3-e39",
+          "type": "translate",
+          "english": "However much I shout, nobody hears me.",
+          "answer": "J'ai beau crier, personne ne m'entend.",
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l3-e40",
+          "type": "dictation",
+          "answer": "Le syndicat a appelé à la grève.",
+          "itemId": "un-syndicat",
+          "audio": "assets/audio/b2/u05/le_syndicat_a_appele_a_la_greve.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai beau travailler, je n'y arrive pas.",
+          "itemId": "avoir-beau",
+          "audio": "assets/audio/b2/u05/jai_beau_travailler_je_ny_arrive_pas.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e42",
+          "type": "sayIt",
+          "english": "I'm exhausted.",
+          "answer": "Je suis épuisé.",
+          "alsoCorrect": [
+            "Je suis épuisée."
+          ],
+          "itemId": "epuise"
+        },
+        {
+          "id": "b2-u05-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La concurrence est rude dans ce secteur.",
+          "itemId": "la-concurrence",
+          "audio": "assets/audio/b2/u05/la_concurrence_est_rude_dans_ce_secteur.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e44",
+          "type": "sayIt",
+          "english": "The drivers are on strike.",
+          "answer": "Les conducteurs sont en grève.",
+          "alsoCorrect": [
+            "Les conducteurs font grève.",
+            "Les chauffeurs sont en grève."
+          ],
+          "itemId": "une-greve"
+        },
+        {
+          "id": "b2-u05-l3-e45",
+          "type": "sayIt",
+          "english": "Their restaurant went bankrupt.",
+          "answer": "Leur restaurant a fait faillite.",
+          "itemId": "faire-faillite"
+        },
+        {
+          "id": "b2-u05-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On ne licencie pas les gens comme ça !",
+          "itemId": "licencier",
+          "audio": "assets/audio/b2/u05/on_ne_licencie_pas_les_gens_comme_ca.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e47",
+          "type": "sayIt",
+          "english": "The company has twenty employees.",
+          "answer": "L'entreprise a vingt salariés.",
+          "alsoCorrect": [
+            "L'entreprise a vingt employés.",
+            "L'entreprise compte vingt salariés."
+          ],
+          "itemId": "un-salarie"
+        },
+        {
+          "id": "b2-u05-l3-e48",
+          "type": "sayIt",
+          "english": "Would you go on strike, resign, or talk to the boss? Imagine a bad job and explain.",
+          "answer": "Si les conditions de travail étaient…, je…",
+          "itemId": "les-conditions-de-travail"
+        },
+        {
+          "id": "b2-u05-l3-e49",
+          "type": "dictation",
+          "answer": "Elle a démissionné sans un mot.",
+          "itemId": "demissionner",
+          "audio": "assets/audio/b2/u05/elle_a_demissionne_sans_un_mot.mp3"
+        },
+        {
+          "id": "b2-u05-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ils ont beau être riches, ils se plaignent.\" What about them?",
+          "answer": "They're rich, and they complain",
+          "options": [
+            "They're beautiful and rich",
+            "They're rich, and they complain",
+            "They aren't rich"
+          ],
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Licencier": "To lay off",
+            "Une grève": "A strike",
+            "Un syndicat": "A trade union",
+            "Un salarié": "An employee",
+            "Démissionner": "To resign",
+            "Épuisé": "Exhausted",
+            "La concurrence": "Competition",
+            "J'ai beau essayer": "However hard I try"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u05-l4",
+      "title": "Starting up",
+      "topic": "Your own business",
+      "outcome": "You can present a business idea and answer questions about it.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "creer-son-entreprise",
+          "type": "phrase",
+          "french": "Créer son entreprise",
+          "english": "To start your own business",
+          "verb": "créer",
+          "pronunciation": "kray-AY sohn nahn-truh-PREEZ",
+          "audio": "assets/audio/b2/u05/creer_son_entreprise.mp3",
+          "note": "Also: se mettre à son compte, to become self-employed.",
+          "exampleFrench": "Elle a créé son entreprise à vingt ans.",
+          "exampleEnglish": "She started her own business at twenty."
+        },
+        {
+          "id": "un-besoin",
+          "type": "word",
+          "french": "Un besoin",
+          "english": "A need",
+          "pronunciation": "uhn buh-ZWAN",
+          "audio": "assets/audio/b2/u05/un_besoin.mp3",
+          "note": "From j'ai besoin de. A good business answers one.",
+          "exampleFrench": "Ce service répond à un vrai besoin.",
+          "exampleEnglish": "This service meets a real need."
+        },
+        {
+          "id": "un-produit",
+          "type": "word",
+          "french": "Un produit",
+          "english": "A product",
+          "pronunciation": "uhn pro-DWEE",
+          "audio": "assets/audio/b2/u05/un_produit.mp3",
+          "note": "The verb is produire. The t is silent.",
+          "exampleFrench": "Notre produit est unique.",
+          "exampleEnglish": "Our product is unique."
+        },
+        {
+          "id": "vendre",
+          "type": "word",
+          "french": "Vendre",
+          "english": "To sell",
+          "verb": "vendre",
+          "pronunciation": "VAHN-druh",
+          "audio": "assets/audio/b2/u05/vendre.mp3",
+          "note": "À vendre on a house: for sale. In the past: vendu.",
+          "exampleFrench": "J'ai vendu ma voiture.",
+          "exampleEnglish": "I sold my car."
+        },
+        {
+          "id": "un-benefice",
+          "type": "word",
+          "french": "Un bénéfice",
+          "english": "A profit",
+          "pronunciation": "uhn bay-nay-FEESS",
+          "audio": "assets/audio/b2/u05/un_benefice.mp3",
+          "note": "What is left after all the costs. Its opposite is une perte, a loss.",
+          "exampleFrench": "On fait enfin des bénéfices.",
+          "exampleEnglish": "We're finally making a profit."
+        },
+        {
+          "id": "se-lancer",
+          "type": "word",
+          "french": "Se lancer",
+          "english": "To take the plunge / To get started",
+          "verb": "se lancer",
+          "pronunciation": "suh lahn-SAY",
+          "audio": "assets/audio/b2/u05/se_lancer.mp3",
+          "note": "Lancer is to throw or to launch. Je me lance !",
+          "exampleFrench": "Allez, lance-toi !",
+          "exampleEnglish": "Go on, take the plunge!"
+        },
+        {
+          "id": "un-associe",
+          "type": "word",
+          "french": "Un associé",
+          "english": "A business partner",
+          "pronunciation": "uhn na-so-SYAY",
+          "audio": "assets/audio/b2/u05/un_associe.mp3",
+          "note": "A partner in love is un partenaire, un compagnon or une compagne.",
+          "exampleFrench": "Je cherche un associé.",
+          "exampleEnglish": "I'm looking for a business partner."
+        },
+        {
+          "id": "rentable",
+          "type": "word",
+          "french": "Rentable",
+          "english": "Profitable",
+          "pronunciation": "rahn-TABL",
+          "audio": "assets/audio/b2/u05/rentable.mp3",
+          "note": "It earns more than it costs.",
+          "exampleFrench": "Le magasin n'est pas encore rentable.",
+          "exampleEnglish": "The shop isn't profitable yet."
+        },
+        {
+          "id": "prendre-en-charge",
+          "type": "phrase",
+          "french": "Prendre en charge",
+          "english": "To take care of / To cover (a cost)",
+          "verb": "prendre",
+          "pronunciation": "prahndr ahn SHARZH",
+          "audio": "assets/audio/b2/u05/prendre_en_charge.mp3",
+          "note": "A patient, a task or a bill.",
+          "exampleFrench": "L'assurance prend en charge les frais.",
+          "exampleEnglish": "The insurance covers the costs."
+        },
+        {
+          "id": "les-frais",
+          "type": "word",
+          "french": "Les frais",
+          "english": "Costs / Expenses",
+          "pronunciation": "lay FREH",
+          "audio": "assets/audio/b2/u05/les_frais.mp3",
+          "note": "Always plural. Nothing to do with frais, fresh.",
+          "exampleFrench": "Il y a trop de frais.",
+          "exampleEnglish": "There are too many costs."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u05-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une grève": "A strike",
+            "Licencier": "To lay off",
+            "Démissionner": "To resign",
+            "La concurrence": "Competition",
+            "Faire faillite": "To go bankrupt",
+            "Le budget": "The budget"
+          }
+        },
+        {
+          "id": "b2-u05-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the workers get?",
+          "french": "Après dix jours de grève, les salariés ont obtenu deux jours de repos de plus.",
+          "answer": "More days off",
+          "options": [
+            "More days off",
+            "Nothing",
+            "More money"
+          ],
+          "itemId": "une-greve",
+          "audio": "assets/audio/b2/u05/apres_dix_jours_de_greve_les_salaries_ont_obtenu_deux_jours_de_repos.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "On a beau économisé, ce n'est jamais assez.",
+          "answer": "On a beau économiser, ce n'est jamais assez.",
+          "options": [
+            "économise",
+            "économiser",
+            "économisez"
+          ],
+          "why": "After avoir beau, the verb stays whole. It sounds the same.",
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'en rêve depuis des années. Allez, je me lance !\" What does the person do?",
+          "answer": "Starts at last",
+          "options": [
+            "Starts at last",
+            "Gives up",
+            "Falls"
+          ],
+          "itemId": "se-lancer"
+        },
+        {
+          "id": "b2-u05-l4-e5",
+          "type": "wordCard",
+          "itemId": "creer-son-entreprise"
+        },
+        {
+          "id": "b2-u05-l4-e6",
+          "type": "shadowing",
+          "french": "Créer son entreprise",
+          "itemId": "creer-son-entreprise",
+          "audio": "assets/audio/b2/u05/creer_son_entreprise.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-besoin"
+        },
+        {
+          "id": "b2-u05-l4-e8",
+          "type": "wordCard",
+          "itemId": "un-produit"
+        },
+        {
+          "id": "b2-u05-l4-e9",
+          "type": "shadowing",
+          "french": "Un produit",
+          "itemId": "un-produit",
+          "audio": "assets/audio/b2/u05/un_produit.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e10",
+          "type": "wordCard",
+          "itemId": "vendre"
+        },
+        {
+          "id": "b2-u05-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-benefice"
+        },
+        {
+          "id": "b2-u05-l4-e12",
+          "type": "shadowing",
+          "french": "Un bénéfice",
+          "itemId": "un-benefice",
+          "audio": "assets/audio/b2/u05/un_benefice.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e13",
+          "type": "wordCard",
+          "itemId": "se-lancer"
+        },
+        {
+          "id": "b2-u05-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-associe"
+        },
+        {
+          "id": "b2-u05-l4-e15",
+          "type": "shadowing",
+          "french": "Un associé",
+          "itemId": "un-associe",
+          "audio": "assets/audio/b2/u05/un_associe.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e16",
+          "type": "wordCard",
+          "itemId": "rentable"
+        },
+        {
+          "id": "b2-u05-l4-e17",
+          "type": "wordCard",
+          "itemId": "prendre-en-charge"
+        },
+        {
+          "id": "b2-u05-l4-e18",
+          "type": "shadowing",
+          "french": "Prendre en charge",
+          "itemId": "prendre-en-charge",
+          "audio": "assets/audio/b2/u05/prendre_en_charge.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e19",
+          "type": "wordCard",
+          "itemId": "les-frais"
+        },
+        {
+          "id": "b2-u05-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa want to do?",
+          "french": "Awa quitte la banque : elle va créer son entreprise de bijoux.",
+          "answer": "Start a business",
+          "options": [
+            "Buy jewels",
+            "Work in a bank",
+            "Start a business"
+          ],
+          "itemId": "creer-son-entreprise",
+          "audio": "assets/audio/b2/u05/awa_quitte_la_banque_elle_va_creer_son_entreprise_de_bijoux.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Se lancer": "To take the plunge",
+            "Un besoin": "A need",
+            "Un bénéfice": "A profit",
+            "Rentable": "Profitable",
+            "Les frais": "Costs"
+          }
+        },
+        {
+          "id": "b2-u05-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You earned 5,000 euros and spent 3,000. What are the 2,000 euros left?",
+          "answer": "Un bénéfice",
+          "options": [
+            "Des frais",
+            "Un bénéfice",
+            "Une dette"
+          ],
+          "itemId": "un-benefice"
+        },
+        {
+          "id": "b2-u05-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem with the shop?",
+          "french": "Le magasin est joli, les clients sont contents, mais il n'est pas rentable.",
+          "answer": "It doesn't earn enough",
+          "options": [
+            "It's ugly",
+            "It has no customers",
+            "It doesn't earn enough"
+          ],
+          "itemId": "rentable",
+          "audio": "assets/audio/b2/u05/le_magasin_est_joli_les_clients_sont_contents_mais_il_nest_pas.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Vous ne payez rien, tout est pris en charge.\" Who pays?",
+          "answer": "Someone else",
+          "options": [
+            "You",
+            "Nobody works",
+            "Someone else"
+          ],
+          "itemId": "prendre-en-charge"
+        },
+        {
+          "id": "b2-u05-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Vendre": "acheter",
+            "Un bénéfice": "une perte",
+            "Travailler seul": "avoir un associé",
+            "Se lancer": "hésiter"
+          },
+          "itemId": "vendre"
+        },
+        {
+          "id": "b2-u05-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What need does the service meet?",
+          "french": "Les personnes âgées n'arrivaient plus à faire leurs courses. Notre service répond à ce besoin.",
+          "answer": "Shopping for older people",
+          "options": [
+            "Teaching cooking",
+            "Shopping for older people",
+            "Selling cars"
+          ],
+          "itemId": "un-besoin",
+          "audio": "assets/audio/b2/u05/les_personnes_agees_narrivaient_plus_a_faire_leurs_courses_notre.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Des frais",
+            "Un bénéfice",
+            "Un produit",
+            "Un associé"
+          ],
+          "answer": "Un associé",
+          "why": "The others are things, not people.",
+          "itemId": "un-associe"
+        },
+        {
+          "id": "b2-u05-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Soap, bread, a phone: what are they in a shop?",
+          "answer": "Des produits",
+          "options": [
+            "Des besoins",
+            "Des frais",
+            "Des produits"
+          ],
+          "itemId": "un-produit"
+        },
+        {
+          "id": "b2-u05-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is the ticket more expensive than expected?",
+          "french": "Le billet coûte quarante euros, mais avec les frais, ça fait cinquante-deux.",
+          "answer": "There are extra costs",
+          "options": [
+            "There are extra costs",
+            "It's a return",
+            "It's first class"
+          ],
+          "itemId": "les-frais",
+          "audio": "assets/audio/b2/u05/le_billet_coute_quarante_euros_mais_avec_les_frais_ca_fait_cinquante.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e30",
+          "type": "fillGap",
+          "prompt": "Ma maison est à ___.",
+          "answer": "vendre",
+          "options": [
+            "vend",
+            "vendre",
+            "vendu"
+          ],
+          "itemId": "vendre"
+        },
+        {
+          "id": "b2-u05-l4-e31",
+          "type": "buildSentence",
+          "english": "We created this product to meet a real need. (use nous)",
+          "tiles": [
+            "à",
+            "avons",
+            "vrai",
+            "un",
+            "créé",
+            "produit",
+            "ce",
+            "pour",
+            "répondre",
+            "besoin",
+            "nous"
+          ],
+          "answer": "Nous avons créé ce produit pour répondre à un vrai besoin.",
+          "alsoCorrect": [
+            "Pour répondre à un vrai besoin, nous avons créé ce produit."
+          ],
+          "itemId": "un-besoin"
+        },
+        {
+          "id": "b2-u05-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle s'est lancer toute seule.",
+          "answer": "Elle s'est lancée toute seule.",
+          "options": [
+            "lancez",
+            "lancée",
+            "lance"
+          ],
+          "why": "After s'est, use the past form: lancée. It sounds the same.",
+          "itemId": "se-lancer"
+        },
+        {
+          "id": "b2-u05-l4-e33",
+          "type": "fillGap",
+          "prompt": "Mon ___ s'occupe des chiffres, et moi, des clients.",
+          "answer": "associé",
+          "options": [
+            "bénéfice",
+            "produit",
+            "associé"
+          ],
+          "itemId": "un-associe"
+        },
+        {
+          "id": "b2-u05-l4-e34",
+          "type": "translate",
+          "english": "The shop isn't profitable yet.",
+          "answer": "Le magasin n'est pas encore rentable.",
+          "alsoCorrect": [
+            "La boutique n'est pas encore rentable."
+          ],
+          "itemId": "rentable"
+        },
+        {
+          "id": "b2-u05-l4-e35",
+          "type": "buildSentence",
+          "english": "The company covers the travel costs.",
+          "tiles": [
+            "frais",
+            "prend",
+            "les",
+            "de",
+            "voyage",
+            "en",
+            "charge",
+            "l'entreprise"
+          ],
+          "answer": "L'entreprise prend en charge les frais de voyage.",
+          "itemId": "prendre-en-charge"
+        },
+        {
+          "id": "b2-u05-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il a crée son entreprise l'an dernier.",
+          "answer": "Il a créé son entreprise l'an dernier.",
+          "options": [
+            "crées",
+            "créé",
+            "créer"
+          ],
+          "why": "After a, the past form has two accents: créé.",
+          "itemId": "creer-son-entreprise"
+        },
+        {
+          "id": "b2-u05-l4-e37",
+          "type": "fillGap",
+          "prompt": "On vend beaucoup, mais il y a trop de ___ : loyer, impôts, salaires…",
+          "answer": "frais",
+          "options": [
+            "bénéfices",
+            "besoins",
+            "frais"
+          ],
+          "itemId": "les-frais"
+        },
+        {
+          "id": "b2-u05-l4-e38",
+          "type": "buildSentence",
+          "english": "For the first time, we made a profit this year. (casual)",
+          "tiles": [
+            "un",
+            "pour",
+            "année",
+            "a",
+            "fait",
+            "première",
+            "fois",
+            "cette",
+            "on",
+            "la",
+            "bénéfice"
+          ],
+          "answer": "Pour la première fois, on a fait un bénéfice cette année.",
+          "alsoCorrect": [
+            "Cette année, pour la première fois, on a fait un bénéfice."
+          ],
+          "itemId": "un-benefice"
+        },
+        {
+          "id": "b2-u05-l4-e39",
+          "type": "translate",
+          "english": "Our product is unique.",
+          "answer": "Notre produit est unique.",
+          "itemId": "un-produit"
+        },
+        {
+          "id": "b2-u05-l4-e40",
+          "type": "dictation",
+          "answer": "J'ai vendu ma part à mon associé.",
+          "itemId": "vendre",
+          "audio": "assets/audio/b2/u05/jai_vendu_ma_part_a_mon_associe.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On a vendu mille produits en un mois.",
+          "itemId": "un-produit",
+          "audio": "assets/audio/b2/u05/on_a_vendu_mille_produits_en_un_mois.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e42",
+          "type": "sayIt",
+          "english": "Go on, take the plunge! (to a friend)",
+          "answer": "Allez, lance-toi !",
+          "itemId": "se-lancer"
+        },
+        {
+          "id": "b2-u05-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'assurance prend tout en charge, sauf les frais de dossier.",
+          "itemId": "prendre-en-charge",
+          "audio": "assets/audio/b2/u05/lassurance_prend_tout_en_charge_sauf_les_frais_de_dossier.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e44",
+          "type": "sayIt",
+          "english": "She started her own business.",
+          "answer": "Elle a créé son entreprise.",
+          "alsoCorrect": [
+            "Elle a créé sa propre entreprise.",
+            "Elle a monté son entreprise."
+          ],
+          "itemId": "creer-son-entreprise"
+        },
+        {
+          "id": "b2-u05-l4-e45",
+          "type": "sayIt",
+          "english": "I'm looking for a business partner.",
+          "answer": "Je cherche un associé.",
+          "alsoCorrect": [
+            "Je cherche une associée."
+          ],
+          "itemId": "un-associe"
+        },
+        {
+          "id": "b2-u05-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un bon produit n'est pas toujours rentable.",
+          "itemId": "rentable",
+          "audio": "assets/audio/b2/u05/un_bon_produit_nest_pas_toujours_rentable.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e47",
+          "type": "sayIt",
+          "english": "This service meets a real need.",
+          "answer": "Ce service répond à un vrai besoin.",
+          "itemId": "un-besoin"
+        },
+        {
+          "id": "b2-u05-l4-e48",
+          "type": "sayIt",
+          "english": "You have ten thousand euros to start a business. What do you sell, to whom, and why would it work?",
+          "answer": "Je me lancerais dans… Le besoin, c'est…",
+          "itemId": "un-benefice"
+        },
+        {
+          "id": "b2-u05-l4-e49",
+          "type": "dictation",
+          "answer": "Les frais ont mangé tous les bénéfices.",
+          "itemId": "les-frais",
+          "audio": "assets/audio/b2/u05/les_frais_ont_mange_tous_les_benefices.mp3"
+        },
+        {
+          "id": "b2-u05-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"À prendre ou à laisser\", says the seller. Can you ask for a lower price?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "vendre"
+        },
+        {
+          "id": "b2-u05-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Créer son entreprise": "To start your own business",
+            "Un produit": "A product",
+            "Vendre": "To sell",
+            "Un bénéfice": "A profit",
+            "Un associé": "A business partner",
+            "Rentable": "Profitable",
+            "Prendre en charge": "To take care of",
+            "Les frais": "Costs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u05-l5",
+      "title": "A loan for your business",
+      "outcome": "You can present figures and defend a project at the bank.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u05-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un prêt": "A loan",
+            "Une dette": "A debt",
+            "Un impôt": "A tax",
+            "Un quart de": "A quarter of",
+            "Un tiers": "A third",
+            "Le double": "Twice as much",
+            "Un bénéfice": "A profit",
+            "Investir": "To invest"
+          }
+        },
+        {
+          "id": "b2-u05-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Monsieur Berger think of the plan?",
+          "french": "Votre produit est bon, mais votre budget est trop optimiste.",
+          "answer": "Good product, risky budget",
+          "options": [
+            "Bad product, good budget",
+            "Good product, risky budget",
+            "Everything is perfect"
+          ],
+          "itemId": "le-budget",
+          "audio": "assets/audio/b2/u05/votre_produit_est_bon_mais_votre_budget_est_trop_optimiste.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e3",
+          "type": "buildSentence",
+          "english": "I've put aside eight thousand euros, and I need twice as much.",
+          "tiles": [
+            "côté",
+            "huit",
+            "du",
+            "double",
+            "j'ai",
+            "besoin",
+            "mis",
+            "de",
+            "mille",
+            "et",
+            "euros",
+            "j'ai"
+          ],
+          "answer": "J'ai mis de côté huit mille euros, et j'ai besoin du double.",
+          "itemId": "mettre-de-cote"
+        },
+        {
+          "id": "b2-u05-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Un magasin sur trois font faillite la première année.",
+          "answer": "Un magasin sur trois fait faillite la première année.",
+          "options": [
+            "faire",
+            "fait",
+            "faites"
+          ],
+          "why": "The subject is un magasin: il fait.",
+          "itemId": "faire-faillite"
+        },
+        {
+          "id": "b2-u05-l5-e5",
+          "type": "fillGap",
+          "prompt": "Les ventes de vélos sont en ___, tout le monde en achète.",
+          "answer": "hausse",
+          "options": [
+            "hausse",
+            "crise",
+            "baisse"
+          ],
+          "itemId": "une-hausse"
+        },
+        {
+          "id": "b2-u05-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "He asks \"Vous avez un associé ?\" What does he want to know?",
+          "answer": "If you're doing this alone",
+          "options": [
+            "If you have a job",
+            "If you're doing this alone",
+            "If you're married"
+          ],
+          "itemId": "un-associe"
+        },
+        {
+          "id": "b2-u05-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Licencier": "To lay off",
+            "Démissionner": "To resign",
+            "Embaucher": "To hire",
+            "Vendre": "To sell",
+            "Rapporter": "To bring in money",
+            "Se lancer": "To take the plunge",
+            "La concurrence": "Competition"
+          }
+        },
+        {
+          "id": "b2-u05-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why did you leave your job?",
+          "french": "Les conditions de travail étaient devenues trop dures : j'étais épuisé, et mal payé.",
+          "answer": "Hard conditions, bad pay",
+          "options": [
+            "You were laid off",
+            "Hard conditions, bad pay",
+            "You moved"
+          ],
+          "itemId": "les-conditions-de-travail",
+          "audio": "assets/audio/b2/u05/les_conditions_de_travail_etaient_devenues_trop_dures_jetais_epuise.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e9",
+          "type": "fillGap",
+          "prompt": "C'est peu ___ rapport à d'autres projets.",
+          "answer": "par",
+          "options": [
+            "par",
+            "en",
+            "de"
+          ],
+          "itemId": "par-rapport-a"
+        },
+        {
+          "id": "b2-u05-l5-e10",
+          "type": "match",
+          "prompt": "Match the figure to the words.",
+          "pairs": {
+            "1/4": "un quart",
+            "1/3": "un tiers",
+            "1/10": "un sur dix",
+            "x 2": "le double"
+          },
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l5-e11",
+          "type": "buildSentence",
+          "english": "On average, a customer spends fifteen euros.",
+          "tiles": [
+            "client",
+            "un",
+            "dépense",
+            "euros",
+            "moyenne",
+            "quinze",
+            "en"
+          ],
+          "answer": "En moyenne, un client dépense quinze euros.",
+          "alsoCorrect": [
+            "Un client dépense en moyenne quinze euros."
+          ],
+          "itemId": "en-moyenne"
+        },
+        {
+          "id": "b2-u05-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Les chiffres sont stable depuis un an.",
+          "answer": "Les chiffres sont stables depuis un an.",
+          "options": [
+            "stables",
+            "stabilité",
+            "stabiles"
+          ],
+          "why": "Several figures: stables. It sounds the same.",
+          "itemId": "stable"
+        },
+        {
+          "id": "b2-u05-l5-e13",
+          "type": "translate",
+          "english": "I'd like to start my own business.",
+          "answer": "Je voudrais créer mon entreprise.",
+          "alsoCorrect": [
+            "J'aimerais créer mon entreprise.",
+            "Je voudrais créer ma propre entreprise.",
+            "J'aimerais créer ma propre entreprise."
+          ],
+          "itemId": "creer-son-entreprise"
+        },
+        {
+          "id": "b2-u05-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the adviser remember?",
+          "french": "J'ai vu tant de jeunes investir toutes leurs économies et tout perdre en six mois.",
+          "answer": "People who lost everything",
+          "options": [
+            "His own shop",
+            "People who got rich",
+            "People who lost everything"
+          ],
+          "itemId": "investir",
+          "audio": "assets/audio/b2/u05/jai_vu_tant_de_jeunes_investir_toutes_leurs_economies_et_tout_perdre.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"La concurrence est rude dans cette rue.\" What is the problem?",
+          "answer": "Other shops sell the same thing",
+          "options": [
+            "The street is noisy",
+            "Other shops sell the same thing",
+            "There are no customers"
+          ],
+          "itemId": "la-concurrence"
+        },
+        {
+          "id": "b2-u05-l5-e16",
+          "type": "fillGap",
+          "prompt": "Le magasin sera ___ d'ici deux ans : il rapportera plus qu'il ne coûte.",
+          "answer": "rentable",
+          "options": [
+            "rentable",
+            "épuisé",
+            "stable"
+          ],
+          "itemId": "rentable"
+        },
+        {
+          "id": "b2-u05-l5-e17",
+          "type": "buildSentence",
+          "english": "With the crisis, people prefer to repair rather than buy.",
+          "tiles": [
+            "réparer",
+            "crise",
+            "qu'acheter",
+            "les",
+            "avec",
+            "plutôt",
+            "gens",
+            "la",
+            "préfèrent"
+          ],
+          "answer": "Avec la crise, les gens préfèrent réparer plutôt qu'acheter.",
+          "itemId": "une-crise"
+        },
+        {
+          "id": "b2-u05-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "J'ai beau calculer,": "il manque trois mille euros.",
+            "Un tiers du budget": "part dans le loyer.",
+            "La banque prend en charge": "les frais de dossier."
+          },
+          "itemId": "prendre-en-charge"
+        },
+        {
+          "id": "b2-u05-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Nous vendont nos produits en ligne.",
+          "answer": "Nous vendons nos produits en ligne.",
+          "options": [
+            "vendez",
+            "vendons",
+            "vendent"
+          ],
+          "why": "With nous, the ending is -ons: nous vendons.",
+          "itemId": "vendre"
+        },
+        {
+          "id": "b2-u05-l5-e20",
+          "type": "translate",
+          "english": "There are too many costs.",
+          "answer": "Il y a trop de frais.",
+          "itemId": "les-frais"
+        },
+        {
+          "id": "b2-u05-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What do the unions say about the new law?",
+          "french": "Selon les syndicats, cette loi permettra de licencier plus facilement.",
+          "answer": "Laying off will be easier",
+          "options": [
+            "Strikes will be banned",
+            "Hiring will be harder",
+            "Laying off will be easier"
+          ],
+          "itemId": "un-syndicat",
+          "audio": "assets/audio/b2/u05/selon_les_syndicats_cette_loi_permettra_de_licencier_plus_facilement.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un salarié": "il reçoit un salaire",
+            "Un impôt": "on le paie à l'État",
+            "Une grève": "on arrête de travailler"
+          },
+          "itemId": "un-salarie"
+        },
+        {
+          "id": "b2-u05-l5-e23",
+          "type": "fillGap",
+          "prompt": "Le premier mois, on a fait une perte. Le deuxième, un petit ___.",
+          "answer": "bénéfice",
+          "options": [
+            "frais",
+            "impôt",
+            "bénéfice"
+          ],
+          "itemId": "un-benefice"
+        },
+        {
+          "id": "b2-u05-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "L'économie",
+            "La moitié",
+            "Un quart",
+            "Un tiers"
+          ],
+          "answer": "L'économie",
+          "why": "The others are fractions.",
+          "itemId": "leconomie"
+        },
+        {
+          "id": "b2-u05-l5-e25",
+          "type": "buildSentence",
+          "english": "Growth is weak, but the need is real.",
+          "tiles": [
+            "besoin",
+            "le",
+            "faible",
+            "mais",
+            "est",
+            "est",
+            "la",
+            "réel",
+            "croissance"
+          ],
+          "answer": "La croissance est faible, mais le besoin est réel.",
+          "itemId": "un-besoin"
+        },
+        {
+          "id": "b2-u05-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai beau être prudent, votre projet me plaît\", says Monsieur Berger. What does he feel?",
+          "answer": "He's careful, and he likes it",
+          "options": [
+            "He refuses",
+            "He's careful, and he likes it",
+            "He's bored"
+          ],
+          "itemId": "avoir-beau"
+        },
+        {
+          "id": "b2-u05-l5-e27",
+          "type": "dictation",
+          "answer": "Un quart des salariés veut démissionner.",
+          "itemId": "demissionner",
+          "audio": "assets/audio/b2/u05/un_quart_des_salaries_veut_demissionner.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je peux rembourser cette dette en cinq ans.",
+          "itemId": "une-dette",
+          "audio": "assets/audio/b2/u05/je_peux_rembourser_cette_dette_en_cinq_ans.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e29",
+          "type": "sayIt",
+          "english": "Look at the figures. (polite)",
+          "answer": "Regardez les chiffres.",
+          "itemId": "un-chiffre"
+        },
+        {
+          "id": "b2-u05-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La grève a duré tout le mois.",
+          "itemId": "une-greve",
+          "audio": "assets/audio/b2/u05/la_greve_a_dure_tout_le_mois.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e31",
+          "type": "sayIt",
+          "english": "One person in ten.",
+          "answer": "Une personne sur dix.",
+          "itemId": "un-sur-dix"
+        },
+        {
+          "id": "b2-u05-l5-e32",
+          "type": "sayIt",
+          "english": "Unemployment is going down.",
+          "answer": "Le chômage est en baisse.",
+          "alsoCorrect": [
+            "Le chômage baisse."
+          ],
+          "itemId": "une-baisse"
+        },
+        {
+          "id": "b2-u05-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La croissance ne profite pas à tout le monde.",
+          "itemId": "la-croissance",
+          "audio": "assets/audio/b2/u05/la_croissance_ne_profite_pas_a_tout_le_monde.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e34",
+          "type": "sayIt",
+          "english": "I'm exhausted, but I'm happy.",
+          "answer": "Je suis épuisé, mais je suis heureux.",
+          "alsoCorrect": [
+            "Je suis épuisée, mais je suis heureuse.",
+            "Je suis épuisé, mais je suis content.",
+            "Je suis épuisée, mais je suis contente."
+          ],
+          "itemId": "epuise"
+        },
+        {
+          "id": "b2-u05-l5-e35",
+          "type": "sayIt",
+          "english": "Our product is unique.",
+          "answer": "Notre produit est unique.",
+          "itemId": "un-produit"
+        },
+        {
+          "id": "b2-u05-l5-e36",
+          "type": "sayIt",
+          "english": "Monsieur Berger asks \"Et si ça ne marche pas ?\" Answer him with figures.",
+          "answer": "D'ici un an, … J'ai mis de côté… Un tiers…",
+          "itemId": "un-tiers"
+        },
+        {
+          "id": "b2-u05-l5-e37",
+          "type": "dictation",
+          "answer": "La banque vous accorde le prêt.",
+          "itemId": "un-pret",
+          "audio": "assets/audio/b2/u05/la_banque_vous_accorde_le_pret.mp3"
+        },
+        {
+          "id": "b2-u05-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "He shakes your hand: \"Lancez-vous !\" What did he decide?",
+          "answer": "He says yes",
+          "options": [
+            "He says yes",
+            "He'll think about it",
+            "He says no"
+          ],
+          "itemId": "se-lancer"
+        },
+        {
+          "id": "b2-u05-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Une hausse": "A rise",
+            "Par rapport à": "Compared with",
+            "Un quart de": "A quarter of",
+            "J'ai beau essayer": "However hard I try",
+            "Licencier": "To lay off",
+            "Un impôt": "A tax",
+            "Mettre de côté": "To put aside",
+            "Rapporter": "To bring in money"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u05-rp",
+    "title": "A loan for your business",
+    "setting": "A bank, Thursday morning. You want to open a small business, and you need twenty thousand euros.",
+    "aiRole": "Monsieur Berger, the bank adviser, friendly but careful, who has seen many businesses close",
+    "learnerGoal": "Present your idea, give your figures, explain how you'll earn money, and answer his doubts about the risk.",
+    "openingLine": "Bonjour, installez-vous. J'ai lu votre dossier. L'idée me plaît, mais les chiffres m'inquiètent un peu.",
+    "targetPhrases": [
+      "J'aurais besoin de…",
+      "Un quart de…",
+      "Par rapport à…",
+      "J'ai mis de côté…",
+      "D'ici deux ans, …"
+    ],
+    "maxTurns": 8
+  }
+}
