@@ -234,16 +234,16 @@ About 560-650 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| b2-u01 | Debating | Full subjunctive | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u02 | Society | Current issues | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u03 | Reported speech | Plus-que-parfait | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u04 | Science & tech | Technology vocabulary | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u05 | Economy & work | The working world | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u06 | Formal style | Passive voice, nominalisation | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u07 | Education | Education systems | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u08 | Reviews | Film, books and art | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u09 | Regrets | Conditionnel passé | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u10 | Essays & talks | Essay and oral presentation | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u01 | Debating | Full subjunctive | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u02 | Society | Current issues | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u03 | Reported speech | Plus-que-parfait | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u04 | Science & tech | Technology vocabulary | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u05 | Economy & work | The working world | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u06 | Formal style | Passive voice, nominalisation | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u07 | Education | Education systems | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u08 | Reviews | Film, books and art | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u09 | Regrets | Conditionnel passé | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u10 | Essays & talks | Essay and oral presentation | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | b2-u11 | DELF B2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
 **The verbs and sentence tools of each B2 unit.** Later units count on this order. B2 is about arguing: a point, its limits, and what others say.
@@ -253,11 +253,11 @@ About 560-650 guided hours in total to reach this level.
 | 1 | *soutenir, admettre, nuancer, contredire* | the subjunctive after doubt and condition: *bien que, à condition que, à moins que, je ne pense pas que* | *un argument, un enjeu, un point commun* |
 | 2 | *lutter, dénoncer, voter, manifester* | *faute de*, *d'autant plus que*, *tandis que* | *l'égalité, la pauvreté, le logement, un droit* |
 | 3 | *avouer, nier, reprocher, prétendre* | the *plus-que-parfait*; *il a dit qu'il viendrait*; *la veille*, *ce jour-là* | quarrels, secrets, witnesses |
-| 4 | *concevoir, tester, prouver, mettre au point* | *lequel, auquel*; *j'aurai fini*; *de sorte que* | *un chercheur, une découverte, les données* |
-| 5 | *investir, licencier, emprunter, rapporter* | *par rapport à*, *en hausse*, fractions, *avoir beau* | *la croissance, une grève, un impôt, une dette* |
+| 4 | *concevoir, tester, prouver, mettre au point* | *lequel, auquel*; *j'aurai fini*; *si bien que* | *un chercheur, une découverte, les données* |
+| 5 | *investir, licencier, rapporter* | *par rapport à*, *en hausse*, fractions, *avoir beau* | *la croissance, une grève, un impôt, une dette* |
 | 6 | *mettre en place, constater, procéder à* | the passive; nouns instead of verbs; *lors de, en raison de, toutefois* | *une mesure, un rapport, une décision* |
 | 7 | *enseigner, redoubler, encourager, échouer* | *quel que soit*, *n'importe qui*, *plus…, plus…* | *un élève, l'autorité, une matière* |
-| 8 | *décevoir, bouleverser, se dérouler, interpréter* | *le plus beau film que j'aie vu*; *ce qui m'a frappé*; *ayant* | *une intrigue, un personnage, un chef-d'œuvre* |
+| 8 | *décevoir, bouleverser, se dérouler, souligner* | *le plus beau film que j'aie vu*; *ce qui m'a frappé*; *ayant* | *une intrigue, un personnage, un chef-d'œuvre* |
 | 9 | *regretter, rater, s'en vouloir* | the *conditionnel passé*: *j'aurais dû*, *si j'avais su* | what might have been |
 | 10 | *aborder, illustrer, démontrer, conclure* | *dans un premier temps, d'une part, or, en somme* | the plan of an essay and of a talk |
 
@@ -430,3 +430,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B1 (section 4). |
 | 2026-12-29 | B1 written: 400 items and 2438 exercises. No French speaker has checked them. Two words of the order moved: *améliorer* and *un quartier* are taught in Unit 5, not in Units 7 and 8. |
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B2 (section 4). |
+| 2026-12-29 | B2 written: 400 items and 2430 exercises. No French speaker has checked them. Three words of the order changed: *si bien que* is taught in place of *de sorte que*, *souligner* in place of *interpréter*, and *emprunter* is left out (*un prêt* is taught). |
