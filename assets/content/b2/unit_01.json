@@ -1,0 +1,3004 @@
+{
+  "id": "b2-u01",
+  "level": "B2",
+  "number": 1,
+  "title": "Debating",
+  "summary": "Defend a point of view, give way a little, and answer the other side.",
+  "goals": [
+    "Present an argument and support it",
+    "Doubt and concede with the subjunctive: je ne pense pas que, bien que",
+    "Set conditions: à condition que, à moins que",
+    "Answer someone who disagrees, and stay polite",
+    "Find common ground at the end"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u01-l1",
+      "title": "That's my argument",
+      "topic": "Making a point",
+      "outcome": "You can present an argument and say how strong it is.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-argument",
+          "type": "word",
+          "french": "Un argument",
+          "english": "An argument (a reason)",
+          "pronunciation": "uhn nar-gew-MAHN",
+          "audio": "assets/audio/b2/u01/un_argument.mp3",
+          "note": "A reason you give. An argument between angry people is une dispute.",
+          "exampleFrench": "C'est un bon argument.",
+          "exampleEnglish": "That's a good argument."
+        },
+        {
+          "id": "soutenir",
+          "type": "word",
+          "french": "Soutenir",
+          "english": "To maintain / To support",
+          "verb": "soutenir",
+          "pronunciation": "soo-tuh-NEER",
+          "audio": "assets/audio/b2/u01/soutenir.mp3",
+          "note": "Soutenir que: to maintain that. Soutenir quelqu'un: to be on their side.",
+          "exampleFrench": "Je soutiens cette idée.",
+          "exampleEnglish": "I support this idea."
+        },
+        {
+          "id": "un-enjeu",
+          "type": "word",
+          "french": "Un enjeu",
+          "english": "What is at stake",
+          "pronunciation": "uhn nahn-ZHUH",
+          "audio": "assets/audio/b2/u01/un_enjeu.mp3",
+          "note": "Heard every day on the news: what can be won or lost.",
+          "exampleFrench": "L'enjeu est énorme.",
+          "exampleEnglish": "There's a lot at stake."
+        },
+        {
+          "id": "interdire",
+          "type": "word",
+          "french": "Interdire",
+          "english": "To ban / To forbid",
+          "verb": "interdire",
+          "pronunciation": "an-tehr-DEER",
+          "audio": "assets/audio/b2/u01/interdire.mp3",
+          "note": "The sign says interdit. Interdire à quelqu'un de faire quelque chose.",
+          "exampleFrench": "Il faut interdire ce produit.",
+          "exampleEnglish": "This product must be banned."
+        },
+        {
+          "id": "autoriser",
+          "type": "word",
+          "french": "Autoriser",
+          "english": "To allow",
+          "verb": "autoriser",
+          "pronunciation": "oh-toh-ree-ZAY",
+          "audio": "assets/audio/b2/u01/autoriser.mp3",
+          "note": "The opposite of interdire. Informally: laisser.",
+          "exampleFrench": "La loi l'autorise.",
+          "exampleEnglish": "The law allows it."
+        },
+        {
+          "id": "la-loi",
+          "type": "word",
+          "french": "La loi",
+          "english": "The law",
+          "pronunciation": "la LWAH",
+          "audio": "assets/audio/b2/u01/la_loi.mp3",
+          "note": "Voted in Parliament. A new law: une nouvelle loi.",
+          "exampleFrench": "C'est contre la loi.",
+          "exampleEnglish": "It's against the law."
+        },
+        {
+          "id": "etre-favorable-a",
+          "type": "phrase",
+          "french": "Être favorable à",
+          "english": "To be in favour of",
+          "verb": "être",
+          "pronunciation": "eh-truh fa-vo-RABL ah",
+          "audio": "assets/audio/b2/u01/etre_favorable_a.mp3",
+          "note": "More formal than être pour. The opposite is être opposé à.",
+          "exampleFrench": "Je suis favorable à cette loi.",
+          "exampleEnglish": "I'm in favour of this law."
+        },
+        {
+          "id": "etre-oppose-a",
+          "type": "phrase",
+          "french": "Être opposé à",
+          "english": "To be against / To be opposed to",
+          "verb": "être",
+          "pronunciation": "eh-truh oh-poh-ZAY ah",
+          "audio": "assets/audio/b2/u01/etre_oppose_a.mp3",
+          "note": "A woman: opposée, with the same sound.",
+          "exampleFrench": "Elle est opposée au projet.",
+          "exampleEnglish": "She's against the project."
+        },
+        {
+          "id": "en-premier-lieu",
+          "type": "phrase",
+          "french": "En premier lieu",
+          "english": "In the first place / First of all",
+          "pronunciation": "ahn pruh-myay LYUH",
+          "audio": "assets/audio/b2/u01/en_premier_lieu.mp3",
+          "note": "Opens your first point. Next comes en second lieu.",
+          "exampleFrench": "En premier lieu, c'est trop cher.",
+          "exampleEnglish": "First of all, it's too expensive."
+        },
+        {
+          "id": "remettre-en-question",
+          "type": "phrase",
+          "french": "Remettre en question",
+          "english": "To call into question",
+          "verb": "remettre",
+          "pronunciation": "ruh-metr ahn kes-TYOHN",
+          "audio": "assets/audio/b2/u01/remettre_en_question.mp3",
+          "note": "To doubt something that everyone took as true.",
+          "exampleFrench": "Il remet tout en question.",
+          "exampleEnglish": "He calls everything into question."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u01-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Convaincre": "To convince",
+            "La preuve": "Proof",
+            "Un débat": "A debate",
+            "Par contre": "On the other hand",
+            "Malgré": "Despite",
+            "Cependant": "However"
+          }
+        },
+        {
+          "id": "b2-u01-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the customer want?",
+          "french": "Malgré mes trois appels, personne ne m'a remboursé. J'exige de parler au responsable.",
+          "answer": "To speak to the manager",
+          "options": [
+            "To speak to the manager",
+            "To pay less",
+            "To order again"
+          ],
+          "itemId": "malgre",
+          "audio": "assets/audio/b2/u01/malgre_mes_trois_appels_personne_ne_ma_rembourse_jexige_de_parler_au.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e3",
+          "type": "fillGap",
+          "prompt": "C'est le film ___ tout le monde parle.",
+          "answer": "dont",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "itemId": "dont"
+        },
+        {
+          "id": "b2-u01-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il faut interdire les voitures dans le centre.\" What does the speaker want?",
+          "answer": "No more cars there",
+          "options": [
+            "No more cars there",
+            "More cars there",
+            "Cheaper cars"
+          ],
+          "itemId": "interdire"
+        },
+        {
+          "id": "b2-u01-l1-e5",
+          "type": "wordCard",
+          "itemId": "un-argument"
+        },
+        {
+          "id": "b2-u01-l1-e6",
+          "type": "shadowing",
+          "french": "Un argument",
+          "itemId": "un-argument",
+          "audio": "assets/audio/b2/u01/un_argument.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e7",
+          "type": "wordCard",
+          "itemId": "soutenir"
+        },
+        {
+          "id": "b2-u01-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-enjeu"
+        },
+        {
+          "id": "b2-u01-l1-e9",
+          "type": "shadowing",
+          "french": "Un enjeu",
+          "itemId": "un-enjeu",
+          "audio": "assets/audio/b2/u01/un_enjeu.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e10",
+          "type": "wordCard",
+          "itemId": "interdire"
+        },
+        {
+          "id": "b2-u01-l1-e11",
+          "type": "wordCard",
+          "itemId": "autoriser"
+        },
+        {
+          "id": "b2-u01-l1-e12",
+          "type": "shadowing",
+          "french": "Autoriser",
+          "itemId": "autoriser",
+          "audio": "assets/audio/b2/u01/autoriser.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e13",
+          "type": "wordCard",
+          "itemId": "la-loi"
+        },
+        {
+          "id": "b2-u01-l1-e14",
+          "type": "wordCard",
+          "itemId": "etre-favorable-a"
+        },
+        {
+          "id": "b2-u01-l1-e15",
+          "type": "shadowing",
+          "french": "Être favorable à",
+          "itemId": "etre-favorable-a",
+          "audio": "assets/audio/b2/u01/etre_favorable_a.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e16",
+          "type": "wordCard",
+          "itemId": "etre-oppose-a"
+        },
+        {
+          "id": "b2-u01-l1-e17",
+          "type": "wordCard",
+          "itemId": "en-premier-lieu"
+        },
+        {
+          "id": "b2-u01-l1-e18",
+          "type": "shadowing",
+          "french": "En premier lieu",
+          "itemId": "en-premier-lieu",
+          "audio": "assets/audio/b2/u01/en_premier_lieu.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e19",
+          "type": "wordCard",
+          "itemId": "remettre-en-question"
+        },
+        {
+          "id": "b2-u01-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the new law?",
+          "french": "Je suis tout à fait favorable à cette loi, et j'espère qu'elle passera.",
+          "answer": "She's for it",
+          "options": [
+            "She's against it",
+            "She's for it",
+            "She doesn't know it"
+          ],
+          "itemId": "etre-favorable-a",
+          "audio": "assets/audio/b2/u01/je_suis_tout_a_fait_favorable_a_cette_loi_et_jespere_quelle_passera.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Interdire": "To ban",
+            "Autoriser": "To allow",
+            "Soutenir": "To support",
+            "Un enjeu": "What is at stake",
+            "La loi": "The law"
+          }
+        },
+        {
+          "id": "b2-u01-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Someone gives a reason that makes you think. What do you say?",
+          "answer": "C'est un bon argument.",
+          "options": [
+            "C'est un bon enjeu.",
+            "C'est interdit.",
+            "C'est un bon argument."
+          ],
+          "itemId": "un-argument"
+        },
+        {
+          "id": "b2-u01-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem with the plan?",
+          "french": "En premier lieu, ce projet coûte trop cher. En second lieu, personne n'en veut.",
+          "answer": "The cost, then the lack of interest",
+          "options": [
+            "The noise, then the cost",
+            "The delay, then the noise",
+            "The cost, then the lack of interest"
+          ],
+          "itemId": "en-premier-lieu",
+          "audio": "assets/audio/b2/u01/en_premier_lieu_ce_projet_coute_trop_cher_en_second_lieu_personne_nen.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"L'avenir de nos enfants est l'enjeu de ce débat.\" What does the debate decide about?",
+          "answer": "Our children's future",
+          "options": [
+            "Our children's future",
+            "Our children's homework",
+            "The time of the debate"
+          ],
+          "itemId": "un-enjeu"
+        },
+        {
+          "id": "b2-u01-l1-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Interdire": "autoriser",
+            "Être favorable à": "être opposé à",
+            "Accepter une idée": "la remettre en question"
+          },
+          "itemId": "remettre-en-question"
+        },
+        {
+          "id": "b2-u01-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the mayor's team think?",
+          "french": "Malheureusement, la plupart des élus sont opposés au projet de parc.",
+          "answer": "Most are against the park",
+          "options": [
+            "Nobody has voted",
+            "Most are against the park",
+            "Most want the park"
+          ],
+          "itemId": "etre-oppose-a",
+          "audio": "assets/audio/b2/u01/malheureusement_la_plupart_des_elus_sont_opposes_au_projet_de_parc.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La loi",
+            "Interdire",
+            "Autoriser",
+            "Soutenir"
+          ],
+          "answer": "La loi",
+          "why": "The others are verbs.",
+          "itemId": "la-loi"
+        },
+        {
+          "id": "b2-u01-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"On n'a pas le droit de fumer ici.\" Why not?",
+          "answer": "La loi l'interdit.",
+          "options": [
+            "La loi l'autorise.",
+            "La loi l'interdit.",
+            "La loi le soutient."
+          ],
+          "itemId": "la-loi"
+        },
+        {
+          "id": "b2-u01-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he always do?",
+          "french": "Mon collègue remet toujours tout en question, même les horaires du café.",
+          "answer": "Doubts everything",
+          "options": [
+            "Agrees with everyone",
+            "Doubts everything",
+            "Arrives late"
+          ],
+          "itemId": "remettre-en-question",
+          "audio": "assets/audio/b2/u01/mon_collegue_remet_toujours_tout_en_question_meme_les_horaires_du_cafe.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e30",
+          "type": "fillGap",
+          "prompt": "La loi ___ aux enfants d'acheter de l'alcool.",
+          "answer": "interdit",
+          "options": [
+            "interdit",
+            "soutient",
+            "autorise"
+          ],
+          "itemId": "interdire"
+        },
+        {
+          "id": "b2-u01-l1-e31",
+          "type": "buildSentence",
+          "english": "I maintain that this ban is an error.",
+          "tiles": [
+            "je",
+            "que",
+            "cette",
+            "une",
+            "est",
+            "erreur",
+            "interdiction",
+            "soutiens"
+          ],
+          "answer": "Je soutiens que cette interdiction est une erreur.",
+          "itemId": "soutenir"
+        },
+        {
+          "id": "b2-u01-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle est opposé au projet.",
+          "answer": "Elle est opposée au projet.",
+          "options": [
+            "opposer",
+            "opposée",
+            "opposés"
+          ],
+          "why": "Elle: opposée, with an extra e. It sounds the same.",
+          "itemId": "etre-oppose-a"
+        },
+        {
+          "id": "b2-u01-l1-e33",
+          "type": "fillGap",
+          "prompt": "Je suis ___ à cette idée, je voterai pour.",
+          "answer": "favorable",
+          "options": [
+            "interdit",
+            "favorable",
+            "opposé"
+          ],
+          "itemId": "etre-favorable-a"
+        },
+        {
+          "id": "b2-u01-l1-e34",
+          "type": "translate",
+          "english": "First of all, it's dangerous.",
+          "answer": "En premier lieu, c'est dangereux.",
+          "itemId": "en-premier-lieu"
+        },
+        {
+          "id": "b2-u01-l1-e35",
+          "type": "buildSentence",
+          "english": "This discovery calls everything into question.",
+          "tiles": [
+            "remet",
+            "tout",
+            "découverte",
+            "question",
+            "cette",
+            "en"
+          ],
+          "answer": "Cette découverte remet tout en question.",
+          "itemId": "remettre-en-question"
+        },
+        {
+          "id": "b2-u01-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je soutient ton projet.",
+          "answer": "Je soutiens ton projet.",
+          "options": [
+            "soutenu",
+            "soutenir",
+            "soutiens"
+          ],
+          "why": "With je, the ending is -s: je soutiens.",
+          "itemId": "soutenir"
+        },
+        {
+          "id": "b2-u01-l1-e37",
+          "type": "fillGap",
+          "prompt": "Le règlement n'___ pas les chiens dans le magasin.",
+          "answer": "autorise",
+          "options": [
+            "interdit",
+            "exige",
+            "autorise"
+          ],
+          "itemId": "autoriser"
+        },
+        {
+          "id": "b2-u01-l1-e38",
+          "type": "buildSentence",
+          "english": "The stakes are too big to do nothing.",
+          "tiles": [
+            "trop",
+            "l'enjeu",
+            "ne",
+            "rien",
+            "est",
+            "grand",
+            "faire",
+            "pour"
+          ],
+          "answer": "L'enjeu est trop grand pour ne rien faire.",
+          "itemId": "un-enjeu"
+        },
+        {
+          "id": "b2-u01-l1-e39",
+          "type": "translate",
+          "english": "It's against the law.",
+          "answer": "C'est contre la loi.",
+          "itemId": "la-loi"
+        },
+        {
+          "id": "b2-u01-l1-e40",
+          "type": "dictation",
+          "answer": "Votre argument ne me convainc pas.",
+          "itemId": "un-argument",
+          "audio": "assets/audio/b2/u01/votre_argument_ne_me_convainc_pas.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En premier lieu, je voudrais vous remercier.",
+          "itemId": "en-premier-lieu",
+          "audio": "assets/audio/b2/u01/en_premier_lieu_je_voudrais_vous_remercier.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e42",
+          "type": "sayIt",
+          "english": "I'm in favour of this law. (use favorable)",
+          "answer": "Je suis favorable à cette loi.",
+          "itemId": "etre-favorable-a"
+        },
+        {
+          "id": "b2-u01-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'enjeu de ce vote est énorme.",
+          "itemId": "un-enjeu",
+          "audio": "assets/audio/b2/u01/lenjeu_de_ce_vote_est_enorme.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e44",
+          "type": "sayIt",
+          "english": "That's a good argument.",
+          "answer": "C'est un bon argument.",
+          "itemId": "un-argument"
+        },
+        {
+          "id": "b2-u01-l1-e45",
+          "type": "sayIt",
+          "english": "I support this idea.",
+          "answer": "Je soutiens cette idée.",
+          "itemId": "soutenir"
+        },
+        {
+          "id": "b2-u01-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On devrait autoriser les vélos dans le parc.",
+          "itemId": "autoriser",
+          "audio": "assets/audio/b2/u01/on_devrait_autoriser_les_velos_dans_le_parc.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e47",
+          "type": "sayIt",
+          "english": "I'm against this project. (use opposé or opposée)",
+          "answer": "Je suis opposé à ce projet.",
+          "alsoCorrect": [
+            "Je suis opposée à ce projet."
+          ],
+          "itemId": "etre-oppose-a"
+        },
+        {
+          "id": "b2-u01-l1-e48",
+          "type": "sayIt",
+          "english": "Name one thing you would ban, and one you would allow. Give a reason for each.",
+          "answer": "En premier lieu, il faudrait interdire…",
+          "itemId": "interdire"
+        },
+        {
+          "id": "b2-u01-l1-e49",
+          "type": "dictation",
+          "answer": "Il ne faut pas tout remettre en question.",
+          "itemId": "remettre-en-question",
+          "audio": "assets/audio/b2/u01/il_ne_faut_pas_tout_remettre_en_question.mp3"
+        },
+        {
+          "id": "b2-u01-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Entrée interdite.\" What does the sign tell you?",
+          "answer": "Don't go in",
+          "options": [
+            "Don't go in",
+            "Come in",
+            "Pay here"
+          ],
+          "itemId": "interdire"
+        },
+        {
+          "id": "b2-u01-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un argument": "An argument, a reason",
+            "Soutenir": "To support",
+            "Un enjeu": "What is at stake",
+            "Interdire": "To ban",
+            "Autoriser": "To allow",
+            "La loi": "The law",
+            "Être opposé à": "To be against",
+            "En premier lieu": "First of all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-l2",
+      "title": "I don't think it is",
+      "topic": "Doubt and necessity",
+      "outcome": "You can use the subjunctive to doubt, judge and insist.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-ne-pense-pas-que",
+          "type": "grammar",
+          "french": "Je ne pense pas que ce soit vrai",
+          "english": "I don't think it's true",
+          "verb": "penser",
+          "pronunciation": "zhuh nuh PAHNSS pah kuh suh SWAH VREH",
+          "audio": "assets/audio/b2/u01/je_ne_pense_pas_que_ce_soit_vrai.mp3",
+          "note": "Je pense que takes the normal form. Je ne pense pas que takes the subjunctive.",
+          "exampleFrench": "Je ne pense pas que ce soit utile.",
+          "exampleEnglish": "I don't think it's useful."
+        },
+        {
+          "id": "il-est-essentiel-que",
+          "type": "grammar",
+          "french": "Il est essentiel que…",
+          "english": "It's essential that…",
+          "pronunciation": "eel eh teh-sahn-SYEL kuh",
+          "audio": "assets/audio/b2/u01/il_est_essentiel_que.mp3",
+          "note": "Any judgement with il est… que takes the subjunctive.",
+          "exampleFrench": "Il est essentiel que tout le monde vote.",
+          "exampleEnglish": "It's essential that everyone votes."
+        },
+        {
+          "id": "que-je-puisse",
+          "type": "grammar",
+          "french": "Que je puisse",
+          "english": "That I can / That I may",
+          "verb": "pouvoir",
+          "pronunciation": "kuh zhuh PWEESS",
+          "audio": "assets/audio/b2/u01/que_je_puisse.mp3",
+          "note": "From pouvoir. Que tu puisses, qu'il puisse, que nous puissions.",
+          "exampleFrench": "Il faut que je puisse répondre.",
+          "exampleEnglish": "I have to be able to answer."
+        },
+        {
+          "id": "que-je-sache",
+          "type": "grammar",
+          "french": "Que je sache",
+          "english": "That I know / As far as I know",
+          "verb": "savoir",
+          "pronunciation": "kuh zhuh SAHSH",
+          "audio": "assets/audio/b2/u01/que_je_sache.mp3",
+          "note": "From savoir. Alone at the end: \"as far as I know\".",
+          "exampleFrench": "Personne n'est venu, que je sache.",
+          "exampleEnglish": "Nobody came, as far as I know."
+        },
+        {
+          "id": "quil-veuille",
+          "type": "grammar",
+          "french": "Qu'il veuille",
+          "english": "That he wants",
+          "verb": "vouloir",
+          "pronunciation": "keel VUH-yuh",
+          "audio": "assets/audio/b2/u01/quil_veuille.mp3",
+          "note": "From vouloir. Que nous voulions keeps the o.",
+          "exampleFrench": "Je doute qu'il veuille venir.",
+          "exampleEnglish": "I doubt he wants to come."
+        },
+        {
+          "id": "douter-que",
+          "type": "phrase",
+          "french": "Douter que",
+          "english": "To doubt that",
+          "verb": "douter",
+          "pronunciation": "doo-TAY kuh",
+          "audio": "assets/audio/b2/u01/douter_que.mp3",
+          "note": "With the subjunctive. Je me doute que is the opposite: \"I'm pretty sure\"!",
+          "exampleFrench": "Je doute que ce soit possible.",
+          "exampleEnglish": "I doubt it's possible."
+        },
+        {
+          "id": "il-se-peut-que",
+          "type": "grammar",
+          "french": "Il se peut que…",
+          "english": "It may be that…",
+          "verb": "se pouvoir",
+          "pronunciation": "eel suh PUH kuh",
+          "audio": "assets/audio/b2/u01/il_se_peut_que.mp3",
+          "note": "The same as il est possible que. The subjunctive follows.",
+          "exampleFrench": "Il se peut qu'il ait raison.",
+          "exampleEnglish": "He may be right."
+        },
+        {
+          "id": "etonnant",
+          "type": "word",
+          "french": "Étonnant",
+          "english": "Surprising",
+          "pronunciation": "ay-toh-NAHN",
+          "audio": "assets/audio/b2/u01/etonnant.mp3",
+          "note": "From étonner. Il est étonnant que takes the subjunctive.",
+          "exampleFrench": "C'est un résultat étonnant.",
+          "exampleEnglish": "It's a surprising result."
+        },
+        {
+          "id": "il-est-normal-que",
+          "type": "phrase",
+          "french": "Il est normal que…",
+          "english": "It's only right that… / It's normal that…",
+          "pronunciation": "eel eh nor-MAL kuh",
+          "audio": "assets/audio/b2/u01/il_est_normal_que.mp3",
+          "note": "You find it fair, or no surprise.",
+          "exampleFrench": "Il est normal que tu sois fatigué.",
+          "exampleEnglish": "It's normal that you're tired."
+        },
+        {
+          "id": "certain",
+          "type": "word",
+          "french": "Certain",
+          "english": "Certain / Sure",
+          "pronunciation": "sehr-TAN",
+          "audio": "assets/audio/b2/u01/certain.mp3",
+          "note": "Il est certain que: no doubt, so no subjunctive.",
+          "exampleFrench": "Il est certain que ça va changer.",
+          "exampleEnglish": "It's certain that things will change."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u01-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Interdire": "To ban",
+            "Autoriser": "To allow",
+            "Un enjeu": "What is at stake",
+            "Soutenir": "To support",
+            "Remettre en question": "To call into question",
+            "La loi": "The law"
+          }
+        },
+        {
+          "id": "b2-u01-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the guest's position?",
+          "french": "Je ne suis pas opposé aux téléphones, je suis opposé au bruit !",
+          "answer": "Phones are fine, noise isn't",
+          "options": [
+            "Noise is no problem",
+            "Phones should be banned",
+            "Phones are fine, noise isn't"
+          ],
+          "itemId": "etre-oppose-a",
+          "audio": "assets/audio/b2/u01/je_ne_suis_pas_oppose_aux_telephones_je_suis_oppose_au_bruit.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il faut que tu fais un choix.",
+          "answer": "Il faut que tu fasses un choix.",
+          "options": [
+            "fasses",
+            "feras",
+            "fait"
+          ],
+          "why": "After il faut que, the subjunctive: que tu fasses.",
+          "itemId": "que-tu-fasses"
+        },
+        {
+          "id": "b2-u01-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je ne pense pas que ce soit une bonne idée.\" Is the speaker for it?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "je-ne-pense-pas-que"
+        },
+        {
+          "id": "b2-u01-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-ne-pense-pas-que"
+        },
+        {
+          "id": "b2-u01-l2-e6",
+          "type": "shadowing",
+          "french": "Je ne pense pas que ce soit vrai",
+          "itemId": "je-ne-pense-pas-que",
+          "audio": "assets/audio/b2/u01/je_ne_pense_pas_que_ce_soit_vrai.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e7",
+          "type": "wordCard",
+          "itemId": "il-est-essentiel-que"
+        },
+        {
+          "id": "b2-u01-l2-e8",
+          "type": "wordCard",
+          "itemId": "que-je-puisse"
+        },
+        {
+          "id": "b2-u01-l2-e9",
+          "type": "shadowing",
+          "french": "Que je puisse",
+          "itemId": "que-je-puisse",
+          "audio": "assets/audio/b2/u01/que_je_puisse.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e10",
+          "type": "wordCard",
+          "itemId": "que-je-sache"
+        },
+        {
+          "id": "b2-u01-l2-e11",
+          "type": "wordCard",
+          "itemId": "quil-veuille"
+        },
+        {
+          "id": "b2-u01-l2-e12",
+          "type": "shadowing",
+          "french": "Qu'il veuille",
+          "itemId": "quil-veuille",
+          "audio": "assets/audio/b2/u01/quil_veuille.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e13",
+          "type": "wordCard",
+          "itemId": "douter-que"
+        },
+        {
+          "id": "b2-u01-l2-e14",
+          "type": "wordCard",
+          "itemId": "il-se-peut-que"
+        },
+        {
+          "id": "b2-u01-l2-e15",
+          "type": "shadowing",
+          "french": "Il se peut que…",
+          "itemId": "il-se-peut-que",
+          "audio": "assets/audio/b2/u01/il_se_peut_que.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e16",
+          "type": "wordCard",
+          "itemId": "etonnant"
+        },
+        {
+          "id": "b2-u01-l2-e17",
+          "type": "wordCard",
+          "itemId": "il-est-normal-que"
+        },
+        {
+          "id": "b2-u01-l2-e18",
+          "type": "shadowing",
+          "french": "Il est normal que…",
+          "itemId": "il-est-normal-que",
+          "audio": "assets/audio/b2/u01/il_est_normal_que.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e19",
+          "type": "wordCard",
+          "itemId": "certain"
+        },
+        {
+          "id": "b2-u01-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he doubt?",
+          "french": "Je doute qu'ils veuillent changer la loi avant les élections.",
+          "answer": "A change before the elections",
+          "options": [
+            "The date of the elections",
+            "The number of votes",
+            "A change before the elections"
+          ],
+          "itemId": "douter-que",
+          "audio": "assets/audio/b2/u01/je_doute_quils_veuillent_changer_la_loi_avant_les_elections.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je ne pense pas que ce soit vrai": "I don't think it's true",
+            "Que je puisse": "That I can",
+            "Que je sache": "That I know",
+            "Qu'il veuille": "That he wants",
+            "Étonnant": "Surprising"
+          }
+        },
+        {
+          "id": "b2-u01-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one needs the subjunctive after it?",
+          "answer": "Je ne pense pas que…",
+          "options": [
+            "Je ne pense pas que…",
+            "Je suis certain que…",
+            "Je pense que…"
+          ],
+          "itemId": "certain"
+        },
+        {
+          "id": "b2-u01-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is the shop open on Sunday?",
+          "french": "Il n'est pas ouvert le dimanche, que je sache.",
+          "answer": "She thinks it isn't",
+          "options": [
+            "She thinks it isn't",
+            "She has never heard of it",
+            "She's sure it is"
+          ],
+          "itemId": "que-je-sache",
+          "audio": "assets/audio/b2/u01/il_nest_pas_ouvert_le_dimanche_que_je_sache.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il se peut qu'il pleuve.\" What about the rain?",
+          "answer": "It may come",
+          "options": [
+            "It will come",
+            "It may come",
+            "It has stopped"
+          ],
+          "itemId": "il-se-peut-que"
+        },
+        {
+          "id": "b2-u01-l2-e25",
+          "type": "match",
+          "prompt": "How sure are they? Match.",
+          "pairs": {
+            "Il est certain qu'il viendra.": "100 %",
+            "Il se peut qu'il vienne.": "50 %",
+            "Je doute qu'il vienne.": "10 %"
+          },
+          "itemId": "certain"
+        },
+        {
+          "id": "b2-u01-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she find normal?",
+          "french": "Il est normal que les parents soient inquiets, on ne leur a rien dit.",
+          "answer": "Parents being worried",
+          "options": [
+            "Parents being worried",
+            "Parents saying nothing",
+            "Parents being angry"
+          ],
+          "itemId": "il-est-normal-que",
+          "audio": "assets/audio/b2/u01/il_est_normal_que_les_parents_soient_inquiets_on_ne_leur_a_rien_dit.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Étonnant",
+            "Qu'il veuille",
+            "Que je puisse",
+            "Que je sache"
+          ],
+          "answer": "Étonnant",
+          "why": "The others are subjunctives.",
+          "itemId": "que-je-puisse"
+        },
+        {
+          "id": "b2-u01-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je doute qu'il veuille nous aider.\" What does the speaker expect?",
+          "answer": "A no",
+          "options": [
+            "A yes",
+            "A no"
+          ],
+          "itemId": "quil-veuille"
+        },
+        {
+          "id": "b2-u01-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is essential for her?",
+          "french": "Il est essentiel que chacun puisse donner son avis.",
+          "answer": "Everyone can speak",
+          "options": [
+            "Everyone can speak",
+            "Everyone agrees",
+            "Everyone listens to her"
+          ],
+          "itemId": "il-est-essentiel-que",
+          "audio": "assets/audio/b2/u01/il_est_essentiel_que_chacun_puisse_donner_son_avis.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e30",
+          "type": "fillGap",
+          "prompt": "Je ne pense pas que ce ___ juste.",
+          "answer": "soit",
+          "options": [
+            "est",
+            "sera",
+            "soit"
+          ],
+          "itemId": "je-ne-pense-pas-que"
+        },
+        {
+          "id": "b2-u01-l2-e31",
+          "type": "buildSentence",
+          "english": "It's essential that everybody knows the truth.",
+          "tiles": [
+            "essentiel",
+            "est",
+            "le",
+            "tout",
+            "sache",
+            "que",
+            "il",
+            "la",
+            "monde",
+            "vérité"
+          ],
+          "answer": "Il est essentiel que tout le monde sache la vérité.",
+          "itemId": "il-est-essentiel-que"
+        },
+        {
+          "id": "b2-u01-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il faut que je peux travailler demain.",
+          "answer": "Il faut que je puisse travailler demain.",
+          "options": [
+            "pouvoir",
+            "pourrai",
+            "puisse"
+          ],
+          "why": "After il faut que: que je puisse.",
+          "itemId": "que-je-puisse"
+        },
+        {
+          "id": "b2-u01-l2-e33",
+          "type": "fillGap",
+          "prompt": "Je doute qu'elle ___ nous parler après ça.",
+          "answer": "veuille",
+          "options": [
+            "voudra",
+            "veuille",
+            "veut"
+          ],
+          "itemId": "quil-veuille"
+        },
+        {
+          "id": "b2-u01-l2-e34",
+          "type": "translate",
+          "english": "He may be right. (use il se peut)",
+          "answer": "Il se peut qu'il ait raison.",
+          "itemId": "il-se-peut-que"
+        },
+        {
+          "id": "b2-u01-l2-e35",
+          "type": "buildSentence",
+          "english": "It's surprising that nobody has asked the question.",
+          "tiles": [
+            "étonnant",
+            "posé",
+            "n'ait",
+            "est",
+            "personne",
+            "que",
+            "question",
+            "il",
+            "la"
+          ],
+          "answer": "Il est étonnant que personne n'ait posé la question.",
+          "itemId": "etonnant"
+        },
+        {
+          "id": "b2-u01-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il est certain que tu sois fatigué.",
+          "answer": "Il est certain que tu es fatigué.",
+          "options": [
+            "est",
+            "es",
+            "seras"
+          ],
+          "why": "No doubt with certain, so no subjunctive: tu es.",
+          "itemId": "certain"
+        },
+        {
+          "id": "b2-u01-l2-e37",
+          "type": "fillGap",
+          "prompt": "Il est ___ que vous soyez en colère, c'est injuste.",
+          "answer": "normal",
+          "options": [
+            "évident",
+            "certain",
+            "normal"
+          ],
+          "itemId": "il-est-normal-que"
+        },
+        {
+          "id": "b2-u01-l2-e38",
+          "type": "buildSentence",
+          "english": "I doubt that this solution is the best.",
+          "tiles": [
+            "doute",
+            "je",
+            "meilleure",
+            "solution",
+            "soit",
+            "que",
+            "cette",
+            "la"
+          ],
+          "answer": "Je doute que cette solution soit la meilleure.",
+          "itemId": "douter-que"
+        },
+        {
+          "id": "b2-u01-l2-e39",
+          "type": "translate",
+          "english": "Nobody called, as far as I know.",
+          "answer": "Personne n'a appelé, que je sache.",
+          "itemId": "que-je-sache"
+        },
+        {
+          "id": "b2-u01-l2-e40",
+          "type": "dictation",
+          "answer": "Il faut qu'on puisse en discuter.",
+          "itemId": "que-je-puisse",
+          "audio": "assets/audio/b2/u01/il_faut_quon_puisse_en_discuter.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je doute que ce soit la vraie raison.",
+          "itemId": "douter-que",
+          "audio": "assets/audio/b2/u01/je_doute_que_ce_soit_la_vraie_raison.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e42",
+          "type": "sayIt",
+          "english": "I don't think it's true.",
+          "answer": "Je ne pense pas que ce soit vrai.",
+          "alsoCorrect": [
+            "Je pense pas que ce soit vrai.",
+            "Je ne crois pas que ce soit vrai."
+          ],
+          "itemId": "je-ne-pense-pas-que"
+        },
+        {
+          "id": "b2-u01-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il se peut qu'elle veuille rester.",
+          "itemId": "quil-veuille",
+          "audio": "assets/audio/b2/u01/il_se_peut_quelle_veuille_rester.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e44",
+          "type": "sayIt",
+          "english": "It's normal that you're tired. (to a friend)",
+          "answer": "Il est normal que tu sois fatigué.",
+          "alsoCorrect": [
+            "C'est normal que tu sois fatigué.",
+            "Il est normal que tu sois fatiguée.",
+            "C'est normal que tu sois fatiguée."
+          ],
+          "itemId": "il-est-normal-que"
+        },
+        {
+          "id": "b2-u01-l2-e45",
+          "type": "sayIt",
+          "english": "It's a surprising result.",
+          "answer": "C'est un résultat étonnant.",
+          "itemId": "etonnant"
+        },
+        {
+          "id": "b2-u01-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est essentiel que je sache la vérité.",
+          "itemId": "que-je-sache",
+          "audio": "assets/audio/b2/u01/il_est_essentiel_que_je_sache_la_verite.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e47",
+          "type": "sayIt",
+          "english": "He may be late. (use il se peut)",
+          "answer": "Il se peut qu'il soit en retard.",
+          "itemId": "il-se-peut-que"
+        },
+        {
+          "id": "b2-u01-l2-e48",
+          "type": "sayIt",
+          "english": "Someone says \"Les robots vont remplacer les professeurs.\" React with doubt, then say what is essential.",
+          "answer": "Je ne pense pas que… Il est essentiel que…",
+          "itemId": "il-est-essentiel-que"
+        },
+        {
+          "id": "b2-u01-l2-e49",
+          "type": "dictation",
+          "answer": "Une chose est certaine : rien n'est simple.",
+          "itemId": "certain",
+          "audio": "assets/audio/b2/u01/une_chose_est_certaine_rien_nest_simple.mp3"
+        },
+        {
+          "id": "b2-u01-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je me doute que tu es fatigué.\" What does the speaker think?",
+          "answer": "You're surely tired",
+          "options": [
+            "You're surely tired",
+            "You're surely not tired"
+          ],
+          "itemId": "douter-que"
+        },
+        {
+          "id": "b2-u01-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il est essentiel que…": "It's essential that…",
+            "Que je puisse": "That I can",
+            "Que je sache": "That I know",
+            "Qu'il veuille": "That he wants",
+            "Il se peut que…": "It may be that…",
+            "Étonnant": "Surprising",
+            "Il est normal que…": "It's only right that…",
+            "Certain": "Certain, sure"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-l3",
+      "title": "Yes, but only if…",
+      "topic": "Conditions and concessions",
+      "outcome": "You can limit an idea, with bien que, à condition que and à moins que.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "bien-que",
+          "type": "grammar",
+          "french": "Bien que",
+          "english": "Although",
+          "pronunciation": "BYAN kuh",
+          "audio": "assets/audio/b2/u01/bien_que.mp3",
+          "note": "With the subjunctive. Même si, which you know, takes the normal form.",
+          "exampleFrench": "Bien qu'il soit tard, je reste.",
+          "exampleEnglish": "Although it's late, I'm staying."
+        },
+        {
+          "id": "a-condition-que",
+          "type": "grammar",
+          "french": "À condition que",
+          "english": "Provided that",
+          "pronunciation": "ah kohn-dee-SYOHN kuh",
+          "audio": "assets/audio/b2/u01/a_condition_que.mp3",
+          "note": "With the subjunctive. For the same person: à condition de and a verb.",
+          "exampleFrench": "Je viens, à condition que tu viennes aussi.",
+          "exampleEnglish": "I'll come, provided you come too."
+        },
+        {
+          "id": "a-moins-que",
+          "type": "grammar",
+          "french": "À moins que",
+          "english": "Unless",
+          "pronunciation": "ah MWAN kuh",
+          "audio": "assets/audio/b2/u01/a_moins_que.mp3",
+          "note": "With the subjunctive, and often a small ne that means nothing: à moins qu'il ne pleuve.",
+          "exampleFrench": "On sort, à moins qu'il ne pleuve.",
+          "exampleEnglish": "We're going out, unless it rains."
+        },
+        {
+          "id": "sans-que",
+          "type": "grammar",
+          "french": "Sans que",
+          "english": "Without (someone doing)",
+          "pronunciation": "SAHN kuh",
+          "audio": "assets/audio/b2/u01/sans_que.mp3",
+          "note": "Two people, so sans que. One person: sans and a verb.",
+          "exampleFrench": "Il est parti sans que je le sache.",
+          "exampleEnglish": "He left without my knowing."
+        },
+        {
+          "id": "de-peur-que",
+          "type": "grammar",
+          "french": "De peur que",
+          "english": "For fear that",
+          "pronunciation": "duh PUHR kuh",
+          "audio": "assets/audio/b2/u01/de_peur_que.mp3",
+          "note": "With the subjunctive. De crainte que is more formal.",
+          "exampleFrench": "Parle bas, de peur qu'on nous entende.",
+          "exampleEnglish": "Speak low, for fear that someone hears us."
+        },
+        {
+          "id": "admettre",
+          "type": "word",
+          "french": "Admettre",
+          "english": "To admit / To accept",
+          "verb": "admettre",
+          "pronunciation": "ad-METR",
+          "audio": "assets/audio/b2/u01/admettre.mp3",
+          "note": "Like mettre: j'admets, j'ai admis.",
+          "exampleFrench": "J'admets que c'est difficile.",
+          "exampleEnglish": "I admit that it's difficult."
+        },
+        {
+          "id": "certes",
+          "type": "word",
+          "french": "Certes",
+          "english": "Granted / Admittedly",
+          "pronunciation": "SEHRT",
+          "audio": "assets/audio/b2/u01/certes.mp3",
+          "note": "You give the other side a point, then you take it back with mais.",
+          "exampleFrench": "Certes, c'est cher, mais c'est solide.",
+          "exampleEnglish": "Granted, it's expensive, but it's solid."
+        },
+        {
+          "id": "neanmoins",
+          "type": "word",
+          "french": "Néanmoins",
+          "english": "Nevertheless",
+          "pronunciation": "nay-ahn-MWAN",
+          "audio": "assets/audio/b2/u01/neanmoins.mp3",
+          "note": "Formal, like cependant.",
+          "exampleFrench": "C'est risqué. Néanmoins, j'essaie.",
+          "exampleEnglish": "It's risky. Nevertheless, I'm trying."
+        },
+        {
+          "id": "une-limite",
+          "type": "word",
+          "french": "Une limite",
+          "english": "A limit",
+          "pronunciation": "ewn lee-MEET",
+          "audio": "assets/audio/b2/u01/une_limite.mp3",
+          "note": "Every argument has one.",
+          "exampleFrench": "Votre idée a ses limites.",
+          "exampleEnglish": "Your idea has its limits."
+        },
+        {
+          "id": "juste",
+          "type": "word",
+          "french": "Juste",
+          "english": "Fair / Right",
+          "pronunciation": "ZHEWST",
+          "audio": "assets/audio/b2/u01/juste.mp3",
+          "note": "Fair, correct, or \"just\". The opposite is injuste.",
+          "exampleFrench": "Ce n'est pas juste !",
+          "exampleEnglish": "It's not fair!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u01-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je ne pense pas que ce soit vrai": "I don't think it's true",
+            "Que je puisse": "That I can",
+            "Que je sache": "That I know",
+            "Étonnant": "Surprising",
+            "Être opposé à": "To be against",
+            "Pourtant": "And yet"
+          }
+        },
+        {
+          "id": "b2-u01-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker insist on?",
+          "french": "Il est essentiel que les parents puissent choisir l'école.",
+          "answer": "Parents choosing",
+          "options": [
+            "Schools choosing",
+            "Parents choosing",
+            "Children choosing"
+          ],
+          "itemId": "que-je-puisse",
+          "audio": "assets/audio/b2/u01/il_est_essentiel_que_les_parents_puissent_choisir_lecole.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il se peut que nous ___ tort.",
+          "answer": "ayons",
+          "options": [
+            "aurons",
+            "avons",
+            "ayons"
+          ],
+          "itemId": "il-se-peut-que"
+        },
+        {
+          "id": "b2-u01-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'accepte, à condition que tu m'aides.\" What does the speaker need?",
+          "answer": "Your help",
+          "options": [
+            "Your money",
+            "Your help",
+            "Nothing"
+          ],
+          "itemId": "a-condition-que"
+        },
+        {
+          "id": "b2-u01-l3-e5",
+          "type": "wordCard",
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l3-e6",
+          "type": "shadowing",
+          "french": "Bien que",
+          "itemId": "bien-que",
+          "audio": "assets/audio/b2/u01/bien_que.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e7",
+          "type": "wordCard",
+          "itemId": "a-condition-que"
+        },
+        {
+          "id": "b2-u01-l3-e8",
+          "type": "wordCard",
+          "itemId": "a-moins-que"
+        },
+        {
+          "id": "b2-u01-l3-e9",
+          "type": "shadowing",
+          "french": "À moins que",
+          "itemId": "a-moins-que",
+          "audio": "assets/audio/b2/u01/a_moins_que.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e10",
+          "type": "wordCard",
+          "itemId": "sans-que"
+        },
+        {
+          "id": "b2-u01-l3-e11",
+          "type": "wordCard",
+          "itemId": "de-peur-que"
+        },
+        {
+          "id": "b2-u01-l3-e12",
+          "type": "shadowing",
+          "french": "De peur que",
+          "itemId": "de-peur-que",
+          "audio": "assets/audio/b2/u01/de_peur_que.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e13",
+          "type": "wordCard",
+          "itemId": "admettre"
+        },
+        {
+          "id": "b2-u01-l3-e14",
+          "type": "wordCard",
+          "itemId": "certes"
+        },
+        {
+          "id": "b2-u01-l3-e15",
+          "type": "shadowing",
+          "french": "Certes",
+          "itemId": "certes",
+          "audio": "assets/audio/b2/u01/certes.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e16",
+          "type": "wordCard",
+          "itemId": "neanmoins"
+        },
+        {
+          "id": "b2-u01-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-limite"
+        },
+        {
+          "id": "b2-u01-l3-e18",
+          "type": "shadowing",
+          "french": "Une limite",
+          "itemId": "une-limite",
+          "audio": "assets/audio/b2/u01/une_limite.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e19",
+          "type": "wordCard",
+          "itemId": "juste"
+        },
+        {
+          "id": "b2-u01-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What will happen if it rains?",
+          "french": "Le concert aura lieu dehors, à moins qu'il ne pleuve.",
+          "answer": "It won't be outside",
+          "options": [
+            "It will be outside",
+            "It will start later",
+            "It won't be outside"
+          ],
+          "itemId": "a-moins-que",
+          "audio": "assets/audio/b2/u01/le_concert_aura_lieu_dehors_a_moins_quil_ne_pleuve.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "À condition que": "Provided that",
+            "Bien que": "Although",
+            "Sans que": "Without",
+            "De peur que": "For fear that",
+            "Certes": "Granted"
+          }
+        },
+        {
+          "id": "b2-u01-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Bien qu'elle soit malade, elle travaille.\" What about her?",
+          "answer": "She's ill, and she works",
+          "options": [
+            "She isn't ill",
+            "She's ill, and she works",
+            "She's ill, so she rests"
+          ],
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Did his parents know?",
+          "french": "Il a quitté l'école sans que ses parents le sachent.",
+          "answer": "No",
+          "options": [
+            "Only his mother",
+            "No",
+            "Yes"
+          ],
+          "itemId": "sans-que",
+          "audio": "assets/audio/b2/u01/il_a_quitte_lecole_sans_que_ses_parents_le_sachent.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Certes, vous avez raison, mais…\" What comes next?",
+          "answer": "A \"but\" against your point",
+          "options": [
+            "A \"but\" against your point",
+            "Full agreement",
+            "A goodbye"
+          ],
+          "itemId": "certes"
+        },
+        {
+          "id": "b2-u01-l3-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Je t'invite,": "à condition que tu apportes le dessert.",
+            "Elle ne dit rien,": "de peur qu'il se fâche.",
+            "Il est sorti": "sans que je l'entende."
+          },
+          "itemId": "de-peur-que"
+        },
+        {
+          "id": "b2-u01-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he finally do?",
+          "french": "Bon, j'admets que je me suis trompé sur ce point.",
+          "answer": "Says he was wrong",
+          "options": [
+            "Changes the subject",
+            "Says he was right",
+            "Says he was wrong"
+          ],
+          "itemId": "admettre",
+          "audio": "assets/audio/b2/u01/bon_jadmets_que_je_me_suis_trompe_sur_ce_point.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Soutenir",
+            "Interdire",
+            "Admettre",
+            "Néanmoins"
+          ],
+          "answer": "Néanmoins",
+          "why": "The others are verbs.",
+          "itemId": "neanmoins"
+        },
+        {
+          "id": "b2-u01-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "Two people do the same job, and one earns half as much. What do you say?",
+          "answer": "Ce n'est pas juste.",
+          "options": [
+            "Ce n'est pas juste.",
+            "Ce n'est pas certain.",
+            "Ce n'est pas interdit."
+          ],
+          "itemId": "juste"
+        },
+        {
+          "id": "b2-u01-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the idea?",
+          "french": "Votre idée est bonne, mais elle a ses limites : qui va payer ?",
+          "answer": "Good, but not perfect",
+          "options": [
+            "Good, but not perfect",
+            "Perfect",
+            "Terrible"
+          ],
+          "itemId": "une-limite",
+          "audio": "assets/audio/b2/u01/votre_idee_est_bonne_mais_elle_a_ses_limites_qui_va_payer.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e30",
+          "type": "fillGap",
+          "prompt": "Bien qu'il ___ riche, il vit simplement.",
+          "answer": "soit",
+          "options": [
+            "sera",
+            "est",
+            "soit"
+          ],
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l3-e31",
+          "type": "buildSentence",
+          "english": "You can stay, provided you don't make any noise. (to a friend)",
+          "tiles": [
+            "condition",
+            "bruit",
+            "tu",
+            "fasses",
+            "que",
+            "rester",
+            "de",
+            "peux",
+            "ne",
+            "à",
+            "tu",
+            "pas"
+          ],
+          "answer": "Tu peux rester, à condition que tu ne fasses pas de bruit.",
+          "itemId": "a-condition-que"
+        },
+        {
+          "id": "b2-u01-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle est partie sans que je la vois.",
+          "answer": "Elle est partie sans que je la voie.",
+          "options": [
+            "verrai",
+            "voit",
+            "voie"
+          ],
+          "why": "After sans que, the subjunctive: que je voie. It sounds the same.",
+          "itemId": "sans-que"
+        },
+        {
+          "id": "b2-u01-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je viendrai, à ___ que le train ne soit en retard.",
+          "answer": "moins",
+          "options": [
+            "condition",
+            "moins",
+            "peur"
+          ],
+          "itemId": "a-moins-que"
+        },
+        {
+          "id": "b2-u01-l3-e34",
+          "type": "translate",
+          "english": "It's not fair!",
+          "answer": "Ce n'est pas juste !",
+          "alsoCorrect": [
+            "C'est pas juste !",
+            "Ce n'est pas juste.",
+            "C'est injuste !"
+          ],
+          "itemId": "juste"
+        },
+        {
+          "id": "b2-u01-l3-e35",
+          "type": "buildSentence",
+          "english": "I admit that this argument is strong.",
+          "tiles": [
+            "argument",
+            "est",
+            "cet",
+            "fort",
+            "que",
+            "j'admets"
+          ],
+          "answer": "J'admets que cet argument est fort.",
+          "itemId": "admettre"
+        },
+        {
+          "id": "b2-u01-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Bien que je suis fatigué, j'essaie.",
+          "answer": "Bien que je sois fatigué, j'essaie.",
+          "options": [
+            "étais",
+            "serai",
+            "sois"
+          ],
+          "why": "After bien que, the subjunctive: que je sois.",
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l3-e37",
+          "type": "fillGap",
+          "prompt": "___, c'est un risque, mais je le prends.",
+          "answer": "Certes",
+          "options": [
+            "Certes",
+            "À moins que",
+            "Bien que"
+          ],
+          "itemId": "certes"
+        },
+        {
+          "id": "b2-u01-l3-e38",
+          "type": "buildSentence",
+          "english": "The film is long. Nevertheless, it's worth it.",
+          "tiles": [
+            "vaut",
+            "il",
+            "en",
+            "la",
+            "film",
+            "néanmoins",
+            "le",
+            "peine",
+            "est",
+            "long"
+          ],
+          "answer": "Le film est long. Néanmoins, il en vaut la peine.",
+          "itemId": "neanmoins"
+        },
+        {
+          "id": "b2-u01-l3-e39",
+          "type": "translate",
+          "english": "Everything has its limits. (use \"tout\")",
+          "answer": "Tout a ses limites.",
+          "itemId": "une-limite"
+        },
+        {
+          "id": "b2-u01-l3-e40",
+          "type": "dictation",
+          "answer": "Il se tait, de peur qu'on se moque de lui.",
+          "itemId": "de-peur-que",
+          "audio": "assets/audio/b2/u01/il_se_tait_de_peur_quon_se_moque_de_lui.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On part demain, à moins que tu ne préfères lundi.",
+          "itemId": "a-moins-que",
+          "audio": "assets/audio/b2/u01/on_part_demain_a_moins_que_tu_ne_preferes_lundi.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e42",
+          "type": "sayIt",
+          "english": "Although it's late, I'm staying.",
+          "answer": "Bien qu'il soit tard, je reste.",
+          "alsoCorrect": [
+            "Je reste, bien qu'il soit tard."
+          ],
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a tout décidé sans que nous puissions parler.",
+          "itemId": "sans-que",
+          "audio": "assets/audio/b2/u01/il_a_tout_decide_sans_que_nous_puissions_parler.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e44",
+          "type": "sayIt",
+          "english": "I admit that it's difficult.",
+          "answer": "J'admets que c'est difficile.",
+          "alsoCorrect": [
+            "J'admets que c'est dur."
+          ],
+          "itemId": "admettre"
+        },
+        {
+          "id": "b2-u01-l3-e45",
+          "type": "sayIt",
+          "english": "Granted, it's expensive, but it's solid.",
+          "answer": "Certes, c'est cher, mais c'est solide.",
+          "itemId": "certes"
+        },
+        {
+          "id": "b2-u01-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Néanmoins, il faut fixer une limite.",
+          "itemId": "neanmoins",
+          "audio": "assets/audio/b2/u01/neanmoins_il_faut_fixer_une_limite.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e47",
+          "type": "sayIt",
+          "english": "I'll come, provided you come too. (to a friend)",
+          "answer": "Je viens, à condition que tu viennes aussi.",
+          "alsoCorrect": [
+            "Je viendrai, à condition que tu viennes aussi."
+          ],
+          "itemId": "a-condition-que"
+        },
+        {
+          "id": "b2-u01-l3-e48",
+          "type": "sayIt",
+          "english": "Is it fair that some jobs pay ten times more than others? Give each side a point.",
+          "answer": "Certes, … Néanmoins, … Bien que…",
+          "itemId": "juste"
+        },
+        {
+          "id": "b2-u01-l3-e49",
+          "type": "dictation",
+          "answer": "Elle a menti, de peur que je sois déçu.",
+          "itemId": "de-peur-que",
+          "audio": "assets/audio/b2/u01/elle_a_menti_de_peur_que_je_sois_decu.mp3"
+        },
+        {
+          "id": "b2-u01-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne dirai rien, à moins que tu ne me le demandes.\" When will they speak?",
+          "answer": "If you ask",
+          "options": [
+            "If you ask",
+            "Never",
+            "Right now"
+          ],
+          "itemId": "a-moins-que"
+        },
+        {
+          "id": "b2-u01-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Bien que": "Although",
+            "À condition que": "Provided that",
+            "À moins que": "Unless",
+            "Sans que": "Without",
+            "Admettre": "To admit",
+            "Néanmoins": "Nevertheless",
+            "Une limite": "A limit",
+            "Juste": "Fair"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-l4",
+      "title": "Let me finish",
+      "topic": "In the debate",
+      "outcome": "You can answer, interrupt politely and find common ground.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "contredire",
+          "type": "word",
+          "french": "Contredire",
+          "english": "To contradict",
+          "verb": "contredire",
+          "pronunciation": "kohn-truh-DEER",
+          "audio": "assets/audio/b2/u01/contredire.mp3",
+          "note": "Je contredis. Se contredire: to say one thing, then the opposite.",
+          "exampleFrench": "Vous vous contredisez.",
+          "exampleEnglish": "You're contradicting yourself."
+        },
+        {
+          "id": "interrompre",
+          "type": "word",
+          "french": "Interrompre",
+          "english": "To interrupt",
+          "verb": "interrompre",
+          "pronunciation": "an-teh-ROHNPR",
+          "audio": "assets/audio/b2/u01/interrompre.mp3",
+          "note": "Excusez-moi de vous interrompre is how to do it politely.",
+          "exampleFrench": "Ne m'interrompez pas.",
+          "exampleEnglish": "Don't interrupt me."
+        },
+        {
+          "id": "laissez-moi-finir",
+          "type": "phrase",
+          "french": "Laissez-moi finir",
+          "english": "Let me finish",
+          "verb": "laisser",
+          "pronunciation": "leh-say-mwa fee-NEER",
+          "audio": "assets/audio/b2/u01/laissez_moi_finir.mp3",
+          "note": "Firm, and still polite. To a friend: laisse-moi finir.",
+          "exampleFrench": "Laissez-moi finir, s'il vous plaît.",
+          "exampleEnglish": "Let me finish, please."
+        },
+        {
+          "id": "je-vous-rejoins",
+          "type": "phrase",
+          "french": "Je vous rejoins",
+          "english": "I agree with you",
+          "verb": "rejoindre",
+          "pronunciation": "zhuh voo ruh-ZHWAN",
+          "audio": "assets/audio/b2/u01/je_vous_rejoins.mp3",
+          "note": "Literally \"I join you\". Often with sur ce point, on this point.",
+          "exampleFrench": "Sur ce point, je vous rejoins.",
+          "exampleEnglish": "On this point, I agree with you."
+        },
+        {
+          "id": "un-point-commun",
+          "type": "word",
+          "french": "Un point commun",
+          "english": "Something in common",
+          "pronunciation": "uhn pwan ko-MUHN",
+          "audio": "assets/audio/b2/u01/un_point_commun.mp3",
+          "note": "Look for one before you leave the table.",
+          "exampleFrench": "Nous avons un point commun.",
+          "exampleEnglish": "We have something in common."
+        },
+        {
+          "id": "nuancer",
+          "type": "word",
+          "french": "Nuancer",
+          "english": "To qualify / To add nuance",
+          "verb": "nuancer",
+          "pronunciation": "new-ahn-SAY",
+          "audio": "assets/audio/b2/u01/nuancer.mp3",
+          "note": "Not all black, not all white.",
+          "exampleFrench": "Il faut nuancer ce propos.",
+          "exampleEnglish": "That statement needs some nuance."
+        },
+        {
+          "id": "exagerer",
+          "type": "word",
+          "french": "Exagérer",
+          "english": "To exaggerate",
+          "verb": "exagérer",
+          "pronunciation": "ehg-za-zhay-RAY",
+          "audio": "assets/audio/b2/u01/exagerer.mp3",
+          "note": "Tu exagères ! also means \"you've gone too far!\"",
+          "exampleFrench": "N'exagérons pas !",
+          "exampleEnglish": "Let's not exaggerate!"
+        },
+        {
+          "id": "un-compromis",
+          "type": "word",
+          "french": "Un compromis",
+          "english": "A compromise",
+          "pronunciation": "uhn kohn-pro-MEE",
+          "audio": "assets/audio/b2/u01/un_compromis.mp3",
+          "note": "Trouver un compromis: to meet halfway.",
+          "exampleFrench": "On a trouvé un compromis.",
+          "exampleEnglish": "We found a compromise."
+        },
+        {
+          "id": "au-fond",
+          "type": "phrase",
+          "french": "Au fond",
+          "english": "Basically / Deep down",
+          "pronunciation": "oh FOHN",
+          "audio": "assets/audio/b2/u01/au_fond.mp3",
+          "note": "Au fond de la mer: at the bottom of the sea.",
+          "exampleFrench": "Au fond, nous voulons la même chose.",
+          "exampleEnglish": "Deep down, we want the same thing."
+        },
+        {
+          "id": "hors-sujet",
+          "type": "phrase",
+          "french": "Hors sujet",
+          "english": "Off topic",
+          "pronunciation": "or sew-ZHEH",
+          "audio": "assets/audio/b2/u01/hors_sujet.mp3",
+          "note": "Teachers write it in red on essays.",
+          "exampleFrench": "Votre question est hors sujet.",
+          "exampleEnglish": "Your question is off topic."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u01-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Bien que": "Although",
+            "À moins que": "Unless",
+            "Admettre": "To admit",
+            "Certes": "Granted",
+            "Juste": "Fair",
+            "Un argument": "An argument, a reason"
+          }
+        },
+        {
+          "id": "b2-u01-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the woman accept?",
+          "french": "J'admets que le projet a des limites, mais je le soutiens quand même.",
+          "answer": "The project isn't perfect",
+          "options": [
+            "The project is finished",
+            "The project isn't perfect",
+            "The project is a mistake"
+          ],
+          "itemId": "une-limite",
+          "audio": "assets/audio/b2/u01/jadmets_que_le_projet_a_des_limites_mais_je_le_soutiens_quand_meme.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il viendra, à condition que tu viens aussi.",
+          "answer": "Il viendra, à condition que tu viennes aussi.",
+          "options": [
+            "venir",
+            "viennes",
+            "viendras"
+          ],
+          "why": "After à condition que, the subjunctive: que tu viennes.",
+          "itemId": "a-condition-que"
+        },
+        {
+          "id": "b2-u01-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Excusez-moi de vous interrompre, mais…\" What is the person doing?",
+          "answer": "Cutting in politely",
+          "options": [
+            "Cutting in politely",
+            "Saying goodbye",
+            "Thanking you"
+          ],
+          "itemId": "interrompre"
+        },
+        {
+          "id": "b2-u01-l4-e5",
+          "type": "wordCard",
+          "itemId": "contredire"
+        },
+        {
+          "id": "b2-u01-l4-e6",
+          "type": "shadowing",
+          "french": "Contredire",
+          "itemId": "contredire",
+          "audio": "assets/audio/b2/u01/contredire.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e7",
+          "type": "wordCard",
+          "itemId": "interrompre"
+        },
+        {
+          "id": "b2-u01-l4-e8",
+          "type": "wordCard",
+          "itemId": "laissez-moi-finir"
+        },
+        {
+          "id": "b2-u01-l4-e9",
+          "type": "shadowing",
+          "french": "Laissez-moi finir",
+          "itemId": "laissez-moi-finir",
+          "audio": "assets/audio/b2/u01/laissez_moi_finir.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e10",
+          "type": "wordCard",
+          "itemId": "je-vous-rejoins"
+        },
+        {
+          "id": "b2-u01-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-point-commun"
+        },
+        {
+          "id": "b2-u01-l4-e12",
+          "type": "shadowing",
+          "french": "Un point commun",
+          "itemId": "un-point-commun",
+          "audio": "assets/audio/b2/u01/un_point_commun.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e13",
+          "type": "wordCard",
+          "itemId": "nuancer"
+        },
+        {
+          "id": "b2-u01-l4-e14",
+          "type": "wordCard",
+          "itemId": "exagerer"
+        },
+        {
+          "id": "b2-u01-l4-e15",
+          "type": "shadowing",
+          "french": "Exagérer",
+          "itemId": "exagerer",
+          "audio": "assets/audio/b2/u01/exagerer.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e16",
+          "type": "wordCard",
+          "itemId": "un-compromis"
+        },
+        {
+          "id": "b2-u01-l4-e17",
+          "type": "wordCard",
+          "itemId": "au-fond"
+        },
+        {
+          "id": "b2-u01-l4-e18",
+          "type": "shadowing",
+          "french": "Au fond",
+          "itemId": "au-fond",
+          "audio": "assets/audio/b2/u01/au_fond.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e19",
+          "type": "wordCard",
+          "itemId": "hors-sujet"
+        },
+        {
+          "id": "b2-u01-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does Yann accuse the guest of?",
+          "french": "Vous vous contredisez : hier, vous disiez exactement le contraire !",
+          "answer": "Changing position",
+          "options": [
+            "Lying about numbers",
+            "Changing position",
+            "Speaking too long"
+          ],
+          "itemId": "contredire",
+          "audio": "assets/audio/b2/u01/vous_vous_contredisez_hier_vous_disiez_exactement_le_contraire.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Interrompre": "To interrupt",
+            "Nuancer": "To add nuance",
+            "Exagérer": "To exaggerate",
+            "Un compromis": "A compromise",
+            "Hors sujet": "Off topic"
+          }
+        },
+        {
+          "id": "b2-u01-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Yann keeps talking over you. What do you say?",
+          "answer": "Laissez-moi finir.",
+          "options": [
+            "Laissez-moi finir.",
+            "Au fond, oui.",
+            "Je vous rejoins."
+          ],
+          "itemId": "laissez-moi-finir"
+        },
+        {
+          "id": "b2-u01-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Do they agree on anything?",
+          "french": "Là-dessus, je vous rejoins complètement : les enfants dorment trop peu.",
+          "answer": "Yes, on children's sleep",
+          "options": [
+            "Yes, on phones",
+            "Yes, on children's sleep",
+            "No, on nothing"
+          ],
+          "itemId": "je-vous-rejoins",
+          "audio": "assets/audio/b2/u01/la_dessus_je_vous_rejoins_completement_les_enfants_dorment_trop_peu.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "The debate is about schools, and someone starts talking about their car. What is it?",
+          "answer": "Hors sujet",
+          "options": [
+            "Un compromis",
+            "Un point commun",
+            "Hors sujet"
+          ],
+          "itemId": "hors-sujet"
+        },
+        {
+          "id": "b2-u01-l4-e25",
+          "type": "match",
+          "prompt": "Match the words to what they do.",
+          "pairs": {
+            "Je vous rejoins": "être d'accord",
+            "Vous vous contredisez": "attaquer",
+            "Il faut nuancer": "corriger un peu"
+          },
+          "itemId": "nuancer"
+        },
+        {
+          "id": "b2-u01-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "How does the evening end?",
+          "french": "Après trois heures de débat, ils ont enfin trouvé un compromis.",
+          "answer": "Each side gives a little",
+          "options": [
+            "Each side gives a little",
+            "They go home angry",
+            "They shout"
+          ],
+          "itemId": "un-compromis",
+          "audio": "assets/audio/b2/u01/apres_trois_heures_de_debat_ils_ont_enfin_trouve_un_compromis.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Nuancer",
+            "Un point commun",
+            "Exagérer",
+            "Contredire"
+          ],
+          "answer": "Un point commun",
+          "why": "The others are verbs.",
+          "itemId": "un-point-commun"
+        },
+        {
+          "id": "b2-u01-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Deux heures de retard ? N'exagère pas, dix minutes !\" What did the friend do?",
+          "answer": "Made it sound bigger",
+          "options": [
+            "Told the truth",
+            "Arrived on time",
+            "Made it sound bigger"
+          ],
+          "itemId": "exagerer"
+        },
+        {
+          "id": "b2-u01-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she think, deep down?",
+          "french": "Elle critique toujours son frère, mais au fond, elle l'adore.",
+          "answer": "She loves him",
+          "options": [
+            "She hates him",
+            "She doesn't know him",
+            "She loves him"
+          ],
+          "itemId": "au-fond",
+          "audio": "assets/audio/b2/u01/elle_critique_toujours_son_frere_mais_au_fond_elle_ladore.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e30",
+          "type": "fillGap",
+          "prompt": "Excusez-moi de vous ___, mais c'est faux.",
+          "answer": "interrompre",
+          "options": [
+            "interrompre",
+            "interrompez",
+            "nuancer"
+          ],
+          "itemId": "interrompre"
+        },
+        {
+          "id": "b2-u01-l4-e31",
+          "type": "buildSentence",
+          "english": "On this point, I agree with you. (use rejoindre)",
+          "tiles": [
+            "vous",
+            "point",
+            "rejoins",
+            "je",
+            "ce",
+            "sur"
+          ],
+          "answer": "Sur ce point, je vous rejoins.",
+          "itemId": "je-vous-rejoins"
+        },
+        {
+          "id": "b2-u01-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu te contredit tout le temps.",
+          "answer": "Tu te contredis tout le temps.",
+          "options": [
+            "contredits",
+            "contredis",
+            "contredire"
+          ],
+          "why": "With tu, the ending is -s: tu contredis.",
+          "itemId": "contredire"
+        },
+        {
+          "id": "b2-u01-l4-e33",
+          "type": "fillGap",
+          "prompt": "Tous les jeunes sont paresseux ? Il faut ___ un peu !",
+          "answer": "nuancer",
+          "options": [
+            "interrompre",
+            "nuancer",
+            "nuance"
+          ],
+          "itemId": "nuancer"
+        },
+        {
+          "id": "b2-u01-l4-e34",
+          "type": "translate",
+          "english": "Let me finish! (polite)",
+          "answer": "Laissez-moi finir !",
+          "alsoCorrect": [
+            "Laissez-moi terminer !"
+          ],
+          "itemId": "laissez-moi-finir"
+        },
+        {
+          "id": "b2-u01-l4-e35",
+          "type": "buildSentence",
+          "english": "Deep down, we have something in common.",
+          "tiles": [
+            "nous",
+            "fond",
+            "au",
+            "un",
+            "point",
+            "commun",
+            "avons"
+          ],
+          "answer": "Au fond, nous avons un point commun.",
+          "alsoCorrect": [
+            "Nous avons un point commun, au fond."
+          ],
+          "itemId": "un-point-commun"
+        },
+        {
+          "id": "b2-u01-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "N'exagérer pas, ce n'est pas si grave !",
+          "answer": "N'exagérez pas, ce n'est pas si grave !",
+          "options": [
+            "N'exagérez",
+            "N'exagérait",
+            "N'exagéré"
+          ],
+          "why": "An order to vous ends in -ez. It sounds the same.",
+          "itemId": "exagerer"
+        },
+        {
+          "id": "b2-u01-l4-e37",
+          "type": "fillGap",
+          "prompt": "Chacun a fait un pas, et on a trouvé un ___.",
+          "answer": "compromis",
+          "options": [
+            "argument",
+            "compromis",
+            "enjeu"
+          ],
+          "itemId": "un-compromis"
+        },
+        {
+          "id": "b2-u01-l4-e38",
+          "type": "buildSentence",
+          "english": "Your question is interesting, but it is off topic.",
+          "tiles": [
+            "elle",
+            "question",
+            "hors",
+            "est",
+            "est",
+            "sujet",
+            "intéressante",
+            "mais",
+            "votre"
+          ],
+          "answer": "Votre question est intéressante, mais elle est hors sujet.",
+          "itemId": "hors-sujet"
+        },
+        {
+          "id": "b2-u01-l4-e39",
+          "type": "translate",
+          "english": "Deep down, he's right.",
+          "answer": "Au fond, il a raison.",
+          "alsoCorrect": [
+            "Il a raison, au fond."
+          ],
+          "itemId": "au-fond"
+        },
+        {
+          "id": "b2-u01-l4-e40",
+          "type": "dictation",
+          "answer": "Ne m'interrompez pas, s'il vous plaît.",
+          "itemId": "interrompre",
+          "audio": "assets/audio/b2/u01/ne_minterrompez_pas_sil_vous_plait.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Laissez-moi finir, je vous ai écouté.",
+          "itemId": "laissez-moi-finir",
+          "audio": "assets/audio/b2/u01/laissez_moi_finir_je_vous_ai_ecoute.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e42",
+          "type": "sayIt",
+          "english": "Let's not exaggerate!",
+          "answer": "N'exagérons pas !",
+          "alsoCorrect": [
+            "N'exagérons rien !"
+          ],
+          "itemId": "exagerer"
+        },
+        {
+          "id": "b2-u01-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais nuancer ce que vous venez de dire.",
+          "itemId": "nuancer",
+          "audio": "assets/audio/b2/u01/je_voudrais_nuancer_ce_que_vous_venez_de_dire.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e44",
+          "type": "sayIt",
+          "english": "You're contradicting yourself. (polite)",
+          "answer": "Vous vous contredisez.",
+          "itemId": "contredire"
+        },
+        {
+          "id": "b2-u01-l4-e45",
+          "type": "sayIt",
+          "english": "We found a compromise. (casual)",
+          "answer": "On a trouvé un compromis.",
+          "itemId": "un-compromis"
+        },
+        {
+          "id": "b2-u01-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au fond, nous avons plus d'un point commun.",
+          "itemId": "un-point-commun",
+          "audio": "assets/audio/b2/u01/au_fond_nous_avons_plus_dun_point_commun.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e47",
+          "type": "sayIt",
+          "english": "I agree with you. (polite, use rejoindre)",
+          "answer": "Je vous rejoins.",
+          "alsoCorrect": [
+            "Je vous rejoins là-dessus.",
+            "Je vous rejoins sur ce point."
+          ],
+          "itemId": "je-vous-rejoins"
+        },
+        {
+          "id": "b2-u01-l4-e48",
+          "type": "sayIt",
+          "english": "Your neighbour says \"Les jeunes ne lisent plus !\" Contradict them politely, and add some nuance.",
+          "answer": "Je ne suis pas sûr que… Il faut nuancer : …",
+          "itemId": "au-fond"
+        },
+        {
+          "id": "b2-u01-l4-e49",
+          "type": "dictation",
+          "answer": "C'est hors sujet, revenons au débat.",
+          "itemId": "hors-sujet",
+          "audio": "assets/audio/b2/u01/cest_hors_sujet_revenons_au_debat.mp3"
+        },
+        {
+          "id": "b2-u01-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"On se rejoint sur l'essentiel.\" What does the speaker mean?",
+          "answer": "We agree on what matters",
+          "options": [
+            "We disagree",
+            "We agree on what matters",
+            "We'll meet later"
+          ],
+          "itemId": "je-vous-rejoins"
+        },
+        {
+          "id": "b2-u01-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Contredire": "To contradict",
+            "Interrompre": "To interrupt",
+            "Laissez-moi finir": "Let me finish",
+            "Un point commun": "Something in common",
+            "Nuancer": "To add nuance",
+            "Exagérer": "To exaggerate",
+            "Un compromis": "A compromise",
+            "Au fond": "Deep down"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-l5",
+      "title": "Live on the radio",
+      "outcome": "You can hold your own in a debate, from first point to compromise.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u01-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un argument": "An argument, a reason",
+            "Un enjeu": "What is at stake",
+            "Interdire": "To ban",
+            "Autoriser": "To allow",
+            "Soutenir": "To support",
+            "La loi": "The law",
+            "Certes": "Granted",
+            "Néanmoins": "Nevertheless"
+          }
+        },
+        {
+          "id": "b2-u01-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "How does Yann open the debate?",
+          "french": "En premier lieu, je soutiens que le téléphone empêche les élèves d'apprendre.",
+          "answer": "Phones stop pupils learning",
+          "options": [
+            "Phones are too expensive",
+            "Phones help pupils learn",
+            "Phones stop pupils learning"
+          ],
+          "itemId": "en-premier-lieu",
+          "audio": "assets/audio/b2/u01/en_premier_lieu_je_soutiens_que_le_telephone_empeche_les_eleves.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e3",
+          "type": "buildSentence",
+          "english": "I don't think a total ban is the best solution.",
+          "tiles": [
+            "qu'une",
+            "solution",
+            "totale",
+            "interdiction",
+            "je",
+            "pas",
+            "pense",
+            "ne",
+            "meilleure",
+            "la",
+            "soit"
+          ],
+          "answer": "Je ne pense pas qu'une interdiction totale soit la meilleure solution.",
+          "itemId": "je-ne-pense-pas-que"
+        },
+        {
+          "id": "b2-u01-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Il est essentiel que chacun peut parler.",
+          "answer": "Il est essentiel que chacun puisse parler.",
+          "options": [
+            "puisse",
+            "pourra",
+            "pouvoir"
+          ],
+          "why": "After il est essentiel que: qu'il puisse.",
+          "itemId": "que-je-puisse"
+        },
+        {
+          "id": "b2-u01-l5-e5",
+          "type": "fillGap",
+          "prompt": "Je suis ___ à une règle, mais une interdiction irait trop loin.",
+          "answer": "favorable",
+          "options": [
+            "opposé",
+            "favorable",
+            "certain"
+          ],
+          "itemId": "etre-favorable-a"
+        },
+        {
+          "id": "b2-u01-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Yann says \"Vous remettez en question trente ans d'expérience !\" What is he saying about you?",
+          "answer": "You doubt what he knows",
+          "options": [
+            "You have thirty years' experience",
+            "You're too young",
+            "You doubt what he knows"
+          ],
+          "itemId": "remettre-en-question"
+        },
+        {
+          "id": "b2-u01-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Contredire": "To contradict",
+            "Interrompre": "To interrupt",
+            "Nuancer": "To add nuance",
+            "Exagérer": "To exaggerate",
+            "Admettre": "To admit",
+            "Bien que": "Although",
+            "Étonnant": "Surprising"
+          }
+        },
+        {
+          "id": "b2-u01-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why do the pupils hide?",
+          "french": "Les élèves se cachent aux toilettes, de peur que les professeurs les voient.",
+          "answer": "So that teachers don't see them",
+          "options": [
+            "To play a joke",
+            "So that teachers don't see them",
+            "To call their parents"
+          ],
+          "itemId": "de-peur-que",
+          "audio": "assets/audio/b2/u01/les_eleves_se_cachent_aux_toilettes_de_peur_que_les_professeurs_les.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e9",
+          "type": "fillGap",
+          "prompt": "On pourrait les autoriser, à ___ qu'ils soient éteints en classe.",
+          "answer": "condition",
+          "options": [
+            "peur",
+            "moins",
+            "condition"
+          ],
+          "itemId": "a-condition-que"
+        },
+        {
+          "id": "b2-u01-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Bien que": "ce soit interdit, tout le monde le fait.",
+            "Il se peut que": "vous ayez raison.",
+            "Je doute que": "ça change vraiment."
+          },
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l5-e11",
+          "type": "buildSentence",
+          "english": "It's normal that parents want to be able to call their children.",
+          "tiles": [
+            "que",
+            "pouvoir",
+            "veuillent",
+            "il",
+            "enfants",
+            "parents",
+            "appeler",
+            "normal",
+            "leurs",
+            "les",
+            "est"
+          ],
+          "answer": "Il est normal que les parents veuillent pouvoir appeler leurs enfants.",
+          "itemId": "il-est-normal-que"
+        },
+        {
+          "id": "b2-u01-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Je suis certain que vous ayez tort.",
+          "answer": "Je suis certain que vous avez tort.",
+          "options": [
+            "avez",
+            "aviez",
+            "aurez"
+          ],
+          "why": "No doubt with certain, so no subjunctive: vous avez.",
+          "itemId": "certain"
+        },
+        {
+          "id": "b2-u01-l5-e13",
+          "type": "translate",
+          "english": "Let me finish, please. (polite)",
+          "answer": "Laissez-moi finir, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, laissez-moi finir.",
+            "Laissez-moi terminer, s'il vous plaît."
+          ],
+          "itemId": "laissez-moi-finir"
+        },
+        {
+          "id": "b2-u01-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the presenter say?",
+          "french": "Messieurs, vous êtes hors sujet. Revenons à la question, s'il vous plaît.",
+          "answer": "You've left the topic",
+          "options": [
+            "You've left the topic",
+            "You're both right",
+            "The show is over"
+          ],
+          "itemId": "hors-sujet",
+          "audio": "assets/audio/b2/u01/messieurs_vous_etes_hors_sujet_revenons_a_la_question_sil_vous_plait.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Un élève l'a filmé sans qu'il le sache.\" Did the teacher know?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "sans-que"
+        },
+        {
+          "id": "b2-u01-l5-e16",
+          "type": "fillGap",
+          "prompt": "On ne changera rien, à ___ que les parents ne nous soutiennent.",
+          "answer": "moins",
+          "options": [
+            "peur",
+            "condition",
+            "moins"
+          ],
+          "itemId": "a-moins-que"
+        },
+        {
+          "id": "b2-u01-l5-e17",
+          "type": "buildSentence",
+          "english": "I doubt that he wants to change his mind.",
+          "tiles": [
+            "changer",
+            "je",
+            "d'avis",
+            "qu'il",
+            "doute",
+            "veuille"
+          ],
+          "answer": "Je doute qu'il veuille changer d'avis.",
+          "itemId": "quil-veuille"
+        },
+        {
+          "id": "b2-u01-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Interdire": "autoriser",
+            "Être favorable": "être opposé",
+            "Contredire": "être d'accord",
+            "Exagérer": "nuancer"
+          },
+          "itemId": "nuancer"
+        },
+        {
+          "id": "b2-u01-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Bien que tu as raison, je reste prudent.",
+          "answer": "Bien que tu aies raison, je reste prudent.",
+          "options": [
+            "aies",
+            "avais",
+            "auras"
+          ],
+          "why": "After bien que, the subjunctive: que tu aies.",
+          "itemId": "bien-que"
+        },
+        {
+          "id": "b2-u01-l5-e20",
+          "type": "translate",
+          "english": "It's surprising, but it's fair.",
+          "answer": "C'est étonnant, mais c'est juste.",
+          "itemId": "etonnant"
+        },
+        {
+          "id": "b2-u01-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Yann admit at last?",
+          "french": "Bon, j'admets que certaines applications sont utiles en classe.",
+          "answer": "Some apps are useful",
+          "options": [
+            "He was joking",
+            "All phones are bad",
+            "Some apps are useful"
+          ],
+          "itemId": "admettre",
+          "audio": "assets/audio/b2/u01/bon_jadmets_que_certaines_applications_sont_utiles_en_classe.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e22",
+          "type": "match",
+          "prompt": "Match each phrase to its moment.",
+          "pairs": {
+            "En premier lieu": "au début",
+            "Je voudrais nuancer": "au milieu",
+            "Au fond, nous sommes d'accord": "à la fin"
+          },
+          "itemId": "au-fond"
+        },
+        {
+          "id": "b2-u01-l5-e23",
+          "type": "fillGap",
+          "prompt": "Personne n'a encore essayé, que je ___.",
+          "answer": "sache",
+          "options": [
+            "sache",
+            "saurai",
+            "sais"
+          ],
+          "itemId": "que-je-sache"
+        },
+        {
+          "id": "b2-u01-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un exemple",
+            "Un argument",
+            "La loi",
+            "Une preuve"
+          ],
+          "answer": "La loi",
+          "why": "The others help you convince people.",
+          "itemId": "la-loi"
+        },
+        {
+          "id": "b2-u01-l5-e25",
+          "type": "buildSentence",
+          "english": "Sorry for interrupting you, but the stakes are different.",
+          "tiles": [
+            "de",
+            "différent",
+            "excusez-moi",
+            "interrompre",
+            "vous",
+            "mais",
+            "l'enjeu",
+            "est"
+          ],
+          "answer": "Excusez-moi de vous interrompre, mais l'enjeu est différent.",
+          "itemId": "interrompre"
+        },
+        {
+          "id": "b2-u01-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Vous exagérez, il y a des limites !\" says Yann. How does he feel?",
+          "answer": "You've gone too far",
+          "options": [
+            "He agrees",
+            "You've gone too far",
+            "He's bored"
+          ],
+          "itemId": "une-limite"
+        },
+        {
+          "id": "b2-u01-l5-e27",
+          "type": "dictation",
+          "answer": "Je suis opposé à toute interdiction.",
+          "itemId": "etre-oppose-a",
+          "audio": "assets/audio/b2/u01/je_suis_oppose_a_toute_interdiction.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il se peut que la loi change bientôt.",
+          "itemId": "il-se-peut-que",
+          "audio": "assets/audio/b2/u01/il_se_peut_que_la_loi_change_bientot.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e29",
+          "type": "sayIt",
+          "english": "On this point, I agree with you. (use rejoindre)",
+          "answer": "Sur ce point, je vous rejoins.",
+          "alsoCorrect": [
+            "Je vous rejoins sur ce point."
+          ],
+          "itemId": "je-vous-rejoins"
+        },
+        {
+          "id": "b2-u01-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je doute qu'une loi suffise.",
+          "itemId": "douter-que",
+          "audio": "assets/audio/b2/u01/je_doute_quune_loi_suffise.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e31",
+          "type": "sayIt",
+          "english": "That's a good argument, but let's not exaggerate.",
+          "answer": "C'est un bon argument, mais n'exagérons pas.",
+          "alsoCorrect": [
+            "C'est un bon argument, mais n'exagérons rien."
+          ],
+          "itemId": "un-argument"
+        },
+        {
+          "id": "b2-u01-l5-e32",
+          "type": "sayIt",
+          "english": "You're contradicting yourself. (polite)",
+          "answer": "Vous vous contredisez.",
+          "itemId": "contredire"
+        },
+        {
+          "id": "b2-u01-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Certes, c'est la loi, mais est-elle juste ?",
+          "itemId": "juste",
+          "audio": "assets/audio/b2/u01/certes_cest_la_loi_mais_est_elle_juste.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e34",
+          "type": "sayIt",
+          "english": "We have something in common.",
+          "answer": "Nous avons un point commun.",
+          "alsoCorrect": [
+            "On a un point commun."
+          ],
+          "itemId": "un-point-commun"
+        },
+        {
+          "id": "b2-u01-l5-e35",
+          "type": "sayIt",
+          "english": "It's essential that everyone can speak.",
+          "answer": "Il est essentiel que tout le monde puisse parler.",
+          "alsoCorrect": [
+            "Il est essentiel que chacun puisse parler."
+          ],
+          "itemId": "il-est-essentiel-que"
+        },
+        {
+          "id": "b2-u01-l5-e36",
+          "type": "sayIt",
+          "english": "Last word: one point you admit, one you defend, and a compromise.",
+          "answer": "Certes, … Néanmoins, je soutiens que… On pourrait…",
+          "itemId": "soutenir"
+        },
+        {
+          "id": "b2-u01-l5-e37",
+          "type": "dictation",
+          "answer": "Nous avons fini par trouver un compromis.",
+          "itemId": "un-compromis",
+          "audio": "assets/audio/b2/u01/nous_avons_fini_par_trouver_un_compromis.mp3"
+        },
+        {
+          "id": "b2-u01-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Yann says \"On autorise le téléphone à la pause, et c'est tout.\" What is this?",
+          "answer": "A compromise",
+          "options": [
+            "A compromise",
+            "Total freedom",
+            "A total ban"
+          ],
+          "itemId": "autoriser"
+        },
+        {
+          "id": "b2-u01-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "À condition que": "Provided that",
+            "À moins que": "Unless",
+            "Être opposé à": "To be against",
+            "Remettre en question": "To call into question",
+            "Un point commun": "Something in common",
+            "Au fond": "Deep down",
+            "Hors sujet": "Off topic",
+            "Juste": "Fair"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u01-rp",
+    "title": "Should phones be banned at school?",
+    "setting": "A radio studio. Two guests, one question: should phones be banned at school? You have five minutes, live.",
+    "aiRole": "Yann, the other guest, a teacher who wants a total ban and interrupts a little too often",
+    "learnerGoal": "Say what you think, give two arguments, admit one of Yann's points, and find something you both agree on.",
+    "openingLine": "Pour moi, c'est très simple : il faut les interdire, partout et tout de suite. Vous n'êtes pas d'accord ?",
+    "targetPhrases": [
+      "Je soutiens que…",
+      "J'admets que…, mais…",
+      "Je ne pense pas que ce soit…",
+      "À condition que…",
+      "Laissez-moi finir."
+    ],
+    "maxTurns": 8
+  }
+}
