@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:just_audio/just_audio.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/lip_sync/mouth_sound.dart';
+import 'package:tutee/core/lip_sync/mouth_timings.dart';
 import 'package:tutee/core/services/audio_service.dart';
 import 'package:tutee/core/services/sound.dart';
 
@@ -13,6 +15,9 @@ class _Player extends Fake implements AudioPlayer {
   Completer<void>? _ending;
   bool isMissing = false;
   final loaded = <String>[];
+
+  @override
+  Duration position = Duration.zero;
 
   void end() => _ending?.complete();
 
@@ -51,6 +56,13 @@ class _Player extends Fake implements AudioPlayer {
   Future<void> stop() async {
     if (_ending?.isCompleted == false) _ending!.complete();
   }
+}
+
+const _mouth = [(sound: MouthSound.lips, at: Duration.zero)];
+
+class _Mouths extends Fake implements MouthTimings {
+  @override
+  Future<List<MouthCue>?> of(String asset) async => _mouth;
 }
 
 /// A device voice whose events come when the test says so.
@@ -97,7 +109,7 @@ void main() {
   setUp(() {
     player = _Player();
     voice = _Voice();
-    audio = AudioService(player, voice);
+    audio = AudioService(player, voice, _Mouths());
   });
 
   for (final sound in [recorded, mine]) {
@@ -112,6 +124,17 @@ void main() {
       expect(audio.speaking.value, isNull);
     });
   }
+
+  testWidgets('his mouth follows the recording', (tester) async {
+    unawaited(audio.play(recorded));
+    await tester.pump();
+    final line = audio.speaking.value!;
+    expect(line.mouth, _mouth);
+    player.position = const Duration(milliseconds: 300);
+    expect(line.position!(), player.position);
+    player.end();
+    await tester.pump();
+  });
 
   testWidgets('stop is quiet at once', (tester) async {
     unawaited(audio.play(mine));
