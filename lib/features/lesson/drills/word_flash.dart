@@ -8,7 +8,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../core/icons/app_icons.dart';
-import '../../../core/widgets/bottom_panel.dart';
+import '../../../core/widgets/stage_and_panel.dart';
 import '../../../core/widgets/text_link.dart';
 import '../../../data/models/models.dart';
 import '../../../domain/drills/speed_round.dart';
@@ -22,10 +22,18 @@ import 'word_flash_sheets.dart';
 /// It waits for Start, so nobody loses the first word to a surprise. The timer
 /// can be turned off, and that choice is remembered.
 class WordFlash extends HookConsumerWidget {
-  const WordFlash({super.key, required this.exercise, required this.onAnswer});
+  const WordFlash({
+    super.key,
+    required this.exercise,
+    required this.onAnswer,
+    this.feedback,
+  });
 
   final SpeedRoundExercise exercise;
   final ValueChanged<AnswerGrade> onAnswer;
+
+  /// How the whole round went, once it is over.
+  final Widget? feedback;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -85,35 +93,31 @@ class WordFlash extends HookConsumerWidget {
     final total = round.value.words.length;
     final number = round.value.position + (result.value == null ? 1 : 0);
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpace.phoneGutter),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              if (word != null && round.value.streak >= 2)
-                Flexible(child: _Streak(round.value.streak))
-              else
-                const SizedBox.shrink(),
-              if (word != null && !needsTime)
-                Flexible(
-                  child: TextLink(
-                    untimed ? 'Use the timer' : 'No timer',
-                    icon: AppIcons.clock,
-                    color: AppColors.onPrimary,
-                    onPressed: () => ref
-                        .read(progressProvider.notifier)
-                        .setUntimedWordFlash(!untimed),
-                  ),
+    return StageAndPanel(
+      stage: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            if (word != null && round.value.streak >= 2)
+              Flexible(child: _Streak(round.value.streak))
+            else
+              const SizedBox.shrink(),
+            if (word != null && !needsTime)
+              Flexible(
+                child: TextLink(
+                  untimed ? 'Use the timer' : 'No timer',
+                  icon: AppIcons.clock,
+                  color: AppColors.onPrimary,
+                  onPressed: () => ref
+                      .read(progressProvider.notifier)
+                      .setUntimedWordFlash(!untimed),
                 ),
-            ],
-          ),
+              ),
+          ],
         ),
         Expanded(
           child: Padding(
-            padding: const EdgeInsets.all(AppSpace.phoneGutter),
+            padding: const EdgeInsets.symmetric(vertical: AppSpace.phoneGutter),
             child: Center(
               child: WordFlashRing(
                 countdown: switch (result.value) {
@@ -134,26 +138,23 @@ class WordFlash extends HookConsumerWidget {
             ),
           ),
         ),
-        BottomPanel(
-          child: word == null
-              ? WordFlashSummary(round.value)
-              : started.value
-              ? WordFlashOptions(
-                  // New tiles for each word, so colours don't carry over.
-                  key: ValueKey(word),
-                  word: word,
-                  answer: exercise.pairs[word.french]!,
-                  result: result.value,
-                  onPick: answer,
-                )
-              : WordFlashStart(
-                  seconds: untimed || needsTime
-                      ? null
-                      : exercise.secondsPerWord,
-                  onStart: () => started.value = true,
-                ),
-        ),
       ],
+      panel: word == null
+          ? WordFlashSummary(round.value)
+          : started.value
+          ? WordFlashOptions(
+              // New tiles for each word, so colours don't carry over.
+              key: ValueKey(word),
+              word: word,
+              answer: exercise.pairs[word.french]!,
+              result: result.value,
+              onPick: answer,
+            )
+          : WordFlashStart(
+              seconds: untimed || needsTime ? null : exercise.secondsPerWord,
+              onStart: () => started.value = true,
+            ),
+      feedback: feedback,
     );
   }
 }

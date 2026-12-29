@@ -31,20 +31,48 @@ class StandingPompon extends StatelessWidget {
     return SizedBox(
       width: frame * _width,
       height: height,
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: [
-          Positioned(
-            left: frame * (_width - 1) / 2,
-            bottom: -frame * _belowFeet,
-            child: Pompon(
-              controller: controller,
-              reaction: reaction,
-              size: frame,
+      child: ClipPath(
+        clipper: const _AboveTheFloor(),
+        child: Stack(
+          clipBehavior: Clip.none,
+          children: [
+            Positioned(
+              left: frame * (_width - 1) / 2,
+              bottom: -frame * _belowFeet,
+              child: Pompon(
+                controller: controller,
+                reaction: reaction,
+                size: frame,
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
+}
+
+/// Hides what the file draws around his feet: the tips of its letter buttons
+/// (see [Pompon]). His hands and hair may still reach past the box.
+class _AboveTheFloor extends CustomClipper<Path> {
+  const _AboveTheFloor();
+
+  @override
+  Path getClip(Size size) {
+    final height = size.height;
+    return Path()
+      ..addRect(
+        Rect.fromLTRB(-height, -height, size.width + height, height * 0.96),
+      )
+      ..addRect(
+        Rect.fromCenter(
+          center: Offset(size.width / 2, height * 0.99),
+          width: height * 0.72,
+          height: height * 0.06,
+        ),
+      );
+  }
+
+  @override
+  bool shouldReclip(_AboveTheFloor old) => false;
 }

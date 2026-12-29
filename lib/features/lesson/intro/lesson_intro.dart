@@ -3,13 +3,13 @@ import 'package:go_router/go_router.dart';
 
 import '../../../app/theme.dart';
 import '../../../core/icons/app_icons.dart';
-import '../../../core/widgets/bottom_panel.dart';
-import '../../../core/widgets/fill_or_scroll.dart';
+import '../../../core/widgets/page_top.dart';
 import '../../../core/widgets/pompon/pompon.dart';
 import '../../../core/widgets/pompon/standing_pompon.dart';
 import '../../../core/widgets/size_to_space.dart';
 import '../../../core/widgets/speech_bubble.dart';
 import '../../../core/widgets/squishy_button.dart';
+import '../../../core/widgets/stage_and_panel.dart';
 import '../../../core/widgets/tag.dart';
 import '../../../data/models/models.dart';
 import '../../../domain/course/lesson_time.dart';
@@ -33,77 +33,64 @@ class LessonIntro extends StatelessWidget {
   Widget build(BuildContext context) {
     return ColoredBox(
       color: AppColors.primarySoft,
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: AppLayout.lesson),
-          child: FillOrScroll(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                SafeArea(
-                  bottom: false,
-                  child: Padding(
-                    padding: const EdgeInsets.all(AppSpace.phoneGutter),
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        SquishyIconButton(
-                          icon: AppIcons.back,
-                          label: 'Back',
-                          size: AppSpace.minTouch,
-                          onPressed: () => context.pop(),
-                        ),
-                        const SizedBox(width: AppSpace.sm),
-                        Flexible(
-                          child: Tag(
-                            '${unit.level.code} · Unit ${unit.number}',
-                          ),
-                        ),
-                      ],
-                    ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          SafeArea(
+            bottom: false,
+            child: PageTop(
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  SquishyIconButton(
+                    icon: AppIcons.back,
+                    label: 'Back',
+                    size: AppSpace.minTouch,
+                    onPressed: () => context.pop(),
                   ),
-                ),
-                const Expanded(child: _Invitation()),
-                BottomPanel(
-                  child: SafeArea(
-                    top: false,
-                    child: _About(unit: unit, lesson: lesson, onStart: onStart),
+                  const SizedBox(width: AppSpace.sm),
+                  Flexible(
+                    child: Tag('${unit.level.code} · Unit ${unit.number}'),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
-        ),
+          Expanded(
+            // The header is under the status bar already.
+            child: MediaQuery.removePadding(
+              context: context,
+              removeTop: true,
+              child: StageAndPanel(
+                stage: [
+                  Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpace.xl,
+                    ),
+                    child: SpeechBubble.line(
+                      'On y va ?',
+                      'Shall we?',
+                      tail: BubbleTail.right,
+                    ),
+                  ),
+                  const SizedBox(height: AppSpace.xl),
+                  SizeToSpace(
+                    min: 120,
+                    max: ScreenSize.of(context).tallestPompon,
+                    builder: (height) => ExcludeSemantics(
+                      child: StandingPompon(
+                        height: height,
+                        reaction: PomponReaction.wave,
+                      ),
+                    ),
+                  ),
+                ],
+                panel: _About(unit: unit, lesson: lesson, onStart: onStart),
+              ),
+            ),
+          ),
+        ],
       ),
-    );
-  }
-}
-
-class _Invitation extends StatelessWidget {
-  const _Invitation();
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      mainAxisAlignment: MainAxisAlignment.end,
-      children: [
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpace.xxxl),
-          child: SpeechBubble.line(
-            'On y va ?',
-            'Shall we?',
-            tail: BubbleTail.right,
-          ),
-        ),
-        const SizedBox(height: AppSpace.md),
-        SizeToSpace(
-          min: 120,
-          max: 220,
-          builder: (height) => ExcludeSemantics(
-            child: StandingPompon(height: height, reaction: PomponReaction.wave),
-          ),
-        ),
-      ],
     );
   }
 }
@@ -125,7 +112,10 @@ class _About extends StatelessWidget {
     final facts = [
       LessonFact(AppIcons.clock, '${lesson.minutes} min'),
       if (words > 0)
-        LessonFact(AppIcons.book, words == 1 ? '1 new word' : '$words new words'),
+        LessonFact(
+          AppIcons.book,
+          words == 1 ? '1 new word' : '$words new words',
+        ),
       if (lesson.exercises.any((e) => e.isSpoken))
         const LessonFact(AppIcons.mic, 'You speak'),
     ];

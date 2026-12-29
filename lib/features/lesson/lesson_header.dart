@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
+import '../../core/widgets/page_top.dart';
 import '../../core/widgets/squishy_button.dart';
 
 /// The top of a lesson: the way out, how far along it is, and help.
@@ -28,8 +29,7 @@ class LessonHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return SafeArea(
       bottom: false,
-      child: Padding(
-        padding: const EdgeInsets.all(AppSpace.phoneGutter),
+      child: PageTop(
         child: Row(
           children: [
             SquishyIconButton(

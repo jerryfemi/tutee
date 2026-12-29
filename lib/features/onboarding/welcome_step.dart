@@ -63,22 +63,14 @@ class WelcomeStep extends HookWidget {
         else
           TextLink('Not now', onPressed: onSkip),
       ],
+      pompon: const PomponSays(
+        'Salut ! Je suis Pompon.',
+        "Hi! I'm Pompon, your French tutor.",
+        reaction: PomponReaction.wave,
+        size: 250,
+      ),
       children: [
-        const PomponSays(
-          'Salut ! Je suis Pompon.',
-          "Hi! I'm Pompon, your French tutor.",
-          reaction: PomponReaction.wave,
-          size: 250,
-        ),
-        const SizedBox(height: AppSpace.lg),
-        Semantics(
-          header: true,
-          child: Text(
-            "Let's talk French together.",
-            style: AppText.heading1,
-            textAlign: TextAlign.center,
-          ),
-        ),
+        const OnboardingTitle("Let's talk French together."),
         const SizedBox(height: AppSpace.lg),
         Semantics(
           liveRegion: true,

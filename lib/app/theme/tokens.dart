@@ -136,8 +136,11 @@ abstract final class AppLayout {
   /// The room the road needs to run across instead of up.
   static const roadAcrossFrom = 600.0;
 
-  /// Lessons stay phone-shaped on a wide screen.
-  static const lesson = 480.0;
+  /// The room a full screen needs to show its two halves next to each other.
+  static const twoHalvesFrom = 720.0;
+
+  /// As wide as answers, buttons and text fields get when they stand alone.
+  static const lesson = 560.0;
 
   /// Content stops growing here. Backgrounds go on to the edges.
   static const desktopMaxContent = 1240.0;

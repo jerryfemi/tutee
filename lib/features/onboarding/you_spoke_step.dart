@@ -28,27 +28,17 @@ class YouSpokeStep extends StatelessWidget {
               onPressed: onNext,
             ),
           ],
-          children: [
-            const PomponSays(
-              'Bravo ! Tu parles français !',
-              "Well done! You're speaking French!",
-              reaction: PomponReaction.happy,
-            ),
-            const SizedBox(height: AppSpace.lg),
-            Semantics(
-              header: true,
-              child: Text(
-                'You just spoke French.',
-                style: AppText.heading1,
-                textAlign: TextAlign.center,
-              ),
-            ),
-            const SizedBox(height: AppSpace.sm),
-            Text(
-              "That was your first word out loud. You'll speak in every "
-              'lesson.',
-              style: AppText.note.copyWith(color: AppColors.textMuted),
-              textAlign: TextAlign.center,
+          pompon: const PomponSays(
+            'Bravo ! Tu parles français !',
+            "Well done! You're speaking French!",
+            reaction: PomponReaction.happy,
+          ),
+          children: const [
+            OnboardingTitle(
+              'You just spoke French.',
+              note:
+                  "That was your first word out loud. You'll speak in every "
+                  'lesson.',
             ),
           ],
         ),
