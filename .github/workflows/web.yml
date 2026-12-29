@@ -1,0 +1,64 @@
+# Puts the web app online on every merge to main, at:
+# https://jerryfemi.github.io/tutee/
+#
+# It needs GitHub Pages switched on once: Settings, Pages, Source, "GitHub Actions".
+# Until then, the deploy job fails and the build job still passes.
+name: Web app
+
+on:
+  push:
+    branches: [main]
+  # The "Run workflow" button, to put main online again.
+  workflow_dispatch:
+  # Checks a change to this file before it is merged.
+  pull_request:
+    paths: ['.github/workflows/web.yml']
+
+permissions:
+  contents: read
+
+# A newer merge replaces a build that is still running.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          channel: stable
+          flutter-version: 3.47.2
+          cache: true
+
+      - run: flutter pub get --enforce-lockfile
+
+      # The site lives in a folder named after the repository.
+      - run: >-
+          flutter build web --release --no-web-resources-cdn
+          --base-href "/${{ github.event.repository.name }}/"
+          --build-number=${{ github.run_number }}
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/web
+
+  deploy:
+    # Only main goes online. A pull request only checks the build.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
