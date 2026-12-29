@@ -114,6 +114,16 @@ abstract class LessonRun with _$LessonRun {
     return parts;
   }
 
+  /// Whether the learner is right between phase [phases] and the one after it:
+  /// everything up to there was tried, and nothing after it.
+  bool isBreakAfter(Lesson lesson, {required int phases}) {
+    if (lesson.phaseSizes.length <= phases) return false;
+    final end = lesson.phaseSizes.take(phases).fold(0, (sum, n) => sum + n);
+    bool tried(Exercise e) => doneIds.contains(e.id) || missedIds.contains(e.id);
+    return lesson.exercises.take(end).every(tried) &&
+        !lesson.exercises.skip(end).any(tried);
+  }
+
   /// Percent right first time, from 0 to 100. Cards, speaking and skipped
   /// drills don't count. Null when nothing was left to score.
   int? score(Lesson lesson) {
