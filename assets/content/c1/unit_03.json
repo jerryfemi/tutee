@@ -1,0 +1,3008 @@
+{
+  "id": "c1-u03",
+  "level": "C1",
+  "number": 3,
+  "title": "Academic reading",
+  "summary": "Read a serious text, follow its reasoning, test its proof, and sum it up in your own words.",
+  "goals": [
+    "Say what a text is about and what its author defends",
+    "Judge the proof: samples, bias, causes",
+    "Follow a line of reasoning: de ce fait, à l'inverse, à savoir",
+    "Read between the lines",
+    "Write a short, faithful summary"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u03-l1",
+      "title": "What it's about",
+      "topic": "Presenting a text",
+      "outcome": "You can say what a text deals with and what its author defends.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-these",
+          "type": "word",
+          "french": "Une thèse",
+          "english": "A central claim / A doctoral thesis",
+          "pronunciation": "ewn TEHZ",
+          "audio": "assets/audio/c1/u03/une_these.mp3",
+          "note": "The idea that a text defends. Also the long work at the end of a doctorate.",
+          "exampleFrench": "Sa thèse est originale.",
+          "exampleEnglish": "Her central claim is original."
+        },
+        {
+          "id": "un-ouvrage",
+          "type": "word",
+          "french": "Un ouvrage",
+          "english": "A work / A book",
+          "pronunciation": "uhn noo-VRAZH",
+          "audio": "assets/audio/c1/u03/un_ouvrage.mp3",
+          "note": "The formal livre. Also a building or a piece of handwork.",
+          "exampleFrench": "C'est un ouvrage de référence.",
+          "exampleEnglish": "It's a standard work."
+        },
+        {
+          "id": "un-extrait",
+          "type": "word",
+          "french": "Un extrait",
+          "english": "An extract",
+          "pronunciation": "uhn nek-STREH",
+          "audio": "assets/audio/c1/u03/un_extrait.mp3",
+          "note": "From a book, a film or a song. Also: extrait de vanille.",
+          "exampleFrench": "Lisez cet extrait.",
+          "exampleEnglish": "Read this extract."
+        },
+        {
+          "id": "un-chapitre",
+          "type": "word",
+          "french": "Un chapitre",
+          "english": "A chapter",
+          "pronunciation": "uhn sha-PEETR",
+          "audio": "assets/audio/c1/u03/un_chapitre.mp3",
+          "note": "Avoir voix au chapitre: to have a say.",
+          "exampleFrench": "Le dernier chapitre est le meilleur.",
+          "exampleEnglish": "The last chapter is the best."
+        },
+        {
+          "id": "un-sommaire",
+          "type": "word",
+          "french": "Un sommaire",
+          "english": "A table of contents",
+          "pronunciation": "uhn so-MEHR",
+          "audio": "assets/audio/c1/u03/un_sommaire.mp3",
+          "note": "A false friend: \"a summary\" is un résumé.",
+          "exampleFrench": "Regarde d'abord le sommaire.",
+          "exampleEnglish": "Look at the table of contents first."
+        },
+        {
+          "id": "porter-sur",
+          "type": "phrase",
+          "french": "Porter sur",
+          "english": "To be about / To deal with",
+          "verb": "porter",
+          "pronunciation": "por-TAY sewr",
+          "audio": "assets/audio/c1/u03/porter_sur.mp3",
+          "note": "For a text, a study or a question.",
+          "exampleFrench": "L'article porte sur le sommeil.",
+          "exampleEnglish": "The article is about sleep."
+        },
+        {
+          "id": "traiter-de",
+          "type": "phrase",
+          "french": "Traiter de",
+          "english": "To deal with (a topic)",
+          "verb": "traiter",
+          "pronunciation": "treh-TAY duh",
+          "audio": "assets/audio/c1/u03/traiter_de.mp3",
+          "note": "But traiter quelqu'un d'idiot is to call them an idiot.",
+          "exampleFrench": "Ce livre traite de l'exil.",
+          "exampleEnglish": "This book deals with exile."
+        },
+        {
+          "id": "selon-lauteur",
+          "type": "phrase",
+          "french": "Selon l'auteur",
+          "english": "According to the author",
+          "pronunciation": "suh-lohn loh-TUHR",
+          "audio": "assets/audio/c1/u03/selon_lauteur.mp3",
+          "note": "Shows that the idea isn't yours. Vital in a summary!",
+          "exampleFrench": "Selon l'auteur, c'est un mythe.",
+          "exampleEnglish": "According to the author, it's a myth."
+        },
+        {
+          "id": "feuilleter",
+          "type": "word",
+          "french": "Feuilleter",
+          "english": "To leaf through",
+          "verb": "feuilleter",
+          "pronunciation": "fuh-yuh-TAY",
+          "audio": "assets/audio/c1/u03/feuilleter.mp3",
+          "note": "From la feuille, the leaf or the sheet. La pâte feuilletée: puff pastry.",
+          "exampleFrench": "J'ai feuilleté la revue.",
+          "exampleEnglish": "I leafed through the journal."
+        },
+        {
+          "id": "un-specialiste",
+          "type": "word",
+          "french": "Un spécialiste",
+          "english": "A specialist / An expert",
+          "pronunciation": "uhn spay-sya-LEEST",
+          "audio": "assets/audio/c1/u03/un_specialiste.mp3",
+          "note": "The same word for a woman: une spécialiste.",
+          "exampleFrench": "C'est une spécialiste du cerveau.",
+          "exampleEnglish": "She's an expert on the brain."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u03-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Jeter l'éponge": "To throw in the towel",
+            "Tourner autour du pot": "To beat about the bush",
+            "Couper les cheveux en quatre": "To split hairs",
+            "Une problématique": "A central question",
+            "Une citation": "A quotation",
+            "Démontrer": "To show clearly"
+          }
+        },
+        {
+          "id": "c1-u03-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she say about her boss?",
+          "french": "Il ne dit jamais les choses clairement. Il tourne autour du pot pendant une heure !",
+          "answer": "He isn't direct",
+          "options": [
+            "He's lazy",
+            "He isn't direct",
+            "He's generous"
+          ],
+          "itemId": "autour-du-pot",
+          "audio": "assets/audio/c1/u03/il_ne_dit_jamais_les_choses_clairement_il_tourne_autour_du_pot.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e3",
+          "type": "fillGap",
+          "prompt": "Ne cherche pas ___ à quatorze heures, la réponse est simple.",
+          "answer": "midi",
+          "options": [
+            "midi",
+            "minuit",
+            "lundi"
+          ],
+          "itemId": "midi-a-quatorze-heures"
+        },
+        {
+          "id": "c1-u03-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"La thèse de ce livre : le progrès ne rend pas heureux.\" What is \"la thèse\"?",
+          "answer": "What the author defends",
+          "options": [
+            "What the author defends",
+            "The title",
+            "The price"
+          ],
+          "itemId": "une-these"
+        },
+        {
+          "id": "c1-u03-l1-e5",
+          "type": "wordCard",
+          "itemId": "une-these"
+        },
+        {
+          "id": "c1-u03-l1-e6",
+          "type": "shadowing",
+          "french": "Une thèse",
+          "itemId": "une-these",
+          "audio": "assets/audio/c1/u03/une_these.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-ouvrage"
+        },
+        {
+          "id": "c1-u03-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-extrait"
+        },
+        {
+          "id": "c1-u03-l1-e9",
+          "type": "shadowing",
+          "french": "Un extrait",
+          "itemId": "un-extrait",
+          "audio": "assets/audio/c1/u03/un_extrait.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-chapitre"
+        },
+        {
+          "id": "c1-u03-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-sommaire"
+        },
+        {
+          "id": "c1-u03-l1-e12",
+          "type": "shadowing",
+          "french": "Un sommaire",
+          "itemId": "un-sommaire",
+          "audio": "assets/audio/c1/u03/un_sommaire.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e13",
+          "type": "wordCard",
+          "itemId": "porter-sur"
+        },
+        {
+          "id": "c1-u03-l1-e14",
+          "type": "wordCard",
+          "itemId": "traiter-de"
+        },
+        {
+          "id": "c1-u03-l1-e15",
+          "type": "shadowing",
+          "french": "Traiter de",
+          "itemId": "traiter-de",
+          "audio": "assets/audio/c1/u03/traiter_de.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e16",
+          "type": "wordCard",
+          "itemId": "selon-lauteur"
+        },
+        {
+          "id": "c1-u03-l1-e17",
+          "type": "wordCard",
+          "itemId": "feuilleter"
+        },
+        {
+          "id": "c1-u03-l1-e18",
+          "type": "shadowing",
+          "french": "Feuilleter",
+          "itemId": "feuilleter",
+          "audio": "assets/audio/c1/u03/feuilleter.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e19",
+          "type": "wordCard",
+          "itemId": "un-specialiste"
+        },
+        {
+          "id": "c1-u03-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the study about?",
+          "french": "Cette étude porte sur la mémoire des enfants de six à dix ans.",
+          "answer": "Children's memory",
+          "options": [
+            "Children's games",
+            "Old age",
+            "Children's memory"
+          ],
+          "itemId": "porter-sur",
+          "audio": "assets/audio/c1/u03/cette_etude_porte_sur_la_memoire_des_enfants_de_six_a_dix_ans.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une thèse": "A central claim",
+            "Un ouvrage": "A work, a book",
+            "Un sommaire": "A table of contents",
+            "Feuilleter": "To leaf through",
+            "Traiter de": "To deal with"
+          }
+        },
+        {
+          "id": "c1-u03-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Which part of a book tells you what's on page 80, without opening page 80?",
+          "answer": "Le sommaire",
+          "options": [
+            "L'extrait",
+            "Le sommaire",
+            "La thèse"
+          ],
+          "itemId": "un-sommaire"
+        },
+        {
+          "id": "c1-u03-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Did he read the whole book?",
+          "french": "Franchement, je l'ai seulement feuilleté dans le train. Les images sont belles.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "feuilleter",
+          "audio": "assets/audio/c1/u03/franchement_je_lai_seulement_feuillete_dans_le_train_les_images_sont.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Selon l'auteur, les écrans rendent plus curieux.\" Whose idea is it?",
+          "answer": "The author's",
+          "options": [
+            "Everybody's",
+            "Mine",
+            "The author's"
+          ],
+          "itemId": "selon-lauteur"
+        },
+        {
+          "id": "c1-u03-l1-e25",
+          "type": "match",
+          "prompt": "Match the part to the whole.",
+          "pairs": {
+            "Un chapitre": "un livre",
+            "Une scène": "un film",
+            "Un extrait": "un morceau choisi",
+            "Un sommaire": "une liste de titres"
+          },
+          "itemId": "un-extrait"
+        },
+        {
+          "id": "c1-u03-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Which chapter should they read?",
+          "french": "Pour jeudi, vous lirez le troisième chapitre, celui qui parle de l'esclavage.",
+          "answer": "The third",
+          "options": [
+            "The third",
+            "The first",
+            "All of them"
+          ],
+          "itemId": "un-chapitre",
+          "audio": "assets/audio/c1/u03/pour_jeudi_vous_lirez_le_troisieme_chapitre_celui_qui_parle_de.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un extrait",
+            "Un spécialiste",
+            "Un chapitre",
+            "Un ouvrage"
+          ],
+          "answer": "Un spécialiste",
+          "why": "The others are things to read.",
+          "itemId": "un-specialiste"
+        },
+        {
+          "id": "c1-u03-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Son nouvel ouvrage vient de paraître.\" What has the writer done?",
+          "answer": "Published a book",
+          "options": [
+            "Built a house",
+            "Published a book",
+            "Lost a page"
+          ],
+          "itemId": "un-ouvrage"
+        },
+        {
+          "id": "c1-u03-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the novel deal with?",
+          "french": "Le roman traite de la solitude dans les grandes villes, avec beaucoup d'humour.",
+          "answer": "Loneliness",
+          "options": [
+            "Traffic",
+            "Friendship",
+            "Loneliness"
+          ],
+          "itemId": "traiter-de",
+          "audio": "assets/audio/c1/u03/le_roman_traite_de_la_solitude_dans_les_grandes_villes_avec_beaucoup.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e30",
+          "type": "fillGap",
+          "prompt": "Cet article ___ sur les langues en danger.",
+          "answer": "porte",
+          "options": [
+            "feuillette",
+            "traite",
+            "porte"
+          ],
+          "itemId": "porter-sur"
+        },
+        {
+          "id": "c1-u03-l1-e31",
+          "type": "buildSentence",
+          "english": "According to the author, boredom makes children more creative.",
+          "tiles": [
+            "selon",
+            "l'auteur",
+            "créatifs",
+            "les",
+            "l'ennui",
+            "enfants",
+            "rend",
+            "plus"
+          ],
+          "answer": "Selon l'auteur, l'ennui rend les enfants plus créatifs.",
+          "alsoCorrect": [
+            "L'ennui rend les enfants plus créatifs, selon l'auteur."
+          ],
+          "itemId": "selon-lauteur"
+        },
+        {
+          "id": "c1-u03-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Le premier chapitre traitent de la méthode.",
+          "answer": "Le premier chapitre traite de la méthode.",
+          "options": [
+            "traite",
+            "traites",
+            "traiter"
+          ],
+          "why": "One chapter: il traite. It sounds the same.",
+          "itemId": "traiter-de"
+        },
+        {
+          "id": "c1-u03-l1-e33",
+          "type": "fillGap",
+          "prompt": "Avant d'acheter un livre, je regarde le ___.",
+          "answer": "sommaire",
+          "options": [
+            "résultat",
+            "spécialiste",
+            "sommaire"
+          ],
+          "itemId": "un-sommaire"
+        },
+        {
+          "id": "c1-u03-l1-e34",
+          "type": "translate",
+          "english": "Read this extract. (formal)",
+          "answer": "Lisez cet extrait.",
+          "itemId": "un-extrait"
+        },
+        {
+          "id": "c1-u03-l1-e35",
+          "type": "buildSentence",
+          "english": "She defends a central claim that surprises all the experts. (use thèse)",
+          "tiles": [
+            "une",
+            "étonne",
+            "les",
+            "spécialistes",
+            "elle",
+            "tous",
+            "qui",
+            "thèse",
+            "défend"
+          ],
+          "answer": "Elle défend une thèse qui étonne tous les spécialistes.",
+          "itemId": "une-these"
+        },
+        {
+          "id": "c1-u03-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "C'est l'ouvrage le plus connus de cet auteur.",
+          "answer": "C'est l'ouvrage le plus connu de cet auteur.",
+          "options": [
+            "connu",
+            "connue",
+            "connaît"
+          ],
+          "why": "One work, un ouvrage: connu. It sounds the same.",
+          "itemId": "un-ouvrage"
+        },
+        {
+          "id": "c1-u03-l1-e37",
+          "type": "fillGap",
+          "prompt": "J'ai demandé l'avis d'un ___ du climat.",
+          "answer": "spécialiste",
+          "options": [
+            "chapitre",
+            "extrait",
+            "spécialiste"
+          ],
+          "itemId": "un-specialiste"
+        },
+        {
+          "id": "c1-u03-l1-e38",
+          "type": "buildSentence",
+          "english": "I leafed through the journal without finding the article.",
+          "tiles": [
+            "l'article",
+            "sans",
+            "revue",
+            "trouver",
+            "la",
+            "j'ai",
+            "feuilleté"
+          ],
+          "answer": "J'ai feuilleté la revue sans trouver l'article.",
+          "itemId": "feuilleter"
+        },
+        {
+          "id": "c1-u03-l1-e39",
+          "type": "translate",
+          "english": "The last chapter is the best.",
+          "answer": "Le dernier chapitre est le meilleur.",
+          "alsoCorrect": [
+            "Le meilleur chapitre est le dernier."
+          ],
+          "itemId": "un-chapitre"
+        },
+        {
+          "id": "c1-u03-l1-e40",
+          "type": "dictation",
+          "answer": "L'ouvrage porte sur l'exil.",
+          "itemId": "porter-sur",
+          "audio": "assets/audio/c1/u03/louvrage_porte_sur_lexil.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Sa thèse est originale, mais discutable.",
+          "itemId": "une-these",
+          "audio": "assets/audio/c1/u03/sa_these_est_originale_mais_discutable.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e42",
+          "type": "sayIt",
+          "english": "The article is about sleep. (use porter)",
+          "answer": "L'article porte sur le sommeil.",
+          "itemId": "porter-sur"
+        },
+        {
+          "id": "c1-u03-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un ouvrage de référence.",
+          "itemId": "un-ouvrage",
+          "audio": "assets/audio/c1/u03/cest_un_ouvrage_de_reference.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e44",
+          "type": "sayIt",
+          "english": "Look at the table of contents first. (to a friend)",
+          "answer": "Regarde d'abord le sommaire.",
+          "alsoCorrect": [
+            "Regarde le sommaire d'abord.",
+            "D'abord, regarde le sommaire."
+          ],
+          "itemId": "un-sommaire"
+        },
+        {
+          "id": "c1-u03-l1-e45",
+          "type": "sayIt",
+          "english": "According to the author, it's a myth.",
+          "answer": "Selon l'auteur, c'est un mythe.",
+          "alsoCorrect": [
+            "C'est un mythe, selon l'auteur."
+          ],
+          "itemId": "selon-lauteur"
+        },
+        {
+          "id": "c1-u03-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais vous lire un court extrait.",
+          "itemId": "un-extrait",
+          "audio": "assets/audio/c1/u03/je_voudrais_vous_lire_un_court_extrait.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e47",
+          "type": "sayIt",
+          "english": "She's an expert on the brain. (use spécialiste)",
+          "answer": "C'est une spécialiste du cerveau.",
+          "alsoCorrect": [
+            "Elle est spécialiste du cerveau."
+          ],
+          "itemId": "un-specialiste"
+        },
+        {
+          "id": "c1-u03-l1-e48",
+          "type": "sayIt",
+          "english": "Present a book you know: its subject, its central claim, and what you think of it.",
+          "answer": "Cet ouvrage porte sur… Selon l'auteur, …",
+          "itemId": "traiter-de"
+        },
+        {
+          "id": "c1-u03-l1-e49",
+          "type": "dictation",
+          "answer": "J'ai feuilleté chaque chapitre.",
+          "itemId": "feuilleter",
+          "audio": "assets/audio/c1/u03/jai_feuillete_chaque_chapitre.mp3"
+        },
+        {
+          "id": "c1-u03-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Avoir voix au chapitre\" in a family. What does it mean?",
+          "answer": "To have a say",
+          "options": [
+            "To write a book",
+            "To have a say",
+            "To read aloud"
+          ],
+          "itemId": "un-chapitre"
+        },
+        {
+          "id": "c1-u03-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une thèse": "A central claim",
+            "Un ouvrage": "A work, a book",
+            "Un extrait": "An extract",
+            "Un sommaire": "A table of contents",
+            "Porter sur": "To be about",
+            "Traiter de": "To deal with",
+            "Selon l'auteur": "According to the author",
+            "Un spécialiste": "An expert"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u03-l2",
+      "title": "Where's the proof?",
+      "topic": "Judging the evidence",
+      "outcome": "You can say how a study was done and where it is weak.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "mener",
+          "type": "word",
+          "french": "Mener",
+          "english": "To carry out / To lead",
+          "verb": "mener",
+          "pronunciation": "muh-NAY",
+          "audio": "assets/audio/c1/u03/mener.mp3",
+          "note": "Mener une étude, une enquête, une vie tranquille.",
+          "exampleFrench": "Ils ont mené l'étude à Lille.",
+          "exampleEnglish": "They carried out the study in Lille."
+        },
+        {
+          "id": "une-enquete",
+          "type": "word",
+          "french": "Une enquête",
+          "english": "A survey / An investigation",
+          "pronunciation": "ewn nahn-KEHT",
+          "audio": "assets/audio/c1/u03/une_enquete.mp3",
+          "note": "By researchers, journalists or the police.",
+          "exampleFrench": "L'enquête a duré deux ans.",
+          "exampleEnglish": "The survey lasted two years."
+        },
+        {
+          "id": "un-echantillon",
+          "type": "word",
+          "french": "Un échantillon",
+          "english": "A sample",
+          "pronunciation": "uhn nay-shahn-tee-YOHN",
+          "audio": "assets/audio/c1/u03/un_echantillon.mp3",
+          "note": "Of people, of perfume, of fabric.",
+          "exampleFrench": "L'échantillon est trop petit.",
+          "exampleEnglish": "The sample is too small."
+        },
+        {
+          "id": "mettre-en-evidence",
+          "type": "phrase",
+          "french": "Mettre en évidence",
+          "english": "To bring out / To highlight",
+          "verb": "mettre",
+          "pronunciation": "mehtr ahn nay-vee-DAHNSS",
+          "audio": "assets/audio/c1/u03/mettre_en_evidence.mp3",
+          "note": "A finding, or a vase on a table.",
+          "exampleFrench": "L'étude met en évidence un danger.",
+          "exampleEnglish": "The study highlights a danger."
+        },
+        {
+          "id": "etayer",
+          "type": "word",
+          "french": "Étayer",
+          "english": "To back up / To support",
+          "verb": "étayer",
+          "pronunciation": "ay-teh-YAY",
+          "audio": "assets/audio/c1/u03/etayer.mp3",
+          "note": "From building: un étai is a prop that holds up a wall.",
+          "exampleFrench": "Il faut étayer cette idée.",
+          "exampleEnglish": "This idea needs backing up."
+        },
+        {
+          "id": "refuter",
+          "type": "word",
+          "french": "Réfuter",
+          "english": "To refute / To disprove",
+          "verb": "réfuter",
+          "pronunciation": "ray-few-TAY",
+          "audio": "assets/audio/c1/u03/refuter.mp3",
+          "note": "Stronger than contredire: with proof.",
+          "exampleFrench": "Elle réfute cette théorie.",
+          "exampleEnglish": "She refutes this theory."
+        },
+        {
+          "id": "un-biais",
+          "type": "word",
+          "french": "Un biais",
+          "english": "A bias",
+          "pronunciation": "uhn BYEH",
+          "audio": "assets/audio/c1/u03/un_biais.mp3",
+          "note": "Also: par le biais de, by means of.",
+          "exampleFrench": "Attention aux biais !",
+          "exampleEnglish": "Watch out for bias!"
+        },
+        {
+          "id": "un-facteur",
+          "type": "word",
+          "french": "Un facteur",
+          "english": "A factor",
+          "pronunciation": "uhn fak-TUHR",
+          "audio": "assets/audio/c1/u03/un_facteur.mp3",
+          "note": "Also the postman!",
+          "exampleFrench": "L'âge est un facteur important.",
+          "exampleEnglish": "Age is an important factor."
+        },
+        {
+          "id": "issu-de",
+          "type": "phrase",
+          "french": "Être issu de",
+          "english": "To come from / To stem from",
+          "verb": "être",
+          "pronunciation": "eh-tree-SEW duh",
+          "audio": "assets/audio/c1/u03/etre_issu_de.mp3",
+          "note": "For figures, families and ideas.",
+          "exampleFrench": "Ces chiffres sont issus d'une enquête.",
+          "exampleEnglish": "These figures come from a survey."
+        },
+        {
+          "id": "une-correlation",
+          "type": "word",
+          "french": "Une corrélation",
+          "english": "A correlation",
+          "pronunciation": "ewn ko-ray-la-SYOHN",
+          "audio": "assets/audio/c1/u03/une_correlation.mp3",
+          "note": "Two things move together. It doesn't prove that one causes the other!",
+          "exampleFrench": "La corrélation est faible.",
+          "exampleEnglish": "The correlation is weak."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u03-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un ouvrage": "A work, a book",
+            "Feuilleter": "To leaf through",
+            "Un sommaire": "A table of contents",
+            "Traiter de": "To deal with",
+            "Une hypothèse": "A hypothesis",
+            "Constater": "To note, to observe"
+          }
+        },
+        {
+          "id": "c1-u03-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the teacher ask for?",
+          "french": "Je ne vous demande pas de tout lire : un extrait de deux pages suffira.",
+          "answer": "Two pages",
+          "options": [
+            "A film",
+            "The whole book",
+            "Two pages"
+          ],
+          "itemId": "un-extrait",
+          "audio": "assets/audio/c1/u03/je_ne_vous_demande_pas_de_tout_lire_un_extrait_de_deux_pages_suffira.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "L'étude portent sur les adolescents.",
+          "answer": "L'étude porte sur les adolescents.",
+          "options": [
+            "porte",
+            "portes",
+            "porter"
+          ],
+          "why": "One study: elle porte. It sounds the same.",
+          "itemId": "porter-sur"
+        },
+        {
+          "id": "c1-u03-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Ils ont interrogé un échantillon de mille personnes.\" What is \"un échantillon\"?",
+          "answer": "A small part of the whole",
+          "options": [
+            "A town",
+            "A small part of the whole",
+            "A question"
+          ],
+          "itemId": "un-echantillon"
+        },
+        {
+          "id": "c1-u03-l2-e5",
+          "type": "wordCard",
+          "itemId": "mener"
+        },
+        {
+          "id": "c1-u03-l2-e6",
+          "type": "shadowing",
+          "french": "Mener",
+          "itemId": "mener",
+          "audio": "assets/audio/c1/u03/mener.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e7",
+          "type": "wordCard",
+          "itemId": "une-enquete"
+        },
+        {
+          "id": "c1-u03-l2-e8",
+          "type": "wordCard",
+          "itemId": "un-echantillon"
+        },
+        {
+          "id": "c1-u03-l2-e9",
+          "type": "shadowing",
+          "french": "Un échantillon",
+          "itemId": "un-echantillon",
+          "audio": "assets/audio/c1/u03/un_echantillon.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e10",
+          "type": "wordCard",
+          "itemId": "mettre-en-evidence"
+        },
+        {
+          "id": "c1-u03-l2-e11",
+          "type": "wordCard",
+          "itemId": "etayer"
+        },
+        {
+          "id": "c1-u03-l2-e12",
+          "type": "shadowing",
+          "french": "Étayer",
+          "itemId": "etayer",
+          "audio": "assets/audio/c1/u03/etayer.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e13",
+          "type": "wordCard",
+          "itemId": "refuter"
+        },
+        {
+          "id": "c1-u03-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-biais"
+        },
+        {
+          "id": "c1-u03-l2-e15",
+          "type": "shadowing",
+          "french": "Un biais",
+          "itemId": "un-biais",
+          "audio": "assets/audio/c1/u03/un_biais.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-facteur"
+        },
+        {
+          "id": "c1-u03-l2-e17",
+          "type": "wordCard",
+          "itemId": "issu-de"
+        },
+        {
+          "id": "c1-u03-l2-e18",
+          "type": "shadowing",
+          "french": "Être issu de",
+          "itemId": "issu-de",
+          "audio": "assets/audio/c1/u03/etre_issu_de.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e19",
+          "type": "wordCard",
+          "itemId": "une-correlation"
+        },
+        {
+          "id": "c1-u03-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where was the study done?",
+          "french": "L'équipe a mené cette étude dans douze écoles de la région.",
+          "answer": "In twelve schools",
+          "options": [
+            "At home",
+            "In hospitals",
+            "In twelve schools"
+          ],
+          "itemId": "mener",
+          "audio": "assets/audio/c1/u03/lequipe_a_mene_cette_etude_dans_douze_ecoles_de_la_region.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un échantillon": "A sample",
+            "Mettre en évidence": "To highlight",
+            "Étayer": "To back up",
+            "Un biais": "A bias",
+            "Une corrélation": "A correlation"
+          }
+        },
+        {
+          "id": "c1-u03-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Only happy customers answered the questions. What is the problem?",
+          "answer": "Il y a un biais.",
+          "options": [
+            "Il y a un biais.",
+            "Il y a un chapitre.",
+            "Il y a un facteur."
+          ],
+          "itemId": "un-biais"
+        },
+        {
+          "id": "c1-u03-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the new study do to the old theory?",
+          "french": "En trois pages et deux expériences, elle réfute une théorie vieille de cinquante ans.",
+          "answer": "It proves it wrong",
+          "options": [
+            "It copies it",
+            "It supports it",
+            "It proves it wrong"
+          ],
+          "itemId": "refuter",
+          "audio": "assets/audio/c1/u03/en_trois_pages_et_deux_experiences_elle_refute_une_theorie_vieille_de.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Ice cream sales and drownings both go up in July. Does ice cream make people drown?",
+          "answer": "Non, c'est une corrélation.",
+          "options": [
+            "Oui, c'est la cause.",
+            "Non, c'est une corrélation."
+          ],
+          "itemId": "une-correlation"
+        },
+        {
+          "id": "c1-u03-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Mener": "une enquête.",
+            "Étayer": "une thèse avec des preuves.",
+            "Mettre en évidence": "un problème caché.",
+            "Être issu": "d'une famille modeste."
+          },
+          "itemId": "etayer"
+        },
+        {
+          "id": "c1-u03-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the research bring out?",
+          "french": "Leurs travaux mettent en évidence le rôle du père dans l'apprentissage de la lecture.",
+          "answer": "The father's role",
+          "options": [
+            "The father's role",
+            "The price of books",
+            "The school's role"
+          ],
+          "itemId": "mettre-en-evidence",
+          "audio": "assets/audio/c1/u03/leurs_travaux_mettent_en_evidence_le_role_du_pere_dans_lapprentissage.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Mener",
+            "Un facteur",
+            "Réfuter",
+            "Étayer"
+          ],
+          "answer": "Un facteur",
+          "why": "The others are verbs.",
+          "itemId": "un-facteur"
+        },
+        {
+          "id": "c1-u03-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il est issu d'une famille de musiciens.\" What do you learn?",
+          "answer": "His background",
+          "options": [
+            "His background",
+            "His job",
+            "His age"
+          ],
+          "itemId": "issu-de"
+        },
+        {
+          "id": "c1-u03-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Who is carrying out the survey?",
+          "french": "Une journaliste mène l'enquête depuis six mois, et personne ne veut lui parler.",
+          "answer": "A journalist",
+          "options": [
+            "A student",
+            "The police",
+            "A journalist"
+          ],
+          "itemId": "une-enquete",
+          "audio": "assets/audio/c1/u03/une_journaliste_mene_lenquete_depuis_six_mois_et_personne_ne_veut_lui.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e30",
+          "type": "fillGap",
+          "prompt": "Le manque de sommeil est un ___ de stress.",
+          "answer": "facteur",
+          "options": [
+            "facteur",
+            "biais",
+            "chapitre"
+          ],
+          "itemId": "un-facteur"
+        },
+        {
+          "id": "c1-u03-l2-e31",
+          "type": "buildSentence",
+          "english": "The researchers carried out a survey of two thousand families. (use auprès de)",
+          "tiles": [
+            "familles",
+            "mille",
+            "de",
+            "les",
+            "enquête",
+            "ont",
+            "auprès",
+            "deux",
+            "une",
+            "chercheurs",
+            "mené"
+          ],
+          "answer": "Les chercheurs ont mené une enquête auprès de deux mille familles.",
+          "itemId": "une-enquete"
+        },
+        {
+          "id": "c1-u03-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ces données sont issus d'un hôpital de Lyon.",
+          "answer": "Ces données sont issues d'un hôpital de Lyon.",
+          "options": [
+            "issues",
+            "issue",
+            "tissus"
+          ],
+          "why": "Les données is feminine plural: issues. It sounds the same.",
+          "itemId": "issu-de"
+        },
+        {
+          "id": "c1-u03-l2-e33",
+          "type": "fillGap",
+          "prompt": "Douze personnes ? Votre ___ est bien trop petit.",
+          "answer": "échantillon",
+          "options": [
+            "corrélation",
+            "échantillon",
+            "enquête"
+          ],
+          "itemId": "un-echantillon"
+        },
+        {
+          "id": "c1-u03-l2-e34",
+          "type": "translate",
+          "english": "She refutes this theory.",
+          "answer": "Elle réfute cette théorie.",
+          "itemId": "refuter"
+        },
+        {
+          "id": "c1-u03-l2-e35",
+          "type": "buildSentence",
+          "english": "You need to back up your claim with recent figures. (polite, use étayer)",
+          "tiles": [
+            "récents",
+            "votre",
+            "vous",
+            "des",
+            "chiffres",
+            "avec",
+            "étayer",
+            "devez",
+            "thèse"
+          ],
+          "answer": "Vous devez étayer votre thèse avec des chiffres récents.",
+          "itemId": "etayer"
+        },
+        {
+          "id": "c1-u03-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "L'étude mets en évidence un vrai danger.",
+          "answer": "L'étude met en évidence un vrai danger.",
+          "options": [
+            "mais",
+            "mettre",
+            "met"
+          ],
+          "why": "One study: elle met. It sounds the same.",
+          "itemId": "mettre-en-evidence"
+        },
+        {
+          "id": "c1-u03-l2-e37",
+          "type": "fillGap",
+          "prompt": "Qui a payé l'étude ? Il y a peut-être un ___.",
+          "answer": "biais",
+          "options": [
+            "biais",
+            "échantillon",
+            "extrait"
+          ],
+          "itemId": "un-biais"
+        },
+        {
+          "id": "c1-u03-l2-e38",
+          "type": "buildSentence",
+          "english": "A correlation doesn't prove that there is a cause. (use il y a)",
+          "tiles": [
+            "qu'il",
+            "a",
+            "une",
+            "une",
+            "pas",
+            "corrélation",
+            "y",
+            "prouve",
+            "cause",
+            "ne"
+          ],
+          "answer": "Une corrélation ne prouve pas qu'il y a une cause.",
+          "itemId": "une-correlation"
+        },
+        {
+          "id": "c1-u03-l2-e39",
+          "type": "translate",
+          "english": "They carried out the study in Lille.",
+          "answer": "Ils ont mené l'étude à Lille.",
+          "alsoCorrect": [
+            "Elles ont mené l'étude à Lille.",
+            "Ils ont fait l'étude à Lille."
+          ],
+          "itemId": "mener"
+        },
+        {
+          "id": "c1-u03-l2-e40",
+          "type": "dictation",
+          "answer": "L'enquête met en évidence plusieurs facteurs.",
+          "itemId": "un-facteur",
+          "audio": "assets/audio/c1/u03/lenquete_met_en_evidence_plusieurs_facteurs.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'échantillon n'est pas assez varié.",
+          "itemId": "un-echantillon",
+          "audio": "assets/audio/c1/u03/lechantillon_nest_pas_assez_varie.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e42",
+          "type": "sayIt",
+          "english": "The study highlights a danger.",
+          "answer": "L'étude met en évidence un danger.",
+          "itemId": "mettre-en-evidence"
+        },
+        {
+          "id": "c1-u03-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vos arguments sont faciles à réfuter.",
+          "itemId": "refuter",
+          "audio": "assets/audio/c1/u03/vos_arguments_sont_faciles_a_refuter.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e44",
+          "type": "sayIt",
+          "english": "Watch out for bias!",
+          "answer": "Attention aux biais !",
+          "alsoCorrect": [
+            "Attention au biais !",
+            "Faites attention aux biais !"
+          ],
+          "itemId": "un-biais"
+        },
+        {
+          "id": "c1-u03-l2-e45",
+          "type": "sayIt",
+          "english": "This idea needs backing up. (use il faut)",
+          "answer": "Il faut étayer cette idée.",
+          "itemId": "etayer"
+        },
+        {
+          "id": "c1-u03-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'enquête a duré deux ans.",
+          "itemId": "une-enquete",
+          "audio": "assets/audio/c1/u03/lenquete_a_dure_deux_ans.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e47",
+          "type": "sayIt",
+          "english": "The correlation is weak.",
+          "answer": "La corrélation est faible.",
+          "itemId": "une-correlation"
+        },
+        {
+          "id": "c1-u03-l2-e48",
+          "type": "sayIt",
+          "english": "\"People who read live longer.\" Say why you believe it, or don't: who was studied, and what else could explain it?",
+          "answer": "L'échantillon… Il y a d'autres facteurs…",
+          "itemId": "mener"
+        },
+        {
+          "id": "c1-u03-l2-e49",
+          "type": "dictation",
+          "answer": "Ces chiffres sont issus d'une vieille étude.",
+          "itemId": "issu-de",
+          "audio": "assets/audio/c1/u03/ces_chiffres_sont_issus_dune_vieille_etude.mp3"
+        },
+        {
+          "id": "c1-u03-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Le facteur est passé ?\" asks your neighbour. What is she waiting for?",
+          "answer": "Her post",
+          "options": [
+            "The truth",
+            "A doctor",
+            "Her post"
+          ],
+          "itemId": "un-facteur"
+        },
+        {
+          "id": "c1-u03-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Mener une étude": "To carry out a study",
+            "Une enquête": "A survey, an investigation",
+            "Un échantillon": "A sample",
+            "Réfuter": "To disprove",
+            "Un biais": "A bias",
+            "Être issu de": "To come from",
+            "Une corrélation": "A correlation",
+            "Un facteur": "A factor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u03-l3",
+      "title": "From one idea to the next",
+      "topic": "Following the reasoning",
+      "outcome": "You can follow a line of reasoning and read between the lines.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-en-ressort-que",
+          "type": "phrase",
+          "french": "Il en ressort que",
+          "english": "What emerges is that",
+          "verb": "ressortir",
+          "pronunciation": "eel ahn ruh-SOR kuh",
+          "audio": "assets/audio/c1/u03/il_en_ressort_que.mp3",
+          "note": "For the result of a study or a debate.",
+          "exampleFrench": "Il en ressort que tout le monde dort mal.",
+          "exampleEnglish": "What emerges is that everyone sleeps badly."
+        },
+        {
+          "id": "a-linverse",
+          "type": "phrase",
+          "french": "À l'inverse",
+          "english": "Conversely",
+          "pronunciation": "ah lan-VEHRSS",
+          "audio": "assets/audio/c1/u03/a_linverse.mp3",
+          "note": "The same thing turned round. Inversement also works.",
+          "exampleFrench": "À l'inverse, les petits mangent trop.",
+          "exampleEnglish": "Conversely, the little ones eat too much."
+        },
+        {
+          "id": "par-ailleurs",
+          "type": "phrase",
+          "french": "Par ailleurs",
+          "english": "Furthermore / In other respects",
+          "pronunciation": "par a-YUHR",
+          "audio": "assets/audio/c1/u03/par_ailleurs.mp3",
+          "note": "Adds a different point. Not just ailleurs, elsewhere!",
+          "exampleFrench": "Par ailleurs, le coût est élevé.",
+          "exampleEnglish": "Furthermore, the cost is high."
+        },
+        {
+          "id": "a-savoir",
+          "type": "phrase",
+          "french": "À savoir",
+          "english": "Namely",
+          "pronunciation": "ah sa-VWAR",
+          "audio": "assets/audio/c1/u03/a_savoir.mp3",
+          "note": "Before the exact list.",
+          "exampleFrench": "Il reste un problème, à savoir l'argent.",
+          "exampleEnglish": "One problem remains, namely money."
+        },
+        {
+          "id": "en-loccurrence",
+          "type": "phrase",
+          "french": "En l'occurrence",
+          "english": "In this case / As it happens",
+          "pronunciation": "ahn lo-kew-RAHNSS",
+          "audio": "assets/audio/c1/u03/en_loccurrence.mp3",
+          "note": "Two c's, two r's: many French people get it wrong.",
+          "exampleFrench": "En l'occurrence, il avait raison.",
+          "exampleEnglish": "In this case, he was right."
+        },
+        {
+          "id": "de-ce-fait",
+          "type": "phrase",
+          "french": "De ce fait",
+          "english": "As a result",
+          "pronunciation": "duh suh FEH",
+          "audio": "assets/audio/c1/u03/de_ce_fait.mp3",
+          "note": "Le fait: the fact. More formal than donc.",
+          "exampleFrench": "De ce fait, l'école a fermé.",
+          "exampleEnglish": "As a result, the school closed."
+        },
+        {
+          "id": "a-priori",
+          "type": "phrase",
+          "french": "A priori",
+          "english": "On the face of it / In principle",
+          "pronunciation": "ah pree-o-REE",
+          "audio": "assets/audio/c1/u03/a_priori.mp3",
+          "note": "Before checking. Un a priori is a preconceived idea.",
+          "exampleFrench": "A priori, c'est possible.",
+          "exampleEnglish": "On the face of it, it's possible."
+        },
+        {
+          "id": "implicite",
+          "type": "word",
+          "french": "Implicite",
+          "english": "Implied / Implicit",
+          "pronunciation": "an-plee-SEET",
+          "audio": "assets/audio/c1/u03/implicite.mp3",
+          "note": "The opposite is explicite.",
+          "exampleFrench": "La critique est implicite.",
+          "exampleEnglish": "The criticism is implied."
+        },
+        {
+          "id": "en-deduire",
+          "type": "phrase",
+          "french": "En déduire que",
+          "english": "To deduce that",
+          "verb": "déduire",
+          "pronunciation": "ahn day-DWEER kuh",
+          "audio": "assets/audio/c1/u03/en_deduire_que.mp3",
+          "note": "J'en déduis, on en déduit, j'en ai déduit.",
+          "exampleFrench": "J'en déduis que tu restes.",
+          "exampleEnglish": "I deduce that you're staying."
+        },
+        {
+          "id": "un-raisonnement",
+          "type": "word",
+          "french": "Un raisonnement",
+          "english": "A line of reasoning",
+          "pronunciation": "uhn reh-zon-MAHN",
+          "audio": "assets/audio/c1/u03/un_raisonnement.mp3",
+          "note": "From la raison. Raisonner is to think logically.",
+          "exampleFrench": "Je ne suis pas votre raisonnement.",
+          "exampleEnglish": "I don't follow your reasoning."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u03-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un échantillon": "A sample",
+            "Étayer": "To back up",
+            "Réfuter": "To disprove",
+            "Mettre en évidence": "To highlight",
+            "Une thèse": "A central claim",
+            "Toutefois": "However"
+          }
+        },
+        {
+          "id": "c1-u03-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with the study?",
+          "french": "Tous les participants étaient des étudiants en médecine. C'est un sérieux biais !",
+          "answer": "Who was asked",
+          "options": [
+            "Who paid",
+            "Who was asked",
+            "When it was done"
+          ],
+          "itemId": "un-biais",
+          "audio": "assets/audio/c1/u03/tous_les_participants_etaient_des_etudiants_en_medecine_cest_un.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il faut ___ votre thèse par des exemples.",
+          "answer": "étayer",
+          "options": [
+            "étayer",
+            "réfuté",
+            "mener"
+          ],
+          "itemId": "etayer"
+        },
+        {
+          "id": "c1-u03-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il en ressort que les élèves dorment trop peu.\" What comes after \"il en ressort que\"?",
+          "answer": "The result",
+          "options": [
+            "The question",
+            "The title",
+            "The result"
+          ],
+          "itemId": "il-en-ressort-que"
+        },
+        {
+          "id": "c1-u03-l3-e5",
+          "type": "wordCard",
+          "itemId": "il-en-ressort-que"
+        },
+        {
+          "id": "c1-u03-l3-e6",
+          "type": "shadowing",
+          "french": "Il en ressort que",
+          "itemId": "il-en-ressort-que",
+          "audio": "assets/audio/c1/u03/il_en_ressort_que.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e7",
+          "type": "wordCard",
+          "itemId": "a-linverse"
+        },
+        {
+          "id": "c1-u03-l3-e8",
+          "type": "wordCard",
+          "itemId": "par-ailleurs"
+        },
+        {
+          "id": "c1-u03-l3-e9",
+          "type": "shadowing",
+          "french": "Par ailleurs",
+          "itemId": "par-ailleurs",
+          "audio": "assets/audio/c1/u03/par_ailleurs.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e10",
+          "type": "wordCard",
+          "itemId": "a-savoir"
+        },
+        {
+          "id": "c1-u03-l3-e11",
+          "type": "wordCard",
+          "itemId": "en-loccurrence"
+        },
+        {
+          "id": "c1-u03-l3-e12",
+          "type": "shadowing",
+          "french": "En l'occurrence",
+          "itemId": "en-loccurrence",
+          "audio": "assets/audio/c1/u03/en_loccurrence.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e13",
+          "type": "wordCard",
+          "itemId": "de-ce-fait"
+        },
+        {
+          "id": "c1-u03-l3-e14",
+          "type": "wordCard",
+          "itemId": "a-priori"
+        },
+        {
+          "id": "c1-u03-l3-e15",
+          "type": "shadowing",
+          "french": "A priori",
+          "itemId": "a-priori",
+          "audio": "assets/audio/c1/u03/a_priori.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e16",
+          "type": "wordCard",
+          "itemId": "implicite"
+        },
+        {
+          "id": "c1-u03-l3-e17",
+          "type": "wordCard",
+          "itemId": "en-deduire"
+        },
+        {
+          "id": "c1-u03-l3-e18",
+          "type": "shadowing",
+          "french": "En déduire que",
+          "itemId": "en-deduire",
+          "audio": "assets/audio/c1/u03/en_deduire_que.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-raisonnement"
+        },
+        {
+          "id": "c1-u03-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the one condition left?",
+          "french": "Tout est prêt, il ne manque qu'une chose, à savoir votre signature.",
+          "answer": "A signature",
+          "options": [
+            "Time",
+            "Money",
+            "A signature"
+          ],
+          "itemId": "a-savoir",
+          "audio": "assets/audio/c1/u03/tout_est_pret_il_ne_manque_quune_chose_a_savoir_votre_signature.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Il en ressort que": "What emerges is that",
+            "À l'inverse": "Conversely",
+            "De ce fait": "As a result",
+            "En déduire que": "To deduce that",
+            "A priori": "On the face of it"
+          }
+        },
+        {
+          "id": "c1-u03-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Votre fils a fait des progrès… en sport\", says the teacher. What is the criticism?",
+          "answer": "Implicite",
+          "options": [
+            "Explicite",
+            "Implicite"
+          ],
+          "itemId": "implicite"
+        },
+        {
+          "id": "c1-u03-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the detective deduce?",
+          "french": "Il y a deux tasses sur la table. J'en déduis que vous n'étiez pas seul, Monsieur.",
+          "answer": "There were two people",
+          "options": [
+            "There were two people",
+            "The man is lying about his age",
+            "The tea was cold"
+          ],
+          "itemId": "en-deduire",
+          "audio": "assets/audio/c1/u03/il_y_a_deux_tasses_sur_la_table_jen_deduis_que_vous_netiez_pas_seul.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"On accuse toujours les écrans. En l'occurrence, le coupable, c'est le café.\" What does \"en l'occurrence\" point to?",
+          "answer": "This exact case",
+          "options": [
+            "This exact case",
+            "Every case",
+            "The past"
+          ],
+          "itemId": "en-loccurrence"
+        },
+        {
+          "id": "c1-u03-l3-e25",
+          "type": "match",
+          "prompt": "Which link word? Match it to what it does.",
+          "pairs": {
+            "Par ailleurs": "ajoute un autre point",
+            "À l'inverse": "montre le contraire",
+            "De ce fait": "donne un résultat",
+            "À savoir": "précise"
+          },
+          "itemId": "par-ailleurs"
+        },
+        {
+          "id": "c1-u03-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "How do the two groups differ?",
+          "french": "Le premier groupe dort mieux avec de la musique. À l'inverse, le second a besoin de silence.",
+          "answer": "One needs music, the other silence",
+          "options": [
+            "Both need silence",
+            "One needs music, the other silence",
+            "Both need music"
+          ],
+          "itemId": "a-linverse",
+          "audio": "assets/audio/c1/u03/le_premier_groupe_dort_mieux_avec_de_la_musique_a_linverse_le_second.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Par ailleurs",
+            "À savoir",
+            "De ce fait",
+            "Un raisonnement"
+          ],
+          "answer": "Un raisonnement",
+          "why": "The others link ideas.",
+          "itemId": "un-raisonnement"
+        },
+        {
+          "id": "c1-u03-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"A priori, je serai là samedi.\" How sure is the person?",
+          "answer": "Quite sure, unless something changes",
+          "options": [
+            "Not coming",
+            "Absolutely certain",
+            "Quite sure, unless something changes"
+          ],
+          "itemId": "a-priori"
+        },
+        {
+          "id": "c1-u03-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why did the village lose its doctor?",
+          "french": "Le médecin a pris sa retraite, et personne ne l'a remplacé. De ce fait, il faut faire trente kilomètres.",
+          "answer": "Retirement",
+          "options": [
+            "A new hospital",
+            "Retirement",
+            "Illness"
+          ],
+          "itemId": "de-ce-fait",
+          "audio": "assets/audio/c1/u03/le_medecin_a_pris_sa_retraite_et_personne_ne_la_remplace_de_ce_fait.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e30",
+          "type": "fillGap",
+          "prompt": "Le Nord exporte. À l'___, le Sud importe presque tout.",
+          "answer": "inverse",
+          "options": [
+            "essentiel",
+            "inverse",
+            "occurrence"
+          ],
+          "itemId": "a-linverse"
+        },
+        {
+          "id": "c1-u03-l3-e31",
+          "type": "buildSentence",
+          "english": "What emerges is that nobody read the contract.",
+          "tiles": [
+            "il",
+            "lu",
+            "personne",
+            "en",
+            "n'a",
+            "contrat",
+            "ressort",
+            "que",
+            "le"
+          ],
+          "answer": "Il en ressort que personne n'a lu le contrat.",
+          "itemId": "il-en-ressort-que"
+        },
+        {
+          "id": "c1-u03-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'en déduit que vous êtes d'accord.",
+          "answer": "J'en déduis que vous êtes d'accord.",
+          "options": [
+            "déduire",
+            "déduisez",
+            "déduis"
+          ],
+          "why": "With je, the ending is -s: j'en déduis. It sounds the same.",
+          "itemId": "en-deduire"
+        },
+        {
+          "id": "c1-u03-l3-e33",
+          "type": "fillGap",
+          "prompt": "Le quartier est bruyant. Par ___, le loyer est élevé.",
+          "answer": "ailleurs",
+          "options": [
+            "ailleurs",
+            "exemple",
+            "contre"
+          ],
+          "itemId": "par-ailleurs"
+        },
+        {
+          "id": "c1-u03-l3-e34",
+          "type": "translate",
+          "english": "I don't follow your reasoning. (formal)",
+          "answer": "Je ne suis pas votre raisonnement.",
+          "itemId": "un-raisonnement"
+        },
+        {
+          "id": "c1-u03-l3-e35",
+          "type": "buildSentence",
+          "english": "One problem remains, namely the lack of money.",
+          "tiles": [
+            "problème",
+            "savoir",
+            "à",
+            "manque",
+            "d'argent",
+            "un",
+            "il",
+            "reste",
+            "le"
+          ],
+          "answer": "Il reste un problème, à savoir le manque d'argent.",
+          "itemId": "a-savoir"
+        },
+        {
+          "id": "c1-u03-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "En l'ocurrence, la loi est claire.",
+          "answer": "En l'occurrence, la loi est claire.",
+          "options": [
+            "l'ocurence",
+            "l'occurrence",
+            "l'occurence"
+          ],
+          "why": "Two c's and two r's: l'occurrence.",
+          "itemId": "en-loccurrence"
+        },
+        {
+          "id": "c1-u03-l3-e37",
+          "type": "fillGap",
+          "prompt": "Il n'a pas répondu à la question, mais son refus était ___.",
+          "answer": "implicite",
+          "options": [
+            "obligatoire",
+            "a priori",
+            "implicite"
+          ],
+          "itemId": "implicite"
+        },
+        {
+          "id": "c1-u03-l3-e38",
+          "type": "buildSentence",
+          "english": "The bridge is closed; as a result, the village is cut off.",
+          "tiles": [
+            "fait",
+            "isolé",
+            "pont",
+            "le",
+            "village",
+            "ce",
+            "le",
+            "fermé",
+            "est",
+            "est",
+            "de"
+          ],
+          "answer": "Le pont est fermé ; de ce fait, le village est isolé.",
+          "itemId": "de-ce-fait"
+        },
+        {
+          "id": "c1-u03-l3-e39",
+          "type": "translate",
+          "english": "On the face of it, it's possible.",
+          "answer": "A priori, c'est possible.",
+          "alsoCorrect": [
+            "C'est possible, a priori.",
+            "À priori, c'est possible."
+          ],
+          "itemId": "a-priori"
+        },
+        {
+          "id": "c1-u03-l3-e40",
+          "type": "dictation",
+          "answer": "On peut en déduire que la méthode fonctionne.",
+          "itemId": "en-deduire",
+          "audio": "assets/audio/c1/u03/on_peut_en_deduire_que_la_methode_fonctionne.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Par ailleurs, le coût est élevé.",
+          "itemId": "par-ailleurs",
+          "audio": "assets/audio/c1/u03/par_ailleurs_le_cout_est_eleve.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e42",
+          "type": "sayIt",
+          "english": "In this case, he was right.",
+          "answer": "En l'occurrence, il avait raison.",
+          "itemId": "en-loccurrence"
+        },
+        {
+          "id": "c1-u03-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Votre raisonnement est clair, mais incomplet.",
+          "itemId": "un-raisonnement",
+          "audio": "assets/audio/c1/u03/votre_raisonnement_est_clair_mais_incomplet.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e44",
+          "type": "sayIt",
+          "english": "What emerges is that everyone sleeps badly.",
+          "answer": "Il en ressort que tout le monde dort mal.",
+          "itemId": "il-en-ressort-que"
+        },
+        {
+          "id": "c1-u03-l3-e45",
+          "type": "sayIt",
+          "english": "The criticism is implied.",
+          "answer": "La critique est implicite.",
+          "itemId": "implicite"
+        },
+        {
+          "id": "c1-u03-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À l'inverse, certains préfèrent travailler la nuit.",
+          "itemId": "a-linverse",
+          "audio": "assets/audio/c1/u03/a_linverse_certains_preferent_travailler_la_nuit.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e47",
+          "type": "sayIt",
+          "english": "As a result, the school closed.",
+          "answer": "De ce fait, l'école a fermé.",
+          "alsoCorrect": [
+            "L'école a fermé, de ce fait."
+          ],
+          "itemId": "de-ce-fait"
+        },
+        {
+          "id": "c1-u03-l3-e48",
+          "type": "sayIt",
+          "english": "Your neighbour's lights have been off for three days. Reason aloud: what do you deduce, and what else is possible?",
+          "answer": "A priori, … J'en déduis que… À l'inverse, …",
+          "itemId": "a-priori"
+        },
+        {
+          "id": "c1-u03-l3-e49",
+          "type": "dictation",
+          "answer": "Il reste une question, à savoir le prix.",
+          "itemId": "a-savoir",
+          "audio": "assets/audio/c1/u03/il_reste_une_question_a_savoir_le_prix.mp3"
+        },
+        {
+          "id": "c1-u03-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il a des a priori sur les jeunes.\" What does he have?",
+          "answer": "Preconceived ideas",
+          "options": [
+            "Children",
+            "Preconceived ideas",
+            "Good reasons"
+          ],
+          "itemId": "a-priori"
+        },
+        {
+          "id": "c1-u03-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il en ressort que": "What emerges is that",
+            "À l'inverse": "Conversely",
+            "Par ailleurs": "Furthermore",
+            "À savoir": "Namely",
+            "En l'occurrence": "In this case",
+            "De ce fait": "As a result",
+            "Implicite": "Implied",
+            "Un raisonnement": "A line of reasoning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u03-l4",
+      "title": "In fifty words",
+      "topic": "Writing a summary",
+      "outcome": "You can sum up a text briefly, in your own words, and faithfully.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "synthetiser",
+          "type": "word",
+          "french": "Synthétiser",
+          "english": "To summarise / To bring together",
+          "verb": "synthétiser",
+          "pronunciation": "san-tay-tee-ZAY",
+          "audio": "assets/audio/c1/u03/synthetiser.mp3",
+          "note": "Several sources in one clear text: une synthèse.",
+          "exampleFrench": "Il faut synthétiser ces trois articles.",
+          "exampleEnglish": "These three articles must be brought together."
+        },
+        {
+          "id": "lessentiel",
+          "type": "word",
+          "french": "L'essentiel",
+          "english": "The main thing / The essentials",
+          "pronunciation": "leh-sahn-SYEL",
+          "audio": "assets/audio/c1/u03/lessentiel.mp3",
+          "note": "L'essentiel, c'est de participer: taking part is what counts.",
+          "exampleFrench": "Gardez l'essentiel.",
+          "exampleEnglish": "Keep the essentials."
+        },
+        {
+          "id": "lidee-directrice",
+          "type": "phrase",
+          "french": "L'idée directrice",
+          "english": "The guiding idea",
+          "pronunciation": "lee-day dee-rek-TREESS",
+          "audio": "assets/audio/c1/u03/lidee_directrice.mp3",
+          "note": "Every paragraph serves it. Une directrice is also a headmistress.",
+          "exampleFrench": "L'idée directrice est simple.",
+          "exampleEnglish": "The guiding idea is simple."
+        },
+        {
+          "id": "hierarchiser",
+          "type": "word",
+          "french": "Hiérarchiser",
+          "english": "To rank in order of importance",
+          "verb": "hiérarchiser",
+          "pronunciation": "yay-rar-shee-ZAY",
+          "audio": "assets/audio/c1/u03/hierarchiser.mp3",
+          "note": "The h blocks the liaison: la hiérarchie.",
+          "exampleFrench": "Hiérarchisez vos idées.",
+          "exampleEnglish": "Rank your ideas."
+        },
+        {
+          "id": "superflu",
+          "type": "word",
+          "french": "Superflu",
+          "english": "Unnecessary / Superfluous",
+          "pronunciation": "sew-pehr-FLEW",
+          "audio": "assets/audio/c1/u03/superflu.mp3",
+          "note": "Everything you can cut without loss.",
+          "exampleFrench": "Supprimez les détails superflus.",
+          "exampleEnglish": "Cut the unnecessary details."
+        },
+        {
+          "id": "fidele",
+          "type": "word",
+          "french": "Fidèle",
+          "english": "Faithful / Loyal",
+          "pronunciation": "fee-DEHL",
+          "audio": "assets/audio/c1/u03/fidele.mp3",
+          "note": "For a summary, a friend, a dog or a customer.",
+          "exampleFrench": "Ce résumé est fidèle au texte.",
+          "exampleEnglish": "This summary is faithful to the text."
+        },
+        {
+          "id": "paraphraser",
+          "type": "word",
+          "french": "Paraphraser",
+          "english": "To paraphrase",
+          "verb": "paraphraser",
+          "pronunciation": "pa-ra-fra-ZAY",
+          "audio": "assets/audio/c1/u03/paraphraser.mp3",
+          "note": "A teacher's reproach: you only repeat the text!",
+          "exampleFrench": "Expliquez sans paraphraser.",
+          "exampleEnglish": "Explain without just repeating."
+        },
+        {
+          "id": "un-mot-cle",
+          "type": "word",
+          "french": "Un mot-clé",
+          "english": "A keyword",
+          "pronunciation": "uhn moh KLAY",
+          "audio": "assets/audio/c1/u03/un_mot_cle.mp3",
+          "note": "Two of them: des mots-clés.",
+          "exampleFrench": "Notez cinq mots-clés.",
+          "exampleEnglish": "Write down five keywords."
+        },
+        {
+          "id": "concis",
+          "type": "word",
+          "french": "Concis",
+          "english": "Concise",
+          "pronunciation": "kohn-SEE",
+          "audio": "assets/audio/c1/u03/concis.mp3",
+          "note": "The feminine: concise, and you hear the z.",
+          "exampleFrench": "Soyez concis et précis.",
+          "exampleEnglish": "Be concise and precise."
+        },
+        {
+          "id": "citer",
+          "type": "word",
+          "french": "Citer",
+          "english": "To quote / To name",
+          "verb": "citer",
+          "pronunciation": "see-TAY",
+          "audio": "assets/audio/c1/u03/citer.mp3",
+          "note": "Always give the source.",
+          "exampleFrench": "Citez vos sources.",
+          "exampleEnglish": "Give your sources."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u03-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "De ce fait": "As a result",
+            "En déduire que": "To deduce that",
+            "Par ailleurs": "Furthermore",
+            "À savoir": "Namely",
+            "Un échantillon": "A sample",
+            "Un spécialiste": "An expert"
+          }
+        },
+        {
+          "id": "c1-u03-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the good news?",
+          "french": "Il en ressort que les élèves lisent plus qu'il y a dix ans, contrairement à ce qu'on répète.",
+          "answer": "Pupils read more",
+          "options": [
+            "Pupils read more",
+            "Pupils read less",
+            "Schools are rich"
+          ],
+          "itemId": "il-en-ressort-que",
+          "audio": "assets/audio/c1/u03/il_en_ressort_que_les_eleves_lisent_plus_quil_y_a_dix_ans.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "A priori, votre raisonnements est juste.",
+          "answer": "A priori, votre raisonnement est juste.",
+          "options": [
+            "raisonnement",
+            "raison",
+            "raisonnent"
+          ],
+          "why": "One line of reasoning: raisonnement. It sounds the same.",
+          "itemId": "un-raisonnement"
+        },
+        {
+          "id": "c1-u03-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Vous avez trois articles et une page. Synthétisez !\" What must you do?",
+          "answer": "Bring the ideas together, briefly",
+          "options": [
+            "Choose one article",
+            "Bring the ideas together, briefly",
+            "Copy the articles"
+          ],
+          "itemId": "synthetiser"
+        },
+        {
+          "id": "c1-u03-l4-e5",
+          "type": "wordCard",
+          "itemId": "synthetiser"
+        },
+        {
+          "id": "c1-u03-l4-e6",
+          "type": "shadowing",
+          "french": "Synthétiser",
+          "itemId": "synthetiser",
+          "audio": "assets/audio/c1/u03/synthetiser.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e7",
+          "type": "wordCard",
+          "itemId": "lessentiel"
+        },
+        {
+          "id": "c1-u03-l4-e8",
+          "type": "wordCard",
+          "itemId": "lidee-directrice"
+        },
+        {
+          "id": "c1-u03-l4-e9",
+          "type": "shadowing",
+          "french": "L'idée directrice",
+          "itemId": "lidee-directrice",
+          "audio": "assets/audio/c1/u03/lidee_directrice.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e10",
+          "type": "wordCard",
+          "itemId": "hierarchiser"
+        },
+        {
+          "id": "c1-u03-l4-e11",
+          "type": "wordCard",
+          "itemId": "superflu"
+        },
+        {
+          "id": "c1-u03-l4-e12",
+          "type": "shadowing",
+          "french": "Superflu",
+          "itemId": "superflu",
+          "audio": "assets/audio/c1/u03/superflu.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e13",
+          "type": "wordCard",
+          "itemId": "fidele"
+        },
+        {
+          "id": "c1-u03-l4-e14",
+          "type": "wordCard",
+          "itemId": "paraphraser"
+        },
+        {
+          "id": "c1-u03-l4-e15",
+          "type": "shadowing",
+          "french": "Paraphraser",
+          "itemId": "paraphraser",
+          "audio": "assets/audio/c1/u03/paraphraser.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e16",
+          "type": "wordCard",
+          "itemId": "un-mot-cle"
+        },
+        {
+          "id": "c1-u03-l4-e17",
+          "type": "wordCard",
+          "itemId": "concis"
+        },
+        {
+          "id": "c1-u03-l4-e18",
+          "type": "shadowing",
+          "french": "Concis",
+          "itemId": "concis",
+          "audio": "assets/audio/c1/u03/concis.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e19",
+          "type": "wordCard",
+          "itemId": "citer"
+        },
+        {
+          "id": "c1-u03-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What advice does the teacher give?",
+          "french": "Votre résumé fait trois pages, et le texte en fait quatre ! Allez à l'essentiel.",
+          "answer": "Keep the main points",
+          "options": [
+            "Write more",
+            "Keep the main points",
+            "Start again tomorrow"
+          ],
+          "itemId": "lessentiel",
+          "audio": "assets/audio/c1/u03/votre_resume_fait_trois_pages_et_le_texte_en_fait_quatre_allez_a.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Synthétiser": "To bring together, to summarise",
+            "Hiérarchiser": "To rank by importance",
+            "Superflu": "Unnecessary",
+            "Fidèle": "Faithful",
+            "Concis": "Concise"
+          }
+        },
+        {
+          "id": "c1-u03-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "« Climat », « océan », « 2050 ». What are these three, for an article on the sea?",
+          "answer": "Des mots-clés",
+          "options": [
+            "Des mots-clés",
+            "Des chapitres",
+            "Des citations"
+          ],
+          "itemId": "un-mot-cle"
+        },
+        {
+          "id": "c1-u03-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with the essay?",
+          "french": "Vous répétez ce que dit l'auteur avec d'autres mots. C'est de la paraphrase, pas une analyse !",
+          "answer": "It only repeats the text",
+          "options": [
+            "It's too short",
+            "It only repeats the text",
+            "It's off topic"
+          ],
+          "itemId": "paraphraser",
+          "audio": "assets/audio/c1/u03/vous_repetez_ce_que_dit_lauteur_avec_dautres_mots_cest_de_la.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Your summary says the opposite of the text. What isn't it?",
+          "answer": "Fidèle",
+          "options": [
+            "Concis",
+            "Superflu",
+            "Fidèle"
+          ],
+          "itemId": "fidele"
+        },
+        {
+          "id": "c1-u03-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Concis": "trop long",
+            "Superflu": "nécessaire",
+            "Fidèle": "qui trahit",
+            "L'essentiel": "les détails"
+          },
+          "itemId": "superflu"
+        },
+        {
+          "id": "c1-u03-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What should come first?",
+          "french": "Hiérarchisez : le plus important au début, les exemples à la fin.",
+          "answer": "The most important point",
+          "options": [
+            "The most important point",
+            "The examples",
+            "The date"
+          ],
+          "itemId": "hierarchiser",
+          "audio": "assets/audio/c1/u03/hierarchisez_le_plus_important_au_debut_les_exemples_a_la_fin.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Hiérarchiser",
+            "Synthétiser",
+            "L'idée directrice",
+            "Citer"
+          ],
+          "answer": "L'idée directrice",
+          "why": "The others are verbs.",
+          "itemId": "lidee-directrice"
+        },
+        {
+          "id": "c1-u03-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Comme l'écrit Simone de Beauvoir, « on ne naît pas femme : on le devient ».\" What is the speaker doing?",
+          "answer": "Il cite un auteur.",
+          "options": [
+            "Il réfute.",
+            "Il cite un auteur.",
+            "Il hiérarchise."
+          ],
+          "itemId": "citer"
+        },
+        {
+          "id": "c1-u03-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did the jury like?",
+          "french": "Bravo : en deux minutes, vous avez été clair et concis. C'est rare !",
+          "answer": "It was short and clear",
+          "options": [
+            "It was long",
+            "It was short and clear",
+            "It was funny"
+          ],
+          "itemId": "concis",
+          "audio": "assets/audio/c1/u03/bravo_en_deux_minutes_vous_avez_ete_clair_et_concis_cest_rare.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e30",
+          "type": "fillGap",
+          "prompt": "Un bon résumé doit être ___ au texte.",
+          "answer": "fidèle",
+          "options": [
+            "fidèle",
+            "superflu",
+            "issu"
+          ],
+          "itemId": "fidele"
+        },
+        {
+          "id": "c1-u03-l4-e31",
+          "type": "buildSentence",
+          "english": "The guiding idea appears in the first sentence.",
+          "tiles": [
+            "phrase",
+            "la",
+            "apparaît",
+            "l'idée",
+            "directrice",
+            "dès",
+            "première"
+          ],
+          "answer": "L'idée directrice apparaît dès la première phrase.",
+          "alsoCorrect": [
+            "Dès la première phrase, l'idée directrice apparaît."
+          ],
+          "itemId": "lidee-directrice"
+        },
+        {
+          "id": "c1-u03-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Supprimez les adjectifs superflu.",
+          "answer": "Supprimez les adjectifs superflus.",
+          "options": [
+            "superflue",
+            "surplus",
+            "superflus"
+          ],
+          "why": "Several adjectives: superflus. It sounds the same.",
+          "itemId": "superflu"
+        },
+        {
+          "id": "c1-u03-l4-e33",
+          "type": "fillGap",
+          "prompt": "Au lieu de tout recopier, note quelques ___.",
+          "answer": "mots-clés",
+          "options": [
+            "mots-clés",
+            "ouvrages",
+            "biais"
+          ],
+          "itemId": "un-mot-cle"
+        },
+        {
+          "id": "c1-u03-l4-e34",
+          "type": "translate",
+          "english": "Give your sources. (formal)",
+          "answer": "Citez vos sources.",
+          "alsoCorrect": [
+            "Donnez vos sources.",
+            "Veuillez citer vos sources."
+          ],
+          "itemId": "citer"
+        },
+        {
+          "id": "c1-u03-l4-e35",
+          "type": "buildSentence",
+          "english": "This report brings together ten years of research. (use synthétiser)",
+          "tiles": [
+            "ans",
+            "synthétise",
+            "de",
+            "recherche",
+            "ce",
+            "dix",
+            "rapport"
+          ],
+          "answer": "Ce rapport synthétise dix ans de recherche.",
+          "itemId": "synthetiser"
+        },
+        {
+          "id": "c1-u03-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Votre introduction n'est pas assez concis.",
+          "answer": "Votre introduction n'est pas assez concise.",
+          "options": [
+            "conçue",
+            "concises",
+            "concise"
+          ],
+          "why": "Introduction is feminine: concise, and you hear the z.",
+          "itemId": "concis"
+        },
+        {
+          "id": "c1-u03-l4-e37",
+          "type": "fillGap",
+          "prompt": "Tout n'a pas la même importance : il faut ___ ses idées.",
+          "answer": "hiérarchiser",
+          "options": [
+            "hiérarchiser",
+            "paraphraser",
+            "citer"
+          ],
+          "itemId": "hierarchiser"
+        },
+        {
+          "id": "c1-u03-l4-e38",
+          "type": "buildSentence",
+          "english": "Explain the text without just repeating it. (formal, use paraphraser)",
+          "tiles": [
+            "texte",
+            "paraphraser",
+            "expliquez",
+            "le",
+            "sans",
+            "le"
+          ],
+          "answer": "Expliquez le texte sans le paraphraser.",
+          "itemId": "paraphraser"
+        },
+        {
+          "id": "c1-u03-l4-e39",
+          "type": "translate",
+          "english": "Keep the essentials. (formal)",
+          "answer": "Gardez l'essentiel.",
+          "alsoCorrect": [
+            "Ne gardez que l'essentiel."
+          ],
+          "itemId": "lessentiel"
+        },
+        {
+          "id": "c1-u03-l4-e40",
+          "type": "dictation",
+          "answer": "Sois concis : garde deux mots-clés.",
+          "itemId": "un-mot-cle",
+          "audio": "assets/audio/c1/u03/sois_concis_garde_deux_mots_cles.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'idée directrice est simple.",
+          "itemId": "lidee-directrice",
+          "audio": "assets/audio/c1/u03/lidee_directrice_est_simple.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e42",
+          "type": "sayIt",
+          "english": "Be concise and precise. (formal)",
+          "answer": "Soyez concis et précis.",
+          "alsoCorrect": [
+            "Soyez précis et concis."
+          ],
+          "itemId": "concis"
+        },
+        {
+          "id": "c1-u03-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il faut hiérarchiser les informations.",
+          "itemId": "hierarchiser",
+          "audio": "assets/audio/c1/u03/il_faut_hierarchiser_les_informations.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e44",
+          "type": "sayIt",
+          "english": "This summary is faithful to the text.",
+          "answer": "Ce résumé est fidèle au texte.",
+          "itemId": "fidele"
+        },
+        {
+          "id": "c1-u03-l4-e45",
+          "type": "sayIt",
+          "english": "Cut the unnecessary details. (formal)",
+          "answer": "Supprimez les détails superflus.",
+          "alsoCorrect": [
+            "Coupez les détails superflus."
+          ],
+          "itemId": "superflu"
+        },
+        {
+          "id": "c1-u03-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vais essayer de synthétiser votre pensée.",
+          "itemId": "synthetiser",
+          "audio": "assets/audio/c1/u03/je_vais_essayer_de_synthetiser_votre_pensee.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e47",
+          "type": "sayIt",
+          "english": "Explain without just repeating. (formal)",
+          "answer": "Expliquez sans paraphraser.",
+          "itemId": "paraphraser"
+        },
+        {
+          "id": "c1-u03-l4-e48",
+          "type": "sayIt",
+          "english": "Sum up the last film you saw in three sentences: the guiding idea, the essentials, nothing more.",
+          "answer": "L'idée directrice… L'essentiel, c'est…",
+          "itemId": "lessentiel"
+        },
+        {
+          "id": "c1-u03-l4-e49",
+          "type": "dictation",
+          "answer": "Elle cite toujours ses sources.",
+          "itemId": "citer",
+          "audio": "assets/audio/c1/u03/elle_cite_toujours_ses_sources.mp3"
+        },
+        {
+          "id": "c1-u03-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"L'essentiel, c'est de participer !\" When do people say it?",
+          "answer": "After losing",
+          "options": [
+            "After losing",
+            "After winning",
+            "Before eating"
+          ],
+          "itemId": "lessentiel"
+        },
+        {
+          "id": "c1-u03-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Synthétiser": "To bring together",
+            "L'essentiel": "The main thing",
+            "L'idée directrice": "The guiding idea",
+            "Hiérarchiser": "To rank by importance",
+            "Superflu": "Unnecessary",
+            "Paraphraser": "To paraphrase",
+            "Un mot-clé": "A keyword",
+            "Citer": "To quote"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u03-l5",
+      "title": "The reading seminar",
+      "outcome": "You can present a serious article, judge it and sum it up.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u03-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un ouvrage": "A work, a book",
+            "Une thèse": "A central claim",
+            "Un extrait": "An extract",
+            "Un chapitre": "A chapter",
+            "Un sommaire": "A table of contents",
+            "Un spécialiste": "An expert",
+            "Feuilleter": "To leaf through",
+            "Citer": "To quote"
+          }
+        },
+        {
+          "id": "c1-u03-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the article about?",
+          "french": "L'article que j'ai choisi porte sur le sommeil des adolescents et leurs écrans.",
+          "answer": "Teenagers' sleep",
+          "options": [
+            "Schools",
+            "Teenagers' sleep",
+            "Teenagers' food"
+          ],
+          "itemId": "porter-sur",
+          "audio": "assets/audio/c1/u03/larticle_que_jai_choisi_porte_sur_le_sommeil_des_adolescents_et_leurs.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e3",
+          "type": "buildSentence",
+          "english": "According to the author, screens aren't the main problem.",
+          "tiles": [
+            "l'auteur",
+            "ne",
+            "écrans",
+            "principal",
+            "sont",
+            "selon",
+            "problème",
+            "le",
+            "pas",
+            "les"
+          ],
+          "answer": "Selon l'auteur, les écrans ne sont pas le problème principal.",
+          "alsoCorrect": [
+            "Les écrans ne sont pas le problème principal, selon l'auteur."
+          ],
+          "itemId": "selon-lauteur"
+        },
+        {
+          "id": "c1-u03-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Le deuxième chapitre traites des parents.",
+          "answer": "Le deuxième chapitre traite des parents.",
+          "options": [
+            "traiter",
+            "traitent",
+            "traite"
+          ],
+          "why": "One chapter: il traite. It sounds the same.",
+          "itemId": "traiter-de"
+        },
+        {
+          "id": "c1-u03-l5-e5",
+          "type": "fillGap",
+          "prompt": "Sa ___ est simple : on se couche trop tard, avec ou sans téléphone.",
+          "answer": "thèse",
+          "options": [
+            "thèse",
+            "revue",
+            "enquête"
+          ],
+          "itemId": "une-these"
+        },
+        {
+          "id": "c1-u03-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "The professor frowns: \"Vous l'avez lu, ou feuilleté ?\" What does she suspect?",
+          "answer": "You didn't read it properly",
+          "options": [
+            "You lost it",
+            "You didn't read it properly",
+            "You wrote it"
+          ],
+          "itemId": "feuilleter"
+        },
+        {
+          "id": "c1-u03-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Mener une étude": "To carry out a study",
+            "Étayer": "To back up",
+            "Réfuter": "To disprove",
+            "Mettre en évidence": "To highlight",
+            "Être issu de": "To come from",
+            "En déduire que": "To deduce that",
+            "Hiérarchiser": "To rank by importance"
+          }
+        },
+        {
+          "id": "c1-u03-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "How big was the study?",
+          "french": "L'équipe a mené une enquête auprès d'un échantillon de six cents élèves de quinze ans.",
+          "answer": "600 pupils",
+          "options": [
+            "600 pupils",
+            "1,500 pupils",
+            "15 pupils"
+          ],
+          "itemId": "un-echantillon",
+          "audio": "assets/audio/c1/u03/lequipe_a_mene_une_enquete_aupres_dun_echantillon_de_six_cents_eleves.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e9",
+          "type": "fillGap",
+          "prompt": "Les chercheurs ont ___ l'étude pendant un an.",
+          "answer": "mené",
+          "options": [
+            "mis",
+            "mené",
+            "étayé"
+          ],
+          "itemId": "mener"
+        },
+        {
+          "id": "c1-u03-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "L'étude met en évidence": "le rôle de la lumière.",
+            "Ces données sont issues": "de deux lycées.",
+            "Rien ne vient étayer": "cette idée."
+          },
+          "itemId": "mettre-en-evidence"
+        },
+        {
+          "id": "c1-u03-l5-e11",
+          "type": "buildSentence",
+          "english": "The survey shows a correlation, not a cause.",
+          "tiles": [
+            "une",
+            "cause",
+            "une",
+            "corrélation",
+            "l'enquête",
+            "pas",
+            "montre"
+          ],
+          "answer": "L'enquête montre une corrélation, pas une cause.",
+          "itemId": "une-correlation"
+        },
+        {
+          "id": "c1-u03-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Plusieurs facteur expliquent ce résultat.",
+          "answer": "Plusieurs facteurs expliquent ce résultat.",
+          "options": [
+            "facture",
+            "factures",
+            "facteurs"
+          ],
+          "why": "Plusieurs is always plural: facteurs. It sounds the same.",
+          "itemId": "un-facteur"
+        },
+        {
+          "id": "c1-u03-l5-e13",
+          "type": "translate",
+          "english": "The sample is too small.",
+          "answer": "L'échantillon est trop petit.",
+          "itemId": "un-echantillon"
+        },
+        {
+          "id": "c1-u03-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the professor point out?",
+          "french": "Tous ces lycées sont à Paris. En l'occurrence, je vois là un biais évident.",
+          "answer": "Everyone comes from Paris",
+          "options": [
+            "Everyone comes from Paris",
+            "The author is young",
+            "The dates are wrong"
+          ],
+          "itemId": "un-biais",
+          "audio": "assets/audio/c1/u03/tous_ces_lycees_sont_a_paris_en_loccurrence_je_vois_la_un_biais.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"En l'occurrence\" in her sentence means…",
+          "answer": "in this exact case",
+          "options": [
+            "on the contrary",
+            "by accident",
+            "in this exact case"
+          ],
+          "itemId": "en-loccurrence"
+        },
+        {
+          "id": "c1-u03-l5-e16",
+          "type": "fillGap",
+          "prompt": "Le premier groupe dort peu. À l'___, le second dort neuf heures.",
+          "answer": "inverse",
+          "options": [
+            "occurrence",
+            "inverse",
+            "essentiel"
+          ],
+          "itemId": "a-linverse"
+        },
+        {
+          "id": "c1-u03-l5-e17",
+          "type": "buildSentence",
+          "english": "Your objection is fair, but it doesn't refute his claim. (polite, use thèse)",
+          "tiles": [
+            "sa",
+            "est",
+            "ne",
+            "pas",
+            "elle",
+            "juste",
+            "votre",
+            "réfute",
+            "objection",
+            "mais",
+            "thèse"
+          ],
+          "answer": "Votre objection est juste, mais elle ne réfute pas sa thèse.",
+          "itemId": "refuter"
+        },
+        {
+          "id": "c1-u03-l5-e18",
+          "type": "match",
+          "prompt": "Which link word? Match it to what it does.",
+          "pairs": {
+            "De ce fait": "donne un résultat",
+            "À savoir": "précise",
+            "Par ailleurs": "ajoute un point",
+            "A priori": "avant de vérifier"
+          },
+          "itemId": "a-savoir"
+        },
+        {
+          "id": "c1-u03-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Ces chiffres sont issu d'un seul lycée.",
+          "answer": "Ces chiffres sont issus d'un seul lycée.",
+          "options": [
+            "issus",
+            "tissu",
+            "issues"
+          ],
+          "why": "Chiffres is masculine plural: issus. It sounds the same.",
+          "itemId": "issu-de"
+        },
+        {
+          "id": "c1-u03-l5-e20",
+          "type": "translate",
+          "english": "I don't follow your reasoning. (formal)",
+          "answer": "Je ne suis pas votre raisonnement.",
+          "itemId": "un-raisonnement"
+        },
+        {
+          "id": "c1-u03-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does the author hint at?",
+          "french": "Il n'accuse personne. Mais quand il parle des « parents très occupés », le reproche est implicite.",
+          "answer": "Parents are to blame",
+          "options": [
+            "Teachers are to blame",
+            "Parents are to blame",
+            "Nobody sleeps"
+          ],
+          "itemId": "implicite",
+          "audio": "assets/audio/c1/u03/il_naccuse_personne_mais_quand_il_parle_des_parents_tres_occupes_le.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e22",
+          "type": "match",
+          "prompt": "Match the advice to the word.",
+          "pairs": {
+            "Allez au plus important": "l'essentiel",
+            "Coupez ce qui ne sert à rien": "le superflu",
+            "Notez trois mots importants": "les mots-clés"
+          },
+          "itemId": "superflu"
+        },
+        {
+          "id": "c1-u03-l5-e23",
+          "type": "fillGap",
+          "prompt": "J'en ___ que l'école devrait commencer plus tard.",
+          "answer": "déduis",
+          "options": [
+            "ressors",
+            "déduis",
+            "cite"
+          ],
+          "itemId": "en-deduire"
+        },
+        {
+          "id": "c1-u03-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Concis",
+            "Un chapitre",
+            "Un ouvrage",
+            "Un extrait"
+          ],
+          "answer": "Concis",
+          "why": "The others are things to read.",
+          "itemId": "concis"
+        },
+        {
+          "id": "c1-u03-l5-e25",
+          "type": "buildSentence",
+          "english": "On the face of it, the method is good; furthermore, the figures are recent.",
+          "tiles": [
+            "récents",
+            "par",
+            "ailleurs",
+            "méthode",
+            "la",
+            "priori",
+            "est",
+            "chiffres",
+            "sont",
+            "a",
+            "bonne",
+            "les"
+          ],
+          "answer": "A priori, la méthode est bonne ; par ailleurs, les chiffres sont récents.",
+          "itemId": "par-ailleurs"
+        },
+        {
+          "id": "c1-u03-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Vous paraphrasez\", sighs the professor. What does she want?",
+          "answer": "Your own analysis",
+          "options": [
+            "More noise",
+            "A longer quotation",
+            "Your own analysis"
+          ],
+          "itemId": "paraphraser"
+        },
+        {
+          "id": "c1-u03-l5-e27",
+          "type": "dictation",
+          "answer": "Notez les mots-clés de chaque chapitre.",
+          "itemId": "un-mot-cle",
+          "audio": "assets/audio/c1/u03/notez_les_mots_cles_de_chaque_chapitre.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'idée directrice de l'article tient en une phrase.",
+          "itemId": "lidee-directrice",
+          "audio": "assets/audio/c1/u03/lidee_directrice_de_larticle_tient_en_une_phrase.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e29",
+          "type": "sayIt",
+          "english": "What emerges is that everyone sleeps badly.",
+          "answer": "Il en ressort que tout le monde dort mal.",
+          "itemId": "il-en-ressort-que"
+        },
+        {
+          "id": "c1-u03-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "De ce fait, les cours devraient commencer à neuf heures.",
+          "itemId": "de-ce-fait",
+          "audio": "assets/audio/c1/u03/de_ce_fait_les_cours_devraient_commencer_a_neuf_heures.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e31",
+          "type": "sayIt",
+          "english": "This idea needs backing up. (use il faut)",
+          "answer": "Il faut étayer cette idée.",
+          "itemId": "etayer"
+        },
+        {
+          "id": "c1-u03-l5-e32",
+          "type": "sayIt",
+          "english": "It's a standard work.",
+          "answer": "C'est un ouvrage de référence.",
+          "itemId": "un-ouvrage"
+        },
+        {
+          "id": "c1-u03-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai essayé d'être fidèle au texte.",
+          "itemId": "fidele",
+          "audio": "assets/audio/c1/u03/jai_essaye_detre_fidele_au_texte.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e34",
+          "type": "sayIt",
+          "english": "On the face of it, it's possible.",
+          "answer": "A priori, c'est possible.",
+          "alsoCorrect": [
+            "C'est possible, a priori.",
+            "À priori, c'est possible."
+          ],
+          "itemId": "a-priori"
+        },
+        {
+          "id": "c1-u03-l5-e35",
+          "type": "sayIt",
+          "english": "These three articles must be brought together. (use synthétiser)",
+          "answer": "Il faut synthétiser ces trois articles.",
+          "itemId": "synthetiser"
+        },
+        {
+          "id": "c1-u03-l5-e36",
+          "type": "sayIt",
+          "english": "Finish your talk: the author's claim, one weak point, and a two-sentence summary.",
+          "answer": "Selon l'auteur, … L'échantillon… En somme, …",
+          "itemId": "lessentiel"
+        },
+        {
+          "id": "c1-u03-l5-e37",
+          "type": "dictation",
+          "answer": "Je voudrais citer un court extrait.",
+          "itemId": "un-extrait",
+          "audio": "assets/audio/c1/u03/je_voudrais_citer_un_court_extrait.mp3"
+        },
+        {
+          "id": "c1-u03-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "The professor smiles: \"Concis, fidèle, étayé. On sent que vous dormez bien, vous.\" What does she think of your talk?",
+          "answer": "It was good",
+          "options": [
+            "It was good",
+            "It was too long",
+            "It was boring"
+          ],
+          "itemId": "hierarchiser"
+        },
+        {
+          "id": "c1-u03-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Une enquête": "A survey",
+            "Une corrélation": "A correlation",
+            "Un biais": "A bias",
+            "Un facteur": "A factor",
+            "À savoir": "Namely",
+            "À l'inverse": "Conversely",
+            "En l'occurrence": "In this case",
+            "Superflu": "Unnecessary"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u03-rp",
+    "title": "The reading seminar",
+    "setting": "A university seminar in Montpellier. This week it's your turn to present an article on sleep and screens.",
+    "aiRole": "Professeure Delorme, brilliant and a little impatient, who has read the article and disagrees with it",
+    "learnerGoal": "Say what the article defends, explain how the study was done, name one weak point, and sum it up in two sentences.",
+    "openingLine": "Bien. Nous vous écoutons. Pas de lecture à voix haute, s'il vous plaît : dites-nous plutôt ce que l'auteur défend.",
+    "targetPhrases": [
+      "L'article porte sur…",
+      "Selon l'auteur, …",
+      "Il en ressort que…",
+      "On peut en déduire que…",
+      "En l'occurrence, …"
+    ],
+    "maxTurns": 8
+  }
+}
