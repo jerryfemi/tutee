@@ -5,6 +5,7 @@ import 'package:flutter_tts/flutter_tts.dart';
 import 'package:just_audio/just_audio.dart';
 
 import '../../app/theme.dart';
+import '../lip_sync/mouth_timings.dart';
 import '../lip_sync/spoken_line.dart';
 import '../lip_sync/voice_pace.dart';
 import 'sound.dart';
@@ -16,12 +17,14 @@ import 'sound.dart';
 /// 2. Otherwise fall back to the browser's built-in French text-to-speech,
 ///    so every word has sound even before its MP3 exists.
 class AudioService {
-  AudioService([AudioPlayer? player, FlutterTts? tts])
+  AudioService([AudioPlayer? player, FlutterTts? tts, MouthTimings? mouths])
     : _player = player ?? AudioPlayer(),
-      _tts = tts ?? FlutterTts();
+      _tts = tts ?? FlutterTts(),
+      _mouths = mouths ?? MouthTimings();
 
   final AudioPlayer _player;
   final FlutterTts _tts;
+  final MouthTimings _mouths;
   bool _ttsReady = false;
 
   /// What is playing at this moment, for the play buttons. Set as soon as one
@@ -87,10 +90,14 @@ class AudioService {
         if (turn != _turn) return;
         final length = await _player.setAsset(asset);
         await _player.setSpeed(speed);
+        final mouth = await _mouths.of(asset);
         if (turn != _turn) return;
+        // In the time of the recording, whatever the speed.
         _speaking.value = SpokenLine(
           french: sound.french,
-          length: (length ?? Duration.zero) * (1 / speed),
+          length: length ?? Duration.zero,
+          mouth: mouth,
+          position: () => _player.position,
         );
         await _player.play(); // until it ends or is stopped
         return _finish(turn);

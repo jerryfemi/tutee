@@ -13,6 +13,8 @@
 //   --one-by-one    a recording for each line, if the cut ones sound wrong
 //   --out=<folder>  save there instead of in the app, to compare voices
 //
+// It also times Pompon's mouth for the new recordings (see time_mouths.dart).
+//
 // Needs ffmpeg. Never write the key in a file in this repository.
 
 import 'dart:convert';
@@ -23,6 +25,7 @@ import 'package:tutee/core/services/app_lines.dart';
 
 import 'gemini_voice.dart';
 import 'line_groups.dart';
+import 'mouth_file.dart';
 import 'pompon_voice.dart';
 import 'save_mp3.dart';
 import 'split_lines.dart';
@@ -68,6 +71,7 @@ Future<void> main(List<String> args) async {
     _stop(e.outOfRequests ? 'No requests left. Run it again later.\n$e' : '$e');
   } finally {
     gemini.close();
+    if (out == null) await saveMouths(waiting);
   }
 }
 
