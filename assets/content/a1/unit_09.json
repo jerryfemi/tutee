@@ -480,8 +480,8 @@
         {
           "id": "a1-u09-l1-e35",
           "type": "fixTheMistake",
-          "wrong": "Il y a une lit et une chaise.",
-          "answer": "Il y a un lit et une chaise.",
+          "wrong": "Il y a une lit dans la chambre.",
+          "answer": "Il y a un lit dans la chambre.",
           "options": [
             "un",
             "la",
