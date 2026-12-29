@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/hero_card.dart';
+import '../../core/widgets/pinned_page.dart';
 import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
 import '../../core/widgets/speech_bubble.dart';
@@ -72,6 +73,39 @@ class PagePiecesDemo extends StatelessWidget {
               style: AppText.heading2.copyWith(color: AppColors.onPrimary),
             ),
           ],
+        ),
+        gap,
+        // As wide as a desktop, so its two columns show here too.
+        SizedBox(
+          height: 560,
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: SizedBox(
+              width: 980,
+              child: PinnedPage(
+                header: const SizedBox.shrink(),
+                pinned: HeroCard(
+                  children: [
+                    Text(
+                      'This stays',
+                      style: AppText.heading2.copyWith(
+                        color: AppColors.onPrimary,
+                      ),
+                    ),
+                  ],
+                ),
+                children: [
+                  for (var i = 1; i <= 12; i++) ...[
+                    RowTile(
+                      leading: const RowBadge(AppIcons.book),
+                      title: 'This scrolls, row $i',
+                    ),
+                    const SizedBox(height: AppSpace.sm),
+                  ],
+                ],
+              ),
+            ),
+          ),
         ),
         gap,
         WeekCard(progress: progress, now: now),
