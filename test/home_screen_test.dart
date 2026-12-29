@@ -7,6 +7,7 @@ import 'package:tutee/data/models/models.dart';
 import 'package:tutee/features/streak/streak_pill.dart';
 
 import 'support/app_helpers.dart';
+import 'support/written_units.dart';
 
 void main() {
   final yesterday = DateTime.now().subtract(const Duration(days: 1));
@@ -67,8 +68,8 @@ void main() {
       tester,
       progress: UserProgress(
         completedLessonIds: {
-          for (final unit in ['a1-u01', 'a1-u02'])
-            for (var i = 1; i <= 5; i++) '$unit-l$i',
+          for (final unit in writtenUnits)
+            for (final lesson in unit.lessons) lesson.id,
         },
         streakDays: 1,
         lastStudyDate: DateTime.now(),
