@@ -8,10 +8,18 @@ import 'squishy_button.dart';
 /// The top of a screen that was opened from another: back, its name, and
 /// sometimes something small at the end.
 class PageHeader extends StatelessWidget {
-  const PageHeader(this.title, {super.key, this.trailing});
+  const PageHeader(
+    this.title, {
+    super.key,
+    this.trailing,
+    this.gutter = AppSpace.phoneGutter,
+  });
 
   final String title;
   final Widget? trailing;
+
+  /// The empty edge on both sides, the same as the page's.
+  final double gutter;
 
   /// A page opened by its address, or straight from the welcome, has nothing
   /// under it. Home is there instead.
@@ -24,10 +32,10 @@ class PageHeader extends StatelessWidget {
     return SafeArea(
       bottom: false,
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(
+        padding: EdgeInsets.fromLTRB(
+          gutter,
           AppSpace.phoneGutter,
-          AppSpace.phoneGutter,
-          AppSpace.phoneGutter,
+          gutter,
           AppSpace.md,
         ),
         child: Row(
