@@ -5,18 +5,19 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/lip_sync/use_lip_sync.dart';
-import '../../core/widgets/bottom_panel.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../core/widgets/size_to_space.dart';
 import '../../core/widgets/speech_bubble.dart';
+import '../../core/widgets/stage_and_panel.dart';
 import 'drill_tag.dart';
 
-/// Pompon asks at the top; the answers sit in a white sheet near the thumb.
+/// Pompon asks; the answers sit in a white panel near the thumb, or beside him
+/// on a wide screen.
 ///
 /// He is as big as the space allows. When [compact], he steps aside to make
-/// room for the keyboard or the feedback.
+/// room for the keyboard or the feedback above the panel.
 class DrillLayout extends HookConsumerWidget {
   const DrillLayout({
     super.key,
@@ -26,6 +27,7 @@ class DrillLayout extends HookConsumerWidget {
     required this.answers,
     required this.compact,
     this.reaction = PomponReaction.none,
+    this.feedback,
   });
 
   final String label;
@@ -39,12 +41,15 @@ class DrillLayout extends HookConsumerWidget {
   /// How Pompon feels about it.
   final PomponReaction reaction;
 
-  static const _tallest = 240.0;
+  /// How the answer went, once there is one.
+  final Widget? feedback;
+
   static const _smallest = 72.0;
   static const _aside = 104.0;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final aside = compact && !ScreenSize.fitsTwoHalves(context);
     // Moves the same Pompon between the two arrangements. A new one would
     // have to load again, and blink.
     final pomponKey = useMemoized(GlobalKey.new);
@@ -62,55 +67,36 @@ class DrillLayout extends HookConsumerWidget {
         controller: controller,
       ),
     );
-    final bubble = SpeechBubble(
-      label: label,
-      corner: tag,
-      child: question,
-    );
+    final bubble = SpeechBubble(label: label, corner: tag, child: question);
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Expanded(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(
-              horizontal: AppSpace.phoneGutter,
-            ),
-            child: compact
-                ? Align(
-                    alignment: Alignment.bottomCenter,
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.end,
-                      children: [
-                        pompon(_aside),
-                        const SizedBox(width: AppSpace.sm),
-                        Expanded(
-                          child: Padding(
-                            padding: const EdgeInsets.only(
-                              bottom: AppSpace.xxxl,
-                            ),
-                            child: bubble,
-                          ),
-                        ),
-                      ],
+    return StageAndPanel(
+      stage: aside
+          ? [
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: [
+                  pompon(_aside),
+                  const SizedBox(width: AppSpace.sm),
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.only(bottom: AppSpace.xxxl),
+                      child: bubble,
                     ),
-                  )
-                : Column(
-                    mainAxisAlignment: MainAxisAlignment.end,
-                    children: [
-                      bubble,
-                      const SizedBox(height: AppSpace.md),
-                      SizeToSpace(
-                        min: _smallest,
-                        max: _tallest,
-                        builder: pompon,
-                      ),
-                    ],
                   ),
-          ),
-        ),
-        BottomPanel(child: answers),
-      ],
+                ],
+              ),
+            ]
+          : [
+              bubble,
+              const SizedBox(height: AppSpace.xl),
+              SizeToSpace(
+                min: _smallest,
+                max: ScreenSize.of(context).tallestPompon,
+                builder: pompon,
+              ),
+            ],
+      panel: answers,
+      feedback: feedback,
     );
   }
 }
