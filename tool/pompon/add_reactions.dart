@@ -1,4 +1,5 @@
-// Adds Pompon's reactions to his Rive file, without the Rive editor.
+// Adds Pompon's reactions to his Rive file and makes his mouth quick enough
+// for real speech (see quick_mouth.dart), without the Rive editor.
 //
 //   dart run tool/pompon/add_reactions.dart
 //
@@ -12,6 +13,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'poses.dart';
+import 'quick_mouth.dart';
 import 'rive_format.dart';
 import 'rive_keys.dart';
 
@@ -50,13 +52,19 @@ void main() {
     ofTypes({RiveType.listener}).first.start: _layer(propertyId, firstAnimation),
   };
 
+  final edits = [
+    for (final MapEntry(key: at, :value) in inserts.entries)
+      (start: at, end: at, bytes: value),
+    ...quickMouth(objects),
+  ]..sort((a, b) => a.start.compareTo(b.start));
+
   final out = BytesBuilder();
   var from = 0;
-  for (final at in inserts.keys.toList()..sort()) {
+  for (final edit in edits) {
     out
-      ..add(riv.sublist(from, at))
-      ..add(inserts[at]!);
-    from = at;
+      ..add(riv.sublist(from, edit.start))
+      ..add(edit.bytes);
+    from = edit.end;
   }
   out.add(riv.sublist(from));
   File(_target).writeAsBytesSync(out.takeBytes());
