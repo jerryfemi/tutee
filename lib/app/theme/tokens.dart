@@ -131,6 +131,11 @@ abstract final class AppLayout {
   static const twoColumnsFrom = 880.0;
   static const sideColumn = 300.0;
 
+  /// The column that stays in place while the rest of a page scrolls, and the
+  /// height a window needs to show all of it.
+  static const pinnedColumn = 400.0;
+  static const pinnedFromHeight = 540.0;
+
   /// The narrowest a side card may be next to another one.
   static const sideCardFrom = 260.0;
 
