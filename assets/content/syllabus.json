@@ -380,49 +380,57 @@
           "id": "c1-u01",
           "number": 1,
           "title": "Register",
-          "focus": "Formal and familiar French"
+          "focus": "Formal and familiar French",
+          "contentPath": "assets/content/c1/unit_01.json"
         },
         {
           "id": "c1-u02",
           "number": 2,
           "title": "Idioms",
-          "focus": "Expressions"
+          "focus": "Expressions",
+          "contentPath": "assets/content/c1/unit_02.json"
         },
         {
           "id": "c1-u03",
           "number": 3,
           "title": "Academic reading",
-          "focus": "Summaries"
+          "focus": "Summaries",
+          "contentPath": "assets/content/c1/unit_03.json"
         },
         {
           "id": "c1-u04",
           "number": 4,
           "title": "Abstract topics",
-          "focus": "Ethics and ideas"
+          "focus": "Ethics and ideas",
+          "contentPath": "assets/content/c1/unit_04.json"
         },
         {
           "id": "c1-u05",
           "number": 5,
           "title": "Nuance",
-          "focus": "Advanced connectors"
+          "focus": "Advanced connectors",
+          "contentPath": "assets/content/c1/unit_05.json"
         },
         {
           "id": "c1-u06",
           "number": 6,
           "title": "Native speed",
-          "focus": "Radio and podcasts"
+          "focus": "Radio and podcasts",
+          "contentPath": "assets/content/c1/unit_06.json"
         },
         {
           "id": "c1-u07",
           "number": 7,
           "title": "Speeches & meetings",
-          "focus": "Formal speaking"
+          "focus": "Formal speaking",
+          "contentPath": "assets/content/c1/unit_07.json"
         },
         {
           "id": "c1-u08",
           "number": 8,
           "title": "Long writing",
-          "focus": "Argumentative texts"
+          "focus": "Argumentative texts",
+          "contentPath": "assets/content/c1/unit_08.json"
         },
         {
           "id": "c1-u09",
