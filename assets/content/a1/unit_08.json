@@ -1,0 +1,2989 @@
+{
+  "id": "a1-u08",
+  "level": "A1",
+  "number": 8,
+  "title": "Shopping",
+  "summary": "Ask what things cost, buy food at the market, and choose something in a shop.",
+  "goals": [
+    "Ask for a price and understand the answer",
+    "Say that something is too expensive",
+    "Buy fruit and vegetables at the market",
+    "Ask what you can do, with pouvoir",
+    "Choose something by its colour, with ce, cette and ces"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u08-l1",
+      "title": "How much is it?",
+      "topic": "Prices",
+      "outcome": "You can ask for a price and pay.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ca-coute-combien",
+          "type": "phrase",
+          "french": "Ça coûte combien ?",
+          "english": "How much does it cost?",
+          "verb": "coûter",
+          "pronunciation": "sah koot kohn-BYAN",
+          "audio": "assets/audio/a1/u08/ca_coute_combien.mp3",
+          "note": "The verb is coûter. You also hear C'est combien ? They mean the same.",
+          "exampleFrench": "Bonjour, ça coûte combien ?",
+          "exampleEnglish": "Hello, how much does it cost?"
+        },
+        {
+          "id": "ca-coute",
+          "type": "phrase",
+          "french": "Ça coûte…",
+          "english": "It costs…",
+          "verb": "coûter",
+          "pronunciation": "sah KOOT",
+          "audio": "assets/audio/a1/u08/ca_coute.mp3",
+          "note": "Say the price right after it. The e at the end is silent.",
+          "exampleFrench": "Ça coûte dix euros.",
+          "exampleEnglish": "It costs ten euros."
+        },
+        {
+          "id": "un-euro",
+          "type": "word",
+          "french": "Un euro",
+          "english": "A euro",
+          "pronunciation": "uhn nuh-ROH",
+          "audio": "assets/audio/a1/u08/un_euro.mp3",
+          "note": "Euros with a z sound before it: deux euros is duh zuh-ROH. For 2,50 € say deux euros cinquante.",
+          "exampleFrench": "Un café, c'est deux euros.",
+          "exampleEnglish": "A coffee is two euros."
+        },
+        {
+          "id": "mille",
+          "type": "word",
+          "french": "Mille",
+          "english": "A thousand",
+          "pronunciation": "meel",
+          "audio": "assets/audio/a1/u08/mille.mp3",
+          "note": "It never takes an s: deux mille. You need it in West Africa, where people pay in francs CFA.",
+          "exampleFrench": "Ça coûte mille francs.",
+          "exampleEnglish": "It costs a thousand francs."
+        },
+        {
+          "id": "trop-cher",
+          "type": "phrase",
+          "french": "Trop cher",
+          "english": "Too expensive",
+          "pronunciation": "troh SHEHR",
+          "audio": "assets/audio/a1/u08/trop_cher.mp3",
+          "note": "Trop is \"too\" or \"too much\". The p is silent.",
+          "exampleFrench": "C'est trop cher !",
+          "exampleEnglish": "It's too expensive!"
+        },
+        {
+          "id": "pas-cher",
+          "type": "phrase",
+          "french": "Pas cher",
+          "english": "Cheap",
+          "pronunciation": "pah SHEHR",
+          "audio": "assets/audio/a1/u08/pas_cher.mp3",
+          "note": "French has no everyday word for \"cheap\". People say \"not expensive\".",
+          "exampleFrench": "Ici, le riz n'est pas cher.",
+          "exampleEnglish": "Rice is cheap here."
+        },
+        {
+          "id": "gratuit",
+          "type": "word",
+          "french": "Gratuit",
+          "english": "Free (costs nothing)",
+          "pronunciation": "gra-TWEE",
+          "audio": "assets/audio/a1/u08/gratuit.mp3",
+          "note": "For things. A person who isn't busy is libre. The t is silent, but you hear it in gratuite.",
+          "exampleFrench": "Le pain est gratuit.",
+          "exampleEnglish": "The bread is free."
+        },
+        {
+          "id": "je-paie",
+          "type": "grammar",
+          "french": "Je paie",
+          "english": "I pay",
+          "verb": "payer",
+          "pronunciation": "zhuh PEH",
+          "audio": "assets/audio/a1/u08/je_paie.mp3",
+          "note": "The verb is payer. With vous, the y stays: vous payez.",
+          "exampleFrench": "Je paie le café.",
+          "exampleEnglish": "I'm paying for the coffee."
+        },
+        {
+          "id": "par-carte",
+          "type": "phrase",
+          "french": "Par carte",
+          "english": "By card",
+          "pronunciation": "par KART",
+          "audio": "assets/audio/a1/u08/par_carte.mp3",
+          "note": "You know la carte from the restaurant. It is also a bank card.",
+          "exampleFrench": "Je paie par carte.",
+          "exampleEnglish": "I'm paying by card."
+        },
+        {
+          "id": "en-especes",
+          "type": "phrase",
+          "french": "En espèces",
+          "english": "In cash",
+          "pronunciation": "ahn neh-SPESS",
+          "audio": "assets/audio/a1/u08/en_especes.mp3",
+          "note": "Casual: en liquide. Small shops may not take cards.",
+          "exampleFrench": "Vous payez en espèces ?",
+          "exampleEnglish": "Are you paying in cash?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u08-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai faim": "I'm hungry",
+            "Je prends": "I'll have",
+            "Encore": "More",
+            "Sans": "Without",
+            "Chaud": "Hot",
+            "Une bouteille": "A bottle"
+          }
+        },
+        {
+          "id": "a1-u08-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the person not eat?",
+          "french": "Je ne mange pas de poulet.",
+          "answer": "Chicken",
+          "options": [
+            "Rice",
+            "Chicken",
+            "Bread"
+          ],
+          "itemId": "du-poulet",
+          "audio": "assets/audio/a1/u08/je_ne_mange_pas_de_poulet.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e3",
+          "type": "fillGap",
+          "prompt": "Vous ___ un dessert ?",
+          "answer": "prenez",
+          "options": [
+            "prenons",
+            "prenez",
+            "prends"
+          ],
+          "itemId": "vous-prenez"
+        },
+        {
+          "id": "a1-u08-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at the market you point at some fruit and ask \"Ça coûte combien ?\" What do you want to know?",
+          "answer": "The price",
+          "options": [
+            "The price",
+            "The name",
+            "The weight"
+          ],
+          "itemId": "ca-coute-combien"
+        },
+        {
+          "id": "a1-u08-l1-e5",
+          "type": "wordCard",
+          "itemId": "ca-coute-combien"
+        },
+        {
+          "id": "a1-u08-l1-e6",
+          "type": "shadowing",
+          "french": "Ça coûte combien ?",
+          "itemId": "ca-coute-combien",
+          "audio": "assets/audio/a1/u08/ca_coute_combien.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e7",
+          "type": "wordCard",
+          "itemId": "ca-coute"
+        },
+        {
+          "id": "a1-u08-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-euro"
+        },
+        {
+          "id": "a1-u08-l1-e9",
+          "type": "wordCard",
+          "itemId": "mille"
+        },
+        {
+          "id": "a1-u08-l1-e10",
+          "type": "shadowing",
+          "french": "Mille",
+          "itemId": "mille",
+          "audio": "assets/audio/a1/u08/mille.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e11",
+          "type": "wordCard",
+          "itemId": "trop-cher"
+        },
+        {
+          "id": "a1-u08-l1-e12",
+          "type": "wordCard",
+          "itemId": "pas-cher"
+        },
+        {
+          "id": "a1-u08-l1-e13",
+          "type": "wordCard",
+          "itemId": "gratuit"
+        },
+        {
+          "id": "a1-u08-l1-e14",
+          "type": "shadowing",
+          "french": "Gratuit",
+          "itemId": "gratuit",
+          "audio": "assets/audio/a1/u08/gratuit.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e15",
+          "type": "wordCard",
+          "itemId": "je-paie"
+        },
+        {
+          "id": "a1-u08-l1-e16",
+          "type": "wordCard",
+          "itemId": "par-carte"
+        },
+        {
+          "id": "a1-u08-l1-e17",
+          "type": "wordCard",
+          "itemId": "en-especes"
+        },
+        {
+          "id": "a1-u08-l1-e18",
+          "type": "shadowing",
+          "french": "En espèces",
+          "itemId": "en-especes",
+          "audio": "assets/audio/a1/u08/en_especes.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "How much is it?",
+          "french": "Ça coûte vingt euros.",
+          "answer": "€20",
+          "options": [
+            "€20",
+            "€80",
+            "€24"
+          ],
+          "itemId": "un-euro",
+          "audio": "assets/audio/a1/u08/ca_coute_vingt_euros.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Trop cher": "Too expensive",
+            "Pas cher": "Cheap",
+            "Un euro": "A euro",
+            "Par carte": "By card",
+            "En espèces": "In cash"
+          }
+        },
+        {
+          "id": "a1-u08-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "You have no cash. How do you pay?",
+          "answer": "Par carte",
+          "options": [
+            "En espèces",
+            "Par carte",
+            "En euros"
+          ],
+          "itemId": "par-carte"
+        },
+        {
+          "id": "a1-u08-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "How much is it?",
+          "french": "Ça coûte mille francs.",
+          "answer": "1,000 francs",
+          "options": [
+            "100 francs",
+            "2,000 francs",
+            "1,000 francs"
+          ],
+          "itemId": "mille",
+          "audio": "assets/audio/a1/u08/ca_coute_mille_francs.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "A coffee costs fifteen euros. What do you say?",
+          "answer": "C'est trop cher !",
+          "options": [
+            "C'est gratuit !",
+            "Ce n'est pas cher !",
+            "C'est trop cher !"
+          ],
+          "itemId": "trop-cher"
+        },
+        {
+          "id": "a1-u08-l1-e24",
+          "type": "match",
+          "prompt": "Match each price to its number.",
+          "pairs": {
+            "Deux euros": "2 €",
+            "Douze euros": "12 €",
+            "Trente euros": "30 €",
+            "Cent euros": "100 €",
+            "Mille euros": "1 000 €"
+          }
+        },
+        {
+          "id": "a1-u08-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say?",
+          "french": "C'est gratuit.",
+          "answer": "You don't have to pay",
+          "options": [
+            "You don't have to pay",
+            "It is closed",
+            "It is expensive"
+          ],
+          "itemId": "gratuit",
+          "audio": "assets/audio/a1/u08/cest_gratuit.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Un euro",
+            "Je paie",
+            "Un franc",
+            "Mille francs"
+          ],
+          "answer": "Je paie",
+          "why": "The others are money. Je paie is what you do with it.",
+          "itemId": "je-paie"
+        },
+        {
+          "id": "a1-u08-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "Which one asks for a price?",
+          "answer": "Ça coûte combien ?",
+          "options": [
+            "Il est quelle heure ?",
+            "Tu as quel âge ?",
+            "Ça coûte combien ?"
+          ],
+          "itemId": "ca-coute-combien"
+        },
+        {
+          "id": "a1-u08-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "How is the person paying?",
+          "french": "Je paie en espèces.",
+          "answer": "In cash",
+          "options": [
+            "They aren't paying",
+            "By card",
+            "In cash"
+          ],
+          "itemId": "en-especes",
+          "audio": "assets/audio/a1/u08/je_paie_en_especes.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e29",
+          "type": "fillGap",
+          "prompt": "Ça ___ combien ?",
+          "answer": "coûte",
+          "options": [
+            "paie",
+            "coûte",
+            "coûtes"
+          ],
+          "itemId": "ca-coute-combien"
+        },
+        {
+          "id": "a1-u08-l1-e30",
+          "type": "buildSentence",
+          "english": "It costs three euros.",
+          "tiles": [
+            "euros",
+            "ça",
+            "trois",
+            "coûte"
+          ],
+          "answer": "Ça coûte trois euros.",
+          "itemId": "ca-coute"
+        },
+        {
+          "id": "a1-u08-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "Le café coûte deux euro.",
+          "answer": "Le café coûte deux euros.",
+          "options": [
+            "cartes",
+            "euros",
+            "francs"
+          ],
+          "why": "With any number bigger than one, euros takes an s.",
+          "itemId": "un-euro"
+        },
+        {
+          "id": "a1-u08-l1-e32",
+          "type": "fillGap",
+          "prompt": "C'est ___ cher ! Je ne peux pas.",
+          "answer": "trop",
+          "options": [
+            "pas",
+            "sans",
+            "trop"
+          ],
+          "itemId": "trop-cher"
+        },
+        {
+          "id": "a1-u08-l1-e33",
+          "type": "translate",
+          "english": "I'm paying by card.",
+          "answer": "Je paie par carte.",
+          "alsoCorrect": [
+            "Je paye par carte."
+          ],
+          "itemId": "par-carte"
+        },
+        {
+          "id": "a1-u08-l1-e34",
+          "type": "buildSentence",
+          "english": "The bread is free, but the coffee costs two euros.",
+          "tiles": [
+            "deux",
+            "café",
+            "euros",
+            "coûte",
+            "pain",
+            "mais",
+            "est",
+            "le",
+            "le",
+            "gratuit"
+          ],
+          "answer": "Le pain est gratuit, mais le café coûte deux euros.",
+          "alsoCorrect": [
+            "Le café coûte deux euros, mais le pain est gratuit."
+          ],
+          "itemId": "gratuit"
+        },
+        {
+          "id": "a1-u08-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "Vous paie en espèces ?",
+          "answer": "Vous payez en espèces ?",
+          "options": [
+            "payer",
+            "paies",
+            "payez"
+          ],
+          "why": "With vous, the verb ends in -ez: vous payez.",
+          "itemId": "en-especes"
+        },
+        {
+          "id": "a1-u08-l1-e36",
+          "type": "fillGap",
+          "prompt": "Je ___ le café, et toi, le croissant.",
+          "answer": "paie",
+          "options": [
+            "payez",
+            "paie",
+            "paies"
+          ],
+          "itemId": "je-paie"
+        },
+        {
+          "id": "a1-u08-l1-e37",
+          "type": "buildSentence",
+          "english": "Rice is cheap here.",
+          "tiles": [
+            "ici",
+            "riz",
+            "n'est",
+            "pas",
+            "cher",
+            "le"
+          ],
+          "answer": "Le riz n'est pas cher ici.",
+          "alsoCorrect": [
+            "Ici, le riz n'est pas cher."
+          ],
+          "itemId": "pas-cher"
+        },
+        {
+          "id": "a1-u08-l1-e38",
+          "type": "translate",
+          "english": "It costs a thousand francs.",
+          "answer": "Ça coûte mille francs.",
+          "alsoCorrect": [
+            "C'est mille francs."
+          ],
+          "itemId": "mille"
+        },
+        {
+          "id": "a1-u08-l1-e39",
+          "type": "dictation",
+          "answer": "C'est trop cher !",
+          "itemId": "trop-cher",
+          "audio": "assets/audio/a1/u08/cest_trop_cher.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonjour, ça coûte combien ?",
+          "itemId": "ca-coute-combien",
+          "audio": "assets/audio/a1/u08/bonjour_ca_coute_combien.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e41",
+          "type": "sayIt",
+          "english": "It's too expensive!",
+          "answer": "C'est trop cher !",
+          "itemId": "trop-cher"
+        },
+        {
+          "id": "a1-u08-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça coûte cinq euros cinquante.",
+          "itemId": "ca-coute",
+          "audio": "assets/audio/a1/u08/ca_coute_cinq_euros_cinquante.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e43",
+          "type": "sayIt",
+          "english": "It's cheap here.",
+          "answer": "Ce n'est pas cher ici.",
+          "alsoCorrect": [
+            "C'est pas cher ici.",
+            "Ici, ce n'est pas cher.",
+            "Ici, c'est pas cher."
+          ],
+          "itemId": "pas-cher"
+        },
+        {
+          "id": "a1-u08-l1-e44",
+          "type": "sayIt",
+          "english": "I'm paying in cash.",
+          "answer": "Je paie en espèces.",
+          "alsoCorrect": [
+            "Je paie en liquide.",
+            "Je paye en espèces."
+          ],
+          "itemId": "en-especes"
+        },
+        {
+          "id": "a1-u08-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je paie par carte, s'il vous plaît.",
+          "itemId": "par-carte",
+          "audio": "assets/audio/a1/u08/je_paie_par_carte_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e46",
+          "type": "sayIt",
+          "english": "Is it free?",
+          "answer": "C'est gratuit ?",
+          "alsoCorrect": [
+            "Est-ce que c'est gratuit ?"
+          ],
+          "itemId": "gratuit"
+        },
+        {
+          "id": "a1-u08-l1-e47",
+          "type": "sayIt",
+          "english": "A coffee costs… (say the price where you live)",
+          "answer": "Un café coûte…",
+          "itemId": "ca-coute"
+        },
+        {
+          "id": "a1-u08-l1-e48",
+          "type": "dictation",
+          "answer": "Ça coûte dix euros.",
+          "itemId": "ca-coute",
+          "audio": "assets/audio/a1/u08/ca_coute_dix_euros.mp3"
+        },
+        {
+          "id": "a1-u08-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Le riz n'est pas cher.\" What does it say about the rice?",
+          "answer": "It is cheap",
+          "options": [
+            "There is no rice",
+            "It is cheap",
+            "It is expensive"
+          ],
+          "itemId": "pas-cher"
+        },
+        {
+          "id": "a1-u08-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Ça coûte combien ?": "How much does it cost?",
+            "Trop cher": "Too expensive",
+            "Pas cher": "Cheap",
+            "Gratuit": "Free",
+            "Mille": "A thousand",
+            "Je paie": "I pay",
+            "Par carte": "By card",
+            "Un euro": "A euro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-l2",
+      "title": "At the market",
+      "topic": "The market",
+      "outcome": "You can buy fruit, vegetables and fish at a market.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jachete",
+          "type": "grammar",
+          "french": "J'achète",
+          "english": "I buy",
+          "verb": "acheter",
+          "pronunciation": "zha-SHET",
+          "audio": "assets/audio/a1/u08/jachete.mp3",
+          "note": "The verb is acheter. The accent comes and goes: j'achète, but vous achetez.",
+          "exampleFrench": "J'achète du pain.",
+          "exampleEnglish": "I'm buying bread."
+        },
+        {
+          "id": "le-marche",
+          "type": "word",
+          "french": "Le marché",
+          "english": "The market",
+          "pronunciation": "luh mar-SHAY",
+          "audio": "assets/audio/a1/u08/le_marche.mp3",
+          "note": "To the market is au marché. Pas cher and bon marché both mean \"cheap\".",
+          "exampleFrench": "Je vais au marché.",
+          "exampleEnglish": "I'm going to the market."
+        },
+        {
+          "id": "un-kilo-de",
+          "type": "phrase",
+          "french": "Un kilo de…",
+          "english": "A kilo of…",
+          "pronunciation": "uhn kee-LOH duh",
+          "audio": "assets/audio/a1/u08/un_kilo_de.mp3",
+          "note": "After an amount, \"of\" is always de: un kilo de riz. Half a kilo is un demi-kilo.",
+          "exampleFrench": "Un kilo de riz, s'il vous plaît.",
+          "exampleEnglish": "A kilo of rice, please."
+        },
+        {
+          "id": "combien-de",
+          "type": "phrase",
+          "french": "Combien de… ?",
+          "english": "How many… ? / How much… ?",
+          "pronunciation": "kohn-BYAN duh",
+          "audio": "assets/audio/a1/u08/combien_de.mp3",
+          "note": "The same words for \"how many\" and \"how much\". Before a vowel, de becomes d'.",
+          "exampleFrench": "Vous voulez combien de kilos ?",
+          "exampleEnglish": "How many kilos would you like?"
+        },
+        {
+          "id": "des-tomates",
+          "type": "phrase",
+          "french": "Des tomates",
+          "english": "Some tomatoes",
+          "pronunciation": "day toh-MAT",
+          "audio": "assets/audio/a1/u08/des_tomates.mp3",
+          "note": "One is une tomate. The s and the e are silent.",
+          "exampleFrench": "Je voudrais des tomates.",
+          "exampleEnglish": "I'd like some tomatoes."
+        },
+        {
+          "id": "des-bananes",
+          "type": "phrase",
+          "french": "Des bananes",
+          "english": "Some bananas",
+          "pronunciation": "day ba-NAN",
+          "audio": "assets/audio/a1/u08/des_bananes.mp3",
+          "note": "One is une banane.",
+          "exampleFrench": "J'achète des bananes au marché.",
+          "exampleEnglish": "I buy bananas at the market."
+        },
+        {
+          "id": "des-oeufs",
+          "type": "phrase",
+          "french": "Des œufs",
+          "english": "Some eggs",
+          "pronunciation": "day ZUH",
+          "audio": "assets/audio/a1/u08/des_oeufs.mp3",
+          "note": "A strange one: un œuf ends with an f sound, but in des œufs the f and the s are both silent.",
+          "exampleFrench": "Six œufs, s'il vous plaît.",
+          "exampleEnglish": "Six eggs, please."
+        },
+        {
+          "id": "du-poisson",
+          "type": "phrase",
+          "french": "Du poisson",
+          "english": "Some fish",
+          "pronunciation": "dew pwah-SOHN",
+          "audio": "assets/audio/a1/u08/du_poisson.mp3",
+          "note": "Two s's sound like ss. With only one, poison is poison!",
+          "exampleFrench": "Le vendredi, je mange du poisson.",
+          "exampleEnglish": "On Fridays, I eat fish."
+        },
+        {
+          "id": "frais",
+          "type": "word",
+          "french": "Frais",
+          "english": "Fresh",
+          "pronunciation": "freh",
+          "audio": "assets/audio/a1/u08/frais.mp3",
+          "note": "The s is silent. With a feminine word, fraîche, with a sh sound at the end. For weather it means \"cool\".",
+          "exampleFrench": "Le poisson est très frais.",
+          "exampleEnglish": "The fish is very fresh."
+        },
+        {
+          "id": "et-avec-ca",
+          "type": "phrase",
+          "french": "Et avec ça ?",
+          "english": "Anything else?",
+          "pronunciation": "ay ah-vek SAH",
+          "audio": "assets/audio/a1/u08/et_avec_ca.mp3",
+          "note": "What a seller asks after each thing. Answer with one more thing, or c'est tout.",
+          "exampleFrench": "Et avec ça ? — C'est tout, merci.",
+          "exampleEnglish": "Anything else? — That's all, thank you."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u08-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ça coûte combien ?": "How much does it cost?",
+            "Trop cher": "Too expensive",
+            "Je paie": "I pay",
+            "Gratuit": "Free",
+            "Par carte": "By card",
+            "Mille": "A thousand"
+          }
+        },
+        {
+          "id": "a1-u08-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How much is it?",
+          "french": "C'est soixante-quinze euros.",
+          "answer": "€75",
+          "options": [
+            "€65",
+            "€95",
+            "€75"
+          ],
+          "itemId": "un-euro",
+          "audio": "assets/audio/a1/u08/cest_soixante_quinze_euros.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e3",
+          "type": "fillGap",
+          "prompt": "Je ne mange pas ___ viande.",
+          "answer": "de",
+          "options": [
+            "de la",
+            "des",
+            "de"
+          ],
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u08-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Awa says \"J'achète des bananes.\" What is she doing?",
+          "answer": "Buying bananas",
+          "options": [
+            "Buying bananas",
+            "Eating bananas",
+            "Selling bananas"
+          ],
+          "itemId": "jachete"
+        },
+        {
+          "id": "a1-u08-l2-e5",
+          "type": "wordCard",
+          "itemId": "jachete"
+        },
+        {
+          "id": "a1-u08-l2-e6",
+          "type": "shadowing",
+          "french": "J'achète",
+          "itemId": "jachete",
+          "audio": "assets/audio/a1/u08/jachete.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e7",
+          "type": "wordCard",
+          "itemId": "le-marche"
+        },
+        {
+          "id": "a1-u08-l2-e8",
+          "type": "wordCard",
+          "itemId": "un-kilo-de"
+        },
+        {
+          "id": "a1-u08-l2-e9",
+          "type": "wordCard",
+          "itemId": "combien-de"
+        },
+        {
+          "id": "a1-u08-l2-e10",
+          "type": "shadowing",
+          "french": "Combien de kilos ?",
+          "itemId": "combien-de",
+          "audio": "assets/audio/a1/u08/combien_de_kilos.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e11",
+          "type": "wordCard",
+          "itemId": "des-tomates"
+        },
+        {
+          "id": "a1-u08-l2-e12",
+          "type": "wordCard",
+          "itemId": "des-bananes"
+        },
+        {
+          "id": "a1-u08-l2-e13",
+          "type": "wordCard",
+          "itemId": "des-oeufs"
+        },
+        {
+          "id": "a1-u08-l2-e14",
+          "type": "shadowing",
+          "french": "Des œufs",
+          "itemId": "des-oeufs",
+          "audio": "assets/audio/a1/u08/des_oeufs.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e15",
+          "type": "wordCard",
+          "itemId": "du-poisson"
+        },
+        {
+          "id": "a1-u08-l2-e16",
+          "type": "wordCard",
+          "itemId": "frais"
+        },
+        {
+          "id": "a1-u08-l2-e17",
+          "type": "wordCard",
+          "itemId": "et-avec-ca"
+        },
+        {
+          "id": "a1-u08-l2-e18",
+          "type": "shadowing",
+          "french": "Et avec ça ?",
+          "itemId": "et-avec-ca",
+          "audio": "assets/audio/a1/u08/et_avec_ca.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the seller ask?",
+          "french": "Et avec ça ?",
+          "answer": "If you want anything else",
+          "options": [
+            "If you want anything else",
+            "If it is fresh",
+            "How you want to pay"
+          ],
+          "itemId": "et-avec-ca",
+          "audio": "assets/audio/a1/u08/et_avec_ca.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Des tomates": "Some tomatoes",
+            "Des bananes": "Some bananas",
+            "Des œufs": "Some eggs",
+            "Du poisson": "Some fish",
+            "Le marché": "The market"
+          }
+        },
+        {
+          "id": "a1-u08-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "You want 1 kg of tomatoes. What do you say?",
+          "answer": "Un kilo de tomates, s'il vous plaît.",
+          "options": [
+            "Une tomate, s'il vous plaît.",
+            "Un kilo de tomates, s'il vous plaît.",
+            "Un kilo des tomates, s'il vous plaît."
+          ],
+          "itemId": "un-kilo-de"
+        },
+        {
+          "id": "a1-u08-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does he buy?",
+          "french": "Il achète du poisson.",
+          "answer": "Fish",
+          "options": [
+            "Fish",
+            "Bread",
+            "Meat"
+          ],
+          "itemId": "du-poisson",
+          "audio": "assets/audio/a1/u08/il_achete_du_poisson.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "The seller asks \"Combien de kilos ?\" What does she want to know?",
+          "answer": "How much you want",
+          "options": [
+            "How you are paying",
+            "How much you want",
+            "What you want"
+          ],
+          "itemId": "combien-de"
+        },
+        {
+          "id": "a1-u08-l2-e24",
+          "type": "match",
+          "prompt": "Match each food to its kind.",
+          "pairs": {
+            "Des bananes": "des fruits",
+            "Du poulet": "de la viande",
+            "Des tomates": "des légumes"
+          },
+          "itemId": "des-bananes"
+        },
+        {
+          "id": "a1-u08-l2-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say about the fish?",
+          "french": "Il est très frais.",
+          "answer": "It is very fresh",
+          "options": [
+            "It is very expensive",
+            "It is very good",
+            "It is very fresh"
+          ],
+          "itemId": "frais",
+          "audio": "assets/audio/a1/u08/il_est_tres_frais.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Le marché",
+            "Du poisson",
+            "Des œufs",
+            "Des tomates"
+          ],
+          "answer": "Le marché",
+          "why": "The others are food. Le marché is where you buy it.",
+          "itemId": "le-marche"
+        },
+        {
+          "id": "a1-u08-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "How many eggs?",
+          "french": "Je voudrais douze œufs.",
+          "answer": "12",
+          "options": [
+            "12",
+            "2",
+            "10"
+          ],
+          "itemId": "des-oeufs",
+          "audio": "assets/audio/a1/u08/je_voudrais_douze_oeufs.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "J'achète des bananes.",
+          "options": [
+            "J'achètes des bananes.",
+            "J'achète des bananes.",
+            "J'achète du bananes."
+          ],
+          "itemId": "des-bananes"
+        },
+        {
+          "id": "a1-u08-l2-e29",
+          "type": "fillGap",
+          "prompt": "J'___ du pain tous les jours.",
+          "answer": "achète",
+          "options": [
+            "achète",
+            "achètes",
+            "achetez"
+          ],
+          "itemId": "jachete"
+        },
+        {
+          "id": "a1-u08-l2-e30",
+          "type": "buildSentence",
+          "english": "A kilo of tomatoes and six eggs, please.",
+          "tiles": [
+            "un",
+            "et",
+            "kilo",
+            "de",
+            "plaît",
+            "s'il",
+            "vous",
+            "tomates",
+            "œufs",
+            "six"
+          ],
+          "answer": "Un kilo de tomates et six œufs, s'il vous plaît.",
+          "alsoCorrect": [
+            "Six œufs et un kilo de tomates, s'il vous plaît."
+          ],
+          "itemId": "un-kilo-de"
+        },
+        {
+          "id": "a1-u08-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Un kilo des bananes, s'il vous plaît.",
+          "answer": "Un kilo de bananes, s'il vous plaît.",
+          "options": [
+            "de",
+            "les",
+            "du"
+          ],
+          "why": "After an amount, \"of\" is always de.",
+          "itemId": "des-bananes"
+        },
+        {
+          "id": "a1-u08-l2-e32",
+          "type": "fillGap",
+          "prompt": "Vous voulez ___ de tomates ?",
+          "answer": "combien",
+          "options": [
+            "comment",
+            "quel",
+            "combien"
+          ],
+          "itemId": "combien-de"
+        },
+        {
+          "id": "a1-u08-l2-e33",
+          "type": "translate",
+          "english": "I'm going to the market.",
+          "answer": "Je vais au marché.",
+          "alsoCorrect": [
+            "Moi, je vais au marché."
+          ],
+          "itemId": "le-marche"
+        },
+        {
+          "id": "a1-u08-l2-e34",
+          "type": "buildSentence",
+          "english": "Is the fish fresh today?",
+          "tiles": [
+            "le",
+            "aujourd'hui",
+            "poisson",
+            "est",
+            "frais"
+          ],
+          "answer": "Le poisson est frais aujourd'hui ?",
+          "alsoCorrect": [
+            "Aujourd'hui, le poisson est frais ?"
+          ],
+          "itemId": "frais"
+        },
+        {
+          "id": "a1-u08-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "Vous achète du poisson ?",
+          "answer": "Vous achetez du poisson ?",
+          "options": [
+            "achètes",
+            "acheter",
+            "achetez"
+          ],
+          "why": "With vous, the verb ends in -ez: vous achetez.",
+          "itemId": "jachete"
+        },
+        {
+          "id": "a1-u08-l2-e36",
+          "type": "fillGap",
+          "prompt": "— Et ___ ça ? — C'est tout, merci.",
+          "answer": "avec",
+          "options": [
+            "avec",
+            "sans",
+            "pour"
+          ],
+          "itemId": "et-avec-ca"
+        },
+        {
+          "id": "a1-u08-l2-e37",
+          "type": "buildSentence",
+          "english": "I'd like some eggs and some fish.",
+          "tiles": [
+            "poisson",
+            "œufs",
+            "des",
+            "du",
+            "je",
+            "voudrais",
+            "et"
+          ],
+          "answer": "Je voudrais des œufs et du poisson.",
+          "alsoCorrect": [
+            "Je voudrais du poisson et des œufs."
+          ],
+          "itemId": "des-oeufs"
+        },
+        {
+          "id": "a1-u08-l2-e38",
+          "type": "translate",
+          "english": "I'd like some tomatoes.",
+          "answer": "Je voudrais des tomates.",
+          "alsoCorrect": [
+            "Je voudrais des tomates, s'il vous plaît."
+          ],
+          "itemId": "des-tomates"
+        },
+        {
+          "id": "a1-u08-l2-e39",
+          "type": "dictation",
+          "answer": "Je vais au marché.",
+          "itemId": "le-marche",
+          "audio": "assets/audio/a1/u08/je_vais_au_marche.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un kilo de tomates, s'il vous plaît.",
+          "itemId": "un-kilo-de",
+          "audio": "assets/audio/a1/u08/un_kilo_de_tomates_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e41",
+          "type": "sayIt",
+          "english": "I buy fish at the market.",
+          "answer": "J'achète du poisson au marché.",
+          "alsoCorrect": [
+            "Au marché, j'achète du poisson."
+          ],
+          "itemId": "du-poisson"
+        },
+        {
+          "id": "a1-u08-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais six œufs.",
+          "itemId": "des-oeufs",
+          "audio": "assets/audio/a1/u08/je_voudrais_six_oeufs.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e43",
+          "type": "sayIt",
+          "english": "How many bananas?",
+          "answer": "Combien de bananes ?",
+          "itemId": "combien-de"
+        },
+        {
+          "id": "a1-u08-l2-e44",
+          "type": "sayIt",
+          "english": "Is it fresh?",
+          "answer": "C'est frais ?",
+          "alsoCorrect": [
+            "Est-ce que c'est frais ?"
+          ],
+          "itemId": "frais"
+        },
+        {
+          "id": "a1-u08-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Et avec ça ?",
+          "itemId": "et-avec-ca",
+          "audio": "assets/audio/a1/u08/et_avec_ca.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e46",
+          "type": "sayIt",
+          "english": "I'd like some bananas, please.",
+          "answer": "Je voudrais des bananes, s'il vous plaît.",
+          "itemId": "des-bananes"
+        },
+        {
+          "id": "a1-u08-l2-e47",
+          "type": "sayIt",
+          "english": "At the market, I buy… (say what you buy)",
+          "answer": "Au marché, j'achète…",
+          "itemId": "jachete"
+        },
+        {
+          "id": "a1-u08-l2-e48",
+          "type": "dictation",
+          "answer": "Combien de kilos ?",
+          "itemId": "combien-de",
+          "audio": "assets/audio/a1/u08/combien_de_kilos.mp3"
+        },
+        {
+          "id": "a1-u08-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "You have everything you need. The seller asks \"Et avec ça ?\" What do you say?",
+          "answer": "C'est tout, merci.",
+          "options": [
+            "C'est tout, merci.",
+            "Encore, merci.",
+            "Bon appétit !"
+          ],
+          "itemId": "et-avec-ca"
+        },
+        {
+          "id": "a1-u08-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "J'achète": "I buy",
+            "Le marché": "The market",
+            "Des œufs": "Some eggs",
+            "Du poisson": "Some fish",
+            "Frais": "Fresh",
+            "Des tomates": "Some tomatoes",
+            "Et avec ça ?": "Anything else?",
+            "Des bananes": "Some bananas"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-l3",
+      "title": "Can I pay here?",
+      "topic": "In a shop",
+      "outcome": "You can ask what you can do, and ask for help.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-peux",
+          "type": "grammar",
+          "french": "Je peux",
+          "english": "I can / Can I…?",
+          "verb": "pouvoir",
+          "pronunciation": "zhuh PUH",
+          "audio": "assets/audio/a1/u08/je_peux.mp3",
+          "note": "The verb is pouvoir. Put another verb after it, in its dictionary form: je peux payer.",
+          "exampleFrench": "Je peux payer ici ?",
+          "exampleEnglish": "Can I pay here?"
+        },
+        {
+          "id": "tu-peux",
+          "type": "grammar",
+          "french": "Tu peux",
+          "english": "You can (to a friend)",
+          "verb": "pouvoir",
+          "pronunciation": "tew PUH",
+          "audio": "assets/audio/a1/u08/tu_peux.mp3",
+          "note": "It sounds just like je peux. The x is silent.",
+          "exampleFrench": "Tu peux regarder.",
+          "exampleEnglish": "You can look."
+        },
+        {
+          "id": "il-peut",
+          "type": "grammar",
+          "french": "Il peut",
+          "english": "He can",
+          "verb": "pouvoir",
+          "pronunciation": "eel PUH",
+          "audio": "assets/audio/a1/u08/il_peut.mp3",
+          "note": "The same sound again, with a silent t. They can is ils peuvent, and there you hear a v.",
+          "exampleFrench": "Il peut payer par carte.",
+          "exampleEnglish": "He can pay by card."
+        },
+        {
+          "id": "vous-pouvez",
+          "type": "grammar",
+          "french": "Vous pouvez",
+          "english": "You can (polite, or several people)",
+          "verb": "pouvoir",
+          "pronunciation": "voo poo-VAY",
+          "audio": "assets/audio/a1/u08/vous_pouvez.mp3",
+          "note": "The same pattern as vouloir: vous voulez, vous pouvez.",
+          "exampleFrench": "Vous pouvez répéter ?",
+          "exampleEnglish": "Can you say that again?"
+        },
+        {
+          "id": "vous-pouvez-maider",
+          "type": "phrase",
+          "french": "Vous pouvez m'aider ?",
+          "english": "Can you help me?",
+          "verb": "aider",
+          "pronunciation": "voo poo-vay meh-DAY",
+          "audio": "assets/audio/a1/u08/vous_pouvez_maider.mp3",
+          "note": "Aider is \"to help\", and m' is \"me\". To a friend: Tu peux m'aider ?",
+          "exampleFrench": "Bonjour, vous pouvez m'aider ?",
+          "exampleEnglish": "Hello, can you help me?"
+        },
+        {
+          "id": "un-magasin",
+          "type": "word",
+          "french": "Un magasin",
+          "english": "A shop",
+          "pronunciation": "uhn ma-ga-ZAN",
+          "audio": "assets/audio/a1/u08/un_magasin.mp3",
+          "note": "It looks like \"magazine\", but it is always a shop.",
+          "exampleFrench": "Le magasin est grand.",
+          "exampleEnglish": "The shop is big."
+        },
+        {
+          "id": "ouvert",
+          "type": "word",
+          "french": "Ouvert",
+          "english": "Open",
+          "pronunciation": "oo-VEHR",
+          "audio": "assets/audio/a1/u08/ouvert.mp3",
+          "note": "The t is silent. With a feminine word, ouverte: there you hear it.",
+          "exampleFrench": "Le magasin est ouvert.",
+          "exampleEnglish": "The shop is open."
+        },
+        {
+          "id": "ferme",
+          "type": "word",
+          "french": "Fermé",
+          "english": "Closed",
+          "pronunciation": "fehr-MAY",
+          "audio": "assets/audio/a1/u08/ferme.mp3",
+          "note": "With a feminine word, fermée. It sounds the same.",
+          "exampleFrench": "Le dimanche, c'est fermé.",
+          "exampleEnglish": "On Sundays, it's closed."
+        },
+        {
+          "id": "un-sac",
+          "type": "word",
+          "french": "Un sac",
+          "english": "A bag",
+          "pronunciation": "uhn SAK",
+          "audio": "assets/audio/a1/u08/un_sac.mp3",
+          "note": "Any kind of bag. You do hear the c.",
+          "exampleFrench": "Vous voulez un sac ?",
+          "exampleEnglish": "Would you like a bag?"
+        },
+        {
+          "id": "la-caisse",
+          "type": "word",
+          "french": "La caisse",
+          "english": "The till / The checkout",
+          "pronunciation": "la KESS",
+          "audio": "assets/audio/a1/u08/la_caisse.mp3",
+          "note": "Where you pay. In a supermarket you see it on a sign.",
+          "exampleFrench": "Vous payez à la caisse.",
+          "exampleEnglish": "You pay at the till."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u08-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'achète": "I buy",
+            "Le marché": "The market",
+            "Du poisson": "Some fish",
+            "Frais": "Fresh",
+            "Des œufs": "Some eggs",
+            "Pas cher": "Cheap"
+          }
+        },
+        {
+          "id": "a1-u08-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "How much does she want?",
+          "french": "Je voudrais deux kilos de tomates.",
+          "answer": "Two kilos",
+          "options": [
+            "Half a kilo",
+            "Ten kilos",
+            "Two kilos"
+          ],
+          "itemId": "un-kilo-de",
+          "audio": "assets/audio/a1/u08/je_voudrais_deux_kilos_de_tomates.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e3",
+          "type": "fillGap",
+          "prompt": "Vous ___ combien de bananes ?",
+          "answer": "voulez",
+          "options": [
+            "veut",
+            "veux",
+            "voulez"
+          ],
+          "itemId": "vous-voulez"
+        },
+        {
+          "id": "a1-u08-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a customer holds up a card and asks \"Je peux payer par carte ?\" What does she want to know?",
+          "answer": "If she can use her card",
+          "options": [
+            "If it is too expensive",
+            "If she can use her card",
+            "If the card is hers"
+          ],
+          "itemId": "je-peux"
+        },
+        {
+          "id": "a1-u08-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-peux"
+        },
+        {
+          "id": "a1-u08-l3-e6",
+          "type": "shadowing",
+          "french": "Je peux payer ici ?",
+          "itemId": "je-peux",
+          "audio": "assets/audio/a1/u08/je_peux_payer_ici.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e7",
+          "type": "wordCard",
+          "itemId": "tu-peux"
+        },
+        {
+          "id": "a1-u08-l3-e8",
+          "type": "wordCard",
+          "itemId": "il-peut"
+        },
+        {
+          "id": "a1-u08-l3-e9",
+          "type": "wordCard",
+          "itemId": "vous-pouvez"
+        },
+        {
+          "id": "a1-u08-l3-e10",
+          "type": "shadowing",
+          "french": "Vous pouvez",
+          "itemId": "vous-pouvez",
+          "audio": "assets/audio/a1/u08/vous_pouvez.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e11",
+          "type": "wordCard",
+          "itemId": "vous-pouvez-maider"
+        },
+        {
+          "id": "a1-u08-l3-e12",
+          "type": "wordCard",
+          "itemId": "un-magasin"
+        },
+        {
+          "id": "a1-u08-l3-e13",
+          "type": "wordCard",
+          "itemId": "ouvert"
+        },
+        {
+          "id": "a1-u08-l3-e14",
+          "type": "shadowing",
+          "french": "Ouvert",
+          "itemId": "ouvert",
+          "audio": "assets/audio/a1/u08/ouvert.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e15",
+          "type": "wordCard",
+          "itemId": "ferme"
+        },
+        {
+          "id": "a1-u08-l3-e16",
+          "type": "wordCard",
+          "itemId": "un-sac"
+        },
+        {
+          "id": "a1-u08-l3-e17",
+          "type": "wordCard",
+          "itemId": "la-caisse"
+        },
+        {
+          "id": "a1-u08-l3-e18",
+          "type": "shadowing",
+          "french": "La caisse",
+          "itemId": "la-caisse",
+          "audio": "assets/audio/a1/u08/la_caisse.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the person need?",
+          "french": "Vous pouvez m'aider ?",
+          "answer": "Help",
+          "options": [
+            "Help",
+            "The time",
+            "A bag"
+          ],
+          "itemId": "vous-pouvez-maider",
+          "audio": "assets/audio/a1/u08/vous_pouvez_maider.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un magasin": "A shop",
+            "Ouvert": "Open",
+            "Fermé": "Closed",
+            "Un sac": "A bag",
+            "La caisse": "The till"
+          }
+        },
+        {
+          "id": "a1-u08-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "It's Sunday, and the door won't open. What does the sign say?",
+          "answer": "Fermé",
+          "options": [
+            "Ouvert",
+            "Gratuit",
+            "Fermé"
+          ],
+          "itemId": "ferme"
+        },
+        {
+          "id": "a1-u08-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want to do?",
+          "french": "Je peux regarder ?",
+          "answer": "Look",
+          "options": [
+            "Buy",
+            "Pay",
+            "Look"
+          ],
+          "itemId": "je-peux",
+          "audio": "assets/audio/a1/u08/je_peux_regarder.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Where do you pay?",
+          "answer": "À la caisse",
+          "options": [
+            "À la maison",
+            "À la caisse",
+            "Au cinéma"
+          ],
+          "itemId": "la-caisse"
+        },
+        {
+          "id": "a1-u08-l3-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of pouvoir.",
+          "pairs": {
+            "Je": "peux",
+            "Il": "peut",
+            "Vous": "pouvez",
+            "Ils": "peuvent"
+          },
+          "itemId": "il-peut"
+        },
+        {
+          "id": "a1-u08-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "Is the shop open?",
+          "french": "Désolé, le magasin est fermé.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "un-magasin",
+          "audio": "assets/audio/a1/u08/desole_le_magasin_est_ferme.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e26",
+          "type": "multipleChoice",
+          "prompt": "You didn't hear. How do you ask the shop assistant to say it again?",
+          "answer": "Vous pouvez répéter ?",
+          "options": [
+            "Tu peux répéter ?",
+            "Vous pouvez payer ?",
+            "Vous pouvez répéter ?"
+          ],
+          "itemId": "vous-pouvez"
+        },
+        {
+          "id": "a1-u08-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "What does the shop assistant offer?",
+          "french": "Vous voulez un sac ?",
+          "answer": "A bag",
+          "options": [
+            "A bag",
+            "A coffee",
+            "Help"
+          ],
+          "itemId": "un-sac",
+          "audio": "assets/audio/a1/u08/vous_voulez_un_sac.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Je peux",
+            "Ouvert",
+            "Tu peux",
+            "Il peut"
+          ],
+          "answer": "Ouvert",
+          "why": "The others are forms of pouvoir. Ouvert means \"open\".",
+          "itemId": "tu-peux"
+        },
+        {
+          "id": "a1-u08-l3-e29",
+          "type": "fillGap",
+          "prompt": "Je ___ payer ici ?",
+          "answer": "peux",
+          "options": [
+            "pouvez",
+            "peut",
+            "peux"
+          ],
+          "itemId": "je-peux"
+        },
+        {
+          "id": "a1-u08-l3-e30",
+          "type": "buildSentence",
+          "english": "Can you help me, please? (polite)",
+          "tiles": [
+            "vous",
+            "m'aider",
+            "s'il",
+            "vous",
+            "plaît",
+            "pouvez"
+          ],
+          "answer": "Vous pouvez m'aider, s'il vous plaît ?",
+          "alsoCorrect": [
+            "S'il vous plaît, vous pouvez m'aider ?"
+          ],
+          "itemId": "vous-pouvez-maider"
+        },
+        {
+          "id": "a1-u08-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Je peux paie par carte ?",
+          "answer": "Je peux payer par carte ?",
+          "options": [
+            "payer",
+            "paies",
+            "payez"
+          ],
+          "why": "After pouvoir, the second verb keeps its dictionary form: payer.",
+          "itemId": "je-peux"
+        },
+        {
+          "id": "a1-u08-l3-e32",
+          "type": "fillGap",
+          "prompt": "Vous ___ payer à la caisse.",
+          "answer": "pouvez",
+          "options": [
+            "peut",
+            "pouvez",
+            "peux"
+          ],
+          "itemId": "vous-pouvez"
+        },
+        {
+          "id": "a1-u08-l3-e33",
+          "type": "translate",
+          "english": "The shop is open.",
+          "answer": "Le magasin est ouvert.",
+          "itemId": "ouvert"
+        },
+        {
+          "id": "a1-u08-l3-e34",
+          "type": "buildSentence",
+          "english": "You can pay at the till. (to a friend)",
+          "tiles": [
+            "payer",
+            "peux",
+            "la",
+            "tu",
+            "à",
+            "caisse"
+          ],
+          "answer": "Tu peux payer à la caisse.",
+          "itemId": "la-caisse"
+        },
+        {
+          "id": "a1-u08-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "Marc peux regarder.",
+          "answer": "Marc peut regarder.",
+          "options": [
+            "pouvez",
+            "peuvent",
+            "peut"
+          ],
+          "why": "Marc is \"he\", so the form ends in a t: il peut.",
+          "itemId": "il-peut"
+        },
+        {
+          "id": "a1-u08-l3-e36",
+          "type": "fillGap",
+          "prompt": "Le lundi, le magasin est ___. Il n'est pas ouvert.",
+          "answer": "fermé",
+          "options": [
+            "fermé",
+            "libre",
+            "frais"
+          ],
+          "itemId": "ferme"
+        },
+        {
+          "id": "a1-u08-l3-e37",
+          "type": "buildSentence",
+          "english": "Can I have a bag, please?",
+          "tiles": [
+            "un",
+            "je",
+            "avoir",
+            "sac",
+            "s'il",
+            "peux",
+            "plaît",
+            "vous"
+          ],
+          "answer": "Je peux avoir un sac, s'il vous plaît ?",
+          "alsoCorrect": [
+            "S'il vous plaît, je peux avoir un sac ?"
+          ],
+          "itemId": "un-sac"
+        },
+        {
+          "id": "a1-u08-l3-e38",
+          "type": "translate",
+          "english": "Can you help me? (to a friend)",
+          "answer": "Tu peux m'aider ?",
+          "alsoCorrect": [
+            "Est-ce que tu peux m'aider ?",
+            "Peux-tu m'aider ?"
+          ],
+          "itemId": "tu-peux"
+        },
+        {
+          "id": "a1-u08-l3-e39",
+          "type": "dictation",
+          "answer": "Le magasin est fermé.",
+          "itemId": "un-magasin",
+          "audio": "assets/audio/a1/u08/le_magasin_est_ferme.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous pouvez m'aider ?",
+          "itemId": "vous-pouvez-maider",
+          "audio": "assets/audio/a1/u08/vous_pouvez_maider.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e41",
+          "type": "sayIt",
+          "english": "Can I pay by card?",
+          "answer": "Je peux payer par carte ?",
+          "alsoCorrect": [
+            "Est-ce que je peux payer par carte ?",
+            "Je peux payer avec la carte ?"
+          ],
+          "itemId": "je-peux"
+        },
+        {
+          "id": "a1-u08-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il peut payer en espèces.",
+          "itemId": "il-peut",
+          "audio": "assets/audio/a1/u08/il_peut_payer_en_especes.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e43",
+          "type": "sayIt",
+          "english": "Is it open today?",
+          "answer": "C'est ouvert aujourd'hui ?",
+          "alsoCorrect": [
+            "Est-ce que c'est ouvert aujourd'hui ?"
+          ],
+          "itemId": "ouvert"
+        },
+        {
+          "id": "a1-u08-l3-e44",
+          "type": "sayIt",
+          "english": "It's closed on Sundays.",
+          "answer": "C'est fermé le dimanche.",
+          "alsoCorrect": [
+            "Le dimanche, c'est fermé."
+          ],
+          "itemId": "ferme"
+        },
+        {
+          "id": "a1-u08-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La caisse, s'il vous plaît ?",
+          "itemId": "la-caisse",
+          "audio": "assets/audio/a1/u08/la_caisse_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e46",
+          "type": "sayIt",
+          "english": "Can you say that again? (polite)",
+          "answer": "Vous pouvez répéter ?",
+          "alsoCorrect": [
+            "Est-ce que vous pouvez répéter ?",
+            "Pouvez-vous répéter ?"
+          ],
+          "itemId": "vous-pouvez"
+        },
+        {
+          "id": "a1-u08-l3-e47",
+          "type": "sayIt",
+          "english": "Can I…? (ask for something you need in a shop)",
+          "answer": "Je peux… ?",
+          "itemId": "je-peux"
+        },
+        {
+          "id": "a1-u08-l3-e48",
+          "type": "dictation",
+          "answer": "Tu peux regarder.",
+          "itemId": "tu-peux",
+          "audio": "assets/audio/a1/u08/tu_peux_regarder.mp3"
+        },
+        {
+          "id": "a1-u08-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "A shop's sign says \"Ouvert de 9 h à 19 h\". When can you go?",
+          "answer": "At six in the evening",
+          "options": [
+            "At six in the evening",
+            "At eight in the morning",
+            "At eight in the evening"
+          ],
+          "itemId": "ouvert"
+        },
+        {
+          "id": "a1-u08-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je peux": "I can",
+            "Vous pouvez": "You can (polite, or several)",
+            "Il peut": "He can",
+            "Un magasin": "A shop",
+            "Ouvert": "Open",
+            "Fermé": "Closed",
+            "Un sac": "A bag",
+            "Vous pouvez m'aider ?": "Can you help me?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-l4",
+      "title": "This one, please",
+      "topic": "Choosing",
+      "outcome": "You can choose something by its colour and say which one you prefer.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ce-cette-ces",
+          "type": "grammar",
+          "french": "Ce, cette, ces",
+          "english": "This, these",
+          "pronunciation": "suh, set, SAY",
+          "audio": "assets/audio/a1/u08/ce_cette_ces.mp3",
+          "note": "Ce sac, cette photo, ces livres. Before a masculine word with a vowel, ce becomes cet: cet ami.",
+          "exampleFrench": "Je voudrais ce sac.",
+          "exampleEnglish": "I'd like this bag."
+        },
+        {
+          "id": "je-prefere",
+          "type": "grammar",
+          "french": "Je préfère",
+          "english": "I prefer",
+          "verb": "préférer",
+          "pronunciation": "zhuh pray-FEHR",
+          "audio": "assets/audio/a1/u08/je_prefere.mp3",
+          "note": "The verb is préférer. Use it to choose between two things.",
+          "exampleFrench": "Je préfère le thé.",
+          "exampleEnglish": "I prefer tea."
+        },
+        {
+          "id": "une-couleur",
+          "type": "word",
+          "french": "Une couleur",
+          "english": "A colour",
+          "pronunciation": "ewn koo-LUHR",
+          "audio": "assets/audio/a1/u08/une_couleur.mp3",
+          "note": "Colours go after the noun: un sac bleu.",
+          "exampleFrench": "J'aime cette couleur.",
+          "exampleEnglish": "I like this colour."
+        },
+        {
+          "id": "rouge",
+          "type": "word",
+          "french": "Rouge",
+          "english": "Red",
+          "pronunciation": "roozh",
+          "audio": "assets/audio/a1/u08/rouge.mp3",
+          "note": "It never changes for a feminine word.",
+          "exampleFrench": "Un sac rouge.",
+          "exampleEnglish": "A red bag."
+        },
+        {
+          "id": "bleu",
+          "type": "word",
+          "french": "Bleu",
+          "english": "Blue",
+          "pronunciation": "bluh",
+          "audio": "assets/audio/a1/u08/bleu.mp3",
+          "note": "With a feminine word, bleue. It sounds the same.",
+          "exampleFrench": "Je cherche un sac bleu.",
+          "exampleEnglish": "I'm looking for a blue bag."
+        },
+        {
+          "id": "noir",
+          "type": "word",
+          "french": "Noir",
+          "english": "Black",
+          "pronunciation": "nwahr",
+          "audio": "assets/audio/a1/u08/noir.mp3",
+          "note": "With a feminine word, noire. It sounds the same. Un café noir has no milk.",
+          "exampleFrench": "Un café noir, s'il vous plaît.",
+          "exampleEnglish": "A black coffee, please."
+        },
+        {
+          "id": "blanc",
+          "type": "word",
+          "french": "Blanc",
+          "english": "White",
+          "pronunciation": "blahn",
+          "audio": "assets/audio/a1/u08/blanc.mp3",
+          "note": "The c is silent. With a feminine word, blanche, with a sh sound at the end.",
+          "exampleFrench": "Je préfère le sac blanc.",
+          "exampleEnglish": "I prefer the white bag."
+        },
+        {
+          "id": "nouveau",
+          "type": "word",
+          "french": "Nouveau",
+          "english": "New",
+          "pronunciation": "noo-VOH",
+          "audio": "assets/audio/a1/u08/nouveau.mp3",
+          "note": "It goes before the noun: un nouveau sac. With a feminine word, nouvelle: une nouvelle photo.",
+          "exampleFrench": "J'ai un nouveau travail.",
+          "exampleEnglish": "I have a new job."
+        },
+        {
+          "id": "un-telephone",
+          "type": "word",
+          "french": "Un téléphone",
+          "english": "A phone",
+          "pronunciation": "uhn tay-lay-FUN",
+          "audio": "assets/audio/a1/u08/un_telephone.mp3",
+          "note": "Un portable is a mobile. It is casual and very common.",
+          "exampleFrench": "Il cherche un téléphone.",
+          "exampleEnglish": "He's looking for a phone."
+        },
+        {
+          "id": "un-cadeau",
+          "type": "word",
+          "french": "Un cadeau",
+          "english": "A gift",
+          "pronunciation": "uhn ka-DOH",
+          "audio": "assets/audio/a1/u08/un_cadeau.mp3",
+          "note": "The plural is des cadeaux, with a silent x.",
+          "exampleFrench": "C'est un cadeau pour ma mère.",
+          "exampleEnglish": "It's a gift for my mother."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u08-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je peux": "I can",
+            "Un magasin": "A shop",
+            "Ouvert": "Open",
+            "Un sac": "A bag",
+            "La caisse": "The till",
+            "J'achète": "I buy"
+          }
+        },
+        {
+          "id": "a1-u08-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Can he pay by card?",
+          "french": "Désolé, vous payez en espèces.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "en-especes",
+          "audio": "assets/audio/a1/u08/desole_vous_payez_en_especes.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Vous peux m'aider ?",
+          "answer": "Vous pouvez m'aider ?",
+          "options": [
+            "peuvent",
+            "peut",
+            "pouvez"
+          ],
+          "why": "With vous, the form is pouvez.",
+          "itemId": "vous-pouvez-maider"
+        },
+        {
+          "id": "a1-u08-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you point at one bag among many and say \"Ce sac, s'il vous plaît.\" What does \"ce\" mean?",
+          "answer": "This",
+          "options": [
+            "This",
+            "A",
+            "My"
+          ],
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u08-l4-e5",
+          "type": "wordCard",
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u08-l4-e6",
+          "type": "shadowing",
+          "french": "Ce, cette, ces",
+          "itemId": "ce-cette-ces",
+          "audio": "assets/audio/a1/u08/ce_cette_ces.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e7",
+          "type": "wordCard",
+          "itemId": "je-prefere"
+        },
+        {
+          "id": "a1-u08-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-couleur"
+        },
+        {
+          "id": "a1-u08-l4-e9",
+          "type": "wordCard",
+          "itemId": "rouge"
+        },
+        {
+          "id": "a1-u08-l4-e10",
+          "type": "shadowing",
+          "french": "Rouge",
+          "itemId": "rouge",
+          "audio": "assets/audio/a1/u08/rouge.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e11",
+          "type": "wordCard",
+          "itemId": "bleu"
+        },
+        {
+          "id": "a1-u08-l4-e12",
+          "type": "wordCard",
+          "itemId": "noir"
+        },
+        {
+          "id": "a1-u08-l4-e13",
+          "type": "wordCard",
+          "itemId": "blanc"
+        },
+        {
+          "id": "a1-u08-l4-e14",
+          "type": "shadowing",
+          "french": "Blanc",
+          "itemId": "blanc",
+          "audio": "assets/audio/a1/u08/blanc.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e15",
+          "type": "wordCard",
+          "itemId": "nouveau"
+        },
+        {
+          "id": "a1-u08-l4-e16",
+          "type": "wordCard",
+          "itemId": "un-telephone"
+        },
+        {
+          "id": "a1-u08-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-cadeau"
+        },
+        {
+          "id": "a1-u08-l4-e18",
+          "type": "shadowing",
+          "french": "Un cadeau",
+          "itemId": "un-cadeau",
+          "audio": "assets/audio/a1/u08/un_cadeau.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "Which bag does she want?",
+          "french": "Je voudrais le sac rouge.",
+          "answer": "The red one",
+          "options": [
+            "The red one",
+            "The white one",
+            "The blue one"
+          ],
+          "itemId": "rouge",
+          "audio": "assets/audio/a1/u08/je_voudrais_le_sac_rouge.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Rouge": "Red",
+            "Bleu": "Blue",
+            "Noir": "Black",
+            "Blanc": "White",
+            "Nouveau": "New"
+          }
+        },
+        {
+          "id": "a1-u08-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "It's your friend's birthday. What do you buy?",
+          "answer": "Un cadeau",
+          "options": [
+            "Une caisse",
+            "Une couleur",
+            "Un cadeau"
+          ],
+          "itemId": "un-cadeau"
+        },
+        {
+          "id": "a1-u08-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does the person prefer?",
+          "french": "Je préfère le bleu.",
+          "answer": "The blue one",
+          "options": [
+            "The blue one",
+            "The new one",
+            "The black one"
+          ],
+          "itemId": "je-prefere",
+          "audio": "assets/audio/a1/u08/je_prefere_le_bleu.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Cette photo",
+          "options": [
+            "Ce photo",
+            "Cette photo",
+            "Ces photo"
+          ],
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u08-l4-e24",
+          "type": "match",
+          "prompt": "Match each small word to its partner.",
+          "pairs": {
+            "ce": "sac",
+            "cette": "couleur",
+            "ces": "livres"
+          },
+          "itemId": "une-couleur"
+        },
+        {
+          "id": "a1-u08-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "What is new?",
+          "french": "J'ai un nouveau téléphone.",
+          "answer": "The phone",
+          "options": [
+            "The job",
+            "The phone",
+            "The bag"
+          ],
+          "itemId": "un-telephone",
+          "audio": "assets/audio/a1/u08/jai_un_nouveau_telephone.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Blanc",
+            "Noir",
+            "Un téléphone",
+            "Rouge"
+          ],
+          "answer": "Un téléphone",
+          "why": "The others are colours.",
+          "itemId": "noir"
+        },
+        {
+          "id": "a1-u08-l4-e27",
+          "type": "multipleChoice",
+          "prompt": "Which one says \"a white bag\"?",
+          "answer": "Un sac blanc",
+          "options": [
+            "Un sac blanc",
+            "Un blanc sac",
+            "Un sac blanche"
+          ],
+          "itemId": "blanc"
+        },
+        {
+          "id": "a1-u08-l4-e28",
+          "type": "listenAndChoose",
+          "prompt": "What does the seller ask?",
+          "french": "Vous préférez quelle couleur ?",
+          "answer": "Which colour you prefer",
+          "options": [
+            "Which bag is yours",
+            "Which colour you prefer",
+            "How you want to pay"
+          ],
+          "itemId": "une-couleur",
+          "audio": "assets/audio/a1/u08/vous_preferez_quelle_couleur.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e29",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ sac, s'il vous plaît.",
+          "answer": "ce",
+          "options": [
+            "cette",
+            "ces",
+            "ce"
+          ],
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u08-l4-e30",
+          "type": "buildSentence",
+          "english": "I prefer the blue bag.",
+          "tiles": [
+            "je",
+            "bleu",
+            "le",
+            "sac",
+            "préfère"
+          ],
+          "answer": "Je préfère le sac bleu.",
+          "itemId": "bleu"
+        },
+        {
+          "id": "a1-u08-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "J'aime ce couleur.",
+          "answer": "J'aime cette couleur.",
+          "options": [
+            "un",
+            "ces",
+            "cette"
+          ],
+          "why": "Couleur is feminine, so \"this\" is cette.",
+          "itemId": "une-couleur"
+        },
+        {
+          "id": "a1-u08-l4-e32",
+          "type": "fillGap",
+          "prompt": "Il a un ___ téléphone. Il l'aime beaucoup.",
+          "answer": "nouveau",
+          "options": [
+            "nouvelle",
+            "nouveau",
+            "blanche"
+          ],
+          "itemId": "nouveau"
+        },
+        {
+          "id": "a1-u08-l4-e33",
+          "type": "translate",
+          "english": "It's a gift.",
+          "answer": "C'est un cadeau.",
+          "itemId": "un-cadeau"
+        },
+        {
+          "id": "a1-u08-l4-e34",
+          "type": "buildSentence",
+          "english": "This red bag costs thirty euros.",
+          "tiles": [
+            "trente",
+            "sac",
+            "ce",
+            "coûte",
+            "euros",
+            "rouge"
+          ],
+          "answer": "Ce sac rouge coûte trente euros.",
+          "itemId": "rouge"
+        },
+        {
+          "id": "a1-u08-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "Je cherche un téléphone noire.",
+          "answer": "Je cherche un téléphone noir.",
+          "options": [
+            "noires",
+            "nouvelle",
+            "noir"
+          ],
+          "why": "Téléphone is masculine, so there is no extra e: noir.",
+          "itemId": "noir"
+        },
+        {
+          "id": "a1-u08-l4-e36",
+          "type": "fillGap",
+          "prompt": "Je ___ le thé. Je n'aime pas le café.",
+          "answer": "préfère",
+          "options": [
+            "préférez",
+            "préfère",
+            "préfères"
+          ],
+          "itemId": "je-prefere"
+        },
+        {
+          "id": "a1-u08-l4-e37",
+          "type": "buildSentence",
+          "english": "I'm looking for a black phone.",
+          "tiles": [
+            "noir",
+            "téléphone",
+            "un",
+            "cherche",
+            "je"
+          ],
+          "answer": "Je cherche un téléphone noir.",
+          "itemId": "un-telephone"
+        },
+        {
+          "id": "a1-u08-l4-e38",
+          "type": "translate",
+          "english": "A white bag, please.",
+          "answer": "Un sac blanc, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, un sac blanc."
+          ],
+          "itemId": "blanc"
+        },
+        {
+          "id": "a1-u08-l4-e39",
+          "type": "dictation",
+          "answer": "J'aime cette couleur.",
+          "itemId": "ce-cette-ces",
+          "audio": "assets/audio/a1/u08/jaime_cette_couleur.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais ce sac, s'il vous plaît.",
+          "itemId": "ce-cette-ces",
+          "audio": "assets/audio/a1/u08/je_voudrais_ce_sac_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e41",
+          "type": "sayIt",
+          "english": "I prefer the red bag.",
+          "answer": "Je préfère le sac rouge.",
+          "alsoCorrect": [
+            "Je préfère le rouge."
+          ],
+          "itemId": "je-prefere"
+        },
+        {
+          "id": "a1-u08-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un cadeau pour ma sœur.",
+          "itemId": "un-cadeau",
+          "audio": "assets/audio/a1/u08/cest_un_cadeau_pour_ma_soeur.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e43",
+          "type": "sayIt",
+          "english": "I have a new phone.",
+          "answer": "J'ai un nouveau téléphone.",
+          "alsoCorrect": [
+            "J'ai un nouveau portable."
+          ],
+          "itemId": "nouveau"
+        },
+        {
+          "id": "a1-u08-l4-e44",
+          "type": "sayIt",
+          "english": "A black coffee, please.",
+          "answer": "Un café noir, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, un café noir."
+          ],
+          "itemId": "noir"
+        },
+        {
+          "id": "a1-u08-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez ce sac en bleu ?",
+          "itemId": "bleu",
+          "audio": "assets/audio/a1/u08/vous_avez_ce_sac_en_bleu.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e46",
+          "type": "sayIt",
+          "english": "I like this colour.",
+          "answer": "J'aime cette couleur.",
+          "alsoCorrect": [
+            "J'aime bien cette couleur."
+          ],
+          "itemId": "une-couleur"
+        },
+        {
+          "id": "a1-u08-l4-e47",
+          "type": "sayIt",
+          "english": "I prefer… (say a colour)",
+          "answer": "Je préfère le…",
+          "itemId": "je-prefere"
+        },
+        {
+          "id": "a1-u08-l4-e48",
+          "type": "dictation",
+          "answer": "Un nouveau sac blanc.",
+          "itemId": "nouveau",
+          "audio": "assets/audio/a1/u08/un_nouveau_sac_blanc.mp3"
+        },
+        {
+          "id": "a1-u08-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Ces livres sont pour toi.\" How many books are there?",
+          "answer": "More than one",
+          "options": [
+            "More than one",
+            "One",
+            "None"
+          ],
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u08-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Rouge": "Red",
+            "Bleu": "Blue",
+            "Noir": "Black",
+            "Blanc": "White",
+            "Nouveau": "New",
+            "Un cadeau": "A gift",
+            "Je préfère": "I prefer",
+            "Un téléphone": "A phone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-l5",
+      "title": "A gift from Dakar",
+      "outcome": "You can shop at a market from the first hello to paying.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u08-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Le marché": "The market",
+            "Un magasin": "A shop",
+            "Un kilo de": "A kilo of",
+            "Des tomates": "Some tomatoes",
+            "Des œufs": "Some eggs",
+            "Du poisson": "Some fish",
+            "Des bananes": "Some bananas"
+          }
+        },
+        {
+          "id": "a1-u08-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "You arrive at the market. What does the seller tell you?",
+          "french": "Le poisson est très frais aujourd'hui !",
+          "answer": "The fish is fresh",
+          "options": [
+            "The fish is expensive",
+            "There is no fish",
+            "The fish is fresh"
+          ],
+          "itemId": "frais",
+          "audio": "assets/audio/a1/u08/le_poisson_est_tres_frais_aujourdhui.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e3",
+          "type": "fillGap",
+          "prompt": "Bonjour ! Un kilo ___ tomates, s'il vous plaît.",
+          "answer": "de",
+          "options": [
+            "du",
+            "de",
+            "des"
+          ],
+          "itemId": "un-kilo-de"
+        },
+        {
+          "id": "a1-u08-l5-e4",
+          "type": "multipleChoice",
+          "prompt": "She asks \"Combien de bananes ?\" What does she want to know?",
+          "answer": "How many you want",
+          "options": [
+            "How many you want",
+            "How much they cost",
+            "If you like them"
+          ],
+          "itemId": "combien-de"
+        },
+        {
+          "id": "a1-u08-l5-e5",
+          "type": "buildSentence",
+          "english": "On Saturdays, I go to the market.",
+          "tiles": [
+            "vais",
+            "samedi",
+            "marché",
+            "je",
+            "le",
+            "au"
+          ],
+          "answer": "Le samedi, je vais au marché.",
+          "alsoCorrect": [
+            "Je vais au marché le samedi."
+          ],
+          "itemId": "le-marche"
+        },
+        {
+          "id": "a1-u08-l5-e6",
+          "type": "fixTheMistake",
+          "wrong": "Vous achète des œufs ?",
+          "answer": "Vous achetez des œufs ?",
+          "options": [
+            "acheter",
+            "achètes",
+            "achetez"
+          ],
+          "why": "With vous, the verb ends in -ez: vous achetez.",
+          "itemId": "jachete"
+        },
+        {
+          "id": "a1-u08-l5-e7",
+          "type": "listenAndChoose",
+          "prompt": "You see a nice bag. What does Fatou ask?",
+          "french": "Vous cherchez un cadeau ?",
+          "answer": "If you want a gift",
+          "options": [
+            "If you want a gift",
+            "If you want help",
+            "If you want to pay"
+          ],
+          "itemId": "un-cadeau",
+          "audio": "assets/audio/a1/u08/vous_cherchez_un_cadeau.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e8",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Rouge": "Red",
+            "Bleu": "Blue",
+            "Noir": "Black",
+            "Blanc": "White",
+            "Un sac": "A bag"
+          }
+        },
+        {
+          "id": "a1-u08-l5-e9",
+          "type": "fillGap",
+          "prompt": "J'aime ___ couleur.",
+          "answer": "cette",
+          "options": [
+            "ces",
+            "ce",
+            "cette"
+          ],
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u08-l5-e10",
+          "type": "fixTheMistake",
+          "wrong": "Je préfères le sac bleu.",
+          "answer": "Je préfère le sac bleu.",
+          "options": [
+            "préférez",
+            "préfère",
+            "préférer"
+          ],
+          "why": "With je, the verb ends in -e: je préfère.",
+          "itemId": "je-prefere"
+        },
+        {
+          "id": "a1-u08-l5-e11",
+          "type": "buildSentence",
+          "english": "Do you have this bag in black? (polite)",
+          "tiles": [
+            "ce",
+            "en",
+            "vous",
+            "sac",
+            "avez",
+            "noir"
+          ],
+          "answer": "Vous avez ce sac en noir ?",
+          "itemId": "noir"
+        },
+        {
+          "id": "a1-u08-l5-e12",
+          "type": "oddOneOut",
+          "options": [
+            "Blanc",
+            "Rouge",
+            "Bleu",
+            "Un téléphone"
+          ],
+          "answer": "Un téléphone",
+          "why": "The others are colours.",
+          "itemId": "un-telephone"
+        },
+        {
+          "id": "a1-u08-l5-e13",
+          "type": "translate",
+          "english": "I like this colour.",
+          "answer": "J'aime cette couleur.",
+          "alsoCorrect": [
+            "J'aime bien cette couleur."
+          ],
+          "itemId": "une-couleur"
+        },
+        {
+          "id": "a1-u08-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "How much is the bag?",
+          "french": "Ça coûte vingt mille francs.",
+          "answer": "20,000 francs",
+          "options": [
+            "80,000 francs",
+            "20,000 francs",
+            "2,000 francs"
+          ],
+          "itemId": "mille",
+          "audio": "assets/audio/a1/u08/ca_coute_vingt_mille_francs.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "That is a lot for a bag. What do you say?",
+          "answer": "C'est trop cher !",
+          "options": [
+            "C'est frais !",
+            "C'est gratuit !",
+            "C'est trop cher !"
+          ],
+          "itemId": "trop-cher"
+        },
+        {
+          "id": "a1-u08-l5-e16",
+          "type": "fillGap",
+          "prompt": "Ça coûte ___ ?",
+          "answer": "combien",
+          "options": [
+            "comment",
+            "combien",
+            "quand"
+          ],
+          "itemId": "ca-coute-combien"
+        },
+        {
+          "id": "a1-u08-l5-e17",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Ouvert": "fermé",
+            "Cher": "pas cher",
+            "Par carte": "en espèces"
+          },
+          "itemId": "pas-cher"
+        },
+        {
+          "id": "a1-u08-l5-e18",
+          "type": "buildSentence",
+          "english": "This red bag costs fifty euros.",
+          "tiles": [
+            "cinquante",
+            "sac",
+            "ce",
+            "rouge",
+            "euros",
+            "coûte"
+          ],
+          "answer": "Ce sac rouge coûte cinquante euros.",
+          "itemId": "rouge"
+        },
+        {
+          "id": "a1-u08-l5-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does Fatou say about the tea?",
+          "french": "Le thé est gratuit !",
+          "answer": "You don't have to pay for it",
+          "options": [
+            "It is very good",
+            "It is too hot",
+            "You don't have to pay for it"
+          ],
+          "itemId": "gratuit",
+          "audio": "assets/audio/a1/u08/le_the_est_gratuit.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e20",
+          "type": "dictation",
+          "answer": "Un café, c'est trois euros.",
+          "itemId": "un-euro",
+          "audio": "assets/audio/a1/u08/un_cafe_cest_trois_euros.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What do you hear?",
+          "french": "Vous pouvez payer à la caisse.",
+          "answer": "Where to pay",
+          "options": [
+            "How much to pay",
+            "Where to pay",
+            "When to pay"
+          ],
+          "itemId": "la-caisse",
+          "audio": "assets/audio/a1/u08/vous_pouvez_payer_a_la_caisse.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Je peux payer par carte ?": "Non, en espèces.",
+            "Et avec ça ?": "C'est tout, merci.",
+            "Vous pouvez m'aider ?": "Oui, vous cherchez quoi ?",
+            "C'est ouvert ?": "Non, c'est fermé."
+          },
+          "itemId": "et-avec-ca"
+        },
+        {
+          "id": "a1-u08-l5-e23",
+          "type": "fillGap",
+          "prompt": "Désolé, le magasin est ___ le dimanche.",
+          "answer": "fermé",
+          "options": [
+            "fermée",
+            "frais",
+            "fermé"
+          ],
+          "itemId": "ferme"
+        },
+        {
+          "id": "a1-u08-l5-e24",
+          "type": "fixTheMistake",
+          "wrong": "Elle peux payer en espèces.",
+          "answer": "Elle peut payer en espèces.",
+          "options": [
+            "peut",
+            "peuvent",
+            "pouvez"
+          ],
+          "why": "With elle, the form ends in a t: elle peut.",
+          "itemId": "il-peut"
+        },
+        {
+          "id": "a1-u08-l5-e25",
+          "type": "buildSentence",
+          "english": "Can you say that again, please? (polite)",
+          "tiles": [
+            "plaît",
+            "s'il",
+            "répéter",
+            "vous",
+            "pouvez",
+            "vous"
+          ],
+          "answer": "Vous pouvez répéter, s'il vous plaît ?",
+          "alsoCorrect": [
+            "S'il vous plaît, vous pouvez répéter ?"
+          ],
+          "itemId": "vous-pouvez"
+        },
+        {
+          "id": "a1-u08-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "You need your friend's help. What do you say?",
+          "answer": "Tu peux m'aider ?",
+          "options": [
+            "Je peux m'aider ?",
+            "Tu peux m'aider ?",
+            "Vous pouvez m'aider ?"
+          ],
+          "itemId": "tu-peux"
+        },
+        {
+          "id": "a1-u08-l5-e27",
+          "type": "translate",
+          "english": "I'm paying in cash.",
+          "answer": "Je paie en espèces.",
+          "alsoCorrect": [
+            "Je paye en espèces.",
+            "Je paie en liquide."
+          ],
+          "itemId": "je-paie"
+        },
+        {
+          "id": "a1-u08-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonjour, vous pouvez m'aider ?",
+          "itemId": "vous-pouvez-maider",
+          "audio": "assets/audio/a1/u08/bonjour_vous_pouvez_maider.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e29",
+          "type": "sayIt",
+          "english": "I'm looking for a gift.",
+          "answer": "Je cherche un cadeau.",
+          "itemId": "un-cadeau"
+        },
+        {
+          "id": "a1-u08-l5-e30",
+          "type": "sayIt",
+          "english": "How much does it cost?",
+          "answer": "Ça coûte combien ?",
+          "alsoCorrect": [
+            "C'est combien ?",
+            "Combien ça coûte ?",
+            "Combien est-ce que ça coûte ?"
+          ],
+          "itemId": "ca-coute-combien"
+        },
+        {
+          "id": "a1-u08-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est trop cher ! Dix mille francs ?",
+          "itemId": "trop-cher",
+          "audio": "assets/audio/a1/u08/cest_trop_cher_dix_mille_francs.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e32",
+          "type": "sayIt",
+          "english": "I'd like this blue bag.",
+          "answer": "Je voudrais ce sac bleu.",
+          "itemId": "bleu"
+        },
+        {
+          "id": "a1-u08-l5-e33",
+          "type": "sayIt",
+          "english": "Can I pay by card?",
+          "answer": "Je peux payer par carte ?",
+          "alsoCorrect": [
+            "Est-ce que je peux payer par carte ?"
+          ],
+          "itemId": "par-carte"
+        },
+        {
+          "id": "a1-u08-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'achète un nouveau sac.",
+          "itemId": "nouveau",
+          "audio": "assets/audio/a1/u08/jachete_un_nouveau_sac.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e35",
+          "type": "sayIt",
+          "english": "Is the shop open?",
+          "answer": "Le magasin est ouvert ?",
+          "alsoCorrect": [
+            "Est-ce que le magasin est ouvert ?"
+          ],
+          "itemId": "ouvert"
+        },
+        {
+          "id": "a1-u08-l5-e36",
+          "type": "sayIt",
+          "english": "I'd like… and it costs… (buy something you want)",
+          "answer": "Je voudrais… Ça coûte…",
+          "itemId": "ca-coute"
+        },
+        {
+          "id": "a1-u08-l5-e37",
+          "type": "dictation",
+          "answer": "Je peux payer en espèces ?",
+          "itemId": "je-peux",
+          "audio": "assets/audio/a1/u08/je_peux_payer_en_especes.mp3"
+        },
+        {
+          "id": "a1-u08-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Fatou puts everything in a bag and asks \"Et avec ça ?\" You are done. What do you say?",
+          "answer": "C'est tout, merci.",
+          "options": [
+            "C'est fermé, merci.",
+            "C'est tout, merci.",
+            "C'est ouvert, merci."
+          ],
+          "itemId": "et-avec-ca"
+        },
+        {
+          "id": "a1-u08-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Un magasin": "A shop",
+            "Rouge": "Red",
+            "Gratuit": "Free",
+            "J'achète": "I buy",
+            "Je préfère": "I prefer",
+            "Je peux": "I can",
+            "En espèces": "In cash",
+            "Un sac": "A bag"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u08-rp",
+    "title": "A gift at the market",
+    "setting": "A big market in Dakar. You are looking for a gift for a friend, and a stallholder calls you over.",
+    "aiRole": "Fatou, a lively stallholder who enjoys a little bargaining",
+    "learnerGoal": "Ask Fatou for a bag in a colour you like, ask the price, say it is too expensive, agree on a price and pay.",
+    "openingLine": "Bonjour, bonjour ! Vous cherchez un cadeau ?",
+    "targetPhrases": [
+      "Je cherche un cadeau",
+      "Ça coûte combien ?",
+      "C'est trop cher !",
+      "Vous avez ce sac en bleu ?",
+      "Je peux payer par carte ?",
+      "Je prends ce sac"
+    ],
+    "maxTurns": 8
+  }
+}
