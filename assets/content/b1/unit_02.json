@@ -1,0 +1,3012 @@
+{
+  "id": "b1-u02",
+  "level": "B1",
+  "number": 2,
+  "title": "Opinions",
+  "summary": "Give your opinion, agree or disagree politely, and explain why.",
+  "goals": [
+    "Say what you think, and how sure you are",
+    "Agree and disagree without hurting anyone",
+    "Give reasons and examples",
+    "Look at both sides of a question",
+    "Try to change someone's mind"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u02-l1",
+      "title": "I think, I believe",
+      "topic": "Saying what you think",
+      "outcome": "You can give an opinion and say how sure you are.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-crois-que",
+          "type": "phrase",
+          "french": "Je crois que…",
+          "english": "I believe that… / I think so",
+          "verb": "croire",
+          "pronunciation": "zhuh KRWAH kuh",
+          "audio": "assets/audio/b1/u02/je_crois_que.mp3",
+          "note": "From croire. A little less sure than je pense que. Alone: Je crois, \"I think so\".",
+          "exampleFrench": "Je crois qu'il a raison.",
+          "exampleEnglish": "I think he's right."
+        },
+        {
+          "id": "je-trouve-que",
+          "type": "phrase",
+          "french": "Je trouve que…",
+          "english": "I find that… / I think that…",
+          "verb": "trouver",
+          "pronunciation": "zhuh TROOV kuh",
+          "audio": "assets/audio/b1/u02/je_trouve_que.mp3",
+          "note": "For taste and experience: a film, a meal, a person.",
+          "exampleFrench": "Je trouve que c'est trop long.",
+          "exampleEnglish": "I find it too long."
+        },
+        {
+          "id": "selon-moi",
+          "type": "phrase",
+          "french": "Selon moi",
+          "english": "In my view",
+          "pronunciation": "suh-lohn MWAH",
+          "audio": "assets/audio/b1/u02/selon_moi.mp3",
+          "note": "Like à mon avis. With another person: selon Paul, selon le journal.",
+          "exampleFrench": "Selon moi, c'est une erreur.",
+          "exampleEnglish": "In my view, it's a mistake."
+        },
+        {
+          "id": "jen-suis-sur",
+          "type": "phrase",
+          "french": "J'en suis sûr",
+          "english": "I'm sure of it (said by a man)",
+          "verb": "être",
+          "pronunciation": "zhahn swee SEWR",
+          "audio": "assets/audio/b1/u02/jen_suis_sur.mp3",
+          "note": "En stands for \"of it\". The hat on sûr separates it from sur, \"on\". A woman: sûre.",
+          "exampleFrench": "C'est vrai, j'en suis sûr.",
+          "exampleEnglish": "It's true, I'm sure of it."
+        },
+        {
+          "id": "je-doute",
+          "type": "phrase",
+          "french": "J'en doute",
+          "english": "I doubt it",
+          "verb": "douter",
+          "pronunciation": "zhahn DOOT",
+          "audio": "assets/audio/b1/u02/jen_doute.mp3",
+          "note": "From douter. Careful: sans doute means \"probably\", not \"without doubt\".",
+          "exampleFrench": "Il viendra ? J'en doute.",
+          "exampleEnglish": "Will he come? I doubt it."
+        },
+        {
+          "id": "probablement",
+          "type": "word",
+          "french": "Probablement",
+          "english": "Probably",
+          "pronunciation": "pro-ba-bluh-MAHN",
+          "audio": "assets/audio/b1/u02/probablement.mp3",
+          "note": "It goes after the verb: il est probablement parti.",
+          "exampleFrench": "Il est probablement malade.",
+          "exampleEnglish": "He's probably ill."
+        },
+        {
+          "id": "vrai",
+          "type": "word",
+          "french": "Vrai",
+          "english": "True",
+          "pronunciation": "vreh",
+          "audio": "assets/audio/b1/u02/vrai.mp3",
+          "note": "C'est vrai : also a way to say \"you have a point\".",
+          "exampleFrench": "C'est une histoire vraie.",
+          "exampleEnglish": "It's a true story."
+        },
+        {
+          "id": "faux",
+          "type": "word",
+          "french": "Faux",
+          "english": "False / Wrong",
+          "pronunciation": "foh",
+          "audio": "assets/audio/b1/u02/faux.mp3",
+          "note": "The x is silent. With a feminine word: fausse.",
+          "exampleFrench": "C'est complètement faux !",
+          "exampleEnglish": "That's completely wrong!"
+        },
+        {
+          "id": "evident",
+          "type": "word",
+          "french": "Évident",
+          "english": "Obvious",
+          "pronunciation": "ay-vee-DAHN",
+          "audio": "assets/audio/b1/u02/evident.mp3",
+          "note": "Pas évident is a polite way to say \"not easy\".",
+          "exampleFrench": "Pour moi, c'est évident.",
+          "exampleEnglish": "To me, it's obvious."
+        },
+        {
+          "id": "franchement",
+          "type": "word",
+          "french": "Franchement",
+          "english": "Honestly / Frankly",
+          "pronunciation": "frahnsh-MAHN",
+          "audio": "assets/audio/b1/u02/franchement.mp3",
+          "note": "A good start for a strong opinion.",
+          "exampleFrench": "Franchement, je n'aime pas ce film.",
+          "exampleEnglish": "Honestly, I don't like this film."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u02-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Finalement": "In the end",
+            "Donc": "So",
+            "En fait": "Actually",
+            "Incroyable !": "Unbelievable!",
+            "Bizarre": "Strange",
+            "Dès que": "As soon as"
+          }
+        },
+        {
+          "id": "b1-u02-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why did they go home?",
+          "french": "Il y avait trop de monde, donc finalement on est rentrés.",
+          "answer": "It was too crowded",
+          "options": [
+            "It was too late",
+            "It was too crowded",
+            "It was closed"
+          ],
+          "itemId": "donc",
+          "audio": "assets/audio/b1/u02/il_y_avait_trop_de_monde_donc_finalement_on_est_rentres.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je viens à voir ce film.",
+          "answer": "Je viens de voir ce film.",
+          "options": [
+            "pour",
+            "de",
+            "par"
+          ],
+          "why": "A moment ago: venir de.",
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u02-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il va pleuvoir ? — J'en doute, il n'y a pas de nuages.\" What does the person think?",
+          "answer": "It probably won't rain",
+          "options": [
+            "It probably won't rain",
+            "It is already raining",
+            "It will surely rain"
+          ],
+          "itemId": "je-doute"
+        },
+        {
+          "id": "b1-u02-l1-e5",
+          "type": "wordCard",
+          "itemId": "je-crois-que"
+        },
+        {
+          "id": "b1-u02-l1-e6",
+          "type": "shadowing",
+          "french": "Je crois que…",
+          "itemId": "je-crois-que",
+          "audio": "assets/audio/b1/u02/je_crois_que.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e7",
+          "type": "wordCard",
+          "itemId": "je-trouve-que"
+        },
+        {
+          "id": "b1-u02-l1-e8",
+          "type": "wordCard",
+          "itemId": "selon-moi"
+        },
+        {
+          "id": "b1-u02-l1-e9",
+          "type": "shadowing",
+          "french": "Selon moi",
+          "itemId": "selon-moi",
+          "audio": "assets/audio/b1/u02/selon_moi.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e10",
+          "type": "wordCard",
+          "itemId": "jen-suis-sur"
+        },
+        {
+          "id": "b1-u02-l1-e11",
+          "type": "shadowing",
+          "french": "J'en suis sûr",
+          "itemId": "jen-suis-sur",
+          "audio": "assets/audio/b1/u02/jen_suis_sur.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e12",
+          "type": "wordCard",
+          "itemId": "je-doute"
+        },
+        {
+          "id": "b1-u02-l1-e13",
+          "type": "wordCard",
+          "itemId": "probablement"
+        },
+        {
+          "id": "b1-u02-l1-e14",
+          "type": "shadowing",
+          "french": "Probablement",
+          "itemId": "probablement",
+          "audio": "assets/audio/b1/u02/probablement.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e15",
+          "type": "wordCard",
+          "itemId": "vrai"
+        },
+        {
+          "id": "b1-u02-l1-e16",
+          "type": "wordCard",
+          "itemId": "faux"
+        },
+        {
+          "id": "b1-u02-l1-e17",
+          "type": "shadowing",
+          "french": "Faux",
+          "itemId": "faux",
+          "audio": "assets/audio/b1/u02/faux.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e18",
+          "type": "wordCard",
+          "itemId": "evident"
+        },
+        {
+          "id": "b1-u02-l1-e19",
+          "type": "wordCard",
+          "itemId": "franchement"
+        },
+        {
+          "id": "b1-u02-l1-e20",
+          "type": "shadowing",
+          "french": "Franchement",
+          "itemId": "franchement",
+          "audio": "assets/audio/b1/u02/franchement.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the restaurant?",
+          "french": "Je trouve que c'est cher, mais franchement, c'est très bon.",
+          "answer": "Expensive but very good",
+          "options": [
+            "Expensive but very good",
+            "Cheap and good",
+            "Expensive and bad"
+          ],
+          "itemId": "je-trouve-que",
+          "audio": "assets/audio/b1/u02/je_trouve_que_cest_cher_mais_franchement_cest_tres_bon.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Selon moi": "In my view",
+            "Vrai": "True",
+            "Évident": "Obvious",
+            "J'en doute": "I doubt it",
+            "Probablement": "Probably"
+          }
+        },
+        {
+          "id": "b1-u02-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "How sure are you? Which one is the strongest?",
+          "answer": "J'en suis sûr.",
+          "options": [
+            "Je crois.",
+            "Peut-être.",
+            "J'en suis sûr."
+          ],
+          "itemId": "jen-suis-sur"
+        },
+        {
+          "id": "b1-u02-l1-e24",
+          "type": "listenAndChoose",
+          "prompt": "Where is Marc?",
+          "french": "Marc n'est pas là ? Il est probablement chez sa mère.",
+          "answer": "Probably at his mother's",
+          "options": [
+            "At his mother's, that's certain",
+            "Probably at his mother's",
+            "Nobody has any idea"
+          ],
+          "itemId": "probablement",
+          "audio": "assets/audio/b1/u02/marc_nest_pas_la_il_est_probablement_chez_sa_mere.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e25",
+          "type": "multipleChoice",
+          "prompt": "You want to say something honest and a bit hard. How do you start?",
+          "answer": "Franchement, …",
+          "options": [
+            "Heureusement, …",
+            "Franchement, …",
+            "Félicitations, …"
+          ],
+          "itemId": "franchement"
+        },
+        {
+          "id": "b1-u02-l1-e26",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Vrai": "faux",
+            "J'en suis sûr": "j'en doute",
+            "Évident": "difficile à voir"
+          },
+          "itemId": "evident"
+        },
+        {
+          "id": "b1-u02-l1-e27",
+          "type": "listenAndChoose",
+          "prompt": "What does he believe?",
+          "french": "Je crois que le magasin est fermé le lundi.",
+          "answer": "It's closed on Mondays",
+          "options": [
+            "It's open on Mondays",
+            "It's closed for good",
+            "It's closed on Mondays"
+          ],
+          "itemId": "je-crois-que",
+          "audio": "assets/audio/b1/u02/je_crois_que_le_magasin_est_ferme_le_lundi.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Évident",
+            "Faux",
+            "Selon moi",
+            "Vrai"
+          ],
+          "answer": "Selon moi",
+          "why": "The others describe something. Selon moi says whose opinion it is.",
+          "itemId": "selon-moi"
+        },
+        {
+          "id": "b1-u02-l1-e29",
+          "type": "multipleChoice",
+          "prompt": "\"Paris est la capitale de l'Italie.\" What do you say?",
+          "answer": "C'est faux.",
+          "options": [
+            "C'est évident.",
+            "C'est faux.",
+            "C'est vrai."
+          ],
+          "itemId": "faux"
+        },
+        {
+          "id": "b1-u02-l1-e30",
+          "type": "listenAndChoose",
+          "prompt": "Is the story true?",
+          "french": "Je sais que c'est difficile à croire, mais c'est une histoire vraie.",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "vrai",
+          "audio": "assets/audio/b1/u02/je_sais_que_cest_difficile_a_croire_mais_cest_une_histoire_vraie.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e31",
+          "type": "fillGap",
+          "prompt": "___ moi, il faut attendre un peu.",
+          "answer": "Selon",
+          "options": [
+            "Puisque",
+            "Pour que",
+            "Selon"
+          ],
+          "itemId": "selon-moi"
+        },
+        {
+          "id": "b1-u02-l1-e32",
+          "type": "buildSentence",
+          "english": "I find that this town is too noisy.",
+          "tiles": [
+            "que",
+            "trouve",
+            "ville",
+            "je",
+            "bruyante",
+            "trop",
+            "est",
+            "cette"
+          ],
+          "answer": "Je trouve que cette ville est trop bruyante.",
+          "itemId": "je-trouve-que"
+        },
+        {
+          "id": "b1-u02-l1-e33",
+          "type": "fixTheMistake",
+          "wrong": "Je croit que Paul est parti.",
+          "answer": "Je crois que Paul est parti.",
+          "options": [
+            "croire",
+            "crois",
+            "croient"
+          ],
+          "why": "With je, it is crois. It sounds the same.",
+          "itemId": "je-crois-que"
+        },
+        {
+          "id": "b1-u02-l1-e34",
+          "type": "fillGap",
+          "prompt": "Ce n'est pas vrai, c'est complètement ___.",
+          "answer": "faux",
+          "options": [
+            "sûr",
+            "faux",
+            "évident"
+          ],
+          "itemId": "faux"
+        },
+        {
+          "id": "b1-u02-l1-e35",
+          "type": "translate",
+          "english": "I doubt it.",
+          "answer": "J'en doute.",
+          "itemId": "je-doute"
+        },
+        {
+          "id": "b1-u02-l1-e36",
+          "type": "buildSentence",
+          "english": "He is probably right, but I'm not sure.",
+          "tiles": [
+            "je",
+            "suis",
+            "pas",
+            "raison",
+            "sûr",
+            "a",
+            "mais",
+            "ne",
+            "probablement",
+            "il"
+          ],
+          "answer": "Il a probablement raison, mais je ne suis pas sûr.",
+          "itemId": "probablement"
+        },
+        {
+          "id": "b1-u02-l1-e37",
+          "type": "fixTheMistake",
+          "wrong": "C'est une histoire vrai.",
+          "answer": "C'est une histoire vraie.",
+          "options": [
+            "vraie",
+            "vrais",
+            "vraiment"
+          ],
+          "why": "Histoire is feminine: vraie. It sounds the same.",
+          "itemId": "vrai"
+        },
+        {
+          "id": "b1-u02-l1-e38",
+          "type": "fillGap",
+          "prompt": "Tout le monde le sait, c'est ___.",
+          "answer": "évident",
+          "options": [
+            "évident",
+            "bizarre",
+            "faux"
+          ],
+          "itemId": "evident"
+        },
+        {
+          "id": "b1-u02-l1-e39",
+          "type": "buildSentence",
+          "english": "Honestly, I prefer to stay at home.",
+          "tiles": [
+            "préfère",
+            "à",
+            "rester",
+            "je",
+            "franchement",
+            "maison",
+            "la"
+          ],
+          "answer": "Franchement, je préfère rester à la maison.",
+          "alsoCorrect": [
+            "Je préfère rester à la maison, franchement."
+          ],
+          "itemId": "franchement"
+        },
+        {
+          "id": "b1-u02-l1-e40",
+          "type": "translate",
+          "english": "I'm sure of it.",
+          "answer": "J'en suis sûr.",
+          "alsoCorrect": [
+            "J'en suis sûre."
+          ],
+          "itemId": "jen-suis-sur"
+        },
+        {
+          "id": "b1-u02-l1-e41",
+          "type": "dictation",
+          "answer": "Je crois que c'est probablement faux.",
+          "itemId": "faux",
+          "audio": "assets/audio/b1/u02/je_crois_que_cest_probablement_faux.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Franchement, je trouve que c'est une erreur.",
+          "itemId": "franchement",
+          "audio": "assets/audio/b1/u02/franchement_je_trouve_que_cest_une_erreur.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e43",
+          "type": "sayIt",
+          "english": "I believe that it's true.",
+          "answer": "Je crois que c'est vrai.",
+          "alsoCorrect": [
+            "Je pense que c'est vrai."
+          ],
+          "itemId": "je-crois-que"
+        },
+        {
+          "id": "b1-u02-l1-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est évident, j'en suis sûr.",
+          "itemId": "evident",
+          "audio": "assets/audio/b1/u02/cest_evident_jen_suis_sur.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e45",
+          "type": "sayIt",
+          "english": "In my view, it's too expensive.",
+          "answer": "Selon moi, c'est trop cher.",
+          "alsoCorrect": [
+            "À mon avis, c'est trop cher."
+          ],
+          "itemId": "selon-moi"
+        },
+        {
+          "id": "b1-u02-l1-e46",
+          "type": "sayIt",
+          "english": "I doubt it.",
+          "answer": "J'en doute.",
+          "itemId": "je-doute"
+        },
+        {
+          "id": "b1-u02-l1-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est probablement déjà parti.",
+          "itemId": "probablement",
+          "audio": "assets/audio/b1/u02/il_est_probablement_deja_parti.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e48",
+          "type": "sayIt",
+          "english": "I find that it's too long.",
+          "answer": "Je trouve que c'est trop long.",
+          "itemId": "je-trouve-que"
+        },
+        {
+          "id": "b1-u02-l1-e49",
+          "type": "sayIt",
+          "english": "What do you think of social media? Give your opinion and say how sure you are.",
+          "answer": "Franchement, je trouve que…",
+          "itemId": "jen-suis-sur"
+        },
+        {
+          "id": "b1-u02-l1-e50",
+          "type": "dictation",
+          "answer": "C'est vrai, mais ce n'est pas évident.",
+          "itemId": "vrai",
+          "audio": "assets/audio/b1/u02/cest_vrai_mais_ce_nest_pas_evident.mp3"
+        },
+        {
+          "id": "b1-u02-l1-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Il a sans doute oublié.\" What does sans doute mean here?",
+          "answer": "He has probably forgotten",
+          "options": [
+            "Nobody knows",
+            "He has probably forgotten",
+            "He has certainly not forgotten"
+          ],
+          "itemId": "probablement"
+        },
+        {
+          "id": "b1-u02-l1-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Je crois que…": "I believe that…",
+            "Je trouve que…": "I find that…",
+            "Selon moi": "In my view",
+            "J'en doute": "I doubt it",
+            "Vrai": "True",
+            "Faux": "False",
+            "Évident": "Obvious",
+            "Franchement": "Honestly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-l2",
+      "title": "You're right, but…",
+      "topic": "Agreeing and disagreeing",
+      "outcome": "You can agree, disagree politely and admit you were wrong.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-suis-daccord",
+          "type": "phrase",
+          "french": "Je suis d'accord avec toi",
+          "english": "I agree with you",
+          "verb": "être",
+          "pronunciation": "zhuh swee da-KOR ah-vek TWAH",
+          "audio": "assets/audio/b1/u02/je_suis_daccord_avec_toi.mp3",
+          "note": "You \"are of agreement\". Never je suis d'accord que for a simple opinion: say avec.",
+          "exampleFrench": "Je suis d'accord avec ta sœur.",
+          "exampleEnglish": "I agree with your sister."
+        },
+        {
+          "id": "tu-as-raison",
+          "type": "phrase",
+          "french": "Tu as raison",
+          "english": "You're right",
+          "verb": "avoir",
+          "pronunciation": "tew ah reh-ZOHN",
+          "audio": "assets/audio/b1/u02/tu_as_raison.mp3",
+          "note": "French \"has reason\". Avoir again, never être.",
+          "exampleFrench": "Tu as raison, il est tard.",
+          "exampleEnglish": "You're right, it's late."
+        },
+        {
+          "id": "tu-as-tort",
+          "type": "phrase",
+          "french": "Tu as tort",
+          "english": "You're wrong",
+          "verb": "avoir",
+          "pronunciation": "tew ah TOR",
+          "audio": "assets/audio/b1/u02/tu_as_tort.mp3",
+          "note": "Quite direct. Softer: je ne crois pas.",
+          "exampleFrench": "Excuse-moi, mais tu as tort.",
+          "exampleEnglish": "Sorry, but you're wrong."
+        },
+        {
+          "id": "je-me-suis-trompe",
+          "type": "phrase",
+          "french": "Je me suis trompé",
+          "english": "I was wrong / I made a mistake",
+          "verb": "se tromper",
+          "pronunciation": "zhuh muh swee trohn-PAY",
+          "audio": "assets/audio/b1/u02/je_me_suis_trompe.mp3",
+          "note": "From se tromper. Se tromper de numéro: to dial the wrong number.",
+          "exampleFrench": "Pardon, je me suis trompé de porte.",
+          "exampleEnglish": "Sorry, I got the wrong door."
+        },
+        {
+          "id": "pas-du-tout",
+          "type": "phrase",
+          "french": "Pas du tout",
+          "english": "Not at all",
+          "pronunciation": "pah dew TOO",
+          "audio": "assets/audio/b1/u02/pas_du_tout.mp3",
+          "note": "To make any no stronger.",
+          "exampleFrench": "Je ne suis pas du tout d'accord.",
+          "exampleEnglish": "I don't agree at all."
+        },
+        {
+          "id": "au-contraire",
+          "type": "phrase",
+          "french": "Au contraire",
+          "english": "On the contrary",
+          "pronunciation": "oh kohn-TREHR",
+          "audio": "assets/audio/b1/u02/au_contraire.mp3",
+          "note": "When you think the exact opposite.",
+          "exampleFrench": "Ennuyeux ? Au contraire !",
+          "exampleEnglish": "Boring? On the contrary!"
+        },
+        {
+          "id": "ca-depend",
+          "type": "phrase",
+          "french": "Ça dépend",
+          "english": "It depends",
+          "verb": "dépendre",
+          "pronunciation": "sah day-PAHN",
+          "audio": "assets/audio/b1/u02/ca_depend.mp3",
+          "note": "Followed by de: ça dépend du temps, it depends on the weather.",
+          "exampleFrench": "Tu aimes le thé ? Ça dépend.",
+          "exampleEnglish": "Do you like tea? It depends."
+        },
+        {
+          "id": "quand-meme",
+          "type": "phrase",
+          "french": "Quand même",
+          "english": "Still / All the same",
+          "pronunciation": "kahn MEM",
+          "audio": "assets/audio/b1/u02/quand_meme.mp3",
+          "note": "After the verb. You do it even if there is a good reason not to.",
+          "exampleFrench": "Il pleut, mais je sors quand même.",
+          "exampleEnglish": "It's raining, but I'm still going out."
+        },
+        {
+          "id": "je-comprends",
+          "type": "phrase",
+          "french": "Je comprends ton point de vue",
+          "english": "I see your point of view",
+          "verb": "comprendre",
+          "pronunciation": "zhuh kohn-prahn tohn pwan duh VEW",
+          "audio": "assets/audio/b1/u02/je_comprends_ton_point_de_vue.mp3",
+          "note": "The polite step before mais.",
+          "exampleFrench": "Je comprends ton point de vue, mais…",
+          "exampleEnglish": "I see your point of view, but…"
+        },
+        {
+          "id": "une-erreur",
+          "type": "word",
+          "french": "Une erreur",
+          "english": "A mistake",
+          "pronunciation": "ewn eh-RUHR",
+          "audio": "assets/audio/b1/u02/une_erreur.mp3",
+          "note": "For something wrong. In a school exercise, people say une faute.",
+          "exampleFrench": "Tout le monde fait des erreurs.",
+          "exampleEnglish": "Everyone makes mistakes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u02-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Selon moi": "In my view",
+            "Je crois que…": "I believe that…",
+            "Vrai": "True",
+            "Faux": "False",
+            "Franchement": "Honestly",
+            "Probablement": "Probably"
+          }
+        },
+        {
+          "id": "b1-u02-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of the idea?",
+          "french": "Franchement, je trouve que c'est une très bonne idée.",
+          "answer": "It's very good",
+          "options": [
+            "He isn't sure",
+            "It's bad",
+            "It's very good"
+          ],
+          "itemId": "franchement",
+          "audio": "assets/audio/b1/u02/franchement_je_trouve_que_cest_une_tres_bonne_idee.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e3",
+          "type": "fillGap",
+          "prompt": "Il va gagner, j'___ suis sûr !",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en"
+          ],
+          "itemId": "jen-suis-sur"
+        },
+        {
+          "id": "b1-u02-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Ce film est nul ! — Au contraire, il est génial !\" Do they agree?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "au-contraire"
+        },
+        {
+          "id": "b1-u02-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-suis-daccord"
+        },
+        {
+          "id": "b1-u02-l2-e6",
+          "type": "shadowing",
+          "french": "Je suis d'accord avec toi",
+          "itemId": "je-suis-daccord",
+          "audio": "assets/audio/b1/u02/je_suis_daccord_avec_toi.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e7",
+          "type": "wordCard",
+          "itemId": "tu-as-raison"
+        },
+        {
+          "id": "b1-u02-l2-e8",
+          "type": "wordCard",
+          "itemId": "tu-as-tort"
+        },
+        {
+          "id": "b1-u02-l2-e9",
+          "type": "shadowing",
+          "french": "Tu as tort",
+          "itemId": "tu-as-tort",
+          "audio": "assets/audio/b1/u02/tu_as_tort.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e10",
+          "type": "wordCard",
+          "itemId": "je-me-suis-trompe"
+        },
+        {
+          "id": "b1-u02-l2-e11",
+          "type": "wordCard",
+          "itemId": "pas-du-tout"
+        },
+        {
+          "id": "b1-u02-l2-e12",
+          "type": "shadowing",
+          "french": "Pas du tout",
+          "itemId": "pas-du-tout",
+          "audio": "assets/audio/b1/u02/pas_du_tout.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e13",
+          "type": "wordCard",
+          "itemId": "au-contraire"
+        },
+        {
+          "id": "b1-u02-l2-e14",
+          "type": "wordCard",
+          "itemId": "ca-depend"
+        },
+        {
+          "id": "b1-u02-l2-e15",
+          "type": "shadowing",
+          "french": "Ça dépend",
+          "itemId": "ca-depend",
+          "audio": "assets/audio/b1/u02/ca_depend.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e16",
+          "type": "wordCard",
+          "itemId": "quand-meme"
+        },
+        {
+          "id": "b1-u02-l2-e17",
+          "type": "wordCard",
+          "itemId": "je-comprends"
+        },
+        {
+          "id": "b1-u02-l2-e18",
+          "type": "shadowing",
+          "french": "Je comprends ton point de vue",
+          "itemId": "je-comprends",
+          "audio": "assets/audio/b1/u02/je_comprends_ton_point_de_vue.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e19",
+          "type": "wordCard",
+          "itemId": "une-erreur"
+        },
+        {
+          "id": "b1-u02-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Do they agree?",
+          "french": "Tu as raison, on devrait partir maintenant.",
+          "answer": "Yes",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "tu-as-raison",
+          "audio": "assets/audio/b1/u02/tu_as_raison_on_devrait_partir_maintenant.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Pas du tout": "Not at all",
+            "Au contraire": "On the contrary",
+            "Ça dépend": "It depends",
+            "Quand même": "Still, all the same",
+            "Une erreur": "A mistake"
+          }
+        },
+        {
+          "id": "b1-u02-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "You rang the wrong bell. What do you say?",
+          "answer": "Pardon, je me suis trompé.",
+          "options": [
+            "Pardon, tu as tort.",
+            "Pardon, ça dépend.",
+            "Pardon, je me suis trompé."
+          ],
+          "itemId": "je-me-suis-trompe"
+        },
+        {
+          "id": "b1-u02-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is he going to work?",
+          "french": "Je suis malade, mais je vais travailler quand même.",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "quand-meme",
+          "audio": "assets/audio/b1/u02/je_suis_malade_mais_je_vais_travailler_quand_meme.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Which one is the most polite way to disagree?",
+          "answer": "Je comprends ton point de vue, mais…",
+          "options": [
+            "Tu as tort !",
+            "Je comprends ton point de vue, mais…",
+            "C'est complètement faux !"
+          ],
+          "itemId": "je-comprends"
+        },
+        {
+          "id": "b1-u02-l2-e25",
+          "type": "match",
+          "prompt": "From yes to no: match each answer.",
+          "pairs": {
+            "Tout à fait d'accord": "yes",
+            "Ça dépend": "maybe",
+            "Pas du tout": "no"
+          },
+          "itemId": "pas-du-tout"
+        },
+        {
+          "id": "b1-u02-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the woman think?",
+          "french": "Je suis désolée, mais je crois que vous avez tort.",
+          "answer": "You are wrong",
+          "options": [
+            "You are wrong",
+            "You are late",
+            "You are right"
+          ],
+          "itemId": "tu-as-tort",
+          "audio": "assets/audio/b1/u02/je_suis_desolee_mais_je_crois_que_vous_avez_tort.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Tu as raison",
+            "Une erreur",
+            "Je suis d'accord",
+            "Tu as tort"
+          ],
+          "answer": "Une erreur",
+          "why": "The others are reactions to an opinion.",
+          "itemId": "une-erreur"
+        },
+        {
+          "id": "b1-u02-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Tu préfères la mer ou la montagne ? — Ça dépend de la saison.\" What does the person mean?",
+          "answer": "The sea at some times, the mountains at others",
+          "options": [
+            "The sea, always",
+            "Neither of them",
+            "The sea at some times, the mountains at others"
+          ],
+          "itemId": "ca-depend"
+        },
+        {
+          "id": "b1-u02-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Who does she agree with?",
+          "french": "Moi, je suis plutôt d'accord avec Awa.",
+          "answer": "With Awa",
+          "options": [
+            "With everybody",
+            "With Awa",
+            "With nobody"
+          ],
+          "itemId": "je-suis-daccord",
+          "audio": "assets/audio/b1/u02/moi_je_suis_plutot_daccord_avec_awa.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e30",
+          "type": "fillGap",
+          "prompt": "Je suis d'accord ___ toi.",
+          "answer": "avec",
+          "options": [
+            "avec",
+            "à",
+            "de"
+          ],
+          "itemId": "je-suis-daccord"
+        },
+        {
+          "id": "b1-u02-l2-e31",
+          "type": "buildSentence",
+          "english": "I see your point of view, but I don't agree. (to a friend)",
+          "tiles": [
+            "comprends",
+            "suis",
+            "je",
+            "d'accord",
+            "de",
+            "mais",
+            "ne",
+            "ton",
+            "pas",
+            "point",
+            "je",
+            "vue"
+          ],
+          "answer": "Je comprends ton point de vue, mais je ne suis pas d'accord.",
+          "itemId": "je-comprends"
+        },
+        {
+          "id": "b1-u02-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu es raison, il fait trop chaud.",
+          "answer": "Tu as raison, il fait trop chaud.",
+          "options": [
+            "vas",
+            "a",
+            "as"
+          ],
+          "why": "French \"has\" reason: tu as raison.",
+          "itemId": "tu-as-raison"
+        },
+        {
+          "id": "b1-u02-l2-e33",
+          "type": "fillGap",
+          "prompt": "Je me suis ___ de bus ce matin.",
+          "answer": "trompé",
+          "options": [
+            "trompé",
+            "trompe",
+            "tromper"
+          ],
+          "itemId": "je-me-suis-trompe"
+        },
+        {
+          "id": "b1-u02-l2-e34",
+          "type": "translate",
+          "english": "It depends.",
+          "answer": "Ça dépend.",
+          "itemId": "ca-depend"
+        },
+        {
+          "id": "b1-u02-l2-e35",
+          "type": "buildSentence",
+          "english": "He was tired, but he came all the same.",
+          "tiles": [
+            "même",
+            "quand",
+            "il",
+            "était",
+            "fatigué",
+            "venu",
+            "il",
+            "est",
+            "mais"
+          ],
+          "answer": "Il était fatigué, mais il est venu quand même.",
+          "itemId": "quand-meme"
+        },
+        {
+          "id": "b1-u02-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je ne suis pas de tout d'accord.",
+          "answer": "Je ne suis pas du tout d'accord.",
+          "options": [
+            "des",
+            "le",
+            "du"
+          ],
+          "why": "The phrase is pas du tout.",
+          "itemId": "pas-du-tout"
+        },
+        {
+          "id": "b1-u02-l2-e37",
+          "type": "fillGap",
+          "prompt": "Difficile ? Au ___, c'est très facile !",
+          "answer": "contraire",
+          "options": [
+            "moment",
+            "début",
+            "contraire"
+          ],
+          "itemId": "au-contraire"
+        },
+        {
+          "id": "b1-u02-l2-e38",
+          "type": "buildSentence",
+          "english": "It's not a mistake, it's a choice.",
+          "tiles": [
+            "n'est",
+            "un",
+            "une",
+            "c'est",
+            "choix",
+            "pas",
+            "erreur",
+            "ce"
+          ],
+          "answer": "Ce n'est pas une erreur, c'est un choix.",
+          "itemId": "une-erreur"
+        },
+        {
+          "id": "b1-u02-l2-e39",
+          "type": "translate",
+          "english": "You're wrong. (to a friend)",
+          "answer": "Tu as tort.",
+          "alsoCorrect": [
+            "Tu te trompes."
+          ],
+          "itemId": "tu-as-tort"
+        },
+        {
+          "id": "b1-u02-l2-e40",
+          "type": "dictation",
+          "answer": "Tu as raison, je me suis trompé.",
+          "itemId": "je-me-suis-trompe",
+          "audio": "assets/audio/b1/u02/tu_as_raison_je_me_suis_trompe.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne suis pas du tout d'accord avec toi.",
+          "itemId": "pas-du-tout",
+          "audio": "assets/audio/b1/u02/je_ne_suis_pas_du_tout_daccord_avec_toi.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e42",
+          "type": "sayIt",
+          "english": "You're right. (to a friend)",
+          "answer": "Tu as raison.",
+          "itemId": "tu-as-raison"
+        },
+        {
+          "id": "b1-u02-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au contraire, c'est une très bonne idée.",
+          "itemId": "au-contraire",
+          "audio": "assets/audio/b1/u02/au_contraire_cest_une_tres_bonne_idee.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e44",
+          "type": "sayIt",
+          "english": "I was wrong. (use se tromper)",
+          "answer": "Je me suis trompé.",
+          "alsoCorrect": [
+            "Je me suis trompée."
+          ],
+          "itemId": "je-me-suis-trompe"
+        },
+        {
+          "id": "b1-u02-l2-e45",
+          "type": "sayIt",
+          "english": "It depends on the weather.",
+          "answer": "Ça dépend du temps.",
+          "itemId": "ca-depend"
+        },
+        {
+          "id": "b1-u02-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je comprends ton point de vue, mais je reste.",
+          "itemId": "je-comprends",
+          "audio": "assets/audio/b1/u02/je_comprends_ton_point_de_vue_mais_je_reste.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e47",
+          "type": "sayIt",
+          "english": "I'm still going. (use quand même)",
+          "answer": "J'y vais quand même.",
+          "alsoCorrect": [
+            "Je vais y aller quand même."
+          ],
+          "itemId": "quand-meme"
+        },
+        {
+          "id": "b1-u02-l2-e48",
+          "type": "sayIt",
+          "english": "A friend says: \"Money makes people happy.\" Do you agree? Answer politely.",
+          "answer": "Je comprends ton point de vue, mais…",
+          "alsoCorrect": [
+            "Je suis d'accord avec toi, …"
+          ],
+          "itemId": "je-suis-daccord"
+        },
+        {
+          "id": "b1-u02-l2-e49",
+          "type": "dictation",
+          "answer": "Tout le monde fait des erreurs.",
+          "itemId": "une-erreur",
+          "audio": "assets/audio/b1/u02/tout_le_monde_fait_des_erreurs.mp3"
+        },
+        {
+          "id": "b1-u02-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tu n'as pas tort.\" What does it really mean?",
+          "answer": "You have a point",
+          "options": [
+            "You have a point",
+            "You are lost",
+            "You are wrong"
+          ],
+          "itemId": "tu-as-tort"
+        },
+        {
+          "id": "b1-u02-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Tu as raison": "You're right",
+            "Tu as tort": "You're wrong",
+            "Pas du tout": "Not at all",
+            "Au contraire": "On the contrary",
+            "Ça dépend": "It depends",
+            "Quand même": "Still, all the same",
+            "Une erreur": "A mistake",
+            "Je me suis trompé": "I was wrong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-l3",
+      "title": "Because, since, that's why",
+      "topic": "Giving reasons",
+      "outcome": "You can explain why, and give an example.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "puisque",
+          "type": "word",
+          "french": "Puisque",
+          "english": "Since / Seeing that",
+          "pronunciation": "PWEESS-kuh",
+          "audio": "assets/audio/b1/u02/puisque.mp3",
+          "note": "For a reason that the other person already knows.",
+          "exampleFrench": "Puisque tu es là, aide-moi !",
+          "exampleEnglish": "Since you're here, help me!"
+        },
+        {
+          "id": "cest-pour-ca-que",
+          "type": "phrase",
+          "french": "C'est pour ça que…",
+          "english": "That's why…",
+          "pronunciation": "say poor SAH kuh",
+          "audio": "assets/audio/b1/u02/cest_pour_ca_que.mp3",
+          "note": "In writing: c'est pourquoi.",
+          "exampleFrench": "C'est pour ça que je suis venu.",
+          "exampleEnglish": "That's why I came."
+        },
+        {
+          "id": "grace-a",
+          "type": "phrase",
+          "french": "Grâce à",
+          "english": "Thanks to",
+          "pronunciation": "GRAHSS ah",
+          "audio": "assets/audio/b1/u02/grace_a.mp3",
+          "note": "Only for something good. Grâce à + le becomes grâce au.",
+          "exampleFrench": "J'ai réussi grâce à toi.",
+          "exampleEnglish": "I passed thanks to you."
+        },
+        {
+          "id": "a-cause-de",
+          "type": "phrase",
+          "french": "À cause de",
+          "english": "Because of",
+          "pronunciation": "ah KOHZ duh",
+          "audio": "assets/audio/b1/u02/a_cause_de.mp3",
+          "note": "Before a noun, often for something bad. Before a whole sentence: parce que.",
+          "exampleFrench": "On est en retard à cause de la pluie.",
+          "exampleEnglish": "We're late because of the rain."
+        },
+        {
+          "id": "par-exemple",
+          "type": "phrase",
+          "french": "Par exemple",
+          "english": "For example",
+          "pronunciation": "par eg-ZAHNPL",
+          "audio": "assets/audio/b1/u02/par_exemple.mp3",
+          "note": "An opinion with an example is twice as strong.",
+          "exampleFrench": "J'aime les fruits, par exemple les mangues.",
+          "exampleEnglish": "I like fruit, for example mangoes."
+        },
+        {
+          "id": "surtout",
+          "type": "word",
+          "french": "Surtout",
+          "english": "Above all / Especially",
+          "pronunciation": "sewr-TOO",
+          "audio": "assets/audio/b1/u02/surtout.mp3",
+          "note": "As a warning, too: Surtout, ne dis rien !",
+          "exampleFrench": "J'aime surtout les films drôles.",
+          "exampleEnglish": "I especially like funny films."
+        },
+        {
+          "id": "une-raison",
+          "type": "word",
+          "french": "Une raison",
+          "english": "A reason",
+          "pronunciation": "ewn reh-ZOHN",
+          "audio": "assets/audio/b1/u02/une_raison.mp3",
+          "note": "The same word as in tu as raison.",
+          "exampleFrench": "Il y a deux raisons.",
+          "exampleEnglish": "There are two reasons."
+        },
+        {
+          "id": "un-avantage",
+          "type": "word",
+          "french": "Un avantage",
+          "english": "An advantage",
+          "pronunciation": "uhn na-vahn-TAZH",
+          "audio": "assets/audio/b1/u02/un_avantage.mp3",
+          "note": "Its opposite: un inconvénient, a drawback.",
+          "exampleFrench": "Le grand avantage, c'est le prix.",
+          "exampleEnglish": "The big advantage is the price."
+        },
+        {
+          "id": "un-inconvenient",
+          "type": "word",
+          "french": "Un inconvénient",
+          "english": "A drawback",
+          "pronunciation": "uhn nan-kohn-vay-NYAHN",
+          "audio": "assets/audio/b1/u02/un_inconvenient.mp3",
+          "note": "Not \"inconvenient\": it is a thing, not a describing word.",
+          "exampleFrench": "Le seul inconvénient, c'est le bruit.",
+          "exampleEnglish": "The only drawback is the noise."
+        },
+        {
+          "id": "la-preuve",
+          "type": "word",
+          "french": "La preuve",
+          "english": "The proof / The evidence",
+          "pronunciation": "la PRUHV",
+          "audio": "assets/audio/b1/u02/la_preuve.mp3",
+          "note": "La preuve ! alone: \"and here's the proof\".",
+          "exampleFrench": "Tu n'as pas de preuve.",
+          "exampleEnglish": "You have no proof."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u02-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Tu as raison": "You're right",
+            "Ça dépend": "It depends",
+            "Pas du tout": "Not at all",
+            "Quand même": "Still, all the same",
+            "Une erreur": "A mistake",
+            "Évident": "Obvious"
+          }
+        },
+        {
+          "id": "b1-u02-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he admit?",
+          "french": "Pardon, je me suis trompé, le rendez-vous est demain.",
+          "answer": "He made a mistake",
+          "options": [
+            "He forgot",
+            "He was late",
+            "He made a mistake"
+          ],
+          "itemId": "je-me-suis-trompe",
+          "audio": "assets/audio/b1/u02/pardon_je_me_suis_trompe_le_rendez_vous_est_demain.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Tu es tort, ce n'est pas ici.",
+          "answer": "Tu as tort, ce n'est pas ici.",
+          "options": [
+            "as",
+            "a",
+            "vas"
+          ],
+          "why": "French \"has\" wrong: tu as tort.",
+          "itemId": "tu-as-tort"
+        },
+        {
+          "id": "b1-u02-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'ai trouvé ce travail grâce à mon oncle.\" What did the uncle do?",
+          "answer": "He helped",
+          "options": [
+            "He helped",
+            "He refused",
+            "He caused a problem"
+          ],
+          "itemId": "grace-a"
+        },
+        {
+          "id": "b1-u02-l3-e5",
+          "type": "wordCard",
+          "itemId": "puisque"
+        },
+        {
+          "id": "b1-u02-l3-e6",
+          "type": "shadowing",
+          "french": "Puisque",
+          "itemId": "puisque",
+          "audio": "assets/audio/b1/u02/puisque.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e7",
+          "type": "wordCard",
+          "itemId": "cest-pour-ca-que"
+        },
+        {
+          "id": "b1-u02-l3-e8",
+          "type": "shadowing",
+          "french": "C'est pour ça que…",
+          "itemId": "cest-pour-ca-que",
+          "audio": "assets/audio/b1/u02/cest_pour_ca_que.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e9",
+          "type": "wordCard",
+          "itemId": "grace-a"
+        },
+        {
+          "id": "b1-u02-l3-e10",
+          "type": "wordCard",
+          "itemId": "a-cause-de"
+        },
+        {
+          "id": "b1-u02-l3-e11",
+          "type": "shadowing",
+          "french": "À cause de",
+          "itemId": "a-cause-de",
+          "audio": "assets/audio/b1/u02/a_cause_de.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e12",
+          "type": "wordCard",
+          "itemId": "par-exemple"
+        },
+        {
+          "id": "b1-u02-l3-e13",
+          "type": "wordCard",
+          "itemId": "surtout"
+        },
+        {
+          "id": "b1-u02-l3-e14",
+          "type": "shadowing",
+          "french": "Surtout",
+          "itemId": "surtout",
+          "audio": "assets/audio/b1/u02/surtout.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e15",
+          "type": "wordCard",
+          "itemId": "une-raison"
+        },
+        {
+          "id": "b1-u02-l3-e16",
+          "type": "wordCard",
+          "itemId": "un-avantage"
+        },
+        {
+          "id": "b1-u02-l3-e17",
+          "type": "shadowing",
+          "french": "Un avantage",
+          "itemId": "un-avantage",
+          "audio": "assets/audio/b1/u02/un_avantage.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e18",
+          "type": "wordCard",
+          "itemId": "un-inconvenient"
+        },
+        {
+          "id": "b1-u02-l3-e19",
+          "type": "wordCard",
+          "itemId": "la-preuve"
+        },
+        {
+          "id": "b1-u02-l3-e20",
+          "type": "shadowing",
+          "french": "La preuve",
+          "itemId": "la-preuve",
+          "audio": "assets/audio/b1/u02/la_preuve.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e21",
+          "type": "listenAndChoose",
+          "prompt": "Why are they late?",
+          "french": "On est en retard à cause d'un accident sur la route.",
+          "answer": "Because of an accident",
+          "options": [
+            "Because of a friend",
+            "Because of an accident",
+            "Because of the rain"
+          ],
+          "itemId": "a-cause-de",
+          "audio": "assets/audio/b1/u02/on_est_en_retard_a_cause_dun_accident_sur_la_route.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Puisque": "Since",
+            "Surtout": "Above all",
+            "Un avantage": "An advantage",
+            "Un inconvénient": "A drawback",
+            "La preuve": "The proof"
+          }
+        },
+        {
+          "id": "b1-u02-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Your teacher helped you, and you passed. Which one is right?",
+          "answer": "J'ai réussi grâce à lui.",
+          "options": [
+            "J'ai réussi à cause de lui.",
+            "J'ai réussi grâce à lui.",
+            "J'ai réussi sans lui."
+          ],
+          "itemId": "grace-a"
+        },
+        {
+          "id": "b1-u02-l3-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does she like most?",
+          "french": "J'aime la musique, surtout la musique africaine.",
+          "answer": "African music",
+          "options": [
+            "African music",
+            "All music in the same way",
+            "Old music"
+          ],
+          "itemId": "surtout",
+          "audio": "assets/audio/b1/u02/jaime_la_musique_surtout_la_musique_africaine.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e25",
+          "type": "multipleChoice",
+          "prompt": "\"Il a plu tout l'été. C'est pour ça qu'il n'y a pas de tomates.\" Why are there no tomatoes?",
+          "answer": "Because of the rain",
+          "options": [
+            "Because of the sun",
+            "Because of the price",
+            "Because of the rain"
+          ],
+          "itemId": "cest-pour-ca-que"
+        },
+        {
+          "id": "b1-u02-l3-e26",
+          "type": "match",
+          "prompt": "Advantage or drawback? Match each one.",
+          "pairs": {
+            "C'est moins cher": "un avantage",
+            "Il y a du bruit": "un inconvénient",
+            "Par exemple, …": "un exemple"
+          },
+          "itemId": "un-inconvenient"
+        },
+        {
+          "id": "b1-u02-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "How many reasons does he give?",
+          "french": "Je ne veux pas y aller pour deux raisons : c'est loin et c'est cher.",
+          "answer": "Two",
+          "options": [
+            "Two",
+            "One",
+            "Three"
+          ],
+          "itemId": "une-raison",
+          "audio": "assets/audio/b1/u02/je_ne_veux_pas_y_aller_pour_deux_raisons_cest_loin_et_cest_cher.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Puisque",
+            "Une raison",
+            "Parce que",
+            "Donc"
+          ],
+          "answer": "Une raison",
+          "why": "The others link two ideas.",
+          "itemId": "puisque"
+        },
+        {
+          "id": "b1-u02-l3-e29",
+          "type": "multipleChoice",
+          "prompt": "Someone says \"C'est lui, le voleur !\" You want more than words. What do you ask for?",
+          "answer": "Une preuve",
+          "options": [
+            "Un exemple de menu",
+            "Une preuve",
+            "Un avantage"
+          ],
+          "itemId": "la-preuve"
+        },
+        {
+          "id": "b1-u02-l3-e30",
+          "type": "listenAndChoose",
+          "prompt": "Which example does she give?",
+          "french": "On peut vivre sans voiture. Par exemple, moi, je vais au travail à vélo.",
+          "answer": "She cycles to work",
+          "options": [
+            "She cycles to work",
+            "She works at home",
+            "She takes the bus"
+          ],
+          "itemId": "par-exemple",
+          "audio": "assets/audio/b1/u02/on_peut_vivre_sans_voiture_par_exemple_moi_je_vais_au_travail_a_velo.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e31",
+          "type": "fillGap",
+          "prompt": "On est restés à la maison ___ la pluie.",
+          "answer": "à cause de",
+          "options": [
+            "à cause de",
+            "grâce à",
+            "parce que"
+          ],
+          "itemId": "a-cause-de"
+        },
+        {
+          "id": "b1-u02-l3-e32",
+          "type": "buildSentence",
+          "english": "Since it's raining, we're staying here. (casual)",
+          "tiles": [
+            "on",
+            "ici",
+            "puisqu'il",
+            "reste",
+            "pleut"
+          ],
+          "answer": "Puisqu'il pleut, on reste ici.",
+          "alsoCorrect": [
+            "On reste ici puisqu'il pleut."
+          ],
+          "itemId": "puisque"
+        },
+        {
+          "id": "b1-u02-l3-e33",
+          "type": "fixTheMistake",
+          "wrong": "J'ai réussi grâce de mes amis.",
+          "answer": "J'ai réussi grâce à mes amis.",
+          "options": [
+            "pour",
+            "avec",
+            "à"
+          ],
+          "why": "The phrase is grâce à.",
+          "itemId": "grace-a"
+        },
+        {
+          "id": "b1-u02-l3-e34",
+          "type": "fillGap",
+          "prompt": "C'est pour ça ___ je préfère la ville.",
+          "answer": "que",
+          "options": [
+            "qui",
+            "de",
+            "que"
+          ],
+          "itemId": "cest-pour-ca-que"
+        },
+        {
+          "id": "b1-u02-l3-e35",
+          "type": "translate",
+          "english": "For example, the price.",
+          "answer": "Par exemple, le prix.",
+          "itemId": "par-exemple"
+        },
+        {
+          "id": "b1-u02-l3-e36",
+          "type": "buildSentence",
+          "english": "The only drawback is the noise.",
+          "tiles": [
+            "bruit",
+            "le",
+            "le",
+            "c'est",
+            "seul",
+            "inconvénient"
+          ],
+          "answer": "Le seul inconvénient, c'est le bruit.",
+          "itemId": "un-inconvenient"
+        },
+        {
+          "id": "b1-u02-l3-e37",
+          "type": "fixTheMistake",
+          "wrong": "Il n'a pas de raisonne pour partir.",
+          "answer": "Il n'a pas de raison pour partir.",
+          "options": [
+            "raisons",
+            "raison",
+            "raisonner"
+          ],
+          "why": "A reason: une raison.",
+          "itemId": "une-raison"
+        },
+        {
+          "id": "b1-u02-l3-e38",
+          "type": "fillGap",
+          "prompt": "Le grand ___ de cette ville, c'est la mer.",
+          "answer": "avantage",
+          "options": [
+            "avantage",
+            "preuve",
+            "inconvénient"
+          ],
+          "itemId": "un-avantage"
+        },
+        {
+          "id": "b1-u02-l3-e39",
+          "type": "buildSentence",
+          "english": "I like sport, especially football.",
+          "tiles": [
+            "foot",
+            "j'aime",
+            "le",
+            "sport",
+            "le",
+            "surtout"
+          ],
+          "answer": "J'aime le sport, surtout le foot.",
+          "itemId": "surtout"
+        },
+        {
+          "id": "b1-u02-l3-e40",
+          "type": "translate",
+          "english": "You have no proof. (to a friend)",
+          "answer": "Tu n'as pas de preuve.",
+          "alsoCorrect": [
+            "Tu n'as aucune preuve.",
+            "T'as pas de preuve."
+          ],
+          "itemId": "la-preuve"
+        },
+        {
+          "id": "b1-u02-l3-e41",
+          "type": "dictation",
+          "answer": "C'est pour ça que tu as raison.",
+          "itemId": "cest-pour-ca-que",
+          "audio": "assets/audio/b1/u02/cest_pour_ca_que_tu_as_raison.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Puisque tu es là, dis-moi ton avis.",
+          "itemId": "puisque",
+          "audio": "assets/audio/b1/u02/puisque_tu_es_la_dis_moi_ton_avis.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e43",
+          "type": "sayIt",
+          "english": "Thanks to you! (to a friend)",
+          "answer": "Grâce à toi !",
+          "itemId": "grace-a"
+        },
+        {
+          "id": "b1-u02-l3-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est à cause du bruit que je dors mal.",
+          "itemId": "a-cause-de",
+          "audio": "assets/audio/b1/u02/cest_a_cause_du_bruit_que_je_dors_mal.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e45",
+          "type": "sayIt",
+          "english": "That's why I came.",
+          "answer": "C'est pour ça que je suis venu.",
+          "alsoCorrect": [
+            "C'est pour ça que je suis venue."
+          ],
+          "itemId": "cest-pour-ca-que"
+        },
+        {
+          "id": "b1-u02-l3-e46",
+          "type": "sayIt",
+          "english": "There are two reasons.",
+          "answer": "Il y a deux raisons.",
+          "itemId": "une-raison"
+        },
+        {
+          "id": "b1-u02-l3-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le grand avantage, c'est surtout le prix.",
+          "itemId": "un-avantage",
+          "audio": "assets/audio/b1/u02/le_grand_avantage_cest_surtout_le_prix.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e48",
+          "type": "sayIt",
+          "english": "Do you have proof? (to a friend)",
+          "answer": "Tu as une preuve ?",
+          "alsoCorrect": [
+            "Tu as la preuve ?",
+            "Tu as des preuves ?",
+            "Est-ce que tu as une preuve ?"
+          ],
+          "itemId": "la-preuve"
+        },
+        {
+          "id": "b1-u02-l3-e49",
+          "type": "sayIt",
+          "english": "Is it better to live alone or with other people? Give two reasons and an example.",
+          "answer": "…, parce que… Par exemple, …",
+          "itemId": "par-exemple"
+        },
+        {
+          "id": "b1-u02-l3-e50",
+          "type": "dictation",
+          "answer": "Il y a un petit inconvénient.",
+          "itemId": "un-inconvenient",
+          "audio": "assets/audio/b1/u02/il_y_a_un_petit_inconvenient.mp3"
+        },
+        {
+          "id": "b1-u02-l3-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Surtout, ne le dis à personne !\" What is the message?",
+          "answer": "Keep it a secret",
+          "options": [
+            "Keep it a secret",
+            "Say it louder",
+            "Tell everyone"
+          ],
+          "itemId": "surtout"
+        },
+        {
+          "id": "b1-u02-l3-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Puisque": "Since",
+            "Grâce à": "Thanks to",
+            "À cause de": "Because of",
+            "C'est pour ça que…": "That's why…",
+            "Surtout": "Above all",
+            "Une raison": "A reason",
+            "Un avantage": "An advantage",
+            "Un inconvénient": "A drawback"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-l4",
+      "title": "On the one hand…",
+      "topic": "Both sides",
+      "outcome": "You can weigh two sides of a question and try to convince someone.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "dun-cote",
+          "type": "phrase",
+          "french": "D'un côté…",
+          "english": "On the one hand…",
+          "pronunciation": "duhn koh-TAY",
+          "audio": "assets/audio/b1/u02/dun_cote.mp3",
+          "note": "The second half is de l'autre…: on the other hand.",
+          "exampleFrench": "D'un côté, c'est cher. De l'autre, c'est beau.",
+          "exampleEnglish": "On the one hand, it's expensive. On the other, it's beautiful."
+        },
+        {
+          "id": "par-contre",
+          "type": "phrase",
+          "french": "Par contre",
+          "english": "On the other hand / However",
+          "pronunciation": "par KOHN-truh",
+          "audio": "assets/audio/b1/u02/par_contre.mp3",
+          "note": "Like mais, but it opens a new sentence. In formal writing: en revanche.",
+          "exampleFrench": "Il est gentil. Par contre, il parle trop.",
+          "exampleEnglish": "He's kind. However, he talks too much."
+        },
+        {
+          "id": "meme-si",
+          "type": "phrase",
+          "french": "Même si",
+          "english": "Even if / Even though",
+          "pronunciation": "mem SEE",
+          "audio": "assets/audio/b1/u02/meme_si.mp3",
+          "note": "Followed by the present or the imparfait, never the future.",
+          "exampleFrench": "Je t'aime même si tu as tort.",
+          "exampleEnglish": "I love you even if you're wrong."
+        },
+        {
+          "id": "convaincre",
+          "type": "word",
+          "french": "Convaincre",
+          "english": "To convince",
+          "verb": "convaincre",
+          "pronunciation": "kohn-VAN-kruh",
+          "audio": "assets/audio/b1/u02/convaincre.mp3",
+          "note": "Tu m'as convaincu: you've convinced me.",
+          "exampleFrench": "Elle essaie de me convaincre.",
+          "exampleEnglish": "She's trying to convince me."
+        },
+        {
+          "id": "un-debat",
+          "type": "word",
+          "french": "Un débat",
+          "english": "A debate",
+          "pronunciation": "uhn day-BAH",
+          "audio": "assets/audio/b1/u02/un_debat.mp3",
+          "note": "The t is silent. The verb is débattre.",
+          "exampleFrench": "Il y a un débat à la télé ce soir.",
+          "exampleEnglish": "There's a debate on TV tonight."
+        },
+        {
+          "id": "changer-davis",
+          "type": "phrase",
+          "french": "Changer d'avis",
+          "english": "To change your mind",
+          "verb": "changer",
+          "pronunciation": "shahn-zhay da-VEE",
+          "audio": "assets/audio/b1/u02/changer_davis.mp3",
+          "note": "Like changer de train: changer de, and nothing else.",
+          "exampleFrench": "J'ai changé d'avis, je viens !",
+          "exampleEnglish": "I've changed my mind, I'm coming!"
+        },
+        {
+          "id": "plutot",
+          "type": "word",
+          "french": "Plutôt",
+          "english": "Rather / Instead",
+          "pronunciation": "plew-TOH",
+          "audio": "assets/audio/b1/u02/plutot.mp3",
+          "note": "Plutôt bon is \"quite good\". Plutôt que is \"rather than\".",
+          "exampleFrench": "Prends plutôt le train.",
+          "exampleEnglish": "Take the train instead."
+        },
+        {
+          "id": "prudent",
+          "type": "word",
+          "french": "Prudent",
+          "english": "Careful / Cautious",
+          "pronunciation": "prew-DAHN",
+          "audio": "assets/audio/b1/u02/prudent.mp3",
+          "note": "In an opinion too: soyons prudents. A woman: prudente.",
+          "exampleFrench": "Sois prudent sur la route !",
+          "exampleEnglish": "Be careful on the road!"
+        },
+        {
+          "id": "en-general",
+          "type": "phrase",
+          "french": "En général",
+          "english": "In general / Usually",
+          "pronunciation": "ahn zhay-nay-RAL",
+          "audio": "assets/audio/b1/u02/en_general.mp3",
+          "note": "Like d'habitude, for people and things in general.",
+          "exampleFrench": "En général, les gens sont gentils.",
+          "exampleEnglish": "In general, people are kind."
+        },
+        {
+          "id": "ca-mest-egal",
+          "type": "phrase",
+          "french": "Ça m'est égal",
+          "english": "I don't mind / It's all the same to me",
+          "pronunciation": "sah meh tay-GAL",
+          "audio": "assets/audio/b1/u02/ca_mest_egal.mp3",
+          "note": "Polite enough between friends. Je m'en fiche is ruder.",
+          "exampleFrench": "Pizza ou riz ? Ça m'est égal.",
+          "exampleEnglish": "Pizza or rice? I don't mind."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u02-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Puisque": "Since",
+            "Grâce à": "Thanks to",
+            "Surtout": "Above all",
+            "Un avantage": "An advantage",
+            "La preuve": "The proof",
+            "J'en doute": "I doubt it"
+          }
+        },
+        {
+          "id": "b1-u02-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the drawback of the flat?",
+          "french": "L'appartement est grand et clair. Le seul inconvénient, c'est qu'il n'y a pas d'ascenseur.",
+          "answer": "There's no lift",
+          "options": [
+            "It's too small",
+            "There's no lift",
+            "It's too dark"
+          ],
+          "itemId": "un-inconvenient",
+          "audio": "assets/audio/b1/u02/lappartement_est_grand_et_clair_le_seul_inconvenient_cest_quil_ny_a.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je suis venu ___ tu m'as invité.",
+          "answer": "puisque",
+          "options": [
+            "grâce à",
+            "à cause de",
+            "puisque"
+          ],
+          "itemId": "puisque"
+        },
+        {
+          "id": "b1-u02-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je ne voulais pas venir, mais j'ai changé d'avis.\" Is the person coming?",
+          "answer": "Yes",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "changer-davis"
+        },
+        {
+          "id": "b1-u02-l4-e5",
+          "type": "wordCard",
+          "itemId": "dun-cote"
+        },
+        {
+          "id": "b1-u02-l4-e6",
+          "type": "shadowing",
+          "french": "D'un côté…",
+          "itemId": "dun-cote",
+          "audio": "assets/audio/b1/u02/dun_cote.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e7",
+          "type": "wordCard",
+          "itemId": "par-contre"
+        },
+        {
+          "id": "b1-u02-l4-e8",
+          "type": "wordCard",
+          "itemId": "meme-si"
+        },
+        {
+          "id": "b1-u02-l4-e9",
+          "type": "shadowing",
+          "french": "Même si",
+          "itemId": "meme-si",
+          "audio": "assets/audio/b1/u02/meme_si.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e10",
+          "type": "wordCard",
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u02-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-debat"
+        },
+        {
+          "id": "b1-u02-l4-e12",
+          "type": "shadowing",
+          "french": "Un débat",
+          "itemId": "un-debat",
+          "audio": "assets/audio/b1/u02/un_debat.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e13",
+          "type": "wordCard",
+          "itemId": "changer-davis"
+        },
+        {
+          "id": "b1-u02-l4-e14",
+          "type": "wordCard",
+          "itemId": "plutot"
+        },
+        {
+          "id": "b1-u02-l4-e15",
+          "type": "shadowing",
+          "french": "Plutôt",
+          "itemId": "plutot",
+          "audio": "assets/audio/b1/u02/plutot.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e16",
+          "type": "wordCard",
+          "itemId": "prudent"
+        },
+        {
+          "id": "b1-u02-l4-e17",
+          "type": "wordCard",
+          "itemId": "en-general"
+        },
+        {
+          "id": "b1-u02-l4-e18",
+          "type": "shadowing",
+          "french": "En général",
+          "itemId": "en-general",
+          "audio": "assets/audio/b1/u02/en_general.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e19",
+          "type": "wordCard",
+          "itemId": "ca-mest-egal"
+        },
+        {
+          "id": "b1-u02-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Does he mind?",
+          "french": "On mange ici ou dehors ? Ça m'est égal.",
+          "answer": "No, both are fine",
+          "options": [
+            "Yes, he wants to eat inside",
+            "Yes, he wants to eat outside",
+            "No, both are fine"
+          ],
+          "itemId": "ca-mest-egal",
+          "audio": "assets/audio/b1/u02/on_mange_ici_ou_dehors_ca_mest_egal.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Par contre": "However",
+            "Même si": "Even if",
+            "Plutôt": "Rather",
+            "Prudent": "Careful",
+            "Changer d'avis": "To change your mind"
+          }
+        },
+        {
+          "id": "b1-u02-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"D'un côté, je gagne plus. De l'autre, je ne vois plus mes enfants.\" What is this person doing?",
+          "answer": "Looking at both sides",
+          "options": [
+            "Telling a joke",
+            "Asking for money",
+            "Looking at both sides"
+          ],
+          "itemId": "dun-cote"
+        },
+        {
+          "id": "b1-u02-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Will she go for a walk?",
+          "french": "Je vais marcher même s'il pleut.",
+          "answer": "Yes, rain or no rain",
+          "options": [
+            "Yes, rain or no rain",
+            "Only if it doesn't rain",
+            "No, never"
+          ],
+          "itemId": "meme-si",
+          "audio": "assets/audio/b1/u02/je_vais_marcher_meme_sil_pleut.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You talk and talk until your friend finally says \"D'accord, tu as gagné\". What did you do?",
+          "answer": "Je l'ai convaincu.",
+          "options": [
+            "Je l'ai raté.",
+            "Je l'ai convaincu.",
+            "Je l'ai oublié."
+          ],
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u02-l4-e25",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "D'un côté, c'est loin.": "De l'autre, c'est joli.",
+            "Il est drôle.": "Par contre, il est toujours en retard.",
+            "Ne prends pas la voiture.": "Prends plutôt le bus."
+          },
+          "itemId": "par-contre"
+        },
+        {
+          "id": "b1-u02-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is on TV tonight?",
+          "french": "Ce soir, il y a un grand débat sur l'école à la télé.",
+          "answer": "A debate",
+          "options": [
+            "A debate",
+            "A match",
+            "A film"
+          ],
+          "itemId": "un-debat",
+          "audio": "assets/audio/b1/u02/ce_soir_il_y_a_un_grand_debat_sur_lecole_a_la_tele.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Même si",
+            "Par contre",
+            "En général",
+            "Prudent"
+          ],
+          "answer": "Prudent",
+          "why": "The others help you to build an argument.",
+          "itemId": "prudent"
+        },
+        {
+          "id": "b1-u02-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"En général, je me couche tôt.\" Does it happen every single night?",
+          "answer": "Most nights, not always",
+          "options": [
+            "Never",
+            "Every night",
+            "Most nights, not always"
+          ],
+          "itemId": "en-general"
+        },
+        {
+          "id": "b1-u02-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the advice?",
+          "french": "Il est tard, tu devrais plutôt prendre un taxi.",
+          "answer": "Take a taxi instead",
+          "options": [
+            "Walk home",
+            "Leave later",
+            "Take a taxi instead"
+          ],
+          "itemId": "plutot",
+          "audio": "assets/audio/b1/u02/il_est_tard_tu_devrais_plutot_prendre_un_taxi.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e30",
+          "type": "fillGap",
+          "prompt": "Il fait froid. ___, il y a du soleil.",
+          "answer": "Par contre",
+          "options": [
+            "Même si",
+            "Par contre",
+            "Plutôt"
+          ],
+          "itemId": "par-contre"
+        },
+        {
+          "id": "b1-u02-l4-e31",
+          "type": "buildSentence",
+          "english": "Even if it's difficult, I'm going to try.",
+          "tiles": [
+            "si",
+            "difficile",
+            "essayer",
+            "vais",
+            "je",
+            "c'est",
+            "même"
+          ],
+          "answer": "Même si c'est difficile, je vais essayer.",
+          "alsoCorrect": [
+            "Je vais essayer même si c'est difficile."
+          ],
+          "itemId": "meme-si"
+        },
+        {
+          "id": "b1-u02-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'ai changé l'avis hier.",
+          "answer": "J'ai changé d'avis hier.",
+          "options": [
+            "avis",
+            "d'avis",
+            "mon avis"
+          ],
+          "why": "The phrase is changer d'avis.",
+          "itemId": "changer-davis"
+        },
+        {
+          "id": "b1-u02-l4-e33",
+          "type": "fillGap",
+          "prompt": "D'un ___, c'est utile. De l'autre, c'est cher.",
+          "answer": "côté",
+          "options": [
+            "débat",
+            "avis",
+            "côté"
+          ],
+          "itemId": "dun-cote"
+        },
+        {
+          "id": "b1-u02-l4-e34",
+          "type": "translate",
+          "english": "I don't mind. (it's all the same to me)",
+          "answer": "Ça m'est égal.",
+          "itemId": "ca-mest-egal"
+        },
+        {
+          "id": "b1-u02-l4-e35",
+          "type": "buildSentence",
+          "english": "She is trying to convince her parents.",
+          "tiles": [
+            "parents",
+            "essaie",
+            "elle",
+            "ses",
+            "de",
+            "convaincre"
+          ],
+          "answer": "Elle essaie de convaincre ses parents.",
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u02-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Soyez prudents, Madame, la route est dangereuse.",
+          "answer": "Soyez prudente, Madame, la route est dangereuse.",
+          "options": [
+            "prudence",
+            "prudente",
+            "prudentes"
+          ],
+          "why": "One woman: prudente.",
+          "itemId": "prudent"
+        },
+        {
+          "id": "b1-u02-l4-e37",
+          "type": "fillGap",
+          "prompt": "Je suis ___ content de mon examen : douze sur vingt.",
+          "answer": "plutôt",
+          "options": [
+            "par contre",
+            "même",
+            "plutôt"
+          ],
+          "itemId": "plutot"
+        },
+        {
+          "id": "b1-u02-l4-e38",
+          "type": "buildSentence",
+          "english": "In general, I agree with you. (to a friend)",
+          "tiles": [
+            "suis",
+            "général",
+            "avec",
+            "toi",
+            "je",
+            "en",
+            "d'accord"
+          ],
+          "answer": "En général, je suis d'accord avec toi.",
+          "alsoCorrect": [
+            "Je suis d'accord avec toi en général."
+          ],
+          "itemId": "en-general"
+        },
+        {
+          "id": "b1-u02-l4-e39",
+          "type": "translate",
+          "english": "There's a debate tonight.",
+          "answer": "Il y a un débat ce soir.",
+          "alsoCorrect": [
+            "Ce soir, il y a un débat."
+          ],
+          "itemId": "un-debat"
+        },
+        {
+          "id": "b1-u02-l4-e40",
+          "type": "dictation",
+          "answer": "J'ai changé d'avis, tu m'as convaincu.",
+          "itemId": "convaincre",
+          "audio": "assets/audio/b1/u02/jai_change_davis_tu_mas_convaincu.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'un côté, tu as raison. De l'autre, c'est trop tard.",
+          "itemId": "dun-cote",
+          "audio": "assets/audio/b1/u02/dun_cote_tu_as_raison_de_lautre_cest_trop_tard.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e42",
+          "type": "sayIt",
+          "english": "I've changed my mind.",
+          "answer": "J'ai changé d'avis.",
+          "itemId": "changer-davis"
+        },
+        {
+          "id": "b1-u02-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Même si tu as raison, je ne suis pas content.",
+          "itemId": "meme-si",
+          "audio": "assets/audio/b1/u02/meme_si_tu_as_raison_je_ne_suis_pas_content.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e44",
+          "type": "sayIt",
+          "english": "Be careful! (to a friend)",
+          "answer": "Sois prudent !",
+          "alsoCorrect": [
+            "Sois prudente !",
+            "Fais attention !"
+          ],
+          "itemId": "prudent"
+        },
+        {
+          "id": "b1-u02-l4-e45",
+          "type": "sayIt",
+          "english": "I don't mind.",
+          "answer": "Ça m'est égal.",
+          "itemId": "ca-mest-egal"
+        },
+        {
+          "id": "b1-u02-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En général, je suis plutôt calme.",
+          "itemId": "en-general",
+          "audio": "assets/audio/b1/u02/en_general_je_suis_plutot_calme.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e47",
+          "type": "sayIt",
+          "english": "However, it's far.",
+          "answer": "Par contre, c'est loin.",
+          "itemId": "par-contre"
+        },
+        {
+          "id": "b1-u02-l4-e48",
+          "type": "sayIt",
+          "english": "Should children have a phone? Look at both sides, then give your opinion.",
+          "answer": "D'un côté… De l'autre… Selon moi…",
+          "itemId": "un-debat"
+        },
+        {
+          "id": "b1-u02-l4-e49",
+          "type": "dictation",
+          "answer": "Il est prudent, même s'il est jeune.",
+          "itemId": "prudent",
+          "audio": "assets/audio/b1/u02/il_est_prudent_meme_sil_est_jeune.mp3"
+        },
+        {
+          "id": "b1-u02-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tu ne me convaincras jamais !\" What does the person say?",
+          "answer": "They won't change their mind",
+          "options": [
+            "They won't change their mind",
+            "They don't mind",
+            "They have changed their mind"
+          ],
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u02-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "D'un côté…": "On the one hand…",
+            "Par contre": "However",
+            "Même si": "Even if",
+            "Convaincre": "To convince",
+            "Changer d'avis": "To change your mind",
+            "Plutôt": "Rather",
+            "Ça m'est égal": "I don't mind",
+            "En général": "In general"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-l5",
+      "title": "Town or countryside?",
+      "outcome": "You can hold a friendly argument, with reasons and examples.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u02-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je trouve que…": "I find that…",
+            "Je crois que…": "I believe that…",
+            "Selon moi": "In my view",
+            "Franchement": "Honestly",
+            "Probablement": "Probably",
+            "J'en doute": "I doubt it",
+            "Évident": "Obvious"
+          }
+        },
+        {
+          "id": "b1-u02-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Kofi begins. What does he think of the countryside?",
+          "french": "Franchement, je trouve que la campagne est ennuyeuse.",
+          "answer": "It's boring",
+          "options": [
+            "It's too far",
+            "It's boring",
+            "It's beautiful"
+          ],
+          "itemId": "je-trouve-que",
+          "audio": "assets/audio/b1/u02/franchement_je_trouve_que_la_campagne_est_ennuyeuse.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e3",
+          "type": "buildSentence",
+          "english": "I see your point of view, but I prefer the calm. (to a friend)",
+          "tiles": [
+            "je",
+            "comprends",
+            "je",
+            "vue",
+            "mais",
+            "ton",
+            "calme",
+            "préfère",
+            "de",
+            "point",
+            "le"
+          ],
+          "answer": "Je comprends ton point de vue, mais je préfère le calme.",
+          "itemId": "je-comprends"
+        },
+        {
+          "id": "b1-u02-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Je ne suis pas d'accord de toi.",
+          "answer": "Je ne suis pas d'accord avec toi.",
+          "options": [
+            "avec",
+            "à",
+            "pour"
+          ],
+          "why": "You agree with someone: avec.",
+          "itemId": "je-suis-daccord"
+        },
+        {
+          "id": "b1-u02-l5-e5",
+          "type": "fillGap",
+          "prompt": "Il y a trop de voitures. ___ exemple, hier, j'ai attendu une heure.",
+          "answer": "Par",
+          "options": [
+            "Pour",
+            "Un",
+            "Par"
+          ],
+          "itemId": "par-exemple"
+        },
+        {
+          "id": "b1-u02-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Kofi says \"Ça dépend !\" What does he think?",
+          "answer": "It isn't always true",
+          "options": [
+            "It's always true",
+            "It's never true",
+            "It isn't always true"
+          ],
+          "itemId": "ca-depend"
+        },
+        {
+          "id": "b1-u02-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Puisque": "Since",
+            "Grâce à": "Thanks to",
+            "À cause de": "Because of",
+            "Même si": "Even if",
+            "Par contre": "However",
+            "Surtout": "Above all",
+            "En général": "In general",
+            "Plutôt": "Rather"
+          }
+        },
+        {
+          "id": "b1-u02-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why does he like town?",
+          "french": "J'aime la ville surtout grâce aux transports : je n'ai pas besoin de voiture.",
+          "answer": "For the transport",
+          "options": [
+            "For the transport",
+            "For the restaurants",
+            "For the noise"
+          ],
+          "itemId": "grace-a",
+          "audio": "assets/audio/b1/u02/jaime_la_ville_surtout_grace_aux_transports_je_nai_pas_besoin_de.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e9",
+          "type": "fillGap",
+          "prompt": "Je dors mal ___ bruit.",
+          "answer": "à cause du",
+          "options": [
+            "à cause du",
+            "parce que",
+            "grâce au"
+          ],
+          "itemId": "a-cause-de"
+        },
+        {
+          "id": "b1-u02-l5-e10",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Un avantage": "un inconvénient",
+            "Vrai": "faux",
+            "Tu as raison": "tu as tort",
+            "D'un côté…": "de l'autre…"
+          },
+          "itemId": "un-avantage"
+        },
+        {
+          "id": "b1-u02-l5-e11",
+          "type": "buildSentence",
+          "english": "That's why people leave the town.",
+          "tiles": [
+            "ville",
+            "c'est",
+            "ça",
+            "que",
+            "les",
+            "pour",
+            "gens",
+            "quittent",
+            "la"
+          ],
+          "answer": "C'est pour ça que les gens quittent la ville.",
+          "itemId": "cest-pour-ca-que"
+        },
+        {
+          "id": "b1-u02-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Tu es raison, c'est moins cher à la campagne.",
+          "answer": "Tu as raison, c'est moins cher à la campagne.",
+          "options": [
+            "vas",
+            "a",
+            "as"
+          ],
+          "why": "French \"has\" reason: tu as raison.",
+          "itemId": "tu-as-raison"
+        },
+        {
+          "id": "b1-u02-l5-e13",
+          "type": "translate",
+          "english": "On the contrary!",
+          "answer": "Au contraire !",
+          "itemId": "au-contraire"
+        },
+        {
+          "id": "b1-u02-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does she admit?",
+          "french": "D'accord, je me suis trompée, il y a un bus.",
+          "answer": "She was wrong",
+          "options": [
+            "She was wrong",
+            "She was late",
+            "She was right"
+          ],
+          "itemId": "je-me-suis-trompe",
+          "audio": "assets/audio/b1/u02/daccord_je_me_suis_trompee_il_y_a_un_bus.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"C'est évident !\" says Kofi. How sure is he?",
+          "answer": "Very sure",
+          "options": [
+            "Very sure",
+            "A little sure",
+            "Not sure"
+          ],
+          "itemId": "evident"
+        },
+        {
+          "id": "b1-u02-l5-e16",
+          "type": "fillGap",
+          "prompt": "Tu dis ça, mais tu n'as pas de ___.",
+          "answer": "preuve",
+          "options": [
+            "raisons",
+            "preuve",
+            "débat"
+          ],
+          "itemId": "la-preuve"
+        },
+        {
+          "id": "b1-u02-l5-e17",
+          "type": "buildSentence",
+          "english": "Even though it's quiet, I'm not bored there.",
+          "tiles": [
+            "pas",
+            "même",
+            "c'est",
+            "calme",
+            "ne",
+            "là-bas",
+            "m'ennuie",
+            "je",
+            "si"
+          ],
+          "answer": "Même si c'est calme, je ne m'ennuie pas là-bas.",
+          "alsoCorrect": [
+            "Je ne m'ennuie pas là-bas, même si c'est calme."
+          ],
+          "itemId": "meme-si"
+        },
+        {
+          "id": "b1-u02-l5-e18",
+          "type": "match",
+          "prompt": "Match the line to its use.",
+          "pairs": {
+            "Je ne suis pas du tout d'accord": "to disagree",
+            "J'en suis sûr": "to say you're certain",
+            "Par exemple": "to give an example",
+            "J'ai changé d'avis": "to say you think differently now"
+          },
+          "itemId": "jen-suis-sur"
+        },
+        {
+          "id": "b1-u02-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il n'y a pas du tout de bus : c'est un gros inconvénients.",
+          "answer": "Il n'y a pas du tout de bus : c'est un gros inconvénient.",
+          "options": [
+            "inconvénience",
+            "inconvénient",
+            "avantages"
+          ],
+          "why": "Un is for one: inconvénient, with no s.",
+          "itemId": "un-inconvenient"
+        },
+        {
+          "id": "b1-u02-l5-e20",
+          "type": "translate",
+          "english": "I don't agree at all.",
+          "answer": "Je ne suis pas du tout d'accord.",
+          "alsoCorrect": [
+            "Je suis pas du tout d'accord."
+          ],
+          "itemId": "pas-du-tout"
+        },
+        {
+          "id": "b1-u02-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Will the friend move to the countryside?",
+          "french": "Moi, vivre à la campagne ? J'en doute !",
+          "answer": "Probably not",
+          "options": [
+            "Yes, soon",
+            "She already does",
+            "Probably not"
+          ],
+          "itemId": "je-doute",
+          "audio": "assets/audio/b1/u02/moi_vivre_a_la_campagne_jen_doute.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e22",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Changer": "d'avis",
+            "Faire": "une erreur",
+            "Avoir": "raison",
+            "Donner": "son point de vue"
+          },
+          "itemId": "une-erreur"
+        },
+        {
+          "id": "b1-u02-l5-e23",
+          "type": "fillGap",
+          "prompt": "Je n'aime pas conduire, mais je prends la voiture quand ___.",
+          "answer": "même",
+          "options": [
+            "si",
+            "même",
+            "jamais"
+          ],
+          "itemId": "quand-meme"
+        },
+        {
+          "id": "b1-u02-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Faux",
+            "Vrai",
+            "Évident",
+            "Un débat"
+          ],
+          "answer": "Un débat",
+          "why": "The others describe an idea.",
+          "itemId": "vrai"
+        },
+        {
+          "id": "b1-u02-l5-e25",
+          "type": "buildSentence",
+          "english": "He tried to convince me for two hours.",
+          "tiles": [
+            "deux",
+            "il",
+            "pendant",
+            "convaincre",
+            "heures",
+            "de",
+            "essayé",
+            "me",
+            "a"
+          ],
+          "answer": "Il a essayé de me convaincre pendant deux heures.",
+          "alsoCorrect": [
+            "Pendant deux heures, il a essayé de me convaincre."
+          ],
+          "itemId": "convaincre"
+        },
+        {
+          "id": "b1-u02-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Ville ou campagne, ça m'est égal.\" What does this person want?",
+          "answer": "Either is fine",
+          "options": [
+            "Either is fine",
+            "The town only",
+            "Neither of them"
+          ],
+          "itemId": "ca-mest-egal"
+        },
+        {
+          "id": "b1-u02-l5-e27",
+          "type": "dictation",
+          "answer": "C'est faux, tu as tort.",
+          "itemId": "tu-as-tort",
+          "audio": "assets/audio/b1/u02/cest_faux_tu_as_tort.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Selon moi, il y a deux bonnes raisons.",
+          "itemId": "selon-moi",
+          "audio": "assets/audio/b1/u02/selon_moi_il_y_a_deux_bonnes_raisons.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e29",
+          "type": "sayIt",
+          "english": "I believe that you're right. (to a friend)",
+          "answer": "Je crois que tu as raison.",
+          "alsoCorrect": [
+            "Je pense que tu as raison."
+          ],
+          "itemId": "je-crois-que"
+        },
+        {
+          "id": "b1-u02-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'un côté, c'est beau. De l'autre, c'est loin.",
+          "itemId": "dun-cote",
+          "audio": "assets/audio/b1/u02/dun_cote_cest_beau_de_lautre_cest_loin.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e31",
+          "type": "sayIt",
+          "english": "I've changed my mind.",
+          "answer": "J'ai changé d'avis.",
+          "itemId": "changer-davis"
+        },
+        {
+          "id": "b1-u02-l5-e32",
+          "type": "sayIt",
+          "english": "Since you like the calm… (to a friend)",
+          "answer": "Puisque tu aimes le calme…",
+          "itemId": "puisque"
+        },
+        {
+          "id": "b1-u02-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Sois prudent, c'est probablement faux.",
+          "itemId": "prudent",
+          "audio": "assets/audio/b1/u02/sois_prudent_cest_probablement_faux.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e34",
+          "type": "sayIt",
+          "english": "It's a good debate.",
+          "answer": "C'est un bon débat.",
+          "itemId": "un-debat"
+        },
+        {
+          "id": "b1-u02-l5-e35",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a une autre raison.",
+          "itemId": "une-raison",
+          "audio": "assets/audio/b1/u02/il_y_a_une_autre_raison.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Kofi where you prefer to live: your opinion, two reasons, and one drawback.",
+          "answer": "Selon moi… parce que… Par contre…",
+          "itemId": "par-contre"
+        },
+        {
+          "id": "b1-u02-l5-e37",
+          "type": "dictation",
+          "answer": "Franchement, je suis plutôt d'accord.",
+          "itemId": "plutot",
+          "audio": "assets/audio/b1/u02/franchement_je_suis_plutot_daccord.mp3"
+        },
+        {
+          "id": "b1-u02-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Kofi laughs: \"Bon, tu n'as pas tort…\" Who won?",
+          "answer": "You did",
+          "options": [
+            "He did",
+            "You did"
+          ],
+          "itemId": "tu-as-tort"
+        },
+        {
+          "id": "b1-u02-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Tu as raison": "You're right",
+            "Tu as tort": "You're wrong",
+            "Convaincre": "To convince",
+            "Changer d'avis": "To change your mind",
+            "Une raison": "A reason",
+            "La preuve": "The proof",
+            "Quand même": "Still, all the same",
+            "Faux": "False"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u02-rp",
+    "title": "Town or countryside?",
+    "setting": "A long car journey. To pass the time, you and Kofi argue about where it's best to live: in a big town or in the countryside.",
+    "aiRole": "Kofi, a friend who loves big towns and enjoys an argument",
+    "learnerGoal": "Choose a side, give two reasons and an example, say where Kofi is right, and try to convince him.",
+    "openingLine": "Franchement, la campagne, c'est mort ! Moi, je pense qu'on vit mieux en ville. Pas toi ?",
+    "targetPhrases": [
+      "À mon avis, …",
+      "Je ne suis pas d'accord, parce que…",
+      "Tu as raison, mais…",
+      "Par exemple, …",
+      "D'un côté…, de l'autre…"
+    ],
+    "maxTurns": 8
+  }
+}
