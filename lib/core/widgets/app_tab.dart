@@ -1,0 +1,52 @@
+import 'package:flutter/material.dart';
+
+import '../../app/theme.dart';
+import '../icons/app_icons.dart';
+
+/// One of the main screens, as both the tab bar and the sidebar show it.
+class AppTab {
+  const AppTab(this.icon, this.label, {this.count = 0, this.countMeaning = ''});
+
+  final AppIcons icon;
+  final String label;
+
+  /// Shown in a small badge when there is anything waiting.
+  final int count;
+
+  /// What [count] counts, for screen readers.
+  final String countMeaning;
+
+  /// Read out after [label]. Null when nothing is waiting.
+  String? get waiting => count > 0 ? '$count $countMeaning' : null;
+}
+
+/// A tab's icon, with its badge while the tab is closed.
+class TabIcon extends StatelessWidget {
+  const TabIcon(this.tab, {super.key, required this.on, required this.duration});
+
+  final AppTab tab;
+  final bool on;
+  final Duration duration;
+
+  static const size = 26.0;
+
+  @override
+  Widget build(BuildContext context) => Badge(
+    isLabelVisible: tab.count > 0 && !on,
+    backgroundColor: AppColors.accent,
+    textColor: AppColors.text,
+    textStyle: AppText.tiny,
+    label: ExcludeSemantics(
+      child: Text(
+        tab.count > 99 ? '99+' : '${tab.count}',
+        textScaler: TextScaler.noScaling,
+      ),
+    ),
+    child: TweenAnimationBuilder(
+      tween: ColorTween(end: on ? AppColors.onPrimary : AppColors.textMuted),
+      duration: duration,
+      builder: (context, color, _) =>
+          AppIcon(tab.icon, size: size, color: color),
+    ),
+  );
+}
