@@ -5,18 +5,20 @@ import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/services/sound.dart';
 import '../../core/widgets/confirm_sheet.dart';
+import '../../core/widgets/feedback_panel.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/speech_bubble.dart';
 import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/stage_and_panel.dart';
 import '../../core/widgets/text_link.dart';
 import '../../data/models/models.dart';
 import '../lesson/drills/speaking/speaking_drill.dart';
 import '../lesson/drills/word_flash.dart';
 
-/// The lesson player's own pieces: Pompon asking, the progress bar and the
-/// quit question.
+/// The lesson player's own pieces: Pompon asking, the progress bar, the
+/// quit question, and the shape every exercise has.
 class LessonPiecesDemo extends HookWidget {
   const LessonPiecesDemo({super.key});
 
@@ -117,6 +119,28 @@ class LessonPiecesDemo extends HookWidget {
             item: null,
             onDone: () {},
             onSkip: () {},
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        Container(
+          height: 560,
+          padding: const EdgeInsets.only(top: AppSpace.md),
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(
+            color: AppColors.primarySoft,
+            borderRadius: BorderRadius.circular(AppRadius.lg),
+          ),
+          child: StageAndPanel(
+            stage: [
+              Text('Something to look at', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const StandingPompon(height: 160),
+            ],
+            panel: Text(
+              'Something to act on: below, or beside it on a wide screen.',
+              style: AppText.note,
+            ),
+            feedback: FeedbackPanel(grade: AnswerGrade.correct, onNext: () {}),
           ),
         ),
         const SizedBox(height: AppSpace.md),
