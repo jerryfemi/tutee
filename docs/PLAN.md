@@ -277,10 +277,25 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
 - [ ] **6.2 Accounts.** Email and Google, plus Apple on iOS; connect the screens from 4.7.
 - [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
-- [ ] **6.4 Tiers and daily live-minute limits** per user.
+- [ ] **6.4 Tiers and daily live-minute limits** per user. *Ask Oyindamola for the limits first: see 7.0.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 
 ### Phase 7: Live conversation with Pompon
+
+> **Stop and tell Oyindamola first.** Before starting this phase, or setting limits in 6.4, remind them of the cost plan in 7.0 and ask for the choices still open there. They asked to be reminded.
+
+- [ ] **7.0 Test the model and its cost,** before building calls. *Done when: a real 10-minute call has been measured with and without the savings below, and Oyindamola has chosen the limits.*
+  - **First choice: `gemini-live-1`,** instead of `gemini-4-live`. The [list prices](https://aistudio.google.com/docs/pricing) are the same: $0.005 a minute in, $0.018 a minute out. But each reply re-reads the whole call, and [this model](https://aistudio.google.com/docs/models/gemini-live-1) charges 95% less for what it has cached. Caching is automatic and can't be forced.
+  - **Test three things:** how good its French sounds, whether it catches pronunciation mistakes (the hearing test in 7.4), and what 10 minutes really cost.
+  - **Ways to save, none tested yet:**
+    - Keep the last few exchanges and a short summary, not the whole call. *This may lose the cache discount, so compare both.*
+    - Carry a small note into the next call, such as "struggles with nasal vowels", not the old conversation.
+    - Send audio only while the learner speaks. *Check that it doesn't cut off quiet or slow speakers.*
+    - Lower-quality audio. *May save nothing, because audio is priced by the minute. Check that he still hears mistakes.*
+    - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not Fabieng's.*
+  - **Free, decided:** one taste of a live call per person, one time only. *Its length is still open: 2 minutes, or the 3 that Claude suggests.*
+  - **Premium, suggested by Claude, not decided:** 20 minutes a day for about $13-15 a month. *Compare what similar apps charge before setting a price.*
+  - **Costs are estimates until measured:** about $0.15 for 10 minutes on `gemini-live-1`, against about $0.50 on `gemini-4-live`. The savings might bring it to $0.08-0.10.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
 - [ ] **7.3 "Help me say it"**, reconnecting, and the time-limit warning.
@@ -324,7 +339,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 ## 5. Open questions
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
-- Free vs paid: how many live minutes a day on each tier?
+- Free vs paid: how many live minutes on each tier? See 7.0. Ask before 6.4.
 
 ## 6. Change log
 
@@ -376,6 +391,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 4.8 started: a sidebar on tablets and desktops, and Home and Road laid out for them. Home also shows this week and the words you know, on phones too. This replaces "phone layout centred on desktop" |
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
 | 2026-12-29 | Live calls: Pompon's personality, the quiz (7.4b) and a hearing test before he comments on pronunciation are decided. Not built |
+| 2026-12-29 | Live calls: `gemini-live-1` is the first choice, after a test of its French, its hearing and its real cost (7.0). Ways to save are listed to test. Free learners get one taste, one time only. Its length and the premium limit are still open |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
