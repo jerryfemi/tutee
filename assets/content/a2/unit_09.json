@@ -1,0 +1,2989 @@
+{
+  "id": "a2-u09",
+  "level": "A2",
+  "number": 9,
+  "title": "Invitations",
+  "summary": "Invite people, say yes or no nicely, and talk about the future.",
+  "goals": [
+    "Talk about the future: je serai, on ira",
+    "Say what will happen if…",
+    "Invite someone to your home",
+    "Accept or refuse an invitation politely",
+    "Plan a party with friends"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u09-l1",
+      "title": "I will be there",
+      "topic": "The future",
+      "outcome": "You can say what will happen, with the most common verbs.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-serai",
+          "type": "grammar",
+          "french": "Je serai",
+          "english": "I will be",
+          "verb": "être",
+          "pronunciation": "zhuh suh-RAY",
+          "audio": "assets/audio/a2/u09/je_serai.mp3",
+          "note": "You know je vais travailler for plans. This future is one word, for promises, dates and dreams.",
+          "exampleFrench": "Je serai là à huit heures.",
+          "exampleEnglish": "I'll be there at eight."
+        },
+        {
+          "id": "ce-sera",
+          "type": "phrase",
+          "french": "Ce sera…",
+          "english": "It will be…",
+          "verb": "être",
+          "pronunciation": "suh suh-RAH",
+          "audio": "assets/audio/a2/u09/ce_sera.mp3",
+          "note": "C'est, c'était, ce sera: now, then, later.",
+          "exampleFrench": "Ce sera une belle fête.",
+          "exampleEnglish": "It'll be a great party."
+        },
+        {
+          "id": "jaurai",
+          "type": "grammar",
+          "french": "J'aurai",
+          "english": "I will have",
+          "verb": "avoir",
+          "pronunciation": "zhoh-RAY",
+          "audio": "assets/audio/a2/u09/jaurai.mp3",
+          "note": "For your age too: j'aurai trente ans.",
+          "exampleFrench": "J'aurai trente ans samedi.",
+          "exampleEnglish": "I'll be thirty on Saturday."
+        },
+        {
+          "id": "jirai",
+          "type": "grammar",
+          "french": "J'irai",
+          "english": "I will go",
+          "verb": "aller",
+          "pronunciation": "zhee-RAY",
+          "audio": "assets/audio/a2/u09/jirai.mp3",
+          "note": "Aller changes completely: ir-. The endings are always the same: -ai, -as, -a, -ons, -ez, -ont.",
+          "exampleFrench": "J'irai à la fête avec toi.",
+          "exampleEnglish": "I'll go to the party with you."
+        },
+        {
+          "id": "on-fera",
+          "type": "grammar",
+          "french": "On fera",
+          "english": "We'll do / We'll make",
+          "verb": "faire",
+          "pronunciation": "ohn fuh-RAH",
+          "audio": "assets/audio/a2/u09/on_fera.mp3",
+          "note": "From faire. More formally: nous ferons.",
+          "exampleFrench": "On fera un gros gâteau.",
+          "exampleEnglish": "We'll make a big cake."
+        },
+        {
+          "id": "tu-verras",
+          "type": "grammar",
+          "french": "Tu verras",
+          "english": "You'll see (to a friend)",
+          "verb": "voir",
+          "pronunciation": "tew veh-RAH",
+          "audio": "assets/audio/a2/u09/tu_verras.mp3",
+          "note": "From voir. People say it alone, too: Tu verras !",
+          "exampleFrench": "Tu verras, c'est facile.",
+          "exampleEnglish": "You'll see, it's easy."
+        },
+        {
+          "id": "je-mangerai",
+          "type": "grammar",
+          "french": "Je mangerai",
+          "english": "I will eat",
+          "verb": "manger",
+          "pronunciation": "zhuh mahn-zhuh-RAY",
+          "audio": "assets/audio/a2/u09/je_mangerai.mp3",
+          "note": "For most verbs, take the whole verb and add the ending: manger + ai.",
+          "exampleFrench": "Je mangerai après le film.",
+          "exampleEnglish": "I'll eat after the film."
+        },
+        {
+          "id": "il-arrivera",
+          "type": "grammar",
+          "french": "Il arrivera",
+          "english": "He will arrive",
+          "verb": "arriver",
+          "pronunciation": "eel ah-reev-RAH",
+          "audio": "assets/audio/a2/u09/il_arrivera.mp3",
+          "note": "Il arriver + a. The e in the middle almost disappears.",
+          "exampleFrench": "Le train arrivera à midi.",
+          "exampleEnglish": "The train will arrive at noon."
+        },
+        {
+          "id": "un-jour",
+          "type": "phrase",
+          "french": "Un jour",
+          "english": "One day",
+          "pronunciation": "uhn ZHOOR",
+          "audio": "assets/audio/a2/u09/un_jour.mp3",
+          "note": "For the past or for the future.",
+          "exampleFrench": "Un jour, j'irai au Japon.",
+          "exampleEnglish": "One day, I'll go to Japan."
+        },
+        {
+          "id": "lavenir",
+          "type": "word",
+          "french": "L'avenir",
+          "english": "The future",
+          "pronunciation": "lav-NEER",
+          "audio": "assets/audio/a2/u09/lavenir.mp3",
+          "note": "Your future life. Le futur is more for grammar and films.",
+          "exampleFrench": "Je pense souvent à l'avenir.",
+          "exampleEnglish": "I often think about the future."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u09-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je le prends": "I'll take it",
+            "Un mariage": "A wedding",
+            "Une montre": "A watch",
+            "En solde": "On sale",
+            "Je pense que…": "I think that…",
+            "Un manteau": "A coat"
+          }
+        },
+        {
+          "id": "a2-u09-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she want to give?",
+          "french": "Je lui offre un bijou pour son anniversaire.",
+          "answer": "Jewellery",
+          "options": [
+            "Glasses",
+            "A watch",
+            "Jewellery"
+          ],
+          "itemId": "je-lui-offre",
+          "audio": "assets/audio/a2/u09/je_lui_offre_un_bijou_pour_son_anniversaire.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e3",
+          "type": "fillGap",
+          "prompt": "Mes parents ? Je ___ parle le dimanche.",
+          "answer": "leur",
+          "options": [
+            "les",
+            "leur",
+            "lui"
+          ],
+          "itemId": "je-leur-parle"
+        },
+        {
+          "id": "a2-u09-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je serai à la gare à midi.\" Is it already over?",
+          "answer": "No, it's still to come",
+          "options": [
+            "Yes, it's over",
+            "No, it's still to come"
+          ],
+          "itemId": "je-serai"
+        },
+        {
+          "id": "a2-u09-l1-e5",
+          "type": "wordCard",
+          "itemId": "je-serai"
+        },
+        {
+          "id": "a2-u09-l1-e6",
+          "type": "shadowing",
+          "french": "Je serai",
+          "itemId": "je-serai",
+          "audio": "assets/audio/a2/u09/je_serai.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e7",
+          "type": "wordCard",
+          "itemId": "ce-sera"
+        },
+        {
+          "id": "a2-u09-l1-e8",
+          "type": "wordCard",
+          "itemId": "jaurai"
+        },
+        {
+          "id": "a2-u09-l1-e9",
+          "type": "shadowing",
+          "french": "J'aurai",
+          "itemId": "jaurai",
+          "audio": "assets/audio/a2/u09/jaurai.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e10",
+          "type": "wordCard",
+          "itemId": "jirai"
+        },
+        {
+          "id": "a2-u09-l1-e11",
+          "type": "wordCard",
+          "itemId": "on-fera"
+        },
+        {
+          "id": "a2-u09-l1-e12",
+          "type": "shadowing",
+          "french": "On fera",
+          "itemId": "on-fera",
+          "audio": "assets/audio/a2/u09/on_fera.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e13",
+          "type": "wordCard",
+          "itemId": "tu-verras"
+        },
+        {
+          "id": "a2-u09-l1-e14",
+          "type": "wordCard",
+          "itemId": "je-mangerai"
+        },
+        {
+          "id": "a2-u09-l1-e15",
+          "type": "shadowing",
+          "french": "Je mangerai",
+          "itemId": "je-mangerai",
+          "audio": "assets/audio/a2/u09/je_mangerai.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e16",
+          "type": "wordCard",
+          "itemId": "il-arrivera"
+        },
+        {
+          "id": "a2-u09-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-jour"
+        },
+        {
+          "id": "a2-u09-l1-e18",
+          "type": "wordCard",
+          "itemId": "lavenir"
+        },
+        {
+          "id": "a2-u09-l1-e19",
+          "type": "shadowing",
+          "french": "L'avenir",
+          "itemId": "lavenir",
+          "audio": "assets/audio/a2/u09/lavenir.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where will he go?",
+          "french": "J'irai à la montagne cet été.",
+          "answer": "To the mountains",
+          "options": [
+            "To the mountains",
+            "To the countryside",
+            "To the sea"
+          ],
+          "itemId": "jirai",
+          "audio": "assets/audio/a2/u09/jirai_a_la_montagne_cet_ete.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je serai": "I will be",
+            "J'aurai": "I will have",
+            "J'irai": "I will go",
+            "On fera": "We'll do",
+            "Tu verras": "You'll see"
+          }
+        },
+        {
+          "id": "a2-u09-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one is about later?",
+          "answer": "Il arrivera lundi.",
+          "options": [
+            "Il arrivera lundi.",
+            "Il arrivait le lundi.",
+            "Il est arrivé lundi."
+          ],
+          "itemId": "il-arrivera"
+        },
+        {
+          "id": "a2-u09-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she say about the exam?",
+          "french": "Tu verras, ce sera facile.",
+          "answer": "It will be easy",
+          "options": [
+            "It was easy",
+            "It will be long",
+            "It will be easy"
+          ],
+          "itemId": "ce-sera",
+          "audio": "assets/audio/a2/u09/tu_verras_ce_sera_facile.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Your friend is twenty-nine. Next month…",
+          "answer": "elle aura trente ans.",
+          "options": [
+            "elle avait trente ans.",
+            "elle a eu trente ans.",
+            "elle aura trente ans."
+          ],
+          "itemId": "jaurai"
+        },
+        {
+          "id": "a2-u09-l1-e25",
+          "type": "match",
+          "prompt": "Match the three times.",
+          "pairs": {
+            "Hier": "j'ai mangé",
+            "Maintenant": "je mange",
+            "Demain": "je mangerai"
+          },
+          "itemId": "je-mangerai"
+        },
+        {
+          "id": "a2-u09-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What will they do on Saturday?",
+          "french": "Samedi, on fera la cuisine ensemble.",
+          "answer": "Cook",
+          "options": [
+            "Clean",
+            "Cook",
+            "Shop"
+          ],
+          "itemId": "on-fera",
+          "audio": "assets/audio/a2/u09/samedi_on_fera_la_cuisine_ensemble.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "J'aurai",
+            "L'avenir",
+            "J'irai",
+            "Je serai"
+          ],
+          "answer": "L'avenir",
+          "why": "The others are verbs in the future.",
+          "itemId": "lavenir"
+        },
+        {
+          "id": "a2-u09-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Un jour, je serai médecin.\" What is it?",
+          "answer": "A dream",
+          "options": [
+            "A dream",
+            "A memory",
+            "An order"
+          ],
+          "itemId": "un-jour"
+        },
+        {
+          "id": "a2-u09-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What time will the bus come?",
+          "french": "Le bus arrivera à neuf heures.",
+          "answer": "At nine",
+          "options": [
+            "At noon",
+            "At nine",
+            "At ten"
+          ],
+          "itemId": "il-arrivera",
+          "audio": "assets/audio/a2/u09/le_bus_arrivera_a_neuf_heures.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e30",
+          "type": "fillGap",
+          "prompt": "Demain, je ___ à la maison.",
+          "answer": "serai",
+          "options": [
+            "serons",
+            "serai",
+            "étais"
+          ],
+          "itemId": "je-serai"
+        },
+        {
+          "id": "a2-u09-l1-e31",
+          "type": "buildSentence",
+          "english": "One day, I will go to Canada.",
+          "tiles": [
+            "j'irai",
+            "jour",
+            "un",
+            "au",
+            "Canada"
+          ],
+          "answer": "Un jour, j'irai au Canada.",
+          "alsoCorrect": [
+            "J'irai au Canada un jour."
+          ],
+          "itemId": "jirai"
+        },
+        {
+          "id": "a2-u09-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu verra, c'est magnifique !",
+          "answer": "Tu verras, c'est magnifique !",
+          "options": [
+            "verras",
+            "verrai",
+            "verrez"
+          ],
+          "why": "With tu, the ending is -as: tu verras.",
+          "itemId": "tu-verras"
+        },
+        {
+          "id": "a2-u09-l1-e33",
+          "type": "fillGap",
+          "prompt": "Le vol ___ à minuit.",
+          "answer": "arrivera",
+          "options": [
+            "arriveras",
+            "arriverai",
+            "arrivera"
+          ],
+          "itemId": "il-arrivera"
+        },
+        {
+          "id": "a2-u09-l1-e34",
+          "type": "translate",
+          "english": "It will be great!",
+          "answer": "Ce sera génial !",
+          "alsoCorrect": [
+            "Ça sera génial !",
+            "Ce sera super !"
+          ],
+          "itemId": "ce-sera"
+        },
+        {
+          "id": "a2-u09-l1-e35",
+          "type": "buildSentence",
+          "english": "We'll make a big meal for his birthday. (casual)",
+          "tiles": [
+            "un",
+            "fera",
+            "repas",
+            "anniversaire",
+            "pour",
+            "son",
+            "on",
+            "grand"
+          ],
+          "answer": "On fera un grand repas pour son anniversaire.",
+          "alsoCorrect": [
+            "Pour son anniversaire, on fera un grand repas."
+          ],
+          "itemId": "on-fera"
+        },
+        {
+          "id": "a2-u09-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'aura vingt ans en mars.",
+          "answer": "J'aurai vingt ans en mars.",
+          "options": [
+            "J'auras",
+            "J'aurez",
+            "J'aurai"
+          ],
+          "why": "With je, the ending is -ai: j'aurai.",
+          "itemId": "jaurai"
+        },
+        {
+          "id": "a2-u09-l1-e37",
+          "type": "fillGap",
+          "prompt": "Je n'ai pas faim, je ___ après.",
+          "answer": "mangerai",
+          "options": [
+            "mangerai",
+            "mangé",
+            "mangeais"
+          ],
+          "itemId": "je-mangerai"
+        },
+        {
+          "id": "a2-u09-l1-e38",
+          "type": "buildSentence",
+          "english": "I often think about the future.",
+          "tiles": [
+            "à",
+            "souvent",
+            "l'avenir",
+            "pense",
+            "je"
+          ],
+          "answer": "Je pense souvent à l'avenir.",
+          "itemId": "lavenir"
+        },
+        {
+          "id": "a2-u09-l1-e39",
+          "type": "translate",
+          "english": "One day, I will be a teacher.",
+          "answer": "Un jour, je serai professeur.",
+          "alsoCorrect": [
+            "Je serai professeur un jour."
+          ],
+          "itemId": "un-jour"
+        },
+        {
+          "id": "a2-u09-l1-e40",
+          "type": "dictation",
+          "answer": "Demain, ce sera l'été.",
+          "itemId": "ce-sera",
+          "audio": "assets/audio/a2/u09/demain_ce_sera_lete.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je serai là à huit heures.",
+          "itemId": "je-serai",
+          "audio": "assets/audio/a2/u09/je_serai_la_a_huit_heures.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e42",
+          "type": "sayIt",
+          "english": "You'll see! (to a friend)",
+          "answer": "Tu verras !",
+          "itemId": "tu-verras"
+        },
+        {
+          "id": "a2-u09-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'irai au marché, puis on fera la cuisine.",
+          "itemId": "jirai",
+          "audio": "assets/audio/a2/u09/jirai_au_marche_puis_on_fera_la_cuisine.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e44",
+          "type": "sayIt",
+          "english": "I'll eat later. (use après)",
+          "answer": "Je mangerai après.",
+          "itemId": "je-mangerai"
+        },
+        {
+          "id": "a2-u09-l1-e45",
+          "type": "sayIt",
+          "english": "I will have time tomorrow.",
+          "answer": "J'aurai le temps demain.",
+          "alsoCorrect": [
+            "Demain, j'aurai le temps."
+          ],
+          "itemId": "jaurai"
+        },
+        {
+          "id": "a2-u09-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le train arrivera en retard.",
+          "itemId": "il-arrivera",
+          "audio": "assets/audio/a2/u09/le_train_arrivera_en_retard.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e47",
+          "type": "sayIt",
+          "english": "We'll do the shopping. (casual)",
+          "answer": "On fera les courses.",
+          "itemId": "on-fera"
+        },
+        {
+          "id": "a2-u09-l1-e48",
+          "type": "sayIt",
+          "english": "What will your life be like in ten years? Say two things.",
+          "answer": "Un jour, j'aurai… et je serai…",
+          "itemId": "lavenir"
+        },
+        {
+          "id": "a2-u09-l1-e49",
+          "type": "dictation",
+          "answer": "Un jour, tu verras la mer.",
+          "itemId": "un-jour",
+          "audio": "assets/audio/a2/u09/un_jour_tu_verras_la_mer.mp3"
+        },
+        {
+          "id": "a2-u09-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"L'avenir, c'est maintenant !\" What is the message?",
+          "answer": "Start today",
+          "options": [
+            "Think of the past",
+            "Start today",
+            "Wait a little"
+          ],
+          "itemId": "lavenir"
+        },
+        {
+          "id": "a2-u09-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je serai": "I will be",
+            "J'aurai": "I will have",
+            "J'irai": "I will go",
+            "Ce sera…": "It will be…",
+            "Tu verras": "You'll see",
+            "Je mangerai": "I will eat",
+            "Un jour": "One day",
+            "L'avenir": "The future"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u09-l2",
+      "title": "If it rains",
+      "topic": "If and when",
+      "outcome": "You can say what you will do if something happens, or when it does.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "sil-pleut",
+          "type": "phrase",
+          "french": "S'il pleut, on restera ici",
+          "english": "If it rains, we'll stay here",
+          "verb": "rester",
+          "pronunciation": "seel PLUH ohn ress-tuh-rah ee-SEE",
+          "audio": "assets/audio/a2/u09/sil_pleut_on_restera_ici.mp3",
+          "note": "After si, use the present, then the future for the rest. Before il, si becomes s'.",
+          "exampleFrench": "S'il pleut, on restera à la maison.",
+          "exampleEnglish": "If it rains, we'll stay at home."
+        },
+        {
+          "id": "si-tu-veux",
+          "type": "phrase",
+          "french": "Si tu veux",
+          "english": "If you like / If you want",
+          "verb": "vouloir",
+          "pronunciation": "see tew VUH",
+          "audio": "assets/audio/a2/u09/si_tu_veux.mp3",
+          "note": "Si stays whole before tu, elle and on: si elle vient.",
+          "exampleFrench": "On peut sortir, si tu veux.",
+          "exampleEnglish": "We can go out, if you like."
+        },
+        {
+          "id": "quand-jaurai",
+          "type": "grammar",
+          "french": "Quand j'aurai le temps",
+          "english": "When I have time",
+          "verb": "avoir",
+          "pronunciation": "kahn zhoh-ray luh TAHN",
+          "audio": "assets/audio/a2/u09/quand_jaurai_le_temps.mp3",
+          "note": "English says \"when I have\". French uses the future: quand j'aurai.",
+          "exampleFrench": "Je viendrai quand j'aurai le temps.",
+          "exampleEnglish": "I'll come when I have time."
+        },
+        {
+          "id": "nous-serons",
+          "type": "grammar",
+          "french": "Nous serons",
+          "english": "We will be",
+          "verb": "être",
+          "pronunciation": "noo suh-ROHN",
+          "audio": "assets/audio/a2/u09/nous_serons.mp3",
+          "note": "The ending for nous is -ons: serons, aurons, irons.",
+          "exampleFrench": "Nous serons dix à table.",
+          "exampleEnglish": "There will be ten of us at the table."
+        },
+        {
+          "id": "vous-aurez",
+          "type": "grammar",
+          "french": "Vous aurez",
+          "english": "You will have (polite, or several)",
+          "verb": "avoir",
+          "pronunciation": "voo zoh-RAY",
+          "audio": "assets/audio/a2/u09/vous_aurez.mp3",
+          "note": "The ending for vous is -ez.",
+          "exampleFrench": "Vous aurez une grande chambre.",
+          "exampleEnglish": "You will have a big room."
+        },
+        {
+          "id": "ils-viendront",
+          "type": "grammar",
+          "french": "Ils viendront",
+          "english": "They will come",
+          "verb": "venir",
+          "pronunciation": "eel vyan-DROHN",
+          "audio": "assets/audio/a2/u09/ils_viendront.mp3",
+          "note": "From venir: je viendrai, ils viendront.",
+          "exampleFrench": "Mes cousins viendront en train.",
+          "exampleEnglish": "My cousins will come by train."
+        },
+        {
+          "id": "tu-pourras",
+          "type": "grammar",
+          "french": "Tu pourras",
+          "english": "You will be able to (to a friend)",
+          "verb": "pouvoir",
+          "pronunciation": "tew poo-RAH",
+          "audio": "assets/audio/a2/u09/tu_pourras.mp3",
+          "note": "From pouvoir. As a question, it asks for a favour: Tu pourras m'aider ?",
+          "exampleFrench": "Tu pourras dormir chez nous.",
+          "exampleEnglish": "You'll be able to sleep at our place."
+        },
+        {
+          "id": "je-ne-serai-pas",
+          "type": "grammar",
+          "french": "Je ne serai pas là",
+          "english": "I won't be there",
+          "verb": "être",
+          "pronunciation": "zhuh nuh suh-ray pah LAH",
+          "audio": "assets/audio/a2/u09/je_ne_serai_pas_la.mp3",
+          "note": "Ne and pas go around the verb, as in the present.",
+          "exampleFrench": "Désolé, je ne serai pas là samedi.",
+          "exampleEnglish": "Sorry, I won't be there on Saturday."
+        },
+        {
+          "id": "dans-une-semaine",
+          "type": "phrase",
+          "french": "Dans une semaine",
+          "english": "In a week (from now)",
+          "pronunciation": "dahn zewn suh-MEN",
+          "audio": "assets/audio/a2/u09/dans_une_semaine.mp3",
+          "note": "Dans is \"from now\". En une semaine is how long it takes.",
+          "exampleFrench": "On part dans une semaine.",
+          "exampleEnglish": "We're leaving in a week."
+        },
+        {
+          "id": "plus-tard",
+          "type": "phrase",
+          "french": "Plus tard",
+          "english": "Later",
+          "pronunciation": "plew TAR",
+          "audio": "assets/audio/a2/u09/plus_tard.mp3",
+          "note": "You know tard. The s of plus is silent.",
+          "exampleFrench": "Je t'appelle plus tard.",
+          "exampleEnglish": "I'll call you later."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u09-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je serai": "I will be",
+            "J'irai": "I will go",
+            "Ce sera…": "It will be…",
+            "Tu verras": "You'll see",
+            "Un jour": "One day",
+            "Je lui offre": "I give her, as a present"
+          }
+        },
+        {
+          "id": "a2-u09-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will they do?",
+          "french": "Demain, on fera du sport.",
+          "answer": "Sport",
+          "options": [
+            "The cooking",
+            "Sport",
+            "The shopping"
+          ],
+          "itemId": "on-fera",
+          "audio": "assets/audio/a2/u09/demain_on_fera_du_sport.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Demain, j'ira à la banque.",
+          "answer": "Demain, j'irai à la banque.",
+          "options": [
+            "j'irez",
+            "j'iras",
+            "j'irai"
+          ],
+          "why": "With je, the ending is -ai: j'irai.",
+          "itemId": "jirai"
+        },
+        {
+          "id": "a2-u09-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"S'il pleut, on restera ici.\" When will they stay?",
+          "answer": "If it rains",
+          "options": [
+            "All the time",
+            "If it's hot",
+            "If it rains"
+          ],
+          "itemId": "sil-pleut"
+        },
+        {
+          "id": "a2-u09-l2-e5",
+          "type": "wordCard",
+          "itemId": "sil-pleut"
+        },
+        {
+          "id": "a2-u09-l2-e6",
+          "type": "shadowing",
+          "french": "S'il pleut, on restera ici",
+          "itemId": "sil-pleut",
+          "audio": "assets/audio/a2/u09/sil_pleut_on_restera_ici.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e7",
+          "type": "wordCard",
+          "itemId": "si-tu-veux"
+        },
+        {
+          "id": "a2-u09-l2-e8",
+          "type": "wordCard",
+          "itemId": "quand-jaurai"
+        },
+        {
+          "id": "a2-u09-l2-e9",
+          "type": "shadowing",
+          "french": "Quand j'aurai le temps",
+          "itemId": "quand-jaurai",
+          "audio": "assets/audio/a2/u09/quand_jaurai_le_temps.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e10",
+          "type": "wordCard",
+          "itemId": "nous-serons"
+        },
+        {
+          "id": "a2-u09-l2-e11",
+          "type": "wordCard",
+          "itemId": "vous-aurez"
+        },
+        {
+          "id": "a2-u09-l2-e12",
+          "type": "shadowing",
+          "french": "Vous aurez",
+          "itemId": "vous-aurez",
+          "audio": "assets/audio/a2/u09/vous_aurez.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e13",
+          "type": "wordCard",
+          "itemId": "ils-viendront"
+        },
+        {
+          "id": "a2-u09-l2-e14",
+          "type": "wordCard",
+          "itemId": "tu-pourras"
+        },
+        {
+          "id": "a2-u09-l2-e15",
+          "type": "shadowing",
+          "french": "Tu pourras",
+          "itemId": "tu-pourras",
+          "audio": "assets/audio/a2/u09/tu_pourras.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e16",
+          "type": "wordCard",
+          "itemId": "je-ne-serai-pas"
+        },
+        {
+          "id": "a2-u09-l2-e17",
+          "type": "wordCard",
+          "itemId": "dans-une-semaine"
+        },
+        {
+          "id": "a2-u09-l2-e18",
+          "type": "shadowing",
+          "french": "Dans une semaine",
+          "itemId": "dans-une-semaine",
+          "audio": "assets/audio/a2/u09/dans_une_semaine.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e19",
+          "type": "wordCard",
+          "itemId": "plus-tard"
+        },
+        {
+          "id": "a2-u09-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Will she be at the party?",
+          "french": "Désolée, je ne serai pas là samedi.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "je-ne-serai-pas",
+          "audio": "assets/audio/a2/u09/desolee_je_ne_serai_pas_la_samedi.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Nous serons": "We will be",
+            "Vous aurez": "You will have",
+            "Ils viendront": "They will come",
+            "Plus tard": "Later",
+            "S'il pleut": "If it rains"
+          }
+        },
+        {
+          "id": "a2-u09-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Today is the 1st. The party is on the 8th. When is it?",
+          "answer": "Dans une semaine",
+          "options": [
+            "Dans une semaine",
+            "Dans un mois",
+            "Il y a une semaine"
+          ],
+          "itemId": "dans-une-semaine"
+        },
+        {
+          "id": "a2-u09-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What will he do when he has time?",
+          "french": "Quand j'aurai le temps, j'apprendrai à nager.",
+          "answer": "Learn to swim",
+          "options": [
+            "Learn to swim",
+            "Learn to dance",
+            "Learn to cook"
+          ],
+          "itemId": "quand-jaurai",
+          "audio": "assets/audio/a2/u09/quand_jaurai_le_temps_japprendrai_a_nager.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"On va au cinéma ?\" You agree, but it's your friend's idea. What do you say?",
+          "answer": "Si tu veux.",
+          "options": [
+            "S'il pleut.",
+            "Si tu veux.",
+            "Il y a longtemps."
+          ],
+          "itemId": "si-tu-veux"
+        },
+        {
+          "id": "a2-u09-l2-e25",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "S'il fait beau": "on ira à la plage",
+            "S'il pleut": "on restera ici",
+            "Si j'ai faim": "je mangerai"
+          },
+          "itemId": "sil-pleut"
+        },
+        {
+          "id": "a2-u09-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "How will the parents come?",
+          "french": "Mes parents viendront en avion.",
+          "answer": "By plane",
+          "options": [
+            "By train",
+            "By plane",
+            "By car"
+          ],
+          "itemId": "ils-viendront",
+          "audio": "assets/audio/a2/u09/mes_parents_viendront_en_avion.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Vous aurez",
+            "Nous serons",
+            "Plus tard",
+            "Tu pourras"
+          ],
+          "answer": "Plus tard",
+          "why": "The others are verbs in the future.",
+          "itemId": "plus-tard"
+        },
+        {
+          "id": "a2-u09-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Tu pourras m'aider demain ?\" What does your friend want?",
+          "answer": "Help",
+          "options": [
+            "A present",
+            "A lift",
+            "Help"
+          ],
+          "itemId": "tu-pourras"
+        },
+        {
+          "id": "a2-u09-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "How many people will there be?",
+          "french": "Nous serons douze à table.",
+          "answer": "Twelve",
+          "options": [
+            "Twelve",
+            "Ten",
+            "Two"
+          ],
+          "itemId": "nous-serons",
+          "audio": "assets/audio/a2/u09/nous_serons_douze_a_table.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e30",
+          "type": "fillGap",
+          "prompt": "S'il ___ beau, on mangera dans le jardin.",
+          "answer": "fait",
+          "options": [
+            "fera",
+            "fait",
+            "faisait"
+          ],
+          "itemId": "sil-pleut"
+        },
+        {
+          "id": "a2-u09-l2-e31",
+          "type": "buildSentence",
+          "english": "We can go to the restaurant, if you like. (to a friend)",
+          "tiles": [
+            "restaurant",
+            "si",
+            "aller",
+            "veux",
+            "tu",
+            "au",
+            "on",
+            "peut"
+          ],
+          "answer": "On peut aller au restaurant, si tu veux.",
+          "alsoCorrect": [
+            "Si tu veux, on peut aller au restaurant."
+          ],
+          "itemId": "si-tu-veux"
+        },
+        {
+          "id": "a2-u09-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Nous serez à l'heure.",
+          "answer": "Nous serons à l'heure.",
+          "options": [
+            "sera",
+            "serons",
+            "serai"
+          ],
+          "why": "With nous, the ending is -ons: nous serons.",
+          "itemId": "nous-serons"
+        },
+        {
+          "id": "a2-u09-l2-e33",
+          "type": "fillGap",
+          "prompt": "Je t'aiderai quand j'___ le temps.",
+          "answer": "aurai",
+          "options": [
+            "aurai",
+            "avais",
+            "ai"
+          ],
+          "itemId": "quand-jaurai"
+        },
+        {
+          "id": "a2-u09-l2-e34",
+          "type": "translate",
+          "english": "I'll call you later. (to a friend)",
+          "answer": "Je t'appellerai plus tard.",
+          "alsoCorrect": [
+            "Je t'appelle plus tard."
+          ],
+          "itemId": "plus-tard"
+        },
+        {
+          "id": "a2-u09-l2-e35",
+          "type": "buildSentence",
+          "english": "My friends will come in a week.",
+          "tiles": [
+            "dans",
+            "mes",
+            "viendront",
+            "semaine",
+            "amis",
+            "une"
+          ],
+          "answer": "Mes amis viendront dans une semaine.",
+          "alsoCorrect": [
+            "Dans une semaine, mes amis viendront."
+          ],
+          "itemId": "dans-une-semaine"
+        },
+        {
+          "id": "a2-u09-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mes cousins viendrons en bus.",
+          "answer": "Mes cousins viendront en bus.",
+          "options": [
+            "viendrez",
+            "viendra",
+            "viendront"
+          ],
+          "why": "Several people: the ending is -ont. It sounds the same.",
+          "itemId": "ils-viendront"
+        },
+        {
+          "id": "a2-u09-l2-e37",
+          "type": "fillGap",
+          "prompt": "Vous ___ une chambre avec un grand lit.",
+          "answer": "aurez",
+          "options": [
+            "aurez",
+            "aura",
+            "aurons"
+          ],
+          "itemId": "vous-aurez"
+        },
+        {
+          "id": "a2-u09-l2-e38",
+          "type": "buildSentence",
+          "english": "I won't be at the office tomorrow. (use au travail)",
+          "tiles": [
+            "pas",
+            "demain",
+            "ne",
+            "travail",
+            "serai",
+            "au",
+            "je"
+          ],
+          "answer": "Je ne serai pas au travail demain.",
+          "alsoCorrect": [
+            "Demain, je ne serai pas au travail."
+          ],
+          "itemId": "je-ne-serai-pas"
+        },
+        {
+          "id": "a2-u09-l2-e39",
+          "type": "translate",
+          "english": "You will be able to sleep here. (to a friend)",
+          "answer": "Tu pourras dormir ici.",
+          "itemId": "tu-pourras"
+        },
+        {
+          "id": "a2-u09-l2-e40",
+          "type": "dictation",
+          "answer": "Si tu veux, on ira plus tard.",
+          "itemId": "si-tu-veux",
+          "audio": "assets/audio/a2/u09/si_tu_veux_on_ira_plus_tard.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "S'il fait beau, on ira à la plage.",
+          "itemId": "sil-pleut",
+          "audio": "assets/audio/a2/u09/sil_fait_beau_on_ira_a_la_plage.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e42",
+          "type": "sayIt",
+          "english": "If you like. (to a friend)",
+          "answer": "Si tu veux.",
+          "itemId": "si-tu-veux"
+        },
+        {
+          "id": "a2-u09-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mes parents viendront dans une semaine.",
+          "itemId": "dans-une-semaine",
+          "audio": "assets/audio/a2/u09/mes_parents_viendront_dans_une_semaine.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e44",
+          "type": "sayIt",
+          "english": "I won't be there.",
+          "answer": "Je ne serai pas là.",
+          "itemId": "je-ne-serai-pas"
+        },
+        {
+          "id": "a2-u09-l2-e45",
+          "type": "sayIt",
+          "english": "We will be ten. (use nous)",
+          "answer": "Nous serons dix.",
+          "itemId": "nous-serons"
+        },
+        {
+          "id": "a2-u09-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quand j'aurai de l'argent, je voyagerai.",
+          "itemId": "quand-jaurai",
+          "audio": "assets/audio/a2/u09/quand_jaurai_de_largent_je_voyagerai.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e47",
+          "type": "sayIt",
+          "english": "You will have a good room. (polite)",
+          "answer": "Vous aurez une bonne chambre.",
+          "itemId": "vous-aurez"
+        },
+        {
+          "id": "a2-u09-l2-e48",
+          "type": "sayIt",
+          "english": "What will you do this weekend if the weather is nice, and if it rains?",
+          "answer": "S'il fait beau, je… S'il pleut, je…",
+          "itemId": "sil-pleut"
+        },
+        {
+          "id": "a2-u09-l2-e49",
+          "type": "dictation",
+          "answer": "Tu pourras venir plus tard.",
+          "itemId": "tu-pourras",
+          "audio": "assets/audio/a2/u09/tu_pourras_venir_plus_tard.mp3"
+        },
+        {
+          "id": "a2-u09-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je viendrai si je peux.\" Will this person come?",
+          "answer": "Maybe",
+          "options": [
+            "No",
+            "Yes, for sure",
+            "Maybe"
+          ],
+          "itemId": "ils-viendront"
+        },
+        {
+          "id": "a2-u09-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Nous serons": "We will be",
+            "Vous aurez": "You will have",
+            "Ils viendront": "They will come",
+            "Tu pourras": "You will be able to",
+            "Si tu veux": "If you like",
+            "Dans une semaine": "In a week",
+            "Plus tard": "Later",
+            "Je ne serai pas là": "I won't be there"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u09-l3",
+      "title": "Are you free on Saturday?",
+      "topic": "Inviting people",
+      "outcome": "You can invite someone, accept, or say no politely.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-tinvite",
+          "type": "phrase",
+          "french": "Je t'invite",
+          "english": "I'm inviting you (to a friend)",
+          "verb": "inviter",
+          "pronunciation": "zhuh tan-VEET",
+          "audio": "assets/audio/a2/u09/je_tinvite.mp3",
+          "note": "At a café or a restaurant, it also means \"I'm paying\"!",
+          "exampleFrench": "Je t'invite chez moi samedi.",
+          "exampleEnglish": "I'm inviting you to my place on Saturday."
+        },
+        {
+          "id": "une-invitation",
+          "type": "word",
+          "french": "Une invitation",
+          "english": "An invitation",
+          "pronunciation": "ewn nan-vee-ta-SYOHN",
+          "audio": "assets/audio/a2/u09/une_invitation.mp3",
+          "note": "On paper, by phone or by message.",
+          "exampleFrench": "Merci pour ton invitation !",
+          "exampleEnglish": "Thanks for your invitation!"
+        },
+        {
+          "id": "chez",
+          "type": "word",
+          "french": "Chez moi",
+          "english": "At my place / To my place",
+          "pronunciation": "shay MWAH",
+          "audio": "assets/audio/a2/u09/chez_moi.mp3",
+          "note": "Chez goes with a person: chez Paul, chez le dentiste, chez toi.",
+          "exampleFrench": "On dîne chez moi ce soir ?",
+          "exampleEnglish": "Shall we have dinner at my place tonight?"
+        },
+        {
+          "id": "ca-te-dit",
+          "type": "phrase",
+          "french": "Ça te dit ?",
+          "english": "Do you fancy it? (to a friend)",
+          "verb": "dire",
+          "pronunciation": "sah tuh DEE",
+          "audio": "assets/audio/a2/u09/ca_te_dit.mp3",
+          "note": "A casual way to suggest something: Ça te dit de sortir ?",
+          "exampleFrench": "Un cinéma ce soir, ça te dit ?",
+          "exampleEnglish": "Cinema tonight, do you fancy it?"
+        },
+        {
+          "id": "volontiers",
+          "type": "word",
+          "french": "Volontiers",
+          "english": "Gladly / I'd love to",
+          "pronunciation": "vo-lohn-TYAY",
+          "audio": "assets/audio/a2/u09/volontiers.mp3",
+          "note": "To say yes to a drink, a meal or an invitation. A little more polite than d'accord.",
+          "exampleFrench": "Un café ? Volontiers !",
+          "exampleEnglish": "A coffee? I'd love one!"
+        },
+        {
+          "id": "dommage",
+          "type": "word",
+          "french": "Dommage !",
+          "english": "What a pity!",
+          "pronunciation": "doh-MAZH",
+          "audio": "assets/audio/a2/u09/dommage.mp3",
+          "note": "Also: C'est dommage.",
+          "exampleFrench": "Tu ne viens pas ? Dommage !",
+          "exampleEnglish": "You're not coming? What a pity!"
+        },
+        {
+          "id": "une-autre-fois",
+          "type": "phrase",
+          "french": "Une autre fois",
+          "english": "Another time",
+          "pronunciation": "ewn oh-truh FWAH",
+          "audio": "assets/audio/a2/u09/une_autre_fois.mp3",
+          "note": "To say no without closing the door.",
+          "exampleFrench": "Je ne peux pas ce soir, une autre fois !",
+          "exampleEnglish": "I can't tonight, another time!"
+        },
+        {
+          "id": "japporte",
+          "type": "phrase",
+          "french": "J'apporte",
+          "english": "I'll bring",
+          "verb": "apporter",
+          "pronunciation": "zha-PORT",
+          "audio": "assets/audio/a2/u09/japporte.mp3",
+          "note": "From apporter, for things. For people, amener.",
+          "exampleFrench": "J'apporte le dessert.",
+          "exampleEnglish": "I'll bring the dessert."
+        },
+        {
+          "id": "un-voisin",
+          "type": "word",
+          "french": "Un voisin",
+          "english": "A neighbour",
+          "pronunciation": "uhn vwah-ZAN",
+          "audio": "assets/audio/a2/u09/un_voisin.mp3",
+          "note": "A woman: une voisine. The s sounds like z.",
+          "exampleFrench": "Nos voisins sont très gentils.",
+          "exampleEnglish": "Our neighbours are very kind."
+        },
+        {
+          "id": "bienvenue",
+          "type": "word",
+          "french": "Bienvenue !",
+          "english": "Welcome!",
+          "pronunciation": "byan-vuh-NEW",
+          "audio": "assets/audio/a2/u09/bienvenue.mp3",
+          "note": "When people arrive. To answer \"thank you\", say de rien instead.",
+          "exampleFrench": "Bienvenue chez nous !",
+          "exampleEnglish": "Welcome to our home!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u09-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Nous serons": "We will be",
+            "Plus tard": "Later",
+            "Dans une semaine": "In a week",
+            "Si tu veux": "If you like",
+            "Ils viendront": "They will come",
+            "Je serai": "I will be"
+          }
+        },
+        {
+          "id": "a2-u09-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will happen if it rains?",
+          "french": "S'il pleut, on ira au cinéma.",
+          "answer": "They'll go to the cinema",
+          "options": [
+            "They'll go to the beach",
+            "They'll stay at home",
+            "They'll go to the cinema"
+          ],
+          "itemId": "sil-pleut",
+          "audio": "assets/audio/a2/u09/sil_pleut_on_ira_au_cinema.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e3",
+          "type": "fillGap",
+          "prompt": "Quand j'___ trente ans, je ferai une grande fête.",
+          "answer": "aurai",
+          "options": [
+            "aurai",
+            "avais",
+            "ai"
+          ],
+          "itemId": "quand-jaurai"
+        },
+        {
+          "id": "a2-u09-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at the café, your friend stops your hand and says \"Non, non, je t'invite !\" Who pays?",
+          "answer": "Your friend",
+          "options": [
+            "You",
+            "Your friend"
+          ],
+          "itemId": "je-tinvite"
+        },
+        {
+          "id": "a2-u09-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-tinvite"
+        },
+        {
+          "id": "a2-u09-l3-e6",
+          "type": "shadowing",
+          "french": "Je t'invite",
+          "itemId": "je-tinvite",
+          "audio": "assets/audio/a2/u09/je_tinvite.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e7",
+          "type": "wordCard",
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "a2-u09-l3-e8",
+          "type": "wordCard",
+          "itemId": "chez"
+        },
+        {
+          "id": "a2-u09-l3-e9",
+          "type": "shadowing",
+          "french": "Chez moi",
+          "itemId": "chez",
+          "audio": "assets/audio/a2/u09/chez_moi.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e10",
+          "type": "wordCard",
+          "itemId": "ca-te-dit"
+        },
+        {
+          "id": "a2-u09-l3-e11",
+          "type": "wordCard",
+          "itemId": "volontiers"
+        },
+        {
+          "id": "a2-u09-l3-e12",
+          "type": "shadowing",
+          "french": "Volontiers",
+          "itemId": "volontiers",
+          "audio": "assets/audio/a2/u09/volontiers.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e13",
+          "type": "wordCard",
+          "itemId": "dommage"
+        },
+        {
+          "id": "a2-u09-l3-e14",
+          "type": "wordCard",
+          "itemId": "une-autre-fois"
+        },
+        {
+          "id": "a2-u09-l3-e15",
+          "type": "shadowing",
+          "french": "Une autre fois",
+          "itemId": "une-autre-fois",
+          "audio": "assets/audio/a2/u09/une_autre_fois.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e16",
+          "type": "wordCard",
+          "itemId": "japporte"
+        },
+        {
+          "id": "a2-u09-l3-e17",
+          "type": "wordCard",
+          "itemId": "un-voisin"
+        },
+        {
+          "id": "a2-u09-l3-e18",
+          "type": "shadowing",
+          "french": "Un voisin",
+          "itemId": "un-voisin",
+          "audio": "assets/audio/a2/u09/un_voisin.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e19",
+          "type": "wordCard",
+          "itemId": "bienvenue"
+        },
+        {
+          "id": "a2-u09-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Does she accept?",
+          "french": "Un thé ? Volontiers !",
+          "answer": "Yes",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "volontiers",
+          "audio": "assets/audio/a2/u09/un_the_volontiers.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je t'invite": "I'm inviting you",
+            "Une invitation": "An invitation",
+            "Un voisin": "A neighbour",
+            "Bienvenue !": "Welcome!",
+            "J'apporte": "I'll bring"
+          }
+        },
+        {
+          "id": "a2-u09-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Your friend can't come to your party. What do you say?",
+          "answer": "Dommage !",
+          "options": [
+            "Bienvenue !",
+            "Dommage !",
+            "Volontiers !"
+          ],
+          "itemId": "dommage"
+        },
+        {
+          "id": "a2-u09-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where is the dinner?",
+          "french": "On dîne chez Awa ce soir.",
+          "answer": "At Awa's place",
+          "options": [
+            "At my place",
+            "At Awa's place",
+            "At a restaurant"
+          ],
+          "itemId": "chez",
+          "audio": "assets/audio/a2/u09/on_dine_chez_awa_ce_soir.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "You can't go tonight, but you want to go next week. What do you say?",
+          "answer": "Une autre fois !",
+          "options": [
+            "Bienvenue !",
+            "Jamais !",
+            "Une autre fois !"
+          ],
+          "itemId": "une-autre-fois"
+        },
+        {
+          "id": "a2-u09-l3-e25",
+          "type": "match",
+          "prompt": "Match the question to its answer.",
+          "pairs": {
+            "Un verre, ça te dit ?": "Oui, avec plaisir !",
+            "Tu apportes quoi ?": "J'apporte du pain.",
+            "C'est chez qui ?": "Chez Samir."
+          },
+          "itemId": "ca-te-dit"
+        },
+        {
+          "id": "a2-u09-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What will he bring?",
+          "french": "J'apporte les verres et le jus.",
+          "answer": "Glasses and juice",
+          "options": [
+            "Bread and fruit",
+            "The dessert",
+            "Glasses and juice"
+          ],
+          "itemId": "japporte",
+          "audio": "assets/audio/a2/u09/japporte_les_verres_et_le_jus.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Dommage",
+            "Bienvenue",
+            "Volontiers",
+            "Un voisin"
+          ],
+          "answer": "Un voisin",
+          "why": "The others are things you can say alone.",
+          "itemId": "un-voisin"
+        },
+        {
+          "id": "a2-u09-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "You open the door to your guests. What do you say?",
+          "answer": "Bienvenue !",
+          "options": [
+            "Bienvenue !",
+            "Au revoir !",
+            "Dommage !"
+          ],
+          "itemId": "bienvenue"
+        },
+        {
+          "id": "a2-u09-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the message say?",
+          "french": "Merci pour ton invitation, je viendrai.",
+          "answer": "I'm coming",
+          "options": [
+            "I'm coming",
+            "I can't come",
+            "I don't know yet"
+          ],
+          "itemId": "une-invitation",
+          "audio": "assets/audio/a2/u09/merci_pour_ton_invitation_je_viendrai.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e30",
+          "type": "fillGap",
+          "prompt": "Rendez-vous ___ moi à huit heures.",
+          "answer": "chez",
+          "options": [
+            "à",
+            "dans",
+            "chez"
+          ],
+          "itemId": "chez"
+        },
+        {
+          "id": "a2-u09-l3-e31",
+          "type": "buildSentence",
+          "english": "I'm inviting you to the restaurant tomorrow. (to a friend)",
+          "tiles": [
+            "je",
+            "au",
+            "restaurant",
+            "demain",
+            "t'invite"
+          ],
+          "answer": "Je t'invite au restaurant demain.",
+          "alsoCorrect": [
+            "Demain, je t'invite au restaurant."
+          ],
+          "itemId": "je-tinvite"
+        },
+        {
+          "id": "a2-u09-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Une film ce soir, ça te dit ?",
+          "answer": "Un film ce soir, ça te dit ?",
+          "options": [
+            "La",
+            "Des",
+            "Un"
+          ],
+          "why": "Film is masculine: un film.",
+          "itemId": "ca-te-dit"
+        },
+        {
+          "id": "a2-u09-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je ne peux pas samedi. Une autre ___ !",
+          "answer": "fois",
+          "options": [
+            "temps",
+            "fois",
+            "heure"
+          ],
+          "itemId": "une-autre-fois"
+        },
+        {
+          "id": "a2-u09-l3-e34",
+          "type": "translate",
+          "english": "Welcome to our home! (use chez nous)",
+          "answer": "Bienvenue chez nous !",
+          "itemId": "bienvenue"
+        },
+        {
+          "id": "a2-u09-l3-e35",
+          "type": "buildSentence",
+          "english": "I'll bring the dessert, if you like. (to a friend)",
+          "tiles": [
+            "j'apporte",
+            "si",
+            "dessert",
+            "tu",
+            "le",
+            "veux"
+          ],
+          "answer": "J'apporte le dessert, si tu veux.",
+          "alsoCorrect": [
+            "Si tu veux, j'apporte le dessert."
+          ],
+          "itemId": "japporte"
+        },
+        {
+          "id": "a2-u09-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Nos voisin sont très sympas.",
+          "answer": "Nos voisins sont très sympas.",
+          "options": [
+            "voisines",
+            "voisine",
+            "voisins"
+          ],
+          "why": "Nos means several: voisins, with an s.",
+          "itemId": "un-voisin"
+        },
+        {
+          "id": "a2-u09-l3-e37",
+          "type": "fillGap",
+          "prompt": "Tu ne peux pas venir ? C'est ___ !",
+          "answer": "dommage",
+          "options": [
+            "dommage",
+            "bienvenue",
+            "volontiers"
+          ],
+          "itemId": "dommage"
+        },
+        {
+          "id": "a2-u09-l3-e38",
+          "type": "buildSentence",
+          "english": "Thank you for your invitation. (to a friend)",
+          "tiles": [
+            "invitation",
+            "pour",
+            "ton",
+            "merci"
+          ],
+          "answer": "Merci pour ton invitation.",
+          "itemId": "une-invitation"
+        },
+        {
+          "id": "a2-u09-l3-e39",
+          "type": "translate",
+          "english": "A coffee? I'd love one!",
+          "answer": "Un café ? Volontiers !",
+          "alsoCorrect": [
+            "Un café ? Avec plaisir !"
+          ],
+          "itemId": "volontiers"
+        },
+        {
+          "id": "a2-u09-l3-e40",
+          "type": "dictation",
+          "answer": "Ça te dit de venir chez moi ?",
+          "itemId": "ca-te-dit",
+          "audio": "assets/audio/a2/u09/ca_te_dit_de_venir_chez_moi.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je t'invite chez moi samedi soir.",
+          "itemId": "je-tinvite",
+          "audio": "assets/audio/a2/u09/je_tinvite_chez_moi_samedi_soir.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e42",
+          "type": "sayIt",
+          "english": "Gladly!",
+          "answer": "Volontiers !",
+          "alsoCorrect": [
+            "Avec plaisir !"
+          ],
+          "itemId": "volontiers"
+        },
+        {
+          "id": "a2-u09-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bienvenue ! Vous êtes les nouveaux voisins ?",
+          "itemId": "bienvenue",
+          "audio": "assets/audio/a2/u09/bienvenue_vous_etes_les_nouveaux_voisins.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e44",
+          "type": "sayIt",
+          "english": "What a pity!",
+          "answer": "Dommage !",
+          "alsoCorrect": [
+            "C'est dommage !",
+            "Quel dommage !"
+          ],
+          "itemId": "dommage"
+        },
+        {
+          "id": "a2-u09-l3-e45",
+          "type": "sayIt",
+          "english": "Another time!",
+          "answer": "Une autre fois !",
+          "alsoCorrect": [
+            "Une prochaine fois !"
+          ],
+          "itemId": "une-autre-fois"
+        },
+        {
+          "id": "a2-u09-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'apporte des fruits et du jus.",
+          "itemId": "japporte",
+          "audio": "assets/audio/a2/u09/japporte_des_fruits_et_du_jus.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e47",
+          "type": "sayIt",
+          "english": "Do you fancy it? (to a friend)",
+          "answer": "Ça te dit ?",
+          "alsoCorrect": [
+            "Ça te tente ?"
+          ],
+          "itemId": "ca-te-dit"
+        },
+        {
+          "id": "a2-u09-l3-e48",
+          "type": "sayIt",
+          "english": "Invite a friend to your home: say when, and what you will do.",
+          "answer": "Je t'invite chez moi… On…",
+          "itemId": "chez"
+        },
+        {
+          "id": "a2-u09-l3-e49",
+          "type": "dictation",
+          "answer": "C'est une invitation de nos voisins.",
+          "itemId": "un-voisin",
+          "audio": "assets/audio/a2/u09/cest_une_invitation_de_nos_voisins.mp3"
+        },
+        {
+          "id": "a2-u09-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Viens quand tu veux !\" What does your friend mean?",
+          "answer": "Any time is fine",
+          "options": [
+            "Any time is fine",
+            "Don't come",
+            "Come right now"
+          ],
+          "itemId": "chez"
+        },
+        {
+          "id": "a2-u09-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une invitation": "An invitation",
+            "Chez moi": "At my place",
+            "Volontiers": "Gladly",
+            "Dommage !": "What a pity!",
+            "Une autre fois": "Another time",
+            "J'apporte": "I'll bring",
+            "Un voisin": "A neighbour",
+            "Bienvenue !": "Welcome!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u09-l4",
+      "title": "Let's celebrate",
+      "topic": "A party",
+      "outcome": "You can plan a party, wish people well and say what you hope.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "feter",
+          "type": "word",
+          "french": "Fêter",
+          "english": "To celebrate",
+          "verb": "fêter",
+          "pronunciation": "feh-TAY",
+          "audio": "assets/audio/a2/u09/feter.mp3",
+          "note": "You know la fête. For a birthday, a new job or New Year.",
+          "exampleFrench": "On va fêter son anniversaire.",
+          "exampleEnglish": "We're going to celebrate his birthday."
+        },
+        {
+          "id": "un-gateau",
+          "type": "word",
+          "french": "Un gâteau",
+          "english": "A cake",
+          "pronunciation": "uhn ga-TOH",
+          "audio": "assets/audio/a2/u09/un_gateau.mp3",
+          "note": "Several: des gâteaux. The x is silent.",
+          "exampleFrench": "Je ferai un gâteau au chocolat.",
+          "exampleEnglish": "I'll make a chocolate cake."
+        },
+        {
+          "id": "une-surprise",
+          "type": "word",
+          "french": "Une surprise",
+          "english": "A surprise",
+          "pronunciation": "ewn sewr-PREEZ",
+          "audio": "assets/audio/a2/u09/une_surprise.mp3",
+          "note": "Une fête surprise: a surprise party.",
+          "exampleFrench": "Chut, c'est une surprise !",
+          "exampleEnglish": "Shh, it's a surprise!"
+        },
+        {
+          "id": "joyeux-anniversaire",
+          "type": "phrase",
+          "french": "Joyeux anniversaire !",
+          "english": "Happy birthday!",
+          "pronunciation": "zhwah-yuh za-nee-vehr-SEHR",
+          "audio": "assets/audio/a2/u09/joyeux_anniversaire.mp3",
+          "note": "Also: Bon anniversaire ! For Christmas: Joyeux Noël !",
+          "exampleFrench": "Joyeux anniversaire, Emma !",
+          "exampleEnglish": "Happy birthday, Emma!"
+        },
+        {
+          "id": "felicitations",
+          "type": "word",
+          "french": "Félicitations !",
+          "english": "Congratulations!",
+          "pronunciation": "fay-lee-see-ta-SYOHN",
+          "audio": "assets/audio/a2/u09/felicitations.mp3",
+          "note": "For a wedding, a baby, a new job. For an exam or a goal: Bravo !",
+          "exampleFrench": "Tu as un nouveau travail ? Félicitations !",
+          "exampleEnglish": "You have a new job? Congratulations!"
+        },
+        {
+          "id": "jespere-que",
+          "type": "phrase",
+          "french": "J'espère que…",
+          "english": "I hope that…",
+          "verb": "espérer",
+          "pronunciation": "zhess-PEHR kuh",
+          "audio": "assets/audio/a2/u09/jespere_que.mp3",
+          "note": "What you hope for is often in the future: J'espère qu'il viendra.",
+          "exampleFrench": "J'espère que tu viendras.",
+          "exampleEnglish": "I hope you'll come."
+        },
+        {
+          "id": "un-invite",
+          "type": "word",
+          "french": "Un invité",
+          "english": "A guest",
+          "pronunciation": "uhn nan-vee-TAY",
+          "audio": "assets/audio/a2/u09/un_invite.mp3",
+          "note": "From inviter. A woman: une invitée.",
+          "exampleFrench": "Les invités arriveront à sept heures.",
+          "exampleEnglish": "The guests will arrive at seven."
+        },
+        {
+          "id": "organiser",
+          "type": "word",
+          "french": "Organiser",
+          "english": "To organise",
+          "verb": "organiser",
+          "pronunciation": "or-ga-nee-ZAY",
+          "audio": "assets/audio/a2/u09/organiser.mp3",
+          "note": "A regular -er verb.",
+          "exampleFrench": "J'organise une petite fête.",
+          "exampleEnglish": "I'm organising a little party."
+        },
+        {
+          "id": "une-idee",
+          "type": "word",
+          "french": "Une idée",
+          "english": "An idea",
+          "pronunciation": "ewn nee-DAY",
+          "audio": "assets/audio/a2/u09/une_idee.mp3",
+          "note": "Bonne idée ! is a quick way to say yes to a plan.",
+          "exampleFrench": "C'est une bonne idée !",
+          "exampleEnglish": "It's a good idea!"
+        },
+        {
+          "id": "prevenir",
+          "type": "word",
+          "french": "Prévenir",
+          "english": "To let someone know / To warn",
+          "verb": "prévenir",
+          "pronunciation": "pray-vuh-NEER",
+          "audio": "assets/audio/a2/u09/prevenir.mp3",
+          "note": "Looks like venir, and works the same way.",
+          "exampleFrench": "Je vais prévenir les voisins.",
+          "exampleEnglish": "I'm going to let the neighbours know."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u09-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Volontiers": "Gladly",
+            "Dommage !": "What a pity!",
+            "Un voisin": "A neighbour",
+            "J'apporte": "I'll bring",
+            "Plus tard": "Later",
+            "L'avenir": "The future"
+          }
+        },
+        {
+          "id": "a2-u09-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where is the party?",
+          "french": "La fête sera chez moi.",
+          "answer": "At my place",
+          "options": [
+            "At a restaurant",
+            "At the beach",
+            "At my place"
+          ],
+          "itemId": "chez",
+          "audio": "assets/audio/a2/u09/la_fete_sera_chez_moi.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je l'invite chez moi, tu viens ?",
+          "answer": "Je t'invite chez moi, tu viens ?",
+          "options": [
+            "m'invite",
+            "t'invite",
+            "s'invite"
+          ],
+          "why": "You speak to a friend: te, so t' before a vowel.",
+          "itemId": "je-tinvite"
+        },
+        {
+          "id": "a2-u09-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: everyone sings around a cake. What do they say to Emma?",
+          "answer": "Joyeux anniversaire !",
+          "options": [
+            "Joyeux anniversaire !",
+            "Bon appétit !",
+            "Bon voyage !"
+          ],
+          "itemId": "joyeux-anniversaire"
+        },
+        {
+          "id": "a2-u09-l4-e5",
+          "type": "wordCard",
+          "itemId": "feter"
+        },
+        {
+          "id": "a2-u09-l4-e6",
+          "type": "shadowing",
+          "french": "Fêter",
+          "itemId": "feter",
+          "audio": "assets/audio/a2/u09/feter.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-gateau"
+        },
+        {
+          "id": "a2-u09-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-surprise"
+        },
+        {
+          "id": "a2-u09-l4-e9",
+          "type": "shadowing",
+          "french": "Une surprise",
+          "itemId": "une-surprise",
+          "audio": "assets/audio/a2/u09/une_surprise.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e10",
+          "type": "wordCard",
+          "itemId": "joyeux-anniversaire"
+        },
+        {
+          "id": "a2-u09-l4-e11",
+          "type": "wordCard",
+          "itemId": "felicitations"
+        },
+        {
+          "id": "a2-u09-l4-e12",
+          "type": "shadowing",
+          "french": "Félicitations !",
+          "itemId": "felicitations",
+          "audio": "assets/audio/a2/u09/felicitations.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e13",
+          "type": "wordCard",
+          "itemId": "jespere-que"
+        },
+        {
+          "id": "a2-u09-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-invite"
+        },
+        {
+          "id": "a2-u09-l4-e15",
+          "type": "shadowing",
+          "french": "Un invité",
+          "itemId": "un-invite",
+          "audio": "assets/audio/a2/u09/un_invite.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e16",
+          "type": "wordCard",
+          "itemId": "organiser"
+        },
+        {
+          "id": "a2-u09-l4-e17",
+          "type": "wordCard",
+          "itemId": "une-idee"
+        },
+        {
+          "id": "a2-u09-l4-e18",
+          "type": "shadowing",
+          "french": "Une idée",
+          "itemId": "une-idee",
+          "audio": "assets/audio/a2/u09/une_idee.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e19",
+          "type": "wordCard",
+          "itemId": "prevenir"
+        },
+        {
+          "id": "a2-u09-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is he going to do?",
+          "french": "Je vais prévenir tout le monde.",
+          "answer": "Let everyone know",
+          "options": [
+            "Wait for everyone",
+            "Let everyone know",
+            "Invite everyone home"
+          ],
+          "itemId": "prevenir",
+          "audio": "assets/audio/a2/u09/je_vais_prevenir_tout_le_monde.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un gâteau": "A cake",
+            "Une surprise": "A surprise",
+            "Un invité": "A guest",
+            "Une idée": "An idea",
+            "Joyeux anniversaire !": "Happy birthday!"
+          }
+        },
+        {
+          "id": "a2-u09-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Your cousin had a baby. What do you say?",
+          "answer": "Félicitations !",
+          "options": [
+            "Dommage !",
+            "Bon courage !",
+            "Félicitations !"
+          ],
+          "itemId": "felicitations"
+        },
+        {
+          "id": "a2-u09-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she hope?",
+          "french": "J'espère que tu viendras à la fête.",
+          "answer": "That you'll come",
+          "options": [
+            "That you'll cook",
+            "That you'll come",
+            "That you'll sing"
+          ],
+          "itemId": "jespere-que",
+          "audio": "assets/audio/a2/u09/jespere_que_tu_viendras_a_la_fete.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Emma must not know about the party. Why?",
+          "answer": "C'est une surprise.",
+          "options": [
+            "C'est un gâteau.",
+            "C'est une surprise.",
+            "C'est une idée."
+          ],
+          "itemId": "une-surprise"
+        },
+        {
+          "id": "a2-u09-l4-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Organiser": "une fête",
+            "Manger": "du gâteau",
+            "Avoir": "une idée",
+            "Attendre": "les invités"
+          },
+          "itemId": "organiser"
+        },
+        {
+          "id": "a2-u09-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why do they go to a restaurant?",
+          "french": "On va fêter mon nouveau travail !",
+          "answer": "To celebrate a new job",
+          "options": [
+            "To celebrate a new job",
+            "To celebrate a wedding",
+            "To celebrate a birthday"
+          ],
+          "itemId": "feter",
+          "audio": "assets/audio/a2/u09/on_va_feter_mon_nouveau_travail.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un invité",
+            "Fêter",
+            "Prévenir",
+            "Organiser"
+          ],
+          "answer": "Un invité",
+          "why": "The others are verbs.",
+          "itemId": "un-invite"
+        },
+        {
+          "id": "a2-u09-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"On ira tous à la plage ?\" \"Bonne idée !\" What is the answer?",
+          "answer": "Yes",
+          "options": [
+            "Maybe",
+            "Yes",
+            "No"
+          ],
+          "itemId": "une-idee"
+        },
+        {
+          "id": "a2-u09-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is there to eat?",
+          "french": "Il y a un gros gâteau pour tout le monde.",
+          "answer": "A cake",
+          "options": [
+            "A cake",
+            "Fruit",
+            "Bread"
+          ],
+          "itemId": "un-gateau",
+          "audio": "assets/audio/a2/u09/il_y_a_un_gros_gateau_pour_tout_le_monde.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e30",
+          "type": "fillGap",
+          "prompt": "On va ___ ton anniversaire au restaurant.",
+          "answer": "fêter",
+          "options": [
+            "fêtes",
+            "fêter",
+            "fête"
+          ],
+          "itemId": "feter"
+        },
+        {
+          "id": "a2-u09-l4-e31",
+          "type": "buildSentence",
+          "english": "I'm organising a party for my sister.",
+          "tiles": [
+            "fête",
+            "sœur",
+            "pour",
+            "ma",
+            "une",
+            "j'organise"
+          ],
+          "answer": "J'organise une fête pour ma sœur.",
+          "itemId": "organiser"
+        },
+        {
+          "id": "a2-u09-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'espère que tu sera là.",
+          "answer": "J'espère que tu seras là.",
+          "options": [
+            "serez",
+            "serai",
+            "seras"
+          ],
+          "why": "With tu, the ending is -as: tu seras.",
+          "itemId": "jespere-que"
+        },
+        {
+          "id": "a2-u09-l4-e33",
+          "type": "fillGap",
+          "prompt": "Je vais ___ les voisins : il y aura de la musique.",
+          "answer": "prévenir",
+          "options": [
+            "préviens",
+            "venir",
+            "prévenir"
+          ],
+          "itemId": "prevenir"
+        },
+        {
+          "id": "a2-u09-l4-e34",
+          "type": "translate",
+          "english": "It's a good idea!",
+          "answer": "C'est une bonne idée !",
+          "alsoCorrect": [
+            "Bonne idée !"
+          ],
+          "itemId": "une-idee"
+        },
+        {
+          "id": "a2-u09-l4-e35",
+          "type": "buildSentence",
+          "english": "The guests will arrive at eight.",
+          "tiles": [
+            "les",
+            "heures",
+            "invités",
+            "à",
+            "huit",
+            "arriveront"
+          ],
+          "answer": "Les invités arriveront à huit heures.",
+          "alsoCorrect": [
+            "À huit heures, les invités arriveront."
+          ],
+          "itemId": "un-invite"
+        },
+        {
+          "id": "a2-u09-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je ferai une gâteau pour Emma.",
+          "answer": "Je ferai un gâteau pour Emma.",
+          "options": [
+            "un",
+            "des",
+            "la"
+          ],
+          "why": "Gâteau is masculine: un gâteau.",
+          "itemId": "un-gateau"
+        },
+        {
+          "id": "a2-u09-l4-e37",
+          "type": "fillGap",
+          "prompt": "Chut ! C'est une ___, Emma ne sait pas.",
+          "answer": "surprise",
+          "options": [
+            "surprise",
+            "fois",
+            "invitée"
+          ],
+          "itemId": "une-surprise"
+        },
+        {
+          "id": "a2-u09-l4-e38",
+          "type": "buildSentence",
+          "english": "Congratulations on your new job! (to a friend)",
+          "tiles": [
+            "nouveau",
+            "travail",
+            "pour",
+            "ton",
+            "félicitations"
+          ],
+          "answer": "Félicitations pour ton nouveau travail !",
+          "itemId": "felicitations"
+        },
+        {
+          "id": "a2-u09-l4-e39",
+          "type": "translate",
+          "english": "Happy birthday!",
+          "answer": "Joyeux anniversaire !",
+          "alsoCorrect": [
+            "Bon anniversaire !"
+          ],
+          "itemId": "joyeux-anniversaire"
+        },
+        {
+          "id": "a2-u09-l4-e40",
+          "type": "dictation",
+          "answer": "J'espère que ce sera une belle fête.",
+          "itemId": "jespere-que",
+          "audio": "assets/audio/a2/u09/jespere_que_ce_sera_une_belle_fete.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Joyeux anniversaire ! Voici ton gâteau !",
+          "itemId": "joyeux-anniversaire",
+          "audio": "assets/audio/a2/u09/joyeux_anniversaire_voici_ton_gateau.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e42",
+          "type": "sayIt",
+          "english": "Congratulations!",
+          "answer": "Félicitations !",
+          "alsoCorrect": [
+            "Toutes mes félicitations !"
+          ],
+          "itemId": "felicitations"
+        },
+        {
+          "id": "a2-u09-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On va organiser une surprise pour Emma.",
+          "itemId": "organiser",
+          "audio": "assets/audio/a2/u09/on_va_organiser_une_surprise_pour_emma.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e44",
+          "type": "sayIt",
+          "english": "I have an idea!",
+          "answer": "J'ai une idée !",
+          "itemId": "une-idee"
+        },
+        {
+          "id": "a2-u09-l4-e45",
+          "type": "sayIt",
+          "english": "I hope you will come. (to a friend)",
+          "answer": "J'espère que tu viendras.",
+          "itemId": "jespere-que"
+        },
+        {
+          "id": "a2-u09-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les invités vont fêter ça toute la nuit.",
+          "itemId": "un-invite",
+          "audio": "assets/audio/a2/u09/les_invites_vont_feter_ca_toute_la_nuit.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e47",
+          "type": "sayIt",
+          "english": "It's a surprise!",
+          "answer": "C'est une surprise !",
+          "itemId": "une-surprise"
+        },
+        {
+          "id": "a2-u09-l4-e48",
+          "type": "sayIt",
+          "english": "Plan a birthday: who will come, and what will you eat?",
+          "answer": "On va fêter… Il y aura…",
+          "itemId": "feter"
+        },
+        {
+          "id": "a2-u09-l4-e49",
+          "type": "dictation",
+          "answer": "Je dois prévenir les invités.",
+          "itemId": "prevenir",
+          "audio": "assets/audio/a2/u09/je_dois_prevenir_les_invites.mp3"
+        },
+        {
+          "id": "a2-u09-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'est du gâteau !\" People say it about something easy. What is it like in English?",
+          "answer": "It's a piece of cake",
+          "options": [
+            "It's too sweet",
+            "It's a piece of cake",
+            "It's a surprise"
+          ],
+          "itemId": "un-gateau"
+        },
+        {
+          "id": "a2-u09-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Fêter": "To celebrate",
+            "Un gâteau": "A cake",
+            "Une surprise": "A surprise",
+            "Félicitations !": "Congratulations!",
+            "Un invité": "A guest",
+            "Organiser": "To organise",
+            "Une idée": "An idea",
+            "Prévenir": "To let someone know"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u09-l5",
+      "title": "The surprise party",
+      "outcome": "You can plan a party on the phone, and share the jobs.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u09-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je serai": "I will be",
+            "J'aurai": "I will have",
+            "J'irai": "I will go",
+            "On fera": "We'll do",
+            "Tu verras": "You'll see",
+            "Tu pourras": "You will be able to",
+            "Ils viendront": "They will come"
+          }
+        },
+        {
+          "id": "a2-u09-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Samir calls about the party. What does he have?",
+          "french": "Allô ! J'ai une idée pour la fête.",
+          "answer": "An idea",
+          "options": [
+            "An idea",
+            "A cake",
+            "A problem"
+          ],
+          "itemId": "une-idee",
+          "audio": "assets/audio/a2/u09/allo_jai_une_idee_pour_la_fete.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e3",
+          "type": "buildSentence",
+          "english": "Good idea! We'll make a big cake. (casual)",
+          "tiles": [
+            "on",
+            "idée",
+            "un",
+            "bonne",
+            "fera",
+            "gros",
+            "gâteau"
+          ],
+          "answer": "Bonne idée ! On fera un gros gâteau.",
+          "itemId": "on-fera"
+        },
+        {
+          "id": "a2-u09-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Emma aurai trente ans samedi.",
+          "answer": "Emma aura trente ans samedi.",
+          "options": [
+            "aura",
+            "auras",
+            "auront"
+          ],
+          "why": "With elle, the ending is -a: elle aura.",
+          "itemId": "jaurai"
+        },
+        {
+          "id": "a2-u09-l5-e5",
+          "type": "fillGap",
+          "prompt": "La fête sera ___ mes parents.",
+          "answer": "chez",
+          "options": [
+            "dans",
+            "chez",
+            "à"
+          ],
+          "itemId": "chez"
+        },
+        {
+          "id": "a2-u09-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Samir says \"Chut, c'est une surprise !\" Who must not know?",
+          "answer": "Emma",
+          "options": [
+            "Emma",
+            "The guests",
+            "You"
+          ],
+          "itemId": "une-surprise"
+        },
+        {
+          "id": "a2-u09-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Un gâteau": "A cake",
+            "Un invité": "A guest",
+            "Un voisin": "A neighbour",
+            "Une invitation": "An invitation",
+            "Une idée": "An idea",
+            "Plus tard": "Later",
+            "L'avenir": "The future"
+          }
+        },
+        {
+          "id": "a2-u09-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What will they do if it rains?",
+          "french": "S'il pleut, on restera chez toi.",
+          "answer": "Stay at your place",
+          "options": [
+            "Stay at your place",
+            "Go to a restaurant",
+            "Change the day"
+          ],
+          "itemId": "sil-pleut",
+          "audio": "assets/audio/a2/u09/sil_pleut_on_restera_chez_toi.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e9",
+          "type": "fillGap",
+          "prompt": "Nous ___ vingt à la fête.",
+          "answer": "serons",
+          "options": [
+            "serez",
+            "serons",
+            "seront"
+          ],
+          "itemId": "nous-serons"
+        },
+        {
+          "id": "a2-u09-l5-e10",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "S'il fait beau": "on mangera dans le jardin",
+            "Quand j'aurai le temps": "je t'appellerai",
+            "Si tu veux": "j'apporte du jus"
+          },
+          "itemId": "quand-jaurai"
+        },
+        {
+          "id": "a2-u09-l5-e11",
+          "type": "buildSentence",
+          "english": "My neighbours will come later.",
+          "tiles": [
+            "mes",
+            "tard",
+            "viendront",
+            "plus",
+            "voisins"
+          ],
+          "answer": "Mes voisins viendront plus tard.",
+          "itemId": "ils-viendront"
+        },
+        {
+          "id": "a2-u09-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Vous aurons une grande table.",
+          "answer": "Vous aurez une grande table.",
+          "options": [
+            "auront",
+            "aurai",
+            "aurez"
+          ],
+          "why": "With vous, the ending is -ez: vous aurez.",
+          "itemId": "vous-aurez"
+        },
+        {
+          "id": "a2-u09-l5-e13",
+          "type": "translate",
+          "english": "I'll bring the dessert.",
+          "answer": "J'apporte le dessert.",
+          "alsoCorrect": [
+            "J'apporterai le dessert."
+          ],
+          "itemId": "japporte"
+        },
+        {
+          "id": "a2-u09-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "When is the party?",
+          "french": "La fête est dans une semaine.",
+          "answer": "In a week",
+          "options": [
+            "In a week",
+            "In a month",
+            "Tomorrow"
+          ],
+          "itemId": "dans-une-semaine",
+          "audio": "assets/audio/a2/u09/la_fete_est_dans_une_semaine.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Désolé, je ne serai pas là.\" What does this guest say?",
+          "answer": "He can't come",
+          "options": [
+            "He can't come",
+            "He will be late",
+            "He will bring a friend"
+          ],
+          "itemId": "je-ne-serai-pas"
+        },
+        {
+          "id": "a2-u09-l5-e16",
+          "type": "fillGap",
+          "prompt": "Tu ___ m'aider avec la cuisine ?",
+          "answer": "pourras",
+          "options": [
+            "pourrez",
+            "pourras",
+            "pourra"
+          ],
+          "itemId": "tu-pourras"
+        },
+        {
+          "id": "a2-u09-l5-e17",
+          "type": "buildSentence",
+          "english": "I hope the train will arrive on time.",
+          "tiles": [
+            "que",
+            "le",
+            "arrivera",
+            "train",
+            "à",
+            "j'espère",
+            "l'heure"
+          ],
+          "answer": "J'espère que le train arrivera à l'heure.",
+          "itemId": "jespere-que"
+        },
+        {
+          "id": "a2-u09-l5-e18",
+          "type": "match",
+          "prompt": "Match what you hear to what you answer.",
+          "pairs": {
+            "Un verre ?": "Volontiers !",
+            "Je ne peux pas venir.": "Dommage !",
+            "On se marie !": "Félicitations !"
+          },
+          "itemId": "felicitations"
+        },
+        {
+          "id": "a2-u09-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Demain, tu verrai mes amis.",
+          "answer": "Demain, tu verras mes amis.",
+          "options": [
+            "verra",
+            "verras",
+            "verrez"
+          ],
+          "why": "With tu, the ending is -as.",
+          "itemId": "tu-verras"
+        },
+        {
+          "id": "a2-u09-l5-e20",
+          "type": "translate",
+          "english": "Another time!",
+          "answer": "Une autre fois !",
+          "alsoCorrect": [
+            "Une prochaine fois !"
+          ],
+          "itemId": "une-autre-fois"
+        },
+        {
+          "id": "a2-u09-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is the plan for Saturday?",
+          "french": "Samedi, on va fêter son anniversaire.",
+          "answer": "A birthday",
+          "options": [
+            "A birthday",
+            "A wedding",
+            "A trip"
+          ],
+          "itemId": "feter",
+          "audio": "assets/audio/a2/u09/samedi_on_va_feter_son_anniversaire.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e22",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Organiser": "une fête",
+            "Prévenir": "les voisins",
+            "Dire": "bienvenue",
+            "Penser": "à l'avenir"
+          },
+          "itemId": "organiser"
+        },
+        {
+          "id": "a2-u09-l5-e23",
+          "type": "fillGap",
+          "prompt": "Je n'ai pas encore faim, je ___ avec les invités.",
+          "answer": "mangerai",
+          "options": [
+            "mangerai",
+            "mangeais",
+            "mangé"
+          ],
+          "itemId": "je-mangerai"
+        },
+        {
+          "id": "a2-u09-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "L'avenir",
+            "Plus tard",
+            "Un jour",
+            "Bienvenue !"
+          ],
+          "answer": "Bienvenue !",
+          "why": "The others are about time.",
+          "itemId": "lavenir"
+        },
+        {
+          "id": "a2-u09-l5-e25",
+          "type": "buildSentence",
+          "english": "One day, I'll have a big garden.",
+          "tiles": [
+            "un",
+            "j'aurai",
+            "grand",
+            "jardin",
+            "un",
+            "jour"
+          ],
+          "answer": "Un jour, j'aurai un grand jardin.",
+          "alsoCorrect": [
+            "J'aurai un grand jardin un jour."
+          ],
+          "itemId": "un-jour"
+        },
+        {
+          "id": "a2-u09-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "Emma arrives, the lights come on, and everyone shouts…",
+          "answer": "Joyeux anniversaire !",
+          "options": [
+            "Une autre fois !",
+            "Joyeux anniversaire !",
+            "Dommage !"
+          ],
+          "itemId": "joyeux-anniversaire"
+        },
+        {
+          "id": "a2-u09-l5-e27",
+          "type": "dictation",
+          "answer": "Merci pour ton invitation, ce sera génial !",
+          "itemId": "une-invitation",
+          "audio": "assets/audio/a2/u09/merci_pour_ton_invitation_ce_sera_genial.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je serai là, si tu veux.",
+          "itemId": "si-tu-veux",
+          "audio": "assets/audio/a2/u09/je_serai_la_si_tu_veux.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e29",
+          "type": "sayIt",
+          "english": "I'm inviting you to my place. (to a friend)",
+          "answer": "Je t'invite chez moi.",
+          "itemId": "je-tinvite"
+        },
+        {
+          "id": "a2-u09-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'irai prévenir les invités.",
+          "itemId": "prevenir",
+          "audio": "assets/audio/a2/u09/jirai_prevenir_les_invites.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e31",
+          "type": "sayIt",
+          "english": "It will be a surprise.",
+          "answer": "Ce sera une surprise.",
+          "alsoCorrect": [
+            "Ça sera une surprise."
+          ],
+          "itemId": "ce-sera"
+        },
+        {
+          "id": "a2-u09-l5-e32",
+          "type": "sayIt",
+          "english": "Welcome!",
+          "answer": "Bienvenue !",
+          "itemId": "bienvenue"
+        },
+        {
+          "id": "a2-u09-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le gâteau arrivera à midi.",
+          "itemId": "il-arrivera",
+          "audio": "assets/audio/a2/u09/le_gateau_arrivera_a_midi.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e34",
+          "type": "sayIt",
+          "english": "What a pity!",
+          "answer": "Dommage !",
+          "alsoCorrect": [
+            "C'est dommage !",
+            "Quel dommage !"
+          ],
+          "itemId": "dommage"
+        },
+        {
+          "id": "a2-u09-l5-e35",
+          "type": "sayIt",
+          "english": "I will be there at six.",
+          "answer": "Je serai là à six heures.",
+          "itemId": "je-serai"
+        },
+        {
+          "id": "a2-u09-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Samir what you will bring, and what you will do if it rains.",
+          "answer": "J'apporterai… S'il pleut, …",
+          "itemId": "un-gateau"
+        },
+        {
+          "id": "a2-u09-l5-e37",
+          "type": "dictation",
+          "answer": "Un cinéma plus tard, ça te dit ?",
+          "itemId": "plus-tard",
+          "audio": "assets/audio/a2/u09/un_cinema_plus_tard_ca_te_dit.mp3"
+        },
+        {
+          "id": "a2-u09-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"Un gâteau ?\" \"Volontiers !\" What happens next?",
+          "answer": "They eat cake",
+          "options": [
+            "They eat cake",
+            "They say sorry",
+            "They go home"
+          ],
+          "itemId": "volontiers"
+        },
+        {
+          "id": "a2-u09-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Fêter": "To celebrate",
+            "Organiser": "To organise",
+            "J'espère que…": "I hope that…",
+            "J'apporte": "I'll bring",
+            "Dommage !": "What a pity!",
+            "Une autre fois": "Another time",
+            "Un jour": "One day",
+            "Nous serons": "We will be"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u09-rp",
+    "title": "The surprise party",
+    "setting": "A phone call. Your friend Emma is turning thirty on Saturday, and you and Samir are planning a surprise.",
+    "aiRole": "Samir, an excited friend who has too many ideas",
+    "learnerGoal": "Agree on a place and a time, share the jobs (who will bring what), and say what you will do if it rains.",
+    "openingLine": "Allô ? C'est Samir ! Alors, pour la fête d'Emma, on fait quoi ? J'ai plein d'idées !",
+    "targetPhrases": [
+      "On ira chez…",
+      "J'apporterai…",
+      "S'il pleut, on…",
+      "Tu pourras venir à… ?",
+      "Ce sera génial !"
+    ],
+    "maxTurns": 8
+  }
+}
