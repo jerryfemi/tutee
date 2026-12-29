@@ -49,7 +49,9 @@ lib/
   core/
     icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
     services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice.
-                                  `speaking` says what Pompon is saying right now
+                                  `speaking` says what Pompon is saying right now,
+                                  `playing` which sound is on, for the play buttons
+    services/sound.dart           What a play button plays: a French line or a recording
     lip_sync/use_lip_sync.dart    Hook: moves a Pompon's mouth with `speaking`
     lip_sync/                     Mouth shapes from French spelling, and their timing
     services/recording_service.dart  Records the learner; nothing leaves the device
@@ -63,7 +65,8 @@ lib/
     widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
     widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
-                                  SpeakerButton, LessonProgressBar, SpeechBubble, WordPickTile,
+                                  SoundBuilder, SpeakerButton, ListenButton, SoundLink,
+                                  LessonProgressBar, SpeechBubble, WordPickTile,
                                   TextLink, showAppSheet, showConfirmSheet, PhonePage, ChoiceRow, ChoiceTile,
                                   AppSwitch, showWordSheet, showMicHelp, PomponSays,
                                   FormPage, Wordmark,
@@ -341,3 +344,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-28 | Step 4.4b done: practice by choice. Pompon's pick of the day, verbs, speaking, listening, topics and my mistakes |
 | 2026-12-28 | Step 5.2 done: Lesson 1 has Pompon's own voice, 12 clips |
 | 2026-12-28 | Unit 1 Lessons 2 and 3 have Pompon's voice. The fastest speaking speed is now Fast, 1.25 times his recorded tempo, and the speed sheet plays his own voice |
+| 2026-12-29 | Play buttons show a stop icon while their sound plays, and pressing again stops it. Found by the first tester on Android |
