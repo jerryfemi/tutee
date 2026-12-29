@@ -6,13 +6,15 @@ import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/not_yet_sheet.dart';
-import '../../core/widgets/phone_page.dart';
+import '../../core/widgets/page_header.dart';
+import '../../core/widgets/pinned_page.dart';
 import '../../core/widgets/status_view.dart';
+import '../../core/widgets/tag.dart';
 import '../../data/models/models.dart';
 import '../../domain/course/course_map.dart';
 import '../../domain/course/next_lesson.dart';
 import 'lesson_rows.dart';
-import 'unit_header.dart';
+import 'unit_intro.dart';
 
 /// A unit's lessons in order, and the role-play at the end.
 class UnitScreen extends ConsumerWidget {
@@ -35,22 +37,18 @@ class UnitScreen extends ConsumerWidget {
         builder: (unit) => AsyncView(
           value: ref.watch(progressProvider),
           onRetry: () => ref.invalidate(progressProvider),
-          builder: (progress) => PhonePage(
-            children: [
-              UnitHeader(
-                unit: unit,
-                lessonsDone: unit.lessonsDoneIn(progress),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(
-                  AppSpace.phoneGutter,
-                  AppSpace.sm,
-                  AppSpace.phoneGutter,
-                  0,
-                ),
-                child: _Lessons(unit: unit, progress: progress),
-              ),
-            ],
+          builder: (progress) => PinnedPage(
+            tint: AppColors.primarySoft,
+            header: PageHeader(
+              'Unit ${unit.number}',
+              trailing: Tag(unit.level.code),
+              gutter: ScreenSize.of(context).gutter,
+            ),
+            pinned: UnitIntro(
+              unit: unit,
+              lessonsDone: unit.lessonsDoneIn(progress),
+            ),
+            children: [_Lessons(unit: unit, progress: progress)],
           ),
         ),
       ),
@@ -87,7 +85,8 @@ class _Lessons extends StatelessWidget {
             ? null
             : () => showNotYetSheet(
                 context,
-                message: 'Finish “${now.lesson.title}” first. '
+                message:
+                    'Finish “${now.lesson.title}” first. '
                     'Each lesson builds on the one before.',
                 continueLabel: 'Go to lesson ${now.number}',
                 onContinue: () => open(now.lesson),
@@ -99,7 +98,7 @@ class _Lessons extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         for (final (i, lesson) in unit.lessons.indexed) ...[
-          const SizedBox(height: AppSpace.md),
+          if (i > 0) const SizedBox(height: AppSpace.md),
           row(i, lesson),
         ],
         if (unit.roleplay case final scenario?) ...[

@@ -9,7 +9,7 @@ import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/not_yet_sheet.dart';
-import '../../core/widgets/phone_page.dart';
+import '../../core/widgets/pinned_page.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/status_view.dart';
 import '../../core/widgets/tag.dart';
@@ -87,74 +87,73 @@ class _Practice extends ConsumerWidget {
       );
     }
 
-    return PhonePage(
-      children: [
-        SafeArea(
-          bottom: false,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(
-              AppSpace.phoneGutter,
-              AppSpace.phoneGutter,
-              AppSpace.phoneGutter,
-              0,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
+    final gutter = ScreenSize.of(context).gutter;
+    return PinnedPage(
+      header: SafeArea(
+        bottom: false,
+        child: Padding(
+          padding: EdgeInsets.fromLTRB(
+            gutter,
+            AppSpace.phoneGutter,
+            gutter,
+            AppSpace.md,
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                // On two lines when large text needs them.
+                child: Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
-                    Expanded(
-                      // On two lines when large text needs them.
-                      child: Wrap(
-                        alignment: WrapAlignment.spaceBetween,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          Text('Practice', style: AppText.heading2),
-                          Tag(wordsText(cards.length)),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(width: AppSpace.sm),
-                    SquishyIconButton(
-                      icon: AppIcons.calendar,
-                      label: "Pompon's week",
-                      size: AppSpace.minTouch,
-                      onPressed: () => showWeekSheet(
-                        context,
-                        now: now,
-                        pick: pick,
-                        onStart: startPick,
-                      ),
-                    ),
+                    Text('Practice', style: AppText.heading2),
+                    Tag(wordsText(cards.length)),
                   ],
                 ),
-                const SizedBox(height: AppSpace.md),
-                if (done)
-                  PickDoneCard(
-                    tomorrow: book.pickFor(
-                      DateTime(now.year, now.month, now.day + 1),
-                    ),
-                  )
-                else if (pick != null)
-                  PickCard(
-                    theme: pick,
-                    day: now,
-                    minutes: book.minutesFor(pick),
-                    onStart: startPick!,
-                  ),
-                const SizedBox(height: AppSpace.md),
-                ReviewRow(cards: cards, now: now),
-                const SizedBox(height: AppSpace.lg),
-                Text(
-                  done ? 'Feel like more?' : 'Or pick your own',
-                  style: AppText.heading3,
+              ),
+              const SizedBox(width: AppSpace.sm),
+              SquishyIconButton(
+                icon: AppIcons.calendar,
+                label: "Pompon's week",
+                size: AppSpace.minTouch,
+                onPressed: () => showWeekSheet(
+                  context,
+                  now: now,
+                  pick: pick,
+                  onStart: startPick,
                 ),
-                const SizedBox(height: AppSpace.sm),
-                PracticeChoices(book: book, onChoose: open, onLocked: explain),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
+      ),
+      pinned: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (done)
+            PickDoneCard(
+              tomorrow: book.pickFor(
+                DateTime(now.year, now.month, now.day + 1),
+              ),
+            )
+          else if (pick != null)
+            PickCard(
+              theme: pick,
+              day: now,
+              minutes: book.minutesFor(pick),
+              onStart: startPick!,
+            ),
+          const SizedBox(height: AppSpace.md),
+          ReviewRow(cards: cards, now: now),
+        ],
+      ),
+      children: [
+        Text(
+          done ? 'Feel like more?' : 'Or pick your own',
+          style: AppText.heading3,
+        ),
+        const SizedBox(height: AppSpace.sm),
+        PracticeChoices(book: book, onChoose: open, onLocked: explain),
       ],
     );
   }
