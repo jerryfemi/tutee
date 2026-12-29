@@ -30,6 +30,30 @@ LIKENESS = 2.0
 # Kept after the last word, so its ending isn't cut. save_mp3.dart trims it.
 TAIL_SECONDS = 0.25
 
+# The model sometimes adds a clank after the last word. It is much quieter than
+# the voice, comes after a pause, and lasts longer than a final "t" or "k".
+QUIETER = 0.25
+PAUSE_SECONDS = 0.15
+STEP_SECONDS = 0.02
+
+
+def without_clank(samples, rate):
+    """The line without any noise after its last word."""
+    step = int(STEP_SECONDS * rate)
+    steps = samples[: len(samples) // step * step].reshape(-1, step)
+    loud = np.sqrt((steps**2).mean(axis=1))
+    voice = np.flatnonzero(loud > loud.max() * QUIETER)[-1]
+    # The voice may still fade out. The line ends at the first quiet step.
+    quiet = np.flatnonzero(loud[voice:] < loud.max() * 0.03)
+    if not len(quiet):
+        return samples
+    end = voice + quiet[0]
+    noisy = np.flatnonzero(loud[end:] >= loud.max() * 0.03)
+    pause = int(PAUSE_SECONDS / STEP_SECONDS)
+    if not len(noisy) or (noisy[0] < pause and len(noisy) < pause):
+        return samples
+    return samples[: end * step]
+
 
 def say(tts, voice, lines):
     """The sound of each line."""
@@ -47,7 +71,8 @@ def say(tts, voice, lines):
         if end is None:
             sys.exit(f'No end found for "{line}". Run it again.')
         seconds = (end + 1) / tts.mimi.frame_rate + TAIL_SECONDS
-        yield np.clip(samples[: int(seconds * rate)], -1, 1), rate
+        line_sound = np.clip(samples[: int(seconds * rate)], -1, 1)
+        yield without_clank(line_sound, rate), rate
 
 
 def main():
