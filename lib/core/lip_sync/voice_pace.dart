@@ -1,4 +1,3 @@
-import 'french_mouth.dart';
 import 'mouth_track.dart';
 
 /// Guesses how long the device's voice needs for a line. Voices differ, so it
@@ -18,5 +17,5 @@ class VoicePace {
     if (beats > 0) _learned[speed] = took * (1 / beats);
   }
 
-  double _beats(String french) => MouthTrack.beatsIn(mouthShapesFor(french));
+  double _beats(String french) => MouthTrack.beatsIn(french);
 }
