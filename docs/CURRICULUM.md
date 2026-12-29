@@ -180,6 +180,21 @@ About 160-200 guided hours in total to reach this level.
 | a2-u10 | Work & study | il faut, giving advice | [x] | 0 of 5 | [ ] | [ ] |
 | a2-u11 | DELF A2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
+**The verbs and sentence tools of each A2 unit.** As in A1, later units count on this order. A2 looks back first, then ahead, because the past is what learners need most.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *manger, regarder, finir, voir, faire, prendre* in the past | *j'ai* + past form, *je n'ai pas…*, *il y a deux jours* | *hier, samedi dernier, génial, ennuyeux* |
+| 2 | *aller, partir, arriver, rester, venir* in the past | *je suis allé(e)*, *pendant*, when to use être or avoir | *avion, valise, plage, hôtel* |
+| 3 | *se lever, se coucher, se dépêcher, se reposer* | *je me, tu te, il se*, *d'habitude*, *je me suis levé(e)* | *tôt, tard, pressé* |
+| 4 | *avoir mal, se sentir, tomber, tousser* | *j'ai mal à la tête*, giving orders, *depuis* | the body, *malade, une ordonnance* |
+| 5 | *réserver, changer, perdre, attendre* | *je voudrais réserver*, *est-ce qu'il est possible de…* | *aller-retour, quai, complet, en retard* |
+| 6 | *pleuvoir, neiger, il fait* | *plus… que, moins… que, aussi… que, le plus* | seasons, *meilleur* |
+| 7 | *être, avoir, jouer, habiter* in the imparfait | *quand j'étais petit*, *avant… maintenant* | school, games, *timide, sage* |
+| 8 | *porter, mettre, essayer, aller à quelqu'un* | *le, la, les, lui, leur* in front of the verb | clothes, sizes, *long, court, joli* |
+| 9 | *être, avoir, aller, faire, voir* in the future | *si* + present, then future, *quand* + future | *invitation, apporter, fêter* |
+| 10 | *falloir, devoir, réussir, conseiller* | *il faut*, *tu devrais*, *ne… plus*, *ne… rien* | studies, *un stage, un collègue, un conseil* |
+
 ### B1: Hold real conversations and give opinions
 
 About 350-400 guided hours in total to reach this level.
