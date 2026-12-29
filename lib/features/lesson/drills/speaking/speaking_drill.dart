@@ -6,11 +6,11 @@ import '../../../../app/providers.dart';
 import '../../../../app/theme.dart';
 import '../../../../core/lip_sync/use_lip_sync.dart';
 import '../../../../core/services/sound.dart';
-import '../../../../core/widgets/bottom_panel.dart';
 import '../../../../core/widgets/pompon/pompon.dart';
 import '../../../../core/widgets/pompon/pompon_orb.dart';
 import '../../../../core/widgets/pompon/use_pompon_controller.dart';
 import '../../../../core/widgets/size_to_space.dart';
+import '../../../../core/widgets/stage_and_panel.dart';
 import '../../../../core/widgets/word_chip.dart';
 import '../../../../data/models/models.dart';
 import '../../drill_layout.dart';
@@ -68,14 +68,11 @@ class SpeakingDrill extends HookConsumerWidget {
     if (recorder.take case final take?) {
       return DrillLayout(
         label: 'Listen to both',
-        question: Text(
-          switch (check) {
-            (result: final result?, isChecking: _) => checkedLine(result),
-            (result: _, isChecking: true) => 'Let me think about that…',
-            _ => 'Hear Pompon, then you. How close was it?',
-          },
-          style: AppText.button,
-        ),
+        question: Text(switch (check) {
+          (result: final result?, isChecking: _) => checkedLine(result),
+          (result: _, isChecking: true) => 'Let me think about that…',
+          _ => 'Hear Pompon, then you. How close was it?',
+        }, style: AppText.button),
         // Never sad about a word: he only shows when it went well.
         reaction: check.result?.isClear ?? false
             ? PomponReaction.happy
@@ -135,45 +132,36 @@ class SpeakingDrill extends HookConsumerWidget {
       );
     }
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Expanded(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              ?bubble,
-              SizeToSpace(
-                min: 120,
-                max: 290,
-                builder: (height) => _Orb(size: height, listening: recording),
-              ),
-            ],
-          ),
-        ),
-        BottomPanel(
-          child: Column(
-            children: [
-              PhraseToSay(
-                label: drillLabel(exercise),
-                sound: pompon,
-                help: phraseHelp(
-                  french,
-                  item,
-                  showEnglish: ref.watch(showEnglishProvider),
-                ),
-                loudness: loudness,
-              ),
-              const SizedBox(height: AppSpace.lg),
-              MicControls(
-                status: recorder.status,
-                onMic: toggleMic,
-                onSkip: onSkip,
-              ),
-            ],
-          ),
+    return StageAndPanel(
+      stageAlignment: MainAxisAlignment.center,
+      stage: [
+        ?bubble,
+        SizeToSpace(
+          min: 120,
+          max: ScreenSize.of(context).largestOrb,
+          builder: (height) => _Orb(size: height, listening: recording),
         ),
       ],
+      panel: Column(
+        children: [
+          PhraseToSay(
+            label: drillLabel(exercise),
+            sound: pompon,
+            help: phraseHelp(
+              french,
+              item,
+              showEnglish: ref.watch(showEnglishProvider),
+            ),
+            loudness: loudness,
+          ),
+          const SizedBox(height: AppSpace.lg),
+          MicControls(
+            status: recorder.status,
+            onMic: toggleMic,
+            onSkip: onSkip,
+          ),
+        ],
+      ),
     );
   }
 }
