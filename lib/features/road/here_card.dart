@@ -25,6 +25,9 @@ class HereCard extends StatelessWidget {
   /// How wide the card needs to be for the buttons beside the words.
   static const _besideFrom = 760.0;
 
+  /// How wide for the two buttons side by side.
+  static const _pairFrom = 460.0;
+
   @override
   Widget build(BuildContext context) {
     final unit = level.now?.summary;
@@ -77,24 +80,30 @@ class HereCard extends StatelessWidget {
       ),
       child: LayoutBuilder(
         builder: (context, box) {
-          final row = Row(
+          // Larger text needs more room.
+          final room =
+              box.maxWidth / MediaQuery.textScalerOf(context).scale(1);
+          final pair = room >= _pairFrom;
+          final both = Flex(
+            direction: pair ? Axis.horizontal : Axis.vertical,
+            mainAxisSize: pair ? MainAxisSize.max : MainAxisSize.min,
             children: [
               for (final (i, button) in buttons.indexed) ...[
-                if (i > 0) const SizedBox(width: AppSpace.md),
-                Expanded(child: button),
+                if (i > 0) const SizedBox.square(dimension: AppSpace.md),
+                if (pair) Expanded(child: button) else button,
               ],
             ],
           );
-          return box.maxWidth < _besideFrom
+          return room < _besideFrom
               ? Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [words, const SizedBox(height: AppSpace.lg), row],
+                  children: [words, const SizedBox(height: AppSpace.lg), both],
                 )
               : Row(
                   children: [
                     Expanded(child: words),
                     const SizedBox(width: AppSpace.xxl),
-                    Expanded(child: row),
+                    Expanded(child: both),
                   ],
                 );
         },
