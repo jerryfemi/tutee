@@ -246,8 +246,9 @@ Proves the lesson format before writing 50 more units in it.
   - **Next:** wide designs for the other screens, approved first. Until then Practice, Me, level, unit, streak, review, account, and the name and goal questions keep one column of at most 560, and level and unit pages cover the sidebar.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
-- [x] **5.1 Choose Pompon's voice.** `fr-fr-concierge-2` ("Concierge 2" in AI Studio), a young man from Paris. Chosen by ear over Puck and Fola, which are American voices. It is one setting: `tool/voice/pompon_voice.dart`.
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time. The free tier allows 10 recordings a day, so short lines share one. **Lessons 1 to 3 of Unit 1 are recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
+- [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
+  - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Lessons 1 to 3 of Unit 1 are recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -372,3 +373,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
+| 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
