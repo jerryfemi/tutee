@@ -72,7 +72,7 @@ lib/
                                   AppSwitch, showWordSheet, showMicHelp, PomponSays,
                                   FormPage, Wordmark,
                                   HeroCard, RowTile, RowBadge, PageHeader, Tag,
-                                  showNotYetSheet, AppPage, AppTabBar, AppSideBar,
+                                  showNotYetSheet, AppPage, PinnedPage, AppTabBar, AppSideBar,
                                   BottomPanel,
                                   Celebration, ExampleCard
     text/french_text.dart         Non-breaking spaces before ? ! : ;
@@ -240,10 +240,11 @@ Proves the lesson format before writing 50 more units in it.
   - **Three sizes, from the width of the window:** phone below 600, tablet below 1100, then desktop. Only `ScreenSize` decides. No `isWide` flags.
   - **Only big pieces ask for the size:** the navigation, the greeting, the blue card and the road page. Everything else looks at the space it is given.
   - **No width limit on phones and tablets.** On a desktop, content stops growing at 1240 and backgrounds go on.
-  - **Done:** the sidebar (slim on a tablet and on a phone held sideways), Home and Road. Lessons from intro to lesson complete, the ends of a practice and a review, and the welcome.
+  - **Done:** the sidebar (slim on a tablet and on a phone held sideways), Home and Road. Lessons from intro to lesson complete, the ends of a practice and a review, and the welcome. Levels, units and Practice.
+  - **Two columns, the left one stays:** on a level, a unit and Practice, once there is room for 880 across and 540 down. `PinnedPage` decides.
   - **Two halves next to each other** when the window is at least 720 wide and wider than it is tall, and text isn't very large. `ScreenSize.fitsTwoHalves` decides.
   - **Left out of the design:** "Next badge" (there are no badges) and dates on the road.
-  - **Next:** wide designs for the other screens, approved first. Until then Practice, Me, level, unit, streak, review, account, and the name and goal questions keep one column of at most 560, and level and unit pages cover the sidebar.
+  - **Next:** wide designs for the other screens, approved first. Until then Me, streak, review, account, and the name and goal questions keep one column of at most 560. Level and unit pages cover the sidebar.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
@@ -374,3 +375,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
+| 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
