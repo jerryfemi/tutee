@@ -2,9 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../core/widgets/word_pick_tile.dart';
 import '../../../data/models/models.dart';
@@ -12,7 +10,7 @@ import '../../../domain/drills/mix.dart';
 import 'choice_answers.dart';
 
 /// Words two by two, each with its own sound. Tap the one that doesn't belong.
-class OddOneOutAnswers extends HookConsumerWidget {
+class OddOneOutAnswers extends HookWidget {
   const OddOneOutAnswers({
     super.key,
     required this.exercise,
@@ -23,14 +21,13 @@ class OddOneOutAnswers extends HookConsumerWidget {
   final ValueChanged<AnswerGrade> onAnswer;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final order = useMemoized(() => mix(exercise.options, random: Random()));
     final picked = useState<String?>(null);
 
     Widget tile(String word) => WordPickTile(
       word,
       state: optionState(exercise, word, picked: picked.value),
-      onListen: () => ref.read(audioServiceProvider).play(french: word),
       onPressed: picked.value != null
           ? null
           : () {

@@ -35,6 +35,7 @@ enum AppIcons {
   play,
   playCircle,
   pause,
+  stop,
   next,
   back,
   chevron,

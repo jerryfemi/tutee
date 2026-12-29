@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
+import '../../core/services/sound.dart';
 import '../../core/widgets/pompon/pompon_controller.dart';
 import '../../data/models/speech_check.dart';
 import '../lesson/drill_layout.dart';
@@ -58,11 +59,11 @@ class SpeechCheckDemo extends HookWidget {
                 : PomponReaction.none,
             compact: false,
             answers: CompareTakes(
-              french: 'Bonsoir madame, merci.',
+              pompon: const FrenchSound('Bonsoir madame, merci.'),
+              // No recording here, so the slow line stands in for the learner.
+              mine: const Sound.french('Bonsoir madame, merci.', slow: true),
               seconds: 2,
               check: check,
-              onPlayPompon: () {},
-              onPlayMine: () {},
               onAgain: () {},
               onDone: () {},
             ),

@@ -4,6 +4,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/services/app_lines.dart';
+import '../../core/services/sound.dart';
 import '../../core/widgets/app_sheet.dart';
 import '../../core/widgets/choice_tile.dart';
 import '../../core/widgets/squishy_button.dart';
@@ -29,7 +30,7 @@ class _Speeds extends ConsumerWidget {
       const sample = AppLines.speedSample;
       await ref
           .read(audioServiceProvider)
-          .play(french: sample.french, assetPath: sample.audio);
+          .play(Sound.french(sample.french, asset: sample.audio));
     }
 
     return Column(

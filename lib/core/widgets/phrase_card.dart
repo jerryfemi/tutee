@@ -1,17 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../app/providers.dart';
 import '../../app/theme.dart';
-import '../icons/app_icons.dart';
+import '../services/sound.dart';
 import '../text/french_text.dart';
-import 'squishy_button.dart';
+import 'speaker_button.dart';
 
 /// The French phrase being learned, big, with a button to hear it.
 ///
 /// The pronunciation guide and the English are optional: later in a lesson
 /// they are left out so the learner has to remember.
-class PhraseCard extends ConsumerWidget {
+class PhraseCard extends StatelessWidget {
   const PhraseCard({
     super.key,
     required this.french,
@@ -32,7 +30,7 @@ class PhraseCard extends ConsumerWidget {
   final String? audioAsset;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final muted = AppText.caption.copyWith(color: AppColors.textMuted);
 
     return DecoratedBox(
@@ -73,14 +71,7 @@ class PhraseCard extends ConsumerWidget {
               ),
             ),
             const SizedBox(width: AppSpace.lg),
-            SquishyIconButton(
-              icon: AppIcons.listen,
-              label: 'Listen',
-              variant: SquishyVariant.primary,
-              onPressed: () => ref
-                  .read(audioServiceProvider)
-                  .play(french: french, assetPath: audioAsset),
-            ),
+            ListenButton(Sound.french(french, asset: audioAsset)),
           ],
         ),
       ),

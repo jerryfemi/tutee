@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../../../../app/theme.dart';
-import '../../../../core/icons/app_icons.dart';
+import '../../../../core/services/sound.dart';
 import '../../../../core/text/french_text.dart';
+import '../../../../core/widgets/speaker_button.dart';
 import '../../../../core/widgets/squishy_button.dart';
 import '../../../../core/widgets/waveform.dart';
 
@@ -12,21 +13,19 @@ class PhraseToSay extends StatelessWidget {
   const PhraseToSay({
     super.key,
     required this.label,
-    required this.french,
+    required this.sound,
     required this.help,
     required this.loudness,
-    required this.onListen,
   });
 
   final String label;
-  final String french;
+  final FrenchSound sound;
 
   /// How it sounds and what it means. Hidden while speaking.
   final String help;
 
   /// Null when not recording.
   final Stream<double>? loudness;
-  final VoidCallback onListen;
 
   @override
   Widget build(BuildContext context) {
@@ -47,7 +46,7 @@ class PhraseToSay extends StatelessWidget {
               ),
               Text.rich(
                 TextSpan(
-                  text: french.withFrenchSpacing,
+                  text: sound.french.withFrenchSpacing,
                   locale: const Locale('fr', 'FR'),
                 ),
                 style: AppText.frenchLine,
@@ -65,11 +64,7 @@ class PhraseToSay extends StatelessWidget {
           width: 56,
           child: speaking
               ? LiveWaveform(loudness!, bars: 6)
-              : SquishyIconButton(
-                  icon: AppIcons.listen,
-                  label: 'Listen',
-                  onPressed: onListen,
-                ),
+              : ListenButton(sound, variant: SquishyVariant.soft),
         ),
       ],
     );

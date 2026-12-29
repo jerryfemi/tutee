@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
+import '../../core/services/sound.dart';
 import '../../core/text/french_text.dart';
+import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/waveform.dart';
 import '../../data/models/models.dart';
@@ -13,14 +15,16 @@ class DrillQuestion extends StatelessWidget {
     this.exercise, {
     super.key,
     required this.answered,
-    required this.onListen,
+    required this.sound,
   });
 
   final Exercise exercise;
 
   /// Fills the gap in the sentence.
   final bool answered;
-  final void Function({bool slow}) onListen;
+
+  /// Null for a drill that is only read.
+  final FrenchSound? sound;
 
   @override
   Widget build(BuildContext context) {
@@ -41,21 +45,17 @@ class DrillQuestion extends StatelessWidget {
     if (text != null) {
       return Text(text.withFrenchSpacing, style: AppText.button);
     }
+    final sound = this.sound!;
     return Row(
       children: [
-        SquishyIconButton(
-          icon: AppIcons.listen,
-          label: 'Listen',
-          variant: SquishyVariant.primary,
-          size: 64,
-          onPressed: onListen,
-        ),
+        ListenButton(sound, size: 64),
         const SizedBox(width: AppSpace.lg),
         if (exercise is DictationExercise)
-          SquishyIconButton(
+          ListenButton(
+            sound.copyWith(slow: true),
             icon: AppIcons.slower,
             label: 'Play it slower',
-            onPressed: () => onListen(slow: true),
+            variant: SquishyVariant.soft,
           )
         else
           const Flexible(child: Waveform()),

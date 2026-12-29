@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
+import '../services/sound.dart';
 import '../text/french_text.dart';
 import 'option_tile.dart';
+import 'speaker_button.dart';
 import 'squishy_button.dart';
 
 /// A French word to pick from a grid, with a speaker to hear it first. Shares
@@ -14,7 +16,6 @@ class WordPickTile extends StatelessWidget {
     super.key,
     this.state = OptionTileState.idle,
     required this.onPressed,
-    required this.onListen,
   });
 
   final String word;
@@ -22,7 +23,6 @@ class WordPickTile extends StatelessWidget {
 
   /// Null once the question has been answered.
   final VoidCallback? onPressed;
-  final VoidCallback onListen;
 
   @override
   Widget build(BuildContext context) {
@@ -58,14 +58,11 @@ class WordPickTile extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                IconButton(
-                  tooltip: 'Hear $word',
-                  icon: const AppIcon(
-                    AppIcons.listen,
-                    size: 20,
-                    color: AppColors.primaryText,
-                  ),
-                  onPressed: onListen,
+                SpeakerButton(
+                  Sound.french(word),
+                  label: 'Hear $word',
+                  size: 20,
+                  color: AppColors.primaryText,
                 ),
                 if (state.icon case final icon?)
                   AppIcon(icon, size: 24, color: colors.content),

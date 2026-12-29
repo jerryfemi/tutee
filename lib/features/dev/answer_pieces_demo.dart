@@ -192,7 +192,7 @@ class _GridTiles extends StatelessWidget {
     return Row(
       children: [
         Expanded(
-          child: WordPickTile('Oui', onPressed: () {}, onListen: () {}),
+          child: WordPickTile('Oui', onPressed: () {}),
         ),
         const SizedBox(width: AppSpace.md),
         Expanded(
@@ -200,7 +200,6 @@ class _GridTiles extends StatelessWidget {
             'Non',
             state: OptionTileState.correct,
             onPressed: null,
-            onListen: () {},
           ),
         ),
       ],

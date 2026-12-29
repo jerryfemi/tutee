@@ -1,16 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../app/providers.dart';
 import '../../app/theme.dart';
-import '../../core/icons/app_icons.dart';
+import '../../core/services/sound.dart';
 import '../../core/text/french_text.dart';
 import '../../core/widgets/example_card.dart';
-import '../../core/widgets/squishy_button.dart';
+import '../../core/widgets/speaker_button.dart';
 import '../../data/models/models.dart';
 
 /// The word on a white card. Its meaning shows once [open].
-class ReviewCard extends ConsumerWidget {
+class ReviewCard extends StatelessWidget {
   const ReviewCard({
     super.key,
     required this.card,
@@ -25,7 +23,7 @@ class ReviewCard extends ConsumerWidget {
   final bool open;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     return Container(
       constraints: const BoxConstraints(minHeight: 420),
       padding: const EdgeInsets.all(AppSpace.xl),
@@ -55,23 +53,18 @@ class ReviewCard extends ConsumerWidget {
             style: AppText.heading1,
             textAlign: TextAlign.center,
           ),
-          if (open) ..._answer() else ..._prompt(ref),
+          if (open) ..._answer() else ..._prompt(),
         ],
       ),
     );
   }
 
-  List<Widget> _prompt(WidgetRef ref) => [
+  List<Widget> _prompt() => [
     const SizedBox(height: AppSpace.lg),
     Center(
-      child: SquishyIconButton(
-        icon: AppIcons.listen,
-        label: 'Listen',
-        variant: SquishyVariant.primary,
+      child: ListenButton(
+        Sound.french(card.french, asset: card.audio),
         size: 72,
-        onPressed: () => ref
-            .read(audioServiceProvider)
-            .play(french: card.french, assetPath: card.audio),
       ),
     ),
     const SizedBox(height: AppSpace.lg),

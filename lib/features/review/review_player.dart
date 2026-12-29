@@ -5,6 +5,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
+import '../../core/services/sound.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
@@ -50,7 +51,9 @@ class ReviewPlayer extends HookConsumerWidget {
     final card = session.value.current;
     final audio = ref.watch(audioServiceProvider);
     useEffect(() {
-      if (card != null) audio.play(french: card.french, assetPath: card.audio);
+      if (card != null) {
+        audio.play(Sound.french(card.french, asset: card.audio));
+      }
       return audio.stop;
     }, [turn.value]);
 

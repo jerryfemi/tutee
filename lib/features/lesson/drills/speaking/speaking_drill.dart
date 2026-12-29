@@ -5,6 +5,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../../../app/providers.dart';
 import '../../../../app/theme.dart';
 import '../../../../core/lip_sync/use_lip_sync.dart';
+import '../../../../core/services/sound.dart';
 import '../../../../core/widgets/bottom_panel.dart';
 import '../../../../core/widgets/pompon/pompon.dart';
 import '../../../../core/widgets/pompon/pompon_orb.dart';
@@ -58,7 +59,7 @@ class SpeakingDrill extends HookConsumerWidget {
       recorder.take,
       french,
     );
-    void playPompon() => audio.play(french: french, assetPath: asset);
+    final pompon = FrenchSound(french, asset: asset);
     void toggleMic() {
       audio.stop(); // or the mic would record Pompon
       recorder.toggle();
@@ -81,11 +82,10 @@ class SpeakingDrill extends HookConsumerWidget {
             : PomponReaction.none,
         compact: false,
         answers: CompareTakes(
-          french: french,
+          pompon: pompon,
+          mine: Sound.recording(take.path),
           seconds: take.seconds,
           check: check.result,
-          onPlayPompon: playPompon,
-          onPlayMine: () => audio.playRecording(take.path),
           onAgain: () {
             audio.stop();
             recorder.clear();
@@ -156,14 +156,13 @@ class SpeakingDrill extends HookConsumerWidget {
             children: [
               PhraseToSay(
                 label: drillLabel(exercise),
-                french: french,
+                sound: pompon,
                 help: phraseHelp(
                   french,
                   item,
                   showEnglish: ref.watch(showEnglishProvider),
                 ),
                 loudness: loudness,
-                onListen: playPompon,
               ),
               const SizedBox(height: AppSpace.lg),
               MicControls(

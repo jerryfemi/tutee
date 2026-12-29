@@ -1,19 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../core/icons/app_icons.dart';
+import '../../../core/services/sound.dart';
 import '../../../core/text/french_text.dart';
 import '../../../core/widgets/bottom_panel.dart';
 import '../../../core/widgets/example_card.dart';
+import '../../../core/widgets/speaker_button.dart';
 import '../../../core/widgets/squishy_button.dart';
-import '../../../core/widgets/text_link.dart';
 import '../../../data/models/models.dart';
 
 /// Meeting a word: big and out loud on blue, its meaning and an example below.
 /// Belongs on [AppColors.primary].
-class WordCard extends ConsumerWidget {
+class WordCard extends StatelessWidget {
   const WordCard({
     super.key,
     required this.item,
@@ -28,10 +27,8 @@ class WordCard extends ConsumerWidget {
   final VoidCallback onDone;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    void listen({bool slow = false}) => ref
-        .read(audioServiceProvider)
-        .play(french: item.french, assetPath: item.audio, slow: slow);
+  Widget build(BuildContext context) {
+    final sound = FrenchSound(item.french, asset: item.audio);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -75,19 +72,13 @@ class WordCard extends ConsumerWidget {
                     textAlign: TextAlign.center,
                   ),
                 const SizedBox(height: AppSpace.xl),
-                SquishyIconButton(
-                  icon: AppIcons.listen,
-                  label: 'Listen',
-                  variant: SquishyVariant.onBlue,
-                  size: 88,
-                  onPressed: listen,
-                ),
+                ListenButton(sound, variant: SquishyVariant.onBlue, size: 88),
                 const SizedBox(height: AppSpace.sm),
-                TextLink(
+                SoundLink(
                   'Slower',
+                  sound: sound.copyWith(slow: true),
                   icon: AppIcons.slower,
                   color: AppColors.onPrimary,
-                  onPressed: () => listen(slow: true),
                 ),
               ],
             ),

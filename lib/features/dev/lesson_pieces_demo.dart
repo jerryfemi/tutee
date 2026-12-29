@@ -3,9 +3,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
+import '../../core/services/sound.dart';
 import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/speech_bubble.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/text_link.dart';
@@ -70,12 +72,10 @@ class LessonPiecesDemo extends HookWidget {
                 onBlue: true,
               ),
               const SizedBox(height: AppSpace.lg),
-              SquishyIconButton(
-                icon: AppIcons.listen,
-                label: 'Listen',
+              const ListenButton(
+                Sound.french('Bonjour, comment allez-vous ?'),
                 variant: SquishyVariant.onBlue,
                 size: 88,
-                onPressed: () {},
               ),
             ],
           ),

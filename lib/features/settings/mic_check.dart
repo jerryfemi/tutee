@@ -5,9 +5,10 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
+import '../../core/services/sound.dart';
 import '../../core/text/french_text.dart';
+import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/squishy_button.dart';
-import '../../core/widgets/text_link.dart';
 import '../../core/widgets/waveform.dart';
 import '../../core/widgets/word_chip.dart';
 import '../lesson/drills/speaking/use_recorder.dart';
@@ -104,10 +105,10 @@ class MicCheck extends HookConsumerWidget {
           },
         ),
         if (recorder.take case final take? when !recording)
-          TextLink(
+          SoundLink(
             'Hear yourself',
+            sound: Sound.recording(take.path),
             icon: AppIcons.playCircle,
-            onPressed: () => audio.playRecording(take.path),
           ),
       ],
     );

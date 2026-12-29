@@ -1,19 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../app/providers.dart';
 import '../../app/theme.dart';
-import '../../core/icons/app_icons.dart';
+import '../../core/services/sound.dart';
+import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/squishy_button.dart';
 import 'settings_page.dart';
 
 /// Plays a short line and asks if the learner heard it.
-class SpeakerCheck extends HookConsumerWidget {
+class SpeakerCheck extends HookWidget {
   const SpeakerCheck({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final heard = useState<bool?>(null);
 
     Widget answer(String label, bool value) => Expanded(
@@ -30,13 +29,9 @@ class SpeakerCheck extends HookConsumerWidget {
       children: [
         Row(
           children: [
-            SquishyIconButton(
-              icon: AppIcons.listen,
+            const ListenButton(
+              Sound.french("Bonjour ! Tu m'entends ?"),
               label: 'Play a short line',
-              variant: SquishyVariant.primary,
-              onPressed: () => ref
-                  .read(audioServiceProvider)
-                  .play(french: "Bonjour ! Tu m'entends ?"),
             ),
             const SizedBox(width: AppSpace.md),
             Expanded(

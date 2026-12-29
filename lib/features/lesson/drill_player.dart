@@ -6,6 +6,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/course_providers.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
+import '../../core/services/sound.dart';
 import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/feedback_panel.dart';
 import '../../core/widgets/fill_or_scroll.dart';
@@ -73,15 +74,14 @@ class DrillPlayer extends HookConsumerWidget {
             .firstOrNull ??
         earlierItems?[exercise?.itemId];
 
-    void listen({bool slow = false}) {
-      if (drillSound(exercise, item) case (final french, final asset)?) {
-        audio.play(french: french, assetPath: asset, slow: slow);
-      }
-    }
+    final sound = switch (drillSound(exercise, item)) {
+      (final french, final asset)? => FrenchSound(french, asset: asset),
+      null => null,
+    };
 
     // New words and listening drills are heard without asking.
     useEffect(() {
-      listen();
+      if (sound != null) audio.play(sound);
       return audio.stop;
     }, [turn.value]);
 
@@ -156,14 +156,14 @@ class DrillPlayer extends HookConsumerWidget {
           question: DrillQuestion(
             exercise,
             answered: answered,
-            onListen: listen,
+            sound: sound,
           ),
           compact: answered || exercise.isTyped,
           answers: DrillAnswers(
             key: drillKey,
             exercise: exercise,
             answered: answered,
-            onListen: listen,
+            sound: sound,
             onAnswer: answer,
           ),
         );
@@ -222,9 +222,6 @@ class DrillPlayer extends HookConsumerWidget {
                         child: FeedbackPanel(
                           grade: result,
                           answer: rightAnswer,
-                          onListen: rightAnswer == null
-                              ? null
-                              : () => audio.play(french: rightAnswer),
                           line: drillReason(exercise, item, result),
                           onNext: next,
                         ),
