@@ -5,9 +5,11 @@ import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
 import '../lip_sync/use_lip_sync.dart';
+import '../services/sound.dart';
 import '../text/french_text.dart';
 import 'pompon/standing_pompon.dart';
 import 'pompon/use_pompon_controller.dart';
+import 'speaker_button.dart';
 
 /// Pompon using a word in a sentence.
 class ExampleCard extends HookConsumerWidget {
@@ -49,15 +51,12 @@ class ExampleCard extends HookConsumerWidget {
               ],
             ),
           ),
-          IconButton(
-            tooltip: 'Hear the example',
-            icon: const AppIcon(
-              AppIcons.playCircle,
-              size: 28,
-              color: AppColors.primaryText,
-            ),
-            onPressed: () =>
-                ref.read(audioServiceProvider).play(french: french),
+          SpeakerButton(
+            Sound.french(french),
+            label: 'Hear the example',
+            icon: AppIcons.playCircle,
+            size: 28,
+            color: AppColors.primaryText,
           ),
         ],
       ),
