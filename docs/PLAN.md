@@ -262,6 +262,8 @@ Proves the lesson format before writing 50 more units in it.
   - **First, a test on real recordings:** does Azure mark a beginner's French fairly? It gives French words a score, but doesn't name the sound that went wrong.
   - **Then connect it.** The key stays on the backend, so this needs 6.1 and an endpoint with a daily limit like 6.5.
   - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because recordings leave the device.
+  - **Idea, not decided: detailed scoring for premium only.** Everyone could start with the phone's own speech recognition, which checks the words but not the accent. *Try it on real phones first: it needs its own package, and may send speech to Apple or Google.*
+  - **Azure's price, to verify before choosing:** [5 free hours a month](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/), then roughly $1 to $1.30 an hour of audio. The second figure isn't from Microsoft's price list. At $1 an hour, 50 three-second tries a day is about 4 cents, or a bit over $1 a month for each learner.
 - [ ] **5.4b Intonation.** Draw the melody of the learner's voice over Pompon's, so they see where his rises. Worked out on the device from the two recordings. Needs his recorded voice (5.2). Used by `shadowing` and `intonation`.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
@@ -275,6 +277,13 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
 
 ### Phase 6: Backend (Serverpod)
+- **Hosting:** Oyindamola expects the $5 Serverpod Cloud plan to be enough at first. *Check it with a load test (Phase 8).*
+- **To learn first,** because this is Oyindamola's first backend of their own. Suggested by Claude, in this order:
+  1. Database basics in PostgreSQL: tables, how they relate, and indexes.
+  2. Sign-in, and checking on the server everything the app sends.
+  3. Secrets: the Gemini and Azure keys stay on the server.
+  4. Limits for each user, and caching what rarely changes.
+  5. Logs, and backups of the database.
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
 - [ ] **6.2 Accounts.** Email and Google, plus Apple on iOS; connect the screens from 4.7.
 - [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
@@ -294,8 +303,11 @@ Proves the lesson format before writing 50 more units in it.
     - Send audio only while the learner speaks. *Check that it doesn't cut off quiet or slow speakers.*
     - Lower-quality audio. *May save nothing, because audio is priced by the minute. Check that he still hears mistakes.*
     - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not Fabieng's.*
-  - **Free, decided:** one taste of a live call per person, one time only. *Its length is still open: 2 minutes, or the 3 that Claude suggests.*
-  - **Premium, suggested by Claude, not decided:** 20 minutes a day for about $13-15 a month. *Compare what similar apps charge before setting a price.*
+  - **Free, decided:** one taste of a live call per person, 3 minutes, one time only.
+  - **Premium, not decided:** 20 minutes a day, suggested by Claude. Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
+    - $1,199 a month, less 15% for the stores, leaves about $1,019 before tax and servers.
+    - If everyone used all 20 minutes every day, calls would cost $600-900, leaving about $120-420.
+    - If they used a third of that, about $720-820 would be left.
   - **Costs are estimates until measured:** about $0.15 for 10 minutes on `gemini-live-1`, against about $0.50 on `gemini-4-live`. The savings might bring it to $0.08-0.10.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
@@ -314,6 +326,9 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
+  - **Before setting prices, double-check with Oyindamola what Apple and Google take.** They asked to be reminded. Checked on 2026-12-29, it was 15% on both: Apple's [Small Business Program](https://developer.apple.com/app-store/small-business-program/), which must be joined and is for under $1 million a year, and [Google Play](https://support.google.com/googleplay/android-developer/answer/112622) for subscriptions.
+  - **Idea, not decided: RevenueCat** for subscriptions on iPhone, Android and web. [Free up to $2,500 a month](https://www.revenuecat.com/pricing) in sales, then 1%. It is a new package and a paid service, so ask first.
+  - **Idea, not decided: lower prices in some countries,** such as in Africa. Check that each price still covers the live-call minutes.
 - [ ] Signed builds for the stores. GitHub already builds a test APK and an unsigned IPA on every merge to main (`.github/workflows/`). Still needed: an Android release key, and an Apple Developer account to sign for iPhone
 - [ ] Deploy web + backend to Serverpod Cloud; load-test before public launch
 - [ ] Credits (Settings, Privacy): Pompon, Solar icons and the fonts are there. Add the full font licences
@@ -340,7 +355,9 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 ## 5. Open questions
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
-- Free vs paid: how many live minutes on each tier? See 7.0. Ask before 6.4.
+- Premium: how many live minutes, at what price, and lower in which countries? See 7.0 and Phase 8. Ask before 6.4.
+- Is detailed speech scoring for premium only? See 5.4.
+- More playful movement, such as how cards and words come in. Oyindamola will send animations they like.
 
 ## 6. Change log
 
@@ -392,7 +409,8 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 4.8 started: a sidebar on tablets and desktops, and Home and Road laid out for them. Home also shows this week and the words you know, on phones too. This replaces "phone layout centred on desktop" |
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
 | 2026-12-29 | Live calls: Pompon's personality, the quiz (7.4b) and a hearing test before he comments on pronunciation are decided. Not built |
-| 2026-12-29 | Live calls: `gemini-live-1` is the first choice, after a test of its French, its hearing and its real cost (7.0). Ways to save are listed to test. Free learners get one taste, one time only. Its length and the premium limit are still open |
+| 2026-12-29 | Live calls: `gemini-live-1` is the first choice, after a test of its French, its hearing and its real cost (7.0). Ways to save are listed to test. Free learners get one 3-minute taste, one time only. The premium limit is still open |
+| 2026-12-29 | Written down from a talk with Oyindamola, not decided: premium at $11.99, lower prices in some countries, RevenueCat, and detailed speech scoring for premium only. Also what to learn before the backend |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
