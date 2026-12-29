@@ -1,5 +1,9 @@
-# Builds an Android APK on every merge to main.
-# Download it from the run's page, under "Artifacts".
+# Builds an Android APK on every merge to main, and publishes it for testers.
+# This link always downloads the newest one, with no GitHub account:
+# https://github.com/jerryfemi/tutee/releases/latest/download/tutee.apk
+#
+# "Run workflow" on another branch publishes a pre-release with its own link,
+# and leaves the link above alone.
 #
 # The APK is signed with a debug key, because the project has no release key yet.
 # It installs on a phone, but the Play Store won't take it.
@@ -52,3 +56,29 @@ jobs:
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 30
+
+  publish:
+    # A pull request only checks the build.
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: tutee-android-${{ github.run_number }}
+
+      - name: Publish the APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: build-${{ github.run_number }}
+          KIND: ${{ github.ref == 'refs/heads/main' && '--latest' || '--prerelease' }}
+        run: |
+          mv app-release.apk tutee.apk
+          gh release create "$TAG" tutee.apk "$KIND" \
+            --target "$GITHUB_SHA" \
+            --title "Tutee for Android, build $GITHUB_RUN_NUMBER" \
+            --notes "A test build from $GITHUB_REF_NAME. Uninstall the older Tutee before installing this one."

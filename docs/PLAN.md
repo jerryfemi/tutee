@@ -345,3 +345,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-28 | Step 5.2 done: Lesson 1 has Pompon's own voice, 12 clips |
 | 2026-12-28 | Unit 1 Lessons 2 and 3 have Pompon's voice. The fastest speaking speed is now Fast, 1.25 times his recorded tempo, and the speed sheet plays his own voice |
 | 2026-12-29 | Play buttons show a stop icon while their sound plays, and pressing again stops it. Found by the first tester on Android |
+| 2026-12-28 | Every merge to main publishes the APK at one public link for testers: `https://github.com/jerryfemi/tutee/releases/latest/download/tutee.apk` |
+| 2026-12-29 | Every merge to main puts the web app online at `https://jerryfemi.github.io/tutee/`, to try it on any phone or computer. GitHub Pages must be switched on once |
