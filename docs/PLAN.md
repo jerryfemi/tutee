@@ -284,6 +284,10 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
 - [ ] **7.3 "Help me say it"**, reconnecting, and the time-limit warning.
 - [ ] **7.4 Gentle corrections.** Pompon corrects the one or two things that matter most and keeps the conversation going; mistakes go to the review deck. *Words and grammar first. Test how well he hears accents before he comments on them.*
+  - **Personality:** quick, cheeky and a little sharp. He reacts straight away, repeats the exact slip and makes one short joke about it, then helps.
+  - **The line he never crosses:** he teases the answer, never the person. No swearing, no insults, nothing about accent, country or intelligence. If the learner sounds upset, the jokes stop.
+  - **Hearing test, before he comments on pronunciation:** play Gemini Live good and bad recordings of the same words, from several voices and accents. Count the mistakes it misses and the ones it imagines. Until it passes, he jokes only about wrong words, and asks "One more time for me?" when unsure.
+- [ ] **7.4b Quiz in a call.** The app gives him words from finished lessons. He asks "How do you say window in French?", reacts, gives the answer slowly and asks for one retry, then celebrates. After two misses he encourages and moves on, and the word goes to the review deck. *Done when: a wrong answer, a right one, two misses and a skip have each been tried on a real call.*
 - [ ] **7.5 Session summary** and mistake review.
 - [ ] **7.6 Unit role-plays** on the same screen.
 
@@ -370,5 +374,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Every merge to main puts the web app online at `https://jerryfemi.github.io/tutee/`, to try it on any phone or computer. GitHub Pages must be switched on once |
 | 2026-12-29 | Step 4.8 started: a sidebar on tablets and desktops, and Home and Road laid out for them. Home also shows this week and the words you know, on phones too. This replaces "phone layout centred on desktop" |
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
+| 2026-12-29 | Live calls: Pompon's personality, the quiz (7.4b) and a hearing test before he comments on pronunciation are decided. Not built |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
