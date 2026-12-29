@@ -36,7 +36,9 @@ class HomeData {
   final PracticeBook practice;
   final DateTime now;
 
-  bool get isFirstDay => progress.completedLessonIds.isEmpty;
+  /// Nothing done yet, not even part of a lesson.
+  bool get isFirstDay =>
+      progress.completedLessonIds.isEmpty && !(next?.isStarted ?? false);
 }
 
 @riverpod
