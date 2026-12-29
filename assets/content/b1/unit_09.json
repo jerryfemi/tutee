@@ -1,0 +1,3002 @@
+{
+  "id": "b1-u09",
+  "level": "B1",
+  "number": 9,
+  "title": "Linking ideas",
+  "summary": "Join short sentences into longer ones, and explain a thing even when you don't know its name.",
+  "goals": [
+    "Give details with qui, que and où",
+    "Talk about things with dont",
+    "Avoid repeating yourself: y, en, celui",
+    "Explain an object: what it's for, what it looks like",
+    "Rephrase and sum up: c'est-à-dire, bref"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u09-l1",
+      "title": "The thing that…",
+      "topic": "Who, that, where",
+      "outcome": "You can give details about a person, a thing or a place in one sentence.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "qui-pronom",
+          "type": "grammar",
+          "french": "Une femme qui chante",
+          "english": "A woman who sings",
+          "pronunciation": "ewn FAM kee SHAHNT",
+          "audio": "assets/audio/b1/u09/une_femme_qui_chante.mp3",
+          "note": "Qui is followed by a verb. It works for people and things.",
+          "exampleFrench": "C'est un ami qui habite à Lyon.",
+          "exampleEnglish": "He's a friend who lives in Lyon."
+        },
+        {
+          "id": "que-pronom",
+          "type": "grammar",
+          "french": "Le film que j'ai vu",
+          "english": "The film that I saw",
+          "pronunciation": "luh FEELM kuh zhay VEW",
+          "audio": "assets/audio/b1/u09/le_film_que_jai_vu.mp3",
+          "note": "Que is followed by a person and a verb. English can drop \"that\", French can't.",
+          "exampleFrench": "C'est le livre que je préfère.",
+          "exampleEnglish": "It's the book I like best."
+        },
+        {
+          "id": "ou-pronom",
+          "type": "grammar",
+          "french": "La ville où je suis né",
+          "english": "The town where I was born",
+          "pronunciation": "la VEEL oo zhuh swee NAY",
+          "audio": "assets/audio/b1/u09/la_ville_ou_je_suis_ne.mp3",
+          "note": "Où also works for time: le jour où, \"the day when\".",
+          "exampleFrench": "C'est le jour où on s'est rencontrés.",
+          "exampleEnglish": "It's the day we met."
+        },
+        {
+          "id": "un-objet",
+          "type": "word",
+          "french": "Un objet",
+          "english": "An object",
+          "pronunciation": "uhn nob-ZHEH",
+          "audio": "assets/audio/b1/u09/un_objet.mp3",
+          "note": "Informally, for any object: un truc.",
+          "exampleFrench": "À quoi sert cet objet ?",
+          "exampleEnglish": "What is this object for?"
+        },
+        {
+          "id": "un-outil",
+          "type": "word",
+          "french": "Un outil",
+          "english": "A tool",
+          "pronunciation": "uhn noo-TEE",
+          "audio": "assets/audio/b1/u09/un_outil.mp3",
+          "note": "The l is silent.",
+          "exampleFrench": "Il me manque un outil.",
+          "exampleEnglish": "I'm missing a tool."
+        },
+        {
+          "id": "se-servir-de",
+          "type": "phrase",
+          "french": "Se servir de",
+          "english": "To use",
+          "verb": "se servir",
+          "pronunciation": "suh sehr-VEER duh",
+          "audio": "assets/audio/b1/u09/se_servir_de.mp3",
+          "note": "Je me sers de mon téléphone. Utiliser means the same.",
+          "exampleFrench": "Je me sers de cet outil.",
+          "exampleEnglish": "I use this tool."
+        },
+        {
+          "id": "ca-sert-a",
+          "type": "phrase",
+          "french": "Ça sert à…",
+          "english": "It's used for…",
+          "verb": "servir",
+          "pronunciation": "sah SEHR ah",
+          "audio": "assets/audio/b1/u09/ca_sert_a.mp3",
+          "note": "With a verb: ça sert à couper. Ça ne sert à rien: it's no use.",
+          "exampleFrench": "Ça sert à ouvrir les bouteilles.",
+          "exampleEnglish": "It's used for opening bottles."
+        },
+        {
+          "id": "pratique",
+          "type": "word",
+          "french": "Pratique",
+          "english": "Handy / Practical",
+          "pronunciation": "pra-TEEK",
+          "audio": "assets/audio/b1/u09/pratique.mp3",
+          "note": "For a thing that makes life easier.",
+          "exampleFrench": "C'est petit et très pratique.",
+          "exampleEnglish": "It's small and very handy."
+        },
+        {
+          "id": "leger",
+          "type": "word",
+          "french": "Léger",
+          "english": "Light (not heavy)",
+          "pronunciation": "lay-ZHAY",
+          "audio": "assets/audio/b1/u09/leger.mp3",
+          "note": "A feminine thing: légère. The opposite is lourd.",
+          "exampleFrench": "Cette valise est légère.",
+          "exampleEnglish": "This suitcase is light."
+        },
+        {
+          "id": "fabriquer",
+          "type": "word",
+          "french": "Fabriquer",
+          "english": "To make / To manufacture",
+          "verb": "fabriquer",
+          "pronunciation": "fa-bree-KAY",
+          "audio": "assets/audio/b1/u09/fabriquer.mp3",
+          "note": "By hand or in a factory.",
+          "exampleFrench": "Mon oncle fabrique des meubles.",
+          "exampleEnglish": "My uncle makes furniture."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u09-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une coutume": "A custom",
+            "Partager": "To share",
+            "Découvrir": "To discover",
+            "Chacun": "Each one",
+            "Partout": "Everywhere",
+            "Ressembler à": "To look like"
+          }
+        },
+        {
+          "id": "b1-u09-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa say about her dish?",
+          "french": "Dans mon pays, chacun mange dans le même grand plat.",
+          "answer": "People share one big dish",
+          "options": [
+            "People eat alone",
+            "People share one big dish",
+            "Everyone has a plate"
+          ],
+          "itemId": "chacun",
+          "audio": "assets/audio/b1/u09/dans_mon_pays_chacun_mange_dans_le_meme_grand_plat.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je vais au Belgique demain.",
+          "answer": "Je vais en Belgique demain.",
+          "options": [
+            "aux",
+            "à",
+            "en"
+          ],
+          "why": "Belgium is feminine: en Belgique.",
+          "itemId": "en-belgique"
+        },
+        {
+          "id": "b1-u09-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"C'est un objet qui sert à écrire.\" What is it?",
+          "answer": "A pen",
+          "options": [
+            "A cup",
+            "A chair",
+            "A pen"
+          ],
+          "itemId": "ca-sert-a"
+        },
+        {
+          "id": "b1-u09-l1-e5",
+          "type": "wordCard",
+          "itemId": "qui-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e6",
+          "type": "shadowing",
+          "french": "Une femme qui chante",
+          "itemId": "qui-pronom",
+          "audio": "assets/audio/b1/u09/une_femme_qui_chante.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e7",
+          "type": "wordCard",
+          "itemId": "que-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e8",
+          "type": "wordCard",
+          "itemId": "ou-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e9",
+          "type": "shadowing",
+          "french": "La ville où je suis né",
+          "itemId": "ou-pronom",
+          "audio": "assets/audio/b1/u09/la_ville_ou_je_suis_ne.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-objet"
+        },
+        {
+          "id": "b1-u09-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-outil"
+        },
+        {
+          "id": "b1-u09-l1-e12",
+          "type": "shadowing",
+          "french": "Un outil",
+          "itemId": "un-outil",
+          "audio": "assets/audio/b1/u09/un_outil.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e13",
+          "type": "wordCard",
+          "itemId": "se-servir-de"
+        },
+        {
+          "id": "b1-u09-l1-e14",
+          "type": "wordCard",
+          "itemId": "ca-sert-a"
+        },
+        {
+          "id": "b1-u09-l1-e15",
+          "type": "shadowing",
+          "french": "Ça sert à…",
+          "itemId": "ca-sert-a",
+          "audio": "assets/audio/b1/u09/ca_sert_a.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e16",
+          "type": "wordCard",
+          "itemId": "pratique"
+        },
+        {
+          "id": "b1-u09-l1-e17",
+          "type": "wordCard",
+          "itemId": "leger"
+        },
+        {
+          "id": "b1-u09-l1-e18",
+          "type": "shadowing",
+          "french": "Léger",
+          "itemId": "leger",
+          "audio": "assets/audio/b1/u09/leger.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e19",
+          "type": "wordCard",
+          "itemId": "fabriquer"
+        },
+        {
+          "id": "b1-u09-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Who is she talking about?",
+          "french": "C'est la voisine qui a trois chats.",
+          "answer": "The neighbour with three cats",
+          "options": [
+            "Her cousin",
+            "The neighbour with three cats",
+            "The vet"
+          ],
+          "itemId": "qui-pronom",
+          "audio": "assets/audio/b1/u09/cest_la_voisine_qui_a_trois_chats.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Ça sert à…": "It's used for…",
+            "Un outil": "A tool",
+            "Fabriquer": "To make",
+            "Pratique": "Handy",
+            "Léger": "Light, not heavy"
+          }
+        },
+        {
+          "id": "b1-u09-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one is the film that I saw?",
+          "answer": "Le film que j'ai vu",
+          "options": [
+            "Le film que j'ai vu",
+            "Le film qui m'a vu"
+          ],
+          "itemId": "que-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What place is this?",
+          "french": "C'est le café où on s'est rencontrés, il y a dix ans.",
+          "answer": "Where they met",
+          "options": [
+            "Where they met",
+            "Where he was born",
+            "Where she works"
+          ],
+          "itemId": "ou-pronom",
+          "audio": "assets/audio/b1/u09/cest_le_cafe_ou_on_sest_rencontres_il_y_a_dix_ans.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "It weighs only 200 grams. How is it?",
+          "answer": "Léger",
+          "options": [
+            "Vide",
+            "Pratique",
+            "Léger"
+          ],
+          "itemId": "leger"
+        },
+        {
+          "id": "b1-u09-l1-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "C'est un ami": "qui parle japonais.",
+            "C'est la chanson": "que je préfère.",
+            "C'est le village": "où j'ai grandi."
+          },
+          "itemId": "que-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he use every day?",
+          "french": "Je me sers de mon vélo tous les jours, même quand il pleut.",
+          "answer": "His bike",
+          "options": [
+            "His car",
+            "His umbrella",
+            "His bike"
+          ],
+          "itemId": "se-servir-de",
+          "audio": "assets/audio/b1/u09/je_me_sers_de_mon_velo_tous_les_jours_meme_quand_il_pleut.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Fabriquer",
+            "Découvrir",
+            "Se servir",
+            "Un objet"
+          ],
+          "answer": "Un objet",
+          "why": "The others are verbs.",
+          "itemId": "un-objet"
+        },
+        {
+          "id": "b1-u09-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Ce sac a dix poches !\" What does the seller say next?",
+          "answer": "C'est très pratique.",
+          "options": [
+            "C'est très grave.",
+            "C'est très pratique.",
+            "C'est très poli."
+          ],
+          "itemId": "pratique"
+        },
+        {
+          "id": "b1-u09-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the woman do?",
+          "french": "Elle fabrique des bijoux avec de vieux objets.",
+          "answer": "Makes jewellery",
+          "options": [
+            "Makes jewellery",
+            "Sells old cars",
+            "Repairs phones"
+          ],
+          "itemId": "fabriquer",
+          "audio": "assets/audio/b1/u09/elle_fabrique_des_bijoux_avec_de_vieux_objets.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e30",
+          "type": "fillGap",
+          "prompt": "C'est une fille ___ rit tout le temps.",
+          "answer": "qui",
+          "options": [
+            "que",
+            "où",
+            "qui"
+          ],
+          "itemId": "qui-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e31",
+          "type": "buildSentence",
+          "english": "It's the book that I'm reading at the moment.",
+          "tiles": [
+            "c'est",
+            "je",
+            "le",
+            "que",
+            "ce",
+            "en",
+            "livre",
+            "lis",
+            "moment"
+          ],
+          "answer": "C'est le livre que je lis en ce moment.",
+          "itemId": "que-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est la ville que je suis né.",
+          "answer": "C'est la ville où je suis né.",
+          "options": [
+            "dont",
+            "qui",
+            "où"
+          ],
+          "why": "For a place, use où.",
+          "itemId": "ou-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e33",
+          "type": "fillGap",
+          "prompt": "Ça ne sert ___ rien de crier.",
+          "answer": "à",
+          "options": [
+            "à",
+            "pour",
+            "de"
+          ],
+          "itemId": "ca-sert-a"
+        },
+        {
+          "id": "b1-u09-l1-e34",
+          "type": "translate",
+          "english": "I use this tool every day. (use se servir)",
+          "answer": "Je me sers de cet outil tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, je me sers de cet outil.",
+            "Je me sers de cet outil chaque jour."
+          ],
+          "itemId": "se-servir-de"
+        },
+        {
+          "id": "b1-u09-l1-e35",
+          "type": "buildSentence",
+          "english": "This suitcase is lighter than the other one.",
+          "tiles": [
+            "que",
+            "légère",
+            "plus",
+            "valise",
+            "est",
+            "cette",
+            "l'autre"
+          ],
+          "answer": "Cette valise est plus légère que l'autre.",
+          "itemId": "leger"
+        },
+        {
+          "id": "b1-u09-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Le gâteau qui tu as fait est délicieux.",
+          "answer": "Le gâteau que tu as fait est délicieux.",
+          "options": [
+            "que",
+            "quoi",
+            "où"
+          ],
+          "why": "Before a person and a verb, use que.",
+          "itemId": "que-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e37",
+          "type": "fillGap",
+          "prompt": "À quoi sert cet ___ bizarre ?",
+          "answer": "objet",
+          "options": [
+            "idée",
+            "épice",
+            "objet"
+          ],
+          "itemId": "un-objet"
+        },
+        {
+          "id": "b1-u09-l1-e38",
+          "type": "buildSentence",
+          "english": "These shoes are made in Italy. (use on)",
+          "tiles": [
+            "ces",
+            "on",
+            "Italie",
+            "fabrique",
+            "chaussures",
+            "en"
+          ],
+          "answer": "On fabrique ces chaussures en Italie.",
+          "alsoCorrect": [
+            "En Italie, on fabrique ces chaussures."
+          ],
+          "itemId": "fabriquer"
+        },
+        {
+          "id": "b1-u09-l1-e39",
+          "type": "translate",
+          "english": "It's very handy.",
+          "answer": "C'est très pratique.",
+          "alsoCorrect": [
+            "C'est vraiment pratique."
+          ],
+          "itemId": "pratique"
+        },
+        {
+          "id": "b1-u09-l1-e40",
+          "type": "dictation",
+          "answer": "C'est un outil qui sert à couper le bois.",
+          "itemId": "un-outil",
+          "audio": "assets/audio/b1/u09/cest_un_outil_qui_sert_a_couper_le_bois.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Voilà l'homme qui m'a aidé.",
+          "itemId": "qui-pronom",
+          "audio": "assets/audio/b1/u09/voila_lhomme_qui_ma_aide.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e42",
+          "type": "sayIt",
+          "english": "What is it for? (casual)",
+          "answer": "Ça sert à quoi ?",
+          "alsoCorrect": [
+            "À quoi ça sert ?"
+          ],
+          "itemId": "ca-sert-a"
+        },
+        {
+          "id": "b1-u09-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu te sers de cet objet ?",
+          "itemId": "un-objet",
+          "audio": "assets/audio/b1/u09/tu_te_sers_de_cet_objet.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e44",
+          "type": "sayIt",
+          "english": "It's the film I saw yesterday.",
+          "answer": "C'est le film que j'ai vu hier.",
+          "itemId": "que-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e45",
+          "type": "sayIt",
+          "english": "It's the town where I was born.",
+          "answer": "C'est la ville où je suis né.",
+          "alsoCorrect": [
+            "C'est la ville où je suis née."
+          ],
+          "itemId": "ou-pronom"
+        },
+        {
+          "id": "b1-u09-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est léger, on peut le porter partout.",
+          "itemId": "leger",
+          "audio": "assets/audio/b1/u09/il_est_leger_on_peut_le_porter_partout.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e47",
+          "type": "sayIt",
+          "english": "I'm missing a tool.",
+          "answer": "Il me manque un outil.",
+          "itemId": "un-outil"
+        },
+        {
+          "id": "b1-u09-l1-e48",
+          "type": "sayIt",
+          "english": "Describe an object near you without saying its name. What is it for?",
+          "answer": "C'est un objet qui… Ça sert à…",
+          "itemId": "pratique"
+        },
+        {
+          "id": "b1-u09-l1-e49",
+          "type": "dictation",
+          "answer": "C'est elle qui fabrique tout.",
+          "itemId": "fabriquer",
+          "audio": "assets/audio/b1/u09/cest_elle_qui_fabrique_tout.mp3"
+        },
+        {
+          "id": "b1-u09-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Sers-toi !\" says your host, pointing at the cakes. What should you do?",
+          "answer": "Take some",
+          "options": [
+            "Serve everyone",
+            "Leave",
+            "Take some"
+          ],
+          "itemId": "se-servir-de"
+        },
+        {
+          "id": "b1-u09-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une femme qui chante": "A woman who sings",
+            "Le film que j'ai vu": "The film that I saw",
+            "La ville où je suis né": "The town where I was born",
+            "Un objet": "An object",
+            "Un outil": "A tool",
+            "Se servir de": "To use",
+            "Ça sert à…": "It's used for…",
+            "Léger": "Light, not heavy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-l2",
+      "title": "The one I need",
+      "topic": "This one, of which",
+      "outcome": "You can avoid repeating a word, with celui, dont and en.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "dont",
+          "type": "grammar",
+          "french": "Le livre dont je parle",
+          "english": "The book I'm talking about",
+          "pronunciation": "luh LEEVR dohn zhuh PARL",
+          "audio": "assets/audio/b1/u09/le_livre_dont_je_parle.mp3",
+          "note": "Dont replaces de and a thing: je parle de ce livre.",
+          "exampleFrench": "C'est l'outil dont j'ai besoin.",
+          "exampleEnglish": "It's the tool I need."
+        },
+        {
+          "id": "celui-ci",
+          "type": "grammar",
+          "french": "Celui-ci",
+          "english": "This one",
+          "pronunciation": "suh-lwee-SEE",
+          "audio": "assets/audio/b1/u09/celui_ci.mp3",
+          "note": "A feminine thing: celle-ci. Celui-là is that one.",
+          "exampleFrench": "Je préfère celui-ci.",
+          "exampleEnglish": "I prefer this one."
+        },
+        {
+          "id": "celui-de",
+          "type": "grammar",
+          "french": "Celui de Karim",
+          "english": "Karim's (one)",
+          "pronunciation": "suh-LWEE duh",
+          "audio": "assets/audio/b1/u09/celui_de_karim.mp3",
+          "note": "Celui de and a person: whose it is. Feminine: celle de.",
+          "exampleFrench": "Ce n'est pas mon sac, c'est celui de Karim.",
+          "exampleEnglish": "It's not my bag, it's Karim's."
+        },
+        {
+          "id": "ceux-qui",
+          "type": "grammar",
+          "french": "Ceux qui",
+          "english": "Those who",
+          "pronunciation": "SUH kee",
+          "audio": "assets/audio/b1/u09/ceux_qui.mp3",
+          "note": "Several people or things. Feminine: celles qui.",
+          "exampleFrench": "Ceux qui veulent partir peuvent partir.",
+          "exampleEnglish": "Those who want to leave can leave."
+        },
+        {
+          "id": "jen-ai-besoin",
+          "type": "phrase",
+          "french": "J'en ai besoin",
+          "english": "I need it",
+          "verb": "avoir",
+          "pronunciation": "zhahn nay buh-ZWAN",
+          "audio": "assets/audio/b1/u09/jen_ai_besoin.mp3",
+          "note": "En replaces de and a thing: j'ai besoin de ça.",
+          "exampleFrench": "Rends-moi ma clé, j'en ai besoin !",
+          "exampleEnglish": "Give me back my key, I need it!"
+        },
+        {
+          "id": "jy-pense",
+          "type": "phrase",
+          "french": "J'y pense",
+          "english": "I'm thinking about it",
+          "verb": "penser",
+          "pronunciation": "zhee PAHNSS",
+          "audio": "assets/audio/b1/u09/jy_pense.mp3",
+          "note": "Y replaces à and a thing: penser à ça.",
+          "exampleFrench": "Oui, j'y pense souvent.",
+          "exampleEnglish": "Yes, I often think about it."
+        },
+        {
+          "id": "jy-vais",
+          "type": "phrase",
+          "french": "J'y vais",
+          "english": "I'm going (there) / I'm off",
+          "verb": "aller",
+          "pronunciation": "zhee VEH",
+          "audio": "assets/audio/b1/u09/jy_vais.mp3",
+          "note": "Y also replaces a place. On its own, it means you're leaving.",
+          "exampleFrench": "Bon, j'y vais, à demain !",
+          "exampleEnglish": "Right, I'm off, see you tomorrow!"
+        },
+        {
+          "id": "preter",
+          "type": "word",
+          "french": "Prêter",
+          "english": "To lend",
+          "verb": "prêter",
+          "pronunciation": "preh-TAY",
+          "audio": "assets/audio/b1/u09/preter.mp3",
+          "note": "You give, and you want it back. The opposite is emprunter.",
+          "exampleFrench": "Tu me prêtes ton stylo ?",
+          "exampleEnglish": "Will you lend me your pen?"
+        },
+        {
+          "id": "emprunter",
+          "type": "word",
+          "french": "Emprunter",
+          "english": "To borrow",
+          "verb": "emprunter",
+          "pronunciation": "ahn-pruhn-TAY",
+          "audio": "assets/audio/b1/u09/emprunter.mp3",
+          "note": "Emprunter à: to borrow from somebody.",
+          "exampleFrench": "J'ai emprunté sa voiture.",
+          "exampleEnglish": "I borrowed their car."
+        },
+        {
+          "id": "rendre",
+          "type": "word",
+          "french": "Rendre",
+          "english": "To give back",
+          "verb": "rendre",
+          "pronunciation": "RAHN-druh",
+          "audio": "assets/audio/b1/u09/rendre.mp3",
+          "note": "You know ça me rend triste. This is its first meaning.",
+          "exampleFrench": "Rends-moi mon livre !",
+          "exampleEnglish": "Give me back my book!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u09-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ça sert à…": "It's used for…",
+            "Un outil": "A tool",
+            "Léger": "Light, not heavy",
+            "Pratique": "Handy",
+            "Fabriquer": "To make",
+            "Une recette": "A recipe"
+          }
+        },
+        {
+          "id": "b1-u09-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the riddle about?",
+          "french": "C'est un objet qui a quatre pieds, mais qui ne marche pas.",
+          "answer": "A chair",
+          "options": [
+            "A dog",
+            "A chair",
+            "A bike"
+          ],
+          "itemId": "un-objet",
+          "audio": "assets/audio/b1/u09/cest_un_objet_qui_a_quatre_pieds_mais_qui_ne_marche_pas.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e3",
+          "type": "fillGap",
+          "prompt": "Voici la maison ___ j'ai grandi.",
+          "answer": "où",
+          "options": [
+            "que",
+            "où",
+            "dont"
+          ],
+          "itemId": "ou-pronom"
+        },
+        {
+          "id": "b1-u09-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Pas ce sac, l'autre ! Oui, celui-ci !\" What is \"celui-ci\"?",
+          "answer": "This bag",
+          "options": [
+            "This bag",
+            "This shop",
+            "This person"
+          ],
+          "itemId": "celui-ci"
+        },
+        {
+          "id": "b1-u09-l2-e5",
+          "type": "wordCard",
+          "itemId": "dont"
+        },
+        {
+          "id": "b1-u09-l2-e6",
+          "type": "shadowing",
+          "french": "Le livre dont je parle",
+          "itemId": "dont",
+          "audio": "assets/audio/b1/u09/le_livre_dont_je_parle.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e7",
+          "type": "wordCard",
+          "itemId": "celui-ci"
+        },
+        {
+          "id": "b1-u09-l2-e8",
+          "type": "wordCard",
+          "itemId": "celui-de"
+        },
+        {
+          "id": "b1-u09-l2-e9",
+          "type": "shadowing",
+          "french": "Celui de Karim",
+          "itemId": "celui-de",
+          "audio": "assets/audio/b1/u09/celui_de_karim.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e10",
+          "type": "wordCard",
+          "itemId": "ceux-qui"
+        },
+        {
+          "id": "b1-u09-l2-e11",
+          "type": "wordCard",
+          "itemId": "jen-ai-besoin"
+        },
+        {
+          "id": "b1-u09-l2-e12",
+          "type": "shadowing",
+          "french": "J'en ai besoin",
+          "itemId": "jen-ai-besoin",
+          "audio": "assets/audio/b1/u09/jen_ai_besoin.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e13",
+          "type": "wordCard",
+          "itemId": "jy-pense"
+        },
+        {
+          "id": "b1-u09-l2-e14",
+          "type": "wordCard",
+          "itemId": "jy-vais"
+        },
+        {
+          "id": "b1-u09-l2-e15",
+          "type": "shadowing",
+          "french": "J'y vais",
+          "itemId": "jy-vais",
+          "audio": "assets/audio/b1/u09/jy_vais.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e16",
+          "type": "wordCard",
+          "itemId": "preter"
+        },
+        {
+          "id": "b1-u09-l2-e17",
+          "type": "wordCard",
+          "itemId": "emprunter"
+        },
+        {
+          "id": "b1-u09-l2-e18",
+          "type": "shadowing",
+          "french": "Emprunter",
+          "itemId": "emprunter",
+          "audio": "assets/audio/b1/u09/emprunter.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e19",
+          "type": "wordCard",
+          "itemId": "rendre"
+        },
+        {
+          "id": "b1-u09-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Whose coat is it?",
+          "french": "Non, ce manteau n'est pas à moi. C'est celui de Louise.",
+          "answer": "Louise's",
+          "options": [
+            "The speaker's",
+            "Nobody's",
+            "Louise's"
+          ],
+          "itemId": "celui-de",
+          "audio": "assets/audio/b1/u09/non_ce_manteau_nest_pas_a_moi_cest_celui_de_louise.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Prêter": "To lend",
+            "Emprunter": "To borrow",
+            "Rendre": "To give back",
+            "Celui-ci": "This one",
+            "Ceux qui": "Those who"
+          }
+        },
+        {
+          "id": "b1-u09-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Voilà le film dont je t'ai parlé.\" What did they do before?",
+          "answer": "They talked about the film",
+          "options": [
+            "They saw the film together",
+            "They made the film",
+            "They talked about the film"
+          ],
+          "itemId": "dont"
+        },
+        {
+          "id": "b1-u09-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he need?",
+          "french": "Où est mon téléphone ? J'en ai besoin pour travailler.",
+          "answer": "His phone",
+          "options": [
+            "His computer",
+            "His phone",
+            "His keys"
+          ],
+          "itemId": "jen-ai-besoin",
+          "audio": "assets/audio/b1/u09/ou_est_mon_telephone_jen_ai_besoin_pour_travailler.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Tu penses à ton examen ? — Oui, j'y pense !\" What is \"y\"?",
+          "answer": "The exam",
+          "options": [
+            "A place",
+            "A person",
+            "The exam"
+          ],
+          "itemId": "jy-pense"
+        },
+        {
+          "id": "b1-u09-l2-e25",
+          "type": "match",
+          "prompt": "Match the question to the answer.",
+          "pairs": {
+            "Tu vas au marché ?": "Oui, j'y vais.",
+            "Tu as besoin de ce stylo ?": "Oui, j'en ai besoin.",
+            "Lequel tu veux ?": "Celui-ci."
+          },
+          "itemId": "jy-vais"
+        },
+        {
+          "id": "b1-u09-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What must she do?",
+          "french": "Tu as emprunté mon parapluie il y a un mois. Tu me le rends quand ?",
+          "answer": "Give it back",
+          "options": [
+            "Lend hers",
+            "Give it back",
+            "Buy one"
+          ],
+          "itemId": "rendre",
+          "audio": "assets/audio/b1/u09/tu_as_emprunte_mon_parapluie_il_y_a_un_mois_tu_me_le_rends_quand.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Rendre",
+            "Prêter",
+            "Emprunter",
+            "Ceux qui"
+          ],
+          "answer": "Ceux qui",
+          "why": "The others are verbs.",
+          "itemId": "ceux-qui"
+        },
+        {
+          "id": "b1-u09-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "You have no umbrella, and it's raining. Your neighbour has two. What do you ask?",
+          "answer": "Tu m'en prêtes un ?",
+          "options": [
+            "Tu m'en prêtes un ?",
+            "Tu m'en empruntes un ?"
+          ],
+          "itemId": "preter"
+        },
+        {
+          "id": "b1-u09-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Who can go home?",
+          "french": "Ceux qui ont fini peuvent rentrer chez eux.",
+          "answer": "People who have finished",
+          "options": [
+            "People who have finished",
+            "Everybody",
+            "People who are ill"
+          ],
+          "itemId": "ceux-qui",
+          "audio": "assets/audio/b1/u09/ceux_qui_ont_fini_peuvent_rentrer_chez_eux.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e30",
+          "type": "fillGap",
+          "prompt": "C'est exactement l'objet ___ j'ai besoin.",
+          "answer": "dont",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "itemId": "dont"
+        },
+        {
+          "id": "b1-u09-l2-e31",
+          "type": "buildSentence",
+          "english": "It's not my phone, it's my brother's.",
+          "tiles": [
+            "n'est",
+            "frère",
+            "ce",
+            "c'est",
+            "mon",
+            "mon",
+            "celui",
+            "de",
+            "téléphone",
+            "pas"
+          ],
+          "answer": "Ce n'est pas mon téléphone, c'est celui de mon frère.",
+          "itemId": "celui-de"
+        },
+        {
+          "id": "b1-u09-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette robe est belle, mais je préfère celui-ci.",
+          "answer": "Cette robe est belle, mais je préfère celle-ci.",
+          "options": [
+            "ça-ci",
+            "ceux-ci",
+            "celle-ci"
+          ],
+          "why": "Robe is feminine: celle-ci.",
+          "itemId": "celui-ci"
+        },
+        {
+          "id": "b1-u09-l2-e33",
+          "type": "fillGap",
+          "prompt": "Je lui ai ___ cent euros, et il ne me les a pas rendus.",
+          "answer": "prêté",
+          "options": [
+            "emprunté",
+            "prêté",
+            "pensé"
+          ],
+          "itemId": "preter"
+        },
+        {
+          "id": "b1-u09-l2-e34",
+          "type": "translate",
+          "english": "I need it. (use en)",
+          "answer": "J'en ai besoin.",
+          "itemId": "jen-ai-besoin"
+        },
+        {
+          "id": "b1-u09-l2-e35",
+          "type": "buildSentence",
+          "english": "I borrowed this book from the library.",
+          "tiles": [
+            "bibliothèque",
+            "la",
+            "livre",
+            "j'ai",
+            "ce",
+            "à",
+            "emprunté"
+          ],
+          "answer": "J'ai emprunté ce livre à la bibliothèque.",
+          "itemId": "emprunter"
+        },
+        {
+          "id": "b1-u09-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ceux que veulent venir doivent s'inscrire.",
+          "answer": "Ceux qui veulent venir doivent s'inscrire.",
+          "options": [
+            "dont",
+            "qui",
+            "où"
+          ],
+          "why": "Before a verb, use qui.",
+          "itemId": "ceux-qui"
+        },
+        {
+          "id": "b1-u09-l2-e37",
+          "type": "fillGap",
+          "prompt": "La plage ? On ___ va tous les dimanches.",
+          "answer": "y",
+          "options": [
+            "y",
+            "le",
+            "en"
+          ],
+          "itemId": "jy-vais"
+        },
+        {
+          "id": "b1-u09-l2-e38",
+          "type": "buildSentence",
+          "english": "Think about it before saying yes. (to a friend)",
+          "tiles": [
+            "avant",
+            "dire",
+            "penses-y",
+            "de",
+            "oui"
+          ],
+          "answer": "Penses-y avant de dire oui.",
+          "alsoCorrect": [
+            "Avant de dire oui, penses-y."
+          ],
+          "itemId": "jy-pense"
+        },
+        {
+          "id": "b1-u09-l2-e39",
+          "type": "translate",
+          "english": "Give me back my keys! (to a friend)",
+          "answer": "Rends-moi mes clés !",
+          "itemId": "rendre"
+        },
+        {
+          "id": "b1-u09-l2-e40",
+          "type": "dictation",
+          "answer": "Le film dont tu parles est celui de ma sœur.",
+          "itemId": "dont",
+          "audio": "assets/audio/b1/u09/le_film_dont_tu_parles_est_celui_de_ma_soeur.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il emprunte toujours, et il ne rend jamais.",
+          "itemId": "emprunter",
+          "audio": "assets/audio/b1/u09/il_emprunte_toujours_et_il_ne_rend_jamais.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e42",
+          "type": "sayIt",
+          "english": "Right, I'm off!",
+          "answer": "Bon, j'y vais !",
+          "alsoCorrect": [
+            "Allez, j'y vais !"
+          ],
+          "itemId": "jy-vais"
+        },
+        {
+          "id": "b1-u09-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Prends celui-ci, il est plus solide.",
+          "itemId": "celui-ci",
+          "audio": "assets/audio/b1/u09/prends_celui_ci_il_est_plus_solide.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e44",
+          "type": "sayIt",
+          "english": "Will you lend me your pen? (to a friend)",
+          "answer": "Tu me prêtes ton stylo ?",
+          "alsoCorrect": [
+            "Tu peux me prêter ton stylo ?",
+            "Est-ce que tu me prêtes ton stylo ?"
+          ],
+          "itemId": "preter"
+        },
+        {
+          "id": "b1-u09-l2-e45",
+          "type": "sayIt",
+          "english": "It's Louise's. (a bag)",
+          "answer": "C'est celui de Louise.",
+          "itemId": "celui-de"
+        },
+        {
+          "id": "b1-u09-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'y pense depuis des semaines.",
+          "itemId": "jy-pense",
+          "audio": "assets/audio/b1/u09/jy_pense_depuis_des_semaines.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e47",
+          "type": "sayIt",
+          "english": "It's the tool I need.",
+          "answer": "C'est l'outil dont j'ai besoin.",
+          "itemId": "dont"
+        },
+        {
+          "id": "b1-u09-l2-e48",
+          "type": "sayIt",
+          "english": "Two phones are in front of you. Say which one you'd take, and why.",
+          "answer": "Je préfère celui-ci, parce que…",
+          "itemId": "celui-ci"
+        },
+        {
+          "id": "b1-u09-l2-e49",
+          "type": "dictation",
+          "answer": "Garde-le, je n'en ai pas besoin.",
+          "itemId": "jen-ai-besoin",
+          "audio": "assets/audio/b1/u09/garde_le_je_nen_ai_pas_besoin.mp3"
+        },
+        {
+          "id": "b1-u09-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Rendez-vous\" comes from rendre. \"On se donne rendez-vous à midi.\" What do they do?",
+          "answer": "They plan to meet",
+          "options": [
+            "They plan to meet",
+            "They give something back",
+            "They say sorry"
+          ],
+          "itemId": "rendre"
+        },
+        {
+          "id": "b1-u09-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le livre dont je parle": "The book I'm talking about",
+            "Celui-ci": "This one",
+            "Ceux qui": "Those who",
+            "J'en ai besoin": "I need it",
+            "J'y pense": "I'm thinking about it",
+            "J'y vais": "I'm off",
+            "Prêter": "To lend",
+            "Emprunter": "To borrow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-l3",
+      "title": "What I mean is…",
+      "topic": "Saying it another way",
+      "outcome": "You can keep talking when you miss a word, and sum up.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ce-qui",
+          "type": "grammar",
+          "french": "Ce qui me plaît",
+          "english": "What I like",
+          "verb": "plaire",
+          "pronunciation": "suh kee muh PLEH",
+          "audio": "assets/audio/b1/u09/ce_qui_me_plait.mp3",
+          "note": "Ce qui with a verb, ce que with a person: ce que j'aime.",
+          "exampleFrench": "Ce qui me plaît ici, c'est le calme.",
+          "exampleEnglish": "What I like here is the quiet."
+        },
+        {
+          "id": "ce-que-je-veux-dire",
+          "type": "phrase",
+          "french": "Ce que je veux dire, c'est que…",
+          "english": "What I mean is…",
+          "verb": "vouloir",
+          "pronunciation": "suh kuh zhuh vuh DEER",
+          "audio": "assets/audio/b1/u09/ce_que_je_veux_dire_cest_que.mp3",
+          "note": "It gives you time, and a second chance.",
+          "exampleFrench": "Ce que je veux dire, c'est que j'ai peur.",
+          "exampleEnglish": "What I mean is that I'm scared."
+        },
+        {
+          "id": "cest-a-dire",
+          "type": "phrase",
+          "french": "C'est-à-dire",
+          "english": "That is to say / Meaning",
+          "pronunciation": "seh-ta-DEER",
+          "audio": "assets/audio/b1/u09/cest_a_dire.mp3",
+          "note": "Say the t. As a question, it asks for more: C'est-à-dire ?",
+          "exampleFrench": "Je pars tôt, c'est-à-dire à cinq heures.",
+          "exampleEnglish": "I'm leaving early, that is, at five."
+        },
+        {
+          "id": "bref",
+          "type": "word",
+          "french": "Bref",
+          "english": "In short / Anyway",
+          "pronunciation": "BREF",
+          "audio": "assets/audio/b1/u09/bref.mp3",
+          "note": "It closes a long story.",
+          "exampleFrench": "Bref, on est rentrés à pied.",
+          "exampleEnglish": "Anyway, we walked home."
+        },
+        {
+          "id": "en-effet",
+          "type": "phrase",
+          "french": "En effet",
+          "english": "Indeed",
+          "pronunciation": "ahn neh-FEH",
+          "audio": "assets/audio/b1/u09/en_effet.mp3",
+          "note": "You agree, or you give the proof. Not the same as en fait!",
+          "exampleFrench": "En effet, vous avez raison.",
+          "exampleEnglish": "Indeed, you're right."
+        },
+        {
+          "id": "une-sorte-de",
+          "type": "phrase",
+          "french": "Une sorte de",
+          "english": "A kind of",
+          "pronunciation": "ewn SORT duh",
+          "audio": "assets/audio/b1/u09/une_sorte_de.mp3",
+          "note": "Your best friend when you miss a word.",
+          "exampleFrench": "C'est une sorte de grande cuillère.",
+          "exampleEnglish": "It's a kind of big spoon."
+        },
+        {
+          "id": "je-cherche-mes-mots",
+          "type": "phrase",
+          "french": "Je cherche mes mots",
+          "english": "I'm trying to find the words",
+          "verb": "chercher",
+          "pronunciation": "zhuh SHEHRSH may MOH",
+          "audio": "assets/audio/b1/u09/je_cherche_mes_mots.mp3",
+          "note": "Said while you think. Le mot juste is the perfect word.",
+          "exampleFrench": "Attends, je cherche mes mots.",
+          "exampleEnglish": "Wait, I'm trying to find the words."
+        },
+        {
+          "id": "un-detail",
+          "type": "word",
+          "french": "Un détail",
+          "english": "A detail",
+          "pronunciation": "uhn day-TYE",
+          "audio": "assets/audio/b1/u09/un_detail.mp3",
+          "note": "The ending sounds like \"eye\". Several: des détails.",
+          "exampleFrench": "Donne-moi des détails !",
+          "exampleEnglish": "Give me details!"
+        },
+        {
+          "id": "precis",
+          "type": "word",
+          "french": "Précis",
+          "english": "Precise / Specific",
+          "pronunciation": "pray-SEE",
+          "audio": "assets/audio/b1/u09/precis.mp3",
+          "note": "A feminine thing: précise, and you hear a z sound.",
+          "exampleFrench": "Pouvez-vous être plus précis ?",
+          "exampleEnglish": "Could you be more specific?"
+        },
+        {
+          "id": "se-rappeler",
+          "type": "word",
+          "french": "Se rappeler",
+          "english": "To remember",
+          "verb": "se rappeler",
+          "pronunciation": "suh ra-PLAY",
+          "audio": "assets/audio/b1/u09/se_rappeler.mp3",
+          "note": "Je me rappelle, with two l's. With no de: je me rappelle son nom.",
+          "exampleFrench": "Je ne me rappelle plus le mot.",
+          "exampleEnglish": "I can't remember the word any more."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u09-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Celui-ci": "This one",
+            "Prêter": "To lend",
+            "Rendre": "To give back",
+            "J'y vais": "I'm off",
+            "Ceux qui": "Those who",
+            "Se servir de": "To use"
+          }
+        },
+        {
+          "id": "b1-u09-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he want back?",
+          "french": "Celle que je t'ai prêtée, la veste noire, tu peux me la rendre ?",
+          "answer": "A jacket",
+          "options": [
+            "A book",
+            "A jacket",
+            "A car"
+          ],
+          "itemId": "preter",
+          "audio": "assets/audio/b1/u09/celle_que_je_tai_pretee_la_veste_noire_tu_peux_me_la_rendre.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "C'est le film que je t'ai parlé.",
+          "answer": "C'est le film dont je t'ai parlé.",
+          "options": [
+            "où",
+            "qui",
+            "dont"
+          ],
+          "why": "Parler de, so use dont.",
+          "itemId": "dont"
+        },
+        {
+          "id": "b1-u09-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"C'est une sorte de petite table pour les pieds.\" What is the person doing?",
+          "answer": "Describing a word they've lost",
+          "options": [
+            "Buying a table",
+            "Giving an order",
+            "Describing a word they've lost"
+          ],
+          "itemId": "une-sorte-de"
+        },
+        {
+          "id": "b1-u09-l3-e5",
+          "type": "wordCard",
+          "itemId": "ce-qui"
+        },
+        {
+          "id": "b1-u09-l3-e6",
+          "type": "shadowing",
+          "french": "Ce qui me plaît",
+          "itemId": "ce-qui",
+          "audio": "assets/audio/b1/u09/ce_qui_me_plait.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e7",
+          "type": "wordCard",
+          "itemId": "ce-que-je-veux-dire"
+        },
+        {
+          "id": "b1-u09-l3-e8",
+          "type": "wordCard",
+          "itemId": "cest-a-dire"
+        },
+        {
+          "id": "b1-u09-l3-e9",
+          "type": "shadowing",
+          "french": "C'est-à-dire",
+          "itemId": "cest-a-dire",
+          "audio": "assets/audio/b1/u09/cest_a_dire.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e10",
+          "type": "wordCard",
+          "itemId": "bref"
+        },
+        {
+          "id": "b1-u09-l3-e11",
+          "type": "wordCard",
+          "itemId": "en-effet"
+        },
+        {
+          "id": "b1-u09-l3-e12",
+          "type": "shadowing",
+          "french": "En effet",
+          "itemId": "en-effet",
+          "audio": "assets/audio/b1/u09/en_effet.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e13",
+          "type": "wordCard",
+          "itemId": "une-sorte-de"
+        },
+        {
+          "id": "b1-u09-l3-e14",
+          "type": "wordCard",
+          "itemId": "je-cherche-mes-mots"
+        },
+        {
+          "id": "b1-u09-l3-e15",
+          "type": "shadowing",
+          "french": "Je cherche mes mots",
+          "itemId": "je-cherche-mes-mots",
+          "audio": "assets/audio/b1/u09/je_cherche_mes_mots.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e16",
+          "type": "wordCard",
+          "itemId": "un-detail"
+        },
+        {
+          "id": "b1-u09-l3-e17",
+          "type": "wordCard",
+          "itemId": "precis"
+        },
+        {
+          "id": "b1-u09-l3-e18",
+          "type": "shadowing",
+          "french": "Précis",
+          "itemId": "precis",
+          "audio": "assets/audio/b1/u09/precis.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e19",
+          "type": "wordCard",
+          "itemId": "se-rappeler"
+        },
+        {
+          "id": "b1-u09-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she like about the job?",
+          "french": "Ce qui me plaît dans ce travail, c'est qu'on est toujours dehors.",
+          "answer": "Being outside",
+          "options": [
+            "The pay",
+            "Being outside",
+            "The team"
+          ],
+          "itemId": "ce-qui",
+          "audio": "assets/audio/b1/u09/ce_qui_me_plait_dans_ce_travail_cest_quon_est_toujours_dehors.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une sorte de": "A kind of",
+            "Bref": "In short",
+            "En effet": "Indeed",
+            "Précis": "Precise",
+            "Se rappeler": "To remember"
+          }
+        },
+        {
+          "id": "b1-u09-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Your friend has told a very long story. How do they end it?",
+          "answer": "Bref, on a raté le train.",
+          "options": [
+            "En effet, on a raté le train ?",
+            "C'est-à-dire ?",
+            "Bref, on a raté le train."
+          ],
+          "itemId": "bref"
+        },
+        {
+          "id": "b1-u09-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is he trying to say?",
+          "french": "Ce que je veux dire, c'est que ce n'est pas ta faute.",
+          "answer": "It's not your fault",
+          "options": [
+            "It's your turn",
+            "It's too late",
+            "It's not your fault"
+          ],
+          "itemId": "ce-que-je-veux-dire",
+          "audio": "assets/audio/b1/u09/ce_que_je_veux_dire_cest_que_ce_nest_pas_ta_faute.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Someone says \"Je pars bientôt\", and you want to know more. What do you ask?",
+          "answer": "C'est-à-dire ?",
+          "options": [
+            "C'est-à-dire ?",
+            "En effet ?",
+            "Bref ?"
+          ],
+          "itemId": "cest-a-dire"
+        },
+        {
+          "id": "b1-u09-l3-e25",
+          "type": "match",
+          "prompt": "Match the situation to the phrase.",
+          "pairs": {
+            "Vous êtes d'accord": "En effet.",
+            "Il vous manque un mot": "Je cherche mes mots.",
+            "Vous voulez plus d'informations": "Pouvez-vous être plus précis ?"
+          },
+          "itemId": "en-effet"
+        },
+        {
+          "id": "b1-u09-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What has she forgotten?",
+          "french": "Je me rappelle son visage, mais pas son nom.",
+          "answer": "His name",
+          "options": [
+            "His face",
+            "His name",
+            "His address"
+          ],
+          "itemId": "se-rappeler",
+          "audio": "assets/audio/b1/u09/je_me_rappelle_son_visage_mais_pas_son_nom.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Bref",
+            "En effet",
+            "Précis",
+            "C'est-à-dire"
+          ],
+          "answer": "Précis",
+          "why": "The others link ideas.",
+          "itemId": "precis"
+        },
+        {
+          "id": "b1-u09-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il m'a tout raconté, dans les moindres détails.\" What did he tell?",
+          "answer": "Every little thing",
+          "options": [
+            "Nothing",
+            "Only the main idea",
+            "Every little thing"
+          ],
+          "itemId": "un-detail"
+        },
+        {
+          "id": "b1-u09-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why does he stop?",
+          "french": "Euh… pardon, je cherche mes mots. Le français n'est pas ma langue.",
+          "answer": "He's looking for a word",
+          "options": [
+            "He's lost his bag",
+            "He's looking for a word",
+            "He's angry"
+          ],
+          "itemId": "je-cherche-mes-mots",
+          "audio": "assets/audio/b1/u09/euh_pardon_je_cherche_mes_mots_le_francais_nest_pas_ma_langue.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e30",
+          "type": "fillGap",
+          "prompt": "Ce ___ m'énerve, c'est le bruit.",
+          "answer": "qui",
+          "options": [
+            "dont",
+            "qui",
+            "que"
+          ],
+          "itemId": "ce-qui"
+        },
+        {
+          "id": "b1-u09-l3-e31",
+          "type": "buildSentence",
+          "english": "What I mean is that we need more time.",
+          "tiles": [
+            "de",
+            "que",
+            "dire",
+            "veux",
+            "ce",
+            "c'est",
+            "plus",
+            "je",
+            "de",
+            "temps",
+            "besoin",
+            "a",
+            "qu'on"
+          ],
+          "answer": "Ce que je veux dire, c'est qu'on a besoin de plus de temps.",
+          "itemId": "ce-que-je-veux-dire"
+        },
+        {
+          "id": "b1-u09-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ce qui je préfère, c'est le dessert.",
+          "answer": "Ce que je préfère, c'est le dessert.",
+          "options": [
+            "quoi",
+            "dont",
+            "que"
+          ],
+          "why": "Before je, use ce que.",
+          "itemId": "ce-qui"
+        },
+        {
+          "id": "b1-u09-l3-e33",
+          "type": "fillGap",
+          "prompt": "C'est une ___ de chapeau, mais pour la pluie.",
+          "answer": "sorte",
+          "options": [
+            "détail",
+            "sorte",
+            "forme"
+          ],
+          "itemId": "une-sorte-de"
+        },
+        {
+          "id": "b1-u09-l3-e34",
+          "type": "translate",
+          "english": "Indeed, you're right. (polite)",
+          "answer": "En effet, vous avez raison.",
+          "itemId": "en-effet"
+        },
+        {
+          "id": "b1-u09-l3-e35",
+          "type": "buildSentence",
+          "english": "We'll meet in two weeks, that is to say on 15 May. (casual)",
+          "tiles": [
+            "quinze",
+            "retrouve",
+            "mai",
+            "deux",
+            "c'est-à-dire",
+            "se",
+            "dans",
+            "on",
+            "semaines",
+            "le"
+          ],
+          "answer": "On se retrouve dans deux semaines, c'est-à-dire le quinze mai.",
+          "itemId": "cest-a-dire"
+        },
+        {
+          "id": "b1-u09-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je me rappele très bien ce jour.",
+          "answer": "Je me rappelle très bien ce jour.",
+          "options": [
+            "rappelle",
+            "rappeler",
+            "rappel"
+          ],
+          "why": "With je, two l's: je me rappelle.",
+          "itemId": "se-rappeler"
+        },
+        {
+          "id": "b1-u09-l3-e37",
+          "type": "fillGap",
+          "prompt": "Votre question n'est pas assez ___.",
+          "answer": "précise",
+          "options": [
+            "précis",
+            "détail",
+            "précise"
+          ],
+          "itemId": "precis"
+        },
+        {
+          "id": "b1-u09-l3-e38",
+          "type": "buildSentence",
+          "english": "Anyway, everything went well.",
+          "tiles": [
+            "bref",
+            "bien",
+            "s'est",
+            "tout",
+            "passé"
+          ],
+          "answer": "Bref, tout s'est bien passé.",
+          "itemId": "bref"
+        },
+        {
+          "id": "b1-u09-l3-e39",
+          "type": "translate",
+          "english": "Give me details! (to a friend)",
+          "answer": "Donne-moi des détails !",
+          "alsoCorrect": [
+            "Donne-moi les détails !"
+          ],
+          "itemId": "un-detail"
+        },
+        {
+          "id": "b1-u09-l3-e40",
+          "type": "dictation",
+          "answer": "Attends, je cherche mes mots.",
+          "itemId": "je-cherche-mes-mots",
+          "audio": "assets/audio/b1/u09/attends_je_cherche_mes_mots.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce qui compte, c'est d'essayer.",
+          "itemId": "ce-qui",
+          "audio": "assets/audio/b1/u09/ce_qui_compte_cest_dessayer.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e42",
+          "type": "sayIt",
+          "english": "I can't remember his name any more.",
+          "answer": "Je ne me rappelle plus son nom.",
+          "alsoCorrect": [
+            "Je me rappelle plus son nom."
+          ],
+          "itemId": "se-rappeler"
+        },
+        {
+          "id": "b1-u09-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une sorte de pain très plat.",
+          "itemId": "une-sorte-de",
+          "audio": "assets/audio/b1/u09/cest_une_sorte_de_pain_tres_plat.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e44",
+          "type": "sayIt",
+          "english": "What do you mean? (use \"that is to say\")",
+          "answer": "C'est-à-dire ?",
+          "itemId": "cest-a-dire"
+        },
+        {
+          "id": "b1-u09-l3-e45",
+          "type": "sayIt",
+          "english": "Could you be more specific? (polite)",
+          "answer": "Pouvez-vous être plus précis ?",
+          "alsoCorrect": [
+            "Pourriez-vous être plus précis ?",
+            "Vous pouvez être plus précis ?",
+            "Vous pourriez être plus précis ?"
+          ],
+          "itemId": "precis"
+        },
+        {
+          "id": "b1-u09-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il ne faut oublier aucun détail.",
+          "itemId": "un-detail",
+          "audio": "assets/audio/b1/u09/il_ne_faut_oublier_aucun_detail.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e47",
+          "type": "sayIt",
+          "english": "I'm trying to find the words.",
+          "answer": "Je cherche mes mots.",
+          "itemId": "je-cherche-mes-mots"
+        },
+        {
+          "id": "b1-u09-l3-e48",
+          "type": "sayIt",
+          "english": "Explain your job, or your studies, to someone who has never heard of it.",
+          "answer": "Ce que je fais, c'est… C'est une sorte de…",
+          "itemId": "ce-que-je-veux-dire"
+        },
+        {
+          "id": "b1-u09-l3-e49",
+          "type": "dictation",
+          "answer": "Bref, ce que je veux dire, c'est merci.",
+          "itemId": "ce-que-je-veux-dire",
+          "audio": "assets/audio/b1/u09/bref_ce_que_je_veux_dire_cest_merci.mp3"
+        },
+        {
+          "id": "b1-u09-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il fait froid.\" \"En effet.\" Does the second person agree?",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "en-effet"
+        },
+        {
+          "id": "b1-u09-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Ce qui me plaît": "What I like",
+            "C'est-à-dire": "That is to say",
+            "Bref": "In short",
+            "En effet": "Indeed",
+            "Une sorte de": "A kind of",
+            "Un détail": "A detail",
+            "Précis": "Precise",
+            "Se rappeler": "To remember"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-l4",
+      "title": "Getting used to it",
+      "topic": "Verbs with à and de",
+      "outcome": "You can use the small words that verbs need, and talk about new habits.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "shabituer-a",
+          "type": "phrase",
+          "french": "S'habituer à",
+          "english": "To get used to",
+          "verb": "s'habituer",
+          "pronunciation": "sa-bee-tew-AY ah",
+          "audio": "assets/audio/b1/u09/shabituer_a.mp3",
+          "note": "Slow change. Once it's done: j'ai l'habitude.",
+          "exampleFrench": "Je m'habitue au froid.",
+          "exampleEnglish": "I'm getting used to the cold."
+        },
+        {
+          "id": "soccuper-de",
+          "type": "phrase",
+          "french": "S'occuper de",
+          "english": "To take care of / To deal with",
+          "verb": "s'occuper",
+          "pronunciation": "so-kew-PAY duh",
+          "audio": "assets/audio/b1/u09/soccuper_de.mp3",
+          "note": "Je m'en occupe ! is \"I'll take care of it!\"",
+          "exampleFrench": "Elle s'occupe de ses parents.",
+          "exampleEnglish": "She takes care of her parents."
+        },
+        {
+          "id": "se-souvenir-de",
+          "type": "phrase",
+          "french": "Se souvenir de",
+          "english": "To remember",
+          "verb": "se souvenir",
+          "pronunciation": "suh soov-NEER duh",
+          "audio": "assets/audio/b1/u09/se_souvenir_de.mp3",
+          "note": "The same as se rappeler, but with de.",
+          "exampleFrench": "Tu te souviens de moi ?",
+          "exampleEnglish": "Do you remember me?"
+        },
+        {
+          "id": "profiter-de",
+          "type": "phrase",
+          "french": "Profiter de",
+          "english": "To make the most of",
+          "verb": "profiter",
+          "pronunciation": "pro-fee-TAY duh",
+          "audio": "assets/audio/b1/u09/profiter_de.mp3",
+          "note": "A sunny day, a holiday, your youth. Profites-en !: enjoy it!",
+          "exampleFrench": "Profite de tes vacances !",
+          "exampleEnglish": "Make the most of your holiday!"
+        },
+        {
+          "id": "rever-de",
+          "type": "phrase",
+          "french": "Rêver de",
+          "english": "To dream of",
+          "verb": "rêver",
+          "pronunciation": "reh-VAY duh",
+          "audio": "assets/audio/b1/u09/rever_de.mp3",
+          "note": "At night, or with your eyes open.",
+          "exampleFrench": "Je rêve de vivre à la montagne.",
+          "exampleEnglish": "I dream of living in the mountains."
+        },
+        {
+          "id": "reussir-a",
+          "type": "phrase",
+          "french": "Réussir à",
+          "english": "To manage to",
+          "verb": "réussir",
+          "pronunciation": "ray-ew-SEER ah",
+          "audio": "assets/audio/b1/u09/reussir_a.mp3",
+          "note": "You know réussir. With a verb, add à.",
+          "exampleFrench": "J'ai réussi à le réparer.",
+          "exampleEnglish": "I managed to repair it."
+        },
+        {
+          "id": "continuer-a",
+          "type": "phrase",
+          "french": "Continuer à",
+          "english": "To carry on (doing)",
+          "verb": "continuer",
+          "pronunciation": "kohn-tee-new-AY ah",
+          "audio": "assets/audio/b1/u09/continuer_a.mp3",
+          "note": "Continuer de is also right.",
+          "exampleFrench": "Continue à parler, je t'écoute.",
+          "exampleEnglish": "Carry on talking, I'm listening."
+        },
+        {
+          "id": "arreter-de",
+          "type": "phrase",
+          "french": "Arrêter de",
+          "english": "To stop (doing)",
+          "verb": "arrêter",
+          "pronunciation": "a-reh-TAY duh",
+          "audio": "assets/audio/a2/u10/arreter_de.mp3",
+          "note": "An order to a friend: arrête de crier !",
+          "exampleFrench": "J'ai arrêté de fumer.",
+          "exampleEnglish": "I've stopped smoking."
+        },
+        {
+          "id": "essayer-de",
+          "type": "phrase",
+          "french": "Essayer de",
+          "english": "To try to",
+          "verb": "essayer",
+          "pronunciation": "eh-seh-YAY duh",
+          "audio": "assets/audio/b1/u09/essayer_de.mp3",
+          "note": "You know essayer for clothes. With a verb, add de.",
+          "exampleFrench": "Essaie de dormir un peu.",
+          "exampleEnglish": "Try to sleep a little."
+        },
+        {
+          "id": "lourd",
+          "type": "word",
+          "french": "Lourd",
+          "english": "Heavy",
+          "pronunciation": "LOOR",
+          "audio": "assets/audio/b1/u09/lourd.mp3",
+          "note": "The opposite of léger. A feminine thing: lourde, and you hear the d.",
+          "exampleFrench": "Ce carton est trop lourd.",
+          "exampleEnglish": "This box is too heavy."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u09-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "C'est-à-dire": "That is to say",
+            "Bref": "In short",
+            "Se rappeler": "To remember",
+            "Un détail": "A detail",
+            "Emprunter": "To borrow",
+            "J'en ai besoin": "I need it"
+          }
+        },
+        {
+          "id": "b1-u09-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she like best?",
+          "french": "Ce que je préfère, c'est le moment où tout le monde dort encore.",
+          "answer": "Early quiet",
+          "options": [
+            "Big parties",
+            "Early quiet",
+            "Long dinners"
+          ],
+          "itemId": "ce-qui",
+          "audio": "assets/audio/b1/u09/ce_que_je_prefere_cest_le_moment_ou_tout_le_monde_dort_encore.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e3",
+          "type": "fillGap",
+          "prompt": "Tu peux être plus ___ ? Quelle heure exactement ?",
+          "answer": "précis",
+          "options": [
+            "précis",
+            "pratique",
+            "léger"
+          ],
+          "itemId": "precis"
+        },
+        {
+          "id": "b1-u09-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Au début, je détestais ce bruit. Maintenant, je m'habitue.\" What is changing?",
+          "answer": "The noise bothers them less",
+          "options": [
+            "The noise bothers them less",
+            "The noise is louder",
+            "They're moving out"
+          ],
+          "itemId": "shabituer-a"
+        },
+        {
+          "id": "b1-u09-l4-e5",
+          "type": "wordCard",
+          "itemId": "shabituer-a"
+        },
+        {
+          "id": "b1-u09-l4-e6",
+          "type": "shadowing",
+          "french": "S'habituer à",
+          "itemId": "shabituer-a",
+          "audio": "assets/audio/b1/u09/shabituer_a.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e7",
+          "type": "wordCard",
+          "itemId": "soccuper-de"
+        },
+        {
+          "id": "b1-u09-l4-e8",
+          "type": "wordCard",
+          "itemId": "se-souvenir-de"
+        },
+        {
+          "id": "b1-u09-l4-e9",
+          "type": "shadowing",
+          "french": "Se souvenir de",
+          "itemId": "se-souvenir-de",
+          "audio": "assets/audio/b1/u09/se_souvenir_de.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e10",
+          "type": "wordCard",
+          "itemId": "profiter-de"
+        },
+        {
+          "id": "b1-u09-l4-e11",
+          "type": "wordCard",
+          "itemId": "rever-de"
+        },
+        {
+          "id": "b1-u09-l4-e12",
+          "type": "shadowing",
+          "french": "Rêver de",
+          "itemId": "rever-de",
+          "audio": "assets/audio/b1/u09/rever_de.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e13",
+          "type": "wordCard",
+          "itemId": "reussir-a"
+        },
+        {
+          "id": "b1-u09-l4-e14",
+          "type": "wordCard",
+          "itemId": "continuer-a"
+        },
+        {
+          "id": "b1-u09-l4-e15",
+          "type": "shadowing",
+          "french": "Continuer à",
+          "itemId": "continuer-a",
+          "audio": "assets/audio/b1/u09/continuer_a.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e16",
+          "type": "wordCard",
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "b1-u09-l4-e17",
+          "type": "wordCard",
+          "itemId": "essayer-de"
+        },
+        {
+          "id": "b1-u09-l4-e18",
+          "type": "shadowing",
+          "french": "Essayer de",
+          "itemId": "essayer-de",
+          "audio": "assets/audio/b1/u09/essayer_de.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e19",
+          "type": "wordCard",
+          "itemId": "lourd"
+        },
+        {
+          "id": "b1-u09-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Who looks after the cat?",
+          "french": "En août, c'est ma voisine qui s'occupe du chat.",
+          "answer": "The neighbour",
+          "options": [
+            "The family",
+            "The neighbour",
+            "The vet"
+          ],
+          "itemId": "soccuper-de",
+          "audio": "assets/audio/b1/u09/en_aout_cest_ma_voisine_qui_soccupe_du_chat.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "S'habituer à": "To get used to",
+            "Profiter de": "To make the most of",
+            "Réussir à": "To manage to",
+            "Arrêter de": "To stop",
+            "Essayer de": "To try to"
+          }
+        },
+        {
+          "id": "b1-u09-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "The sun is out for one day only. What does your friend say?",
+          "answer": "Il faut en profiter !",
+          "options": [
+            "Il faut s'en souvenir !",
+            "Il faut en profiter !",
+            "Il faut arrêter !"
+          ],
+          "itemId": "profiter-de"
+        },
+        {
+          "id": "b1-u09-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he dream of?",
+          "french": "Mon fils rêve de devenir astronaute.",
+          "answer": "Becoming an astronaut",
+          "options": [
+            "Buying a plane",
+            "Having a boat",
+            "Becoming an astronaut"
+          ],
+          "itemId": "rever-de",
+          "audio": "assets/audio/b1/u09/mon_fils_reve_de_devenir_astronaute.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je n'arrive pas à porter ce sac !\" What is the bag like?",
+          "answer": "Lourd",
+          "options": [
+            "Léger",
+            "Lourd",
+            "Pratique"
+          ],
+          "itemId": "lourd"
+        },
+        {
+          "id": "b1-u09-l4-e25",
+          "type": "match",
+          "prompt": "Match the verb to its small word.",
+          "pairs": {
+            "S'habituer": "à quelque chose",
+            "S'occuper": "de quelqu'un",
+            "Continuer": "à parler",
+            "Arrêter": "de fumer"
+          },
+          "itemId": "continuer-a"
+        },
+        {
+          "id": "b1-u09-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Does he remember her?",
+          "french": "Bien sûr que je me souviens de vous ! Vous étiez ma professeure.",
+          "answer": "Yes, she was his teacher",
+          "options": [
+            "Yes, she was his teacher",
+            "Yes, she was his neighbour",
+            "No, not at all"
+          ],
+          "itemId": "se-souvenir-de",
+          "audio": "assets/audio/b1/u09/bien_sur_que_je_me_souviens_de_vous_vous_etiez_ma_professeure.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Essayer",
+            "Réussir",
+            "Lourd",
+            "Rêver"
+          ],
+          "answer": "Lourd",
+          "why": "The others are verbs.",
+          "itemId": "lourd"
+        },
+        {
+          "id": "b1-u09-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai réussi à ouvrir la porte.\" Is the door open?",
+          "answer": "Yes",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "reussir-a"
+        },
+        {
+          "id": "b1-u09-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What has she stopped doing?",
+          "french": "J'ai arrêté de boire du café le soir, et je dors mieux.",
+          "answer": "Drinking coffee at night",
+          "options": [
+            "Working late",
+            "Sleeping",
+            "Drinking coffee at night"
+          ],
+          "itemId": "arreter-de",
+          "audio": "assets/audio/b1/u09/jai_arrete_de_boire_du_cafe_le_soir_et_je_dors_mieux.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e30",
+          "type": "fillGap",
+          "prompt": "Je m'habitue ___ cette nouvelle vie.",
+          "answer": "à",
+          "options": [
+            "en",
+            "de",
+            "à"
+          ],
+          "itemId": "shabituer-a"
+        },
+        {
+          "id": "b1-u09-l4-e31",
+          "type": "buildSentence",
+          "english": "Do you remember our first trip? (to a friend)",
+          "tiles": [
+            "notre",
+            "premier",
+            "tu",
+            "te",
+            "voyage",
+            "de",
+            "souviens"
+          ],
+          "answer": "Tu te souviens de notre premier voyage ?",
+          "itemId": "se-souvenir-de"
+        },
+        {
+          "id": "b1-u09-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'essaie à comprendre.",
+          "answer": "J'essaie de comprendre.",
+          "options": [
+            "en",
+            "de",
+            "pour"
+          ],
+          "why": "The phrase is essayer de.",
+          "itemId": "essayer-de"
+        },
+        {
+          "id": "b1-u09-l4-e33",
+          "type": "fillGap",
+          "prompt": "Arrête ___ regarder ton téléphone !",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "b1-u09-l4-e34",
+          "type": "translate",
+          "english": "She takes care of her parents.",
+          "answer": "Elle s'occupe de ses parents.",
+          "itemId": "soccuper-de"
+        },
+        {
+          "id": "b1-u09-l4-e35",
+          "type": "buildSentence",
+          "english": "He continues to learn French every day.",
+          "tiles": [
+            "continue",
+            "jours",
+            "à",
+            "le",
+            "apprendre",
+            "français",
+            "les",
+            "tous",
+            "il"
+          ],
+          "answer": "Il continue à apprendre le français tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, il continue à apprendre le français."
+          ],
+          "itemId": "continuer-a"
+        },
+        {
+          "id": "b1-u09-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle a réussi de convaincre son père.",
+          "answer": "Elle a réussi à convaincre son père.",
+          "options": [
+            "pour",
+            "à",
+            "en"
+          ],
+          "why": "The phrase is réussir à.",
+          "itemId": "reussir-a"
+        },
+        {
+          "id": "b1-u09-l4-e37",
+          "type": "fillGap",
+          "prompt": "Je ___ de partir loin d'ici.",
+          "answer": "rêve",
+          "options": [
+            "réussis",
+            "rêve",
+            "habitue"
+          ],
+          "itemId": "rever-de"
+        },
+        {
+          "id": "b1-u09-l4-e38",
+          "type": "buildSentence",
+          "english": "This box is heavy, take care of the others. (to a friend)",
+          "tiles": [
+            "des",
+            "lourd",
+            "ce",
+            "occupe-toi",
+            "est",
+            "autres",
+            "carton"
+          ],
+          "answer": "Ce carton est lourd, occupe-toi des autres.",
+          "itemId": "lourd"
+        },
+        {
+          "id": "b1-u09-l4-e39",
+          "type": "translate",
+          "english": "Make the most of your holiday! (to a friend)",
+          "answer": "Profite de tes vacances !",
+          "alsoCorrect": [
+            "Profite bien de tes vacances !"
+          ],
+          "itemId": "profiter-de"
+        },
+        {
+          "id": "b1-u09-l4-e40",
+          "type": "dictation",
+          "answer": "J'essaie de m'habituer à la chaleur.",
+          "itemId": "shabituer-a",
+          "audio": "assets/audio/b1/u09/jessaie_de_mhabituer_a_la_chaleur.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Continue à rêver, ça ne coûte rien.",
+          "itemId": "rever-de",
+          "audio": "assets/audio/b1/u09/continue_a_rever_ca_ne_coute_rien.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e42",
+          "type": "sayIt",
+          "english": "Don't worry, I'll take care of it. (to a friend)",
+          "answer": "Ne t'inquiète pas, je m'en occupe.",
+          "alsoCorrect": [
+            "T'inquiète pas, je m'en occupe."
+          ],
+          "itemId": "soccuper-de"
+        },
+        {
+          "id": "b1-u09-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu te souviens de ce jour-là ?",
+          "itemId": "se-souvenir-de",
+          "audio": "assets/audio/b1/u09/tu_te_souviens_de_ce_jour_la.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e44",
+          "type": "sayIt",
+          "english": "I managed to repair it. (use le)",
+          "answer": "J'ai réussi à le réparer.",
+          "itemId": "reussir-a"
+        },
+        {
+          "id": "b1-u09-l4-e45",
+          "type": "sayIt",
+          "english": "Try to sleep a little. (to a friend)",
+          "answer": "Essaie de dormir un peu.",
+          "alsoCorrect": [
+            "Essaye de dormir un peu."
+          ],
+          "itemId": "essayer-de"
+        },
+        {
+          "id": "b1-u09-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Arrête de porter des choses trop lourdes.",
+          "itemId": "lourd",
+          "audio": "assets/audio/b1/u09/arrete_de_porter_des_choses_trop_lourdes.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e47",
+          "type": "sayIt",
+          "english": "I'm getting used to the cold.",
+          "answer": "Je m'habitue au froid.",
+          "itemId": "shabituer-a"
+        },
+        {
+          "id": "b1-u09-l4-e48",
+          "type": "sayIt",
+          "english": "What did you have to get used to this year? What did you stop, and what did you carry on?",
+          "answer": "Je me suis habitué à… J'ai arrêté de…",
+          "itemId": "continuer-a"
+        },
+        {
+          "id": "b1-u09-l4-e49",
+          "type": "dictation",
+          "answer": "Il faut profiter de chaque moment.",
+          "itemId": "profiter-de",
+          "audio": "assets/audio/b1/u09/il_faut_profiter_de_chaque_moment.mp3"
+        },
+        {
+          "id": "b1-u09-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'essaie d'arrêter de fumer.\" Does the person still smoke?",
+          "answer": "Probably, but they're trying to stop",
+          "options": [
+            "Probably, but they're trying to stop",
+            "They've never smoked"
+          ],
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "b1-u09-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "S'habituer à": "To get used to",
+            "S'occuper de": "To take care of",
+            "Se souvenir de": "To remember",
+            "Rêver de": "To dream of",
+            "Réussir à": "To manage to",
+            "Continuer à": "To carry on",
+            "Essayer de": "To try to",
+            "Lourd": "Heavy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-l5",
+      "title": "What is it called again?",
+      "outcome": "You can explain a thing without its name, and link your ideas.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u09-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un objet": "An object",
+            "Un outil": "A tool",
+            "Pratique": "Handy",
+            "Léger": "Light, not heavy",
+            "Lourd": "Heavy",
+            "Fabriquer": "To make",
+            "Un détail": "A detail",
+            "Précis": "Precise"
+          }
+        },
+        {
+          "id": "b1-u09-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "You're in Karim's shop. What does the customer before you want?",
+          "french": "Je cherche un objet qui sert à ouvrir les boîtes.",
+          "answer": "A tin opener",
+          "options": [
+            "A bag",
+            "A tin opener",
+            "A box"
+          ],
+          "itemId": "ca-sert-a",
+          "audio": "assets/audio/b1/u09/je_cherche_un_objet_qui_sert_a_ouvrir_les_boites.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e3",
+          "type": "buildSentence",
+          "english": "It's the tool that I need.",
+          "tiles": [
+            "dont",
+            "l'outil",
+            "j'ai",
+            "c'est",
+            "besoin"
+          ],
+          "answer": "C'est l'outil dont j'ai besoin.",
+          "itemId": "dont"
+        },
+        {
+          "id": "b1-u09-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "C'est un truc qui on se sert dans la cuisine.",
+          "answer": "C'est un truc dont on se sert dans la cuisine.",
+          "options": [
+            "dont",
+            "où",
+            "que"
+          ],
+          "why": "Se servir de, so use dont.",
+          "itemId": "se-servir-de"
+        },
+        {
+          "id": "b1-u09-l5-e5",
+          "type": "fillGap",
+          "prompt": "Non, pas celui-là, ___-ci.",
+          "answer": "celui",
+          "options": [
+            "ceux",
+            "celui",
+            "celle"
+          ],
+          "itemId": "celui-ci"
+        },
+        {
+          "id": "b1-u09-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Karim says \"C'est-à-dire ?\" What does he want?",
+          "answer": "More explanation",
+          "options": [
+            "The price",
+            "To say goodbye",
+            "More explanation"
+          ],
+          "itemId": "cest-a-dire"
+        },
+        {
+          "id": "b1-u09-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Prêter": "To lend",
+            "Emprunter": "To borrow",
+            "Rendre": "To give back",
+            "Se rappeler": "To remember",
+            "S'habituer à": "To get used to",
+            "Profiter de": "To make the most of",
+            "J'y vais": "I'm off"
+          }
+        },
+        {
+          "id": "b1-u09-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does Karim ask you?",
+          "french": "Pouvez-vous me donner un peu plus de détails ?",
+          "answer": "To say more",
+          "options": [
+            "To wait",
+            "To pay",
+            "To say more"
+          ],
+          "itemId": "un-detail",
+          "audio": "assets/audio/b1/u09/pouvez_vous_me_donner_un_peu_plus_de_details.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e9",
+          "type": "fillGap",
+          "prompt": "C'est une ___ de grand couteau, mais pour les arbres.",
+          "answer": "sorte",
+          "options": [
+            "sorte",
+            "langue",
+            "recette"
+          ],
+          "itemId": "une-sorte-de"
+        },
+        {
+          "id": "b1-u09-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "C'est un homme": "qui travaille ici.",
+            "C'est l'objet": "que je cherche.",
+            "C'est le magasin": "où je l'ai acheté."
+          },
+          "itemId": "qui-pronom"
+        },
+        {
+          "id": "b1-u09-l5-e11",
+          "type": "buildSentence",
+          "english": "Wait, I'm trying to find the words. (to a friend)",
+          "tiles": [
+            "mes",
+            "cherche",
+            "mots",
+            "attends",
+            "je"
+          ],
+          "answer": "Attends, je cherche mes mots.",
+          "itemId": "je-cherche-mes-mots"
+        },
+        {
+          "id": "b1-u09-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Je n'arrive pas à me souvenir le nom.",
+          "answer": "Je n'arrive pas à me souvenir du nom.",
+          "options": [
+            "des",
+            "au",
+            "du"
+          ],
+          "why": "Se souvenir de, and de + le makes du.",
+          "itemId": "se-souvenir-de"
+        },
+        {
+          "id": "b1-u09-l5-e13",
+          "type": "translate",
+          "english": "I can't remember the word any more. (use se rappeler)",
+          "answer": "Je ne me rappelle plus le mot.",
+          "alsoCorrect": [
+            "Je me rappelle plus le mot."
+          ],
+          "itemId": "se-rappeler"
+        },
+        {
+          "id": "b1-u09-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with the first one?",
+          "french": "Celui-ci est trop lourd. Vous n'avez pas quelque chose de plus léger ?",
+          "answer": "It's too heavy",
+          "options": [
+            "It's too heavy",
+            "It's too expensive",
+            "It's too light"
+          ],
+          "itemId": "lourd",
+          "audio": "assets/audio/b1/u09/celui_ci_est_trop_lourd_vous_navez_pas_quelque_chose_de_plus_leger.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Vous en avez besoin tout de suite ?\" What is \"en\"?",
+          "answer": "The thing you're looking for",
+          "options": [
+            "The shop",
+            "Karim",
+            "The thing you're looking for"
+          ],
+          "itemId": "jen-ai-besoin"
+        },
+        {
+          "id": "b1-u09-l5-e16",
+          "type": "fillGap",
+          "prompt": "Le jour ___ j'ai acheté cette maison, je ne savais rien réparer.",
+          "answer": "où",
+          "options": [
+            "que",
+            "où",
+            "dont"
+          ],
+          "itemId": "ou-pronom"
+        },
+        {
+          "id": "b1-u09-l5-e17",
+          "type": "buildSentence",
+          "english": "What I like is learning to make things.",
+          "tiles": [
+            "plaît",
+            "des",
+            "fabriquer",
+            "c'est",
+            "à",
+            "choses",
+            "d'apprendre",
+            "me",
+            "ce",
+            "qui"
+          ],
+          "answer": "Ce qui me plaît, c'est d'apprendre à fabriquer des choses.",
+          "itemId": "ce-qui"
+        },
+        {
+          "id": "b1-u09-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Prêter": "emprunter",
+            "Lourd": "léger",
+            "Continuer à parler": "arrêter de parler",
+            "Se souvenir": "oublier"
+          },
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "b1-u09-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Ceux dont veulent payer, c'est par ici.",
+          "answer": "Ceux qui veulent payer, c'est par ici.",
+          "options": [
+            "où",
+            "que",
+            "qui"
+          ],
+          "why": "Before a verb, use qui.",
+          "itemId": "ceux-qui"
+        },
+        {
+          "id": "b1-u09-l5-e20",
+          "type": "translate",
+          "english": "I managed to explain it. (use le)",
+          "answer": "J'ai réussi à l'expliquer.",
+          "itemId": "reussir-a"
+        },
+        {
+          "id": "b1-u09-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Who will deal with it?",
+          "french": "Ne bougez pas, mon collègue va s'occuper de vous.",
+          "answer": "A colleague",
+          "options": [
+            "Nobody",
+            "A colleague",
+            "Karim himself"
+          ],
+          "itemId": "soccuper-de",
+          "audio": "assets/audio/b1/u09/ne_bougez_pas_mon_collegue_va_soccuper_de_vous.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e22",
+          "type": "match",
+          "prompt": "Match the question to the answer.",
+          "pairs": {
+            "À quoi ça sert ?": "À couper le bois.",
+            "C'est le vôtre ?": "Non, c'est celui de Karim.",
+            "Vous y pensez encore ?": "Oui, j'y pense tous les jours."
+          },
+          "itemId": "jy-pense"
+        },
+        {
+          "id": "b1-u09-l5-e23",
+          "type": "fillGap",
+          "prompt": "J'essaie ___ vous comprendre, je vous promets.",
+          "answer": "de",
+          "options": [
+            "en",
+            "à",
+            "de"
+          ],
+          "itemId": "essayer-de"
+        },
+        {
+          "id": "b1-u09-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Bref",
+            "Un objet",
+            "Un truc",
+            "Un outil"
+          ],
+          "answer": "Bref",
+          "why": "The others are things.",
+          "itemId": "bref"
+        },
+        {
+          "id": "b1-u09-l5-e25",
+          "type": "buildSentence",
+          "english": "It's not mine, it's my neighbour's. (a man)",
+          "tiles": [
+            "ce",
+            "de",
+            "voisin",
+            "c'est",
+            "pas",
+            "le",
+            "mien",
+            "celui",
+            "mon",
+            "n'est"
+          ],
+          "answer": "Ce n'est pas le mien, c'est celui de mon voisin.",
+          "itemId": "celui-de"
+        },
+        {
+          "id": "b1-u09-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"En effet, c'est exactement ça !\" Has Karim found it?",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "en-effet"
+        },
+        {
+          "id": "b1-u09-l5-e27",
+          "type": "dictation",
+          "answer": "Je rêve d'une maison que je peux réparer seul.",
+          "itemId": "rever-de",
+          "audio": "assets/audio/b1/u09/je_reve_dune_maison_que_je_peux_reparer_seul.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un objet dont tout le monde se sert.",
+          "itemId": "un-objet",
+          "audio": "assets/audio/b1/u09/cest_un_objet_dont_tout_le_monde_se_sert.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e29",
+          "type": "sayIt",
+          "english": "It's very handy.",
+          "answer": "C'est très pratique.",
+          "alsoCorrect": [
+            "C'est vraiment pratique."
+          ],
+          "itemId": "pratique"
+        },
+        {
+          "id": "b1-u09-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'outil que vous cherchez est là-bas.",
+          "itemId": "que-pronom",
+          "audio": "assets/audio/b1/u09/loutil_que_vous_cherchez_est_la_bas.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e31",
+          "type": "sayIt",
+          "english": "I'm getting used to it. (use y)",
+          "answer": "Je m'y habitue.",
+          "alsoCorrect": [
+            "Je suis en train de m'y habituer."
+          ],
+          "itemId": "shabituer-a"
+        },
+        {
+          "id": "b1-u09-l5-e32",
+          "type": "sayIt",
+          "english": "Will you lend me this tool? (to a friend)",
+          "answer": "Tu me prêtes cet outil ?",
+          "alsoCorrect": [
+            "Tu peux me prêter cet outil ?",
+            "Est-ce que tu me prêtes cet outil ?"
+          ],
+          "itemId": "un-outil"
+        },
+        {
+          "id": "b1-u09-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous le rends demain, promis.",
+          "itemId": "rendre",
+          "audio": "assets/audio/b1/u09/je_vous_le_rends_demain_promis.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e34",
+          "type": "sayIt",
+          "english": "Carry on! (to a friend)",
+          "answer": "Continue !",
+          "alsoCorrect": [
+            "Continue comme ça !"
+          ],
+          "itemId": "continuer-a"
+        },
+        {
+          "id": "b1-u09-l5-e35",
+          "type": "sayIt",
+          "english": "What I mean is that it's too heavy.",
+          "answer": "Ce que je veux dire, c'est que c'est trop lourd.",
+          "itemId": "ce-que-je-veux-dire"
+        },
+        {
+          "id": "b1-u09-l5-e36",
+          "type": "sayIt",
+          "english": "You need an umbrella, but the word has gone. Explain it to Karim.",
+          "answer": "C'est un objet qui… On s'en sert quand…",
+          "itemId": "precis"
+        },
+        {
+          "id": "b1-u09-l5-e37",
+          "type": "dictation",
+          "answer": "Bon, j'y vais, et profitez du soleil !",
+          "itemId": "profiter-de",
+          "audio": "assets/audio/b1/u09/bon_jy_vais_et_profitez_du_soleil.mp3"
+        },
+        {
+          "id": "b1-u09-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai emprunté cet outil à Karim.\" Whose tool is it?",
+          "answer": "Karim's",
+          "options": [
+            "Mine",
+            "Karim's"
+          ],
+          "itemId": "emprunter"
+        },
+        {
+          "id": "b1-u09-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Ça sert à…": "It's used for…",
+            "Se servir de": "To use",
+            "Celui-ci": "This one",
+            "Une sorte de": "A kind of",
+            "C'est-à-dire": "That is to say",
+            "J'en ai besoin": "I need it",
+            "Fabriquer": "To make",
+            "Léger": "Light, not heavy"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u09-rp",
+    "title": "What is it called again?",
+    "setting": "A big DIY shop on a Saturday. You need something for the house, but you don't know the word in French.",
+    "aiRole": "Karim, a shop assistant who loves riddles and keeps bringing the wrong thing",
+    "learnerGoal": "Describe the object without naming it: what it's for, what it looks like, what it's made of. Tell Karim when he's wrong.",
+    "openingLine": "Bonjour ! Vous cherchez quelque chose ? Dites-moi, je connais tout le magasin par cœur.",
+    "targetPhrases": [
+      "C'est un objet qui…",
+      "On s'en sert pour…",
+      "C'est un truc dont…",
+      "Non, celui-ci est trop…",
+      "Ça ressemble à…"
+    ],
+    "maxTurns": 8
+  }
+}
