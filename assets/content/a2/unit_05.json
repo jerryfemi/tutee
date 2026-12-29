@@ -626,7 +626,7 @@
             "Une place": "A seat",
             "Le quai": "The platform",
             "Je dois changer": "I have to change",
-            "Direct": "Direct",
+            "Direct": "Non-stop",
             "Je voudrais réserver": "I'd like to book"
           }
         }
@@ -2601,7 +2601,7 @@
             "Une place": "A seat",
             "Le quai": "The platform",
             "Le numéro": "The number",
-            "Direct": "Direct"
+            "Direct": "Non-stop"
           }
         },
         {
@@ -2666,9 +2666,9 @@
           "wrong": "J'attend le train depuis midi.",
           "answer": "J'attends le train depuis midi.",
           "options": [
-            "attendez",
-            "attendre",
-            "attends"
+            "J'attendez",
+            "J'attendre",
+            "J'attends"
           ],
           "why": "With j', the verb ends in -s. You don't hear it.",
           "itemId": "jattends"
