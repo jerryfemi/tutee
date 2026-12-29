@@ -7,6 +7,7 @@ import '../../app/providers.dart';
 import '../../data/models/models.dart';
 import '../../domain/course/next_lesson.dart';
 import '../../domain/practice/practice_book.dart';
+import '../../domain/srs/due_cards.dart';
 import '../../domain/today_plan.dart';
 
 part 'home_data.g.dart';
@@ -17,6 +18,8 @@ class HomeData {
     required this.progress,
     required this.next,
     required this.plan,
+    required this.words,
+    required this.wordsWaiting,
     required this.practice,
     required this.now,
   });
@@ -26,6 +29,10 @@ class HomeData {
   /// Null when every written lesson is done.
   final NextLesson? next;
   final List<PlanStep> plan;
+
+  /// Words met in finished lessons, and how many of them to review now.
+  final int words;
+  final int wordsWaiting;
   final PracticeBook practice;
   final DateTime now;
 
@@ -48,6 +55,8 @@ Future<HomeData> homeData(Ref ref) async {
       practice: await practice,
       now: now,
     ),
+    words: (await cards).length,
+    wordsWaiting: dueCards(await cards, now).length,
     practice: await practice,
     now: now,
   );
