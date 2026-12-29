@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
-import '../../core/widgets/text_link.dart';
+import '../../core/services/sound.dart';
+import '../../core/widgets/speaker_button.dart';
 import '../../data/models/models.dart';
 import 'drills/build_answers.dart';
 import 'drills/choice_answers.dart';
@@ -19,13 +20,15 @@ class DrillAnswers extends StatelessWidget {
     super.key,
     required this.exercise,
     required this.answered,
-    required this.onListen,
+    required this.sound,
     required this.onAnswer,
   });
 
   final Exercise exercise;
   final bool answered;
-  final void Function({bool slow}) onListen;
+
+  /// Null for a drill that is only read.
+  final FrenchSound? sound;
   final ValueChanged<AnswerGrade> onAnswer;
 
   @override
@@ -42,12 +45,12 @@ class DrillAnswers extends StatelessWidget {
             options: options,
             onAnswer: onAnswer,
           ),
-          if (!answered) ...[
+          if (sound case final sound? when !answered) ...[
             const SizedBox(height: AppSpace.sm),
-            TextLink(
+            SoundLink(
               'Play it slower',
+              sound: sound.copyWith(slow: true),
               icon: AppIcons.slower,
-              onPressed: () => onListen(slow: true),
             ),
           ],
         ],
