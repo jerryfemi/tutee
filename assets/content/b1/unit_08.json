@@ -1319,15 +1319,16 @@
           "exampleEnglish": "They gave us a warm welcome."
         },
         {
-          "id": "une-invitation",
+          "id": "celebrer",
           "type": "word",
-          "french": "Une invitation",
-          "english": "An invitation",
-          "pronunciation": "ewn nan-vee-ta-SYOHN",
-          "audio": "assets/audio/a2/u09/une_invitation.mp3",
-          "note": "From inviter. Your guests are les invités.",
-          "exampleFrench": "Merci pour l'invitation !",
-          "exampleEnglish": "Thank you for the invitation!"
+          "french": "Célébrer",
+          "english": "To celebrate",
+          "verb": "célébrer",
+          "pronunciation": "say-lay-BRAY",
+          "audio": "assets/audio/b1/u08/celebrer.mp3",
+          "note": "More solemn than fêter: a wedding, a national day. Je célèbre, with the other accent.",
+          "exampleFrench": "On célèbre la fin de la récolte.",
+          "exampleEnglish": "We celebrate the end of the harvest."
         },
         {
           "id": "se-serrer-la-main",
@@ -1477,14 +1478,14 @@
         {
           "id": "b1-u08-l3-e11",
           "type": "wordCard",
-          "itemId": "une-invitation"
+          "itemId": "celebrer"
         },
         {
           "id": "b1-u08-l3-e12",
           "type": "shadowing",
-          "french": "Une invitation",
-          "itemId": "une-invitation",
-          "audio": "assets/audio/a2/u09/une_invitation.mp3"
+          "french": "Célébrer",
+          "itemId": "celebrer",
+          "audio": "assets/audio/b1/u08/celebrer.mp3"
         },
         {
           "id": "b1-u08-l3-e13",
@@ -1619,25 +1620,25 @@
           "type": "oddOneOut",
           "options": [
             "La foule",
-            "Une invitation",
+            "Une coutume",
             "Les gens",
             "Un peuple"
           ],
-          "answer": "Une invitation",
+          "answer": "Une coutume",
           "why": "The others are groups of people.",
           "itemId": "un-peuple"
         },
         {
           "id": "b1-u08-l3-e28",
           "type": "multipleChoice",
-          "prompt": "You get a card: \"Samedi, on fête mes trente ans. Viens !\" What is it?",
-          "answer": "Une invitation",
+          "prompt": "A whole village is dancing in the street for its hundredth birthday. What are the people doing?",
+          "answer": "Ils célèbrent.",
           "options": [
-            "Un contrat",
-            "Une tradition",
-            "Une invitation"
+            "Ils travaillent.",
+            "Ils se plaignent.",
+            "Ils célèbrent."
           ],
-          "itemId": "une-invitation"
+          "itemId": "celebrer"
         },
         {
           "id": "b1-u08-l3-e29",
@@ -1656,14 +1657,14 @@
         {
           "id": "b1-u08-l3-e30",
           "type": "fillGap",
-          "prompt": "Merci pour l'___, on viendra avec plaisir.",
-          "answer": "invitation",
+          "prompt": "Chez nous, on ___ le Nouvel An pendant trois jours.",
+          "answer": "célèbre",
           "options": [
-            "invitation",
-            "accueil",
-            "habitude"
+            "célèbre",
+            "étonne",
+            "accueille"
           ],
-          "itemId": "une-invitation"
+          "itemId": "celebrer"
         },
         {
           "id": "b1-u08-l3-e31",
@@ -1807,12 +1808,12 @@
         {
           "id": "b1-u08-l3-e42",
           "type": "sayIt",
-          "english": "Thank you for the invitation.",
-          "answer": "Merci pour l'invitation.",
+          "english": "We celebrate this day with the family. (casual)",
+          "answer": "On célèbre ce jour en famille.",
           "alsoCorrect": [
-            "Merci de l'invitation."
+            "On célèbre cette journée en famille."
           ],
-          "itemId": "une-invitation"
+          "itemId": "celebrer"
         },
         {
           "id": "b1-u08-l3-e43",
@@ -1893,7 +1894,7 @@
             "Une coutume": "A custom",
             "Une tradition": "A tradition",
             "Accueillir": "To welcome",
-            "Une invitation": "An invitation",
+            "Célébrer": "To celebrate",
             "Se serrer la main": "To shake hands",
             "Poli": "Polite",
             "J'ai l'habitude": "I'm used to it",
@@ -1956,16 +1957,16 @@
           "exampleEnglish": "Taste it, it's delicious!"
         },
         {
-          "id": "partager",
+          "id": "transmettre",
           "type": "word",
-          "french": "Partager",
-          "english": "To share",
-          "verb": "partager",
-          "pronunciation": "par-ta-ZHAY",
-          "audio": "assets/audio/b1/u03/partager.mp3",
-          "note": "Nous partageons, with an e. A meal, a flat, an idea.",
-          "exampleFrench": "On partage tout ici.",
-          "exampleEnglish": "We share everything here."
+          "french": "Transmettre",
+          "english": "To pass on",
+          "verb": "transmettre",
+          "pronunciation": "trahnss-METR",
+          "audio": "assets/audio/b1/u08/transmettre.mp3",
+          "note": "Like mettre: j'ai transmis. A recipe, a tradition or a message.",
+          "exampleFrench": "Elle m'a transmis cette recette.",
+          "exampleEnglish": "She passed this recipe on to me."
         },
         {
           "id": "typique",
@@ -2113,14 +2114,14 @@
         {
           "id": "b1-u08-l4-e11",
           "type": "wordCard",
-          "itemId": "partager"
+          "itemId": "transmettre"
         },
         {
           "id": "b1-u08-l4-e12",
           "type": "shadowing",
-          "french": "Partager",
-          "itemId": "partager",
-          "audio": "assets/audio/b1/u03/partager.mp3"
+          "french": "Transmettre",
+          "itemId": "transmettre",
+          "audio": "assets/audio/b1/u08/transmettre.mp3"
         },
         {
           "id": "b1-u08-l4-e13",
@@ -2181,7 +2182,7 @@
           "prompt": "Match the French to the English.",
           "pairs": {
             "Goûter": "To taste",
-            "Partager": "To share",
+            "Transmettre": "To pass on",
             "Une recette": "A recipe",
             "Une épice": "A spice",
             "Les racines": "Roots"
@@ -2230,12 +2231,12 @@
           "type": "match",
           "prompt": "Match the two that go together.",
           "pairs": {
-            "Partager": "un repas",
+            "Transmettre": "une tradition",
             "Goûter": "un plat",
             "Suivre": "une recette",
             "Appartenir": "à un groupe"
           },
-          "itemId": "partager"
+          "itemId": "transmettre"
         },
         {
           "id": "b1-u08-l4-e26",
@@ -2323,15 +2324,15 @@
         {
           "id": "b1-u08-l4-e32",
           "type": "fixTheMistake",
-          "wrong": "Nous partagons un appartement.",
-          "answer": "Nous partageons un appartement.",
+          "wrong": "Mon père m'a transmettre son accent.",
+          "answer": "Mon père m'a transmis son accent.",
           "options": [
-            "partager",
-            "partageons",
-            "partagez"
+            "transmets",
+            "transmis",
+            "transmet"
           ],
-          "why": "Before -ons, keep the e: partageons.",
-          "itemId": "partager"
+          "why": "After a, use the past form: transmis.",
+          "itemId": "transmettre"
         },
         {
           "id": "b1-u08-l4-e33",
@@ -2466,9 +2467,9 @@
         {
           "id": "b1-u08-l4-e45",
           "type": "sayIt",
-          "english": "We share everything. (casual)",
-          "answer": "On partage tout.",
-          "itemId": "partager"
+          "english": "She passed this recipe on to me.",
+          "answer": "Elle m'a transmis cette recette.",
+          "itemId": "transmettre"
         },
         {
           "id": "b1-u08-l4-e46",
@@ -2521,7 +2522,7 @@
             "Appartenir à": "To belong to",
             "Une recette": "A recipe",
             "Goûter": "To taste",
-            "Partager": "To share",
+            "Transmettre": "To pass on",
             "Typique": "Typical",
             "Une culture": "A culture",
             "J'ai le mal du pays": "I'm homesick",
@@ -2630,7 +2631,7 @@
             "Respecter": "To respect",
             "Étonner": "To surprise",
             "Poli": "Polite",
-            "Une invitation": "An invitation"
+            "Célébrer": "To celebrate"
           }
         },
         {
@@ -2725,14 +2726,14 @@
         {
           "id": "b1-u08-l5-e15",
           "type": "multipleChoice",
-          "prompt": "\"Ici, on partage tout, même les desserts\", says Awa. What will happen to your cake?",
-          "answer": "Everyone will have some",
+          "prompt": "\"Je veux transmettre ma langue à mes enfants\", says Awa. What will she do?",
+          "answer": "Teach them her language",
           "options": [
-            "You'll eat it alone",
-            "Everyone will have some",
-            "Nobody will touch it"
+            "Hide her language",
+            "Teach them her language",
+            "Learn a new language"
           ],
-          "itemId": "partager"
+          "itemId": "transmettre"
         },
         {
           "id": "b1-u08-l5-e16",
@@ -2969,14 +2970,14 @@
         {
           "id": "b1-u08-l5-e38",
           "type": "multipleChoice",
-          "prompt": "Awa says \"Ma porte est toujours ouverte.\" What does she mean?",
-          "answer": "You're always welcome",
+          "prompt": "Awa says \"Il faut célébrer ça !\" What does she want?",
+          "answer": "A party",
           "options": [
-            "You're always welcome",
-            "Her door is broken",
-            "She's going out"
+            "A party",
+            "A quiet evening",
+            "An apology"
           ],
-          "itemId": "une-invitation"
+          "itemId": "celebrer"
         },
         {
           "id": "b1-u08-l5-e39",
@@ -2988,7 +2989,7 @@
             "Alors que": "Whereas",
             "Ressembler à": "To look like",
             "Goûter": "To taste",
-            "Partager": "To share",
+            "Transmettre": "To pass on",
             "Une langue": "A language"
           }
         }
