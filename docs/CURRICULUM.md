@@ -136,11 +136,11 @@ About 60-100 guided hours in total to reach this level.
 | a1-u03 | Countries & jobs | Nationalities, first -er verbs, *un / une* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a1-u04 | Family & people | *mon / ma / mes*, adjectives, *aimer* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a1-u05 | Time & dates | Numbers to 100, days, telling time, *je vais* + verb | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
-| a1-u06 | Daily routine | Everyday verbs, *ne… pas* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u07 | At the café | Articles, ordering politely, *avoir faim* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u08 | Shopping | Prices, *pouvoir*, *trop cher* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u09 | Home & town | *il y a*, directions, *in / on / under* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u10 | Hobbies & plans | *faire du sport*, everything together | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u06 | Daily routine | Everyday verbs, *ne… pas* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u07 | At the café | Articles, ordering politely, *avoir faim* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u08 | Shopping | Prices, *pouvoir*, *trop cher* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u09 | Home & town | *il y a*, directions, *in / on / under* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u10 | Hobbies & plans | *faire du sport*, everything together | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a1-u11 | DELF A1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
 **The verbs and sentence tools of each unit.** Verbs, adjectives and set phrases are what lets a beginner make sentences of their own, so every unit teaches some, early. Keep to this order when writing a unit: later ones count on it.
@@ -380,3 +380,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | Proposed, not approved: five short sound stops for the nasal vowels, one in each of A1 Units 1 to 5 (section 5). |
 | 2026-12-29 | A1 Units 3 to 5 written: 120 items and 720 exercises. No French speaker has checked them. *Son, sa, ses* joins *mon* and *ton* in Unit 4, because the family needs it. *Oui* and *non* are taught in Unit 3. |
 | 2026-12-29 | Rules for adding other languages later, in section 7. |
+| 2026-12-29 | A1 Units 6 to 10 written: 200 items and 1198 exercises. No French speaker has checked them. Every teaching lesson of A1 is now written; the practice exam, unit checks, games and role-plays wait for their screens. |
