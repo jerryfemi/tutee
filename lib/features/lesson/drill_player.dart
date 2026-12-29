@@ -9,7 +9,6 @@ import '../../app/theme.dart';
 import '../../core/services/sound.dart';
 import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/feedback_panel.dart';
-import '../../core/widgets/fill_or_scroll.dart';
 import '../../data/models/models.dart';
 import 'drill_answers.dart';
 import 'drill_layout.dart';
@@ -69,9 +68,7 @@ class DrillPlayer extends HookConsumerWidget {
     // A drill can bring back a word from an earlier lesson.
     final earlierItems = ref.watch(lessonItemsProvider).value;
     final item =
-        lesson.items
-            .where((item) => item.id == exercise?.itemId)
-            .firstOrNull ??
+        lesson.items.where((item) => item.id == exercise?.itemId).firstOrNull ??
         earlierItems?[exercise?.itemId];
 
     final sound = switch (drillSound(exercise, item)) {
@@ -120,6 +117,16 @@ class DrillPlayer extends HookConsumerWidget {
     if (exercise == null) return end(context);
 
     final answered = grade.value != null;
+    final feedback = switch (grade.value) {
+      null => null,
+      final result => FeedbackPanel(
+        grade: result,
+        // Tapped answers are already marked on their tiles.
+        answer: exercise.isTapped ? null : exercise.correctAnswers.firstOrNull,
+        line: drillReason(exercise, item, result),
+        onNext: next,
+      ),
+    };
     // A fresh drill each turn, even when the same one returns.
     final drillKey = ValueKey(turn.value);
     // Drills with a screen of their own. The rest share Pompon's layout.
@@ -136,6 +143,7 @@ class DrillPlayer extends HookConsumerWidget {
         key: drillKey,
         exercise: exercise,
         onAnswer: answer,
+        feedback: feedback,
       ),
       _ when exercise.isSpoken => SpeakingDrill(
         key: drillKey,
@@ -153,12 +161,9 @@ class DrillPlayer extends HookConsumerWidget {
         DrillLayout(
           label: drillLabel(exercise),
           tag: tag,
-          question: DrillQuestion(
-            exercise,
-            answered: answered,
-            sound: sound,
-          ),
+          question: DrillQuestion(exercise, answered: answered, sound: sound),
           compact: answered || exercise.isTyped,
+          feedback: feedback,
           answers: DrillAnswers(
             key: drillKey,
             exercise: exercise,
@@ -167,20 +172,6 @@ class DrillPlayer extends HookConsumerWidget {
             onAnswer: answer,
           ),
         );
-
-    // Tapped answers are already marked on their tiles.
-    final rightAnswer = exercise.isTapped
-        ? null
-        : exercise.correctAnswers.firstOrNull;
-
-    // The colour of whatever touches the bottom edge, for phones with a bar
-    // there.
-    final bottom = switch (grade.value) {
-      null => AppColors.surface,
-      AnswerGrade.correct || AnswerGrade.mostlyRight => AppColors.successSoft,
-      AnswerGrade.missedAccent => AppColors.primarySoft,
-      AnswerGrade.tryAgain => AppColors.accentSoft,
-    };
 
     return PopScope(
       canPop: false,
@@ -191,51 +182,32 @@ class DrillPlayer extends HookConsumerWidget {
         value: onBlue ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
         child: ColoredBox(
           color: onBlue ? AppColors.primary : AppColors.primarySoft,
-          child: Center(
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: AppLayout.lesson),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  LessonHeader(
-                    progress: run.value.progress(lesson),
-                    parts: run.value.phaseProgress(lesson),
-                    onBlue: onBlue,
-                    onLeave: leave,
-                    onHint: switch (drillHint(exercise)) {
-                      final hint? when !answered => () => showHintSheet(
-                        context,
-                        startsWith: hint,
-                      ),
-                      _ => null,
-                    },
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              LessonHeader(
+                progress: run.value.progress(lesson),
+                parts: run.value.phaseProgress(lesson),
+                onBlue: onBlue,
+                onLeave: leave,
+                onHint: switch (drillHint(exercise)) {
+                  final hint? when !answered => () => showHintSheet(
+                    context,
+                    startsWith: hint,
                   ),
-                  Expanded(child: FillOrScroll(child: drill)),
-                  if (grade.value case final result?)
-                    Container(
-                      color: AppColors.surface, // behind the round corners
-                      // Scrolls when large text needs more than its share.
-                      constraints: BoxConstraints(
-                        maxHeight: MediaQuery.sizeOf(context).height * 0.6,
-                      ),
-                      child: SingleChildScrollView(
-                        child: FeedbackPanel(
-                          grade: result,
-                          answer: rightAnswer,
-                          line: drillReason(exercise, item, result),
-                          onNext: next,
-                        ),
-                      ),
-                    ),
-                  ColoredBox(
-                    color: bottom,
-                    child: SizedBox(
-                      height: MediaQuery.viewPaddingOf(context).bottom,
-                    ),
-                  ),
-                ],
+                  _ => null,
+                },
               ),
-            ),
+
+              Expanded(
+                // The header is under the status bar already.
+                child: MediaQuery.removePadding(
+                  context: context,
+                  removeTop: true,
+                  child: drill,
+                ),
+              ),
+            ],
           ),
         ),
       ),
