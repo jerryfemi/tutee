@@ -98,6 +98,7 @@ lib/
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
+    tour/                         The first look around, over the tabs
     shell/                        The four tabs around their screens, or the sidebar
     onboarding/                   The welcome, one file per step
     plan/                         The learner's goal and minutes a day
@@ -180,6 +181,10 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
 - [x] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
 - [x] **Streak screen.** After the first finished lesson of a day, between lesson complete and wherever the learner goes next. First day, ordinary day, milestones (3, 7, 14, 30, 50, 100, 365) and back after a break. Finished lessons and reviews count; live calls join when they are built. *When Home shows the streak, use `streakOn(now)`: `streakDays` keeps its old number after a missed day.*
+- [x] **First break and tour.** Once, in the first lesson, after the second bar: the words they met, then go on or look around.
+  - **Only while no lesson was ever finished,** so everyone who comes from the welcome sees it once. All other bars run straight on (`LessonRun.isBreakAfter`).
+  - **Coming back goes straight on** with the next exercise. The place was saved already.
+  - **The tour** (`tourProvider`) goes over Home and points at the tab bar, or at the sidebar on a wide screen. Its last button opens the lesson again.
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
@@ -366,3 +371,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 4.8 started: a sidebar on tablets and desktops, and Home and Road laid out for them. Home also shows this week and the words you know, on phones too. This replaces "phone layout centred on desktop" |
 | 2026-12-29 | Step 5.3 done: Pompon's mouth follows his recordings, with French mouth shapes. His Rive file no longer holds each shape for half a second |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
+| 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
