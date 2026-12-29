@@ -24,6 +24,7 @@ import 'road_demo.dart';
 import 'sheets_demo.dart';
 import 'status_states_demo.dart';
 import 'tab_bar_demo.dart';
+import 'tour_demo.dart';
 import 'speech_check_demo.dart';
 
 /// A test bench for the design system: every component and every Pompon state
@@ -239,6 +240,10 @@ class ComponentsScreen extends HookWidget {
               Text('Tab bar', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const TabBarDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('First break and tour', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const TourDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Road', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
