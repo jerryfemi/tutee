@@ -54,8 +54,9 @@ abstract class UserProgress with _$UserProgress {
     /// The last time the learner finished Pompon's pick of the day.
     DateTime? lastPickDate,
 
-    /// The level the road showed last, to celebrate the move to the next one.
-    CefrLevel? lastSeenLevel,
+    /// Where Pompon stood when the learner last saw the road, counted in
+    /// levels, so he can walk on from there.
+    @JsonKey(readValue: _readRoadPlace) double? lastRoadPlace,
 
     /// Word flash without its countdown, for people who need or want the time.
     @Default(false) bool untimedWordFlash,
@@ -192,3 +193,8 @@ abstract class UserProgress with _$UserProgress {
         .inDays;
   }
 }
+
+/// Until step 4.9 only the level was saved, by its name.
+Object? _readRoadPlace(Map<dynamic, dynamic> json, String key) =>
+    json[key] ??
+    CefrLevel.values.asNameMap()[json['lastSeenLevel']]?.index;
