@@ -202,7 +202,7 @@ Proves the lesson format before writing 50 more units in it.
   - **"9 minutes left today"** counts finished lessons and reviews against the daily goal.
 - [x] **4.3 Road.** Level stops, dotted road, level details, unit page, level-up animation.
   - **Units and lessons open in order.** A locked one says what comes first. Any level can be looked at. See `CourseMap`.
-  - **Pompon walks to a new level** the next time the Road opens (`lastSeenLevel`).
+  - **Pompon walks to a new level** the next time the Road opens (`lastRoadPlace`), and takes a step after each lesson (4.9).
   - **Level names and "you can" lists** are in `syllabus.json`. Each ability is ticked by finishing its unit.
   - **The role-play is locked** until live calls (Phase 7). Its placeholder is still at `/unit/a1-u01/tutor`.
 - [x] **4.4 Review.** Due cards with again, hard, good, easy, and the Practice tab.
@@ -252,7 +252,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
   - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
   - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
-  - [ ] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
+  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
   - [ ] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
   - [ ] **Batch 5:** Pompon runs from tab to tab.
 
@@ -470,3 +470,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | A1 Units 6 to 10 have Pompon's voice (5.2), so all of A1 is recorded. Every clip was checked for noise before the first word and after the last one, and five earlier clips lost a tiny sound before the word. The 23 lines of the first two nasal sound stops (5.7b) are recorded too |
 | 2026-12-30 | Step 4.9 started, livelier movement: words fly into the sentence and into the gap, Pompon hops at a right answer, and a miss gets a small nudge. The shared pieces are in `core/widgets/motion/`, with no new package |
 | 2026-12-30 | Step 4.9, batch 2: the next question slides in while Pompon stays, and new words and reviews are a deck of cards. New words are now white cards on blue |
+| 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
