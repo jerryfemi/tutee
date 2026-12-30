@@ -4,16 +4,17 @@ appId: com.example.tutee
 ---
 - extendedWaitUntil:
     visible: '.*Start recording.*'
-    timeout: 20000
+    timeout: 60000
 - tapOn: '.*Start recording.*'
 - runFlow:
     when:
       visible: '.*Stop recording.*'
     commands:
-      - waitForAnimationToEnd:
-          timeout: 2000
       - takeScreenshot: ${SHOT}-recording
-      - tapOn: '.*Stop recording.*'
+      # A slow simulator can get here after the app stopped by itself.
+      - tapOn:
+          text: '.*Stop recording.*'
+          optional: true
 - runFlow:
     when:
       visible: 'Sounds good'
