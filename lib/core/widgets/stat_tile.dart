@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
+import 'motion/count_up.dart';
 
-/// One result, such as "92%" over "right first time".
+/// One result, such as "92%" over "right first time". The number counts up.
 class StatTile extends StatelessWidget {
   const StatTile({super.key, required this.value, required this.label});
 
@@ -25,7 +26,7 @@ class StatTile extends StatelessWidget {
           children: [
             FittedBox(
               fit: BoxFit.scaleDown,
-              child: Text(
+              child: CountUp(
                 value,
                 style: AppText.heading2.copyWith(color: AppColors.successText),
               ),
