@@ -6,12 +6,13 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import '../../app/theme.dart';
 import 'bottom_panel.dart';
 import 'fill_or_scroll.dart';
+import 'motion/flight_area.dart';
 import 'two_halves.dart';
 
 /// The shape of a lesson: something to look at, and a white panel to act on.
 ///
 /// The panel sits along the bottom, near the thumb. On a wide screen it is a
-/// card on the right.
+/// card on the right. Things can fly from one to the other (see Flight).
 class StageAndPanel extends HookWidget {
   const StageAndPanel({
     super.key,
@@ -49,28 +50,30 @@ class StageAndPanel extends HookWidget {
     final panel = KeyedSubtree(key: panelKey, child: this.panel);
 
     if (beside) {
-      return TwoHalves(
-        left: stage,
-        right: Container(
-          width: double.infinity,
-          clipBehavior: Clip.antiAlias,
-          decoration: BoxDecoration(
-            color: AppColors.surface,
-            borderRadius: BorderRadius.circular(AppRadius.xl),
-            boxShadow: AppShadows.float,
-          ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Flexible(
-                child: SingleChildScrollView(
-                  padding: EdgeInsets.all(ScreenSize.of(context).gutter),
-                  child: panel,
+      return FlightArea(
+        child: TwoHalves(
+          left: stage,
+          right: Container(
+            width: double.infinity,
+            clipBehavior: Clip.antiAlias,
+            decoration: BoxDecoration(
+              color: AppColors.surface,
+              borderRadius: BorderRadius.circular(AppRadius.xl),
+              boxShadow: AppShadows.float,
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Flexible(
+                  child: SingleChildScrollView(
+                    padding: EdgeInsets.all(ScreenSize.of(context).gutter),
+                    child: panel,
+                  ),
                 ),
-              ),
-              if (feedback case final feedback?) _Feedback(child: feedback),
-            ],
+                if (feedback case final feedback?) _Feedback(child: feedback),
+              ],
+            ),
           ),
         ),
       );
@@ -89,27 +92,29 @@ class StageAndPanel extends HookWidget {
           children: [
             Expanded(
               child: FillOrScroll(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Expanded(
-                      child: SafeArea(
-                        bottom: false,
-                        child: Padding(
-                          padding: EdgeInsets.symmetric(horizontal: side),
-                          child: stage,
+                child: FlightArea(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(
+                        child: SafeArea(
+                          bottom: false,
+                          child: Padding(
+                            padding: EdgeInsets.symmetric(horizontal: side),
+                            child: stage,
+                          ),
                         ),
                       ),
-                    ),
-                    BottomPanel(
-                      side: side,
-                      child: SafeArea(
-                        top: false,
-                        bottom: feedback == null,
-                        child: panel,
+                      BottomPanel(
+                        side: side,
+                        child: SafeArea(
+                          top: false,
+                          bottom: feedback == null,
+                          child: panel,
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
             ),
