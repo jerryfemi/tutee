@@ -21,9 +21,17 @@ class CourseMap {
     final byId = {for (final unit in written) unit.id: unit};
     bool isDone(UnitSummary unit) => byId[unit.id]?.isDoneIn(progress) ?? false;
 
-    final current = syllabus.levels
-        .expand((level) => level.units)
-        .where((unit) => !isDone(unit))
+    final units = [for (final level in syllabus.levels) ...level.units];
+    bool isWritten(UnitSummary unit) =>
+        byId[unit.id]?.lessons.isNotEmpty ?? false;
+    final lastWritten = units.lastIndexWhere(isWritten);
+    final skipped = {
+      for (final unit in units.take(lastWritten + 1))
+        if (!isWritten(unit)) unit.id,
+    };
+
+    final current = units
+        .where((unit) => !isDone(unit) && !skipped.contains(unit.id))
         .firstOrNull;
     final levels = [
       for (final level in syllabus.levels)
@@ -39,6 +47,7 @@ class CourseMap {
                   _ => CourseState.later,
                 },
                 words: byId[unit.id]?.allItems.length ?? 0,
+                isSkipped: skipped.contains(unit.id),
               ),
           ],
         ),
@@ -66,7 +75,7 @@ class CourseMap {
   /// Units still to do before [target] opens.
   int unitsBefore(LevelProgress target) => levels
       .take(max(0, levels.indexOf(target)))
-      .fold(0, (sum, l) => sum + l.units.length - l.unitsDone);
+      .fold(0, (sum, l) => sum + l.unitsLeft);
 }
 
 class LevelProgress {
@@ -78,7 +87,7 @@ class LevelProgress {
   CefrLevel get code => summary.level;
 
   CourseState get state => switch (this) {
-    _ when units.every((u) => u.state == CourseState.done) => CourseState.done,
+    _ when unitsLeft == 0 => CourseState.done,
     _ when now != null => CourseState.now,
     _ => CourseState.later,
   };
@@ -88,6 +97,10 @@ class LevelProgress {
       units.where((u) => u.state == CourseState.now).firstOrNull;
 
   int get unitsDone => units.where((u) => u.state == CourseState.done).length;
+
+  int get unitsLeft => units
+      .where((u) => u.state != CourseState.done && !u.isSkipped)
+      .length;
 
   int get wordsLearned => units
       .where((u) => u.state == CourseState.done)
@@ -99,13 +112,22 @@ class LevelProgress {
 }
 
 class UnitProgress {
-  const UnitProgress(this.summary, this.state, {required this.words});
+  const UnitProgress(
+    this.summary,
+    this.state, {
+    required this.words,
+    this.isSkipped = false,
+  });
 
   final UnitSummary summary;
   final CourseState state;
 
   /// How many words and phrases it teaches. 0 until it is written.
   final int words;
+
+  /// Not written yet, while units after it are, such as a practice exam. The
+  /// learner goes past it.
+  final bool isSkipped;
 }
 
 extension UnitDone on Unit {
