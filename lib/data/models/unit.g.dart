@@ -44,6 +44,9 @@ const _$CefrLevelEnumMap = {
 _Lesson _$LessonFromJson(Map<String, dynamic> json) => _Lesson(
   id: json['id'] as String,
   title: json['title'] as String,
+  kind:
+      $enumDecodeNullable(_$LessonKindEnumMap, json['kind']) ??
+      LessonKind.words,
   items: (json['items'] as List<dynamic>)
       .map((e) => LessonItem.fromJson(e as Map<String, dynamic>))
       .toList(),
@@ -62,9 +65,15 @@ _Lesson _$LessonFromJson(Map<String, dynamic> json) => _Lesson(
 Map<String, dynamic> _$LessonToJson(_Lesson instance) => <String, dynamic>{
   'id': instance.id,
   'title': instance.title,
+  'kind': _$LessonKindEnumMap[instance.kind]!,
   'items': instance.items.map((e) => e.toJson()).toList(),
   'exercises': instance.exercises.map((e) => e.toJson()).toList(),
   'phaseSizes': instance.phaseSizes,
   'topic': ?instance.topic,
   'outcome': ?instance.outcome,
+};
+
+const _$LessonKindEnumMap = {
+  LessonKind.words: 'words',
+  LessonKind.sound: 'sound',
 };

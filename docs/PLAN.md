@@ -88,8 +88,9 @@ lib/
     srs/due_cards.dart      What to review now, and when more comes
     srs/review_session.dart One sitting of reviews
     srs/lesson_cards.dart   Turns a finished lesson into review cards
-    course/                 The next lesson, the learner's place on the road, and
-                            how long lessons and the next level take
+    course/                 The next lesson, what lessons are called, the learner's
+                            place on the road, and how long lessons and the next
+                            level take
     practice/               What can be practised, Pompon's pick, and one session
     today_plan.dart         What is on today's plan
     reminder_plan.dart      Which reminders to send, and when
@@ -250,7 +251,7 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 Units 1 to 5 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -275,7 +276,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Still to do:** the games in Lesson 5, and the unit check.
 - [ ] **5.6c The rest of A1.** Units 3 to 10, in the order of CURRICULUM.md.
   - **Written:** Units 3 to 10. A French speaker must check them.
-  - **Still to do:** for each unit the games in Lesson 5, the unit check, and the recordings of Units 6 to 10 (5.2). Then the practice exam (Unit 11), which needs its own design.
+  - **Still to do:** for each unit the games in Lesson 5 and the unit check. Then the practice exam (Unit 11), which needs its own design.
   - **Tests go through every unit in `syllabus.json`** (`test/support/written_units.dart`), so a new unit is checked and played once it is listed.
 - [ ] **5.6d A2.** In the order of CURRICULUM.md.
   - **Written:** every teaching unit. A French speaker must check them.
@@ -293,10 +294,10 @@ Proves the lesson format before writing 50 more units in it.
   - **Written:** every teaching unit. A French speaker must check them.
   - **Still to do:** the same as for A1 in 5.6c.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
-- [ ] **5.7b Nasal sound stops.** *Proposal, waiting for Oyindamola's yes. Don't build it before that.* Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
-  - **Stops 1 and 2 don't need the backend.** Stops 3 to 5 are written with their units.
-  - **The app needs:** the `soundAlike` screen (moved forward from 5.7), with a recording for each option so both can be played; a kind of lesson with 15-20 drills in four parts, and its own rules in `test/lesson_rules_test.dart`; and pair words that don't become review cards.
-  - **Recordings:** in Pompon's voice, once Oyindamola is happy with it. Listen to every pair: if *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
+- [ ] **5.7b Nasal sound stops.** Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
+  - **Built:** stops 1 (*on*) and 2 (*in*), the `soundAlike` drill and the `soundCard`. A lesson with `"kind": "sound"` has four parts and its own rules in `test/lesson_rules_test.dart`.
+  - **On hold until Oyindamola says yes:** stops 3 to 5, `soundAlike` in later warm-ups, and one way to write nasal sounds in the guides.
+  - **Recorded:** both stops have Pompon's voice (5.2). *Still to do: a French speaker listens to every pair.* If *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
   - **Telling the learner which sound they said** needs more than Azure. For French it [gives scores without naming the sounds](https://learn.microsoft.com/en-ca/azure/ai-services/speech-service/how-to-pronunciation-assessment). Test a second candidate beside it in 5.4: [wav2vec2-french-phonemizer](https://huggingface.co/Cnam-LMSSC/wav2vec2-french-phonemizer), free (MIT), which writes down the sounds it hears, nasal vowels included. *Its published results are on French speech in general, not on learners, and it would run on our own server, which costs something.*
   - **The test for both:** the pairs said well and said wrong, by several people, West African accents included. Suggested pass mark: a good take is called wrong at most 1 time in 20. Until one passes, the learner judges by ear.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
@@ -444,6 +445,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
 | 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
 | 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
+| 2026-12-30 | Step 5.7b started: the first two sound stops, *on* and *in*, with a sound card and the sound-alikes drill. In every lesson, "odd one out" and "Hear it" now use Pompon's recordings where there is one |
 | 2026-12-29 | Step 5.6c: A1 Units 3 to 5 are written and open. The lesson tests find the written units by themselves |
 | 2026-12-29 | Step 5.6c: A1 Units 6 to 10 are written and open |
 | 2026-12-29 | Step 5.6d: A2 is written and open, except its practice exam |
@@ -458,3 +460,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | GitHub can film the app: it taps through the welcome, part of Lesson 1 and the four tabs on an iPhone simulator and an Android emulator (`.github/workflows/simulators.yml`, `.maestro/`). When those screens change their words, the steps change too |
 | 2026-12-30 | The tour comes right after the welcome and ends at the first lesson, "Start here". Lesson 1 no longer stops after the new words |
 | 2026-12-30 | Pompon shows in the Android films: they start the app from `tool/simulator/main.dart`, where Flutter draws him, because Rive's own renderer draws nothing on the emulator. Phones are unchanged. Films are only recorded by hand, with "Run workflow" |
+| 2026-12-30 | A1 Units 6 to 10 have Pompon's voice (5.2), so all of A1 is recorded. Every clip was checked for noise before the first word and after the last one, and five earlier clips lost a tiny sound before the word. The 23 lines of the first two nasal sound stops (5.7b) are recorded too |

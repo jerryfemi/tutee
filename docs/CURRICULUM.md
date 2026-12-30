@@ -20,6 +20,7 @@ Every exercise in the app is one of these types. The `id` is the name used in th
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
 | `wordCard` | **Word card**: French, English, Pompon says it, example sentence | First exposure | *Pourquoi* = why. *Pourquoi tu ris ?* | model |
+| `soundCard` | **Sound card**: what the mouth does for one sound. Only in sound stops | First exposure | *on*, as in *bon* | built |
 | `shadowing` | **Shadowing**: repeat right after Pompon, copying rhythm and melody | Pronunciation, intonation | Questions go **up** at the end | model |
 
 ### Hear and recognise
@@ -28,7 +29,7 @@ Every exercise in the app is one of these types. The `id` is the name used in th
 |---|---|---|---|---|
 | `listenAndChoose` | **Listen and pick**: hear French, choose the meaning or the words | Listening | Hear *quand*, pick "when" | model |
 | `speedRound` | **Word flash**: words flash up, tap the meaning within 3 seconds. Streak bonus for fast correct answers | Fast recall, fun | *jamais* → "never" in under 3 s | model |
-| `soundAlike` | **Sound-alikes**: two words that sound the same or close; hear a sentence, pick which one | Fine listening | *où* (where) vs *ou* (or); *qui* vs *quoi* | model |
+| `soundAlike` | **Sound-alikes**: two words that sound the same or close; hear one, pick which. Then each can be heard again | Fine listening | *bon* vs *beau*; *qui* vs *quoi* | built |
 | `dictation` | **Dictation**: hear it, type it | Listening + spelling | *Pourquoi tu ris ?* | model |
 | `oddOneOut` | **Odd one out**: which word doesn't belong? | Grouping, meaning | *comment, pourquoi, toujours, où* → *toujours* | model |
 
@@ -328,24 +329,24 @@ These run alongside the units and feed the review deck.
 | **Slang and informal French** | A2–B2 | ~150 expressions | Each card: slang, meaning, formal version, when it's OK to use | planned |
 | **Themed word packs** | A1–B2 | ~30 words each | Food, travel, work, tech, emotions, body and health, money | planned |
 | **False friends** | A2–B1 | ~40 pairs | *librairie* = bookshop, *actuellement* = currently | planned |
-| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | planned. Nasal vowels are worked out below, waiting for approval |
+| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | planned. Nasal vowels are worked out below: 2 of 5 stops are written |
 | **Conversation fillers** | A2–B1 | ~25 items | *euh, bon, du coup, en fait, bref, genre* | planned |
 | **Texting and registers** | A2–B1 | ~30 items | *mdr, slt, stp, jsp*; tu vs vous; formal emails | planned |
 | **French around the world** | B1–C2 | ~8 lessons | France, Canada, West and Central Africa: accents and local words | planned |
 | **Exam prep (DELF/DALF)** | A1–C1 | One mock per level | Listening, reading, writing, speaking, timed | planned |
 
-### Nasal vowels: five sound stops (proposal)
+### Nasal vowels: five sound stops
 
-> **Proposal, waiting for Oyindamola's yes.** Nothing here is written, built or recorded yet. A French speaker must check every pair.
+> **Stops 1 and 2 are written.** They have no recordings yet, and a French speaker must check every pair. Stops 3 to 5, the warm-up drills and the new way to write the sounds are on hold until Oyindamola says yes to them.
 
-**The problem.** *Bon* is not "bonn", and it is not *beau*. An English speaker tends to hear and say a vowel plus an n. Today Units 1 and 2 only mention the nose in a few word notes, and nothing practises it.
+**The problem.** *Bon* is not "bonn", and it is not *beau*. An English speaker tends to hear and say a vowel plus an n. Before the stops, Units 1 and 2 only mentioned the nose in a few word notes.
 
-**The idea.** A **sound stop** is a short lesson on one sound: about 5 minutes and 15-20 drills. It sits on the unit page between two normal lessons, one per unit from Unit 1 to Unit 5, and uses words the learner just met.
+**The idea.** A **sound stop** is a short lesson on one sound: about 5 minutes and 15-20 drills (`"kind": "sound"`, id `a1-u01-s1`). It sits on the unit page between two normal lessons, one per unit from Unit 1 to Unit 5, and uses words the learner just met.
 
 | Stop | Where | Sound | Pairs to tell apart | Words they know by then |
 |---|---|---|---|---|
-| 1 | Unit 1, after Lesson 4 | **on**, against *o* | *beau / bon*, *mot / mon*, *dos / don*, *pot / pont* | *bonjour, bonsoir, ils sont* |
-| 2 | Unit 2, after Lesson 3 | **in**, against *è* | *mais / main*, *paix / pain*, *lait / lin*, *fait / faim* | *bien, à bientôt, un, cinq, quinze, vingt* |
+| 1 | Unit 1, after Lesson 4 | **on**, against *o* | *beau / bon*, *pot / pont*, *l'eau / long*, *dos / don* | *bonjour, bonsoir, ils sont* |
+| 2 | Unit 2, after Lesson 3 | **in**, against *è* | *mais / main*, *paix / pain*, *lait / lin*, *trait / train* | *bien, à bientôt, un, cinq, quinze, vingt* |
 | 3 | Unit 3, with nationalities and *un / une* | **When you do hear the n** | *bon / bonne*, *un / une*, *américain / américaine*, *ivoirien / ivoirienne* | *bonne nuit, bonne journée, prénom* |
 | 4 | Unit 4, with family and adjectives | **an**, against *a*, then against *on* | *chat / champ*, *gras / grand*, then *blanc / blond*, *vent / vont* | *enchanté, comment, étudiant, vingt ans, grand, enfant* |
 | 5 | Unit 5, with numbers to 100 | **All three together** | *cent / saint / sont*, *vent / vin / vont*, *banc / bain / bon* | *trente, cinquante, cent, onze, quinze* |
@@ -371,23 +372,25 @@ These run alongside the units and feed the review deck.
 
 | Part | Drills | What happens |
 |---|---|---|
-| 1. Hear | 6 | One card about the mouth, then `soundAlike`: hear *C'est bon*, pick *bon* or *beau* |
+| 1. Hear | 7 | One card about the mouth (`soundCard`), then `soundAlike`: hear *C'est bon*, pick *bon* or *beau* |
 | 2. See | 4 | Sound and spelling: `fillGap` (*b___jour*: *on, an, in*), `oddOneOut` (*pont, bonne, mon*) |
-| 3. Say | 5 | `shadowing`, then `repeatAfterMe`: the plain word, the nasal one, then both |
-| 4. Use | 3 | The sound inside phrases they know: `dictation`, `repeatAfterMe` |
+| 3. Say | 4 | `shadowing`, then `repeatAfterMe`: the plain word, the nasal one, then several |
+| 4. Use | 3 | The sound inside phrases they know: `soundAlike`, `dictation`, `repeatAfterMe` |
 
 - **Listening comes first, and is really checked.** The app knows which word it played, so right and wrong are certain. This works without the backend.
 - **Pairs live in short sentences** where they can: *C'est beau / C'est bon*. It is more natural, and very short words often come out badly when recorded.
 - **After an answer, both words can be played** one after the other.
 - **Pair words are not vocabulary.** *Don* and *lin* show their meaning but don't become review cards.
-- **It comes back.** After a stop, each normal lesson has two `soundAlike` drills on that sound in its warm-up. Five short stops are not enough by themselves.
+- **It has no number** and doesn't count in "4 of 5 lessons". A learner who was past it when it was added isn't sent back, but can open it.
+- **Each speaking drill has a `hint`,** a question to listen for in your own voice: "Does yours stop before the n?"
+- **It comes back** *(on hold).* After a stop, each normal lesson has two `soundAlike` drills on that sound in its warm-up. Five short stops are not enough by themselves.
 - **Speaking can be skipped,** as everywhere else.
 
 **Checking what the learner says**
 1. **Until there is a checker:** they hear Pompon, themselves, then Pompon again, with one thing to listen for: "Does yours end in an n?" The app never calls it right or wrong.
 2. **With a checker (PLAN 5.4):** say what was heard, not only that something was off: "That sounded like *beau*. Let it come through your nose." Only once it passes the test in PLAN 5.7b.
 
-**One way to write the sounds.** The guides now use *an* for *in* (*van*, *byan*), which an English reader says with an n, and both *on* and *ohn* for *on*. Suggested everywhere, also in Units 1 and 2: **oh(n)**, **ah(n)**, **a(n)**, where (n) means "through your nose, don't say the n". So *bonjour* is *boh(n)-ZHOOR* and *bien* is *bya(n)*.
+**One way to write the sounds** *(on hold).* The guides now use *an* for *in* (*van*, *byan*), which an English reader says with an n, and both *on* and *ohn* for *on*. Suggested everywhere, also in Units 1 and 2: **oh(n)**, **ah(n)**, **a(n)**, where (n) means "through your nose, don't say the n". So *bonjour* is *boh(n)-ZHOOR* and *bien* is *bya(n)*.
 
 **What this rests on**
 - [A study of 14 English-speaking learners](https://kuppl.ku.edu/sites/kuppl/files/documents/publications/Robertson%26Jongman%202024%20L2%20French%20perception%20of%20nasal%20vowels.pdf): beginners tend to take a nasal vowel for a vowel plus n. Advanced learners may tell them apart by the vowel itself. Hence stop 3 and the mouth table.
@@ -413,7 +416,7 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 
 | Date | Source | Idea | Where it could go | Used? |
 |---|---|---|---|---|
-| 2026-12-29 | Oyindamola | A lesson for nasal pronunciation, with something that checks what you said | Five sound stops, section 5 | Proposed |
+| 2026-12-29 | Oyindamola | A lesson for nasal pronunciation, with something that checks what you said | Five sound stops, section 5 | Two of five |
 | 2026-12-28 | Oyindamola | Learn through verbs, adjectives and set phrases early | The A1 order in section 4 | Yes, from Unit 2 |
 | 2026-12-23 | Instagram, @lesfritesfolles, "Useful French words" | Question words + *jamais/toujours*, shown as an English/French list, ending with a challenge to answer in the comments | Question words mini-lesson (A1). Teach the full picture: "what" is also *quoi* and *qu'est-ce que*; *quel* changes to *quelle, quels, quelles*. In-app version of "answer in comments" = `interviewPompon` | not yet |
 
@@ -457,3 +460,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | B2 written: 400 items and 2430 exercises. No French speaker has checked them. Three words of the order changed: *si bien que* is taught in place of *de sorte que*, *souligner* in place of *interpréter*, and *emprunter* is left out (*un prêt* is taught). |
 | 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |
 | 2026-12-30 | C2 written: 240 items and 1458 exercises. No French speaker has checked them. The whole course, A1 to C2, now has its teaching lessons. |
+| 2026-12-30 | Sound stops 1 (*on*, Unit 1) and 2 (*in*, Unit 2) written: 18 drills each. *Mot / mon* and *fait / faim* were left out, because they don't fit the same short sentence. |

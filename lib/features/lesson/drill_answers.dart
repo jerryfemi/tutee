@@ -10,6 +10,7 @@ import 'drills/choice_answers.dart';
 import 'drills/fix_answers.dart';
 import 'drills/match_answers.dart';
 import 'drills/odd_one_out_answers.dart';
+import 'drills/sound_alike_answers.dart';
 import 'drills/stand_in_answers.dart';
 import 'drills/typed_answers.dart';
 
@@ -38,22 +39,17 @@ class DrillAnswers extends StatelessWidget {
       MultipleChoiceExercise(:final options) || FillGapExercise(:final options)
           when options.isNotEmpty =>
         ChoiceAnswers(exercise: exercise, options: options, onAnswer: onAnswer),
-      ListenAndChooseExercise(:final options) => Column(
-        children: [
-          ChoiceAnswers(
-            exercise: exercise,
-            options: options,
-            onAnswer: onAnswer,
-          ),
-          if (sound case final sound? when !answered) ...[
-            const SizedBox(height: AppSpace.sm),
-            SoundLink(
-              'Play it slower',
-              sound: sound.copyWith(slow: true),
-              icon: AppIcons.slower,
-            ),
-          ],
-        ],
+      ListenAndChooseExercise(:final options) => _Heard(
+        sound: answered ? null : sound,
+        child: ChoiceAnswers(
+          exercise: exercise,
+          options: options,
+          onAnswer: onAnswer,
+        ),
+      ),
+      SoundAlikeExercise() => _Heard(
+        sound: answered ? null : sound,
+        child: SoundAlikeAnswers(exercise: exercise, onAnswer: onAnswer),
       ),
       OddOneOutExercise() => OddOneOutAnswers(
         exercise: exercise,
@@ -75,5 +71,31 @@ class DrillAnswers extends StatelessWidget {
         onAnswer: onAnswer,
       ),
     };
+  }
+}
+
+/// Answers to something that was heard, with a way to hear it slower.
+class _Heard extends StatelessWidget {
+  const _Heard({required this.sound, required this.child});
+
+  /// Null once it was answered.
+  final FrenchSound? sound;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        child,
+        if (sound case final sound?) ...[
+          const SizedBox(height: AppSpace.sm),
+          SoundLink(
+            'Play it slower',
+            sound: sound.copyWith(slow: true),
+            icon: AppIcons.slower,
+          ),
+        ],
+      ],
+    );
   }
 }

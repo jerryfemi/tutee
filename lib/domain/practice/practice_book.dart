@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import '../../data/models/models.dart';
+import '../course/lesson_name.dart';
 import '../course/lesson_time.dart';
 import '../srs/due_cards.dart';
 import 'practice_drill.dart';
@@ -40,11 +41,12 @@ class PracticeBook {
       if (progress.completedLessonIds.contains(lesson.id)) lesson,
   ];
 
-  /// Word cards are for meeting a word, so they stay out.
+  /// Word and sound cards are for meeting something, so they stay out.
   List<PracticeDrill> _drillsOf(Iterable<Lesson> lessons) => [
     for (final lesson in lessons)
       for (final exercise in lesson.exercises)
-        if (exercise is! WordCardExercise) _labels.label(exercise),
+        if (exercise is! WordCardExercise && exercise is! SoundCardExercise)
+          _labels.label(exercise),
   ];
 
   /// Nothing was learned yet.
@@ -86,11 +88,11 @@ class PracticeBook {
     if (theme == PracticeTheme.mistakes || isOpen(theme)) return null;
     final learned = [..._finishedLessons];
     for (final unit in _units) {
-      for (final (i, lesson) in unit.lessons.indexed) {
+      for (final lesson in unit.numberedLessons) {
         if (learned.contains(lesson)) continue;
         learned.add(lesson);
         if (_pick(_drillsOf(learned), theme).length >= fewest) {
-          return (unit: unit, number: i + 1);
+          return (unit: unit, number: unit.numberOf(lesson));
         }
       }
     }

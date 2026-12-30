@@ -1,14 +1,12 @@
 import 'package:flutter/material.dart';
 
 import '../../../app/theme.dart';
-import '../../../core/icons/app_icons.dart';
 import '../../../core/services/sound.dart';
-import '../../../core/text/french_text.dart';
 import '../../../core/widgets/example_card.dart';
-import '../../../core/widgets/speaker_button.dart';
 import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/stage_and_panel.dart';
 import '../../../data/models/models.dart';
+import 'blue_word.dart';
 
 /// Meeting a word: big and out loud on blue, its meaning and an example in the
 /// panel.
@@ -29,54 +27,15 @@ class WordCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final sound = FrenchSound(item.french, asset: item.audio);
-
     return StageAndPanel(
       stageAlignment: MainAxisAlignment.center,
       stage: [
-        const SizedBox(height: AppSpace.phoneGutter),
-        Container(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpace.lg,
-            vertical: AppSpace.xs,
-          ),
-          decoration: BoxDecoration(
-            color: AppColors.surface,
-            borderRadius: BorderRadius.circular(AppRadius.full),
-          ),
-          child: Text(
-            'New word · $position',
-            style: AppText.label.copyWith(color: AppColors.primaryText),
-          ),
+        BlueWord(
+          tag: 'New word · $position',
+          word: item.french,
+          guide: item.pronunciation,
+          sound: FrenchSound(item.french, asset: item.audio),
         ),
-        const SizedBox(height: AppSpace.sm),
-        // Long phrases shrink to one line instead of breaking.
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          child: Text.rich(
-            TextSpan(
-              text: item.french.withFrenchSpacing,
-              locale: const Locale('fr', 'FR'),
-            ),
-            style: AppText.bigWord.copyWith(color: AppColors.onPrimary),
-          ),
-        ),
-        if (item.pronunciation case final guide?)
-          Text(
-            guide,
-            style: AppText.title.copyWith(color: AppColors.onPrimary),
-            textAlign: TextAlign.center,
-          ),
-        const SizedBox(height: AppSpace.xl),
-        ListenButton(sound, variant: SquishyVariant.onBlue, size: 88),
-        const SizedBox(height: AppSpace.sm),
-        SoundLink(
-          'Slower',
-          sound: sound.copyWith(slow: true),
-          icon: AppIcons.slower,
-          color: AppColors.onPrimary,
-        ),
-        const SizedBox(height: AppSpace.phoneGutter),
       ],
       panel: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

@@ -12,6 +12,7 @@ import '../../core/widgets/status_view.dart';
 import '../../core/widgets/tag.dart';
 import '../../data/models/models.dart';
 import '../../domain/course/course_map.dart';
+import '../../domain/course/lesson_name.dart';
 import '../../domain/course/next_lesson.dart';
 import 'lesson_rows.dart';
 import 'unit_intro.dart';
@@ -68,16 +69,20 @@ class _Lessons extends StatelessWidget {
     void open(Lesson lesson) =>
         context.push('/unit/${unit.id}/lesson/${lesson.id}');
 
-    Widget row(int i, Lesson lesson) => switch (lesson) {
+    Widget row(Lesson lesson) => switch (lesson) {
       _ when progress.completedLessonIds.contains(lesson.id) => DoneLessonRow(
         lesson: lesson,
         onTap: () => open(lesson),
       ),
       _ when lesson == now?.lesson => CurrentLessonCard(
         lesson: lesson,
-        number: i + 1,
+        name: unit.titleOf(lesson),
         run: now!.run,
         onPressed: () => open(lesson),
+      ),
+      _ when unit.isSkipped(lesson, progress) => OpenLessonRow(
+        lesson: lesson,
+        onTap: () => open(lesson),
       ),
       _ => LockedLessonRow(
         lesson: lesson,
@@ -88,7 +93,7 @@ class _Lessons extends StatelessWidget {
                 message:
                     'Finish “${now.lesson.title}” first. '
                     'Each lesson builds on the one before.',
-                continueLabel: 'Go to lesson ${now.number}',
+                continueLabel: 'Go to ${now.name}',
                 onContinue: () => open(now.lesson),
               ),
       ),
@@ -99,7 +104,7 @@ class _Lessons extends StatelessWidget {
       children: [
         for (final (i, lesson) in unit.lessons.indexed) ...[
           if (i > 0) const SizedBox(height: AppSpace.md),
-          row(i, lesson),
+          row(lesson),
         ],
         if (unit.roleplay case final scenario?) ...[
           const SizedBox(height: AppSpace.md),

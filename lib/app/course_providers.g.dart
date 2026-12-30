@@ -100,6 +100,52 @@ final class LessonItemsProvider
 
 String _$lessonItemsHash() => r'176cdfabb34c18245fda1d275a6a40b1adf133f9';
 
+/// Pompon's recording of each word taught, by its French.
+
+@ProviderFor(wordRecordings)
+final wordRecordingsProvider = WordRecordingsProvider._();
+
+/// Pompon's recording of each word taught, by its French.
+
+final class WordRecordingsProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<Map<String, String>>,
+          Map<String, String>,
+          FutureOr<Map<String, String>>
+        >
+    with
+        $FutureModifier<Map<String, String>>,
+        $FutureProvider<Map<String, String>> {
+  /// Pompon's recording of each word taught, by its French.
+  WordRecordingsProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'wordRecordingsProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$wordRecordingsHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<Map<String, String>> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<Map<String, String>> create(Ref ref) {
+    return wordRecordings(ref);
+  }
+}
+
+String _$wordRecordingsHash() => r'b1b9707348cef0184284301b229389d10662e300';
+
 /// Null when every written lesson is done.
 
 @ProviderFor(nextLesson)

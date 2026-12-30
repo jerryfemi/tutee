@@ -18,6 +18,7 @@ class FeedbackPanel extends StatelessWidget {
     required this.onNext,
     this.nextLabel = 'Next',
     this.answer,
+    this.audio,
     this.line,
   });
 
@@ -29,6 +30,9 @@ class FeedbackPanel extends StatelessWidget {
   /// tapped options, or when there isn't one answer, as with matching. It can
   /// be heard too.
   final String? answer;
+
+  /// The answer's recording. Without one, the device's voice says it.
+  final String? audio;
 
   /// A short reason, such as "In French you have an age."
   final String? line;
@@ -149,7 +153,7 @@ class FeedbackPanel extends StatelessWidget {
                               ),
                             ),
                             SpeakerButton(
-                              Sound.french(answer),
+                              Sound.french(answer, asset: audio),
                               label: 'Hear it',
                               color: AppColors.primaryText,
                             ),

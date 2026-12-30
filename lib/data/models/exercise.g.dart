@@ -42,6 +42,30 @@ Map<String, dynamic> _$ShadowingExerciseToJson(ShadowingExercise instance) =>
       'type': instance.$type,
     };
 
+SoundCardExercise _$SoundCardExerciseFromJson(Map<String, dynamic> json) =>
+    SoundCardExercise(
+      id: json['id'] as String,
+      title: json['title'] as String,
+      french: json['french'] as String,
+      steps: (json['steps'] as List<dynamic>).map((e) => e as String).toList(),
+      audio: json['audio'] as String?,
+      itemId: json['itemId'] as String?,
+      hint: json['hint'] as String?,
+      $type: json['type'] as String?,
+    );
+
+Map<String, dynamic> _$SoundCardExerciseToJson(SoundCardExercise instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'title': instance.title,
+      'french': instance.french,
+      'steps': instance.steps,
+      'audio': ?instance.audio,
+      'itemId': ?instance.itemId,
+      'hint': ?instance.hint,
+      'type': instance.$type,
+    };
+
 ListenAndChooseExercise _$ListenAndChooseExerciseFromJson(
   Map<String, dynamic> json,
 ) => ListenAndChooseExercise(
@@ -93,12 +117,10 @@ Map<String, dynamic> _$SpeedRoundExerciseToJson(SpeedRoundExercise instance) =>
 SoundAlikeExercise _$SoundAlikeExerciseFromJson(Map<String, dynamic> json) =>
     SoundAlikeExercise(
       id: json['id'] as String,
-      french: json['french'] as String,
       answer: json['answer'] as String,
       options: (json['options'] as List<dynamic>)
-          .map((e) => e as String)
+          .map((e) => SoundOption.fromJson(e as Map<String, dynamic>))
           .toList(),
-      audio: json['audio'] as String?,
       itemId: json['itemId'] as String?,
       hint: json['hint'] as String?,
       $type: json['type'] as String?,
@@ -107,10 +129,8 @@ SoundAlikeExercise _$SoundAlikeExerciseFromJson(Map<String, dynamic> json) =>
 Map<String, dynamic> _$SoundAlikeExerciseToJson(SoundAlikeExercise instance) =>
     <String, dynamic>{
       'id': instance.id,
-      'french': instance.french,
       'answer': instance.answer,
-      'options': instance.options,
-      'audio': ?instance.audio,
+      'options': instance.options.map((e) => e.toJson()).toList(),
       'itemId': ?instance.itemId,
       'hint': ?instance.hint,
       'type': instance.$type,
@@ -602,6 +622,21 @@ Map<String, dynamic> _$DetectiveExerciseToJson(DetectiveExercise instance) =>
       'itemId': ?instance.itemId,
       'hint': ?instance.hint,
       'type': instance.$type,
+    };
+
+_SoundOption _$SoundOptionFromJson(Map<String, dynamic> json) => _SoundOption(
+  word: json['word'] as String,
+  english: json['english'] as String,
+  french: json['french'] as String,
+  audio: json['audio'] as String?,
+);
+
+Map<String, dynamic> _$SoundOptionToJson(_SoundOption instance) =>
+    <String, dynamic>{
+      'word': instance.word,
+      'english': instance.english,
+      'french': instance.french,
+      'audio': ?instance.audio,
     };
 
 _ChatLine _$ChatLineFromJson(Map<String, dynamic> json) => _ChatLine(

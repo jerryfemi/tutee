@@ -17,7 +17,9 @@ part 'exercise.g.dart';
 /// }
 /// ```
 ///
-/// Shared by all: [id], [itemId] (the lesson item it practises) and [hint].
+/// Shared by all: [id], [itemId] (the lesson item it practises) and [hint]. In
+/// a speaking drill, the hint is what the learner should listen for in their
+/// own voice.
 /// The live role-play isn't here: it belongs to the unit (RoleplayScenario).
 @Freezed(unionKey: 'type')
 sealed class Exercise with _$Exercise {
@@ -38,6 +40,20 @@ sealed class Exercise with _$Exercise {
     String? itemId,
     String? hint,
   }) = ShadowingExercise;
+
+  /// How to make the sound [title], such as "on". Pompon says [french], a word
+  /// that has it. Starts a sound stop.
+  const factory Exercise.soundCard({
+    required String id,
+    required String title,
+    required String french,
+
+    /// What the mouth does, in order.
+    required List<String> steps,
+    String? audio,
+    String? itemId,
+    String? hint,
+  }) = SoundCardExercise;
 
   // ---- Hear and recognise -------------------------------------------------------
 
@@ -66,13 +82,14 @@ sealed class Exercise with _$Exercise {
     String? hint,
   }) = SpeedRoundExercise;
 
-  /// Two words that sound alike: hear [french], pick which one was used.
+  /// Words that sound alike: hear the line of [answer], pick which word it had.
+  /// Afterwards every option can be heard, to compare them.
   const factory Exercise.soundAlike({
     required String id,
-    required String french,
+
+    /// The [SoundOption.word] that is said.
     required String answer,
-    required List<String> options,
-    String? audio,
+    required List<SoundOption> options,
     String? itemId,
     String? hint,
   }) = SoundAlikeExercise;
@@ -289,6 +306,23 @@ sealed class Exercise with _$Exercise {
 
   factory Exercise.fromJson(Map<String, dynamic> json) =>
       _$ExerciseFromJson(json);
+}
+
+/// One of the words in a [SoundAlikeExercise].
+@freezed
+abstract class SoundOption with _$SoundOption {
+  const factory SoundOption({
+    required String word,
+    required String english,
+
+    /// What Pompon says for it: the word, or a short line that has it. The
+    /// other options say the same line with their own word.
+    required String french,
+    String? audio,
+  }) = _SoundOption;
+
+  factory SoundOption.fromJson(Map<String, dynamic> json) =>
+      _$SoundOptionFromJson(json);
 }
 
 /// One message in a [ChatFillExercise].

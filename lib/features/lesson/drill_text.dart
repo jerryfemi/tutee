@@ -3,9 +3,11 @@ import '../../data/models/models.dart';
 /// The line above Pompon's question, naming the drill.
 String drillLabel(Exercise exercise) => switch (exercise) {
   WordCardExercise() => 'New word',
+  SoundCardExercise() => 'New sound',
   ShadowingExercise() => 'Say it with Pompon',
   MultipleChoiceExercise() => 'Pick one',
   ListenAndChooseExercise(:final prompt) => prompt,
+  SoundAlikeExercise() => 'Which one do you hear?',
   OddOneOutExercise() => 'Odd one out',
   MatchExercise() => 'Match pairs',
   DictationExercise() => 'Write what you hear',
@@ -25,6 +27,11 @@ String drillLabel(Exercise exercise) => switch (exercise) {
       ListenAndChooseExercise(:final french, :final answer, :final audio) => (
         french ?? answer,
         audio,
+      ),
+      SoundCardExercise(:final french, :final audio) => (french, audio),
+      SoundAlikeExercise(:final options, :final answer) => (
+        options.firstWhere((o) => o.word == answer).french,
+        options.firstWhere((o) => o.word == answer).audio,
       ),
       DictationExercise(:final answer, :final audio) => (answer, audio),
       ShadowingExercise() || RepeatAfterMeExercise() => spokenLine(exercise!),
@@ -67,6 +74,8 @@ String? drillReason(Exercise exercise, LessonItem? item, AnswerGrade grade) =>
     switch (exercise) {
       OddOneOutExercise(why: final why?) => why,
       FixTheMistakeExercise(:final why) => why,
+      // What each word means is on its tile by then.
+      SoundAlikeExercise() => null,
       _ when !exercise.isTapped || item == null => null,
       _ when grade.passes => '${item.french} · ${item.english}',
       _ => ['${item.french} · ${item.english}', ?item.note].join('\n'),

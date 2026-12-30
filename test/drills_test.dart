@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/services/sound.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/option_tile.dart';
+import 'package:tutee/core/widgets/speaker_button.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/features/lesson/drills/build_answers.dart';
 import 'package:tutee/features/lesson/drills/fix_answers.dart';
@@ -134,6 +136,34 @@ void main() {
       expect(stateOf(tester, 'Bonne'), OptionTileState.correct);
       expect(find.text('Bon'), findsNothing);
     });
+  });
+
+  testWidgets('odd one out: a word Pompon has recorded is in his voice', (
+    tester,
+  ) async {
+    await showDrill(
+      tester,
+      recordings: {'Salut': 'salut.mp3'},
+      (onAnswer) => OddOneOutAnswers(
+        exercise: const OddOneOutExercise(
+          id: 'o',
+          options: ['Toi', 'Salut'],
+          answer: 'Toi',
+        ),
+        onAnswer: onAnswer,
+      ),
+    );
+    await tester.pump();
+    final sounds = tester
+        .widgetList<SpeakerButton>(find.byType(SpeakerButton))
+        .map((button) => button.sound);
+    expect(
+      sounds,
+      unorderedEquals(const [
+        Sound.french('Toi'),
+        Sound.french('Salut', asset: 'salut.mp3'),
+      ]),
+    );
   });
 
   testWidgets('odd one out: listening to a word does not pick it', (

@@ -79,7 +79,7 @@ class _Practice extends ConsumerWidget {
             : 'Finish $lesson, then practise ${theme.object} here any time.',
         continueLabel: next == null
             ? 'Go to the road'
-            : 'Go to lesson ${next.number}',
+            : 'Go to ${next.name}',
         onContinue: () =>
             next == null ? context.go('/road') : context.push(next.path),
         lookLabel: 'Practise ${instead.object}',

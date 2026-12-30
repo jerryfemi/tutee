@@ -12,6 +12,7 @@ import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/stage_and_panel.dart';
 import '../../../core/widgets/tag.dart';
 import '../../../data/models/models.dart';
+import '../../../domain/course/lesson_name.dart';
 import '../../../domain/course/lesson_time.dart';
 import 'lesson_fact.dart';
 import 'lesson_words.dart';
@@ -124,8 +125,9 @@ class _About extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(
-          'Lesson ${unit.lessons.indexOf(lesson) + 1} of '
-          '${unit.lessons.length}',
+          lesson.isSoundStop
+              ? 'Sound stop'
+              : '${unit.titleOf(lesson)} of ${unit.numberedLessons.length}',
           style: AppText.label.copyWith(color: AppColors.primaryText),
         ),
         Semantics(

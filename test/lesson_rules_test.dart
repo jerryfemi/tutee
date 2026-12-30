@@ -20,7 +20,14 @@ void main() {
       final byNow = {...taught};
       group(lesson.id, () {
         _everyLesson(lesson, taught: byNow);
-        lesson.items.isEmpty ? _review(unit, lesson) : _newWords(lesson);
+        switch (lesson) {
+          case Lesson(isSoundStop: true):
+            _soundStop(lesson);
+          case Lesson(items: []):
+            _review(unit, lesson);
+          default:
+            _newWords(lesson);
+        }
       });
     }
   }
@@ -39,16 +46,18 @@ void main() {
   });
 }
 
-/// What holds for a lesson with new words and for a review.
+/// What holds for a lesson with new words, a review and a sound stop.
 void _everyLesson(Lesson lesson, {required Set<String> taught}) {
   final drills = lesson.exercises;
 
-  test('has 30-60 exercises', () {
-    expect(drills.length, inInclusiveRange(30, 60));
+  final (fewest, most, phases) = lesson.isSoundStop ? (15, 20, 4) : (30, 60, 6);
+
+  test('has $fewest-$most exercises', () {
+    expect(drills.length, inInclusiveRange(fewest, most));
   });
 
-  test('its six phases cover every exercise', () {
-    expect(lesson.phaseSizes, hasLength(6));
+  test('its $phases phases cover every exercise', () {
+    expect(lesson.phaseSizes, hasLength(phases));
     // An empty part would never fill up on the progress bar.
     expect(lesson.phaseSizes, everyElement(isPositive));
     expect(lesson.phaseSizes.reduce((a, b) => a + b), drills.length);
@@ -88,6 +97,11 @@ void _everyLesson(Lesson lesson, {required Set<String> taught}) {
             hasLength(1),
             reason: e.id,
           );
+        case SoundAlikeExercise(:final options, :final answer):
+          final words = {for (final o in options) o.word};
+          expect(words, hasLength(options.length), reason: e.id);
+          expect(words, contains(answer), reason: e.id);
+          expect(options.length, greaterThan(1), reason: e.id);
         case BuildSentenceExercise(:final tiles):
           // The tiles make the answer, with none missing or left over.
           for (final answer in e.correctAnswers) {
@@ -197,6 +211,49 @@ void _review(Unit unit, Lesson lesson) {
   });
 }
 
+/// A short lesson on one sound (docs/CURRICULUM.md, section 5).
+void _soundStop(Lesson lesson) {
+  final drills = lesson.exercises;
+
+  test('starts with how to make the sound, once', () {
+    expect(drills.whereType<SoundCardExercise>(), [drills.first]);
+  });
+
+  test('its words stay out of review', () {
+    expect(lesson.items, isEmpty);
+  });
+
+  test('listens, then speaks, 4 times or more each', () {
+    final heard = [
+      for (final (i, e) in drills.indexed)
+        if (e is SoundAlikeExercise) i,
+    ];
+    final said = [
+      for (final (i, e) in drills.indexed)
+        if (e.isSpoken) i,
+    ];
+    expect(heard.length, greaterThanOrEqualTo(4));
+    expect(said.length, greaterThanOrEqualTo(4));
+    expect(heard.first, lessThan(said.first));
+  });
+
+  // Or tapping the word with the sound would always be right.
+  test('the plain word is the right answer too', () {
+    final pairs = <String, Set<String>>{};
+    for (final e in drills.whereType<SoundAlikeExercise>()) {
+      final words = [for (final o in e.options) o.word]..sort();
+      pairs.putIfAbsent(words.join(' '), () => {}).add(e.answer);
+    }
+    expect(pairs.values.where((heard) => heard.length > 1), isNotEmpty);
+  });
+
+  test('every line to say has something to listen for', () {
+    for (final e in drills.where((e) => e.isSpoken)) {
+      expect(e.hint, isNotEmpty, reason: e.id);
+    }
+  });
+}
+
 /// Every recording the unit names, with the French it says.
 Iterable<(String, String)> _recordings(Unit unit) sync* {
   for (final lesson in unit.lessons) {
@@ -205,6 +262,12 @@ Iterable<(String, String)> _recordings(Unit unit) sync* {
     }
     for (final e in lesson.exercises) {
       if (e is WordCardExercise) continue;
+      if (e case SoundAlikeExercise(:final options)) {
+        for (final SoundOption(:french, :audio) in options) {
+          if (audio != null) yield (audio, french);
+        }
+        continue;
+      }
       if (drillSound(e, null) case (final french, final audio?)) {
         yield (audio, french);
       }
