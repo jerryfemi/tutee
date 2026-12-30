@@ -21,5 +21,13 @@ fi
 
 find "$raw" -name '*.mp4' -exec cp {} "$out/" \;
 find "$raw" -name '*.png' -exec cp {} "$out/pictures/" \;
+
+# The iPhone's film is very large. A Mac can make it smaller by itself.
+film=$out/tutee-$name.mp4
+if [ -f "$film" ] && command -v avconvert >/dev/null; then
+  avconvert --preset Preset1920x1080 --source "$film" --output "$out/small.mp4" \
+    && mv "$out/small.mp4" "$film"
+  rm -f "$out/small.mp4"
+fi
 ls -lR "$out"
 exit "$status"
