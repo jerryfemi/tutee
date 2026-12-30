@@ -101,6 +101,11 @@ abstract final class AppMotion {
   /// Something travelling to its new place, such as a word into a sentence.
   static const fly = Duration(milliseconds: 340);
   static const settle = Cubic(0.3, 0.1, 0.2, 1);
+  /// Something new coming in, and the moment between two that come together.
+  static const arrive = Duration(milliseconds: 280);
+  static const arriveStep = Duration(milliseconds: 45);
+  /// One card leaving a deck and the next one stepping forward.
+  static const deal = Duration(milliseconds: 420);
   /// Pompon's jump at a right answer, and the shake of one that isn't.
   static const hop = Duration(milliseconds: 520);
   static const nudge = Duration(milliseconds: 260);
