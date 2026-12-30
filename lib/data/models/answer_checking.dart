@@ -51,6 +51,7 @@ extension ExerciseChecking on Exercise {
     ],
     DetectiveExercise(:final answer) => [answer],
     WordCardExercise() ||
+    SoundCardExercise() ||
     ShadowingExercise() ||
     SpeedRoundExercise() ||
     MatchExercise() ||
@@ -63,7 +64,10 @@ extension ExerciseChecking on Exercise {
   };
 
   /// Cards only show or say something, so there is nothing to get right.
-  bool get isCard => this is WordCardExercise || this is ShadowingExercise;
+  bool get isCard =>
+      this is WordCardExercise ||
+      this is SoundCardExercise ||
+      this is ShadowingExercise;
 
   /// Said out loud. The learner judges it themselves for now, so there is no
   /// feedback after it.
