@@ -64,7 +64,7 @@ class LessonPlayer extends HookConsumerWidget {
     return DrillPlayer(
       lesson: lesson,
       saved: saved,
-      pause: isFirstLesson
+      pause: isFirstLesson && !lesson.isSoundStop
           ? (
               isDue: (run) =>
                   run.isBreakAfter(lesson, phases: _phasesBeforeBreak),
