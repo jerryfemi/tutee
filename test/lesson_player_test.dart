@@ -11,7 +11,6 @@ import 'package:tutee/core/widgets/lesson_progress_bar.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/features/lesson/lesson_screen.dart';
-import 'package:tutee/features/lesson/pause/first_break.dart';
 
 import 'support/lesson_helpers.dart';
 import 'support/written_units.dart';
@@ -75,15 +74,6 @@ void main() {
     }
   }
 
-  /// Answers [e] right, and goes on after the break in a first lesson.
-  Future<void> playOn(WidgetTester tester, Exercise e) async {
-    await playRight(tester, e);
-    if (find.byType(FirstBreak).evaluate().isNotEmpty) {
-      expect(tester.takeException(), isNull, reason: 'break');
-      await tap(tester, 'Keep going');
-    }
-  }
-
   double progress(WidgetTester tester) =>
       tester.widget<LessonProgressBar>(find.byType(LessonProgressBar)).value;
 
@@ -100,7 +90,7 @@ void main() {
     await tap(tester, 'Next');
 
     for (final e in lesson.exercises.skip(1)) {
-      await playOn(tester, e);
+      await playRight(tester, e);
     }
 
     // Everything else is done, so the missed one is back.
@@ -140,7 +130,7 @@ void main() {
         textScale: 1.6,
       );
       for (final e in played.exercises) {
-        await playOn(tester, e);
+        await playRight(tester, e);
         expect(tester.takeException(), isNull, reason: e.id);
       }
       // The two screens after it have to fit too.
