@@ -3,7 +3,7 @@
 The single place that says **what Tutee teaches, how a lesson is built, and what is done**.
 Keep it up to date as content is written: tick boxes, add drill types, drop new ideas into the inbox at the bottom.
 
-- **Goal:** take a complete beginner from A1 to B2, with C1 and C2 for later.
+- **Goal:** take a complete beginner from A1 to C2. A1 to B2 comes first.
 - **How people learn here:** small sets of related words and phrases, met many times in many different drills, spoken out loud from day one, and brought back in review until they stick.
 - **Related files:** `docs/PLAN.md` (build plan), `assets/content/syllabus.json` (unit list the app reads), `assets/content/<level>/unit_XX.json` (lesson content).
 
@@ -267,15 +267,28 @@ About 700-800 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| c1-u01 | Register | Formal and familiar French | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u02 | Idioms | Expressions | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u03 | Academic reading | Summaries | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u04 | Abstract topics | Ethics and ideas | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u05 | Nuance | Advanced connectors | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u06 | Native speed | Radio and podcasts | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u07 | Speeches & meetings | Formal speaking | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u08 | Long writing | Argumentative texts | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u01 | Register | Formal and familiar French | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u02 | Idioms | Expressions | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u03 | Academic reading | Summaries | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u04 | Abstract topics | Ethics and ideas | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u05 | Nuance | Advanced connectors | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u06 | Native speed | Radio and podcasts | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u07 | Speeches & meetings | Formal speaking | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u08 | Long writing | Argumentative texts | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | c1-u09 | DALF C1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each C1 unit.** Later units count on this order. C1 is about choosing the right words for the person, the place and the shade of meaning.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *bosser, piger, se marrer, solliciter* | *t'inquiète*, dropped *ne*, *verlan*; *auriez-vous l'obligeance de*, *je vous saurais gré de* | the same thing said three ways |
+| 2 | *poser un lapin, avoir le cafard, couper les cheveux en quatre* | fixed phrases with animals, food, the body and money | when an idiom fits, and when it doesn't |
+| 3 | *mettre en évidence, étayer, réfuter, synthétiser* | *selon l'auteur*, *il en ressort que*, *à l'inverse* | *une thèse, un ouvrage, un échantillon, un biais* |
+| 4 | *éprouver, incarner un idéal, transgresser, relever de* | *en soi*, *au détriment de*, *dans quelle mesure* | *la conscience, la dignité, le bien et le mal* |
+| 5 | *concéder, en convenir, sous-entendre* | *quoique, quand bien même, étant donné que, si tant est que, ne serait-ce que, de sorte que* | degrees of certainty |
+| 6 | *diffuser, décrocher, zapper* | *du coup, en gros, genre, carrément*; swallowed sounds: *chais pas, t'as, y a* | *un auditeur, une chronique, un reportage* |
+| 7 | *convoquer, trancher, déléguer, rendre hommage* | *je cède la parole à*, *permettez-moi de*, *à l'unanimité* | *l'ordre du jour, un compte rendu, un vœu* |
+| 8 | *plaider, déplorer, inciter, remédier à* | *force est de constater*, *n'en déplaise à*, *il n'en demeure pas moins que* | *une lettre ouverte, une tribune, un paragraphe* |
 
 ### C2: Near-native precision
 
@@ -290,6 +303,17 @@ About varies guided hours in total to reach this level.
 | c2-u05 | Humour | Wordplay and cultural references | [x] | 0 of 5 | [ ] | [ ] |
 | c2-u06 | Near-native writing | Precision and style | [x] | 0 of 5 | [ ] | [ ] |
 | c2-u07 | DALF C2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each C2 unit.** C2 is about reading and hearing everything, and sounding like yourself in French.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *il fut, il eut, il fit, il vint*, to read and not to say | the *passé simple*, *fût-ce*, *ne… point* | how a novel or a tale is told |
+| 2 | *évoquer, suggérer, filer une métaphore* | irony, understatement, repetition, a question that wants no answer | *une litote, un euphémisme, une hyperbole* |
+| 3 | *magasiner, jaser, s'enjailler* | *septante, nonante*, *à tantôt* | words from Quebec, Belgium, Switzerland, the south of France, West and Central Africa |
+| 4 | *plaider coupable, diagnostiquer, prescrire, déployer* | *en vertu de*, *sous réserve de* | law, medicine, technology |
+| 5 | *se moquer, taquiner, charrier* | *au second degré*, *pince-sans-rire* | puns, famous lines, what everyone in France has read or seen |
+| 6 | *peaufiner, élaguer, étoffer* | the exact word instead of *faire, dire, chose, il y a* | rhythm, tone, a voice of your own |
 
 ---
 
@@ -431,3 +455,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | B1 written: 400 items and 2438 exercises. No French speaker has checked them. Two words of the order moved: *améliorer* and *un quartier* are taught in Unit 5, not in Units 7 and 8. |
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B2 (section 4). |
 | 2026-12-29 | B2 written: 400 items and 2430 exercises. No French speaker has checked them. Three words of the order changed: *si bien que* is taught in place of *de sorte que*, *souligner* in place of *interpréter*, and *emprunter* is left out (*un prêt* is taught). |
+| 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |

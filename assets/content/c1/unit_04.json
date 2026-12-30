@@ -1,0 +1,3011 @@
+{
+  "id": "c1-u04",
+  "level": "C1",
+  "number": 4,
+  "title": "Abstract topics",
+  "summary": "Talk about right and wrong, freedom, belief and the limits of science, without getting lost.",
+  "goals": [
+    "Talk about values, duty and conscience",
+    "Discuss an abstract question: dans quelle mesure, en soi",
+    "Explain a dilemma from both sides",
+    "Question something that seems obvious",
+    "Take part in a debate on ethics"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u04-l1",
+      "title": "Right and wrong",
+      "topic": "Values and conscience",
+      "outcome": "You can talk about right, wrong and a hard choice.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "la-morale",
+          "type": "word",
+          "french": "La morale",
+          "english": "Morals / Morality",
+          "pronunciation": "la mo-RAL",
+          "audio": "assets/audio/c1/u04/la_morale.mp3",
+          "note": "La morale d'une fable is its moral. Le moral, masculine, is your spirits!",
+          "exampleFrench": "La morale change avec le temps.",
+          "exampleEnglish": "Morals change with time."
+        },
+        {
+          "id": "la-conscience",
+          "type": "word",
+          "french": "La conscience",
+          "english": "Conscience / Awareness",
+          "pronunciation": "la kohn-SYAHNSS",
+          "audio": "assets/audio/c1/u04/la_conscience.mp3",
+          "note": "Prendre conscience de: to become aware of.",
+          "exampleFrench": "Écoute ta conscience.",
+          "exampleEnglish": "Listen to your conscience."
+        },
+        {
+          "id": "le-bien-et-le-mal",
+          "type": "phrase",
+          "french": "Le bien et le mal",
+          "english": "Good and evil",
+          "pronunciation": "luh BYAN ay luh MAL",
+          "audio": "assets/audio/c1/u04/le_bien_et_le_mal.mp3",
+          "note": "Used as nouns: faire le bien, dire du mal de quelqu'un.",
+          "exampleFrench": "Un enfant apprend le bien et le mal.",
+          "exampleEnglish": "A child learns right and wrong."
+        },
+        {
+          "id": "un-dilemme",
+          "type": "word",
+          "french": "Un dilemme",
+          "english": "A dilemma",
+          "pronunciation": "uhn dee-LEM",
+          "audio": "assets/audio/c1/u04/un_dilemme.mp3",
+          "note": "With two m's, not mn. Two choices, both painful.",
+          "exampleFrench": "Je suis face à un dilemme.",
+          "exampleEnglish": "I'm facing a dilemma."
+        },
+        {
+          "id": "un-principe",
+          "type": "word",
+          "french": "Un principe",
+          "english": "A principle",
+          "pronunciation": "uhn pran-SEEP",
+          "audio": "assets/audio/c1/u04/un_principe.mp3",
+          "note": "En principe: normally, if all goes to plan.",
+          "exampleFrench": "C'est une question de principe.",
+          "exampleEnglish": "It's a matter of principle."
+        },
+        {
+          "id": "la-dignite",
+          "type": "word",
+          "french": "La dignité",
+          "english": "Dignity",
+          "pronunciation": "la dee-nyee-TAY",
+          "audio": "assets/audio/c1/u04/la_dignite.mp3",
+          "note": "The adjective is digne: digne de confiance, trustworthy.",
+          "exampleFrench": "Chacun a droit à la dignité.",
+          "exampleEnglish": "Everyone has a right to dignity."
+        },
+        {
+          "id": "transgresser",
+          "type": "word",
+          "french": "Transgresser",
+          "english": "To break (a rule) / To transgress",
+          "verb": "transgresser",
+          "pronunciation": "trahns-greh-SAY",
+          "audio": "assets/audio/c1/u04/transgresser.mp3",
+          "note": "A law, a rule, a taboo.",
+          "exampleFrench": "Il a transgressé la règle.",
+          "exampleEnglish": "He broke the rule."
+        },
+        {
+          "id": "eprouver",
+          "type": "word",
+          "french": "Éprouver",
+          "english": "To feel / To experience",
+          "verb": "éprouver",
+          "pronunciation": "ay-proo-VAY",
+          "audio": "assets/audio/c1/u04/eprouver.mp3",
+          "note": "A feeling: joy, shame, pity. Une épreuve is an ordeal or a test.",
+          "exampleFrench": "J'éprouve de la pitié pour lui.",
+          "exampleEnglish": "I feel pity for him."
+        },
+        {
+          "id": "la-culpabilite",
+          "type": "word",
+          "french": "La culpabilité",
+          "english": "Guilt",
+          "pronunciation": "la kewl-pa-bee-lee-TAY",
+          "audio": "assets/audio/c1/u04/la_culpabilite.mp3",
+          "note": "The adjective is coupable. Culpabiliser: to feel guilty.",
+          "exampleFrench": "La culpabilité l'empêche de dormir.",
+          "exampleEnglish": "Guilt keeps him awake."
+        },
+        {
+          "id": "la-conscience-tranquille",
+          "type": "phrase",
+          "french": "Avoir la conscience tranquille",
+          "english": "To have a clear conscience",
+          "pronunciation": "a-vwar la kohn-syahnss trahn-KEEL",
+          "audio": "assets/audio/c1/u04/avoir_la_conscience_tranquille.mp3",
+          "note": "Tranquille: the ll is an L here, not a Y.",
+          "exampleFrench": "J'ai la conscience tranquille.",
+          "exampleEnglish": "I have a clear conscience."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u04-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il en ressort que": "What emerges is that",
+            "En l'occurrence": "In this case",
+            "Un raisonnement": "A line of reasoning",
+            "Implicite": "Implied",
+            "Synthétiser": "To bring together",
+            "Un remords": "Remorse"
+          }
+        },
+        {
+          "id": "c1-u04-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the text say, without saying it?",
+          "french": "Le journaliste ne critique pas le ministre. Mais le reproche est implicite, à chaque ligne.",
+          "answer": "The minister is at fault",
+          "options": [
+            "The minister is at fault",
+            "The paper is closing",
+            "The minister is right"
+          ],
+          "itemId": "implicite",
+          "audio": "assets/audio/c1/u04/le_journaliste_ne_critique_pas_le_ministre_mais_le_reproche_est.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e3",
+          "type": "fillGap",
+          "prompt": "Ce texte est trop long. Gardez l'___.",
+          "answer": "essentiel",
+          "options": [
+            "essentiel",
+            "inverse",
+            "occurrence"
+          ],
+          "itemId": "lessentiel"
+        },
+        {
+          "id": "c1-u04-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a man must choose between saving his house and saving his neighbour's dog. What is he facing?",
+          "answer": "Un dilemme",
+          "options": [
+            "Un principe",
+            "Un dilemme",
+            "Un sommaire"
+          ],
+          "itemId": "un-dilemme"
+        },
+        {
+          "id": "c1-u04-l1-e5",
+          "type": "wordCard",
+          "itemId": "la-morale"
+        },
+        {
+          "id": "c1-u04-l1-e6",
+          "type": "shadowing",
+          "french": "La morale",
+          "itemId": "la-morale",
+          "audio": "assets/audio/c1/u04/la_morale.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e7",
+          "type": "wordCard",
+          "itemId": "la-conscience"
+        },
+        {
+          "id": "c1-u04-l1-e8",
+          "type": "wordCard",
+          "itemId": "le-bien-et-le-mal"
+        },
+        {
+          "id": "c1-u04-l1-e9",
+          "type": "shadowing",
+          "french": "Le bien et le mal",
+          "itemId": "le-bien-et-le-mal",
+          "audio": "assets/audio/c1/u04/le_bien_et_le_mal.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-dilemme"
+        },
+        {
+          "id": "c1-u04-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-principe"
+        },
+        {
+          "id": "c1-u04-l1-e12",
+          "type": "shadowing",
+          "french": "Un principe",
+          "itemId": "un-principe",
+          "audio": "assets/audio/c1/u04/un_principe.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e13",
+          "type": "wordCard",
+          "itemId": "la-dignite"
+        },
+        {
+          "id": "c1-u04-l1-e14",
+          "type": "wordCard",
+          "itemId": "transgresser"
+        },
+        {
+          "id": "c1-u04-l1-e15",
+          "type": "shadowing",
+          "french": "Transgresser",
+          "itemId": "transgresser",
+          "audio": "assets/audio/c1/u04/transgresser.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e16",
+          "type": "wordCard",
+          "itemId": "eprouver"
+        },
+        {
+          "id": "c1-u04-l1-e17",
+          "type": "wordCard",
+          "itemId": "la-culpabilite"
+        },
+        {
+          "id": "c1-u04-l1-e18",
+          "type": "shadowing",
+          "french": "La culpabilité",
+          "itemId": "la-culpabilite",
+          "audio": "assets/audio/c1/u04/la_culpabilite.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e19",
+          "type": "wordCard",
+          "itemId": "la-conscience-tranquille"
+        },
+        {
+          "id": "c1-u04-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why does she feel at peace?",
+          "french": "J'ai dit la vérité, même si ça m'a coûté mon poste. J'ai la conscience tranquille.",
+          "answer": "She was honest",
+          "options": [
+            "She slept well",
+            "She was honest",
+            "She has a new job"
+          ],
+          "itemId": "la-conscience-tranquille",
+          "audio": "assets/audio/c1/u04/jai_dit_la_verite_meme_si_ca_ma_coute_mon_poste_jai_la_conscience.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un dilemme": "A dilemma",
+            "La morale": "Morals",
+            "Transgresser": "To break a rule",
+            "Éprouver": "To feel",
+            "La culpabilité": "Guilt"
+          }
+        },
+        {
+          "id": "c1-u04-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne prends jamais l'ascenseur pour un étage : question de principe !\" Why does the person walk?",
+          "answer": "It's a rule of theirs",
+          "options": [
+            "It's a rule of theirs",
+            "They're in a hurry",
+            "The lift is broken"
+          ],
+          "itemId": "un-principe"
+        },
+        {
+          "id": "c1-u04-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the nurse defend?",
+          "french": "Même très malade, même au bout de sa vie, une personne garde sa dignité. Mon travail, c'est ça.",
+          "answer": "People's dignity",
+          "options": [
+            "People's dignity",
+            "The hospital's name",
+            "Her salary"
+          ],
+          "itemId": "la-dignite",
+          "audio": "assets/audio/c1/u04/meme_tres_malade_meme_au_bout_de_sa_vie_une_personne_garde_sa_dignite.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Antigone enterre son frère, alors que le roi l'a interdit.\" What does she do to the law?",
+          "answer": "Elle la transgresse.",
+          "options": [
+            "Elle l'éprouve.",
+            "Elle la vote.",
+            "Elle la transgresse."
+          ],
+          "itemId": "transgresser"
+        },
+        {
+          "id": "c1-u04-l1-e25",
+          "type": "match",
+          "prompt": "Match the noun to its adjective.",
+          "pairs": {
+            "La culpabilité": "coupable",
+            "La dignité": "digne",
+            "La morale": "moral",
+            "La conscience": "conscient"
+          },
+          "itemId": "la-conscience"
+        },
+        {
+          "id": "c1-u04-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he feel for the thief?",
+          "french": "Il m'a tout volé, et pourtant je n'éprouve pas de haine. Plutôt de la tristesse.",
+          "answer": "Sadness",
+          "options": [
+            "Sadness",
+            "Nothing",
+            "Hatred"
+          ],
+          "itemId": "eprouver",
+          "audio": "assets/audio/c1/u04/il_ma_tout_vole_et_pourtant_je_neprouve_pas_de_haine_plutot_de_la.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La pitié",
+            "La joie",
+            "Le bien et le mal",
+            "La honte"
+          ],
+          "answer": "Le bien et le mal",
+          "why": "The others are feelings.",
+          "itemId": "le-bien-et-le-mal"
+        },
+        {
+          "id": "c1-u04-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Rien ne sert de courir ; il faut partir à point.\" What is this line, at the end of a La Fontaine fable?",
+          "answer": "La morale",
+          "options": [
+            "La culpabilité",
+            "La morale",
+            "Le dilemme"
+          ],
+          "itemId": "la-morale"
+        },
+        {
+          "id": "c1-u04-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why can't Paul sleep?",
+          "french": "Il a laissé son collègue être accusé à sa place. Depuis, la culpabilité le ronge.",
+          "answer": "He feels guilty",
+          "options": [
+            "He's in love",
+            "He feels guilty",
+            "He's in pain"
+          ],
+          "itemId": "la-culpabilite",
+          "audio": "assets/audio/c1/u04/il_a_laisse_son_collegue_etre_accuse_a_sa_place_depuis_la_culpabilite.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e30",
+          "type": "fillGap",
+          "prompt": "Partir ou rester ? C'est un vrai ___.",
+          "answer": "dilemme",
+          "options": [
+            "dilemme",
+            "devoir",
+            "principe"
+          ],
+          "itemId": "un-dilemme"
+        },
+        {
+          "id": "c1-u04-l1-e31",
+          "type": "buildSentence",
+          "english": "Does a five-year-old child know good and evil? (use est-ce que)",
+          "tiles": [
+            "et",
+            "mal",
+            "le",
+            "connaît",
+            "bien",
+            "le",
+            "est-ce",
+            "qu'un",
+            "ans",
+            "de",
+            "cinq",
+            "enfant"
+          ],
+          "answer": "Est-ce qu'un enfant de cinq ans connaît le bien et le mal ?",
+          "itemId": "le-bien-et-le-mal"
+        },
+        {
+          "id": "c1-u04-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est une question de principe, je ne céderait pas.",
+          "answer": "C'est une question de principe, je ne céderai pas.",
+          "options": [
+            "céder",
+            "cédez",
+            "céderai"
+          ],
+          "why": "With je, the future ends in -ai: je céderai.",
+          "itemId": "un-principe"
+        },
+        {
+          "id": "c1-u04-l1-e33",
+          "type": "fillGap",
+          "prompt": "Je n'___ aucune honte à l'avouer.",
+          "answer": "éprouve",
+          "options": [
+            "apprends",
+            "transgresse",
+            "éprouve"
+          ],
+          "itemId": "eprouver"
+        },
+        {
+          "id": "c1-u04-l1-e34",
+          "type": "translate",
+          "english": "I have a clear conscience.",
+          "answer": "J'ai la conscience tranquille.",
+          "itemId": "la-conscience-tranquille"
+        },
+        {
+          "id": "c1-u04-l1-e35",
+          "type": "buildSentence",
+          "english": "Every human being has the right to be treated with dignity.",
+          "tiles": [
+            "avec",
+            "a",
+            "tout",
+            "le",
+            "dignité",
+            "d'être",
+            "traité",
+            "humain",
+            "être",
+            "droit"
+          ],
+          "answer": "Tout être humain a le droit d'être traité avec dignité.",
+          "itemId": "la-dignite"
+        },
+        {
+          "id": "c1-u04-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils ont transgressés la loi.",
+          "answer": "Ils ont transgressé la loi.",
+          "options": [
+            "transgressé",
+            "transgressaient",
+            "transgresser"
+          ],
+          "why": "With avoir and the object after it, no agreement. It sounds the same.",
+          "itemId": "transgresser"
+        },
+        {
+          "id": "c1-u04-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il a volé pour nourrir ses enfants. La ___ le condamne-t-elle ?",
+          "answer": "morale",
+          "options": [
+            "culpabilité",
+            "morale",
+            "dignité"
+          ],
+          "itemId": "la-morale"
+        },
+        {
+          "id": "c1-u04-l1-e38",
+          "type": "buildSentence",
+          "english": "One day, he became aware of his mistake. (use prendre conscience)",
+          "tiles": [
+            "un",
+            "a",
+            "de",
+            "pris",
+            "son",
+            "conscience",
+            "erreur",
+            "il",
+            "jour"
+          ],
+          "answer": "Un jour, il a pris conscience de son erreur.",
+          "alsoCorrect": [
+            "Il a pris conscience, un jour, de son erreur."
+          ],
+          "itemId": "la-conscience"
+        },
+        {
+          "id": "c1-u04-l1-e39",
+          "type": "translate",
+          "english": "Guilt keeps him awake. (use empêcher)",
+          "answer": "La culpabilité l'empêche de dormir.",
+          "itemId": "la-culpabilite"
+        },
+        {
+          "id": "c1-u04-l1-e40",
+          "type": "dictation",
+          "answer": "J'éprouve de la honte et de la culpabilité.",
+          "itemId": "eprouver",
+          "audio": "assets/audio/c1/u04/jeprouve_de_la_honte_et_de_la_culpabilite.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Écoute ta conscience.",
+          "itemId": "la-conscience",
+          "audio": "assets/audio/c1/u04/ecoute_ta_conscience.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e42",
+          "type": "sayIt",
+          "english": "It's a matter of principle.",
+          "answer": "C'est une question de principe.",
+          "itemId": "un-principe"
+        },
+        {
+          "id": "c1-u04-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis face à un terrible dilemme.",
+          "itemId": "un-dilemme",
+          "audio": "assets/audio/c1/u04/je_suis_face_a_un_terrible_dilemme.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e44",
+          "type": "sayIt",
+          "english": "He broke the rule. (use transgresser)",
+          "answer": "Il a transgressé la règle.",
+          "itemId": "transgresser"
+        },
+        {
+          "id": "c1-u04-l1-e45",
+          "type": "sayIt",
+          "english": "Morals change with time.",
+          "answer": "La morale change avec le temps.",
+          "alsoCorrect": [
+            "La morale évolue avec le temps."
+          ],
+          "itemId": "la-morale"
+        },
+        {
+          "id": "c1-u04-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Rien ne justifie qu'on perde sa dignité.",
+          "itemId": "la-dignite",
+          "audio": "assets/audio/c1/u04/rien_ne_justifie_quon_perde_sa_dignite.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e47",
+          "type": "sayIt",
+          "english": "I feel pity for him.",
+          "answer": "J'éprouve de la pitié pour lui.",
+          "itemId": "eprouver"
+        },
+        {
+          "id": "c1-u04-l1-e48",
+          "type": "sayIt",
+          "english": "You find a wallet with five hundred euros. Nobody saw you. Say what goes on in your head.",
+          "answer": "C'est un dilemme… D'un côté… Ma conscience me dit que…",
+          "itemId": "le-bien-et-le-mal"
+        },
+        {
+          "id": "c1-u04-l1-e49",
+          "type": "dictation",
+          "answer": "Elle n'a pas la conscience tranquille.",
+          "itemId": "la-conscience-tranquille",
+          "audio": "assets/audio/c1/u04/elle_na_pas_la_conscience_tranquille.mp3"
+        },
+        {
+          "id": "c1-u04-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'a pas le moral.\" What is wrong with him?",
+          "answer": "He's feeling low",
+          "options": [
+            "He's dishonest",
+            "He's ill",
+            "He's feeling low"
+          ],
+          "itemId": "la-morale"
+        },
+        {
+          "id": "c1-u04-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "La morale": "Morals",
+            "La conscience": "Conscience, awareness",
+            "Le bien et le mal": "Good and evil",
+            "Un principe": "A principle",
+            "La dignité": "Dignity",
+            "Transgresser": "To break a rule",
+            "La culpabilité": "Guilt",
+            "Avoir la conscience tranquille": "To have a clear conscience"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u04-l2",
+      "title": "Free to choose",
+      "topic": "Freedom and duty",
+      "outcome": "You can discuss freedom, duty and what limits us.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-devoir",
+          "type": "word",
+          "french": "Un devoir",
+          "english": "A duty",
+          "pronunciation": "uhn duh-VWAR",
+          "audio": "assets/audio/c1/u04/un_devoir.mp3",
+          "note": "Les devoirs, plural, are homework!",
+          "exampleFrench": "C'est mon devoir de vous aider.",
+          "exampleEnglish": "It is my duty to help you."
+        },
+        {
+          "id": "le-libre-arbitre",
+          "type": "phrase",
+          "french": "Le libre arbitre",
+          "english": "Free will",
+          "pronunciation": "luh leebr ar-BEETR",
+          "audio": "assets/audio/c1/u04/le_libre_arbitre.mp3",
+          "note": "Un arbitre is a referee, too.",
+          "exampleFrench": "Avons-nous un libre arbitre ?",
+          "exampleEnglish": "Do we have free will?"
+        },
+        {
+          "id": "au-detriment-de",
+          "type": "phrase",
+          "french": "Au détriment de",
+          "english": "At the expense of",
+          "pronunciation": "oh day-tree-MAHN duh",
+          "audio": "assets/audio/c1/u04/au_detriment_de.mp3",
+          "note": "One thing gains, and another pays for it.",
+          "exampleFrench": "Il travaille au détriment de sa santé.",
+          "exampleEnglish": "He works at the expense of his health."
+        },
+        {
+          "id": "la-tolerance",
+          "type": "word",
+          "french": "La tolérance",
+          "english": "Tolerance",
+          "pronunciation": "la to-lay-RAHNSS",
+          "audio": "assets/audio/c1/u04/la_tolerance.mp3",
+          "note": "Tolérer is less warm than accepter: you put up with it.",
+          "exampleFrench": "La tolérance s'apprend.",
+          "exampleEnglish": "Tolerance can be learnt."
+        },
+        {
+          "id": "un-ideal",
+          "type": "word",
+          "french": "Un idéal",
+          "english": "An ideal",
+          "pronunciation": "uhn nee-day-AL",
+          "audio": "assets/audio/c1/u04/un_ideal.mp3",
+          "note": "Incarner un idéal: to embody one. Plural: idéaux or idéals.",
+          "exampleFrench": "Elle se bat pour un idéal.",
+          "exampleEnglish": "She's fighting for an ideal."
+        },
+        {
+          "id": "la-volonte",
+          "type": "word",
+          "french": "La volonté",
+          "english": "Will / Willpower",
+          "pronunciation": "la vo-lohn-TAY",
+          "audio": "assets/audio/c1/u04/la_volonte.mp3",
+          "note": "From vouloir. De la bonne volonté: goodwill.",
+          "exampleFrench": "Il a une volonté de fer.",
+          "exampleEnglish": "He has an iron will."
+        },
+        {
+          "id": "relever-de",
+          "type": "phrase",
+          "french": "Relever de",
+          "english": "To come under / To be a matter of",
+          "verb": "relever",
+          "pronunciation": "ruh-luh-VAY duh",
+          "audio": "assets/audio/c1/u04/relever_de.mp3",
+          "note": "Says which field something belongs to.",
+          "exampleFrench": "Ce choix relève de la vie privée.",
+          "exampleEnglish": "This choice is a private matter."
+        },
+        {
+          "id": "une-contrainte",
+          "type": "word",
+          "french": "Une contrainte",
+          "english": "A constraint",
+          "pronunciation": "ewn kohn-TRANT",
+          "audio": "assets/audio/c1/u04/une_contrainte.mp3",
+          "note": "The verb is contraindre. Sous la contrainte: under duress.",
+          "exampleFrench": "Le temps est une contrainte.",
+          "exampleEnglish": "Time is a constraint."
+        },
+        {
+          "id": "renoncer-a",
+          "type": "phrase",
+          "french": "Renoncer à",
+          "english": "To give up / To renounce",
+          "verb": "renoncer",
+          "pronunciation": "ruh-nohn-SAY ah",
+          "audio": "assets/audio/c1/u04/renoncer_a.mp3",
+          "note": "A right, a plan or chocolate.",
+          "exampleFrench": "Elle a renoncé à son héritage.",
+          "exampleEnglish": "She gave up her inheritance."
+        },
+        {
+          "id": "la-laicite",
+          "type": "word",
+          "french": "La laïcité",
+          "english": "Secularism (the French kind)",
+          "pronunciation": "la la-ee-see-TAY",
+          "audio": "assets/audio/c1/u04/la_laicite.mp3",
+          "note": "The State has no religion, and everyone may have one, or none. A law since 1905.",
+          "exampleFrench": "La laïcité fait débat.",
+          "exampleEnglish": "Secularism is much debated."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u04-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un dilemme": "A dilemma",
+            "Éprouver": "To feel",
+            "Transgresser": "To break a rule",
+            "La culpabilité": "Guilt",
+            "La liberté": "Freedom",
+            "Un droit": "A right"
+          }
+        },
+        {
+          "id": "c1-u04-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did he realise?",
+          "french": "C'est en voyant mon fils pleurer que j'ai pris conscience du problème.",
+          "answer": "There was a problem",
+          "options": [
+            "He was late",
+            "There was a problem",
+            "His son was tall"
+          ],
+          "itemId": "la-conscience",
+          "audio": "assets/audio/c1/u04/cest_en_voyant_mon_fils_pleurer_que_jai_pris_conscience_du_probleme.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je suis face à une dilemme.",
+          "answer": "Je suis face à un dilemme.",
+          "options": [
+            "la",
+            "des",
+            "un"
+          ],
+          "why": "Dilemme is masculine: un dilemme.",
+          "itemId": "un-dilemme"
+        },
+        {
+          "id": "c1-u04-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Voter n'est pas seulement un droit, c'est aussi un devoir.\" What is \"un devoir\"?",
+          "answer": "Something you ought to do",
+          "options": [
+            "A prize",
+            "Something you ought to do",
+            "Homework"
+          ],
+          "itemId": "un-devoir"
+        },
+        {
+          "id": "c1-u04-l2-e5",
+          "type": "wordCard",
+          "itemId": "un-devoir"
+        },
+        {
+          "id": "c1-u04-l2-e6",
+          "type": "shadowing",
+          "french": "Un devoir",
+          "itemId": "un-devoir",
+          "audio": "assets/audio/c1/u04/un_devoir.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e7",
+          "type": "wordCard",
+          "itemId": "le-libre-arbitre"
+        },
+        {
+          "id": "c1-u04-l2-e8",
+          "type": "wordCard",
+          "itemId": "au-detriment-de"
+        },
+        {
+          "id": "c1-u04-l2-e9",
+          "type": "shadowing",
+          "french": "Au détriment de",
+          "itemId": "au-detriment-de",
+          "audio": "assets/audio/c1/u04/au_detriment_de.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e10",
+          "type": "wordCard",
+          "itemId": "la-tolerance"
+        },
+        {
+          "id": "c1-u04-l2-e11",
+          "type": "wordCard",
+          "itemId": "un-ideal"
+        },
+        {
+          "id": "c1-u04-l2-e12",
+          "type": "shadowing",
+          "french": "Un idéal",
+          "itemId": "un-ideal",
+          "audio": "assets/audio/c1/u04/un_ideal.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e13",
+          "type": "wordCard",
+          "itemId": "la-volonte"
+        },
+        {
+          "id": "c1-u04-l2-e14",
+          "type": "wordCard",
+          "itemId": "relever-de"
+        },
+        {
+          "id": "c1-u04-l2-e15",
+          "type": "shadowing",
+          "french": "Relever de",
+          "itemId": "relever-de",
+          "audio": "assets/audio/c1/u04/relever_de.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e16",
+          "type": "wordCard",
+          "itemId": "une-contrainte"
+        },
+        {
+          "id": "c1-u04-l2-e17",
+          "type": "wordCard",
+          "itemId": "renoncer-a"
+        },
+        {
+          "id": "c1-u04-l2-e18",
+          "type": "shadowing",
+          "french": "Renoncer à",
+          "itemId": "renoncer-a",
+          "audio": "assets/audio/c1/u04/renoncer_a.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e19",
+          "type": "wordCard",
+          "itemId": "la-laicite"
+        },
+        {
+          "id": "c1-u04-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why did she stop playing the violin?",
+          "french": "Elle a renoncé à la musique pour s'occuper de sa mère. Elle ne l'a jamais regretté.",
+          "answer": "To care for her mother",
+          "options": [
+            "To earn more",
+            "To care for her mother",
+            "She was bad at it"
+          ],
+          "itemId": "renoncer-a",
+          "audio": "assets/audio/c1/u04/elle_a_renonce_a_la_musique_pour_soccuper_de_sa_mere_elle_ne_la.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un devoir": "A duty",
+            "La volonté": "Will, willpower",
+            "Une contrainte": "A constraint",
+            "Un idéal": "An ideal",
+            "Renoncer à": "To give up"
+          }
+        },
+        {
+          "id": "c1-u04-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Sommes-nous vraiment libres, ou est-ce que tout est écrit ?\" What is the question about?",
+          "answer": "Le libre arbitre",
+          "options": [
+            "La laïcité",
+            "La tolérance",
+            "Le libre arbitre"
+          ],
+          "itemId": "le-libre-arbitre"
+        },
+        {
+          "id": "c1-u04-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who should decide, in her view?",
+          "french": "Le choix d'un prénom relève de la famille, pas de l'administration.",
+          "answer": "The family",
+          "options": [
+            "The family",
+            "The child",
+            "The State"
+          ],
+          "itemId": "relever-de",
+          "audio": "assets/audio/c1/u04/le_choix_dun_prenom_releve_de_la_famille_pas_de_ladministration.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "In a French state school, teachers don't show their religion. Which principle is this?",
+          "answer": "La laïcité",
+          "options": [
+            "Le libre arbitre",
+            "La volonté",
+            "La laïcité"
+          ],
+          "itemId": "la-laicite"
+        },
+        {
+          "id": "c1-u04-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Vivre au détriment": "des autres.",
+            "Une volonté": "de fer.",
+            "Sous": "la contrainte.",
+            "Incarner": "un idéal."
+          },
+          "itemId": "au-detriment-de"
+        },
+        {
+          "id": "c1-u04-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he admire in his grandmother?",
+          "french": "Ma grand-mère n'aimait pas nos idées, mais elle nous écoutait. Quelle leçon de tolérance !",
+          "answer": "She accepted others",
+          "options": [
+            "She accepted others",
+            "She agreed with them",
+            "She was strict"
+          ],
+          "itemId": "la-tolerance",
+          "audio": "assets/audio/c1/u04/ma_grand_mere_naimait_pas_nos_idees_mais_elle_nous_ecoutait_quelle.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Le choix",
+            "Une contrainte",
+            "Le libre arbitre",
+            "La liberté"
+          ],
+          "answer": "Une contrainte",
+          "why": "The others leave you free.",
+          "itemId": "une-contrainte"
+        },
+        {
+          "id": "c1-u04-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "He stopped smoking in one day, alone, for good. What does he have?",
+          "answer": "De la volonté",
+          "options": [
+            "De la tolérance",
+            "Un devoir",
+            "De la volonté"
+          ],
+          "itemId": "la-volonte"
+        },
+        {
+          "id": "c1-u04-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did the young woman live for?",
+          "french": "Elle aurait pu vivre tranquillement. Elle a préféré se battre pour un idéal : la paix.",
+          "answer": "An ideal",
+          "options": [
+            "Money",
+            "An ideal",
+            "Her family"
+          ],
+          "itemId": "un-ideal",
+          "audio": "assets/audio/c1/u04/elle_aurait_pu_vivre_tranquillement_elle_a_prefere_se_battre_pour_un.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e30",
+          "type": "fillGap",
+          "prompt": "Il réussit, mais au ___ de sa vie de famille.",
+          "answer": "détriment",
+          "options": [
+            "devoir",
+            "idéal",
+            "détriment"
+          ],
+          "itemId": "au-detriment-de"
+        },
+        {
+          "id": "c1-u04-l2-e31",
+          "type": "buildSentence",
+          "english": "It is our duty to pass on this history. (use notre)",
+          "tiles": [
+            "cette",
+            "c'est",
+            "notre",
+            "devoir",
+            "transmettre",
+            "histoire",
+            "de"
+          ],
+          "answer": "C'est notre devoir de transmettre cette histoire.",
+          "itemId": "un-devoir"
+        },
+        {
+          "id": "c1-u04-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette question relèves de la politique.",
+          "answer": "Cette question relève de la politique.",
+          "options": [
+            "relèvent",
+            "relève",
+            "relever"
+          ],
+          "why": "One question: elle relève. It sounds the same.",
+          "itemId": "relever-de"
+        },
+        {
+          "id": "c1-u04-l2-e33",
+          "type": "fillGap",
+          "prompt": "Quand on veut, on peut : tout est une question de ___.",
+          "answer": "volonté",
+          "options": [
+            "volonté",
+            "contrainte",
+            "laïcité"
+          ],
+          "itemId": "la-volonte"
+        },
+        {
+          "id": "c1-u04-l2-e34",
+          "type": "translate",
+          "english": "She gave up her inheritance.",
+          "answer": "Elle a renoncé à son héritage.",
+          "itemId": "renoncer-a"
+        },
+        {
+          "id": "c1-u04-l2-e35",
+          "type": "buildSentence",
+          "english": "A writer who gives himself constraints is sometimes freer.",
+          "tiles": [
+            "plus",
+            "libre",
+            "se",
+            "contraintes",
+            "des",
+            "parfois",
+            "un",
+            "qui",
+            "donne",
+            "est",
+            "écrivain"
+          ],
+          "answer": "Un écrivain qui se donne des contraintes est parfois plus libre.",
+          "alsoCorrect": [
+            "Un écrivain qui se donne des contraintes est plus libre, parfois."
+          ],
+          "itemId": "une-contrainte"
+        },
+        {
+          "id": "c1-u04-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "La tolérence n'est pas de l'indifférence.",
+          "answer": "La tolérance n'est pas de l'indifférence.",
+          "options": [
+            "tolérante",
+            "tolérance",
+            "tolèrent"
+          ],
+          "why": "Tolérance ends in -ance. It sounds the same.",
+          "itemId": "la-tolerance"
+        },
+        {
+          "id": "c1-u04-l2-e37",
+          "type": "fillGap",
+          "prompt": "La ___ protège ceux qui croient et ceux qui ne croient pas.",
+          "answer": "laïcité",
+          "options": [
+            "volonté",
+            "contrainte",
+            "laïcité"
+          ],
+          "itemId": "la-laicite"
+        },
+        {
+          "id": "c1-u04-l2-e38",
+          "type": "buildSentence",
+          "english": "If everything is written, where is our free will?",
+          "tiles": [
+            "est",
+            "est",
+            "tout",
+            "notre",
+            "écrit",
+            "libre",
+            "où",
+            "arbitre",
+            "si"
+          ],
+          "answer": "Si tout est écrit, où est notre libre arbitre ?",
+          "itemId": "le-libre-arbitre"
+        },
+        {
+          "id": "c1-u04-l2-e39",
+          "type": "translate",
+          "english": "She's fighting for an ideal.",
+          "answer": "Elle se bat pour un idéal.",
+          "itemId": "un-ideal"
+        },
+        {
+          "id": "c1-u04-l2-e40",
+          "type": "dictation",
+          "answer": "Elle a signé sous la contrainte.",
+          "itemId": "une-contrainte",
+          "audio": "assets/audio/c1/u04/elle_a_signe_sous_la_contrainte.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il travaille au détriment de sa santé.",
+          "itemId": "au-detriment-de",
+          "audio": "assets/audio/c1/u04/il_travaille_au_detriment_de_sa_sante.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e42",
+          "type": "sayIt",
+          "english": "This choice is a private matter. (use relever)",
+          "answer": "Ce choix relève de la vie privée.",
+          "itemId": "relever-de"
+        },
+        {
+          "id": "c1-u04-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne renoncerai pas à mes droits.",
+          "itemId": "renoncer-a",
+          "audio": "assets/audio/c1/u04/je_ne_renoncerai_pas_a_mes_droits.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e44",
+          "type": "sayIt",
+          "english": "Tolerance can be learnt.",
+          "answer": "La tolérance s'apprend.",
+          "itemId": "la-tolerance"
+        },
+        {
+          "id": "c1-u04-l2-e45",
+          "type": "sayIt",
+          "english": "He has an iron will.",
+          "answer": "Il a une volonté de fer.",
+          "itemId": "la-volonte"
+        },
+        {
+          "id": "c1-u04-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La laïcité fait débat depuis plus d'un siècle.",
+          "itemId": "la-laicite",
+          "audio": "assets/audio/c1/u04/la_laicite_fait_debat_depuis_plus_dun_siecle.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e47",
+          "type": "sayIt",
+          "english": "It is my duty to help you. (formal)",
+          "answer": "C'est mon devoir de vous aider.",
+          "alsoCorrect": [
+            "Il est de mon devoir de vous aider."
+          ],
+          "itemId": "un-devoir"
+        },
+        {
+          "id": "c1-u04-l2-e48",
+          "type": "sayIt",
+          "english": "Should voting be compulsory? Speak about duty, freedom and constraint.",
+          "answer": "C'est un devoir, mais… Au nom de la liberté, …",
+          "itemId": "le-libre-arbitre"
+        },
+        {
+          "id": "c1-u04-l2-e49",
+          "type": "dictation",
+          "answer": "Il incarne un idéal de justice.",
+          "itemId": "un-ideal",
+          "audio": "assets/audio/c1/u04/il_incarne_un_ideal_de_justice.mp3"
+        },
+        {
+          "id": "c1-u04-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Maman, j'ai fini mes devoirs !\" What has the child finished?",
+          "answer": "Homework",
+          "options": [
+            "Moral duties",
+            "Homework",
+            "Dinner"
+          ],
+          "itemId": "un-devoir"
+        },
+        {
+          "id": "c1-u04-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le libre arbitre": "Free will",
+            "Au détriment de": "At the expense of",
+            "La tolérance": "Tolerance",
+            "Relever de": "To be a matter of",
+            "Une contrainte": "A constraint",
+            "Renoncer à": "To give up",
+            "La laïcité": "Secularism",
+            "La volonté": "Will, willpower"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u04-l3",
+      "title": "Is it so obvious?",
+      "topic": "Questioning ideas",
+      "outcome": "You can discuss an abstract idea and question what seems obvious.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-soi",
+          "type": "phrase",
+          "french": "En soi",
+          "english": "In itself",
+          "pronunciation": "ahn SWAH",
+          "audio": "assets/audio/c1/u04/en_soi.mp3",
+          "note": "Looks at the thing alone, without its effects.",
+          "exampleFrench": "L'argent n'est pas mauvais en soi.",
+          "exampleEnglish": "Money isn't bad in itself."
+        },
+        {
+          "id": "dans-quelle-mesure",
+          "type": "phrase",
+          "french": "Dans quelle mesure",
+          "english": "To what extent",
+          "pronunciation": "dahn kel muh-ZEWR",
+          "audio": "assets/audio/c1/u04/dans_quelle_mesure.mp3",
+          "note": "A favourite start for an essay question.",
+          "exampleFrench": "Dans quelle mesure sommes-nous libres ?",
+          "exampleEnglish": "To what extent are we free?"
+        },
+        {
+          "id": "un-concept",
+          "type": "word",
+          "french": "Un concept",
+          "english": "A concept",
+          "pronunciation": "uhn kohn-SEPT",
+          "audio": "assets/audio/c1/u04/un_concept.mp3",
+          "note": "You hear the p and the t.",
+          "exampleFrench": "Le temps est un concept difficile.",
+          "exampleEnglish": "Time is a difficult concept."
+        },
+        {
+          "id": "abstrait",
+          "type": "word",
+          "french": "Abstrait",
+          "english": "Abstract",
+          "pronunciation": "abs-TREH",
+          "audio": "assets/audio/c1/u04/abstrait.mp3",
+          "note": "The opposite is concret. L'art abstrait.",
+          "exampleFrench": "C'est trop abstrait pour moi.",
+          "exampleEnglish": "It's too abstract for me."
+        },
+        {
+          "id": "une-croyance",
+          "type": "word",
+          "french": "Une croyance",
+          "english": "A belief",
+          "pronunciation": "ewn krwa-YAHNSS",
+          "audio": "assets/audio/c1/u04/une_croyance.mp3",
+          "note": "From croire. Not the same as une créance, a debt!",
+          "exampleFrench": "Chacun a ses croyances.",
+          "exampleEnglish": "Everyone has their beliefs."
+        },
+        {
+          "id": "un-paradoxe",
+          "type": "word",
+          "french": "Un paradoxe",
+          "english": "A paradox",
+          "pronunciation": "uhn pa-ra-DOKS",
+          "audio": "assets/audio/c1/u04/un_paradoxe.mp3",
+          "note": "Two things that clash, and yet are both true.",
+          "exampleFrench": "C'est tout le paradoxe !",
+          "exampleEnglish": "That's the whole paradox!"
+        },
+        {
+          "id": "relatif",
+          "type": "word",
+          "french": "Relatif",
+          "english": "Relative",
+          "pronunciation": "ruh-la-TEEF",
+          "audio": "assets/audio/c1/u04/relatif.mp3",
+          "note": "Tout est relatif: it all depends on how you look at it.",
+          "exampleFrench": "Le confort est relatif.",
+          "exampleEnglish": "Comfort is relative."
+        },
+        {
+          "id": "universel",
+          "type": "word",
+          "french": "Universel",
+          "english": "Universal",
+          "pronunciation": "ew-nee-vehr-SEL",
+          "audio": "assets/audio/c1/u04/universel.mp3",
+          "note": "1948: la Déclaration universelle des droits de l'homme.",
+          "exampleFrench": "Le rire est universel.",
+          "exampleEnglish": "Laughter is universal."
+        },
+        {
+          "id": "une-illusion",
+          "type": "word",
+          "french": "Une illusion",
+          "english": "An illusion",
+          "pronunciation": "ewn nee-lew-ZYOHN",
+          "audio": "assets/audio/c1/u04/une_illusion.mp3",
+          "note": "Se faire des illusions: to kid yourself.",
+          "exampleFrench": "Tu te fais des illusions.",
+          "exampleEnglish": "You're kidding yourself."
+        },
+        {
+          "id": "une-evidence",
+          "type": "word",
+          "french": "Une évidence",
+          "english": "Something obvious",
+          "pronunciation": "ewn nay-vee-DAHNSS",
+          "audio": "assets/audio/c1/u04/une_evidence.mp3",
+          "note": "A false friend: \"evidence\" is une preuve.",
+          "exampleFrench": "Pour moi, c'est une évidence.",
+          "exampleEnglish": "To me, it's obvious."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u04-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un devoir": "A duty",
+            "La volonté": "Will, willpower",
+            "Relever de": "To be a matter of",
+            "Au détriment de": "At the expense of",
+            "Un principe": "A principle",
+            "Une hypothèse": "A hypothesis"
+          }
+        },
+        {
+          "id": "c1-u04-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did he give up?",
+          "french": "Il a renoncé à son titre de roi pour épouser une femme divorcée.",
+          "answer": "Being king",
+          "options": [
+            "His house",
+            "His wife",
+            "Being king"
+          ],
+          "itemId": "renoncer-a",
+          "audio": "assets/audio/c1/u04/il_a_renonce_a_son_titre_de_roi_pour_epouser_une_femme_divorcee.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e3",
+          "type": "fillGap",
+          "prompt": "Le code du travail fixe les règles : cela ___ de la loi.",
+          "answer": "relève",
+          "options": [
+            "renonce",
+            "éprouve",
+            "relève"
+          ],
+          "itemId": "relever-de"
+        },
+        {
+          "id": "c1-u04-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Dans quelle mesure l'école est-elle responsable ?\" What does the question ask?",
+          "answer": "How far the school is to blame",
+          "options": [
+            "Where the school is",
+            "How far the school is to blame",
+            "How big the school is"
+          ],
+          "itemId": "dans-quelle-mesure"
+        },
+        {
+          "id": "c1-u04-l3-e5",
+          "type": "wordCard",
+          "itemId": "en-soi"
+        },
+        {
+          "id": "c1-u04-l3-e6",
+          "type": "shadowing",
+          "french": "En soi",
+          "itemId": "en-soi",
+          "audio": "assets/audio/c1/u04/en_soi.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e7",
+          "type": "wordCard",
+          "itemId": "dans-quelle-mesure"
+        },
+        {
+          "id": "c1-u04-l3-e8",
+          "type": "wordCard",
+          "itemId": "un-concept"
+        },
+        {
+          "id": "c1-u04-l3-e9",
+          "type": "shadowing",
+          "french": "Un concept",
+          "itemId": "un-concept",
+          "audio": "assets/audio/c1/u04/un_concept.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e10",
+          "type": "wordCard",
+          "itemId": "abstrait"
+        },
+        {
+          "id": "c1-u04-l3-e11",
+          "type": "wordCard",
+          "itemId": "une-croyance"
+        },
+        {
+          "id": "c1-u04-l3-e12",
+          "type": "shadowing",
+          "french": "Une croyance",
+          "itemId": "une-croyance",
+          "audio": "assets/audio/c1/u04/une_croyance.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e13",
+          "type": "wordCard",
+          "itemId": "un-paradoxe"
+        },
+        {
+          "id": "c1-u04-l3-e14",
+          "type": "wordCard",
+          "itemId": "relatif"
+        },
+        {
+          "id": "c1-u04-l3-e15",
+          "type": "shadowing",
+          "french": "Relatif",
+          "itemId": "relatif",
+          "audio": "assets/audio/c1/u04/relatif.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e16",
+          "type": "wordCard",
+          "itemId": "universel"
+        },
+        {
+          "id": "c1-u04-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-illusion"
+        },
+        {
+          "id": "c1-u04-l3-e18",
+          "type": "shadowing",
+          "french": "Une illusion",
+          "itemId": "une-illusion",
+          "audio": "assets/audio/c1/u04/une_illusion.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e19",
+          "type": "wordCard",
+          "itemId": "une-evidence"
+        },
+        {
+          "id": "c1-u04-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker think about technology?",
+          "french": "Le téléphone n'est pas dangereux en soi. C'est l'usage qu'on en fait qui pose problème.",
+          "answer": "It depends on how we use it",
+          "options": [
+            "It's always safe",
+            "It depends on how we use it",
+            "It's always dangerous"
+          ],
+          "itemId": "en-soi",
+          "audio": "assets/audio/c1/u04/le_telephone_nest_pas_dangereux_en_soi_cest_lusage_quon_en_fait_qui.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "En soi": "In itself",
+            "Une croyance": "A belief",
+            "Une évidence": "Something obvious",
+            "Abstrait": "Abstract",
+            "Dans quelle mesure": "To what extent"
+          }
+        },
+        {
+          "id": "c1-u04-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Plus on a d'amis en ligne, plus on se sent seul.\" What is this?",
+          "answer": "Un paradoxe",
+          "options": [
+            "Un paradoxe",
+            "Une croyance",
+            "Une loi"
+          ],
+          "itemId": "un-paradoxe"
+        },
+        {
+          "id": "c1-u04-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the mother think of her son's plan?",
+          "french": "Il pense qu'il va devenir célèbre en un mois. Il se fait des illusions, le pauvre.",
+          "answer": "It won't happen",
+          "options": [
+            "It won't happen",
+            "It's too slow",
+            "It will work"
+          ],
+          "itemId": "une-illusion",
+          "audio": "assets/audio/c1/u04/il_pense_quil_va_devenir_celebre_en_un_mois_il_se_fait_des_illusions.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Vingt degrés ? Pour un Finlandais, c'est chaud. Tout est ___.\" Which word fits?",
+          "answer": "relatif",
+          "options": [
+            "abstrait",
+            "relatif",
+            "universel"
+          ],
+          "itemId": "relatif"
+        },
+        {
+          "id": "c1-u04-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Abstrait": "concret",
+            "Universel": "propre à un seul peuple",
+            "Une évidence": "une question difficile",
+            "Relatif": "absolu"
+          },
+          "itemId": "universel"
+        },
+        {
+          "id": "c1-u04-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is hard to explain to children?",
+          "french": "La mort, le temps, l'infini… Ce sont des concepts que même les adultes comprennent mal !",
+          "answer": "Big ideas",
+          "options": [
+            "Table manners",
+            "Reading",
+            "Big ideas"
+          ],
+          "itemId": "un-concept",
+          "audio": "assets/audio/c1/u04/la_mort_le_temps_linfini_ce_sont_des_concepts_que_meme_les_adultes.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un fait",
+            "Une croyance",
+            "Une preuve",
+            "Un chiffre"
+          ],
+          "answer": "Une croyance",
+          "why": "The others can be checked.",
+          "itemId": "une-croyance"
+        },
+        {
+          "id": "c1-u04-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "You ask for \"evidence\" in court. Which word do you need?",
+          "answer": "Une preuve",
+          "options": [
+            "Une évidence",
+            "Une preuve"
+          ],
+          "itemId": "une-evidence"
+        },
+        {
+          "id": "c1-u04-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is his trouble with this painting?",
+          "french": "Je vois du bleu, un carré, un trait. C'est de l'art abstrait, paraît-il. Moi, je préfère les chevaux.",
+          "answer": "It shows nothing he knows",
+          "options": [
+            "It shows nothing he knows",
+            "It's a copy",
+            "It's too small"
+          ],
+          "itemId": "abstrait",
+          "audio": "assets/audio/c1/u04/je_vois_du_bleu_un_carre_un_trait_cest_de_lart_abstrait_parait_il_moi.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e30",
+          "type": "fillGap",
+          "prompt": "Dans quelle ___ peut-on parler de progrès ?",
+          "answer": "mesure",
+          "options": [
+            "manière",
+            "mesure",
+            "volonté"
+          ],
+          "itemId": "dans-quelle-mesure"
+        },
+        {
+          "id": "c1-u04-l3-e31",
+          "type": "buildSentence",
+          "english": "Failure is not a bad thing in itself.",
+          "tiles": [
+            "l'échec",
+            "soi",
+            "n'est",
+            "une",
+            "pas",
+            "mauvaise",
+            "en",
+            "chose"
+          ],
+          "answer": "L'échec n'est pas une mauvaise chose en soi.",
+          "alsoCorrect": [
+            "L'échec n'est pas, en soi, une mauvaise chose.",
+            "En soi, l'échec n'est pas une mauvaise chose."
+          ],
+          "itemId": "en-soi"
+        },
+        {
+          "id": "c1-u04-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les droits de l'homme sont-ils universel ?",
+          "answer": "Les droits de l'homme sont-ils universels ?",
+          "options": [
+            "université",
+            "universels",
+            "universelles"
+          ],
+          "why": "Several rights: universels. It sounds the same.",
+          "itemId": "universel"
+        },
+        {
+          "id": "c1-u04-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il croit qu'elle reviendra. Pauvre homme, il se fait des ___.",
+          "answer": "illusions",
+          "options": [
+            "illusions",
+            "croyances",
+            "concepts"
+          ],
+          "itemId": "une-illusion"
+        },
+        {
+          "id": "c1-u04-l3-e34",
+          "type": "translate",
+          "english": "Everyone has their beliefs.",
+          "answer": "Chacun a ses croyances.",
+          "alsoCorrect": [
+            "Chacun ses croyances."
+          ],
+          "itemId": "une-croyance"
+        },
+        {
+          "id": "c1-u04-l3-e35",
+          "type": "buildSentence",
+          "english": "It's obvious to you, but not to everybody. (to a friend, use évidence)",
+          "tiles": [
+            "tout",
+            "évidence",
+            "mais",
+            "c'est",
+            "le",
+            "pour",
+            "monde",
+            "toi",
+            "une",
+            "pas",
+            "pour"
+          ],
+          "answer": "C'est une évidence pour toi, mais pas pour tout le monde.",
+          "alsoCorrect": [
+            "Pour toi, c'est une évidence, mais pas pour tout le monde."
+          ],
+          "itemId": "une-evidence"
+        },
+        {
+          "id": "c1-u04-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Votre exemple est trop abstraite.",
+          "answer": "Votre exemple est trop abstrait.",
+          "options": [
+            "abstraire",
+            "abstraits",
+            "abstrait"
+          ],
+          "why": "Exemple is masculine: abstrait, and the t is silent.",
+          "itemId": "abstrait"
+        },
+        {
+          "id": "c1-u04-l3-e37",
+          "type": "fillGap",
+          "prompt": "Il fuit la foule, et il veut être célèbre : quel ___ !",
+          "answer": "paradoxe",
+          "options": [
+            "paradoxe",
+            "principe",
+            "devoir"
+          ],
+          "itemId": "un-paradoxe"
+        },
+        {
+          "id": "c1-u04-l3-e38",
+          "type": "buildSentence",
+          "english": "Happiness is a concept that everybody defines differently.",
+          "tiles": [
+            "concept",
+            "est",
+            "différemment",
+            "définit",
+            "bonheur",
+            "un",
+            "que",
+            "chacun",
+            "le"
+          ],
+          "answer": "Le bonheur est un concept que chacun définit différemment.",
+          "itemId": "un-concept"
+        },
+        {
+          "id": "c1-u04-l3-e39",
+          "type": "translate",
+          "english": "Comfort is relative.",
+          "answer": "Le confort est relatif.",
+          "alsoCorrect": [
+            "Le confort, c'est relatif."
+          ],
+          "itemId": "relatif"
+        },
+        {
+          "id": "c1-u04-l3-e40",
+          "type": "dictation",
+          "answer": "L'argent n'est pas mauvais en soi.",
+          "itemId": "en-soi",
+          "audio": "assets/audio/c1/u04/largent_nest_pas_mauvais_en_soi.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Dans quelle mesure sommes-nous libres ?",
+          "itemId": "dans-quelle-mesure",
+          "audio": "assets/audio/c1/u04/dans_quelle_mesure_sommes_nous_libres.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e42",
+          "type": "sayIt",
+          "english": "You're kidding yourself. (to a friend, use illusions)",
+          "answer": "Tu te fais des illusions.",
+          "itemId": "une-illusion"
+        },
+        {
+          "id": "c1-u04-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Certaines croyances ont la vie dure.",
+          "itemId": "une-croyance",
+          "audio": "assets/audio/c1/u04/certaines_croyances_ont_la_vie_dure.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e44",
+          "type": "sayIt",
+          "english": "To me, it's obvious. (use évidence)",
+          "answer": "Pour moi, c'est une évidence.",
+          "alsoCorrect": [
+            "C'est une évidence pour moi."
+          ],
+          "itemId": "une-evidence"
+        },
+        {
+          "id": "c1-u04-l3-e45",
+          "type": "sayIt",
+          "english": "Laughter is universal.",
+          "answer": "Le rire est universel.",
+          "itemId": "universel"
+        },
+        {
+          "id": "c1-u04-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est là tout le paradoxe.",
+          "itemId": "un-paradoxe",
+          "audio": "assets/audio/c1/u04/cest_la_tout_le_paradoxe.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e47",
+          "type": "sayIt",
+          "english": "It's too abstract for me.",
+          "answer": "C'est trop abstrait pour moi.",
+          "alsoCorrect": [
+            "Pour moi, c'est trop abstrait."
+          ],
+          "itemId": "abstrait"
+        },
+        {
+          "id": "c1-u04-l3-e48",
+          "type": "sayIt",
+          "english": "Is time the same for everybody? Use an example, and one abstract idea.",
+          "answer": "En soi, le temps… Tout est relatif : quand…",
+          "itemId": "un-concept"
+        },
+        {
+          "id": "c1-u04-l3-e49",
+          "type": "dictation",
+          "answer": "Tout est relatif, mon ami.",
+          "itemId": "relatif",
+          "audio": "assets/audio/c1/u04/tout_est_relatif_mon_ami.mp3"
+        },
+        {
+          "id": "c1-u04-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"La Déclaration universelle des droits de l'homme.\" Who is it for?",
+          "answer": "Everybody",
+          "options": [
+            "Men only",
+            "France",
+            "Everybody"
+          ],
+          "itemId": "universel"
+        },
+        {
+          "id": "c1-u04-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "En soi": "In itself",
+            "Dans quelle mesure": "To what extent",
+            "Un concept": "A concept",
+            "Une croyance": "A belief",
+            "Un paradoxe": "A paradox",
+            "Relatif": "Relative",
+            "Une illusion": "An illusion",
+            "Universel": "Universal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u04-l4",
+      "title": "How far can we go?",
+      "topic": "Ethics and science",
+      "outcome": "You can debate where science and society should stop.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "lethique",
+          "type": "word",
+          "french": "L'éthique",
+          "english": "Ethics",
+          "pronunciation": "lay-TEEK",
+          "audio": "assets/audio/c1/u04/lethique.mp3",
+          "note": "Singular in French. Un problème éthique.",
+          "exampleFrench": "L'éthique passe avant l'argent.",
+          "exampleEnglish": "Ethics come before money."
+        },
+        {
+          "id": "le-consentement",
+          "type": "word",
+          "french": "Le consentement",
+          "english": "Consent",
+          "pronunciation": "luh kohn-sahnt-MAHN",
+          "audio": "assets/audio/c1/u04/le_consentement.mp3",
+          "note": "The verb is consentir à.",
+          "exampleFrench": "Sans consentement, c'est non.",
+          "exampleEnglish": "Without consent, the answer is no."
+        },
+        {
+          "id": "une-derive",
+          "type": "word",
+          "french": "Une dérive",
+          "english": "A drift / A slide into abuse",
+          "pronunciation": "ewn day-REEV",
+          "audio": "assets/audio/c1/u04/une_derive.mp3",
+          "note": "From a boat that drifts: partir à la dérive.",
+          "exampleFrench": "Il faut éviter toute dérive.",
+          "exampleEnglish": "Any slide into abuse must be avoided."
+        },
+        {
+          "id": "porter-atteinte-a",
+          "type": "phrase",
+          "french": "Porter atteinte à",
+          "english": "To harm / To undermine",
+          "verb": "porter",
+          "pronunciation": "por-tay a-TANT ah",
+          "audio": "assets/audio/c1/u04/porter_atteinte_a.mp3",
+          "note": "A right, a reputation, privacy.",
+          "exampleFrench": "Cela porte atteinte à la vie privée.",
+          "exampleEnglish": "That undermines privacy."
+        },
+        {
+          "id": "legitime",
+          "type": "word",
+          "french": "Légitime",
+          "english": "Legitimate / Justified",
+          "pronunciation": "lay-zhee-TEEM",
+          "audio": "assets/audio/c1/u04/legitime.mp3",
+          "note": "La légitime défense: self-defence.",
+          "exampleFrench": "Votre colère est légitime.",
+          "exampleEnglish": "Your anger is justified."
+        },
+        {
+          "id": "un-tabou",
+          "type": "word",
+          "french": "Un tabou",
+          "english": "A taboo",
+          "pronunciation": "uhn ta-BOO",
+          "audio": "assets/audio/c1/u04/un_tabou.mp3",
+          "note": "Also an adjective: un sujet tabou.",
+          "exampleFrench": "L'argent reste un sujet tabou.",
+          "exampleEnglish": "Money is still a taboo subject."
+        },
+        {
+          "id": "un-cobaye",
+          "type": "word",
+          "french": "Un cobaye",
+          "english": "A guinea pig",
+          "pronunciation": "uhn ko-BYE",
+          "audio": "assets/audio/c1/u04/un_cobaye.mp3",
+          "note": "The animal, and the person who tries things first.",
+          "exampleFrench": "Je ne veux pas servir de cobaye.",
+          "exampleEnglish": "I don't want to be a guinea pig."
+        },
+        {
+          "id": "la-fin-de-vie",
+          "type": "phrase",
+          "french": "La fin de vie",
+          "english": "End of life",
+          "pronunciation": "la fan duh VEE",
+          "audio": "assets/audio/c1/u04/la_fin_de_vie.mp3",
+          "note": "The words used in the debate on assisted dying.",
+          "exampleFrench": "On parle peu de la fin de vie.",
+          "exampleEnglish": "People rarely talk about the end of life."
+        },
+        {
+          "id": "un-abus",
+          "type": "word",
+          "french": "Un abus",
+          "english": "An abuse / Misuse",
+          "pronunciation": "uhn na-BEW",
+          "audio": "assets/audio/c1/u04/un_abus.mp3",
+          "note": "The s is silent. Tu abuses ! means \"you're going too far!\"",
+          "exampleFrench": "C'est un abus de pouvoir.",
+          "exampleEnglish": "It's an abuse of power."
+        },
+        {
+          "id": "faire-preuve-de",
+          "type": "phrase",
+          "french": "Faire preuve de",
+          "english": "To show (a quality)",
+          "verb": "faire",
+          "pronunciation": "fehr PRUHV duh",
+          "audio": "assets/audio/c1/u04/faire_preuve_de.mp3",
+          "note": "Courage, patience, humour: a quality you prove by acts.",
+          "exampleFrench": "Elle a fait preuve de courage.",
+          "exampleEnglish": "She showed courage."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u04-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "En soi": "In itself",
+            "Un paradoxe": "A paradox",
+            "Une croyance": "A belief",
+            "Dans quelle mesure": "To what extent",
+            "Une contrainte": "A constraint",
+            "La dignité": "Dignity"
+          }
+        },
+        {
+          "id": "c1-u04-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he believe?",
+          "french": "Pour ma grand-mère, voir un chat noir portait malheur. C'était une croyance de son village.",
+          "answer": "What his grandmother feared",
+          "options": [
+            "A village party",
+            "What his grandmother feared",
+            "His new cat"
+          ],
+          "itemId": "une-croyance",
+          "audio": "assets/audio/c1/u04/pour_ma_grand_mere_voir_un_chat_noir_portait_malheur_cetait_une.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Dans quelles mesure est-ce vrai ?",
+          "answer": "Dans quelle mesure est-ce vrai ?",
+          "options": [
+            "qu'elle",
+            "quelle",
+            "quel"
+          ],
+          "why": "One mesure, feminine: quelle. It sounds the same.",
+          "itemId": "dans-quelle-mesure"
+        },
+        {
+          "id": "c1-u04-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Les chercheurs ont testé le produit sans demander son consentement au patient.\" What was missing?",
+          "answer": "The patient's yes",
+          "options": [
+            "The product",
+            "The money",
+            "The patient's yes"
+          ],
+          "itemId": "le-consentement"
+        },
+        {
+          "id": "c1-u04-l4-e5",
+          "type": "wordCard",
+          "itemId": "lethique"
+        },
+        {
+          "id": "c1-u04-l4-e6",
+          "type": "shadowing",
+          "french": "L'éthique",
+          "itemId": "lethique",
+          "audio": "assets/audio/c1/u04/lethique.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e7",
+          "type": "wordCard",
+          "itemId": "le-consentement"
+        },
+        {
+          "id": "c1-u04-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-derive"
+        },
+        {
+          "id": "c1-u04-l4-e9",
+          "type": "shadowing",
+          "french": "Une dérive",
+          "itemId": "une-derive",
+          "audio": "assets/audio/c1/u04/une_derive.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e10",
+          "type": "wordCard",
+          "itemId": "porter-atteinte-a"
+        },
+        {
+          "id": "c1-u04-l4-e11",
+          "type": "wordCard",
+          "itemId": "legitime"
+        },
+        {
+          "id": "c1-u04-l4-e12",
+          "type": "shadowing",
+          "french": "Légitime",
+          "itemId": "legitime",
+          "audio": "assets/audio/c1/u04/legitime.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-tabou"
+        },
+        {
+          "id": "c1-u04-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-cobaye"
+        },
+        {
+          "id": "c1-u04-l4-e15",
+          "type": "shadowing",
+          "french": "Un cobaye",
+          "itemId": "un-cobaye",
+          "audio": "assets/audio/c1/u04/un_cobaye.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e16",
+          "type": "wordCard",
+          "itemId": "la-fin-de-vie"
+        },
+        {
+          "id": "c1-u04-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-abus"
+        },
+        {
+          "id": "c1-u04-l4-e18",
+          "type": "shadowing",
+          "french": "Un abus",
+          "itemId": "un-abus",
+          "audio": "assets/audio/c1/u04/un_abus.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e19",
+          "type": "wordCard",
+          "itemId": "faire-preuve-de"
+        },
+        {
+          "id": "c1-u04-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What worries her about cameras?",
+          "french": "Une caméra à chaque coin de rue, cela porte atteinte à notre vie privée.",
+          "answer": "Privacy",
+          "options": [
+            "Privacy",
+            "Noise",
+            "Price"
+          ],
+          "itemId": "porter-atteinte-a",
+          "audio": "assets/audio/c1/u04/une_camera_a_chaque_coin_de_rue_cela_porte_atteinte_a_notre_vie_privee.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "L'éthique": "Ethics",
+            "Le consentement": "Consent",
+            "Une dérive": "A slide into abuse",
+            "Légitime": "Justified",
+            "Un cobaye": "A guinea pig"
+          }
+        },
+        {
+          "id": "c1-u04-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Chez nous, on ne parle jamais de salaire à table.\" What is money, in this family?",
+          "answer": "Un tabou",
+          "options": [
+            "Un cobaye",
+            "Un abus",
+            "Un tabou"
+          ],
+          "itemId": "un-tabou"
+        },
+        {
+          "id": "c1-u04-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the firefighter show?",
+          "french": "Le pompier est retourné trois fois dans la maison en feu. Il a fait preuve d'un courage incroyable.",
+          "answer": "Courage",
+          "options": [
+            "Courage",
+            "Anger",
+            "Fear"
+          ],
+          "itemId": "faire-preuve-de",
+          "audio": "assets/audio/c1/u04/le_pompier_est_retourne_trois_fois_dans_la_maison_en_feu_il_a_fait.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "He hit back because his life was in danger. What is it, in law?",
+          "answer": "De la légitime défense",
+          "options": [
+            "Un abus de pouvoir",
+            "De la légitime défense",
+            "Une dérive"
+          ],
+          "itemId": "legitime"
+        },
+        {
+          "id": "c1-u04-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Un abus": "de pouvoir.",
+            "Faire preuve": "de patience.",
+            "Porter atteinte": "à la dignité.",
+            "Servir": "de cobaye."
+          },
+          "itemId": "un-abus"
+        },
+        {
+          "id": "c1-u04-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is this doctor's field?",
+          "french": "J'accompagne des patients en fin de vie. On rit beaucoup, vous seriez surpris.",
+          "answer": "People who are dying",
+          "options": [
+            "Sport",
+            "People who are dying",
+            "Children"
+          ],
+          "itemId": "la-fin-de-vie",
+          "audio": "assets/audio/c1/u04/jaccompagne_des_patients_en_fin_de_vie_on_rit_beaucoup_vous_seriez.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "L'éthique",
+            "Une dérive",
+            "Une atteinte",
+            "Un abus"
+          ],
+          "answer": "L'éthique",
+          "why": "The others do harm.",
+          "itemId": "lethique"
+        },
+        {
+          "id": "c1-u04-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Goûte ma soupe, c'est une nouvelle recette !\" says your friend. What are you?",
+          "answer": "Son cobaye",
+          "options": [
+            "Son cobaye",
+            "Son tabou",
+            "Son devoir"
+          ],
+          "itemId": "un-cobaye"
+        },
+        {
+          "id": "c1-u04-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the fear about this law?",
+          "french": "La loi protège les malades. Mais sans contrôle, les dérives sont possibles.",
+          "answer": "It could be misused",
+          "options": [
+            "It's too expensive",
+            "It's too old",
+            "It could be misused"
+          ],
+          "itemId": "une-derive",
+          "audio": "assets/audio/c1/u04/la_loi_protege_les_malades_mais_sans_controle_les_derives_sont.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e30",
+          "type": "fillGap",
+          "prompt": "Il a fait ___ de beaucoup de patience avec nous.",
+          "answer": "preuve",
+          "options": [
+            "preuve",
+            "part",
+            "face"
+          ],
+          "itemId": "faire-preuve-de"
+        },
+        {
+          "id": "c1-u04-l4-e31",
+          "type": "buildSentence",
+          "english": "Nobody can take part without giving their consent.",
+          "tiles": [
+            "participer",
+            "personne",
+            "peut",
+            "donner",
+            "consentement",
+            "son",
+            "ne",
+            "sans"
+          ],
+          "answer": "Personne ne peut participer sans donner son consentement.",
+          "itemId": "le-consentement"
+        },
+        {
+          "id": "c1-u04-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ces questions sont légitime.",
+          "answer": "Ces questions sont légitimes.",
+          "options": [
+            "légitimer",
+            "intimes",
+            "légitimes"
+          ],
+          "why": "Several questions: légitimes. It sounds the same.",
+          "itemId": "legitime"
+        },
+        {
+          "id": "c1-u04-l4-e33",
+          "type": "fillGap",
+          "prompt": "Tester un produit sur des enfants pose un problème d'___.",
+          "answer": "éthique",
+          "options": [
+            "abus",
+            "éthique",
+            "idéal"
+          ],
+          "itemId": "lethique"
+        },
+        {
+          "id": "c1-u04-l4-e34",
+          "type": "translate",
+          "english": "I don't want to be a guinea pig. (use servir)",
+          "answer": "Je ne veux pas servir de cobaye.",
+          "itemId": "un-cobaye"
+        },
+        {
+          "id": "c1-u04-l4-e35",
+          "type": "buildSentence",
+          "english": "This article undermines his reputation. (use porter atteinte)",
+          "tiles": [
+            "atteinte",
+            "réputation",
+            "cet",
+            "article",
+            "porte",
+            "sa",
+            "à"
+          ],
+          "answer": "Cet article porte atteinte à sa réputation.",
+          "itemId": "porter-atteinte-a"
+        },
+        {
+          "id": "c1-u04-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il dénonce les abuses de pouvoir.",
+          "answer": "Il dénonce les abus de pouvoir.",
+          "options": [
+            "obus",
+            "abus",
+            "abusent"
+          ],
+          "why": "Un abus, des abus: never an e. The s is silent.",
+          "itemId": "un-abus"
+        },
+        {
+          "id": "c1-u04-l4-e37",
+          "type": "fillGap",
+          "prompt": "La mort est encore un ___ dans beaucoup de familles.",
+          "answer": "tabou",
+          "options": [
+            "tabou",
+            "cobaye",
+            "consentement"
+          ],
+          "itemId": "un-tabou"
+        },
+        {
+          "id": "c1-u04-l4-e38",
+          "type": "buildSentence",
+          "english": "The debate on the end of life divides the country.",
+          "tiles": [
+            "la",
+            "le",
+            "le",
+            "de",
+            "pays",
+            "divise",
+            "débat",
+            "sur",
+            "fin",
+            "vie"
+          ],
+          "answer": "Le débat sur la fin de vie divise le pays.",
+          "itemId": "la-fin-de-vie"
+        },
+        {
+          "id": "c1-u04-l4-e39",
+          "type": "translate",
+          "english": "Any slide into abuse must be avoided. (use il faut)",
+          "answer": "Il faut éviter toute dérive.",
+          "alsoCorrect": [
+            "Il faut éviter les dérives."
+          ],
+          "itemId": "une-derive"
+        },
+        {
+          "id": "c1-u04-l4-e40",
+          "type": "dictation",
+          "answer": "Votre inquiétude est légitime.",
+          "itemId": "legitime",
+          "audio": "assets/audio/c1/u04/votre_inquietude_est_legitime.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'éthique passe avant l'argent.",
+          "itemId": "lethique",
+          "audio": "assets/audio/c1/u04/lethique_passe_avant_largent.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e42",
+          "type": "sayIt",
+          "english": "She showed courage.",
+          "answer": "Elle a fait preuve de courage.",
+          "itemId": "faire-preuve-de"
+        },
+        {
+          "id": "c1-u04-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Sans consentement, c'est non.",
+          "itemId": "le-consentement",
+          "audio": "assets/audio/c1/u04/sans_consentement_cest_non.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e44",
+          "type": "sayIt",
+          "english": "It's an abuse of power.",
+          "answer": "C'est un abus de pouvoir.",
+          "itemId": "un-abus"
+        },
+        {
+          "id": "c1-u04-l4-e45",
+          "type": "sayIt",
+          "english": "Money is still a taboo subject.",
+          "answer": "L'argent reste un sujet tabou.",
+          "alsoCorrect": [
+            "L'argent est toujours un sujet tabou.",
+            "L'argent est encore un sujet tabou."
+          ],
+          "itemId": "un-tabou"
+        },
+        {
+          "id": "c1-u04-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On parle trop peu de la fin de vie.",
+          "itemId": "la-fin-de-vie",
+          "audio": "assets/audio/c1/u04/on_parle_trop_peu_de_la_fin_de_vie.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e47",
+          "type": "sayIt",
+          "english": "That undermines privacy.",
+          "answer": "Cela porte atteinte à la vie privée.",
+          "alsoCorrect": [
+            "Ça porte atteinte à la vie privée."
+          ],
+          "itemId": "porter-atteinte-a"
+        },
+        {
+          "id": "c1-u04-l4-e48",
+          "type": "sayIt",
+          "english": "Should parents be able to choose their baby's eye colour? Say where the line is, and why.",
+          "answer": "En soi, … Mais il y a un risque de dérive… L'éthique…",
+          "itemId": "une-derive"
+        },
+        {
+          "id": "c1-u04-l4-e49",
+          "type": "dictation",
+          "answer": "On nous prend pour des cobayes !",
+          "itemId": "un-cobaye",
+          "audio": "assets/audio/c1/u04/on_nous_prend_pour_des_cobayes.mp3"
+        },
+        {
+          "id": "c1-u04-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Quoi, encore du dessert ? Tu abuses !\" What does the friend mean?",
+          "answer": "You're going too far",
+          "options": [
+            "You're going too far",
+            "You're generous",
+            "You're ill"
+          ],
+          "itemId": "un-abus"
+        },
+        {
+          "id": "c1-u04-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "L'éthique": "Ethics",
+            "Le consentement": "Consent",
+            "Porter atteinte à": "To undermine",
+            "Légitime": "Justified",
+            "Un tabou": "A taboo",
+            "La fin de vie": "End of life",
+            "Faire preuve de": "To show a quality",
+            "Une dérive": "A slide into abuse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u04-l5",
+      "title": "The philosophy café",
+      "outcome": "You can debate an abstract question in public.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u04-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "La conscience": "Conscience",
+            "Un dilemme": "A dilemma",
+            "Un principe": "A principle",
+            "La culpabilité": "Guilt",
+            "Un devoir": "A duty",
+            "La volonté": "Will, willpower",
+            "Un idéal": "An ideal",
+            "Un abus": "An abuse"
+          }
+        },
+        {
+          "id": "c1-u04-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the first speaker say?",
+          "french": "Moi, je ne mens jamais. C'est une question de principe, même quand ça fait mal.",
+          "answer": "Lying is never allowed",
+          "options": [
+            "Lying is fun",
+            "Lying is never allowed",
+            "Lying is fine"
+          ],
+          "itemId": "un-principe",
+          "audio": "assets/audio/c1/u04/moi_je_ne_mens_jamais_cest_une_question_de_principe_meme_quand_ca.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e3",
+          "type": "buildSentence",
+          "english": "Can we be kind at the expense of the truth? (use peut-on)",
+          "tiles": [
+            "au",
+            "vérité",
+            "peut-on",
+            "de",
+            "détriment",
+            "la",
+            "être",
+            "gentil"
+          ],
+          "answer": "Peut-on être gentil au détriment de la vérité ?",
+          "itemId": "au-detriment-de"
+        },
+        {
+          "id": "c1-u04-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Mentir par amour ? Voilà un vraie dilemme.",
+          "answer": "Mentir par amour ? Voilà un vrai dilemme.",
+          "options": [
+            "vérité",
+            "vrais",
+            "vrai"
+          ],
+          "why": "Dilemme is masculine: un vrai dilemme. It sounds the same.",
+          "itemId": "un-dilemme"
+        },
+        {
+          "id": "c1-u04-l5-e5",
+          "type": "fillGap",
+          "prompt": "Dire la vérité est un ___, mais être gentil aussi.",
+          "answer": "devoir",
+          "options": [
+            "cobaye",
+            "tabou",
+            "devoir"
+          ],
+          "itemId": "un-devoir"
+        },
+        {
+          "id": "c1-u04-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Hector asks: \"Dans quelle mesure la vérité est-elle utile ?\" What does he want to know?",
+          "answer": "How far truth helps",
+          "options": [
+            "How far truth helps",
+            "What truth means",
+            "Who lies most"
+          ],
+          "itemId": "dans-quelle-mesure"
+        },
+        {
+          "id": "c1-u04-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "En soi": "In itself",
+            "Un concept": "A concept",
+            "Abstrait": "Abstract",
+            "Une croyance": "A belief",
+            "Relatif": "Relative",
+            "Universel": "Universal",
+            "Une évidence": "Something obvious"
+          }
+        },
+        {
+          "id": "c1-u04-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What did the doctor do?",
+          "french": "Mon père était en fin de vie. Le médecin lui a dit : « Vous irez voir la mer. » Il savait que c'était faux.",
+          "answer": "He told a kind lie",
+          "options": [
+            "He told a kind lie",
+            "He told the truth",
+            "He said nothing"
+          ],
+          "itemId": "la-fin-de-vie",
+          "audio": "assets/audio/c1/u04/mon_pere_etait_en_fin_de_vie_le_medecin_lui_a_dit_vous_irez_voir_la.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e9",
+          "type": "fillGap",
+          "prompt": "J'ai ___ de la honte, puis de la joie : je lui avais donné un beau jour.",
+          "answer": "éprouvé",
+          "options": [
+            "renoncé",
+            "éprouvé",
+            "transgressé"
+          ],
+          "itemId": "eprouver"
+        },
+        {
+          "id": "c1-u04-l5-e10",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Abstrait": "concret",
+            "Relatif": "absolu",
+            "La tolérance": "le refus de l'autre",
+            "Renoncer": "s'accrocher"
+          },
+          "itemId": "abstrait"
+        },
+        {
+          "id": "c1-u04-l5-e11",
+          "type": "buildSentence",
+          "english": "He showed humanity, and I respect him for that.",
+          "tiles": [
+            "fait",
+            "et",
+            "preuve",
+            "respecte",
+            "a",
+            "ça",
+            "il",
+            "d'humanité",
+            "le",
+            "pour",
+            "je"
+          ],
+          "answer": "Il a fait preuve d'humanité, et je le respecte pour ça.",
+          "itemId": "faire-preuve-de"
+        },
+        {
+          "id": "c1-u04-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Cette règles n'est pas universelle.",
+          "answer": "Cette règle n'est pas universelle.",
+          "options": [
+            "règlent",
+            "règle",
+            "réglé"
+          ],
+          "why": "One rule: cette règle. It sounds the same.",
+          "itemId": "universel"
+        },
+        {
+          "id": "c1-u04-l5-e13",
+          "type": "translate",
+          "english": "I have a clear conscience.",
+          "answer": "J'ai la conscience tranquille.",
+          "itemId": "la-conscience-tranquille"
+        },
+        {
+          "id": "c1-u04-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does a lawyer object?",
+          "french": "Et le consentement du malade ? On lui a caché la vérité sans lui demander son avis !",
+          "answer": "The patient never agreed",
+          "options": [
+            "The doctor was young",
+            "The patient was happy",
+            "The patient never agreed"
+          ],
+          "itemId": "le-consentement",
+          "audio": "assets/audio/c1/u04/et_le_consentement_du_malade_on_lui_a_cache_la_verite_sans_lui.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"C'est une évidence\", says someone. Hector smiles: \"Méfiez-vous des évidences.\" What does he mean?",
+          "answer": "Question what seems obvious",
+          "options": [
+            "Question what seems obvious",
+            "Go home",
+            "Look for proof of a crime"
+          ],
+          "itemId": "une-evidence"
+        },
+        {
+          "id": "c1-u04-l5-e16",
+          "type": "fillGap",
+          "prompt": "Cacher la vérité à un malade, cela porte ___ à sa dignité.",
+          "answer": "atteinte",
+          "options": [
+            "atteinte",
+            "conscience",
+            "preuve"
+          ],
+          "itemId": "porter-atteinte-a"
+        },
+        {
+          "id": "c1-u04-l5-e17",
+          "type": "buildSentence",
+          "english": "The question doesn't come under the law, but under ethics.",
+          "tiles": [
+            "relève",
+            "ne",
+            "la",
+            "mais",
+            "de",
+            "l'éthique",
+            "la",
+            "question",
+            "loi",
+            "de",
+            "pas"
+          ],
+          "answer": "La question ne relève pas de la loi, mais de l'éthique.",
+          "itemId": "relever-de"
+        },
+        {
+          "id": "c1-u04-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Chacun a droit": "à la dignité.",
+            "Il se fait": "des illusions.",
+            "Elle a renoncé": "à mentir.",
+            "C'est tout": "le paradoxe."
+          },
+          "itemId": "renoncer-a"
+        },
+        {
+          "id": "c1-u04-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Au nom de quoi transgressez-vous cette règles ?",
+          "answer": "Au nom de quoi transgressez-vous cette règle ?",
+          "options": [
+            "régler",
+            "règle",
+            "réglez"
+          ],
+          "why": "One rule: cette règle. It sounds the same.",
+          "itemId": "transgresser"
+        },
+        {
+          "id": "c1-u04-l5-e20",
+          "type": "translate",
+          "english": "It's a legitimate question.",
+          "answer": "C'est une question légitime.",
+          "alsoCorrect": [
+            "La question est légitime."
+          ],
+          "itemId": "legitime"
+        },
+        {
+          "id": "c1-u04-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does the philosopher find funny?",
+          "french": "On enseigne aux enfants à ne pas mentir, et on leur raconte le Père Noël. Quel paradoxe !",
+          "answer": "Adults lie to children",
+          "options": [
+            "Children lie to adults",
+            "Adults lie to children",
+            "Christmas is cold"
+          ],
+          "itemId": "un-paradoxe",
+          "audio": "assets/audio/c1/u04/on_enseigne_aux_enfants_a_ne_pas_mentir_et_on_leur_raconte_le_pere.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Le libre arbitre": "le pouvoir de choisir",
+            "La laïcité": "un État sans religion",
+            "Une contrainte": "ce qui limite"
+          },
+          "itemId": "le-libre-arbitre"
+        },
+        {
+          "id": "c1-u04-l5-e23",
+          "type": "fillGap",
+          "prompt": "La vérité à tout prix ? C'est une ___, personne n'y arrive.",
+          "answer": "illusion",
+          "options": [
+            "illusion",
+            "éthique",
+            "preuve"
+          ],
+          "itemId": "une-illusion"
+        },
+        {
+          "id": "c1-u04-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "L'éthique",
+            "La morale",
+            "Un cobaye",
+            "La conscience"
+          ],
+          "answer": "Un cobaye",
+          "why": "The others help us judge.",
+          "itemId": "un-cobaye"
+        },
+        {
+          "id": "c1-u04-l5-e25",
+          "type": "buildSentence",
+          "english": "Good and evil are perhaps relative concepts.",
+          "tiles": [
+            "des",
+            "le",
+            "bien",
+            "relatifs",
+            "le",
+            "mal",
+            "concepts",
+            "sont",
+            "peut-être",
+            "et"
+          ],
+          "answer": "Le bien et le mal sont peut-être des concepts relatifs.",
+          "itemId": "le-bien-et-le-mal"
+        },
+        {
+          "id": "c1-u04-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Attention à la dérive\", warns the lawyer. What is the fear?",
+          "answer": "Small lies lead to big ones",
+          "options": [
+            "The debate is too short",
+            "The boat is leaving",
+            "Small lies lead to big ones"
+          ],
+          "itemId": "une-derive"
+        },
+        {
+          "id": "c1-u04-l5-e27",
+          "type": "dictation",
+          "answer": "La laïcité protège toutes les croyances.",
+          "itemId": "la-laicite",
+          "audio": "assets/audio/c1/u04/la_laicite_protege_toutes_les_croyances.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le mensonge n'est pas toujours mauvais en soi.",
+          "itemId": "en-soi",
+          "audio": "assets/audio/c1/u04/le_mensonge_nest_pas_toujours_mauvais_en_soi.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e29",
+          "type": "sayIt",
+          "english": "Everyone has a right to dignity.",
+          "answer": "Chacun a droit à la dignité.",
+          "alsoCorrect": [
+            "Tout le monde a droit à la dignité."
+          ],
+          "itemId": "la-dignite"
+        },
+        {
+          "id": "c1-u04-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La tolérance commence à la maison.",
+          "itemId": "la-tolerance",
+          "audio": "assets/audio/c1/u04/la_tolerance_commence_a_la_maison.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e31",
+          "type": "sayIt",
+          "english": "Morals change with time.",
+          "answer": "La morale change avec le temps.",
+          "alsoCorrect": [
+            "La morale évolue avec le temps."
+          ],
+          "itemId": "la-morale"
+        },
+        {
+          "id": "c1-u04-l5-e32",
+          "type": "sayIt",
+          "english": "Guilt keeps him awake. (use empêcher)",
+          "answer": "La culpabilité l'empêche de dormir.",
+          "itemId": "la-culpabilite"
+        },
+        {
+          "id": "c1-u04-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le temps est une contrainte pour tout le monde.",
+          "itemId": "une-contrainte",
+          "audio": "assets/audio/c1/u04/le_temps_est_une_contrainte_pour_tout_le_monde.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e34",
+          "type": "sayIt",
+          "english": "Money is still a taboo subject.",
+          "answer": "L'argent reste un sujet tabou.",
+          "alsoCorrect": [
+            "L'argent est toujours un sujet tabou.",
+            "L'argent est encore un sujet tabou."
+          ],
+          "itemId": "un-tabou"
+        },
+        {
+          "id": "c1-u04-l5-e35",
+          "type": "sayIt",
+          "english": "He has an iron will.",
+          "answer": "Il a une volonté de fer.",
+          "itemId": "la-volonte"
+        },
+        {
+          "id": "c1-u04-l5-e36",
+          "type": "sayIt",
+          "english": "Your turn: is it ever right to lie? Tell a story, name the dilemma, and conclude.",
+          "answer": "Un jour, … C'était un dilemme : … En soi, …",
+          "itemId": "la-conscience"
+        },
+        {
+          "id": "c1-u04-l5-e37",
+          "type": "dictation",
+          "answer": "Il se bat pour un idéal, pas pour un concept.",
+          "itemId": "un-ideal",
+          "audio": "assets/audio/c1/u04/il_se_bat_pour_un_ideal_pas_pour_un_concept.mp3"
+        },
+        {
+          "id": "c1-u04-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Hector ends: \"Et moi, ai-je dit la vérité ce matin ?\" What does he leave you with?",
+          "answer": "A doubt",
+          "options": [
+            "A doubt",
+            "An answer",
+            "A bill"
+          ],
+          "itemId": "un-concept"
+        },
+        {
+          "id": "c1-u04-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Le bien et le mal": "Good and evil",
+            "Transgresser": "To break a rule",
+            "Relever de": "To be a matter of",
+            "Une contrainte": "A constraint",
+            "Renoncer à": "To give up",
+            "Porter atteinte à": "To undermine",
+            "Légitime": "Justified",
+            "Faire preuve de": "To show a quality"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u04-rp",
+    "title": "The philosophy café",
+    "setting": "A café in Bastille, Sunday morning. Today's question is on the board: \"Is it ever right to lie?\"",
+    "aiRole": "Hector, the host, a retired philosophy teacher who loves paradoxes and never gives his own opinion",
+    "learnerGoal": "Give your view, tell a story where lying was the kind thing to do, and answer Hector's trap questions.",
+    "openingLine": "Bienvenue au café philo ! Notre question du jour : a-t-on parfois le droit de mentir ? Qui se lance ? Vous, peut-être ?",
+    "targetPhrases": [
+      "Dans quelle mesure… ?",
+      "C'est un dilemme.",
+      "En soi, …",
+      "Au nom de quoi… ?",
+      "J'ai la conscience tranquille."
+    ],
+    "maxTurns": 8
+  }
+}
