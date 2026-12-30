@@ -372,7 +372,7 @@ final class ProgressNotifierProvider
   ProgressNotifier create() => ProgressNotifier();
 }
 
-String _$progressNotifierHash() => r'5bd0a87f47b32c979cd31f17108da6ef78cf5c6b';
+String _$progressNotifierHash() => r'7d5c21ca95a691a509e32baeb04487f72fcc3400';
 
 abstract class _$ProgressNotifier extends $AsyncNotifier<UserProgress> {
   FutureOr<UserProgress> build();
