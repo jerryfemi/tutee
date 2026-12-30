@@ -25,7 +25,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
 | Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
-| Cost control | Per-user daily live-minute limits, set by tier (free / paid), enforced by the backend |
+| Cost control | Live-minute limits for each user, a day and a month, set by tier (free / paid), enforced by the backend. See 7.0 |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
 
 ---
@@ -312,14 +312,14 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
 - [ ] **6.2 Accounts.** Email and Google, plus Apple on iOS; connect the screens from 4.7.
 - [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
-- [ ] **6.4 Tiers and daily live-minute limits** per user. *Ask Oyindamola for the limits first: see 7.0.*
+- [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 
 ### Phase 7: Live conversation with Pompon
 
 > **Stop and tell Oyindamola first.** Before starting this phase, or setting limits in 6.4, remind them of the cost plan in 7.0 and ask for the choices still open there. They asked to be reminded.
 
-- [ ] **7.0 Test the model and its cost,** before building calls. *Done when: a real 10-minute call has been measured with and without the savings below, and Oyindamola has chosen the limits.*
+- [ ] **7.0 Test the model and its cost,** before building calls. *Done when: a real 10-minute call has been measured with and without the savings below, and Oyindamola has confirmed the limits and price with the real cost in hand.*
   - **First choice: `gemini-live-1`,** instead of `gemini-4-live`. The [list prices](https://aistudio.google.com/docs/pricing) are the same: $0.005 a minute in, $0.018 a minute out. But each reply re-reads the whole call, and [this model](https://aistudio.google.com/docs/models/gemini-live-1) charges 95% less for what it has cached. Caching is automatic and can't be forced.
   - **Test three things:** how good its French sounds, whether it catches pronunciation mistakes (the hearing test in 7.4), and what 10 minutes really cost.
   - **Ways to save, none tested yet:**
@@ -329,10 +329,11 @@ Proves the lesson format before writing 50 more units in it.
     - Lower-quality audio. *May save nothing, because audio is priced by the minute. Check that he still hears mistakes.*
     - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not Fabieng's.*
   - **Free, decided:** one taste of a live call per person, 3 minutes, one time only.
-  - **Premium, not decided:** 20 minutes a day, suggested by Claude. Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
-    - $1,199 a month, less 15% for the stores, leaves about $1,019 before tax and servers.
-    - If everyone used all 20 minutes every day, calls would cost $600-900, leaving about $120-420.
-    - If they used a third of that, about $720-820 would be left.
+  - **Premium, decided:** up to 20 minutes a day, and no more than 300 minutes a month. That is 15 full days, or 10 minutes every day.
+  - **Price, not decided:** Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
+    - $1,199 a month, less 15% for the stores and $5 for the server, leaves about $1,014 before tax.
+    - If everyone used all 300 minutes, calls would cost $300-450, leaving about $565-715. Without the monthly cap they could cost $600-900.
+    - This assumes 1 to 1.5 cents a minute, so check it again after the real call.
   - **Costs are estimates until measured:** about $0.15 for 10 minutes on `gemini-live-1`, against about $0.50 on `gemini-4-live`. The savings might bring it to $0.08-0.10.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
@@ -380,7 +381,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 ## 5. Open questions
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
-- Premium: how many live minutes, at what price, and lower in which countries? See 7.0 and Phase 8. Ask before 6.4.
+- Premium: at what price, and lower in which countries? See 7.0 and Phase 8.
 - Is detailed speech scoring for premium only? See 5.4.
 - More playful movement, such as how cards and words come in. Oyindamola will send animations they like.
 
@@ -436,6 +437,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Live calls: Pompon's personality, the quiz (7.4b) and a hearing test before he comments on pronunciation are decided. Not built |
 | 2026-12-29 | Live calls: `gemini-live-1` is the first choice, after a test of its French, its hearing and its real cost (7.0). Ways to save are listed to test. Free learners get one 3-minute taste, one time only. The premium limit is still open |
 | 2026-12-29 | Written down from a talk with Oyindamola, not decided: premium at $11.99, lower prices in some countries, RevenueCat, and detailed speech scoring for premium only. Also what to learn before the backend |
+| 2026-12-30 | Premium live calls are capped at 20 minutes a day and 300 minutes a month (6.4 and 7.0). The price is still open |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
