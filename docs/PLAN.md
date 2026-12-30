@@ -251,7 +251,7 @@ Proves the lesson format before writing 50 more units in it.
 
 - [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
   - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
-  - [ ] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
+  - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
   - [ ] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
   - [ ] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
   - [ ] **Batch 5:** Pompon runs from tab to tab.
@@ -469,3 +469,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Pompon shows in the Android films: they start the app from `tool/simulator/main.dart`, where Flutter draws him, because Rive's own renderer draws nothing on the emulator. Phones are unchanged. Films are only recorded by hand, with "Run workflow" |
 | 2026-12-30 | A1 Units 6 to 10 have Pompon's voice (5.2), so all of A1 is recorded. Every clip was checked for noise before the first word and after the last one, and five earlier clips lost a tiny sound before the word. The 23 lines of the first two nasal sound stops (5.7b) are recorded too |
 | 2026-12-30 | Step 4.9 started, livelier movement: words fly into the sentence and into the gap, Pompon hops at a right answer, and a miss gets a small nudge. The shared pieces are in `core/widgets/motion/`, with no new package |
+| 2026-12-30 | Step 4.9, batch 2: the next question slides in while Pompon stays, and new words and reviews are a deck of cards. New words are now white cards on blue |
