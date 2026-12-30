@@ -1,0 +1,33 @@
+# Keeps the full iPhone recording from run 52675670029, which GitHub deletes
+# after a day, so that it can be edited. Temporary: not for main.
+name: Keep the iPhone recording
+
+on:
+  push:
+    branches: [claude/iphone-film-edit]
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: iphone-raw
+          path: raw
+          run-id: 52675670029
+          github-token: ${{ github.token }}
+
+      - name: Publish it as a pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create iphone-film-raw raw/tutee-iphone.mp4 --prerelease \
+            --target main \
+            --title "Tutee on iPhone, unedited recording" \
+            --notes "Temporary: the full recording, kept for editing."
