@@ -1,0 +1,2992 @@
+{
+  "id": "a1-u10",
+  "level": "A1",
+  "number": 10,
+  "title": "Hobbies & plans",
+  "summary": "Talk about what you do for fun, what you know how to do, and make plans with friends.",
+  "goals": [
+    "Say which sports and hobbies you do",
+    "Say what you know how to do, with savoir",
+    "Invite someone, and say yes or no",
+    "Say how you feel, and what you think of something",
+    "Talk about learning French and what comes next"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u10-l1",
+      "title": "What do you do for fun?",
+      "topic": "Hobbies",
+      "outcome": "You can say what you like to do in your free time.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "faire-du-sport",
+          "type": "phrase",
+          "french": "Faire du sport",
+          "english": "To do sport",
+          "verb": "faire",
+          "pronunciation": "fehr dew SPOR",
+          "audio": "assets/audio/a1/u10/faire_du_sport.mp3",
+          "note": "The t is silent. For a sport with a name: faire du vélo, faire de la natation.",
+          "exampleFrench": "Je fais du sport le samedi.",
+          "exampleEnglish": "I do sport on Saturdays."
+        },
+        {
+          "id": "je-joue-au-foot",
+          "type": "phrase",
+          "french": "Je joue au foot",
+          "english": "I play football",
+          "verb": "jouer",
+          "pronunciation": "zhuh zhoo oh FOOT",
+          "audio": "assets/audio/a1/u10/je_joue_au_foot.mp3",
+          "note": "The verb is jouer. For a sport or a game, it is jouer à, and à + le makes au.",
+          "exampleFrench": "Je joue au foot avec mes amis.",
+          "exampleEnglish": "I play football with my friends."
+        },
+        {
+          "id": "je-joue-de-la-guitare",
+          "type": "phrase",
+          "french": "Je joue de la guitare",
+          "english": "I play the guitar",
+          "verb": "jouer",
+          "pronunciation": "zhuh zhoo duh la ghee-TAR",
+          "audio": "assets/audio/a1/u10/je_joue_de_la_guitare.mp3",
+          "note": "For an instrument, it is jouer de: de la guitare, du piano.",
+          "exampleFrench": "Le soir, je joue de la guitare.",
+          "exampleEnglish": "In the evening, I play the guitar."
+        },
+        {
+          "id": "nager",
+          "type": "word",
+          "french": "Nager",
+          "english": "To swim",
+          "verb": "nager",
+          "pronunciation": "na-ZHAY",
+          "audio": "assets/audio/a1/u10/nager.mp3",
+          "note": "This is the dictionary form. It goes after aimer: j'aime nager.",
+          "exampleFrench": "J'aime nager le matin.",
+          "exampleEnglish": "I like swimming in the morning."
+        },
+        {
+          "id": "danser",
+          "type": "word",
+          "french": "Danser",
+          "english": "To dance",
+          "verb": "danser",
+          "pronunciation": "dahn-SAY",
+          "audio": "assets/audio/a1/u10/danser.mp3",
+          "note": "Every verb that ends in -er works like parler: je danse, tu danses, il danse.",
+          "exampleFrench": "Elle adore danser.",
+          "exampleEnglish": "She loves dancing."
+        },
+        {
+          "id": "chanter",
+          "type": "word",
+          "french": "Chanter",
+          "english": "To sing",
+          "verb": "chanter",
+          "pronunciation": "shahn-TAY",
+          "audio": "assets/audio/a1/u10/chanter.mp3",
+          "note": "Ch is always \"sh\" in French, never as in \"church\".",
+          "exampleFrench": "Mon père aime chanter.",
+          "exampleEnglish": "My father likes singing."
+        },
+        {
+          "id": "lire",
+          "type": "word",
+          "french": "Lire",
+          "english": "To read",
+          "verb": "lire",
+          "pronunciation": "leer",
+          "audio": "assets/audio/a1/u10/lire.mp3",
+          "note": "This verb has its own forms: je lis, tu lis, il lit. All three sound like lee.",
+          "exampleFrench": "J'aime lire le soir.",
+          "exampleEnglish": "I like reading in the evening."
+        },
+        {
+          "id": "voyager",
+          "type": "word",
+          "french": "Voyager",
+          "english": "To travel",
+          "verb": "voyager",
+          "pronunciation": "vwah-ya-ZHAY",
+          "audio": "assets/audio/a1/u10/voyager.mp3",
+          "note": "Un voyage is a trip.",
+          "exampleFrench": "Nous aimons voyager.",
+          "exampleEnglish": "We like travelling."
+        },
+        {
+          "id": "un-film",
+          "type": "word",
+          "french": "Un film",
+          "english": "A film",
+          "pronunciation": "uhn FEELM",
+          "audio": "assets/audio/a1/u10/un_film.mp3",
+          "note": "To see one: regarder un film at home, voir un film at the cinema.",
+          "exampleFrench": "On regarde un film ce soir ?",
+          "exampleEnglish": "Shall we watch a film tonight?"
+        },
+        {
+          "id": "prefere",
+          "type": "word",
+          "french": "Préféré",
+          "english": "Favourite",
+          "pronunciation": "pray-fay-RAY",
+          "audio": "assets/audio/a1/u10/prefere.mp3",
+          "note": "It goes after the noun: mon film préféré. With a feminine word, préférée. It sounds the same.",
+          "exampleFrench": "C'est mon livre préféré.",
+          "exampleEnglish": "It's my favourite book."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u10-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "À gauche": "To the left",
+            "Tout droit": "Straight ahead",
+            "Loin": "Far",
+            "Je dois": "I must",
+            "La gare": "The station",
+            "Sous": "Under"
+          }
+        },
+        {
+          "id": "a1-u10-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where is the bank?",
+          "french": "La banque est à côté de la gare.",
+          "answer": "Next to the station",
+          "options": [
+            "Opposite the station",
+            "Behind the station",
+            "Next to the station"
+          ],
+          "itemId": "a-cote-de",
+          "audio": "assets/audio/a1/u10/la_banque_est_a_cote_de_la_gare.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e3",
+          "type": "fillGap",
+          "prompt": "Je ne ___ pas mon téléphone.",
+          "answer": "trouve",
+          "options": [
+            "trouve",
+            "trouves",
+            "trouver"
+          ],
+          "itemId": "je-trouve"
+        },
+        {
+          "id": "a1-u10-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo says \"Je joue au foot le dimanche.\" What does he do on Sundays?",
+          "answer": "He plays football",
+          "options": [
+            "He watches football",
+            "He buys a ball",
+            "He plays football"
+          ],
+          "itemId": "je-joue-au-foot"
+        },
+        {
+          "id": "a1-u10-l1-e5",
+          "type": "wordCard",
+          "itemId": "faire-du-sport"
+        },
+        {
+          "id": "a1-u10-l1-e6",
+          "type": "shadowing",
+          "french": "Faire du sport",
+          "itemId": "faire-du-sport",
+          "audio": "assets/audio/a1/u10/faire_du_sport.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e7",
+          "type": "wordCard",
+          "itemId": "je-joue-au-foot"
+        },
+        {
+          "id": "a1-u10-l1-e8",
+          "type": "wordCard",
+          "itemId": "je-joue-de-la-guitare"
+        },
+        {
+          "id": "a1-u10-l1-e9",
+          "type": "shadowing",
+          "french": "Je joue de la guitare",
+          "itemId": "je-joue-de-la-guitare",
+          "audio": "assets/audio/a1/u10/je_joue_de_la_guitare.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e10",
+          "type": "wordCard",
+          "itemId": "nager"
+        },
+        {
+          "id": "a1-u10-l1-e11",
+          "type": "wordCard",
+          "itemId": "danser"
+        },
+        {
+          "id": "a1-u10-l1-e12",
+          "type": "wordCard",
+          "itemId": "chanter"
+        },
+        {
+          "id": "a1-u10-l1-e13",
+          "type": "shadowing",
+          "french": "Chanter",
+          "itemId": "chanter",
+          "audio": "assets/audio/a1/u10/chanter.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e14",
+          "type": "wordCard",
+          "itemId": "lire"
+        },
+        {
+          "id": "a1-u10-l1-e15",
+          "type": "wordCard",
+          "itemId": "voyager"
+        },
+        {
+          "id": "a1-u10-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-film"
+        },
+        {
+          "id": "a1-u10-l1-e17",
+          "type": "shadowing",
+          "french": "Un film",
+          "itemId": "un-film",
+          "audio": "assets/audio/a1/u10/un_film.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e18",
+          "type": "wordCard",
+          "itemId": "prefere"
+        },
+        {
+          "id": "a1-u10-l1-e19",
+          "type": "shadowing",
+          "french": "Préféré",
+          "itemId": "prefere",
+          "audio": "assets/audio/a1/u10/prefere.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she like to do?",
+          "french": "J'aime lire.",
+          "answer": "Read",
+          "options": [
+            "Sing",
+            "Read",
+            "Swim"
+          ],
+          "itemId": "lire",
+          "audio": "assets/audio/a1/u10/jaime_lire.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Nager": "To swim",
+            "Danser": "To dance",
+            "Chanter": "To sing",
+            "Lire": "To read",
+            "Voyager": "To travel"
+          }
+        },
+        {
+          "id": "a1-u10-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one is right for an instrument?",
+          "answer": "Je joue de la guitare.",
+          "options": [
+            "Je joue de la guitare.",
+            "Je fais à la guitare.",
+            "Je joue à la guitare."
+          ],
+          "itemId": "je-joue-de-la-guitare"
+        },
+        {
+          "id": "a1-u10-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he do on Saturdays?",
+          "french": "Le samedi, il fait du sport.",
+          "answer": "Sport",
+          "options": [
+            "The shopping",
+            "Sport",
+            "The cleaning"
+          ],
+          "itemId": "faire-du-sport",
+          "audio": "assets/audio/a1/u10/le_samedi_il_fait_du_sport.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Paul goes to a new country every summer. What does he love?",
+          "answer": "Voyager",
+          "options": [
+            "Chanter",
+            "Voyager",
+            "Lire"
+          ],
+          "itemId": "voyager"
+        },
+        {
+          "id": "a1-u10-l1-e25",
+          "type": "match",
+          "prompt": "Match each word to its partner.",
+          "pairs": {
+            "Je joue au": "foot",
+            "Je joue de la": "guitare",
+            "Je regarde un": "film"
+          },
+          "itemId": "je-joue-au-foot"
+        },
+        {
+          "id": "a1-u10-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say about the film?",
+          "french": "C'est mon film préféré.",
+          "answer": "It's a favourite",
+          "options": [
+            "It's a favourite",
+            "It's new",
+            "It's too long"
+          ],
+          "itemId": "prefere",
+          "audio": "assets/audio/a1/u10/cest_mon_film_prefere.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Danser",
+            "Chanter",
+            "Nager",
+            "Un film"
+          ],
+          "answer": "Un film",
+          "why": "The others are things you do. Un film is something you watch.",
+          "itemId": "danser"
+        },
+        {
+          "id": "a1-u10-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Awa is always in the water. What does she like?",
+          "answer": "Nager",
+          "options": [
+            "Lire",
+            "Danser",
+            "Nager"
+          ],
+          "itemId": "nager"
+        },
+        {
+          "id": "a1-u10-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does his sister do?",
+          "french": "Ma sœur chante très bien.",
+          "answer": "She sings",
+          "options": [
+            "She sings",
+            "She cooks",
+            "She dances"
+          ],
+          "itemId": "chanter",
+          "audio": "assets/audio/a1/u10/ma_soeur_chante_tres_bien.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e30",
+          "type": "fillGap",
+          "prompt": "Je joue ___ foot avec mon frère.",
+          "answer": "au",
+          "options": [
+            "du",
+            "au",
+            "à la"
+          ],
+          "itemId": "je-joue-au-foot"
+        },
+        {
+          "id": "a1-u10-l1-e31",
+          "type": "buildSentence",
+          "english": "I like dancing and singing.",
+          "tiles": [
+            "chanter",
+            "j'aime",
+            "et",
+            "danser"
+          ],
+          "answer": "J'aime danser et chanter.",
+          "alsoCorrect": [
+            "J'aime chanter et danser."
+          ],
+          "itemId": "danser"
+        },
+        {
+          "id": "a1-u10-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'aime nage.",
+          "answer": "J'aime nager.",
+          "options": [
+            "nager",
+            "nagez",
+            "nages"
+          ],
+          "why": "After aimer, the second verb keeps its dictionary form: nager.",
+          "itemId": "nager"
+        },
+        {
+          "id": "a1-u10-l1-e33",
+          "type": "fillGap",
+          "prompt": "Elle ___ du sport tous les jours.",
+          "answer": "fait",
+          "options": [
+            "va",
+            "fait",
+            "joue"
+          ],
+          "itemId": "faire-du-sport"
+        },
+        {
+          "id": "a1-u10-l1-e34",
+          "type": "translate",
+          "english": "I play the guitar.",
+          "answer": "Je joue de la guitare.",
+          "alsoCorrect": [
+            "Moi, je joue de la guitare."
+          ],
+          "itemId": "je-joue-de-la-guitare"
+        },
+        {
+          "id": "a1-u10-l1-e35",
+          "type": "buildSentence",
+          "english": "He plays football with my brother.",
+          "tiles": [
+            "frère",
+            "avec",
+            "mon",
+            "joue",
+            "au",
+            "foot",
+            "il"
+          ],
+          "answer": "Il joue au foot avec mon frère.",
+          "alsoCorrect": [
+            "Avec mon frère, il joue au foot."
+          ],
+          "itemId": "je-joue-au-foot"
+        },
+        {
+          "id": "a1-u10-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Paris est ma ville préféré.",
+          "answer": "Paris est ma ville préférée.",
+          "options": [
+            "préférée",
+            "préférés",
+            "préfère"
+          ],
+          "why": "Ville is feminine, so the word takes an extra e: préférée.",
+          "itemId": "prefere"
+        },
+        {
+          "id": "a1-u10-l1-e37",
+          "type": "fillGap",
+          "prompt": "Ma fille aime ___ des livres.",
+          "answer": "lire",
+          "options": [
+            "lire",
+            "danser",
+            "nager"
+          ],
+          "itemId": "lire"
+        },
+        {
+          "id": "a1-u10-l1-e38",
+          "type": "buildSentence",
+          "english": "Shall we watch a film tonight? (casual)",
+          "tiles": [
+            "un",
+            "regarde",
+            "soir",
+            "film",
+            "on",
+            "ce"
+          ],
+          "answer": "On regarde un film ce soir ?",
+          "alsoCorrect": [
+            "Ce soir, on regarde un film ?"
+          ],
+          "itemId": "un-film"
+        },
+        {
+          "id": "a1-u10-l1-e39",
+          "type": "translate",
+          "english": "I love travelling.",
+          "answer": "J'adore voyager.",
+          "alsoCorrect": [
+            "J'aime beaucoup voyager."
+          ],
+          "itemId": "voyager"
+        },
+        {
+          "id": "a1-u10-l1-e40",
+          "type": "dictation",
+          "answer": "J'aime chanter.",
+          "itemId": "chanter",
+          "audio": "assets/audio/a1/u10/jaime_chanter.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je fais du sport le samedi.",
+          "itemId": "faire-du-sport",
+          "audio": "assets/audio/a1/u10/je_fais_du_sport_le_samedi.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e42",
+          "type": "sayIt",
+          "english": "I like swimming.",
+          "answer": "J'aime nager.",
+          "alsoCorrect": [
+            "J'aime bien nager."
+          ],
+          "itemId": "nager"
+        },
+        {
+          "id": "a1-u10-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je joue de la guitare et je chante.",
+          "itemId": "je-joue-de-la-guitare",
+          "audio": "assets/audio/a1/u10/je_joue_de_la_guitare_et_je_chante.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e44",
+          "type": "sayIt",
+          "english": "I play football on Sundays.",
+          "answer": "Je joue au foot le dimanche.",
+          "alsoCorrect": [
+            "Le dimanche, je joue au foot."
+          ],
+          "itemId": "je-joue-au-foot"
+        },
+        {
+          "id": "a1-u10-l1-e45",
+          "type": "sayIt",
+          "english": "It's my favourite film.",
+          "answer": "C'est mon film préféré.",
+          "itemId": "prefere"
+        },
+        {
+          "id": "a1-u10-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aime lire et voyager.",
+          "itemId": "lire",
+          "audio": "assets/audio/a1/u10/jaime_lire_et_voyager.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e47",
+          "type": "sayIt",
+          "english": "She loves dancing.",
+          "answer": "Elle adore danser.",
+          "alsoCorrect": [
+            "Elle aime beaucoup danser."
+          ],
+          "itemId": "danser"
+        },
+        {
+          "id": "a1-u10-l1-e48",
+          "type": "sayIt",
+          "english": "In my free time, I like… (say two things)",
+          "answer": "J'aime… et…",
+          "itemId": "voyager"
+        },
+        {
+          "id": "a1-u10-l1-e49",
+          "type": "dictation",
+          "answer": "On regarde un film ?",
+          "itemId": "un-film",
+          "audio": "assets/audio/a1/u10/on_regarde_un_film.mp3"
+        },
+        {
+          "id": "a1-u10-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "Which one means \"He plays the piano\"?",
+          "answer": "Il joue du piano.",
+          "options": [
+            "Il fait au piano.",
+            "Il joue du piano.",
+            "Il joue au piano."
+          ],
+          "itemId": "je-joue-de-la-guitare"
+        },
+        {
+          "id": "a1-u10-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Faire du sport": "To do sport",
+            "Nager": "To swim",
+            "Danser": "To dance",
+            "Chanter": "To sing",
+            "Lire": "To read",
+            "Voyager": "To travel",
+            "Un film": "A film",
+            "Je joue au foot": "I play football"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l2",
+      "title": "Can you swim?",
+      "topic": "Skills and feelings",
+      "outcome": "You can say what you know how to do, and how you feel.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-sais",
+          "type": "grammar",
+          "french": "Je sais",
+          "english": "I know / I know how to",
+          "verb": "savoir",
+          "pronunciation": "zhuh SEH",
+          "audio": "assets/audio/a1/u10/je_sais.mp3",
+          "note": "The verb is savoir. With another verb, it says you have learned how: je sais nager. You know it from je ne sais pas.",
+          "exampleFrench": "Je sais nager.",
+          "exampleEnglish": "I can swim."
+        },
+        {
+          "id": "tu-sais",
+          "type": "grammar",
+          "french": "Tu sais",
+          "english": "You know / You know how to (to a friend)",
+          "verb": "savoir",
+          "pronunciation": "tew SEH",
+          "audio": "assets/audio/a1/u10/tu_sais.mp3",
+          "note": "He knows is il sait. All three sound the same.",
+          "exampleFrench": "Tu sais danser ?",
+          "exampleEnglish": "Can you dance?"
+        },
+        {
+          "id": "vous-savez",
+          "type": "grammar",
+          "french": "Vous savez",
+          "english": "You know / You know how to (polite, or several people)",
+          "verb": "savoir",
+          "pronunciation": "voo sa-VAY",
+          "audio": "assets/audio/a1/u10/vous_savez.mp3",
+          "note": "The same pattern as vous avez, with an s in front: listen for s, not z.",
+          "exampleFrench": "Vous savez où est la gare ?",
+          "exampleEnglish": "Do you know where the station is?"
+        },
+        {
+          "id": "mal",
+          "type": "word",
+          "french": "Mal",
+          "english": "Badly",
+          "pronunciation": "mal",
+          "audio": "assets/audio/a1/u10/mal.mp3",
+          "note": "The opposite of bien. Both go after the verb: je chante mal.",
+          "exampleFrench": "Je chante mal !",
+          "exampleEnglish": "I sing badly!"
+        },
+        {
+          "id": "content",
+          "type": "word",
+          "french": "Content",
+          "english": "Happy / Pleased (a man)",
+          "pronunciation": "kohn-TAHN",
+          "audio": "assets/audio/a1/u10/content.mp3",
+          "note": "The last t is silent. A woman says contente, and there you hear it.",
+          "exampleFrench": "Je suis content !",
+          "exampleEnglish": "I'm happy!"
+        },
+        {
+          "id": "triste",
+          "type": "word",
+          "french": "Triste",
+          "english": "Sad",
+          "pronunciation": "treest",
+          "audio": "assets/audio/a1/u10/triste.mp3",
+          "note": "The same for a man and a woman.",
+          "exampleFrench": "Il est triste aujourd'hui.",
+          "exampleEnglish": "He is sad today."
+        },
+        {
+          "id": "drole",
+          "type": "word",
+          "french": "Drôle",
+          "english": "Funny",
+          "pronunciation": "drohl",
+          "audio": "assets/audio/a1/u10/drole.mp3",
+          "note": "The same for a man and a woman. The hat on the o makes it long.",
+          "exampleFrench": "Ton ami est très drôle.",
+          "exampleEnglish": "Your friend is very funny."
+        },
+        {
+          "id": "interessant",
+          "type": "word",
+          "french": "Intéressant",
+          "english": "Interesting",
+          "pronunciation": "an-tay-reh-SAHN",
+          "audio": "assets/audio/a1/u10/interessant.mp3",
+          "note": "The last t is silent. With a feminine word, intéressante, and there you hear it.",
+          "exampleFrench": "C'est un livre intéressant.",
+          "exampleEnglish": "It's an interesting book."
+        },
+        {
+          "id": "nul",
+          "type": "word",
+          "french": "Nul",
+          "english": "Terrible / Rubbish",
+          "pronunciation": "newl",
+          "audio": "assets/audio/a1/u10/nul.mp3",
+          "note": "Casual. It also means \"bad at something\": je suis nul en sport. A woman writes nulle.",
+          "exampleFrench": "Ce film est nul !",
+          "exampleEnglish": "This film is terrible!"
+        },
+        {
+          "id": "un-jeu",
+          "type": "word",
+          "french": "Un jeu",
+          "english": "A game",
+          "pronunciation": "uhn ZHUH",
+          "audio": "assets/audio/a1/u10/un_jeu.mp3",
+          "note": "You can see it in jouer, to play. The plural is des jeux, with a silent x.",
+          "exampleFrench": "J'aime ce jeu.",
+          "exampleEnglish": "I like this game."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u10-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Nager": "To swim",
+            "Lire": "To read",
+            "Chanter": "To sing",
+            "Un film": "A film",
+            "Danser": "To dance",
+            "Faire du sport": "To do sport"
+          }
+        },
+        {
+          "id": "a1-u10-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he do in the evening?",
+          "french": "Le soir, il joue de la guitare.",
+          "answer": "He plays the guitar",
+          "options": [
+            "He plays football",
+            "He plays the guitar",
+            "He plays a game"
+          ],
+          "itemId": "je-joue-de-la-guitare",
+          "audio": "assets/audio/a1/u10/le_soir_il_joue_de_la_guitare.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e3",
+          "type": "fillGap",
+          "prompt": "J'aime ___ avec mes amis.",
+          "answer": "voyager",
+          "options": [
+            "voyages",
+            "voyage",
+            "voyager"
+          ],
+          "itemId": "voyager"
+        },
+        {
+          "id": "a1-u10-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Léa dives into the pool. \"Je sais nager !\" What is she telling you?",
+          "answer": "She can swim",
+          "options": [
+            "She likes to swim",
+            "She wants to swim",
+            "She can swim"
+          ],
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l2-e6",
+          "type": "shadowing",
+          "french": "Je sais",
+          "itemId": "je-sais",
+          "audio": "assets/audio/a1/u10/je_sais.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e7",
+          "type": "wordCard",
+          "itemId": "tu-sais"
+        },
+        {
+          "id": "a1-u10-l2-e8",
+          "type": "wordCard",
+          "itemId": "vous-savez"
+        },
+        {
+          "id": "a1-u10-l2-e9",
+          "type": "shadowing",
+          "french": "Vous savez",
+          "itemId": "vous-savez",
+          "audio": "assets/audio/a1/u10/vous_savez.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e10",
+          "type": "wordCard",
+          "itemId": "mal"
+        },
+        {
+          "id": "a1-u10-l2-e11",
+          "type": "wordCard",
+          "itemId": "content"
+        },
+        {
+          "id": "a1-u10-l2-e12",
+          "type": "wordCard",
+          "itemId": "triste"
+        },
+        {
+          "id": "a1-u10-l2-e13",
+          "type": "shadowing",
+          "french": "Triste",
+          "itemId": "triste",
+          "audio": "assets/audio/a1/u10/triste.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e14",
+          "type": "wordCard",
+          "itemId": "drole"
+        },
+        {
+          "id": "a1-u10-l2-e15",
+          "type": "wordCard",
+          "itemId": "interessant"
+        },
+        {
+          "id": "a1-u10-l2-e16",
+          "type": "wordCard",
+          "itemId": "nul"
+        },
+        {
+          "id": "a1-u10-l2-e17",
+          "type": "shadowing",
+          "french": "Nul",
+          "itemId": "nul",
+          "audio": "assets/audio/a1/u10/nul.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e18",
+          "type": "wordCard",
+          "itemId": "un-jeu"
+        },
+        {
+          "id": "a1-u10-l2-e19",
+          "type": "shadowing",
+          "french": "Un jeu",
+          "itemId": "un-jeu",
+          "audio": "assets/audio/a1/u10/un_jeu.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the person ask?",
+          "french": "Tu sais danser ?",
+          "answer": "If you can dance",
+          "options": [
+            "If you can dance",
+            "If you want to dance",
+            "If you like dancing"
+          ],
+          "itemId": "tu-sais",
+          "audio": "assets/audio/a1/u10/tu_sais_danser.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Content": "Happy",
+            "Triste": "Sad",
+            "Drôle": "Funny",
+            "Intéressant": "Interesting",
+            "Nul": "Terrible"
+          }
+        },
+        {
+          "id": "a1-u10-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Everybody laughs at Moussa's stories. What is he like?",
+          "answer": "Drôle",
+          "options": [
+            "Drôle",
+            "Triste",
+            "Nul"
+          ],
+          "itemId": "drole"
+        },
+        {
+          "id": "a1-u10-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "How does he sing?",
+          "french": "Il chante mal.",
+          "answer": "Badly",
+          "options": [
+            "Well",
+            "Badly",
+            "Often"
+          ],
+          "itemId": "mal",
+          "audio": "assets/audio/a1/u10/il_chante_mal.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "You have never learned to play the guitar. What do you say?",
+          "answer": "Je ne sais pas jouer de la guitare.",
+          "options": [
+            "Je n'aime pas la guitare.",
+            "Je ne veux pas jouer de la guitare.",
+            "Je ne sais pas jouer de la guitare."
+          ],
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l2-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Bien": "mal",
+            "Content": "triste",
+            "Facile": "difficile"
+          },
+          "itemId": "content"
+        },
+        {
+          "id": "a1-u10-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Did the person like the film?",
+          "french": "Oh, ce film est nul !",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "nul",
+          "audio": "assets/audio/a1/u10/oh_ce_film_est_nul.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Drôle",
+            "Content",
+            "Un jeu",
+            "Triste"
+          ],
+          "answer": "Un jeu",
+          "why": "The others say what someone is like. Un jeu is a game.",
+          "itemId": "un-jeu"
+        },
+        {
+          "id": "a1-u10-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "You ask a stranger if she knows where the station is. What do you say?",
+          "answer": "Vous savez où est la gare ?",
+          "options": [
+            "Vous voulez la gare ?",
+            "Vous savez où est la gare ?",
+            "Tu sais où est la gare ?"
+          ],
+          "itemId": "vous-savez"
+        },
+        {
+          "id": "a1-u10-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the book like?",
+          "french": "Ce livre est très intéressant.",
+          "answer": "Interesting",
+          "options": [
+            "Difficult",
+            "Funny",
+            "Interesting"
+          ],
+          "itemId": "interessant",
+          "audio": "assets/audio/a1/u10/ce_livre_est_tres_interessant.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e30",
+          "type": "fillGap",
+          "prompt": "Je ___ nager.",
+          "answer": "sais",
+          "options": [
+            "sait",
+            "sais",
+            "savez"
+          ],
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l2-e31",
+          "type": "buildSentence",
+          "english": "Can you play the guitar? (to a friend)",
+          "tiles": [
+            "de",
+            "jouer",
+            "guitare",
+            "sais",
+            "tu",
+            "la"
+          ],
+          "answer": "Tu sais jouer de la guitare ?",
+          "itemId": "tu-sais"
+        },
+        {
+          "id": "a1-u10-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Marie est content aujourd'hui.",
+          "answer": "Marie est contente aujourd'hui.",
+          "options": [
+            "contente",
+            "compter",
+            "contents"
+          ],
+          "why": "Marie is a woman, so it is contente. Then you hear the t.",
+          "itemId": "content"
+        },
+        {
+          "id": "a1-u10-l2-e33",
+          "type": "fillGap",
+          "prompt": "Vous ___ où est la banque ?",
+          "answer": "savez",
+          "options": [
+            "sais",
+            "sait",
+            "savez"
+          ],
+          "itemId": "vous-savez"
+        },
+        {
+          "id": "a1-u10-l2-e34",
+          "type": "translate",
+          "english": "I sing badly.",
+          "answer": "Je chante mal.",
+          "alsoCorrect": [
+            "Moi, je chante mal."
+          ],
+          "itemId": "mal"
+        },
+        {
+          "id": "a1-u10-l2-e35",
+          "type": "buildSentence",
+          "english": "This game is interesting, but it is difficult.",
+          "tiles": [
+            "est",
+            "intéressant",
+            "il",
+            "jeu",
+            "ce",
+            "difficile",
+            "mais",
+            "est"
+          ],
+          "answer": "Ce jeu est intéressant, mais il est difficile.",
+          "alsoCorrect": [
+            "Ce jeu est difficile, mais il est intéressant."
+          ],
+          "itemId": "interessant"
+        },
+        {
+          "id": "a1-u10-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il sais parler français.",
+          "answer": "Il sait parler français.",
+          "options": [
+            "savez",
+            "savoir",
+            "sait"
+          ],
+          "why": "With il, savoir ends in a t: il sait.",
+          "itemId": "tu-sais"
+        },
+        {
+          "id": "a1-u10-l2-e37",
+          "type": "fillGap",
+          "prompt": "Pourquoi tu es ___ ? — Parce que mon ami est loin.",
+          "answer": "triste",
+          "options": [
+            "triste",
+            "nul",
+            "drôle"
+          ],
+          "itemId": "triste"
+        },
+        {
+          "id": "a1-u10-l2-e38",
+          "type": "buildSentence",
+          "english": "Your brother is very funny. (to a friend)",
+          "tiles": [
+            "frère",
+            "est",
+            "drôle",
+            "ton",
+            "très"
+          ],
+          "answer": "Ton frère est très drôle.",
+          "itemId": "drole"
+        },
+        {
+          "id": "a1-u10-l2-e39",
+          "type": "translate",
+          "english": "This film is terrible!",
+          "answer": "Ce film est nul !",
+          "alsoCorrect": [
+            "C'est nul, ce film !",
+            "Ce film est mauvais !"
+          ],
+          "itemId": "nul"
+        },
+        {
+          "id": "a1-u10-l2-e40",
+          "type": "dictation",
+          "answer": "J'aime ce jeu.",
+          "itemId": "un-jeu",
+          "audio": "assets/audio/a1/u10/jaime_ce_jeu.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu sais nager ?",
+          "itemId": "tu-sais",
+          "audio": "assets/audio/a1/u10/tu_sais_nager.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e42",
+          "type": "sayIt",
+          "english": "I can swim.",
+          "answer": "Je sais nager.",
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous savez où est la gare, madame ?",
+          "itemId": "vous-savez",
+          "audio": "assets/audio/a1/u10/vous_savez_ou_est_la_gare_madame.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e44",
+          "type": "sayIt",
+          "english": "I'm happy!",
+          "answer": "Je suis content !",
+          "alsoCorrect": [
+            "Je suis contente !"
+          ],
+          "itemId": "content"
+        },
+        {
+          "id": "a1-u10-l2-e45",
+          "type": "sayIt",
+          "english": "She is funny.",
+          "answer": "Elle est drôle.",
+          "itemId": "drole"
+        },
+        {
+          "id": "a1-u10-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un film triste, mais intéressant.",
+          "itemId": "triste",
+          "audio": "assets/audio/a1/u10/cest_un_film_triste_mais_interessant.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e47",
+          "type": "sayIt",
+          "english": "I like this game.",
+          "answer": "J'aime ce jeu.",
+          "alsoCorrect": [
+            "J'aime bien ce jeu."
+          ],
+          "itemId": "un-jeu"
+        },
+        {
+          "id": "a1-u10-l2-e48",
+          "type": "sayIt",
+          "english": "I can…, but I… badly. (say one of each)",
+          "answer": "Je sais…, mais je… mal.",
+          "itemId": "mal"
+        },
+        {
+          "id": "a1-u10-l2-e49",
+          "type": "dictation",
+          "answer": "C'est très intéressant.",
+          "itemId": "interessant",
+          "audio": "assets/audio/a1/u10/cest_tres_interessant.mp3"
+        },
+        {
+          "id": "a1-u10-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne peux pas nager aujourd'hui, je suis fatigué.\" Does he know how to swim?",
+          "answer": "Yes, probably",
+          "options": [
+            "No, never",
+            "Yes, probably"
+          ],
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je sais": "I know",
+            "Mal": "Badly",
+            "Content": "Happy",
+            "Triste": "Sad",
+            "Drôle": "Funny",
+            "Intéressant": "Interesting",
+            "Un jeu": "A game",
+            "Nul": "Terrible"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l3",
+      "title": "Are you coming?",
+      "topic": "Invitations",
+      "outcome": "You can invite a friend, and accept or refuse.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-sors",
+          "type": "grammar",
+          "french": "Je sors",
+          "english": "I'm going out",
+          "verb": "sortir",
+          "pronunciation": "zhuh SOR",
+          "audio": "assets/audio/a1/u10/je_sors.mp3",
+          "note": "The verb is sortir. He goes out is il sort. The endings are silent.",
+          "exampleFrench": "Je sors ce soir.",
+          "exampleEnglish": "I'm going out tonight."
+        },
+        {
+          "id": "tu-sors",
+          "type": "grammar",
+          "french": "Tu sors",
+          "english": "You're going out (to a friend)",
+          "verb": "sortir",
+          "pronunciation": "tew SOR",
+          "audio": "assets/audio/a1/u10/tu_sors.mp3",
+          "note": "It sounds just like je sors.",
+          "exampleFrench": "Tu sors avec qui ?",
+          "exampleEnglish": "Who are you going out with?"
+        },
+        {
+          "id": "on-sort",
+          "type": "phrase",
+          "french": "On sort ?",
+          "english": "Shall we go out?",
+          "verb": "sortir",
+          "pronunciation": "ohn SOR",
+          "audio": "assets/audio/a1/u10/on_sort.mp3",
+          "note": "To suggest something, say on and let your voice go up. With nous, it is nous sortons.",
+          "exampleFrench": "On sort samedi soir ?",
+          "exampleEnglish": "Shall we go out on Saturday night?"
+        },
+        {
+          "id": "tu-viens",
+          "type": "phrase",
+          "french": "Tu viens ?",
+          "english": "Are you coming? (to a friend)",
+          "verb": "venir",
+          "pronunciation": "tew VYAN",
+          "audio": "assets/audio/a1/u10/tu_viens.mp3",
+          "note": "The verb is venir. Tu viens d'où ? also asks where someone is from.",
+          "exampleFrench": "On va au cinéma. Tu viens ?",
+          "exampleEnglish": "We're going to the cinema. Are you coming?"
+        },
+        {
+          "id": "daccord",
+          "type": "phrase",
+          "french": "D'accord",
+          "english": "OK / All right",
+          "pronunciation": "da-KOR",
+          "audio": "assets/audio/a1/u10/daccord.mp3",
+          "note": "To say yes to a plan. Je suis d'accord means \"I agree\". Friends also write d'acc.",
+          "exampleFrench": "D'accord, à samedi !",
+          "exampleEnglish": "OK, see you on Saturday!"
+        },
+        {
+          "id": "avec-plaisir",
+          "type": "phrase",
+          "french": "Avec plaisir",
+          "english": "With pleasure",
+          "pronunciation": "ah-vek pleh-ZEER",
+          "audio": "assets/audio/a1/u10/avec_plaisir.mp3",
+          "note": "A warm way to say yes. It works with everyone.",
+          "exampleFrench": "Un café ? Avec plaisir !",
+          "exampleEnglish": "A coffee? With pleasure!"
+        },
+        {
+          "id": "je-ne-peux-pas",
+          "type": "phrase",
+          "french": "Je ne peux pas",
+          "english": "I can't",
+          "verb": "pouvoir",
+          "pronunciation": "zhuh nuh puh PAH",
+          "audio": "assets/audio/a1/u10/je_ne_peux_pas.mp3",
+          "note": "To say no politely, put désolé before it and a reason after it.",
+          "exampleFrench": "Désolé, je ne peux pas, je travaille.",
+          "exampleEnglish": "Sorry, I can't, I'm working."
+        },
+        {
+          "id": "une-fete",
+          "type": "word",
+          "french": "Une fête",
+          "english": "A party",
+          "pronunciation": "ewn FET",
+          "audio": "assets/audio/a1/u10/une_fete.mp3",
+          "note": "Faire la fête is to party. A birthday party is une fête d'anniversaire.",
+          "exampleFrench": "Il y a une fête chez Marc.",
+          "exampleEnglish": "There is a party at Marc's."
+        },
+        {
+          "id": "les-vacances",
+          "type": "word",
+          "french": "Les vacances",
+          "english": "The holidays",
+          "pronunciation": "lay va-KAHNSS",
+          "audio": "assets/audio/a1/u10/les_vacances.mp3",
+          "note": "Always plural in French, even for one week.",
+          "exampleFrench": "En août, je suis en vacances.",
+          "exampleEnglish": "In August, I'm on holiday."
+        },
+        {
+          "id": "ce-soir",
+          "type": "phrase",
+          "french": "Ce soir",
+          "english": "Tonight / This evening",
+          "pronunciation": "suh SWAHR",
+          "audio": "assets/audio/a1/u10/ce_soir.mp3",
+          "note": "In the same way: ce matin, this morning. Tonight, when you sleep, is cette nuit.",
+          "exampleFrench": "Qu'est-ce que tu fais ce soir ?",
+          "exampleEnglish": "What are you doing tonight?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u10-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je sais": "I know",
+            "Content": "Happy",
+            "Drôle": "Funny",
+            "Un jeu": "A game",
+            "Triste": "Sad",
+            "Mal": "Badly"
+          }
+        },
+        {
+          "id": "a1-u10-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What can he do?",
+          "french": "Il sait jouer du piano.",
+          "answer": "Play the piano",
+          "options": [
+            "Sing",
+            "Play football",
+            "Play the piano"
+          ],
+          "itemId": "tu-sais",
+          "audio": "assets/audio/a1/u10/il_sait_jouer_du_piano.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Vous sais nager ?",
+          "answer": "Vous savez nager ?",
+          "options": [
+            "savoir",
+            "sait",
+            "savez"
+          ],
+          "why": "With vous, the form is savez.",
+          "itemId": "vous-savez"
+        },
+        {
+          "id": "a1-u10-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo has his coat on and asks \"Tu viens ?\" What does he want to know?",
+          "answer": "If you are coming with him",
+          "options": [
+            "If you are cold",
+            "If you are coming with him",
+            "If you are leaving him"
+          ],
+          "itemId": "tu-viens"
+        },
+        {
+          "id": "a1-u10-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-sors"
+        },
+        {
+          "id": "a1-u10-l3-e6",
+          "type": "shadowing",
+          "french": "Je sors",
+          "itemId": "je-sors",
+          "audio": "assets/audio/a1/u10/je_sors.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e7",
+          "type": "wordCard",
+          "itemId": "tu-sors"
+        },
+        {
+          "id": "a1-u10-l3-e8",
+          "type": "wordCard",
+          "itemId": "on-sort"
+        },
+        {
+          "id": "a1-u10-l3-e9",
+          "type": "wordCard",
+          "itemId": "tu-viens"
+        },
+        {
+          "id": "a1-u10-l3-e10",
+          "type": "shadowing",
+          "french": "Tu viens ?",
+          "itemId": "tu-viens",
+          "audio": "assets/audio/a1/u10/tu_viens.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e11",
+          "type": "wordCard",
+          "itemId": "daccord"
+        },
+        {
+          "id": "a1-u10-l3-e12",
+          "type": "wordCard",
+          "itemId": "avec-plaisir"
+        },
+        {
+          "id": "a1-u10-l3-e13",
+          "type": "wordCard",
+          "itemId": "je-ne-peux-pas"
+        },
+        {
+          "id": "a1-u10-l3-e14",
+          "type": "shadowing",
+          "french": "Je ne peux pas",
+          "itemId": "je-ne-peux-pas",
+          "audio": "assets/audio/a1/u10/je_ne_peux_pas.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e15",
+          "type": "wordCard",
+          "itemId": "une-fete"
+        },
+        {
+          "id": "a1-u10-l3-e16",
+          "type": "wordCard",
+          "itemId": "les-vacances"
+        },
+        {
+          "id": "a1-u10-l3-e17",
+          "type": "wordCard",
+          "itemId": "ce-soir"
+        },
+        {
+          "id": "a1-u10-l3-e18",
+          "type": "shadowing",
+          "french": "Ce soir",
+          "itemId": "ce-soir",
+          "audio": "assets/audio/a1/u10/ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What is your friend suggesting?",
+          "french": "On sort ce soir ?",
+          "answer": "Going out tonight",
+          "options": [
+            "Staying in tonight",
+            "Going out tonight",
+            "Going out tomorrow"
+          ],
+          "itemId": "on-sort",
+          "audio": "assets/audio/a1/u10/on_sort_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "D'accord": "OK",
+            "Tu viens ?": "Are you coming?",
+            "Je ne peux pas": "I can't",
+            "Une fête": "A party",
+            "Les vacances": "The holidays"
+          }
+        },
+        {
+          "id": "a1-u10-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "A friend invites you, but you have to work. What do you say?",
+          "answer": "Désolé, je ne peux pas.",
+          "options": [
+            "D'accord, à ce soir !",
+            "Avec plaisir !",
+            "Désolé, je ne peux pas."
+          ],
+          "itemId": "je-ne-peux-pas"
+        },
+        {
+          "id": "a1-u10-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "Is the person coming?",
+          "french": "Oui, avec plaisir !",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "avec-plaisir",
+          "audio": "assets/audio/a1/u10/oui_avec_plaisir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one says yes to a plan?",
+          "answer": "D'accord !",
+          "options": [
+            "Jamais !",
+            "D'accord !",
+            "Je ne peux pas."
+          ],
+          "itemId": "daccord"
+        },
+        {
+          "id": "a1-u10-l3-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of sortir.",
+          "pairs": {
+            "Tu": "sors",
+            "Il": "sort",
+            "Nous": "sortons",
+            "Vous": "sortez",
+            "Ils": "sortent"
+          },
+          "itemId": "tu-sors"
+        },
+        {
+          "id": "a1-u10-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "When is the party?",
+          "french": "La fête, c'est ce soir.",
+          "answer": "Tonight",
+          "options": [
+            "On Saturday",
+            "Tomorrow",
+            "Tonight"
+          ],
+          "itemId": "ce-soir",
+          "audio": "assets/audio/a1/u10/la_fete_cest_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e26",
+          "type": "oddOneOut",
+          "options": [
+            "D'accord",
+            "Une fête",
+            "Je ne peux pas",
+            "Avec plaisir"
+          ],
+          "answer": "Une fête",
+          "why": "The others answer an invitation. Une fête is what you are invited to.",
+          "itemId": "une-fete"
+        },
+        {
+          "id": "a1-u10-l3-e27",
+          "type": "multipleChoice",
+          "prompt": "Awa doesn't work in August, and she is at the beach. What does she say?",
+          "answer": "Je suis en vacances.",
+          "options": [
+            "Je suis en vacances.",
+            "Je suis en retard.",
+            "Je suis occupée."
+          ],
+          "itemId": "les-vacances"
+        },
+        {
+          "id": "a1-u10-l3-e28",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say?",
+          "french": "Je sors avec Nadia.",
+          "answer": "She's going out with Nadia",
+          "options": [
+            "She's looking for Nadia",
+            "She lives with Nadia",
+            "She's going out with Nadia"
+          ],
+          "itemId": "je-sors",
+          "audio": "assets/audio/a1/u10/je_sors_avec_nadia.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e29",
+          "type": "fillGap",
+          "prompt": "Je ___ avec mes amis ce soir.",
+          "answer": "sors",
+          "options": [
+            "sors",
+            "sort",
+            "sortez"
+          ],
+          "itemId": "je-sors"
+        },
+        {
+          "id": "a1-u10-l3-e30",
+          "type": "buildSentence",
+          "english": "There is a party on Saturday. Are you coming? (to a friend)",
+          "tiles": [
+            "il",
+            "viens",
+            "y",
+            "une",
+            "tu",
+            "samedi",
+            "fête",
+            "a"
+          ],
+          "answer": "Il y a une fête samedi. Tu viens ?",
+          "alsoCorrect": [
+            "Samedi, il y a une fête. Tu viens ?"
+          ],
+          "itemId": "une-fete"
+        },
+        {
+          "id": "a1-u10-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "On sortons ce soir ?",
+          "answer": "On sort ce soir ?",
+          "options": [
+            "sors",
+            "sort",
+            "sortent"
+          ],
+          "why": "On takes the same form as il: on sort.",
+          "itemId": "on-sort"
+        },
+        {
+          "id": "a1-u10-l3-e32",
+          "type": "fillGap",
+          "prompt": "Désolée, je ne ___ pas. Je dois travailler.",
+          "answer": "peux",
+          "options": [
+            "peut",
+            "pouvez",
+            "peux"
+          ],
+          "itemId": "je-ne-peux-pas"
+        },
+        {
+          "id": "a1-u10-l3-e33",
+          "type": "translate",
+          "english": "With pleasure!",
+          "answer": "Avec plaisir !",
+          "itemId": "avec-plaisir"
+        },
+        {
+          "id": "a1-u10-l3-e34",
+          "type": "buildSentence",
+          "english": "OK, see you tonight!",
+          "tiles": [
+            "d'accord",
+            "ce",
+            "soir",
+            "à"
+          ],
+          "answer": "D'accord, à ce soir !",
+          "itemId": "daccord"
+        },
+        {
+          "id": "a1-u10-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "Tu sort avec qui ?",
+          "answer": "Tu sors avec qui ?",
+          "options": [
+            "sortez",
+            "sortir",
+            "sors"
+          ],
+          "why": "With tu, the form ends in an s: tu sors. You don't hear it.",
+          "itemId": "tu-sors"
+        },
+        {
+          "id": "a1-u10-l3-e36",
+          "type": "fillGap",
+          "prompt": "Qu'est-ce que tu fais ___ soir ?",
+          "answer": "ce",
+          "options": [
+            "ce",
+            "ces",
+            "cette"
+          ],
+          "itemId": "ce-soir"
+        },
+        {
+          "id": "a1-u10-l3-e37",
+          "type": "buildSentence",
+          "english": "In August, we are on holiday. (casual)",
+          "tiles": [
+            "août",
+            "en",
+            "est",
+            "vacances",
+            "en",
+            "on"
+          ],
+          "answer": "En août, on est en vacances.",
+          "alsoCorrect": [
+            "On est en vacances en août."
+          ],
+          "itemId": "les-vacances"
+        },
+        {
+          "id": "a1-u10-l3-e38",
+          "type": "translate",
+          "english": "Are you coming? (to a friend)",
+          "answer": "Tu viens ?",
+          "alsoCorrect": [
+            "Est-ce que tu viens ?",
+            "Viens-tu ?"
+          ],
+          "itemId": "tu-viens"
+        },
+        {
+          "id": "a1-u10-l3-e39",
+          "type": "dictation",
+          "answer": "Je sors ce soir.",
+          "itemId": "je-sors",
+          "audio": "assets/audio/a1/u10/je_sors_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On sort samedi soir ?",
+          "itemId": "on-sort",
+          "audio": "assets/audio/a1/u10/on_sort_samedi_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e41",
+          "type": "sayIt",
+          "english": "Are you coming with us? (to a friend)",
+          "answer": "Tu viens avec nous ?",
+          "alsoCorrect": [
+            "Est-ce que tu viens avec nous ?"
+          ],
+          "itemId": "tu-viens"
+        },
+        {
+          "id": "a1-u10-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'accord, avec plaisir !",
+          "itemId": "avec-plaisir",
+          "audio": "assets/audio/a1/u10/daccord_avec_plaisir.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e43",
+          "type": "sayIt",
+          "english": "Sorry, I can't.",
+          "answer": "Désolé, je ne peux pas.",
+          "alsoCorrect": [
+            "Désolée, je ne peux pas.",
+            "Désolé, je peux pas.",
+            "Désolée, je peux pas."
+          ],
+          "itemId": "je-ne-peux-pas"
+        },
+        {
+          "id": "a1-u10-l3-e44",
+          "type": "sayIt",
+          "english": "There is a party tonight.",
+          "answer": "Il y a une fête ce soir.",
+          "alsoCorrect": [
+            "Ce soir, il y a une fête."
+          ],
+          "itemId": "une-fete"
+        },
+        {
+          "id": "a1-u10-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu sors avec qui ?",
+          "itemId": "tu-sors",
+          "audio": "assets/audio/a1/u10/tu_sors_avec_qui.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e46",
+          "type": "sayIt",
+          "english": "OK, see you on Saturday!",
+          "answer": "D'accord, à samedi !",
+          "itemId": "daccord"
+        },
+        {
+          "id": "a1-u10-l3-e47",
+          "type": "sayIt",
+          "english": "Invite a friend: tonight, shall we…?",
+          "answer": "Ce soir, on… ?",
+          "itemId": "ce-soir"
+        },
+        {
+          "id": "a1-u10-l3-e48",
+          "type": "dictation",
+          "answer": "Je suis en vacances.",
+          "itemId": "les-vacances",
+          "audio": "assets/audio/a1/u10/je_suis_en_vacances.mp3"
+        },
+        {
+          "id": "a1-u10-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "Paul says \"Désolé, je ne peux pas, je sors ce soir.\" Why can't he come?",
+          "answer": "He has other plans",
+          "options": [
+            "He is working",
+            "He is ill",
+            "He has other plans"
+          ],
+          "itemId": "je-ne-peux-pas"
+        },
+        {
+          "id": "a1-u10-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je sors": "I'm going out",
+            "Tu sors": "You're going out",
+            "On sort ?": "Shall we go out?",
+            "Tu viens ?": "Are you coming?",
+            "D'accord": "OK",
+            "Avec plaisir": "With pleasure",
+            "Une fête": "A party",
+            "Ce soir": "Tonight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l4",
+      "title": "You and French",
+      "topic": "Learning French",
+      "outcome": "You can say why and how long you have been learning French.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "japprends",
+          "type": "grammar",
+          "french": "J'apprends",
+          "english": "I'm learning",
+          "verb": "apprendre",
+          "pronunciation": "zha-PRAHN",
+          "audio": "assets/audio/a1/u10/japprends.mp3",
+          "note": "The verb is apprendre. It works like prendre: j'apprends, tu apprends, vous apprenez.",
+          "exampleFrench": "J'apprends le français.",
+          "exampleEnglish": "I'm learning French."
+        },
+        {
+          "id": "depuis",
+          "type": "word",
+          "french": "Depuis",
+          "english": "For / Since",
+          "pronunciation": "duh-PWEE",
+          "audio": "assets/audio/a1/u10/depuis.mp3",
+          "note": "For something that is still going on. French uses the present: j'habite ici depuis mai is \"I've lived here since May\".",
+          "exampleFrench": "J'habite ici depuis lundi.",
+          "exampleEnglish": "I've been living here since Monday."
+        },
+        {
+          "id": "un-mois",
+          "type": "word",
+          "french": "Un mois",
+          "english": "A month",
+          "pronunciation": "uhn MWAH",
+          "audio": "assets/audio/a1/u10/un_mois.mp3",
+          "note": "It always ends in s, even for one month. The s is silent.",
+          "exampleFrench": "J'apprends depuis deux mois.",
+          "exampleEnglish": "I've been learning for two months."
+        },
+        {
+          "id": "parce-que-je-veux",
+          "type": "phrase",
+          "french": "Parce que je veux…",
+          "english": "Because I want to…",
+          "verb": "vouloir",
+          "pronunciation": "parss kuh zhuh VUH",
+          "audio": "assets/audio/a1/u10/parce_que_je_veux.mp3",
+          "note": "Put a verb after it, in its dictionary form.",
+          "exampleFrench": "Parce que je veux voyager.",
+          "exampleEnglish": "Because I want to travel."
+        },
+        {
+          "id": "jai-envie-de",
+          "type": "phrase",
+          "french": "J'ai envie de…",
+          "english": "I feel like…",
+          "verb": "avoir",
+          "pronunciation": "zhay ahn-VEE duh",
+          "audio": "assets/audio/a1/u10/jai_envie_de.mp3",
+          "note": "With avoir again. A verb or a thing can follow: j'ai envie de danser, j'ai envie d'un café.",
+          "exampleFrench": "J'ai envie de sortir.",
+          "exampleEnglish": "I feel like going out."
+        },
+        {
+          "id": "peut-etre",
+          "type": "word",
+          "french": "Peut-être",
+          "english": "Maybe",
+          "pronunciation": "puh-TEHTR",
+          "audio": "assets/audio/a1/u10/peut_etre.mp3",
+          "note": "Word for word: \"can be\". It often stands alone as an answer.",
+          "exampleFrench": "Tu viens ? Peut-être.",
+          "exampleEnglish": "Are you coming? Maybe."
+        },
+        {
+          "id": "bientot",
+          "type": "word",
+          "french": "Bientôt",
+          "english": "Soon",
+          "pronunciation": "byan-TOH",
+          "audio": "assets/audio/a1/u10/bientot.mp3",
+          "note": "You know it from à bientôt, see you soon.",
+          "exampleFrench": "Je vais bientôt à Paris.",
+          "exampleEnglish": "I'm going to Paris soon."
+        },
+        {
+          "id": "ensuite",
+          "type": "word",
+          "french": "Ensuite",
+          "english": "Then / Next",
+          "pronunciation": "ahn-SWEET",
+          "audio": "assets/audio/a1/u10/ensuite.mp3",
+          "note": "It tells the next step, like après. D'abord, ensuite, après.",
+          "exampleFrench": "D'abord, je mange. Ensuite, je sors.",
+          "exampleEnglish": "First I eat. Then I go out."
+        },
+        {
+          "id": "tout-le-monde",
+          "type": "phrase",
+          "french": "Tout le monde",
+          "english": "Everyone",
+          "pronunciation": "too luh MOHND",
+          "audio": "assets/audio/a1/u10/tout_le_monde.mp3",
+          "note": "Word for word: all the world. The verb is the one for il: tout le monde est là.",
+          "exampleFrench": "Bonjour, tout le monde !",
+          "exampleEnglish": "Hello, everyone!"
+        },
+        {
+          "id": "bravo",
+          "type": "word",
+          "french": "Bravo !",
+          "english": "Well done!",
+          "pronunciation": "bra-VOH",
+          "audio": "assets/audio/a1/u10/bravo.mp3",
+          "note": "For a friend, a child or a football team. You have earned it too.",
+          "exampleFrench": "Tu parles bien. Bravo !",
+          "exampleEnglish": "You speak well. Well done!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u10-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je sors": "I'm going out",
+            "D'accord": "OK",
+            "Une fête": "A party",
+            "Ce soir": "Tonight",
+            "Avec plaisir": "With pleasure",
+            "Les vacances": "The holidays"
+          }
+        },
+        {
+          "id": "a1-u10-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does your friend say?",
+          "french": "Désolée, je ne peux pas.",
+          "answer": "She can't come",
+          "options": [
+            "She doesn't know",
+            "She can't come",
+            "She is coming"
+          ],
+          "itemId": "je-ne-peux-pas",
+          "audio": "assets/audio/a1/u10/desolee_je_ne_peux_pas.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e3",
+          "type": "fillGap",
+          "prompt": "On ___ au cinéma. Tu viens ?",
+          "answer": "va",
+          "options": [
+            "vas",
+            "vont",
+            "va"
+          ],
+          "itemId": "tu-viens"
+        },
+        {
+          "id": "a1-u10-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'apprends le français.\" What are you doing right now, with Pompon?",
+          "answer": "Learning French",
+          "options": [
+            "Teaching French",
+            "Learning French",
+            "Forgetting French"
+          ],
+          "itemId": "japprends"
+        },
+        {
+          "id": "a1-u10-l4-e5",
+          "type": "wordCard",
+          "itemId": "japprends"
+        },
+        {
+          "id": "a1-u10-l4-e6",
+          "type": "shadowing",
+          "french": "J'apprends",
+          "itemId": "japprends",
+          "audio": "assets/audio/a1/u10/japprends.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e7",
+          "type": "wordCard",
+          "itemId": "depuis"
+        },
+        {
+          "id": "a1-u10-l4-e8",
+          "type": "wordCard",
+          "itemId": "un-mois"
+        },
+        {
+          "id": "a1-u10-l4-e9",
+          "type": "wordCard",
+          "itemId": "parce-que-je-veux"
+        },
+        {
+          "id": "a1-u10-l4-e10",
+          "type": "shadowing",
+          "french": "Parce que je veux voyager.",
+          "itemId": "parce-que-je-veux",
+          "audio": "assets/audio/a1/u10/parce_que_je_veux_voyager.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e11",
+          "type": "wordCard",
+          "itemId": "jai-envie-de"
+        },
+        {
+          "id": "a1-u10-l4-e12",
+          "type": "wordCard",
+          "itemId": "peut-etre"
+        },
+        {
+          "id": "a1-u10-l4-e13",
+          "type": "wordCard",
+          "itemId": "bientot"
+        },
+        {
+          "id": "a1-u10-l4-e14",
+          "type": "shadowing",
+          "french": "Bientôt",
+          "itemId": "bientot",
+          "audio": "assets/audio/a1/u10/bientot.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e15",
+          "type": "wordCard",
+          "itemId": "ensuite"
+        },
+        {
+          "id": "a1-u10-l4-e16",
+          "type": "wordCard",
+          "itemId": "tout-le-monde"
+        },
+        {
+          "id": "a1-u10-l4-e17",
+          "type": "wordCard",
+          "itemId": "bravo"
+        },
+        {
+          "id": "a1-u10-l4-e18",
+          "type": "shadowing",
+          "french": "Bravo !",
+          "itemId": "bravo",
+          "audio": "assets/audio/a1/u10/bravo.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "How long has he been learning?",
+          "french": "J'apprends depuis trois mois.",
+          "answer": "For three months",
+          "options": [
+            "For three months",
+            "For three weeks",
+            "For three years"
+          ],
+          "itemId": "un-mois",
+          "audio": "assets/audio/a1/u10/japprends_depuis_trois_mois.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Depuis": "Since",
+            "Bientôt": "Soon",
+            "Ensuite": "Then",
+            "Peut-être": "Maybe",
+            "Tout le monde": "Everyone"
+          }
+        },
+        {
+          "id": "a1-u10-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "Your friend passed her exam. What do you say?",
+          "answer": "Bravo !",
+          "options": [
+            "Désolé !",
+            "Peut-être !",
+            "Bravo !"
+          ],
+          "itemId": "bravo"
+        },
+        {
+          "id": "a1-u10-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "Why is she learning French?",
+          "french": "Parce que je veux travailler à Montréal.",
+          "answer": "To work",
+          "options": [
+            "To work",
+            "To sing",
+            "To travel"
+          ],
+          "itemId": "parce-que-je-veux",
+          "audio": "assets/audio/a1/u10/parce_que_je_veux_travailler_a_montreal.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "\"J'habite à Dakar depuis mars.\" Does he live in Dakar now?",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "depuis"
+        },
+        {
+          "id": "a1-u10-l4-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does the person feel like doing?",
+          "french": "J'ai envie de danser.",
+          "answer": "Dancing",
+          "options": [
+            "Eating",
+            "Dancing",
+            "Singing"
+          ],
+          "itemId": "jai-envie-de",
+          "audio": "assets/audio/a1/u10/jai_envie_de_danser.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to its end.",
+          "pairs": {
+            "J'ai envie": "de sortir",
+            "J'apprends": "le français",
+            "Parce que je veux": "voyager"
+          },
+          "itemId": "jai-envie-de"
+        },
+        {
+          "id": "a1-u10-l4-e26",
+          "type": "multipleChoice",
+          "prompt": "You aren't sure if you can come. What do you say?",
+          "answer": "Peut-être.",
+          "options": [
+            "Avec plaisir !",
+            "Jamais.",
+            "Peut-être."
+          ],
+          "itemId": "peut-etre"
+        },
+        {
+          "id": "a1-u10-l4-e27",
+          "type": "listenAndChoose",
+          "prompt": "What does Léa do after the shopping?",
+          "french": "Je fais les courses. Ensuite, je fais la cuisine.",
+          "answer": "She cooks",
+          "options": [
+            "She cooks",
+            "She cleans",
+            "She eats"
+          ],
+          "itemId": "ensuite",
+          "audio": "assets/audio/a1/u10/je_fais_les_courses_ensuite_je_fais_la_cuisine.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Demain",
+            "Bientôt",
+            "Bravo !",
+            "Ensuite"
+          ],
+          "answer": "Bravo !",
+          "why": "The others say when. Bravo is for good work.",
+          "itemId": "bientot"
+        },
+        {
+          "id": "a1-u10-l4-e29",
+          "type": "fillGap",
+          "prompt": "J'___ le français.",
+          "answer": "apprends",
+          "options": [
+            "apprend",
+            "apprenez",
+            "apprends"
+          ],
+          "itemId": "japprends"
+        },
+        {
+          "id": "a1-u10-l4-e30",
+          "type": "buildSentence",
+          "english": "I've been learning French for a month.",
+          "tiles": [
+            "un",
+            "français",
+            "mois",
+            "j'apprends",
+            "depuis",
+            "le"
+          ],
+          "answer": "J'apprends le français depuis un mois.",
+          "alsoCorrect": [
+            "Depuis un mois, j'apprends le français."
+          ],
+          "itemId": "depuis"
+        },
+        {
+          "id": "a1-u10-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "J'ai envie à sortir.",
+          "answer": "J'ai envie de sortir.",
+          "options": [
+            "pour",
+            "de",
+            "du"
+          ],
+          "why": "Envie always goes with de.",
+          "itemId": "jai-envie-de"
+        },
+        {
+          "id": "a1-u10-l4-e32",
+          "type": "fillGap",
+          "prompt": "Elle habite ici ___ lundi.",
+          "answer": "depuis",
+          "options": [
+            "ensuite",
+            "bientôt",
+            "depuis"
+          ],
+          "itemId": "depuis"
+        },
+        {
+          "id": "a1-u10-l4-e33",
+          "type": "translate",
+          "english": "Because I want to travel.",
+          "answer": "Parce que je veux voyager.",
+          "alsoCorrect": [
+            "Je veux voyager."
+          ],
+          "itemId": "parce-que-je-veux"
+        },
+        {
+          "id": "a1-u10-l4-e34",
+          "type": "buildSentence",
+          "english": "Everyone is here!",
+          "tiles": [
+            "le",
+            "monde",
+            "tout",
+            "là",
+            "est"
+          ],
+          "answer": "Tout le monde est là !",
+          "itemId": "tout-le-monde"
+        },
+        {
+          "id": "a1-u10-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "Elle apprends l'anglais.",
+          "answer": "Elle apprend l'anglais.",
+          "options": [
+            "apprend",
+            "apprenez",
+            "apprendre"
+          ],
+          "why": "With elle, the s goes away: elle apprend.",
+          "itemId": "japprends"
+        },
+        {
+          "id": "a1-u10-l4-e36",
+          "type": "fillGap",
+          "prompt": "Tu viens samedi ? — ___. Je ne sais pas.",
+          "answer": "Peut-être",
+          "options": [
+            "Bravo",
+            "Ensuite",
+            "Peut-être"
+          ],
+          "itemId": "peut-etre"
+        },
+        {
+          "id": "a1-u10-l4-e37",
+          "type": "buildSentence",
+          "english": "First we eat, then we go out. (casual)",
+          "tiles": [
+            "d'abord",
+            "mange",
+            "on",
+            "ensuite",
+            "sort",
+            "on"
+          ],
+          "answer": "D'abord, on mange. Ensuite, on sort.",
+          "itemId": "ensuite"
+        },
+        {
+          "id": "a1-u10-l4-e38",
+          "type": "translate",
+          "english": "Well done!",
+          "answer": "Bravo !",
+          "alsoCorrect": [
+            "Bien joué !"
+          ],
+          "itemId": "bravo"
+        },
+        {
+          "id": "a1-u10-l4-e39",
+          "type": "dictation",
+          "answer": "Je vais bientôt à Paris.",
+          "itemId": "bientot",
+          "audio": "assets/audio/a1/u10/je_vais_bientot_a_paris.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'apprends le français depuis deux mois.",
+          "itemId": "un-mois",
+          "audio": "assets/audio/a1/u10/japprends_le_francais_depuis_deux_mois.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e41",
+          "type": "sayIt",
+          "english": "I'm learning French.",
+          "answer": "J'apprends le français.",
+          "itemId": "japprends"
+        },
+        {
+          "id": "a1-u10-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai envie de voyager.",
+          "itemId": "jai-envie-de",
+          "audio": "assets/audio/a1/u10/jai_envie_de_voyager.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e43",
+          "type": "sayIt",
+          "english": "Hello, everyone!",
+          "answer": "Bonjour, tout le monde !",
+          "alsoCorrect": [
+            "Bonjour à tous !",
+            "Salut, tout le monde !"
+          ],
+          "itemId": "tout-le-monde"
+        },
+        {
+          "id": "a1-u10-l4-e44",
+          "type": "sayIt",
+          "english": "Maybe tomorrow.",
+          "answer": "Peut-être demain.",
+          "alsoCorrect": [
+            "Demain, peut-être."
+          ],
+          "itemId": "peut-etre"
+        },
+        {
+          "id": "a1-u10-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'abord, je travaille. Ensuite, je sors.",
+          "itemId": "ensuite",
+          "audio": "assets/audio/a1/u10/dabord_je_travaille_ensuite_je_sors.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e46",
+          "type": "sayIt",
+          "english": "I'm going to Dakar soon.",
+          "answer": "Je vais bientôt à Dakar.",
+          "alsoCorrect": [
+            "Je vais à Dakar bientôt."
+          ],
+          "itemId": "bientot"
+        },
+        {
+          "id": "a1-u10-l4-e47",
+          "type": "sayIt",
+          "english": "Why are you learning French? Because…",
+          "answer": "Parce que je veux…",
+          "itemId": "parce-que-je-veux"
+        },
+        {
+          "id": "a1-u10-l4-e48",
+          "type": "dictation",
+          "answer": "Bonjour, tout le monde !",
+          "itemId": "tout-le-monde",
+          "audio": "assets/audio/a1/u10/bonjour_tout_le_monde.mp3"
+        },
+        {
+          "id": "a1-u10-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "\"J'apprends le français depuis un an.\" How long is that?",
+          "answer": "Twelve months",
+          "options": [
+            "One week",
+            "Twelve months",
+            "One month"
+          ],
+          "itemId": "un-mois"
+        },
+        {
+          "id": "a1-u10-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "J'apprends": "I'm learning",
+            "Depuis": "Since",
+            "Un mois": "A month",
+            "Bientôt": "Soon",
+            "Peut-être": "Maybe",
+            "Tout le monde": "Everyone",
+            "J'ai envie de": "I feel like",
+            "Bravo !": "Well done!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l5",
+      "title": "Saturday night in Paris",
+      "outcome": "You can make a plan with a friend and talk about yourself in French.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u10-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Nager": "To swim",
+            "Danser": "To dance",
+            "Chanter": "To sing",
+            "Lire": "To read",
+            "Voyager": "To travel",
+            "Faire du sport": "To do sport",
+            "Un film": "A film",
+            "Un jeu": "A game"
+          }
+        },
+        {
+          "id": "a1-u10-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Léa calls you. What does she say?",
+          "french": "Salut ! Il y a une fête chez moi ce soir !",
+          "answer": "There is a party tonight",
+          "options": [
+            "She is working tonight",
+            "There is a party tonight",
+            "She is ill tonight"
+          ],
+          "itemId": "une-fete",
+          "audio": "assets/audio/a1/u10/salut_il_y_a_une_fete_chez_moi_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e3",
+          "type": "multipleChoice",
+          "prompt": "She asks \"Tu viens ?\" You want to go. What do you say?",
+          "answer": "Avec plaisir !",
+          "options": [
+            "C'est nul !",
+            "Je ne peux pas.",
+            "Avec plaisir !"
+          ],
+          "itemId": "avec-plaisir"
+        },
+        {
+          "id": "a1-u10-l5-e4",
+          "type": "fillGap",
+          "prompt": "D'accord, à ___ soir !",
+          "answer": "ce",
+          "options": [
+            "ce",
+            "cette",
+            "ces"
+          ],
+          "itemId": "ce-soir"
+        },
+        {
+          "id": "a1-u10-l5-e5",
+          "type": "buildSentence",
+          "english": "What time does it start?",
+          "tiles": [
+            "à",
+            "ça",
+            "heure",
+            "quelle",
+            "commence"
+          ],
+          "answer": "Ça commence à quelle heure ?",
+          "alsoCorrect": [
+            "À quelle heure ça commence ?"
+          ],
+          "itemId": "ca-commence"
+        },
+        {
+          "id": "a1-u10-l5-e6",
+          "type": "fixTheMistake",
+          "wrong": "Je sort à huit heures.",
+          "answer": "Je sors à huit heures.",
+          "options": [
+            "sortent",
+            "sors",
+            "sortez"
+          ],
+          "why": "With je, the form ends in an s: je sors.",
+          "itemId": "je-sors"
+        },
+        {
+          "id": "a1-u10-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Content": "Happy",
+            "Triste": "Sad",
+            "Drôle": "Funny",
+            "Intéressant": "Interesting",
+            "Nul": "Terrible",
+            "Mal": "Badly",
+            "Bravo !": "Well done!"
+          }
+        },
+        {
+          "id": "a1-u10-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "At the party, what does Marc ask you?",
+          "french": "Tu sais jouer de la guitare ?",
+          "answer": "If you can play the guitar",
+          "options": [
+            "If you can play the guitar",
+            "If you like the music",
+            "If you want to dance"
+          ],
+          "itemId": "tu-sais",
+          "audio": "assets/audio/a1/u10/tu_sais_jouer_de_la_guitare.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e9",
+          "type": "fillGap",
+          "prompt": "Je ne ___ pas danser, mais j'aime ça.",
+          "answer": "sais",
+          "options": [
+            "sait",
+            "savez",
+            "sais"
+          ],
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a1-u10-l5-e10",
+          "type": "multipleChoice",
+          "prompt": "Marc sings, and everyone covers their ears. How does he sing?",
+          "answer": "Mal",
+          "options": [
+            "Bien",
+            "Très bien",
+            "Mal"
+          ],
+          "itemId": "mal"
+        },
+        {
+          "id": "a1-u10-l5-e11",
+          "type": "fixTheMistake",
+          "wrong": "Léa est très content ce soir.",
+          "answer": "Léa est très contente ce soir.",
+          "options": [
+            "contente",
+            "compte",
+            "contents"
+          ],
+          "why": "Léa is a woman, so it is contente.",
+          "itemId": "content"
+        },
+        {
+          "id": "a1-u10-l5-e12",
+          "type": "buildSentence",
+          "english": "It's a sad film, but it is interesting.",
+          "tiles": [
+            "un",
+            "triste",
+            "mais",
+            "intéressant",
+            "il",
+            "film",
+            "c'est",
+            "est"
+          ],
+          "answer": "C'est un film triste, mais il est intéressant.",
+          "itemId": "triste"
+        },
+        {
+          "id": "a1-u10-l5-e13",
+          "type": "translate",
+          "english": "He is very funny.",
+          "answer": "Il est très drôle.",
+          "itemId": "drole"
+        },
+        {
+          "id": "a1-u10-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Inès do for fun?",
+          "french": "Je joue au foot avec mes sœurs.",
+          "answer": "She plays football",
+          "options": [
+            "She plays the guitar",
+            "She plays football",
+            "She watches football"
+          ],
+          "itemId": "je-joue-au-foot",
+          "audio": "assets/audio/a1/u10/je_joue_au_foot_avec_mes_soeurs.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e15",
+          "type": "match",
+          "prompt": "Match each word to its partner.",
+          "pairs": {
+            "jouer au": "foot",
+            "jouer de la": "guitare",
+            "faire du": "sport",
+            "lire un": "livre"
+          },
+          "itemId": "je-joue-de-la-guitare"
+        },
+        {
+          "id": "a1-u10-l5-e16",
+          "type": "fillGap",
+          "prompt": "Mon film ___, c'est un film drôle.",
+          "answer": "préféré",
+          "options": [
+            "préféré",
+            "préfère",
+            "préférée"
+          ],
+          "itemId": "prefere"
+        },
+        {
+          "id": "a1-u10-l5-e17",
+          "type": "multipleChoice",
+          "prompt": "Inès asks \"Tu apprends le français depuis quand ?\" What does she want to know?",
+          "answer": "When you started",
+          "options": [
+            "When you started",
+            "Why you are learning",
+            "Where you are learning"
+          ],
+          "itemId": "depuis"
+        },
+        {
+          "id": "a1-u10-l5-e18",
+          "type": "buildSentence",
+          "english": "I've been learning French for six months.",
+          "tiles": [
+            "depuis",
+            "le",
+            "j'apprends",
+            "français",
+            "six",
+            "mois"
+          ],
+          "answer": "J'apprends le français depuis six mois.",
+          "alsoCorrect": [
+            "Depuis six mois, j'apprends le français."
+          ],
+          "itemId": "un-mois"
+        },
+        {
+          "id": "a1-u10-l5-e19",
+          "type": "fillGap",
+          "prompt": "Pourquoi ? — Parce que je ___ voyager.",
+          "answer": "veux",
+          "options": [
+            "voulez",
+            "veux",
+            "veut"
+          ],
+          "itemId": "parce-que-je-veux"
+        },
+        {
+          "id": "a1-u10-l5-e20",
+          "type": "dictation",
+          "answer": "J'apprends le français.",
+          "itemId": "japprends",
+          "audio": "assets/audio/a1/u10/japprends_le_francais.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Léa suggest for tomorrow?",
+          "french": "On sort demain ?",
+          "answer": "Going out",
+          "options": [
+            "Cooking",
+            "Going out",
+            "Sleeping"
+          ],
+          "itemId": "on-sort",
+          "audio": "assets/audio/a1/u10/on_sort_demain.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Tu viens samedi ?": "Désolé, je ne peux pas.",
+            "Tu sais nager ?": "Oui, mais mal.",
+            "Tu fais quoi en août ?": "Je suis en vacances.",
+            "Tu sors avec qui ?": "Avec Léa."
+          },
+          "itemId": "les-vacances"
+        },
+        {
+          "id": "a1-u10-l5-e23",
+          "type": "fillGap",
+          "prompt": "J'ai ___ de sortir ce soir.",
+          "answer": "envie",
+          "options": [
+            "soif",
+            "faim",
+            "envie"
+          ],
+          "itemId": "jai-envie-de"
+        },
+        {
+          "id": "a1-u10-l5-e24",
+          "type": "fixTheMistake",
+          "wrong": "Vous sait où est le métro ?",
+          "answer": "Vous savez où est le métro ?",
+          "options": [
+            "savez",
+            "sais",
+            "savoir"
+          ],
+          "why": "With vous, the form is savez.",
+          "itemId": "vous-savez"
+        },
+        {
+          "id": "a1-u10-l5-e25",
+          "type": "buildSentence",
+          "english": "First we eat, then we watch a film. (casual)",
+          "tiles": [
+            "ensuite",
+            "regarde",
+            "d'abord",
+            "mange",
+            "on",
+            "film",
+            "un",
+            "on"
+          ],
+          "answer": "D'abord, on mange. Ensuite, on regarde un film.",
+          "itemId": "ensuite"
+        },
+        {
+          "id": "a1-u10-l5-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Une fête",
+            "Peut-être",
+            "Un jeu",
+            "Un film"
+          ],
+          "answer": "Peut-être",
+          "why": "The others are things to enjoy. Peut-être means \"maybe\".",
+          "itemId": "peut-etre"
+        },
+        {
+          "id": "a1-u10-l5-e27",
+          "type": "translate",
+          "english": "OK, are you coming? (to a friend)",
+          "answer": "D'accord, tu viens ?",
+          "itemId": "daccord"
+        },
+        {
+          "id": "a1-u10-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonjour, tout le monde !",
+          "itemId": "tout-le-monde",
+          "audio": "assets/audio/a1/u10/bonjour_tout_le_monde.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e29",
+          "type": "sayIt",
+          "english": "My name is…, and I live in… (introduce yourself)",
+          "answer": "Je m'appelle…, et j'habite à…",
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u10-l5-e30",
+          "type": "sayIt",
+          "english": "I'm learning French because I like travelling.",
+          "answer": "J'apprends le français parce que j'aime voyager.",
+          "itemId": "voyager"
+        },
+        {
+          "id": "a1-u10-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le week-end, je fais du sport et je sors avec mes amis.",
+          "itemId": "faire-du-sport",
+          "audio": "assets/audio/a1/u10/le_week_end_je_fais_du_sport_et_je_sors_avec_mes_amis.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e32",
+          "type": "sayIt",
+          "english": "Can you swim? (to a friend)",
+          "answer": "Tu sais nager ?",
+          "alsoCorrect": [
+            "Est-ce que tu sais nager ?",
+            "Sais-tu nager ?"
+          ],
+          "itemId": "nager"
+        },
+        {
+          "id": "a1-u10-l5-e33",
+          "type": "sayIt",
+          "english": "Sorry, I can't, I have to work.",
+          "answer": "Désolé, je ne peux pas, je dois travailler.",
+          "alsoCorrect": [
+            "Désolée, je ne peux pas, je dois travailler."
+          ],
+          "itemId": "je-ne-peux-pas"
+        },
+        {
+          "id": "a1-u10-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu sors avec qui ce soir ?",
+          "itemId": "tu-sors",
+          "audio": "assets/audio/a1/u10/tu_sors_avec_qui_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e35",
+          "type": "sayIt",
+          "english": "See you soon!",
+          "answer": "À bientôt !",
+          "itemId": "bientot"
+        },
+        {
+          "id": "a1-u10-l5-e36",
+          "type": "sayIt",
+          "english": "Talk about yourself: what you do, what you like, what you are going to do.",
+          "answer": "Je suis… J'aime… Je vais…",
+          "itemId": "jai-envie-de"
+        },
+        {
+          "id": "a1-u10-l5-e37",
+          "type": "dictation",
+          "answer": "On regarde un film ce soir ?",
+          "itemId": "un-film",
+          "audio": "assets/audio/a1/u10/on_regarde_un_film_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u10-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Léa tells you \"Tu parles bien français. Bravo !\" What do you answer?",
+          "answer": "Merci, c'est gentil !",
+          "options": [
+            "Désolé, c'est nul !",
+            "Merci, c'est gentil !",
+            "D'accord, à demain !"
+          ],
+          "itemId": "bravo"
+        },
+        {
+          "id": "a1-u10-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Tu viens ?": "Are you coming?",
+            "Les vacances": "The holidays",
+            "Je ne peux pas": "I can't",
+            "Depuis": "Since",
+            "Bientôt": "Soon",
+            "Peut-être": "Maybe",
+            "Triste": "Sad",
+            "Je sais": "I know"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u10-rp",
+    "title": "An invitation",
+    "setting": "Saturday afternoon in Paris. Your friend Léa calls: there is a party tonight.",
+    "aiRole": "Léa, a lively friend who won't take no for an answer straight away",
+    "learnerGoal": "Ask Léa about the party, say if you want to come, agree on a time, and tell her what you like to do at a party.",
+    "openingLine": "Salut ! Je fais une fête ce soir. Tu viens ?",
+    "targetPhrases": [
+      "D'accord !",
+      "Avec plaisir",
+      "Ça commence à quelle heure ?",
+      "Je ne peux pas, je dois…",
+      "J'ai envie de danser",
+      "Je sais jouer de la guitare"
+    ],
+    "maxTurns": 8
+  }
+}

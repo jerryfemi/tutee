@@ -1,0 +1,2945 @@
+{
+  "id": "a1-u09",
+  "level": "A1",
+  "number": 9,
+  "title": "Home & town",
+  "summary": "Describe where you live, say where things are, and find your way in town.",
+  "goals": [
+    "Describe a home with il y a",
+    "Say where something is, with dans, sur and sous",
+    "Ask if there is a pharmacy or a bank nearby",
+    "Understand and give simple directions",
+    "Say what you have to do, with devoir"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u09-l1",
+      "title": "My home",
+      "topic": "Home",
+      "outcome": "You can describe where you live.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-y-a",
+          "type": "phrase",
+          "french": "Il y a",
+          "english": "There is / There are",
+          "verb": "avoir",
+          "pronunciation": "eel ee AH",
+          "audio": "assets/audio/a1/u09/il_y_a.mp3",
+          "note": "One form for one thing or many. When they speak, people say \"ya\". For \"there is no\", use pas de: il n'y a pas de jardin.",
+          "exampleFrench": "Il y a deux chambres.",
+          "exampleEnglish": "There are two bedrooms."
+        },
+        {
+          "id": "un-appartement",
+          "type": "word",
+          "french": "Un appartement",
+          "english": "A flat / An apartment",
+          "pronunciation": "uhn na-par-tuh-MAHN",
+          "audio": "assets/audio/a1/u09/un_appartement.mp3",
+          "note": "One p more than in English, and an extra e. Friends say un appart.",
+          "exampleFrench": "J'habite dans un appartement.",
+          "exampleEnglish": "I live in a flat."
+        },
+        {
+          "id": "une-chambre",
+          "type": "word",
+          "french": "Une chambre",
+          "english": "A bedroom",
+          "pronunciation": "ewn SHAHNBR",
+          "audio": "assets/audio/a1/u09/une_chambre.mp3",
+          "note": "Only for sleeping. A room in general is une pièce.",
+          "exampleFrench": "Ma chambre est petite.",
+          "exampleEnglish": "My bedroom is small."
+        },
+        {
+          "id": "la-salle-de-bains",
+          "type": "phrase",
+          "french": "La salle de bains",
+          "english": "The bathroom",
+          "pronunciation": "la sal duh BAN",
+          "audio": "assets/audio/a1/u09/la_salle_de_bains.mp3",
+          "note": "For the bath and the shower. The toilet is les toilettes.",
+          "exampleFrench": "La salle de bains est là.",
+          "exampleEnglish": "The bathroom is there."
+        },
+        {
+          "id": "un-jardin",
+          "type": "word",
+          "french": "Un jardin",
+          "english": "A garden",
+          "pronunciation": "uhn zhar-DAN",
+          "audio": "assets/audio/a1/u09/un_jardin.mp3",
+          "note": "The n only comes through your nose.",
+          "exampleFrench": "Il y a un grand jardin.",
+          "exampleEnglish": "There is a big garden."
+        },
+        {
+          "id": "un-lit",
+          "type": "word",
+          "french": "Un lit",
+          "english": "A bed",
+          "pronunciation": "uhn LEE",
+          "audio": "assets/audio/a1/u09/un_lit.mp3",
+          "note": "The t is silent.",
+          "exampleFrench": "Il y a un lit dans la chambre.",
+          "exampleEnglish": "There is a bed in the bedroom."
+        },
+        {
+          "id": "une-chaise",
+          "type": "word",
+          "french": "Une chaise",
+          "english": "A chair",
+          "pronunciation": "ewn SHEZ",
+          "audio": "assets/audio/a1/u09/une_chaise.mp3",
+          "note": "It ends in a z sound.",
+          "exampleFrench": "Il y a quatre chaises.",
+          "exampleEnglish": "There are four chairs."
+        },
+        {
+          "id": "beau",
+          "type": "word",
+          "french": "Beau",
+          "english": "Beautiful / Handsome",
+          "pronunciation": "boh",
+          "audio": "assets/audio/a1/u09/beau.mp3",
+          "note": "It goes before the noun: un beau jardin. Une belle maison with a feminine word, un bel appartement before a vowel.",
+          "exampleFrench": "C'est un beau jardin.",
+          "exampleEnglish": "It's a beautiful garden."
+        },
+        {
+          "id": "vieux",
+          "type": "word",
+          "french": "Vieux",
+          "english": "Old",
+          "pronunciation": "vyuh",
+          "audio": "assets/audio/a1/u09/vieux.mp3",
+          "note": "Before the noun too. Une vieille maison with a feminine word, un vieil appartement before a vowel. Both sound like vyay.",
+          "exampleFrench": "C'est un vieux lit.",
+          "exampleEnglish": "It's an old bed."
+        },
+        {
+          "id": "calme",
+          "type": "word",
+          "french": "Calme",
+          "english": "Quiet",
+          "pronunciation": "kalm",
+          "audio": "assets/audio/a1/u09/calme.mp3",
+          "note": "The same for masculine and feminine words. You do hear the l.",
+          "exampleFrench": "Ma rue est très calme.",
+          "exampleEnglish": "My street is very quiet."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u09-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un magasin": "A shop",
+            "Rouge": "Red",
+            "Nouveau": "New",
+            "Je préfère": "I prefer",
+            "Je peux": "I can",
+            "Fermé": "Closed"
+          }
+        },
+        {
+          "id": "a1-u09-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is she looking for?",
+          "french": "Je cherche un cadeau pour mon père.",
+          "answer": "A gift",
+          "options": [
+            "A gift",
+            "A shop",
+            "A bag"
+          ],
+          "itemId": "un-cadeau",
+          "audio": "assets/audio/a1/u09/je_cherche_un_cadeau_pour_mon_pere.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e3",
+          "type": "fillGap",
+          "prompt": "J'aime ___ sac.",
+          "answer": "ce",
+          "options": [
+            "ces",
+            "ce",
+            "cette"
+          ],
+          "itemId": "ce-cette-ces"
+        },
+        {
+          "id": "a1-u09-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Emma describes her home. \"Il y a deux chambres.\" What is she counting?",
+          "answer": "Bedrooms",
+          "options": [
+            "Gardens",
+            "Bedrooms",
+            "Bathrooms"
+          ],
+          "itemId": "il-y-a"
+        },
+        {
+          "id": "a1-u09-l1-e5",
+          "type": "wordCard",
+          "itemId": "il-y-a"
+        },
+        {
+          "id": "a1-u09-l1-e6",
+          "type": "shadowing",
+          "french": "Il y a",
+          "itemId": "il-y-a",
+          "audio": "assets/audio/a1/u09/il_y_a.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-appartement"
+        },
+        {
+          "id": "a1-u09-l1-e8",
+          "type": "wordCard",
+          "itemId": "une-chambre"
+        },
+        {
+          "id": "a1-u09-l1-e9",
+          "type": "wordCard",
+          "itemId": "la-salle-de-bains"
+        },
+        {
+          "id": "a1-u09-l1-e10",
+          "type": "shadowing",
+          "french": "La salle de bains",
+          "itemId": "la-salle-de-bains",
+          "audio": "assets/audio/a1/u09/la_salle_de_bains.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-jardin"
+        },
+        {
+          "id": "a1-u09-l1-e12",
+          "type": "wordCard",
+          "itemId": "un-lit"
+        },
+        {
+          "id": "a1-u09-l1-e13",
+          "type": "wordCard",
+          "itemId": "une-chaise"
+        },
+        {
+          "id": "a1-u09-l1-e14",
+          "type": "shadowing",
+          "french": "Une chaise",
+          "itemId": "une-chaise",
+          "audio": "assets/audio/a1/u09/une_chaise.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e15",
+          "type": "wordCard",
+          "itemId": "beau"
+        },
+        {
+          "id": "a1-u09-l1-e16",
+          "type": "wordCard",
+          "itemId": "vieux"
+        },
+        {
+          "id": "a1-u09-l1-e17",
+          "type": "wordCard",
+          "itemId": "calme"
+        },
+        {
+          "id": "a1-u09-l1-e18",
+          "type": "shadowing",
+          "french": "Calme",
+          "itemId": "calme",
+          "audio": "assets/audio/a1/u09/calme.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "What is there?",
+          "french": "Il y a un jardin.",
+          "answer": "A garden",
+          "options": [
+            "A kitchen",
+            "A bed",
+            "A garden"
+          ],
+          "itemId": "un-jardin",
+          "audio": "assets/audio/a1/u09/il_y_a_un_jardin.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un appartement": "A flat",
+            "Une chambre": "A bedroom",
+            "La salle de bains": "The bathroom",
+            "Un lit": "A bed",
+            "Une chaise": "A chair"
+          }
+        },
+        {
+          "id": "a1-u09-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "Where do you sleep?",
+          "answer": "Dans la chambre",
+          "options": [
+            "Dans le jardin",
+            "Dans la chambre",
+            "Dans la salle de bains"
+          ],
+          "itemId": "une-chambre"
+        },
+        {
+          "id": "a1-u09-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "How is the street?",
+          "french": "Ici, c'est très calme.",
+          "answer": "Quiet",
+          "options": [
+            "Beautiful",
+            "Quiet",
+            "Old"
+          ],
+          "itemId": "calme",
+          "audio": "assets/audio/a1/u09/ici_cest_tres_calme.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "The house is from the year 1700. What do you say?",
+          "answer": "C'est une vieille maison.",
+          "options": [
+            "C'est une vieille maison.",
+            "C'est une petite maison.",
+            "C'est une nouvelle maison."
+          ],
+          "itemId": "vieux"
+        },
+        {
+          "id": "a1-u09-l1-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Vieux": "nouveau",
+            "Grand": "petit",
+            "Ouvert": "fermé"
+          },
+          "itemId": "vieux"
+        },
+        {
+          "id": "a1-u09-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the person like?",
+          "french": "Quel beau jardin !",
+          "answer": "The garden",
+          "options": [
+            "The bedroom",
+            "The garden",
+            "The flat"
+          ],
+          "itemId": "beau",
+          "audio": "assets/audio/a1/u09/quel_beau_jardin.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Un lit",
+            "Calme",
+            "Une table",
+            "Une chaise"
+          ],
+          "answer": "Calme",
+          "why": "The others are things in a home. Calme says what a place is like.",
+          "itemId": "un-lit"
+        },
+        {
+          "id": "a1-u09-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Il y a deux chaises.",
+          "options": [
+            "Il y a deux chaises.",
+            "Il est deux chaises.",
+            "Ils ont y deux chaises."
+          ],
+          "itemId": "il-y-a"
+        },
+        {
+          "id": "a1-u09-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "Where does he live?",
+          "french": "Il habite dans un vieil appartement.",
+          "answer": "In an old flat",
+          "options": [
+            "In a big house",
+            "In a new flat",
+            "In an old flat"
+          ],
+          "itemId": "un-appartement",
+          "audio": "assets/audio/a1/u09/il_habite_dans_un_vieil_appartement.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e29",
+          "type": "fillGap",
+          "prompt": "Il y ___ un lit dans la chambre.",
+          "answer": "a",
+          "options": [
+            "ont",
+            "a",
+            "est"
+          ],
+          "itemId": "il-y-a"
+        },
+        {
+          "id": "a1-u09-l1-e30",
+          "type": "buildSentence",
+          "english": "There are two bedrooms and a garden.",
+          "tiles": [
+            "deux",
+            "jardin",
+            "a",
+            "y",
+            "et",
+            "chambres",
+            "il",
+            "un"
+          ],
+          "answer": "Il y a deux chambres et un jardin.",
+          "alsoCorrect": [
+            "Il y a un jardin et deux chambres."
+          ],
+          "itemId": "une-chambre"
+        },
+        {
+          "id": "a1-u09-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "C'est un belle jardin.",
+          "answer": "C'est un beau jardin.",
+          "options": [
+            "beau",
+            "belles",
+            "bon"
+          ],
+          "why": "Jardin is masculine, so it is beau.",
+          "itemId": "beau"
+        },
+        {
+          "id": "a1-u09-l1-e32",
+          "type": "fillGap",
+          "prompt": "___ salle de bains est petite.",
+          "answer": "La",
+          "options": [
+            "Un",
+            "Le",
+            "La"
+          ],
+          "itemId": "la-salle-de-bains"
+        },
+        {
+          "id": "a1-u09-l1-e33",
+          "type": "translate",
+          "english": "I live in a flat.",
+          "answer": "J'habite dans un appartement.",
+          "alsoCorrect": [
+            "J'habite un appartement.",
+            "Je vis dans un appartement."
+          ],
+          "itemId": "un-appartement"
+        },
+        {
+          "id": "a1-u09-l1-e34",
+          "type": "buildSentence",
+          "english": "My street is quiet, but my flat is old.",
+          "tiles": [
+            "mon",
+            "appartement",
+            "calme",
+            "mais",
+            "vieux",
+            "est",
+            "rue",
+            "est",
+            "ma"
+          ],
+          "answer": "Ma rue est calme, mais mon appartement est vieux.",
+          "alsoCorrect": [
+            "Mon appartement est vieux, mais ma rue est calme."
+          ],
+          "itemId": "calme"
+        },
+        {
+          "id": "a1-u09-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "Il y a une lit dans la chambre.",
+          "answer": "Il y a un lit dans la chambre.",
+          "options": [
+            "un",
+            "la",
+            "des"
+          ],
+          "why": "Lit is masculine, so it takes un.",
+          "itemId": "un-lit"
+        },
+        {
+          "id": "a1-u09-l1-e36",
+          "type": "fillGap",
+          "prompt": "Il y a quatre ___ et une table.",
+          "answer": "chaises",
+          "options": [
+            "chaises",
+            "jardin",
+            "chambre"
+          ],
+          "itemId": "une-chaise"
+        },
+        {
+          "id": "a1-u09-l1-e37",
+          "type": "buildSentence",
+          "english": "There is no garden.",
+          "tiles": [
+            "il",
+            "a",
+            "pas",
+            "n'y",
+            "de",
+            "jardin"
+          ],
+          "answer": "Il n'y a pas de jardin.",
+          "itemId": "un-jardin"
+        },
+        {
+          "id": "a1-u09-l1-e38",
+          "type": "translate",
+          "english": "It's an old bed.",
+          "answer": "C'est un vieux lit.",
+          "itemId": "vieux"
+        },
+        {
+          "id": "a1-u09-l1-e39",
+          "type": "dictation",
+          "answer": "Il y a deux chambres.",
+          "itemId": "il-y-a",
+          "audio": "assets/audio/a1/u09/il_y_a_deux_chambres.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a un grand lit dans ma chambre.",
+          "itemId": "un-lit",
+          "audio": "assets/audio/a1/u09/il_y_a_un_grand_lit_dans_ma_chambre.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e41",
+          "type": "sayIt",
+          "english": "There is a garden.",
+          "answer": "Il y a un jardin.",
+          "itemId": "un-jardin"
+        },
+        {
+          "id": "a1-u09-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La salle de bains est là.",
+          "itemId": "la-salle-de-bains",
+          "audio": "assets/audio/a1/u09/la_salle_de_bains_est_la.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e43",
+          "type": "sayIt",
+          "english": "It's a beautiful garden.",
+          "answer": "C'est un beau jardin.",
+          "itemId": "beau"
+        },
+        {
+          "id": "a1-u09-l1-e44",
+          "type": "sayIt",
+          "english": "My bedroom is small.",
+          "answer": "Ma chambre est petite.",
+          "itemId": "une-chambre"
+        },
+        {
+          "id": "a1-u09-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une vieille maison, mais elle est calme.",
+          "itemId": "calme",
+          "audio": "assets/audio/a1/u09/cest_une_vieille_maison_mais_elle_est_calme.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e46",
+          "type": "sayIt",
+          "english": "There are four chairs.",
+          "answer": "Il y a quatre chaises.",
+          "itemId": "une-chaise"
+        },
+        {
+          "id": "a1-u09-l1-e47",
+          "type": "sayIt",
+          "english": "In my home, there is… (say two things)",
+          "answer": "Chez moi, il y a… et…",
+          "itemId": "il-y-a"
+        },
+        {
+          "id": "a1-u09-l1-e48",
+          "type": "dictation",
+          "answer": "C'est un beau jardin.",
+          "itemId": "beau",
+          "audio": "assets/audio/a1/u09/cest_un_beau_jardin.mp3"
+        },
+        {
+          "id": "a1-u09-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'y a pas de jardin.\" What do you know?",
+          "answer": "There is no garden",
+          "options": [
+            "The garden is small",
+            "The garden is old",
+            "There is no garden"
+          ],
+          "itemId": "un-jardin"
+        },
+        {
+          "id": "a1-u09-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Il y a": "There is",
+            "Un appartement": "A flat",
+            "Une chambre": "A bedroom",
+            "La salle de bains": "The bathroom",
+            "Un lit": "A bed",
+            "Vieux": "Old",
+            "Beau": "Beautiful",
+            "Calme": "Quiet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u09-l2",
+      "title": "Where are my keys?",
+      "topic": "Where things are",
+      "outcome": "You can say where something is in a room.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ou-est",
+          "type": "phrase",
+          "french": "Où est… ?",
+          "english": "Where is… ?",
+          "verb": "être",
+          "pronunciation": "oo EH",
+          "audio": "assets/audio/a1/u09/ou_est.mp3",
+          "note": "For more than one thing, où sont. The careful version is Où se trouve… ?",
+          "exampleFrench": "Où est mon sac ?",
+          "exampleEnglish": "Where is my bag?"
+        },
+        {
+          "id": "dans",
+          "type": "word",
+          "french": "Dans",
+          "english": "In / Inside",
+          "pronunciation": "dahn",
+          "audio": "assets/audio/a1/u09/dans.mp3",
+          "note": "The s is silent. For towns, keep à: à Lagos.",
+          "exampleFrench": "Il est dans le sac.",
+          "exampleEnglish": "It's in the bag."
+        },
+        {
+          "id": "sur",
+          "type": "word",
+          "french": "Sur",
+          "english": "On",
+          "pronunciation": "sewr",
+          "audio": "assets/audio/a1/u09/sur.mp3",
+          "note": "Say \"ee\" with rounded lips, then a French r. It is a different word from sous, under.",
+          "exampleFrench": "Le livre est sur la table.",
+          "exampleEnglish": "The book is on the table."
+        },
+        {
+          "id": "sous",
+          "type": "word",
+          "french": "Sous",
+          "english": "Under",
+          "pronunciation": "soo",
+          "audio": "assets/audio/a1/u09/sous.mp3",
+          "note": "It sounds just like \"soo\". The last s is silent.",
+          "exampleFrench": "Le sac est sous la chaise.",
+          "exampleEnglish": "The bag is under the chair."
+        },
+        {
+          "id": "devant",
+          "type": "word",
+          "french": "Devant",
+          "english": "In front of",
+          "pronunciation": "duh-VAHN",
+          "audio": "assets/audio/a1/u09/devant.mp3",
+          "note": "For places, not for time. For time, \"before\" is avant.",
+          "exampleFrench": "Il est devant le cinéma.",
+          "exampleEnglish": "He is in front of the cinema."
+        },
+        {
+          "id": "derriere",
+          "type": "word",
+          "french": "Derrière",
+          "english": "Behind",
+          "pronunciation": "deh-RYEHR",
+          "audio": "assets/audio/a1/u09/derriere.mp3",
+          "note": "The opposite of devant.",
+          "exampleFrench": "Le jardin est derrière la maison.",
+          "exampleEnglish": "The garden is behind the house."
+        },
+        {
+          "id": "a-cote-de",
+          "type": "phrase",
+          "french": "À côté de",
+          "english": "Next to",
+          "pronunciation": "ah koh-TAY duh",
+          "audio": "assets/audio/a1/u09/a_cote_de.mp3",
+          "note": "De + le becomes du: à côté du lit.",
+          "exampleFrench": "La chaise est à côté de la table.",
+          "exampleEnglish": "The chair is next to the table."
+        },
+        {
+          "id": "la-cle",
+          "type": "word",
+          "french": "La clé",
+          "english": "The key",
+          "pronunciation": "la KLAY",
+          "audio": "assets/audio/a1/u09/la_cle.mp3",
+          "note": "Also written la clef. It sounds the same.",
+          "exampleFrench": "Je cherche ma clé.",
+          "exampleEnglish": "I'm looking for my key."
+        },
+        {
+          "id": "la-porte",
+          "type": "word",
+          "french": "La porte",
+          "english": "The door",
+          "pronunciation": "la PORT",
+          "audio": "assets/audio/a1/u09/la_porte.mp3",
+          "note": "The e at the end is silent, so you do hear the t.",
+          "exampleFrench": "La clé est sur la porte.",
+          "exampleEnglish": "The key is in the door."
+        },
+        {
+          "id": "je-trouve",
+          "type": "grammar",
+          "french": "Je trouve",
+          "english": "I find",
+          "verb": "trouver",
+          "pronunciation": "zhuh TROOV",
+          "audio": "assets/audio/a1/u09/je_trouve.mp3",
+          "note": "The verb is trouver. Je ne trouve pas means \"I can't find\". Je trouve ça beau is \"I think it's beautiful\".",
+          "exampleFrench": "Je ne trouve pas mon téléphone.",
+          "exampleEnglish": "I can't find my phone."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u09-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il y a": "There is",
+            "Un lit": "A bed",
+            "Une chaise": "A chair",
+            "Un jardin": "A garden",
+            "Vieux": "Old",
+            "Calme": "Quiet"
+          }
+        },
+        {
+          "id": "a1-u09-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How many bedrooms are there?",
+          "french": "Il y a trois chambres.",
+          "answer": "3",
+          "options": [
+            "3",
+            "2",
+            "13"
+          ],
+          "itemId": "une-chambre",
+          "audio": "assets/audio/a1/u09/il_y_a_trois_chambres.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il y a une beau jardin.",
+          "answer": "Il y a un beau jardin.",
+          "options": [
+            "la",
+            "des",
+            "un"
+          ],
+          "why": "Jardin is masculine, so it takes un.",
+          "itemId": "un-jardin"
+        },
+        {
+          "id": "a1-u09-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you hold an empty bag and ask \"Où est ma clé ?\" What do you want to know?",
+          "answer": "Where your key is",
+          "options": [
+            "Where your key is",
+            "Whose key it is",
+            "How much the key costs"
+          ],
+          "itemId": "ou-est"
+        },
+        {
+          "id": "a1-u09-l2-e5",
+          "type": "wordCard",
+          "itemId": "ou-est"
+        },
+        {
+          "id": "a1-u09-l2-e6",
+          "type": "shadowing",
+          "french": "Où est mon sac ?",
+          "itemId": "ou-est",
+          "audio": "assets/audio/a1/u09/ou_est_mon_sac.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e7",
+          "type": "wordCard",
+          "itemId": "dans"
+        },
+        {
+          "id": "a1-u09-l2-e8",
+          "type": "wordCard",
+          "itemId": "sur"
+        },
+        {
+          "id": "a1-u09-l2-e9",
+          "type": "wordCard",
+          "itemId": "sous"
+        },
+        {
+          "id": "a1-u09-l2-e10",
+          "type": "shadowing",
+          "french": "Sous",
+          "itemId": "sous",
+          "audio": "assets/audio/a1/u09/sous.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e11",
+          "type": "wordCard",
+          "itemId": "devant"
+        },
+        {
+          "id": "a1-u09-l2-e12",
+          "type": "wordCard",
+          "itemId": "derriere"
+        },
+        {
+          "id": "a1-u09-l2-e13",
+          "type": "wordCard",
+          "itemId": "a-cote-de"
+        },
+        {
+          "id": "a1-u09-l2-e14",
+          "type": "shadowing",
+          "french": "À côté de",
+          "itemId": "a-cote-de",
+          "audio": "assets/audio/a1/u09/a_cote_de.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e15",
+          "type": "wordCard",
+          "itemId": "la-cle"
+        },
+        {
+          "id": "a1-u09-l2-e16",
+          "type": "wordCard",
+          "itemId": "la-porte"
+        },
+        {
+          "id": "a1-u09-l2-e17",
+          "type": "wordCard",
+          "itemId": "je-trouve"
+        },
+        {
+          "id": "a1-u09-l2-e18",
+          "type": "shadowing",
+          "french": "Je trouve",
+          "itemId": "je-trouve",
+          "audio": "assets/audio/a1/u09/je_trouve.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the person ask?",
+          "french": "Où est le sac ?",
+          "answer": "Where the bag is",
+          "options": [
+            "What is in the bag",
+            "Whose bag it is",
+            "Where the bag is"
+          ],
+          "itemId": "ou-est",
+          "audio": "assets/audio/a1/u09/ou_est_le_sac.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Dans": "In",
+            "Sur": "On",
+            "Sous": "Under",
+            "Devant": "In front of",
+            "Derrière": "Behind"
+          }
+        },
+        {
+          "id": "a1-u09-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "The cat is hiding. You can see its tail below the bed. Where is it?",
+          "answer": "Sous le lit",
+          "options": [
+            "Devant le lit",
+            "Sous le lit",
+            "Sur le lit"
+          ],
+          "itemId": "sous"
+        },
+        {
+          "id": "a1-u09-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "Where is the key?",
+          "french": "La clé est sur la chaise.",
+          "answer": "On the chair",
+          "options": [
+            "Behind the chair",
+            "On the chair",
+            "Under the chair"
+          ],
+          "itemId": "sur",
+          "audio": "assets/audio/a1/u09/la_cle_est_sur_la_chaise.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "À côté du lit",
+          "options": [
+            "À côté de le lit",
+            "À côté le lit",
+            "À côté du lit"
+          ],
+          "itemId": "a-cote-de"
+        },
+        {
+          "id": "a1-u09-l2-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Sur": "sous",
+            "Devant": "derrière",
+            "Avec": "sans"
+          },
+          "itemId": "devant"
+        },
+        {
+          "id": "a1-u09-l2-e25",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem?",
+          "french": "Je ne trouve pas ma clé.",
+          "answer": "He can't find his key",
+          "options": [
+            "He can't find his key",
+            "He is looking for his bag",
+            "He has no door"
+          ],
+          "itemId": "je-trouve",
+          "audio": "assets/audio/a1/u09/je_ne_trouve_pas_ma_cle.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Sous",
+            "La clé",
+            "Dans",
+            "Derrière"
+          ],
+          "answer": "La clé",
+          "why": "The others say where something is.",
+          "itemId": "la-cle"
+        },
+        {
+          "id": "a1-u09-l2-e27",
+          "type": "multipleChoice",
+          "prompt": "Your phone is inside your bag. What do you say?",
+          "answer": "Il est dans mon sac.",
+          "options": [
+            "Il est dans mon sac.",
+            "Il est sur mon sac.",
+            "Il est derrière mon sac."
+          ],
+          "itemId": "dans"
+        },
+        {
+          "id": "a1-u09-l2-e28",
+          "type": "listenAndChoose",
+          "prompt": "Where is Paul?",
+          "french": "Paul est devant la porte.",
+          "answer": "In front of the door",
+          "options": [
+            "In front of the door",
+            "Behind the door",
+            "Next to the door"
+          ],
+          "itemId": "la-porte",
+          "audio": "assets/audio/a1/u09/paul_est_devant_la_porte.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e29",
+          "type": "fillGap",
+          "prompt": "Où ___ mon téléphone ?",
+          "answer": "est",
+          "options": [
+            "es",
+            "est",
+            "a"
+          ],
+          "itemId": "ou-est"
+        },
+        {
+          "id": "a1-u09-l2-e30",
+          "type": "buildSentence",
+          "english": "The key is on the table.",
+          "tiles": [
+            "la",
+            "table",
+            "clé",
+            "la",
+            "sur",
+            "est"
+          ],
+          "answer": "La clé est sur la table.",
+          "itemId": "sur"
+        },
+        {
+          "id": "a1-u09-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Où est mes livres ?",
+          "answer": "Où sont mes livres ?",
+          "options": [
+            "sont",
+            "ont",
+            "es"
+          ],
+          "why": "Livres is plural, so it is où sont.",
+          "itemId": "ou-est"
+        },
+        {
+          "id": "a1-u09-l2-e32",
+          "type": "fillGap",
+          "prompt": "La chaise est à ___ de la porte.",
+          "answer": "côté",
+          "options": [
+            "sous",
+            "côté",
+            "dans"
+          ],
+          "itemId": "a-cote-de"
+        },
+        {
+          "id": "a1-u09-l2-e33",
+          "type": "translate",
+          "english": "The bag is under the bed.",
+          "answer": "Le sac est sous le lit.",
+          "itemId": "sous"
+        },
+        {
+          "id": "a1-u09-l2-e34",
+          "type": "buildSentence",
+          "english": "The garden is behind the house.",
+          "tiles": [
+            "le",
+            "derrière",
+            "jardin",
+            "maison",
+            "est",
+            "la"
+          ],
+          "answer": "Le jardin est derrière la maison.",
+          "itemId": "derriere"
+        },
+        {
+          "id": "a1-u09-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "La clé est derrière le porte.",
+          "answer": "La clé est derrière la porte.",
+          "options": [
+            "des",
+            "la",
+            "du"
+          ],
+          "why": "Porte is feminine, so it takes la.",
+          "itemId": "la-porte"
+        },
+        {
+          "id": "a1-u09-l2-e36",
+          "type": "fillGap",
+          "prompt": "Je ne ___ pas ma clé !",
+          "answer": "trouve",
+          "options": [
+            "trouve",
+            "trouves",
+            "trouvez"
+          ],
+          "itemId": "je-trouve"
+        },
+        {
+          "id": "a1-u09-l2-e37",
+          "type": "buildSentence",
+          "english": "My phone is in my bag.",
+          "tiles": [
+            "mon",
+            "sac",
+            "dans",
+            "est",
+            "téléphone",
+            "mon"
+          ],
+          "answer": "Mon téléphone est dans mon sac.",
+          "itemId": "dans"
+        },
+        {
+          "id": "a1-u09-l2-e38",
+          "type": "translate",
+          "english": "Where is my key?",
+          "answer": "Où est ma clé ?",
+          "alsoCorrect": [
+            "Elle est où, ma clé ?",
+            "Ma clé est où ?"
+          ],
+          "itemId": "la-cle"
+        },
+        {
+          "id": "a1-u09-l2-e39",
+          "type": "dictation",
+          "answer": "Il est devant la porte.",
+          "itemId": "devant",
+          "audio": "assets/audio/a1/u09/il_est_devant_la_porte.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Où est mon téléphone ?",
+          "itemId": "ou-est",
+          "audio": "assets/audio/a1/u09/ou_est_mon_telephone.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e41",
+          "type": "sayIt",
+          "english": "The book is on the bed.",
+          "answer": "Le livre est sur le lit.",
+          "itemId": "sur"
+        },
+        {
+          "id": "a1-u09-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le sac est sous la chaise.",
+          "itemId": "sous",
+          "audio": "assets/audio/a1/u09/le_sac_est_sous_la_chaise.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e43",
+          "type": "sayIt",
+          "english": "I can't find my key.",
+          "answer": "Je ne trouve pas ma clé.",
+          "alsoCorrect": [
+            "Je trouve pas ma clé."
+          ],
+          "itemId": "je-trouve"
+        },
+        {
+          "id": "a1-u09-l2-e44",
+          "type": "sayIt",
+          "english": "It's next to the door.",
+          "answer": "C'est à côté de la porte.",
+          "alsoCorrect": [
+            "Il est à côté de la porte.",
+            "Elle est à côté de la porte."
+          ],
+          "itemId": "a-cote-de"
+        },
+        {
+          "id": "a1-u09-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le jardin est derrière la maison.",
+          "itemId": "derriere",
+          "audio": "assets/audio/a1/u09/le_jardin_est_derriere_la_maison.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e46",
+          "type": "sayIt",
+          "english": "He is in front of the cinema.",
+          "answer": "Il est devant le cinéma.",
+          "itemId": "devant"
+        },
+        {
+          "id": "a1-u09-l2-e47",
+          "type": "sayIt",
+          "english": "Where is your phone right now? Say it in French.",
+          "answer": "Mon téléphone est…",
+          "itemId": "dans"
+        },
+        {
+          "id": "a1-u09-l2-e48",
+          "type": "dictation",
+          "answer": "La clé est sur la porte.",
+          "itemId": "la-porte",
+          "audio": "assets/audio/a1/u09/la_cle_est_sur_la_porte.mp3"
+        },
+        {
+          "id": "a1-u09-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Sur\" or \"sous\"? The coffee cup stands where you can drink from it.",
+          "answer": "Sur la table",
+          "options": [
+            "Sous la table",
+            "Sur la table"
+          ],
+          "itemId": "sur"
+        },
+        {
+          "id": "a1-u09-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Dans": "In",
+            "Sur": "On",
+            "Sous": "Under",
+            "Devant": "In front of",
+            "Derrière": "Behind",
+            "À côté de": "Next to",
+            "La clé": "The key",
+            "Je trouve": "I find"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u09-l3",
+      "title": "Around town",
+      "topic": "In town",
+      "outcome": "You can ask what there is nearby and where it is.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "la-gare",
+          "type": "word",
+          "french": "La gare",
+          "english": "The station",
+          "pronunciation": "la GAR",
+          "audio": "assets/audio/a1/u09/la_gare.mp3",
+          "note": "For trains. For the metro, it is une station.",
+          "exampleFrench": "La gare est grande.",
+          "exampleEnglish": "The station is big."
+        },
+        {
+          "id": "la-pharmacie",
+          "type": "word",
+          "french": "La pharmacie",
+          "english": "The pharmacy",
+          "pronunciation": "la far-ma-SEE",
+          "audio": "assets/audio/a1/u09/la_pharmacie.mp3",
+          "note": "In France, look for a green cross.",
+          "exampleFrench": "La pharmacie est ouverte.",
+          "exampleEnglish": "The pharmacy is open."
+        },
+        {
+          "id": "la-banque",
+          "type": "word",
+          "french": "La banque",
+          "english": "The bank",
+          "pronunciation": "la BAHNK",
+          "audio": "assets/audio/a1/u09/la_banque.mp3",
+          "note": "Qu is a k sound, as always.",
+          "exampleFrench": "Je vais à la banque.",
+          "exampleEnglish": "I'm going to the bank."
+        },
+        {
+          "id": "lhopital",
+          "type": "word",
+          "french": "L'hôpital",
+          "english": "The hospital",
+          "pronunciation": "loh-pee-TAL",
+          "audio": "assets/audio/a1/u09/lhopital.mp3",
+          "note": "The h is silent, so le becomes l'.",
+          "exampleFrench": "Elle travaille à l'hôpital.",
+          "exampleEnglish": "She works at the hospital."
+        },
+        {
+          "id": "le-bus",
+          "type": "word",
+          "french": "Le bus",
+          "english": "The bus",
+          "pronunciation": "luh BEWSS",
+          "audio": "assets/audio/a1/u09/le_bus.mp3",
+          "note": "You do hear the s. To take it: prendre le bus.",
+          "exampleFrench": "Je prends le bus.",
+          "exampleEnglish": "I take the bus."
+        },
+        {
+          "id": "la-rue",
+          "type": "word",
+          "french": "La rue",
+          "english": "The street",
+          "pronunciation": "la REW",
+          "audio": "assets/audio/a1/u09/la_rue.mp3",
+          "note": "A French r, then \"ee\" with rounded lips.",
+          "exampleFrench": "La banque est dans cette rue.",
+          "exampleEnglish": "The bank is in this street."
+        },
+        {
+          "id": "pres-dici",
+          "type": "phrase",
+          "french": "Près d'ici",
+          "english": "Near here",
+          "pronunciation": "preh dee-SEE",
+          "audio": "assets/audio/a1/u09/pres_dici.mp3",
+          "note": "Près de is \"near\". De becomes d' before ici.",
+          "exampleFrench": "C'est près d'ici ?",
+          "exampleEnglish": "Is it near here?"
+        },
+        {
+          "id": "loin",
+          "type": "word",
+          "french": "Loin",
+          "english": "Far",
+          "pronunciation": "lwan",
+          "audio": "assets/audio/a1/u09/loin.mp3",
+          "note": "The opposite of près. Through your nose, with no full n.",
+          "exampleFrench": "C'est loin ?",
+          "exampleEnglish": "Is it far?"
+        },
+        {
+          "id": "en-face-de",
+          "type": "phrase",
+          "french": "En face de",
+          "english": "Opposite / Across from",
+          "pronunciation": "ahn FASS duh",
+          "audio": "assets/audio/a1/u09/en_face_de.mp3",
+          "note": "On the other side of the street. De + le becomes du here too.",
+          "exampleFrench": "La banque est en face de la gare.",
+          "exampleEnglish": "The bank is opposite the station."
+        },
+        {
+          "id": "est-ce-quil-y-a",
+          "type": "phrase",
+          "french": "Est-ce qu'il y a… ?",
+          "english": "Is there… ? / Are there… ?",
+          "pronunciation": "ess keel ee AH",
+          "audio": "assets/audio/a1/u09/est_ce_quil_y_a.mp3",
+          "note": "Est-ce que turns any sentence into a question. Here, que becomes qu'.",
+          "exampleFrench": "Est-ce qu'il y a une banque ici ?",
+          "exampleEnglish": "Is there a bank here?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u09-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Dans": "In",
+            "Sur": "On",
+            "Sous": "Under",
+            "Devant": "In front of",
+            "À côté de": "Next to",
+            "La porte": "The door"
+          }
+        },
+        {
+          "id": "a1-u09-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where is the key?",
+          "french": "La clé est derrière la porte.",
+          "answer": "Behind the door",
+          "options": [
+            "On the door",
+            "In front of the door",
+            "Behind the door"
+          ],
+          "itemId": "derriere",
+          "audio": "assets/audio/a1/u09/la_cle_est_derriere_la_porte.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il n'y a pas ___ chaise ici.",
+          "answer": "de",
+          "options": [
+            "une",
+            "de",
+            "la"
+          ],
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u09-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a tourist asks \"Est-ce qu'il y a une pharmacie ici ?\" What does she need?",
+          "answer": "A pharmacy",
+          "options": [
+            "A pharmacy",
+            "A doctor",
+            "A farm"
+          ],
+          "itemId": "la-pharmacie"
+        },
+        {
+          "id": "a1-u09-l3-e5",
+          "type": "wordCard",
+          "itemId": "la-gare"
+        },
+        {
+          "id": "a1-u09-l3-e6",
+          "type": "shadowing",
+          "french": "La gare",
+          "itemId": "la-gare",
+          "audio": "assets/audio/a1/u09/la_gare.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e7",
+          "type": "wordCard",
+          "itemId": "la-pharmacie"
+        },
+        {
+          "id": "a1-u09-l3-e8",
+          "type": "wordCard",
+          "itemId": "la-banque"
+        },
+        {
+          "id": "a1-u09-l3-e9",
+          "type": "wordCard",
+          "itemId": "lhopital"
+        },
+        {
+          "id": "a1-u09-l3-e10",
+          "type": "shadowing",
+          "french": "L'hôpital",
+          "itemId": "lhopital",
+          "audio": "assets/audio/a1/u09/lhopital.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e11",
+          "type": "wordCard",
+          "itemId": "le-bus"
+        },
+        {
+          "id": "a1-u09-l3-e12",
+          "type": "wordCard",
+          "itemId": "la-rue"
+        },
+        {
+          "id": "a1-u09-l3-e13",
+          "type": "wordCard",
+          "itemId": "pres-dici"
+        },
+        {
+          "id": "a1-u09-l3-e14",
+          "type": "shadowing",
+          "french": "Près d'ici",
+          "itemId": "pres-dici",
+          "audio": "assets/audio/a1/u09/pres_dici.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e15",
+          "type": "wordCard",
+          "itemId": "loin"
+        },
+        {
+          "id": "a1-u09-l3-e16",
+          "type": "wordCard",
+          "itemId": "en-face-de"
+        },
+        {
+          "id": "a1-u09-l3-e17",
+          "type": "wordCard",
+          "itemId": "est-ce-quil-y-a"
+        },
+        {
+          "id": "a1-u09-l3-e18",
+          "type": "shadowing",
+          "french": "Est-ce qu'il y a une banque ici ?",
+          "itemId": "est-ce-quil-y-a",
+          "audio": "assets/audio/a1/u09/est_ce_quil_y_a_une_banque_ici.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What is the person looking for?",
+          "french": "Où est la gare, s'il vous plaît ?",
+          "answer": "The station",
+          "options": [
+            "The hospital",
+            "The station",
+            "The bank"
+          ],
+          "itemId": "la-gare",
+          "audio": "assets/audio/a1/u09/ou_est_la_gare_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La gare": "The station",
+            "La banque": "The bank",
+            "L'hôpital": "The hospital",
+            "La rue": "The street",
+            "Le bus": "The bus"
+          }
+        },
+        {
+          "id": "a1-u09-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "You need money in cash. Where do you go?",
+          "answer": "À la banque",
+          "options": [
+            "À la gare",
+            "À la banque",
+            "À la pharmacie"
+          ],
+          "itemId": "la-banque"
+        },
+        {
+          "id": "a1-u09-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "Is it far?",
+          "french": "Non, c'est près d'ici.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "pres-dici",
+          "audio": "assets/audio/a1/u09/non_cest_pres_dici.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "A doctor works here. What is it?",
+          "answer": "L'hôpital",
+          "options": [
+            "La gare",
+            "La banque",
+            "L'hôpital"
+          ],
+          "itemId": "lhopital"
+        },
+        {
+          "id": "a1-u09-l3-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Loin": "près",
+            "Devant": "derrière",
+            "Sur": "sous"
+          },
+          "itemId": "loin"
+        },
+        {
+          "id": "a1-u09-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "Where is the pharmacy?",
+          "french": "La pharmacie est en face de la gare.",
+          "answer": "Opposite the station",
+          "options": [
+            "Next to the station",
+            "Opposite the station",
+            "Behind the station"
+          ],
+          "itemId": "en-face-de",
+          "audio": "assets/audio/a1/u09/la_pharmacie_est_en_face_de_la_gare.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e26",
+          "type": "oddOneOut",
+          "options": [
+            "La gare",
+            "Loin",
+            "L'hôpital",
+            "La banque"
+          ],
+          "answer": "Loin",
+          "why": "The others are places in a town. Loin means \"far\".",
+          "itemId": "loin"
+        },
+        {
+          "id": "a1-u09-l3-e27",
+          "type": "multipleChoice",
+          "prompt": "Which question asks if there is a bus?",
+          "answer": "Est-ce qu'il y a un bus ?",
+          "options": [
+            "Est-ce qu'il y a un bus ?",
+            "Tu prends le bus ?",
+            "Où est le bus ?"
+          ],
+          "itemId": "est-ce-quil-y-a"
+        },
+        {
+          "id": "a1-u09-l3-e28",
+          "type": "listenAndChoose",
+          "prompt": "How does she go to work?",
+          "french": "Elle prend le bus.",
+          "answer": "By bus",
+          "options": [
+            "By train",
+            "On foot",
+            "By bus"
+          ],
+          "itemId": "le-bus",
+          "audio": "assets/audio/a1/u09/elle_prend_le_bus.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e29",
+          "type": "fillGap",
+          "prompt": "Est-ce qu'il y ___ une pharmacie près d'ici ?",
+          "answer": "a",
+          "options": [
+            "a",
+            "va",
+            "est"
+          ],
+          "itemId": "est-ce-quil-y-a"
+        },
+        {
+          "id": "a1-u09-l3-e30",
+          "type": "buildSentence",
+          "english": "Is there a bank near here?",
+          "tiles": [
+            "près",
+            "banque",
+            "a",
+            "qu'il",
+            "y",
+            "d'ici",
+            "est-ce",
+            "une"
+          ],
+          "answer": "Est-ce qu'il y a une banque près d'ici ?",
+          "itemId": "la-banque"
+        },
+        {
+          "id": "a1-u09-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Le banque est loin d'ici.",
+          "answer": "La banque est loin d'ici.",
+          "options": [
+            "un",
+            "du",
+            "la"
+          ],
+          "why": "Banque is feminine, so it takes la.",
+          "itemId": "la-banque"
+        },
+        {
+          "id": "a1-u09-l3-e32",
+          "type": "fillGap",
+          "prompt": "Paris est ___ de Dakar.",
+          "answer": "loin",
+          "options": [
+            "loin",
+            "près",
+            "sur"
+          ],
+          "itemId": "loin"
+        },
+        {
+          "id": "a1-u09-l3-e33",
+          "type": "translate",
+          "english": "Where is the station?",
+          "answer": "Où est la gare ?",
+          "alsoCorrect": [
+            "La gare est où ?",
+            "Elle est où, la gare ?"
+          ],
+          "itemId": "la-gare"
+        },
+        {
+          "id": "a1-u09-l3-e34",
+          "type": "buildSentence",
+          "english": "The pharmacy is opposite the hospital.",
+          "tiles": [
+            "de",
+            "pharmacie",
+            "la",
+            "face",
+            "est",
+            "en",
+            "l'hôpital"
+          ],
+          "answer": "La pharmacie est en face de l'hôpital.",
+          "itemId": "en-face-de"
+        },
+        {
+          "id": "a1-u09-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "Le rue est très calme.",
+          "answer": "La rue est très calme.",
+          "options": [
+            "la",
+            "un",
+            "les"
+          ],
+          "why": "Rue is feminine, so it takes la.",
+          "itemId": "la-rue"
+        },
+        {
+          "id": "a1-u09-l3-e36",
+          "type": "fillGap",
+          "prompt": "Je ___ le bus tous les jours.",
+          "answer": "prends",
+          "options": [
+            "prend",
+            "prenez",
+            "prends"
+          ],
+          "itemId": "le-bus"
+        },
+        {
+          "id": "a1-u09-l3-e37",
+          "type": "buildSentence",
+          "english": "My sister works at the hospital.",
+          "tiles": [
+            "sœur",
+            "à",
+            "l'hôpital",
+            "travaille",
+            "ma"
+          ],
+          "answer": "Ma sœur travaille à l'hôpital.",
+          "itemId": "lhopital"
+        },
+        {
+          "id": "a1-u09-l3-e38",
+          "type": "translate",
+          "english": "Is it near here?",
+          "answer": "C'est près d'ici ?",
+          "alsoCorrect": [
+            "Est-ce que c'est près d'ici ?"
+          ],
+          "itemId": "pres-dici"
+        },
+        {
+          "id": "a1-u09-l3-e39",
+          "type": "dictation",
+          "answer": "La banque est dans cette rue.",
+          "itemId": "la-rue",
+          "audio": "assets/audio/a1/u09/la_banque_est_dans_cette_rue.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Où est la gare, s'il vous plaît ?",
+          "itemId": "la-gare",
+          "audio": "assets/audio/a1/u09/ou_est_la_gare_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e41",
+          "type": "sayIt",
+          "english": "Is it far?",
+          "answer": "C'est loin ?",
+          "alsoCorrect": [
+            "Est-ce que c'est loin ?"
+          ],
+          "itemId": "loin"
+        },
+        {
+          "id": "a1-u09-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Est-ce qu'il y a une pharmacie près d'ici ?",
+          "itemId": "la-pharmacie",
+          "audio": "assets/audio/a1/u09/est_ce_quil_y_a_une_pharmacie_pres_dici.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e43",
+          "type": "sayIt",
+          "english": "I take the bus.",
+          "answer": "Je prends le bus.",
+          "itemId": "le-bus"
+        },
+        {
+          "id": "a1-u09-l3-e44",
+          "type": "sayIt",
+          "english": "The bank is next to the station.",
+          "answer": "La banque est à côté de la gare.",
+          "itemId": "la-banque"
+        },
+        {
+          "id": "a1-u09-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'hôpital est en face du cinéma.",
+          "itemId": "en-face-de",
+          "audio": "assets/audio/a1/u09/lhopital_est_en_face_du_cinema.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e46",
+          "type": "sayIt",
+          "english": "Is there a bus?",
+          "answer": "Est-ce qu'il y a un bus ?",
+          "alsoCorrect": [
+            "Il y a un bus ?",
+            "Y a-t-il un bus ?"
+          ],
+          "itemId": "est-ce-quil-y-a"
+        },
+        {
+          "id": "a1-u09-l3-e47",
+          "type": "sayIt",
+          "english": "In my street, there is… (say what is in your street)",
+          "answer": "Dans ma rue, il y a…",
+          "itemId": "la-rue"
+        },
+        {
+          "id": "a1-u09-l3-e48",
+          "type": "dictation",
+          "answer": "C'est près d'ici ?",
+          "itemId": "pres-dici",
+          "audio": "assets/audio/a1/u09/cest_pres_dici.mp3"
+        },
+        {
+          "id": "a1-u09-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "You have a headache and need medicine. What do you ask?",
+          "answer": "Est-ce qu'il y a une pharmacie ici ?",
+          "options": [
+            "Est-ce qu'il y a une gare ici ?",
+            "Est-ce qu'il y a un jardin ici ?",
+            "Est-ce qu'il y a une pharmacie ici ?"
+          ],
+          "itemId": "la-pharmacie"
+        },
+        {
+          "id": "a1-u09-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "La gare": "The station",
+            "La pharmacie": "The pharmacy",
+            "La banque": "The bank",
+            "L'hôpital": "The hospital",
+            "Loin": "Far",
+            "Près d'ici": "Near here",
+            "En face de": "Opposite",
+            "La rue": "The street"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u09-l4",
+      "title": "Left or right?",
+      "topic": "Directions",
+      "outcome": "You can ask for directions and follow them.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-suis-perdu",
+          "type": "phrase",
+          "french": "Je suis perdu",
+          "english": "I'm lost",
+          "verb": "être",
+          "pronunciation": "zhuh swee pehr-DEW",
+          "audio": "assets/audio/a1/u09/je_suis_perdu.mp3",
+          "note": "A woman writes perdue. It sounds the same.",
+          "exampleFrench": "Désolé, je suis perdu.",
+          "exampleEnglish": "Sorry, I'm lost."
+        },
+        {
+          "id": "a-gauche",
+          "type": "phrase",
+          "french": "À gauche",
+          "english": "To the left / On the left",
+          "pronunciation": "ah GOHSH",
+          "audio": "assets/audio/a1/u09/a_gauche.mp3",
+          "note": "The au sounds like \"oh\".",
+          "exampleFrench": "La banque est à gauche.",
+          "exampleEnglish": "The bank is on the left."
+        },
+        {
+          "id": "a-droite",
+          "type": "phrase",
+          "french": "À droite",
+          "english": "To the right / On the right",
+          "pronunciation": "ah DRWAHT",
+          "audio": "assets/audio/a1/u09/a_droite.mp3",
+          "note": "You do hear the t. Without it, droit means \"straight\".",
+          "exampleFrench": "La gare est à droite.",
+          "exampleEnglish": "The station is on the right."
+        },
+        {
+          "id": "tout-droit",
+          "type": "phrase",
+          "french": "Tout droit",
+          "english": "Straight ahead",
+          "pronunciation": "too DRWAH",
+          "audio": "assets/audio/a1/u09/tout_droit.mp3",
+          "note": "No t sound at the end. That is how you tell it from à droite.",
+          "exampleFrench": "C'est tout droit.",
+          "exampleEnglish": "It's straight ahead."
+        },
+        {
+          "id": "tournez",
+          "type": "grammar",
+          "french": "Tournez",
+          "english": "Turn (polite, or to several people)",
+          "verb": "tourner",
+          "pronunciation": "toor-NAY",
+          "audio": "assets/audio/a1/u09/tournez.mp3",
+          "note": "The verb is tourner. To tell someone what to do, leave out vous. To a friend: tourne.",
+          "exampleFrench": "Tournez à gauche.",
+          "exampleEnglish": "Turn left."
+        },
+        {
+          "id": "je-dois",
+          "type": "grammar",
+          "french": "Je dois",
+          "english": "I must / I have to",
+          "verb": "devoir",
+          "pronunciation": "zhuh DWAH",
+          "audio": "assets/audio/a1/u09/je_dois.mp3",
+          "note": "The verb is devoir. Another verb follows, in its dictionary form.",
+          "exampleFrench": "Je dois prendre le bus.",
+          "exampleEnglish": "I have to take the bus."
+        },
+        {
+          "id": "tu-dois",
+          "type": "grammar",
+          "french": "Tu dois",
+          "english": "You must / You have to (to a friend)",
+          "verb": "devoir",
+          "pronunciation": "tew DWAH",
+          "audio": "assets/audio/a1/u09/tu_dois.mp3",
+          "note": "It sounds just like je dois. He must is il doit.",
+          "exampleFrench": "Tu dois tourner ici.",
+          "exampleEnglish": "You have to turn here."
+        },
+        {
+          "id": "vous-devez",
+          "type": "grammar",
+          "french": "Vous devez",
+          "english": "You must / You have to (polite, or several people)",
+          "verb": "devoir",
+          "pronunciation": "voo duh-VAY",
+          "audio": "assets/audio/a1/u09/vous_devez.mp3",
+          "note": "The oi changes to e: nous devons, vous devez.",
+          "exampleFrench": "Vous devez tourner à droite.",
+          "exampleEnglish": "You have to turn right."
+        },
+        {
+          "id": "la-premiere-rue",
+          "type": "phrase",
+          "french": "La première rue",
+          "english": "The first street",
+          "pronunciation": "la pruh-myehr REW",
+          "audio": "assets/audio/a1/u09/la_premiere_rue.mp3",
+          "note": "Then la deuxième, the second, and la troisième, the third: the number plus -ième.",
+          "exampleFrench": "C'est la première rue à gauche.",
+          "exampleEnglish": "It's the first street on the left."
+        },
+        {
+          "id": "a-pied",
+          "type": "phrase",
+          "french": "À pied",
+          "english": "On foot",
+          "pronunciation": "ah PYAY",
+          "audio": "assets/audio/a1/u09/a_pied.mp3",
+          "note": "Pied is \"foot\". The d is silent. By bus is en bus.",
+          "exampleFrench": "Je rentre à pied.",
+          "exampleEnglish": "I walk home."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u09-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "La gare": "The station",
+            "La rue": "The street",
+            "Loin": "Far",
+            "Près d'ici": "Near here",
+            "En face de": "Opposite",
+            "L'hôpital": "The hospital"
+          }
+        },
+        {
+          "id": "a1-u09-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the person ask?",
+          "french": "Est-ce qu'il y a une banque ici ?",
+          "answer": "If there is a bank",
+          "options": [
+            "If the bank is open",
+            "If there is a bank",
+            "If the bank is far"
+          ],
+          "itemId": "est-ce-quil-y-a",
+          "audio": "assets/audio/a1/u09/est_ce_quil_y_a_une_banque_ici.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e3",
+          "type": "fillGap",
+          "prompt": "La pharmacie est à côté ___ la gare.",
+          "answer": "de",
+          "options": [
+            "du",
+            "des",
+            "de"
+          ],
+          "itemId": "a-cote-de"
+        },
+        {
+          "id": "a1-u09-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you stop someone in the street and say \"Je suis perdu.\" What is your problem?",
+          "answer": "You are lost",
+          "options": [
+            "You are lost",
+            "You are tired",
+            "You are late"
+          ],
+          "itemId": "je-suis-perdu"
+        },
+        {
+          "id": "a1-u09-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-suis-perdu"
+        },
+        {
+          "id": "a1-u09-l4-e6",
+          "type": "shadowing",
+          "french": "Je suis perdu",
+          "itemId": "je-suis-perdu",
+          "audio": "assets/audio/a1/u09/je_suis_perdu.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e7",
+          "type": "wordCard",
+          "itemId": "a-gauche"
+        },
+        {
+          "id": "a1-u09-l4-e8",
+          "type": "wordCard",
+          "itemId": "a-droite"
+        },
+        {
+          "id": "a1-u09-l4-e9",
+          "type": "wordCard",
+          "itemId": "tout-droit"
+        },
+        {
+          "id": "a1-u09-l4-e10",
+          "type": "shadowing",
+          "french": "Tout droit",
+          "itemId": "tout-droit",
+          "audio": "assets/audio/a1/u09/tout_droit.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e11",
+          "type": "wordCard",
+          "itemId": "tournez"
+        },
+        {
+          "id": "a1-u09-l4-e12",
+          "type": "wordCard",
+          "itemId": "je-dois"
+        },
+        {
+          "id": "a1-u09-l4-e13",
+          "type": "wordCard",
+          "itemId": "tu-dois"
+        },
+        {
+          "id": "a1-u09-l4-e14",
+          "type": "shadowing",
+          "french": "Tu dois",
+          "itemId": "tu-dois",
+          "audio": "assets/audio/a1/u09/tu_dois.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e15",
+          "type": "wordCard",
+          "itemId": "vous-devez"
+        },
+        {
+          "id": "a1-u09-l4-e16",
+          "type": "wordCard",
+          "itemId": "la-premiere-rue"
+        },
+        {
+          "id": "a1-u09-l4-e17",
+          "type": "wordCard",
+          "itemId": "a-pied"
+        },
+        {
+          "id": "a1-u09-l4-e18",
+          "type": "shadowing",
+          "french": "À pied",
+          "itemId": "a-pied",
+          "audio": "assets/audio/a1/u09/a_pied.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "Which way?",
+          "french": "C'est à droite.",
+          "answer": "Right",
+          "options": [
+            "Left",
+            "Straight ahead",
+            "Right"
+          ],
+          "itemId": "a-droite",
+          "audio": "assets/audio/a1/u09/cest_a_droite.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "À gauche": "To the left",
+            "À droite": "To the right",
+            "Tout droit": "Straight ahead",
+            "À pied": "On foot",
+            "Je suis perdu": "I'm lost"
+          }
+        },
+        {
+          "id": "a1-u09-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one is the opposite of à gauche?",
+          "answer": "À droite",
+          "options": [
+            "Tout droit",
+            "À pied",
+            "À droite"
+          ],
+          "itemId": "a-gauche"
+        },
+        {
+          "id": "a1-u09-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "Which way?",
+          "french": "C'est tout droit.",
+          "answer": "Straight ahead",
+          "options": [
+            "Left",
+            "Straight ahead",
+            "Right"
+          ],
+          "itemId": "tout-droit",
+          "audio": "assets/audio/a1/u09/cest_tout_droit.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "\"Je dois travailler ce soir.\" What does Paul say about tonight?",
+          "answer": "He has to work",
+          "options": [
+            "He wants to work",
+            "He can't work",
+            "He has to work"
+          ],
+          "itemId": "je-dois"
+        },
+        {
+          "id": "a1-u09-l4-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of devoir.",
+          "pairs": {
+            "Je": "dois",
+            "Il": "doit",
+            "Vous": "devez",
+            "Ils": "doivent"
+          },
+          "itemId": "vous-devez"
+        },
+        {
+          "id": "a1-u09-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "What must you do?",
+          "french": "Tournez à gauche.",
+          "answer": "Turn left",
+          "options": [
+            "Turn right",
+            "Go straight ahead",
+            "Turn left"
+          ],
+          "itemId": "tournez",
+          "audio": "assets/audio/a1/u09/tournez_a_gauche.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Il doit",
+            "À pied",
+            "Je dois",
+            "Tu dois"
+          ],
+          "answer": "À pied",
+          "why": "The others are forms of devoir. À pied means \"on foot\".",
+          "itemId": "tu-dois"
+        },
+        {
+          "id": "a1-u09-l4-e27",
+          "type": "multipleChoice",
+          "prompt": "The station is five minutes away, and you walk there. How do you go?",
+          "answer": "À pied",
+          "options": [
+            "En bus",
+            "À pied",
+            "Tout droit"
+          ],
+          "itemId": "a-pied"
+        },
+        {
+          "id": "a1-u09-l4-e28",
+          "type": "listenAndChoose",
+          "prompt": "Which street is it?",
+          "french": "C'est la première rue à droite.",
+          "answer": "The first one on the right",
+          "options": [
+            "The second one on the right",
+            "The first one on the left",
+            "The first one on the right"
+          ],
+          "itemId": "la-premiere-rue",
+          "audio": "assets/audio/a1/u09/cest_la_premiere_rue_a_droite.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e29",
+          "type": "fillGap",
+          "prompt": "La banque est à ___, pas à droite.",
+          "answer": "gauche",
+          "options": [
+            "loin",
+            "droite",
+            "gauche"
+          ],
+          "itemId": "a-gauche"
+        },
+        {
+          "id": "a1-u09-l4-e30",
+          "type": "buildSentence",
+          "english": "I have to take the bus.",
+          "tiles": [
+            "bus",
+            "je",
+            "dois",
+            "prendre",
+            "le"
+          ],
+          "answer": "Je dois prendre le bus.",
+          "itemId": "je-dois"
+        },
+        {
+          "id": "a1-u09-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "C'est la premier rue à gauche.",
+          "answer": "C'est la première rue à gauche.",
+          "options": [
+            "deuxième",
+            "première",
+            "premiers"
+          ],
+          "why": "Rue is feminine, so it is la première.",
+          "itemId": "la-premiere-rue"
+        },
+        {
+          "id": "a1-u09-l4-e32",
+          "type": "fillGap",
+          "prompt": "___ à droite, puis c'est tout droit.",
+          "answer": "Tournez",
+          "options": [
+            "Tourner",
+            "Tournes",
+            "Tournez"
+          ],
+          "itemId": "tournez"
+        },
+        {
+          "id": "a1-u09-l4-e33",
+          "type": "translate",
+          "english": "I'm lost.",
+          "answer": "Je suis perdu.",
+          "alsoCorrect": [
+            "Je suis perdue.",
+            "Désolé, je suis perdu."
+          ],
+          "itemId": "je-suis-perdu"
+        },
+        {
+          "id": "a1-u09-l4-e34",
+          "type": "buildSentence",
+          "english": "You have to turn right. (polite)",
+          "tiles": [
+            "devez",
+            "à",
+            "tourner",
+            "droite",
+            "vous"
+          ],
+          "answer": "Vous devez tourner à droite.",
+          "itemId": "vous-devez"
+        },
+        {
+          "id": "a1-u09-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "Tu dois tourne ici.",
+          "answer": "Tu dois tourner ici.",
+          "options": [
+            "tournez",
+            "tourner",
+            "tournes"
+          ],
+          "why": "After devoir, the second verb keeps its dictionary form: tourner.",
+          "itemId": "tu-dois"
+        },
+        {
+          "id": "a1-u09-l4-e36",
+          "type": "fillGap",
+          "prompt": "Pas à gauche, pas à droite : c'est tout ___.",
+          "answer": "droit",
+          "options": [
+            "droite",
+            "droit",
+            "gauche"
+          ],
+          "itemId": "tout-droit"
+        },
+        {
+          "id": "a1-u09-l4-e37",
+          "type": "buildSentence",
+          "english": "I go to work on foot.",
+          "tiles": [
+            "pied",
+            "au",
+            "à",
+            "vais",
+            "travail",
+            "je"
+          ],
+          "answer": "Je vais au travail à pied.",
+          "alsoCorrect": [
+            "À pied, je vais au travail."
+          ],
+          "itemId": "a-pied"
+        },
+        {
+          "id": "a1-u09-l4-e38",
+          "type": "translate",
+          "english": "Turn left. (polite)",
+          "answer": "Tournez à gauche.",
+          "alsoCorrect": [
+            "Vous tournez à gauche."
+          ],
+          "itemId": "a-gauche"
+        },
+        {
+          "id": "a1-u09-l4-e39",
+          "type": "dictation",
+          "answer": "Vous devez tourner à droite.",
+          "itemId": "a-droite",
+          "audio": "assets/audio/a1/u09/vous_devez_tourner_a_droite.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Désolé, je suis perdu.",
+          "itemId": "je-suis-perdu",
+          "audio": "assets/audio/a1/u09/desole_je_suis_perdu.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e41",
+          "type": "sayIt",
+          "english": "It's straight ahead.",
+          "answer": "C'est tout droit.",
+          "itemId": "tout-droit"
+        },
+        {
+          "id": "a1-u09-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tournez à gauche, puis à droite.",
+          "itemId": "tournez",
+          "audio": "assets/audio/a1/u09/tournez_a_gauche_puis_a_droite.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e43",
+          "type": "sayIt",
+          "english": "It's the first street on the left.",
+          "answer": "C'est la première rue à gauche.",
+          "itemId": "la-premiere-rue"
+        },
+        {
+          "id": "a1-u09-l4-e44",
+          "type": "sayIt",
+          "english": "I have to go to the bank.",
+          "answer": "Je dois aller à la banque.",
+          "itemId": "je-dois"
+        },
+        {
+          "id": "a1-u09-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous devez prendre le bus.",
+          "itemId": "vous-devez",
+          "audio": "assets/audio/a1/u09/vous_devez_prendre_le_bus.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e46",
+          "type": "sayIt",
+          "english": "You have to turn here. (to a friend)",
+          "answer": "Tu dois tourner ici.",
+          "itemId": "tu-dois"
+        },
+        {
+          "id": "a1-u09-l4-e47",
+          "type": "sayIt",
+          "english": "Tell someone how to get from your home to a shop.",
+          "answer": "C'est tout droit, puis…",
+          "itemId": "tout-droit"
+        },
+        {
+          "id": "a1-u09-l4-e48",
+          "type": "dictation",
+          "answer": "Je dois aller à la gare à pied.",
+          "itemId": "a-pied",
+          "audio": "assets/audio/a1/u09/je_dois_aller_a_la_gare_a_pied.mp3"
+        },
+        {
+          "id": "a1-u09-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "\"C'est la deuxième rue à droite.\" Which street do you take?",
+          "answer": "The second one on the right",
+          "options": [
+            "The second one on the right",
+            "The second one on the left",
+            "The first one on the right"
+          ],
+          "itemId": "a-droite"
+        },
+        {
+          "id": "a1-u09-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "À gauche": "To the left",
+            "À droite": "To the right",
+            "Tout droit": "Straight ahead",
+            "Je suis perdu": "I'm lost",
+            "Je dois": "I must",
+            "Tournez": "Turn",
+            "La première rue": "The first street",
+            "Vous devez": "You must (polite, or several)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u09-l5",
+      "title": "Lost in Montréal",
+      "outcome": "You can find your way to a friend's home and describe it.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u09-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "À gauche": "To the left",
+            "À droite": "To the right",
+            "Tout droit": "Straight ahead",
+            "La rue": "The street",
+            "La gare": "The station",
+            "Le bus": "The bus",
+            "À pied": "On foot"
+          }
+        },
+        {
+          "id": "a1-u09-l5-e2",
+          "type": "multipleChoice",
+          "prompt": "You are in Montréal, and your phone is dead. What do you say to Sophie?",
+          "answer": "Bonjour, je suis perdu.",
+          "options": [
+            "Bonjour, je suis perdu.",
+            "Bonjour, je suis fermé.",
+            "Bonjour, je suis vieux."
+          ],
+          "itemId": "je-suis-perdu"
+        },
+        {
+          "id": "a1-u09-l5-e3",
+          "type": "buildSentence",
+          "english": "Where is the station, please?",
+          "tiles": [
+            "est",
+            "gare",
+            "où",
+            "s'il",
+            "vous",
+            "la",
+            "plaît"
+          ],
+          "answer": "Où est la gare, s'il vous plaît ?",
+          "alsoCorrect": [
+            "S'il vous plaît, où est la gare ?"
+          ],
+          "itemId": "ou-est"
+        },
+        {
+          "id": "a1-u09-l5-e4",
+          "type": "listenAndChoose",
+          "prompt": "What does Sophie tell you?",
+          "french": "C'est loin. Vous devez prendre le bus.",
+          "answer": "To take the bus",
+          "options": [
+            "To turn right",
+            "To take the bus",
+            "To go on foot"
+          ],
+          "itemId": "vous-devez",
+          "audio": "assets/audio/a1/u09/cest_loin_vous_devez_prendre_le_bus.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e5",
+          "type": "fillGap",
+          "prompt": "C'est la ___ rue à gauche.",
+          "answer": "première",
+          "options": [
+            "première",
+            "premier",
+            "premiers"
+          ],
+          "itemId": "la-premiere-rue"
+        },
+        {
+          "id": "a1-u09-l5-e6",
+          "type": "fixTheMistake",
+          "wrong": "Tourner à gauche, madame.",
+          "answer": "Tournez à gauche, madame.",
+          "options": [
+            "tournes",
+            "tourne",
+            "tournez"
+          ],
+          "why": "You are telling someone you call madame what to do, so it ends in -ez.",
+          "itemId": "tournez"
+        },
+        {
+          "id": "a1-u09-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "La pharmacie": "The pharmacy",
+            "La banque": "The bank",
+            "L'hôpital": "The hospital",
+            "Loin": "Far",
+            "Près d'ici": "Near here",
+            "En face de": "Opposite",
+            "À côté de": "Next to"
+          }
+        },
+        {
+          "id": "a1-u09-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What do you see?",
+          "french": "La banque est en face de l'hôpital.",
+          "answer": "The bank is opposite the hospital",
+          "options": [
+            "The bank is next to the hospital",
+            "The bank is opposite the hospital",
+            "The bank is behind the hospital"
+          ],
+          "itemId": "lhopital",
+          "audio": "assets/audio/a1/u09/la_banque_est_en_face_de_lhopital.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e9",
+          "type": "fillGap",
+          "prompt": "Est-ce ___ y a une pharmacie ici ?",
+          "answer": "qu'il",
+          "options": [
+            "que il",
+            "qu'il",
+            "qui"
+          ],
+          "itemId": "est-ce-quil-y-a"
+        },
+        {
+          "id": "a1-u09-l5-e10",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "C'est loin ?": "Non, c'est près d'ici.",
+            "Où est la banque ?": "En face de la gare.",
+            "Il y a un bus ?": "Oui, devant la gare.",
+            "Vous cherchez quoi ?": "La rue du Marché."
+          },
+          "itemId": "pres-dici"
+        },
+        {
+          "id": "a1-u09-l5-e11",
+          "type": "buildSentence",
+          "english": "The pharmacy is next to the bank.",
+          "tiles": [
+            "côté",
+            "est",
+            "pharmacie",
+            "la",
+            "la",
+            "à",
+            "de",
+            "banque"
+          ],
+          "answer": "La pharmacie est à côté de la banque.",
+          "itemId": "a-cote-de"
+        },
+        {
+          "id": "a1-u09-l5-e12",
+          "type": "translate",
+          "english": "Is it far?",
+          "answer": "C'est loin ?",
+          "alsoCorrect": [
+            "Est-ce que c'est loin ?"
+          ],
+          "itemId": "loin"
+        },
+        {
+          "id": "a1-u09-l5-e13",
+          "type": "dictation",
+          "answer": "Où est le bus ?",
+          "itemId": "le-bus",
+          "audio": "assets/audio/a1/u09/ou_est_le_bus.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e14",
+          "type": "speedRound",
+          "pairs": {
+            "Un appartement": "A flat",
+            "Une chambre": "A bedroom",
+            "La salle de bains": "The bathroom",
+            "Un jardin": "A garden",
+            "Un lit": "A bed",
+            "Une chaise": "A chair",
+            "La porte": "The door"
+          }
+        },
+        {
+          "id": "a1-u09-l5-e15",
+          "type": "listenAndChoose",
+          "prompt": "You arrive at your friend's home. How many bedrooms are there?",
+          "french": "Il y a deux chambres et un petit jardin.",
+          "answer": "2",
+          "options": [
+            "2",
+            "1",
+            "12"
+          ],
+          "itemId": "il-y-a",
+          "audio": "assets/audio/a1/u09/il_y_a_deux_chambres_et_un_petit_jardin.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e16",
+          "type": "fillGap",
+          "prompt": "C'est un ___ jardin !",
+          "answer": "beau",
+          "options": [
+            "beau",
+            "belle",
+            "vieille"
+          ],
+          "itemId": "beau"
+        },
+        {
+          "id": "a1-u09-l5-e17",
+          "type": "multipleChoice",
+          "prompt": "\"C'est un vieux lit, mais il est très bon.\" What does your friend say about the bed?",
+          "answer": "It is old but good",
+          "options": [
+            "It is old and bad",
+            "It is old but good",
+            "It is new and good"
+          ],
+          "itemId": "vieux"
+        },
+        {
+          "id": "a1-u09-l5-e18",
+          "type": "buildSentence",
+          "english": "My flat is small, but it is very quiet.",
+          "tiles": [
+            "est",
+            "mon",
+            "est",
+            "mais",
+            "appartement",
+            "petit",
+            "très",
+            "il",
+            "calme"
+          ],
+          "answer": "Mon appartement est petit, mais il est très calme.",
+          "itemId": "calme"
+        },
+        {
+          "id": "a1-u09-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il y a une salle de bains et deux chambre.",
+          "answer": "Il y a une salle de bains et deux chambres.",
+          "options": [
+            "chaise",
+            "chambres",
+            "chambrer"
+          ],
+          "why": "There are two, so chambres takes an s. You don't hear it.",
+          "itemId": "une-chambre"
+        },
+        {
+          "id": "a1-u09-l5-e20",
+          "type": "oddOneOut",
+          "options": [
+            "Un jardin",
+            "Une table",
+            "Une chaise",
+            "Un lit"
+          ],
+          "answer": "Un jardin",
+          "why": "The others are furniture.",
+          "itemId": "une-chaise"
+        },
+        {
+          "id": "a1-u09-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Where is your friend's phone?",
+          "french": "Mon téléphone est sous le lit !",
+          "answer": "Under the bed",
+          "options": [
+            "On the bed",
+            "Behind the bed",
+            "Under the bed"
+          ],
+          "itemId": "sous",
+          "audio": "assets/audio/a1/u09/mon_telephone_est_sous_le_lit.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Sur": "sous",
+            "Devant": "derrière",
+            "À gauche": "à droite",
+            "Loin": "près"
+          },
+          "itemId": "devant"
+        },
+        {
+          "id": "a1-u09-l5-e23",
+          "type": "fillGap",
+          "prompt": "La clé est ___ la table.",
+          "answer": "sur",
+          "options": [
+            "à",
+            "sur",
+            "dans"
+          ],
+          "itemId": "sur"
+        },
+        {
+          "id": "a1-u09-l5-e24",
+          "type": "multipleChoice",
+          "prompt": "Your friend looks everywhere and says \"Je ne trouve pas ma clé.\" What happened?",
+          "answer": "The key is lost",
+          "options": [
+            "The key is on the door",
+            "The key is old",
+            "The key is lost"
+          ],
+          "itemId": "je-trouve"
+        },
+        {
+          "id": "a1-u09-l5-e25",
+          "type": "buildSentence",
+          "english": "My key is in the door.",
+          "tiles": [
+            "porte",
+            "est",
+            "la",
+            "clé",
+            "sur",
+            "ma"
+          ],
+          "answer": "Ma clé est sur la porte.",
+          "itemId": "la-cle"
+        },
+        {
+          "id": "a1-u09-l5-e26",
+          "type": "fillGap",
+          "prompt": "Le jardin est ___ la maison, pas devant.",
+          "answer": "derrière",
+          "options": [
+            "sous",
+            "derrière",
+            "devant"
+          ],
+          "itemId": "derriere"
+        },
+        {
+          "id": "a1-u09-l5-e27",
+          "type": "translate",
+          "english": "It's in the bag.",
+          "answer": "C'est dans le sac.",
+          "alsoCorrect": [
+            "Il est dans le sac.",
+            "Elle est dans le sac."
+          ],
+          "itemId": "dans"
+        },
+        {
+          "id": "a1-u09-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis perdu. Où est la gare, s'il vous plaît ?",
+          "itemId": "la-gare",
+          "audio": "assets/audio/a1/u09/je_suis_perdu_ou_est_la_gare_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e29",
+          "type": "sayIt",
+          "english": "Is there a pharmacy near here?",
+          "answer": "Est-ce qu'il y a une pharmacie près d'ici ?",
+          "alsoCorrect": [
+            "Il y a une pharmacie près d'ici ?",
+            "Y a-t-il une pharmacie près d'ici ?"
+          ],
+          "itemId": "la-pharmacie"
+        },
+        {
+          "id": "a1-u09-l5-e30",
+          "type": "sayIt",
+          "english": "It's on the right.",
+          "answer": "C'est à droite.",
+          "itemId": "a-droite"
+        },
+        {
+          "id": "a1-u09-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est tout droit, puis à gauche.",
+          "itemId": "tout-droit",
+          "audio": "assets/audio/a1/u09/cest_tout_droit_puis_a_gauche.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e32",
+          "type": "sayIt",
+          "english": "I have to go to the bank.",
+          "answer": "Je dois aller à la banque.",
+          "itemId": "je-dois"
+        },
+        {
+          "id": "a1-u09-l5-e33",
+          "type": "sayIt",
+          "english": "You have to take the bus. (to a friend)",
+          "answer": "Tu dois prendre le bus.",
+          "itemId": "tu-dois"
+        },
+        {
+          "id": "a1-u09-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La salle de bains est à gauche.",
+          "itemId": "la-salle-de-bains",
+          "audio": "assets/audio/a1/u09/la_salle_de_bains_est_a_gauche.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e35",
+          "type": "sayIt",
+          "english": "It's a quiet street.",
+          "answer": "C'est une rue calme.",
+          "alsoCorrect": [
+            "C'est une rue tranquille."
+          ],
+          "itemId": "la-rue"
+        },
+        {
+          "id": "a1-u09-l5-e36",
+          "type": "sayIt",
+          "english": "Describe your home: there is…",
+          "answer": "Chez moi, il y a…",
+          "itemId": "il-y-a"
+        },
+        {
+          "id": "a1-u09-l5-e37",
+          "type": "dictation",
+          "answer": "C'est près d'ici, à gauche.",
+          "itemId": "a-gauche",
+          "audio": "assets/audio/a1/u09/cest_pres_dici_a_gauche.mp3"
+        },
+        {
+          "id": "a1-u09-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Sophie says \"Vous pouvez y aller à pied.\" What does she mean?",
+          "answer": "You can walk there",
+          "options": [
+            "You should take the bus",
+            "You can't get there",
+            "You can walk there"
+          ],
+          "itemId": "a-pied"
+        },
+        {
+          "id": "a1-u09-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Dans": "In",
+            "Sous": "Under",
+            "Derrière": "Behind",
+            "Je dois": "I must",
+            "Un lit": "A bed",
+            "La banque": "The bank",
+            "Vieux": "Old",
+            "Où est… ?": "Where is… ?"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u09-rp",
+    "title": "Lost in Montréal",
+    "setting": "A quiet street in Montréal. You are looking for the station, and someone is walking a dog.",
+    "aiRole": "Sophie, a helpful neighbour who knows every street",
+    "learnerGoal": "Say you are lost, ask where the station is, check if it is far, repeat the directions to be sure, and thank Sophie.",
+    "openingLine": "Bonjour ! Vous cherchez quelque chose ?",
+    "targetPhrases": [
+      "Je suis perdu",
+      "Où est la gare ?",
+      "C'est loin ?",
+      "À gauche ou à droite ?",
+      "Je dois tourner ici ?",
+      "Est-ce qu'il y a une pharmacie près d'ici ?"
+    ],
+    "maxTurns": 8
+  }
+}
