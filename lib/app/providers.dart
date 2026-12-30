@@ -115,8 +115,8 @@ class ProgressNotifier extends _$ProgressNotifier {
   Future<void> setUntimedWordFlash(bool untimed) =>
       _change((p) => p.copyWith(untimedWordFlash: untimed));
 
-  Future<void> sawLevel(CefrLevel level) =>
-      _change((p) => p.copyWith(lastSeenLevel: level));
+  Future<void> sawRoad(double place) =>
+      _change((p) => p.copyWith(lastRoadPlace: place));
 
   Future<void> _change(UserProgress Function(UserProgress) change) async {
     final current = await future;

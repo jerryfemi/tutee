@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
+import '../../app/pages/growing_page.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/motion/flight.dart';
 import '../../core/widgets/motion/flight_area.dart';
@@ -57,7 +58,28 @@ class MotionDemo extends HookWidget {
           label: missed.value ? 'Rest' : 'Nudge',
           onPressed: () => missed.value = !missed.value,
         ),
+        const SizedBox(height: AppSpace.xl),
+        SquishyButton(
+          label: 'Open a page',
+          onPressed: () => Navigator.of(
+            context,
+          ).push(const GrowingPage<void>(child: _Page()).createRoute(context)),
+        ),
       ],
     );
   }
+}
+
+class _Page extends StatelessWidget {
+  const _Page();
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    body: Center(
+      child: SquishyButton(
+        label: 'Fold back',
+        onPressed: () => Navigator.of(context).pop(),
+      ),
+    ),
+  );
 }

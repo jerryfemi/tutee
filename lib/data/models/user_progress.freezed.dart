@@ -29,8 +29,9 @@ mixin _$UserProgress {
  Set<String> get mistakeIds;/// The latest exercises done in practice, oldest first, so that practice
 /// brings something else next time.
  Set<String> get practisedIds;/// The last time the learner finished Pompon's pick of the day.
- DateTime? get lastPickDate;/// The level the road showed last, to celebrate the move to the next one.
- CefrLevel? get lastSeenLevel;/// Word flash without its countdown, for people who need or want the time.
+ DateTime? get lastPickDate;/// Where Pompon stood when the learner last saw the road, counted in
+/// levels, so he can walk on from there.
+@JsonKey(readValue: _readRoadPlace) double? get lastRoadPlace;/// Word flash without its countdown, for people who need or want the time.
  bool get untimedWordFlash;
 /// Create a copy of UserProgress
 /// with the given fields replaced by the non-null parameter values.
@@ -45,20 +46,20 @@ $UserProgressCopyWith<UserProgress> get copyWith => _$UserProgressCopyWithImpl<U
 @override
 bool operator ==(Object other) {
   final _this = this as UserProgress;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserProgress&&(identical(other.plan, _this.plan) || other.plan == _this.plan)&&(identical(other.settings, _this.settings) || other.settings == _this.settings)&&const DeepCollectionEquality().equals(other.completedLessonIds, _this.completedLessonIds)&&const DeepCollectionEquality().equals(other.completedUnitIds, _this.completedUnitIds)&&const DeepCollectionEquality().equals(other.lessonRuns, _this.lessonRuns)&&(identical(other.currentUnitId, _this.currentUnitId) || other.currentUnitId == _this.currentUnitId)&&(identical(other.minutesStudied, _this.minutesStudied) || other.minutesStudied == _this.minutesStudied)&&(identical(other.minutesThatDay, _this.minutesThatDay) || other.minutesThatDay == _this.minutesThatDay)&&(identical(other.streakDays, _this.streakDays) || other.streakDays == _this.streakDays)&&(identical(other.bestStreak, _this.bestStreak) || other.bestStreak == _this.bestStreak)&&(identical(other.lastStudyDate, _this.lastStudyDate) || other.lastStudyDate == _this.lastStudyDate)&&(identical(other.lastLessonDate, _this.lastLessonDate) || other.lastLessonDate == _this.lastLessonDate)&&const DeepCollectionEquality().equals(other.studyDays, _this.studyDays)&&const DeepCollectionEquality().equals(other.mistakeIds, _this.mistakeIds)&&const DeepCollectionEquality().equals(other.practisedIds, _this.practisedIds)&&(identical(other.lastPickDate, _this.lastPickDate) || other.lastPickDate == _this.lastPickDate)&&(identical(other.lastSeenLevel, _this.lastSeenLevel) || other.lastSeenLevel == _this.lastSeenLevel)&&(identical(other.untimedWordFlash, _this.untimedWordFlash) || other.untimedWordFlash == _this.untimedWordFlash));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserProgress&&(identical(other.plan, _this.plan) || other.plan == _this.plan)&&(identical(other.settings, _this.settings) || other.settings == _this.settings)&&const DeepCollectionEquality().equals(other.completedLessonIds, _this.completedLessonIds)&&const DeepCollectionEquality().equals(other.completedUnitIds, _this.completedUnitIds)&&const DeepCollectionEquality().equals(other.lessonRuns, _this.lessonRuns)&&(identical(other.currentUnitId, _this.currentUnitId) || other.currentUnitId == _this.currentUnitId)&&(identical(other.minutesStudied, _this.minutesStudied) || other.minutesStudied == _this.minutesStudied)&&(identical(other.minutesThatDay, _this.minutesThatDay) || other.minutesThatDay == _this.minutesThatDay)&&(identical(other.streakDays, _this.streakDays) || other.streakDays == _this.streakDays)&&(identical(other.bestStreak, _this.bestStreak) || other.bestStreak == _this.bestStreak)&&(identical(other.lastStudyDate, _this.lastStudyDate) || other.lastStudyDate == _this.lastStudyDate)&&(identical(other.lastLessonDate, _this.lastLessonDate) || other.lastLessonDate == _this.lastLessonDate)&&const DeepCollectionEquality().equals(other.studyDays, _this.studyDays)&&const DeepCollectionEquality().equals(other.mistakeIds, _this.mistakeIds)&&const DeepCollectionEquality().equals(other.practisedIds, _this.practisedIds)&&(identical(other.lastPickDate, _this.lastPickDate) || other.lastPickDate == _this.lastPickDate)&&(identical(other.lastRoadPlace, _this.lastRoadPlace) || other.lastRoadPlace == _this.lastRoadPlace)&&(identical(other.untimedWordFlash, _this.untimedWordFlash) || other.untimedWordFlash == _this.untimedWordFlash));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as UserProgress;
-  return Object.hash(runtimeType,_this.plan,_this.settings,const DeepCollectionEquality().hash(_this.completedLessonIds),const DeepCollectionEquality().hash(_this.completedUnitIds),const DeepCollectionEquality().hash(_this.lessonRuns),_this.currentUnitId,_this.minutesStudied,_this.minutesThatDay,_this.streakDays,_this.bestStreak,_this.lastStudyDate,_this.lastLessonDate,const DeepCollectionEquality().hash(_this.studyDays),const DeepCollectionEquality().hash(_this.mistakeIds),const DeepCollectionEquality().hash(_this.practisedIds),_this.lastPickDate,_this.lastSeenLevel,_this.untimedWordFlash);
+  return Object.hash(runtimeType,_this.plan,_this.settings,const DeepCollectionEquality().hash(_this.completedLessonIds),const DeepCollectionEquality().hash(_this.completedUnitIds),const DeepCollectionEquality().hash(_this.lessonRuns),_this.currentUnitId,_this.minutesStudied,_this.minutesThatDay,_this.streakDays,_this.bestStreak,_this.lastStudyDate,_this.lastLessonDate,const DeepCollectionEquality().hash(_this.studyDays),const DeepCollectionEquality().hash(_this.mistakeIds),const DeepCollectionEquality().hash(_this.practisedIds),_this.lastPickDate,_this.lastRoadPlace,_this.untimedWordFlash);
 }
 
 @override
 String toString() {
   final _this = this as UserProgress;
-  return 'UserProgress(plan: ${_this.plan}, settings: ${_this.settings}, completedLessonIds: ${_this.completedLessonIds}, completedUnitIds: ${_this.completedUnitIds}, lessonRuns: ${_this.lessonRuns}, currentUnitId: ${_this.currentUnitId}, minutesStudied: ${_this.minutesStudied}, minutesThatDay: ${_this.minutesThatDay}, streakDays: ${_this.streakDays}, bestStreak: ${_this.bestStreak}, lastStudyDate: ${_this.lastStudyDate}, lastLessonDate: ${_this.lastLessonDate}, studyDays: ${_this.studyDays}, mistakeIds: ${_this.mistakeIds}, practisedIds: ${_this.practisedIds}, lastPickDate: ${_this.lastPickDate}, lastSeenLevel: ${_this.lastSeenLevel}, untimedWordFlash: ${_this.untimedWordFlash})';
+  return 'UserProgress(plan: ${_this.plan}, settings: ${_this.settings}, completedLessonIds: ${_this.completedLessonIds}, completedUnitIds: ${_this.completedUnitIds}, lessonRuns: ${_this.lessonRuns}, currentUnitId: ${_this.currentUnitId}, minutesStudied: ${_this.minutesStudied}, minutesThatDay: ${_this.minutesThatDay}, streakDays: ${_this.streakDays}, bestStreak: ${_this.bestStreak}, lastStudyDate: ${_this.lastStudyDate}, lastLessonDate: ${_this.lastLessonDate}, studyDays: ${_this.studyDays}, mistakeIds: ${_this.mistakeIds}, practisedIds: ${_this.practisedIds}, lastPickDate: ${_this.lastPickDate}, lastRoadPlace: ${_this.lastRoadPlace}, untimedWordFlash: ${_this.untimedWordFlash})';
 }
 
 
@@ -69,7 +70,7 @@ abstract mixin class $UserProgressCopyWith<$Res>  {
   factory $UserProgressCopyWith(UserProgress value, $Res Function(UserProgress) _then) = _$UserProgressCopyWithImpl;
 @useResult
 $Res call({
- LearnerPlan? plan, LearnerSettings settings, Set<String> completedLessonIds, Set<String> completedUnitIds, Map<String, LessonRun> lessonRuns, String currentUnitId, int minutesStudied, int minutesThatDay, int streakDays, int bestStreak, DateTime? lastStudyDate, DateTime? lastLessonDate, Set<String> studyDays, Set<String> mistakeIds, Set<String> practisedIds, DateTime? lastPickDate, CefrLevel? lastSeenLevel, bool untimedWordFlash
+ LearnerPlan? plan, LearnerSettings settings, Set<String> completedLessonIds, Set<String> completedUnitIds, Map<String, LessonRun> lessonRuns, String currentUnitId, int minutesStudied, int minutesThatDay, int streakDays, int bestStreak, DateTime? lastStudyDate, DateTime? lastLessonDate, Set<String> studyDays, Set<String> mistakeIds, Set<String> practisedIds, DateTime? lastPickDate,@JsonKey(readValue: _readRoadPlace) double? lastRoadPlace, bool untimedWordFlash
 });
 
 
@@ -86,7 +87,7 @@ class _$UserProgressCopyWithImpl<$Res>
 
 /// Create a copy of UserProgress
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? plan = freezed,Object? settings = null,Object? completedLessonIds = null,Object? completedUnitIds = null,Object? lessonRuns = null,Object? currentUnitId = null,Object? minutesStudied = null,Object? minutesThatDay = null,Object? streakDays = null,Object? bestStreak = null,Object? lastStudyDate = freezed,Object? lastLessonDate = freezed,Object? studyDays = null,Object? mistakeIds = null,Object? practisedIds = null,Object? lastPickDate = freezed,Object? lastSeenLevel = freezed,Object? untimedWordFlash = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? plan = freezed,Object? settings = null,Object? completedLessonIds = null,Object? completedUnitIds = null,Object? lessonRuns = null,Object? currentUnitId = null,Object? minutesStudied = null,Object? minutesThatDay = null,Object? streakDays = null,Object? bestStreak = null,Object? lastStudyDate = freezed,Object? lastLessonDate = freezed,Object? studyDays = null,Object? mistakeIds = null,Object? practisedIds = null,Object? lastPickDate = freezed,Object? lastRoadPlace = freezed,Object? untimedWordFlash = null,}) {
   return _then(UserProgress(
 plan: freezed == plan ? _self.plan : plan // ignore: cast_nullable_to_non_nullable
 as LearnerPlan?,settings: null == settings ? _self.settings : settings // ignore: cast_nullable_to_non_nullable
@@ -104,8 +105,8 @@ as DateTime?,studyDays: null == studyDays ? _self.studyDays : studyDays // ignor
 as Set<String>,mistakeIds: null == mistakeIds ? _self.mistakeIds : mistakeIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,practisedIds: null == practisedIds ? _self.practisedIds : practisedIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,lastPickDate: freezed == lastPickDate ? _self.lastPickDate : lastPickDate // ignore: cast_nullable_to_non_nullable
-as DateTime?,lastSeenLevel: freezed == lastSeenLevel ? _self.lastSeenLevel : lastSeenLevel // ignore: cast_nullable_to_non_nullable
-as CefrLevel?,untimedWordFlash: null == untimedWordFlash ? _self.untimedWordFlash : untimedWordFlash // ignore: cast_nullable_to_non_nullable
+as DateTime?,lastRoadPlace: freezed == lastRoadPlace ? _self.lastRoadPlace : lastRoadPlace // ignore: cast_nullable_to_non_nullable
+as double?,untimedWordFlash: null == untimedWordFlash ? _self.untimedWordFlash : untimedWordFlash // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
 }
@@ -212,10 +213,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( LearnerPlan? plan,  LearnerSettings settings,  Set<String> completedLessonIds,  Set<String> completedUnitIds,  Map<String, LessonRun> lessonRuns,  String currentUnitId,  int minutesStudied,  int minutesThatDay,  int streakDays,  int bestStreak,  DateTime? lastStudyDate,  DateTime? lastLessonDate,  Set<String> studyDays,  Set<String> mistakeIds,  Set<String> practisedIds,  DateTime? lastPickDate,  CefrLevel? lastSeenLevel,  bool untimedWordFlash)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( LearnerPlan? plan,  LearnerSettings settings,  Set<String> completedLessonIds,  Set<String> completedUnitIds,  Map<String, LessonRun> lessonRuns,  String currentUnitId,  int minutesStudied,  int minutesThatDay,  int streakDays,  int bestStreak,  DateTime? lastStudyDate,  DateTime? lastLessonDate,  Set<String> studyDays,  Set<String> mistakeIds,  Set<String> practisedIds,  DateTime? lastPickDate, @JsonKey(readValue: _readRoadPlace)  double? lastRoadPlace,  bool untimedWordFlash)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _UserProgress() when $default != null:
-return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.completedUnitIds,_that.lessonRuns,_that.currentUnitId,_that.minutesStudied,_that.minutesThatDay,_that.streakDays,_that.bestStreak,_that.lastStudyDate,_that.lastLessonDate,_that.studyDays,_that.mistakeIds,_that.practisedIds,_that.lastPickDate,_that.lastSeenLevel,_that.untimedWordFlash);case _:
+return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.completedUnitIds,_that.lessonRuns,_that.currentUnitId,_that.minutesStudied,_that.minutesThatDay,_that.streakDays,_that.bestStreak,_that.lastStudyDate,_that.lastLessonDate,_that.studyDays,_that.mistakeIds,_that.practisedIds,_that.lastPickDate,_that.lastRoadPlace,_that.untimedWordFlash);case _:
   return orElse();
 
 }
@@ -233,10 +234,10 @@ return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.complet
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( LearnerPlan? plan,  LearnerSettings settings,  Set<String> completedLessonIds,  Set<String> completedUnitIds,  Map<String, LessonRun> lessonRuns,  String currentUnitId,  int minutesStudied,  int minutesThatDay,  int streakDays,  int bestStreak,  DateTime? lastStudyDate,  DateTime? lastLessonDate,  Set<String> studyDays,  Set<String> mistakeIds,  Set<String> practisedIds,  DateTime? lastPickDate,  CefrLevel? lastSeenLevel,  bool untimedWordFlash)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( LearnerPlan? plan,  LearnerSettings settings,  Set<String> completedLessonIds,  Set<String> completedUnitIds,  Map<String, LessonRun> lessonRuns,  String currentUnitId,  int minutesStudied,  int minutesThatDay,  int streakDays,  int bestStreak,  DateTime? lastStudyDate,  DateTime? lastLessonDate,  Set<String> studyDays,  Set<String> mistakeIds,  Set<String> practisedIds,  DateTime? lastPickDate, @JsonKey(readValue: _readRoadPlace)  double? lastRoadPlace,  bool untimedWordFlash)  $default,) {final _that = this;
 switch (_that) {
 case _UserProgress():
-return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.completedUnitIds,_that.lessonRuns,_that.currentUnitId,_that.minutesStudied,_that.minutesThatDay,_that.streakDays,_that.bestStreak,_that.lastStudyDate,_that.lastLessonDate,_that.studyDays,_that.mistakeIds,_that.practisedIds,_that.lastPickDate,_that.lastSeenLevel,_that.untimedWordFlash);case _:
+return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.completedUnitIds,_that.lessonRuns,_that.currentUnitId,_that.minutesStudied,_that.minutesThatDay,_that.streakDays,_that.bestStreak,_that.lastStudyDate,_that.lastLessonDate,_that.studyDays,_that.mistakeIds,_that.practisedIds,_that.lastPickDate,_that.lastRoadPlace,_that.untimedWordFlash);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -253,10 +254,10 @@ return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.complet
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( LearnerPlan? plan,  LearnerSettings settings,  Set<String> completedLessonIds,  Set<String> completedUnitIds,  Map<String, LessonRun> lessonRuns,  String currentUnitId,  int minutesStudied,  int minutesThatDay,  int streakDays,  int bestStreak,  DateTime? lastStudyDate,  DateTime? lastLessonDate,  Set<String> studyDays,  Set<String> mistakeIds,  Set<String> practisedIds,  DateTime? lastPickDate,  CefrLevel? lastSeenLevel,  bool untimedWordFlash)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( LearnerPlan? plan,  LearnerSettings settings,  Set<String> completedLessonIds,  Set<String> completedUnitIds,  Map<String, LessonRun> lessonRuns,  String currentUnitId,  int minutesStudied,  int minutesThatDay,  int streakDays,  int bestStreak,  DateTime? lastStudyDate,  DateTime? lastLessonDate,  Set<String> studyDays,  Set<String> mistakeIds,  Set<String> practisedIds,  DateTime? lastPickDate, @JsonKey(readValue: _readRoadPlace)  double? lastRoadPlace,  bool untimedWordFlash)?  $default,) {final _that = this;
 switch (_that) {
 case _UserProgress() when $default != null:
-return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.completedUnitIds,_that.lessonRuns,_that.currentUnitId,_that.minutesStudied,_that.minutesThatDay,_that.streakDays,_that.bestStreak,_that.lastStudyDate,_that.lastLessonDate,_that.studyDays,_that.mistakeIds,_that.practisedIds,_that.lastPickDate,_that.lastSeenLevel,_that.untimedWordFlash);case _:
+return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.completedUnitIds,_that.lessonRuns,_that.currentUnitId,_that.minutesStudied,_that.minutesThatDay,_that.streakDays,_that.bestStreak,_that.lastStudyDate,_that.lastLessonDate,_that.studyDays,_that.mistakeIds,_that.practisedIds,_that.lastPickDate,_that.lastRoadPlace,_that.untimedWordFlash);case _:
   return null;
 
 }
@@ -268,7 +269,7 @@ return $default(_that.plan,_that.settings,_that.completedLessonIds,_that.complet
 @JsonSerializable()
 
 class _UserProgress extends UserProgress {
-  const _UserProgress({this.plan, this.settings = const LearnerSettings(),  Set<String> completedLessonIds = const <String>{},  Set<String> completedUnitIds = const <String>{},  Map<String, LessonRun> lessonRuns = const <String, LessonRun>{}, this.currentUnitId = 'a1-u01', this.minutesStudied = 0, this.minutesThatDay = 0, this.streakDays = 0, this.bestStreak = 0, this.lastStudyDate, this.lastLessonDate,  Set<String> studyDays = const <String>{},  Set<String> mistakeIds = const <String>{},  Set<String> practisedIds = const <String>{}, this.lastPickDate, this.lastSeenLevel, this.untimedWordFlash = false}): _completedLessonIds = completedLessonIds,_completedUnitIds = completedUnitIds,_lessonRuns = lessonRuns,_studyDays = studyDays,_mistakeIds = mistakeIds,_practisedIds = practisedIds,super._();
+  const _UserProgress({this.plan, this.settings = const LearnerSettings(),  Set<String> completedLessonIds = const <String>{},  Set<String> completedUnitIds = const <String>{},  Map<String, LessonRun> lessonRuns = const <String, LessonRun>{}, this.currentUnitId = 'a1-u01', this.minutesStudied = 0, this.minutesThatDay = 0, this.streakDays = 0, this.bestStreak = 0, this.lastStudyDate, this.lastLessonDate,  Set<String> studyDays = const <String>{},  Set<String> mistakeIds = const <String>{},  Set<String> practisedIds = const <String>{}, this.lastPickDate, @JsonKey(readValue: _readRoadPlace) this.lastRoadPlace, this.untimedWordFlash = false}): _completedLessonIds = completedLessonIds,_completedUnitIds = completedUnitIds,_lessonRuns = lessonRuns,_studyDays = studyDays,_mistakeIds = mistakeIds,_practisedIds = practisedIds,super._();
   factory _UserProgress.fromJson(Map<String, dynamic> json) => _$UserProgressFromJson(json);
 
 /// What the learner chose when they first opened the app. Null before that,
@@ -342,8 +343,9 @@ class _UserProgress extends UserProgress {
 
 /// The last time the learner finished Pompon's pick of the day.
 @override final  DateTime? lastPickDate;
-/// The level the road showed last, to celebrate the move to the next one.
-@override final  CefrLevel? lastSeenLevel;
+/// Where Pompon stood when the learner last saw the road, counted in
+/// levels, so he can walk on from there.
+@override@JsonKey(readValue: _readRoadPlace) final  double? lastRoadPlace;
 /// Word flash without its countdown, for people who need or want the time.
 @override@JsonKey() final  bool untimedWordFlash;
 
@@ -360,18 +362,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserProgress&&(identical(other.plan, plan) || other.plan == plan)&&(identical(other.settings, settings) || other.settings == settings)&&const DeepCollectionEquality().equals(other.completedLessonIds, _completedLessonIds)&&const DeepCollectionEquality().equals(other.completedUnitIds, _completedUnitIds)&&const DeepCollectionEquality().equals(other.lessonRuns, _lessonRuns)&&(identical(other.currentUnitId, currentUnitId) || other.currentUnitId == currentUnitId)&&(identical(other.minutesStudied, minutesStudied) || other.minutesStudied == minutesStudied)&&(identical(other.minutesThatDay, minutesThatDay) || other.minutesThatDay == minutesThatDay)&&(identical(other.streakDays, streakDays) || other.streakDays == streakDays)&&(identical(other.bestStreak, bestStreak) || other.bestStreak == bestStreak)&&(identical(other.lastStudyDate, lastStudyDate) || other.lastStudyDate == lastStudyDate)&&(identical(other.lastLessonDate, lastLessonDate) || other.lastLessonDate == lastLessonDate)&&const DeepCollectionEquality().equals(other.studyDays, _studyDays)&&const DeepCollectionEquality().equals(other.mistakeIds, _mistakeIds)&&const DeepCollectionEquality().equals(other.practisedIds, _practisedIds)&&(identical(other.lastPickDate, lastPickDate) || other.lastPickDate == lastPickDate)&&(identical(other.lastSeenLevel, lastSeenLevel) || other.lastSeenLevel == lastSeenLevel)&&(identical(other.untimedWordFlash, untimedWordFlash) || other.untimedWordFlash == untimedWordFlash));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserProgress&&(identical(other.plan, plan) || other.plan == plan)&&(identical(other.settings, settings) || other.settings == settings)&&const DeepCollectionEquality().equals(other.completedLessonIds, _completedLessonIds)&&const DeepCollectionEquality().equals(other.completedUnitIds, _completedUnitIds)&&const DeepCollectionEquality().equals(other.lessonRuns, _lessonRuns)&&(identical(other.currentUnitId, currentUnitId) || other.currentUnitId == currentUnitId)&&(identical(other.minutesStudied, minutesStudied) || other.minutesStudied == minutesStudied)&&(identical(other.minutesThatDay, minutesThatDay) || other.minutesThatDay == minutesThatDay)&&(identical(other.streakDays, streakDays) || other.streakDays == streakDays)&&(identical(other.bestStreak, bestStreak) || other.bestStreak == bestStreak)&&(identical(other.lastStudyDate, lastStudyDate) || other.lastStudyDate == lastStudyDate)&&(identical(other.lastLessonDate, lastLessonDate) || other.lastLessonDate == lastLessonDate)&&const DeepCollectionEquality().equals(other.studyDays, _studyDays)&&const DeepCollectionEquality().equals(other.mistakeIds, _mistakeIds)&&const DeepCollectionEquality().equals(other.practisedIds, _practisedIds)&&(identical(other.lastPickDate, lastPickDate) || other.lastPickDate == lastPickDate)&&(identical(other.lastRoadPlace, lastRoadPlace) || other.lastRoadPlace == lastRoadPlace)&&(identical(other.untimedWordFlash, untimedWordFlash) || other.untimedWordFlash == untimedWordFlash));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,plan,settings,const DeepCollectionEquality().hash(_completedLessonIds),const DeepCollectionEquality().hash(_completedUnitIds),const DeepCollectionEquality().hash(_lessonRuns),currentUnitId,minutesStudied,minutesThatDay,streakDays,bestStreak,lastStudyDate,lastLessonDate,const DeepCollectionEquality().hash(_studyDays),const DeepCollectionEquality().hash(_mistakeIds),const DeepCollectionEquality().hash(_practisedIds),lastPickDate,lastSeenLevel,untimedWordFlash);
+    return Object.hash(runtimeType,plan,settings,const DeepCollectionEquality().hash(_completedLessonIds),const DeepCollectionEquality().hash(_completedUnitIds),const DeepCollectionEquality().hash(_lessonRuns),currentUnitId,minutesStudied,minutesThatDay,streakDays,bestStreak,lastStudyDate,lastLessonDate,const DeepCollectionEquality().hash(_studyDays),const DeepCollectionEquality().hash(_mistakeIds),const DeepCollectionEquality().hash(_practisedIds),lastPickDate,lastRoadPlace,untimedWordFlash);
 }
 
 @override
 String toString() {
-    return 'UserProgress(plan: $plan, settings: $settings, completedLessonIds: $completedLessonIds, completedUnitIds: $completedUnitIds, lessonRuns: $lessonRuns, currentUnitId: $currentUnitId, minutesStudied: $minutesStudied, minutesThatDay: $minutesThatDay, streakDays: $streakDays, bestStreak: $bestStreak, lastStudyDate: $lastStudyDate, lastLessonDate: $lastLessonDate, studyDays: $studyDays, mistakeIds: $mistakeIds, practisedIds: $practisedIds, lastPickDate: $lastPickDate, lastSeenLevel: $lastSeenLevel, untimedWordFlash: $untimedWordFlash)';
+    return 'UserProgress(plan: $plan, settings: $settings, completedLessonIds: $completedLessonIds, completedUnitIds: $completedUnitIds, lessonRuns: $lessonRuns, currentUnitId: $currentUnitId, minutesStudied: $minutesStudied, minutesThatDay: $minutesThatDay, streakDays: $streakDays, bestStreak: $bestStreak, lastStudyDate: $lastStudyDate, lastLessonDate: $lastLessonDate, studyDays: $studyDays, mistakeIds: $mistakeIds, practisedIds: $practisedIds, lastPickDate: $lastPickDate, lastRoadPlace: $lastRoadPlace, untimedWordFlash: $untimedWordFlash)';
 }
 
 
@@ -382,7 +384,7 @@ abstract mixin class _$UserProgressCopyWith<$Res> implements $UserProgressCopyWi
   factory _$UserProgressCopyWith(_UserProgress value, $Res Function(_UserProgress) _then) = __$UserProgressCopyWithImpl;
 @override @useResult
 $Res call({
- LearnerPlan? plan, LearnerSettings settings, Set<String> completedLessonIds, Set<String> completedUnitIds, Map<String, LessonRun> lessonRuns, String currentUnitId, int minutesStudied, int minutesThatDay, int streakDays, int bestStreak, DateTime? lastStudyDate, DateTime? lastLessonDate, Set<String> studyDays, Set<String> mistakeIds, Set<String> practisedIds, DateTime? lastPickDate, CefrLevel? lastSeenLevel, bool untimedWordFlash
+ LearnerPlan? plan, LearnerSettings settings, Set<String> completedLessonIds, Set<String> completedUnitIds, Map<String, LessonRun> lessonRuns, String currentUnitId, int minutesStudied, int minutesThatDay, int streakDays, int bestStreak, DateTime? lastStudyDate, DateTime? lastLessonDate, Set<String> studyDays, Set<String> mistakeIds, Set<String> practisedIds, DateTime? lastPickDate,@JsonKey(readValue: _readRoadPlace) double? lastRoadPlace, bool untimedWordFlash
 });
 
 
@@ -399,7 +401,7 @@ class __$UserProgressCopyWithImpl<$Res>
 
 /// Create a copy of UserProgress
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? plan = freezed,Object? settings = null,Object? completedLessonIds = null,Object? completedUnitIds = null,Object? lessonRuns = null,Object? currentUnitId = null,Object? minutesStudied = null,Object? minutesThatDay = null,Object? streakDays = null,Object? bestStreak = null,Object? lastStudyDate = freezed,Object? lastLessonDate = freezed,Object? studyDays = null,Object? mistakeIds = null,Object? practisedIds = null,Object? lastPickDate = freezed,Object? lastSeenLevel = freezed,Object? untimedWordFlash = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? plan = freezed,Object? settings = null,Object? completedLessonIds = null,Object? completedUnitIds = null,Object? lessonRuns = null,Object? currentUnitId = null,Object? minutesStudied = null,Object? minutesThatDay = null,Object? streakDays = null,Object? bestStreak = null,Object? lastStudyDate = freezed,Object? lastLessonDate = freezed,Object? studyDays = null,Object? mistakeIds = null,Object? practisedIds = null,Object? lastPickDate = freezed,Object? lastRoadPlace = freezed,Object? untimedWordFlash = null,}) {
   return _then(_UserProgress(
 plan: freezed == plan ? _self.plan : plan // ignore: cast_nullable_to_non_nullable
 as LearnerPlan?,settings: null == settings ? _self.settings : settings // ignore: cast_nullable_to_non_nullable
@@ -417,8 +419,8 @@ as DateTime?,studyDays: null == studyDays ? _self._studyDays : studyDays // igno
 as Set<String>,mistakeIds: null == mistakeIds ? _self._mistakeIds : mistakeIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,practisedIds: null == practisedIds ? _self._practisedIds : practisedIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,lastPickDate: freezed == lastPickDate ? _self.lastPickDate : lastPickDate // ignore: cast_nullable_to_non_nullable
-as DateTime?,lastSeenLevel: freezed == lastSeenLevel ? _self.lastSeenLevel : lastSeenLevel // ignore: cast_nullable_to_non_nullable
-as CefrLevel?,untimedWordFlash: null == untimedWordFlash ? _self.untimedWordFlash : untimedWordFlash // ignore: cast_nullable_to_non_nullable
+as DateTime?,lastRoadPlace: freezed == lastRoadPlace ? _self.lastRoadPlace : lastRoadPlace // ignore: cast_nullable_to_non_nullable
+as double?,untimedWordFlash: null == untimedWordFlash ? _self.untimedWordFlash : untimedWordFlash // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
 }
