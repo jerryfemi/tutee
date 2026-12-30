@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
+import 'package:tutee/domain/course/lesson_name.dart';
 import 'package:tutee/domain/practice/practice_book.dart';
 import 'package:tutee/domain/practice/practice_drill.dart';
 import 'package:tutee/domain/practice/practice_session.dart';
@@ -12,7 +13,7 @@ import 'support/app_helpers.dart';
 
 void main() {
   final units = [writtenUnit(1), writtenUnit(2)];
-  final lessons = [for (final unit in units) ...unit.lessons];
+  final lessons = [for (final unit in units) ...unit.numberedLessons];
   final labels = DrillLabels(units);
   final monday = DateTime(2026, 3, 9, 9);
 
