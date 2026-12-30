@@ -1,0 +1,3032 @@
+{
+  "id": "b2-u04",
+  "level": "B2",
+  "number": 4,
+  "title": "Science and technology",
+  "summary": "Explain a discovery, describe how a machine works, and weigh up the risks.",
+  "goals": [
+    "Say what researchers do, and what a study shows",
+    "Describe a tool in detail: grâce auquel, dans laquelle",
+    "Talk about data, machines and artificial intelligence",
+    "Say what will be finished by then: j'aurai fini",
+    "Weigh up the good and the bad of a new technology"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u04-l1",
+      "title": "In the lab",
+      "topic": "Research",
+      "outcome": "You can say what researchers do and what a study shows.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-chercheur",
+          "type": "word",
+          "french": "Un chercheur",
+          "english": "A researcher",
+          "pronunciation": "uhn shehr-SHUHR",
+          "audio": "assets/audio/b2/u04/un_chercheur.mp3",
+          "note": "From chercher. A woman: une chercheuse.",
+          "exampleFrench": "Des chercheurs français l'ont prouvé.",
+          "exampleEnglish": "French researchers have proved it."
+        },
+        {
+          "id": "une-decouverte",
+          "type": "word",
+          "french": "Une découverte",
+          "english": "A discovery",
+          "pronunciation": "ewn day-koo-VEHRT",
+          "audio": "assets/audio/b2/u04/une_decouverte.mp3",
+          "note": "From découvrir. Science needs them, and so do travellers.",
+          "exampleFrench": "C'est une découverte majeure.",
+          "exampleEnglish": "It's a major discovery."
+        },
+        {
+          "id": "la-recherche",
+          "type": "word",
+          "french": "La recherche",
+          "english": "Research",
+          "pronunciation": "la ruh-SHEHRSH",
+          "audio": "assets/audio/b2/u04/la_recherche.mp3",
+          "note": "In general: la recherche. My own work: mes recherches.",
+          "exampleFrench": "La recherche demande du temps.",
+          "exampleEnglish": "Research takes time."
+        },
+        {
+          "id": "une-etude",
+          "type": "word",
+          "french": "Une étude",
+          "english": "A study",
+          "pronunciation": "ewn nay-TEWD",
+          "audio": "assets/audio/b2/u04/une_etude.mp3",
+          "note": "Une étude montre que… is how half of all news stories begin.",
+          "exampleFrench": "Selon une étude récente…",
+          "exampleEnglish": "According to a recent study…"
+        },
+        {
+          "id": "prouver",
+          "type": "word",
+          "french": "Prouver",
+          "english": "To prove",
+          "verb": "prouver",
+          "pronunciation": "proo-VAY",
+          "audio": "assets/audio/b2/u04/prouver.mp3",
+          "note": "From la preuve, which you know.",
+          "exampleFrench": "Rien n'est encore prouvé.",
+          "exampleEnglish": "Nothing is proved yet."
+        },
+        {
+          "id": "faire-une-experience",
+          "type": "phrase",
+          "french": "Faire une expérience",
+          "english": "To do an experiment",
+          "verb": "faire",
+          "pronunciation": "fehr ewn nek-spay-RYAHNSS",
+          "audio": "assets/audio/b2/u04/faire_une_experience.mp3",
+          "note": "A false friend: une expérience is experience and also an experiment.",
+          "exampleFrench": "Ils font des expériences sur des plantes.",
+          "exampleEnglish": "They do experiments on plants."
+        },
+        {
+          "id": "tester",
+          "type": "word",
+          "french": "Tester",
+          "english": "To test",
+          "verb": "tester",
+          "pronunciation": "tess-TAY",
+          "audio": "assets/audio/b2/u04/tester.mp3",
+          "note": "A product, a medicine or an idea.",
+          "exampleFrench": "Le vaccin a été testé.",
+          "exampleEnglish": "The vaccine has been tested."
+        },
+        {
+          "id": "un-resultat",
+          "type": "word",
+          "french": "Un résultat",
+          "english": "A result",
+          "pronunciation": "uhn ray-zewl-TAH",
+          "audio": "assets/audio/b2/u04/un_resultat.mp3",
+          "note": "In science, sport and exams.",
+          "exampleFrench": "Les résultats sont surprenants.",
+          "exampleEnglish": "The results are surprising."
+        },
+        {
+          "id": "une-hypothese",
+          "type": "word",
+          "french": "Une hypothèse",
+          "english": "A hypothesis",
+          "pronunciation": "ewn nee-poh-TEZ",
+          "audio": "assets/audio/b2/u04/une_hypothese.mp3",
+          "note": "You suppose, then you check. The h is silent.",
+          "exampleFrench": "Ce n'est qu'une hypothèse.",
+          "exampleEnglish": "It's only a hypothesis."
+        },
+        {
+          "id": "guerir",
+          "type": "word",
+          "french": "Guérir",
+          "english": "To cure / To recover",
+          "verb": "guérir",
+          "pronunciation": "gay-REER",
+          "audio": "assets/audio/b2/u04/guerir.mp3",
+          "note": "Guérir quelqu'un, or guérir d'une maladie.",
+          "exampleFrench": "Elle a guéri en trois semaines.",
+          "exampleEnglish": "She recovered in three weeks."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u04-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Avouer": "To confess",
+            "Prétendre": "To claim",
+            "Un témoin": "A witness",
+            "La vérité": "The truth",
+            "La veille": "The day before",
+            "Soupçonner": "To suspect"
+          }
+        },
+        {
+          "id": "b2-u04-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What had she been told?",
+          "french": "On m'avait dit que le laboratoire était fermé, mais la porte était ouverte.",
+          "answer": "The lab was closed",
+          "options": [
+            "The lab was open",
+            "The lab was closed",
+            "The lab had moved"
+          ],
+          "itemId": "on-mavait-dit",
+          "audio": "assets/audio/b2/u04/on_mavait_dit_que_le_laboratoire_etait_ferme_mais_la_porte_etait.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e3",
+          "type": "fillGap",
+          "prompt": "Il m'avait dit qu'il ___ le lendemain, dès son réveil.",
+          "answer": "appellerait",
+          "options": [
+            "appellerait",
+            "appellera",
+            "appelle"
+          ],
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u04-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Des chercheurs ont trouvé une nouvelle planète.\" Who are they?",
+          "answer": "Scientists",
+          "options": [
+            "Pilots",
+            "Scientists",
+            "Tourists"
+          ],
+          "itemId": "un-chercheur"
+        },
+        {
+          "id": "b2-u04-l1-e5",
+          "type": "wordCard",
+          "itemId": "un-chercheur"
+        },
+        {
+          "id": "b2-u04-l1-e6",
+          "type": "shadowing",
+          "french": "Un chercheur",
+          "itemId": "un-chercheur",
+          "audio": "assets/audio/b2/u04/un_chercheur.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e7",
+          "type": "wordCard",
+          "itemId": "une-decouverte"
+        },
+        {
+          "id": "b2-u04-l1-e8",
+          "type": "wordCard",
+          "itemId": "la-recherche"
+        },
+        {
+          "id": "b2-u04-l1-e9",
+          "type": "shadowing",
+          "french": "La recherche",
+          "itemId": "la-recherche",
+          "audio": "assets/audio/b2/u04/la_recherche.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e10",
+          "type": "wordCard",
+          "itemId": "une-etude"
+        },
+        {
+          "id": "b2-u04-l1-e11",
+          "type": "wordCard",
+          "itemId": "prouver"
+        },
+        {
+          "id": "b2-u04-l1-e12",
+          "type": "shadowing",
+          "french": "Prouver",
+          "itemId": "prouver",
+          "audio": "assets/audio/b2/u04/prouver.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e13",
+          "type": "wordCard",
+          "itemId": "faire-une-experience"
+        },
+        {
+          "id": "b2-u04-l1-e14",
+          "type": "wordCard",
+          "itemId": "tester"
+        },
+        {
+          "id": "b2-u04-l1-e15",
+          "type": "shadowing",
+          "french": "Tester",
+          "itemId": "tester",
+          "audio": "assets/audio/b2/u04/tester.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-resultat"
+        },
+        {
+          "id": "b2-u04-l1-e17",
+          "type": "wordCard",
+          "itemId": "une-hypothese"
+        },
+        {
+          "id": "b2-u04-l1-e18",
+          "type": "shadowing",
+          "french": "Une hypothèse",
+          "itemId": "une-hypothese",
+          "audio": "assets/audio/b2/u04/une_hypothese.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e19",
+          "type": "wordCard",
+          "itemId": "guerir"
+        },
+        {
+          "id": "b2-u04-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the study show?",
+          "french": "Selon une étude, les gens qui dorment peu mangent davantage le lendemain.",
+          "answer": "Little sleep makes people eat more",
+          "options": [
+            "Eating makes people sleep",
+            "Nothing at all",
+            "Little sleep makes people eat more"
+          ],
+          "itemId": "une-etude",
+          "audio": "assets/audio/b2/u04/selon_une_etude_les_gens_qui_dorment_peu_mangent_davantage_le.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un chercheur": "A researcher",
+            "Une découverte": "A discovery",
+            "Prouver": "To prove",
+            "Guérir": "To cure, to recover",
+            "Une hypothèse": "A hypothesis"
+          }
+        },
+        {
+          "id": "b2-u04-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You think that plants grow faster with music, but you haven't checked. What do you have?",
+          "answer": "Une hypothèse",
+          "options": [
+            "Un résultat",
+            "Une découverte",
+            "Une hypothèse"
+          ],
+          "itemId": "une-hypothese"
+        },
+        {
+          "id": "b2-u04-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What are they waiting for?",
+          "french": "On a fini l'expérience hier. Maintenant, on attend les résultats.",
+          "answer": "The results",
+          "options": [
+            "The results",
+            "The money",
+            "The researchers"
+          ],
+          "itemId": "un-resultat",
+          "audio": "assets/audio/b2/u04/on_a_fini_lexperience_hier_maintenant_on_attend_les_resultats.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Ce médicament peut guérir la maladie.\" What can it do?",
+          "answer": "Make people well",
+          "options": [
+            "Test people",
+            "Make people ill",
+            "Make people well"
+          ],
+          "itemId": "guerir"
+        },
+        {
+          "id": "b2-u04-l1-e25",
+          "type": "match",
+          "prompt": "Put the steps of science in order. Match.",
+          "pairs": {
+            "D'abord": "une hypothèse",
+            "Ensuite": "une expérience",
+            "Enfin": "un résultat"
+          },
+          "itemId": "faire-une-experience"
+        },
+        {
+          "id": "b2-u04-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Is it certain?",
+          "french": "Pour l'instant, rien n'est prouvé. Il faut rester prudent.",
+          "answer": "No, not yet",
+          "options": [
+            "No, not yet",
+            "Yes, since yesterday",
+            "Yes, completely"
+          ],
+          "itemId": "prouver",
+          "audio": "assets/audio/b2/u04/pour_linstant_rien_nest_prouve_il_faut_rester_prudent.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Tester",
+            "La recherche",
+            "Prouver",
+            "Guérir"
+          ],
+          "answer": "La recherche",
+          "why": "The others are verbs.",
+          "itemId": "la-recherche"
+        },
+        {
+          "id": "b2-u04-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Before selling a new toy, what must a company do?",
+          "answer": "Le tester",
+          "options": [
+            "Le soupçonner",
+            "Le guérir",
+            "Le tester"
+          ],
+          "itemId": "tester"
+        },
+        {
+          "id": "b2-u04-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "How was penicillin found?",
+          "french": "En 1928, Alexander Fleming a fait une découverte presque par hasard.",
+          "answer": "Almost by chance",
+          "options": [
+            "In a book",
+            "Almost by chance",
+            "After ten years of planning"
+          ],
+          "itemId": "une-decouverte",
+          "audio": "assets/audio/b2/u04/en_1928_alexander_fleming_a_fait_une_decouverte_presque_par_hasard.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e30",
+          "type": "fillGap",
+          "prompt": "Une ___ sur deux mille personnes montre le contraire.",
+          "answer": "étude",
+          "options": [
+            "invention",
+            "preuve",
+            "étude"
+          ],
+          "itemId": "une-etude"
+        },
+        {
+          "id": "b2-u04-l1-e31",
+          "type": "buildSentence",
+          "english": "Researchers have proved that this hypothesis was wrong.",
+          "tiles": [
+            "cette",
+            "ont",
+            "hypothèse",
+            "était",
+            "que",
+            "prouvé",
+            "chercheurs",
+            "des",
+            "fausse"
+          ],
+          "answer": "Des chercheurs ont prouvé que cette hypothèse était fausse.",
+          "itemId": "une-hypothese"
+        },
+        {
+          "id": "b2-u04-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les résultats était surprenants.",
+          "answer": "Les résultats étaient surprenants.",
+          "options": [
+            "étais",
+            "étaient",
+            "été"
+          ],
+          "why": "Several results: ils étaient. It sounds the same.",
+          "itemId": "un-resultat"
+        },
+        {
+          "id": "b2-u04-l1-e33",
+          "type": "fillGap",
+          "prompt": "On ne peut pas encore ___ cette maladie.",
+          "answer": "guérir",
+          "options": [
+            "guérir",
+            "prouver",
+            "guéri"
+          ],
+          "itemId": "guerir"
+        },
+        {
+          "id": "b2-u04-l1-e34",
+          "type": "translate",
+          "english": "It's a major discovery.",
+          "answer": "C'est une découverte majeure.",
+          "alsoCorrect": [
+            "C'est une découverte importante.",
+            "C'est une grande découverte."
+          ],
+          "itemId": "une-decouverte"
+        },
+        {
+          "id": "b2-u04-l1-e35",
+          "type": "buildSentence",
+          "english": "This medicine has been tested on three hundred volunteers.",
+          "tiles": [
+            "a",
+            "cents",
+            "testé",
+            "trois",
+            "médicament",
+            "ce",
+            "été",
+            "sur",
+            "volontaires"
+          ],
+          "answer": "Ce médicament a été testé sur trois cents volontaires.",
+          "itemId": "tester"
+        },
+        {
+          "id": "b2-u04-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il faut prouvé cette idée.",
+          "answer": "Il faut prouver cette idée.",
+          "options": [
+            "prouve",
+            "prouver",
+            "prouvez"
+          ],
+          "why": "After il faut, the verb stays whole: prouver. It sounds the same.",
+          "itemId": "prouver"
+        },
+        {
+          "id": "b2-u04-l1-e37",
+          "type": "fillGap",
+          "prompt": "Les élèves font une ___ avec de l'eau et du sel.",
+          "answer": "expérience",
+          "options": [
+            "découverte",
+            "recherche",
+            "expérience"
+          ],
+          "itemId": "faire-une-experience"
+        },
+        {
+          "id": "b2-u04-l1-e38",
+          "type": "buildSentence",
+          "english": "Research takes a lot of time and money.",
+          "tiles": [
+            "d'argent",
+            "et",
+            "de",
+            "temps",
+            "la",
+            "recherche",
+            "demande",
+            "beaucoup"
+          ],
+          "answer": "La recherche demande beaucoup de temps et d'argent.",
+          "alsoCorrect": [
+            "La recherche demande beaucoup d'argent et de temps."
+          ],
+          "itemId": "la-recherche"
+        },
+        {
+          "id": "b2-u04-l1-e39",
+          "type": "translate",
+          "english": "She's a researcher.",
+          "answer": "Elle est chercheuse.",
+          "alsoCorrect": [
+            "C'est une chercheuse."
+          ],
+          "itemId": "un-chercheur"
+        },
+        {
+          "id": "b2-u04-l1-e40",
+          "type": "dictation",
+          "answer": "Les chercheurs ont refait l'expérience dix fois.",
+          "itemId": "faire-une-experience",
+          "audio": "assets/audio/b2/u04/les_chercheurs_ont_refait_lexperience_dix_fois.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une hypothèse, pas un résultat.",
+          "itemId": "une-hypothese",
+          "audio": "assets/audio/b2/u04/cest_une_hypothese_pas_un_resultat.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e42",
+          "type": "sayIt",
+          "english": "Nothing is proved yet.",
+          "answer": "Rien n'est encore prouvé.",
+          "alsoCorrect": [
+            "Rien n'est prouvé pour l'instant."
+          ],
+          "itemId": "prouver"
+        },
+        {
+          "id": "b2-u04-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La recherche avance, même quand on se trompe.",
+          "itemId": "la-recherche",
+          "audio": "assets/audio/b2/u04/la_recherche_avance_meme_quand_on_se_trompe.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e44",
+          "type": "sayIt",
+          "english": "The results are surprising.",
+          "answer": "Les résultats sont surprenants.",
+          "alsoCorrect": [
+            "Les résultats sont étonnants."
+          ],
+          "itemId": "un-resultat"
+        },
+        {
+          "id": "b2-u04-l1-e45",
+          "type": "sayIt",
+          "english": "She recovered in three weeks.",
+          "answer": "Elle a guéri en trois semaines.",
+          "itemId": "guerir"
+        },
+        {
+          "id": "b2-u04-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Selon une étude récente, rire est bon pour le cœur.",
+          "itemId": "une-etude",
+          "audio": "assets/audio/b2/u04/selon_une_etude_recente_rire_est_bon_pour_le_coeur.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e47",
+          "type": "sayIt",
+          "english": "You have to test it. (use le)",
+          "answer": "Il faut le tester.",
+          "alsoCorrect": [
+            "On doit le tester.",
+            "Vous devez le tester."
+          ],
+          "itemId": "tester"
+        },
+        {
+          "id": "b2-u04-l1-e48",
+          "type": "sayIt",
+          "english": "Which discovery changed the world the most, for you? Why?",
+          "answer": "Pour moi, la découverte la plus importante…",
+          "itemId": "une-decouverte"
+        },
+        {
+          "id": "b2-u04-l1-e49",
+          "type": "dictation",
+          "answer": "Un chercheur n'est jamais sûr de rien.",
+          "itemId": "un-chercheur",
+          "audio": "assets/audio/b2/u04/un_chercheur_nest_jamais_sur_de_rien.mp3"
+        },
+        {
+          "id": "b2-u04-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai de l'expérience\" and \"je fais une expérience\". Which one happens in a lab?",
+          "answer": "Je fais une expérience.",
+          "options": [
+            "Je fais une expérience.",
+            "J'ai de l'expérience."
+          ],
+          "itemId": "faire-une-experience"
+        },
+        {
+          "id": "b2-u04-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un chercheur": "A researcher",
+            "Une découverte": "A discovery",
+            "La recherche": "Research",
+            "Une étude": "A study",
+            "Prouver": "To prove",
+            "Tester": "To test",
+            "Une hypothèse": "A hypothesis",
+            "Guérir": "To cure, to recover"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u04-l2",
+      "title": "The tool with which…",
+      "topic": "Describing how it works",
+      "outcome": "You can describe a machine precisely, with lequel, laquelle and auquel.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "avec-lequel",
+          "type": "grammar",
+          "french": "L'outil avec lequel je travaille",
+          "english": "The tool I work with",
+          "pronunciation": "loo-TEE ah-vek luh-KEL",
+          "audio": "assets/audio/b2/u04/loutil_avec_lequel_je_travaille.mp3",
+          "note": "After avec, dans, sur, pour… and a thing. Feminine: laquelle. For people: avec qui.",
+          "exampleFrench": "C'est la machine avec laquelle j'ai appris.",
+          "exampleEnglish": "It's the machine I learnt with."
+        },
+        {
+          "id": "auquel",
+          "type": "grammar",
+          "french": "Le projet auquel je pense",
+          "english": "The project I'm thinking of",
+          "verb": "penser",
+          "pronunciation": "luh pro-ZHEH oh-KEL zhuh PAHNSS",
+          "audio": "assets/audio/b2/u04/le_projet_auquel_je_pense.mp3",
+          "note": "À + lequel = auquel. But à laquelle stays in two words.",
+          "exampleFrench": "C'est un détail auquel personne n'a pensé.",
+          "exampleEnglish": "It's a detail nobody thought of."
+        },
+        {
+          "id": "grace-auquel",
+          "type": "grammar",
+          "french": "Grâce auquel",
+          "english": "Thanks to which",
+          "pronunciation": "grahss oh-KEL",
+          "audio": "assets/audio/b2/u04/grace_auquel.mp3",
+          "note": "Grâce à and lequel. For a feminine thing: grâce à laquelle.",
+          "exampleFrench": "Voici l'outil grâce auquel on y arrive.",
+          "exampleEnglish": "Here's the tool that makes it possible."
+        },
+        {
+          "id": "un-appareil",
+          "type": "word",
+          "french": "Un appareil",
+          "english": "A device",
+          "pronunciation": "uhn na-pa-RAY",
+          "audio": "assets/audio/b2/u04/un_appareil.mp3",
+          "note": "On the phone, \"qui est à l'appareil ?\" asks who's calling.",
+          "exampleFrench": "Cet appareil mesure le sommeil.",
+          "exampleEnglish": "This device measures sleep."
+        },
+        {
+          "id": "une-piece",
+          "type": "word",
+          "french": "Une pièce",
+          "english": "A part (of a machine)",
+          "pronunciation": "ewn PYESS",
+          "audio": "assets/audio/b2/u04/une_piece.mp3",
+          "note": "Also a room, a coin and a play! Here, one bit of a machine.",
+          "exampleFrench": "Il manque une pièce.",
+          "exampleEnglish": "There's a part missing."
+        },
+        {
+          "id": "appuyer",
+          "type": "word",
+          "french": "Appuyer sur",
+          "english": "To press",
+          "verb": "appuyer",
+          "pronunciation": "ah-pwee-YAY SEWR",
+          "audio": "assets/audio/b2/u04/appuyer_sur.mp3",
+          "note": "J'appuie, with an i. Appuyez sur le bouton.",
+          "exampleFrench": "Appuie sur le bouton rouge.",
+          "exampleEnglish": "Press the red button."
+        },
+        {
+          "id": "allumer",
+          "type": "word",
+          "french": "Allumer",
+          "english": "To switch on",
+          "verb": "allumer",
+          "pronunciation": "ah-lew-MAY",
+          "audio": "assets/audio/b2/u04/allumer.mp3",
+          "note": "A lamp or the TV. Its opposite is éteindre, which you know.",
+          "exampleFrench": "J'ai allumé la lampe.",
+          "exampleEnglish": "I switched on the lamp."
+        },
+        {
+          "id": "concevoir",
+          "type": "word",
+          "french": "Concevoir",
+          "english": "To design",
+          "verb": "concevoir",
+          "pronunciation": "kohn-suh-VWAR",
+          "audio": "assets/audio/b2/u04/concevoir.mp3",
+          "note": "Like recevoir: je conçois, j'ai conçu.",
+          "exampleFrench": "Elle conçoit des robots.",
+          "exampleEnglish": "She designs robots."
+        },
+        {
+          "id": "mettre-au-point",
+          "type": "phrase",
+          "french": "Mettre au point",
+          "english": "To develop / To perfect",
+          "verb": "mettre",
+          "pronunciation": "metr oh PWAN",
+          "audio": "assets/audio/b2/u04/mettre_au_point.mp3",
+          "note": "Until it works. Une mise au point is a clarification.",
+          "exampleFrench": "Ils ont mis au point un nouveau vaccin.",
+          "exampleEnglish": "They developed a new vaccine."
+        },
+        {
+          "id": "automatique",
+          "type": "word",
+          "french": "Automatique",
+          "english": "Automatic",
+          "pronunciation": "oh-toh-ma-TEEK",
+          "audio": "assets/audio/b2/u04/automatique.mp3",
+          "note": "The adverb is automatiquement.",
+          "exampleFrench": "La porte est automatique.",
+          "exampleEnglish": "The door is automatic."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u04-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un chercheur": "A researcher",
+            "Prouver": "To prove",
+            "Tester": "To test",
+            "Une hypothèse": "A hypothesis",
+            "Une étude": "A study",
+            "Éteindre": "To switch off"
+          }
+        },
+        {
+          "id": "b2-u04-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What happened after the experiment?",
+          "french": "Les résultats étaient si bons que les chercheurs ont refait l'expérience, pour être sûrs.",
+          "answer": "They did it again",
+          "options": [
+            "They went home",
+            "They stopped",
+            "They did it again"
+          ],
+          "itemId": "un-resultat",
+          "audio": "assets/audio/b2/u04/les_resultats_etaient_si_bons_que_les_chercheurs_ont_refait.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il a dit qu'il testera la machine la semaine d'après.",
+          "answer": "Il a dit qu'il testerait la machine la semaine d'après.",
+          "options": [
+            "testez",
+            "testerait",
+            "testerai"
+          ],
+          "why": "\"Je testerai\", told later, becomes il testerait.",
+          "itemId": "tester"
+        },
+        {
+          "id": "b2-u04-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Appuie sur le bouton, et la lumière s'allume.\" What do you do with your finger?",
+          "answer": "Press",
+          "options": [
+            "Press",
+            "Turn",
+            "Pull"
+          ],
+          "itemId": "appuyer"
+        },
+        {
+          "id": "b2-u04-l2-e5",
+          "type": "wordCard",
+          "itemId": "avec-lequel"
+        },
+        {
+          "id": "b2-u04-l2-e6",
+          "type": "shadowing",
+          "french": "L'outil avec lequel je travaille",
+          "itemId": "avec-lequel",
+          "audio": "assets/audio/b2/u04/loutil_avec_lequel_je_travaille.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e7",
+          "type": "wordCard",
+          "itemId": "auquel"
+        },
+        {
+          "id": "b2-u04-l2-e8",
+          "type": "wordCard",
+          "itemId": "grace-auquel"
+        },
+        {
+          "id": "b2-u04-l2-e9",
+          "type": "shadowing",
+          "french": "Grâce auquel",
+          "itemId": "grace-auquel",
+          "audio": "assets/audio/b2/u04/grace_auquel.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e10",
+          "type": "wordCard",
+          "itemId": "un-appareil"
+        },
+        {
+          "id": "b2-u04-l2-e11",
+          "type": "wordCard",
+          "itemId": "une-piece"
+        },
+        {
+          "id": "b2-u04-l2-e12",
+          "type": "shadowing",
+          "french": "Une pièce",
+          "itemId": "une-piece",
+          "audio": "assets/audio/b2/u04/une_piece.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e13",
+          "type": "wordCard",
+          "itemId": "appuyer"
+        },
+        {
+          "id": "b2-u04-l2-e14",
+          "type": "wordCard",
+          "itemId": "allumer"
+        },
+        {
+          "id": "b2-u04-l2-e15",
+          "type": "shadowing",
+          "french": "Allumer",
+          "itemId": "allumer",
+          "audio": "assets/audio/b2/u04/allumer.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e16",
+          "type": "wordCard",
+          "itemId": "concevoir"
+        },
+        {
+          "id": "b2-u04-l2-e17",
+          "type": "wordCard",
+          "itemId": "mettre-au-point"
+        },
+        {
+          "id": "b2-u04-l2-e18",
+          "type": "shadowing",
+          "french": "Mettre au point",
+          "itemId": "mettre-au-point",
+          "audio": "assets/audio/b2/u04/mettre_au_point.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e19",
+          "type": "wordCard",
+          "itemId": "automatique"
+        },
+        {
+          "id": "b2-u04-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is this machine for?",
+          "french": "C'est une machine dans laquelle on met du plastique et de laquelle sortent des chaises !",
+          "answer": "Making chairs from plastic",
+          "options": [
+            "Making chairs from plastic",
+            "Breaking plastic",
+            "Washing chairs"
+          ],
+          "itemId": "avec-lequel",
+          "audio": "assets/audio/b2/u04/cest_une_machine_dans_laquelle_on_met_du_plastique_et_de_laquelle.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un appareil": "A device",
+            "Une pièce": "A part",
+            "Allumer": "To switch on",
+            "Concevoir": "To design",
+            "Appuyer sur": "To press"
+          }
+        },
+        {
+          "id": "b2-u04-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Le stylo avec lequel j'écris",
+          "options": [
+            "Le stylo avec que j'écris",
+            "Le stylo avec laquelle j'écris",
+            "Le stylo avec lequel j'écris"
+          ],
+          "itemId": "avec-lequel"
+        },
+        {
+          "id": "b2-u04-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did nobody think of?",
+          "french": "La batterie ! C'est un problème auquel personne n'avait pensé.",
+          "answer": "The battery",
+          "options": [
+            "The battery",
+            "The colour",
+            "The price"
+          ],
+          "itemId": "auquel",
+          "audio": "assets/audio/b2/u04/la_batterie_cest_un_probleme_auquel_personne_navait_pense.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "The engineers have worked for ten years, and now it works. What have they done?",
+          "answer": "Ils l'ont mis au point.",
+          "options": [
+            "Ils l'ont soupçonné.",
+            "Ils l'ont mis au point.",
+            "Ils l'ont éteint."
+          ],
+          "itemId": "mettre-au-point"
+        },
+        {
+          "id": "b2-u04-l2-e25",
+          "type": "match",
+          "prompt": "Match the word to the pronoun.",
+          "pairs": {
+            "Un outil": "avec lequel",
+            "Une machine": "avec laquelle",
+            "Des outils": "avec lesquels",
+            "Une amie": "avec qui"
+          },
+          "itemId": "avec-lequel"
+        },
+        {
+          "id": "b2-u04-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why doesn't the washing machine work?",
+          "french": "Le technicien est passé : il manque une petite pièce, on l'attend de Lyon.",
+          "answer": "A part is missing",
+          "options": [
+            "It's switched off",
+            "It's too old",
+            "A part is missing"
+          ],
+          "itemId": "une-piece",
+          "audio": "assets/audio/b2/u04/le_technicien_est_passe_il_manque_une_petite_piece_on_lattend_de_lyon.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Concevoir",
+            "Allumer",
+            "Appuyer",
+            "Automatique"
+          ],
+          "answer": "Automatique",
+          "why": "The others are verbs.",
+          "itemId": "automatique"
+        },
+        {
+          "id": "b2-u04-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Voici le vélo grâce auquel j'ai gagné.\" What helped the person win?",
+          "answer": "The bike",
+          "options": [
+            "The weather",
+            "The team",
+            "The bike"
+          ],
+          "itemId": "grace-auquel"
+        },
+        {
+          "id": "b2-u04-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does Amina do?",
+          "french": "Amina est ingénieure. Elle conçoit des appareils pour les personnes aveugles.",
+          "answer": "Designs devices for blind people",
+          "options": [
+            "Teaches children",
+            "Repairs phones",
+            "Designs devices for blind people"
+          ],
+          "itemId": "concevoir",
+          "audio": "assets/audio/b2/u04/amina_est_ingenieure_elle_concoit_des_appareils_pour_les_personnes.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e30",
+          "type": "fillGap",
+          "prompt": "C'est le projet ___ je travaille.",
+          "answer": "sur lequel",
+          "options": [
+            "auquel",
+            "sur lequel",
+            "que"
+          ],
+          "itemId": "avec-lequel"
+        },
+        {
+          "id": "b2-u04-l2-e31",
+          "type": "buildSentence",
+          "english": "It's a question I hadn't thought of.",
+          "tiles": [
+            "n'avais",
+            "question",
+            "à",
+            "laquelle",
+            "je",
+            "une",
+            "c'est",
+            "pensé",
+            "pas"
+          ],
+          "answer": "C'est une question à laquelle je n'avais pas pensé.",
+          "itemId": "auquel"
+        },
+        {
+          "id": "b2-u04-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est la machine avec lequel il travaille.",
+          "answer": "C'est la machine avec laquelle il travaille.",
+          "options": [
+            "laquelle",
+            "lesquels",
+            "quelle"
+          ],
+          "why": "Machine is feminine: laquelle.",
+          "itemId": "avec-lequel"
+        },
+        {
+          "id": "b2-u04-l2-e33",
+          "type": "fillGap",
+          "prompt": "___ la lumière, on ne voit rien !",
+          "answer": "Allume",
+          "options": [
+            "Allume",
+            "Appuie",
+            "Éteins"
+          ],
+          "itemId": "allumer"
+        },
+        {
+          "id": "b2-u04-l2-e34",
+          "type": "translate",
+          "english": "Press the red button. (to a friend)",
+          "answer": "Appuie sur le bouton rouge.",
+          "itemId": "appuyer"
+        },
+        {
+          "id": "b2-u04-l2-e35",
+          "type": "buildSentence",
+          "english": "This device switches off in an automatic way.",
+          "tiles": [
+            "de",
+            "façon",
+            "automatique",
+            "appareil",
+            "s'éteint",
+            "cet"
+          ],
+          "answer": "Cet appareil s'éteint de façon automatique.",
+          "itemId": "automatique"
+        },
+        {
+          "id": "b2-u04-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils ont conçu et mettre au point ce robot.",
+          "answer": "Ils ont conçu et mis au point ce robot.",
+          "options": [
+            "met",
+            "mettez",
+            "mis"
+          ],
+          "why": "After ont, use the past form: mis au point.",
+          "itemId": "mettre-au-point"
+        },
+        {
+          "id": "b2-u04-l2-e37",
+          "type": "fillGap",
+          "prompt": "J'ai démonté la radio, et maintenant il me reste une ___.",
+          "answer": "pièce",
+          "options": [
+            "étude",
+            "pièce",
+            "lampe"
+          ],
+          "itemId": "une-piece"
+        },
+        {
+          "id": "b2-u04-l2-e38",
+          "type": "buildSentence",
+          "english": "Here is the discovery thanks to which she became famous.",
+          "tiles": [
+            "voici",
+            "est",
+            "grâce",
+            "célèbre",
+            "la",
+            "à",
+            "découverte",
+            "devenue",
+            "elle",
+            "laquelle"
+          ],
+          "answer": "Voici la découverte grâce à laquelle elle est devenue célèbre.",
+          "itemId": "grace-auquel"
+        },
+        {
+          "id": "b2-u04-l2-e39",
+          "type": "translate",
+          "english": "She designs robots.",
+          "answer": "Elle conçoit des robots.",
+          "itemId": "concevoir"
+        },
+        {
+          "id": "b2-u04-l2-e40",
+          "type": "dictation",
+          "answer": "Cet appareil est complètement automatique.",
+          "itemId": "un-appareil",
+          "audio": "assets/audio/b2/u04/cet_appareil_est_completement_automatique.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Voici l'appareil grâce auquel je dors mieux.",
+          "itemId": "grace-auquel",
+          "audio": "assets/audio/b2/u04/voici_lappareil_grace_auquel_je_dors_mieux.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e42",
+          "type": "sayIt",
+          "english": "There's a part missing.",
+          "answer": "Il manque une pièce.",
+          "itemId": "une-piece"
+        },
+        {
+          "id": "b2-u04-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un détail auquel il faut penser.",
+          "itemId": "auquel",
+          "audio": "assets/audio/b2/u04/cest_un_detail_auquel_il_faut_penser.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e44",
+          "type": "sayIt",
+          "english": "I switched on the lamp.",
+          "answer": "J'ai allumé la lampe.",
+          "alsoCorrect": [
+            "J'ai allumé la lumière."
+          ],
+          "itemId": "allumer"
+        },
+        {
+          "id": "b2-u04-l2-e45",
+          "type": "sayIt",
+          "english": "It's the tool I work with.",
+          "answer": "C'est l'outil avec lequel je travaille.",
+          "itemId": "avec-lequel"
+        },
+        {
+          "id": "b2-u04-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qui a conçu cet appareil ?",
+          "itemId": "concevoir",
+          "audio": "assets/audio/b2/u04/qui_a_concu_cet_appareil.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e47",
+          "type": "sayIt",
+          "english": "They developed a new vaccine. (use mettre au point)",
+          "answer": "Ils ont mis au point un nouveau vaccin.",
+          "alsoCorrect": [
+            "Elles ont mis au point un nouveau vaccin."
+          ],
+          "itemId": "mettre-au-point"
+        },
+        {
+          "id": "b2-u04-l2-e48",
+          "type": "sayIt",
+          "english": "Describe a machine you use each day: how you switch it on, what it does, what you'd change.",
+          "answer": "C'est un appareil avec lequel… On appuie sur…",
+          "itemId": "automatique"
+        },
+        {
+          "id": "b2-u04-l2-e49",
+          "type": "dictation",
+          "answer": "N'appuyez sur aucun bouton !",
+          "itemId": "appuyer",
+          "audio": "assets/audio/b2/u04/nappuyez_sur_aucun_bouton.mp3"
+        },
+        {
+          "id": "b2-u04-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "On the phone, you hear \"Qui est à l'appareil ?\" What do they want?",
+          "answer": "Your name",
+          "options": [
+            "Your device",
+            "Your name",
+            "The time"
+          ],
+          "itemId": "un-appareil"
+        },
+        {
+          "id": "b2-u04-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "L'outil avec lequel je travaille": "The tool I work with",
+            "Le projet auquel je pense": "The project I'm thinking of",
+            "Grâce auquel": "Thanks to which",
+            "Un appareil": "A device",
+            "Appuyer sur": "To press",
+            "Allumer": "To switch on",
+            "Mettre au point": "To develop",
+            "Automatique": "Automatic"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u04-l3",
+      "title": "Your data",
+      "topic": "Computers and AI",
+      "outcome": "You can talk about data, artificial intelligence and what it changes.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "les-donnees",
+          "type": "word",
+          "french": "Les données",
+          "english": "Data",
+          "pronunciation": "lay do-NAY",
+          "audio": "assets/audio/b2/u04/les_donnees.mp3",
+          "note": "Always plural in French here. From donner: what is given.",
+          "exampleFrench": "Où vont nos données ?",
+          "exampleEnglish": "Where does our data go?"
+        },
+        {
+          "id": "lintelligence-artificielle",
+          "type": "phrase",
+          "french": "L'intelligence artificielle",
+          "english": "Artificial intelligence",
+          "pronunciation": "lan-teh-lee-ZHAHNSS ar-tee-fee-SYEL",
+          "audio": "assets/audio/b2/u04/lintelligence_artificielle.mp3",
+          "note": "Shortened to l'IA, said \"ee-ah\".",
+          "exampleFrench": "L'intelligence artificielle change notre travail.",
+          "exampleEnglish": "Artificial intelligence is changing our work."
+        },
+        {
+          "id": "un-logiciel",
+          "type": "word",
+          "french": "Un logiciel",
+          "english": "A piece of software",
+          "pronunciation": "uhn lo-zhee-SYEL",
+          "audio": "assets/audio/b2/u04/un_logiciel.mp3",
+          "note": "On a phone, it's une application, or une appli.",
+          "exampleFrench": "Ce logiciel traduit tout.",
+          "exampleEnglish": "This software translates everything."
+        },
+        {
+          "id": "telecharger",
+          "type": "word",
+          "french": "Télécharger",
+          "english": "To download",
+          "verb": "télécharger",
+          "pronunciation": "tay-lay-shar-ZHAY",
+          "audio": "assets/audio/b2/u04/telecharger.mp3",
+          "note": "Nous téléchargeons, with an e.",
+          "exampleFrench": "J'ai téléchargé l'application.",
+          "exampleEnglish": "I downloaded the app."
+        },
+        {
+          "id": "pirater",
+          "type": "word",
+          "french": "Pirater",
+          "english": "To hack",
+          "verb": "pirater",
+          "pronunciation": "pee-ra-TAY",
+          "audio": "assets/audio/b2/u04/pirater.mp3",
+          "note": "From un pirate. Also to copy films illegally.",
+          "exampleFrench": "On a piraté mon compte.",
+          "exampleEnglish": "My account was hacked."
+        },
+        {
+          "id": "surveiller",
+          "type": "word",
+          "french": "Surveiller",
+          "english": "To watch / To monitor",
+          "verb": "surveiller",
+          "pronunciation": "sewr-veh-YAY",
+          "audio": "assets/audio/b2/u04/surveiller.mp3",
+          "note": "A child in the park, or a whole street with cameras.",
+          "exampleFrench": "Des caméras surveillent la rue.",
+          "exampleEnglish": "Cameras monitor the street."
+        },
+        {
+          "id": "si-bien-que",
+          "type": "phrase",
+          "french": "Si bien que",
+          "english": "So (as a result)",
+          "pronunciation": "see BYAN kuh",
+          "audio": "assets/audio/b2/u04/si_bien_que.mp3",
+          "note": "A result, and the normal form follows. More written than donc.",
+          "exampleFrench": "Il a plu, si bien que le match a été annulé.",
+          "exampleEnglish": "It rained, so the match was cancelled."
+        },
+        {
+          "id": "a-distance",
+          "type": "phrase",
+          "french": "À distance",
+          "english": "Remotely",
+          "pronunciation": "ah dees-TAHNSS",
+          "audio": "assets/audio/b2/u04/a_distance.mp3",
+          "note": "Le travail à distance is also called le télétravail.",
+          "exampleFrench": "Je travaille à distance.",
+          "exampleEnglish": "I work remotely."
+        },
+        {
+          "id": "un-moteur-de-recherche",
+          "type": "phrase",
+          "french": "Un moteur de recherche",
+          "english": "A search engine",
+          "pronunciation": "uhn mo-TUHR duh ruh-SHEHRSH",
+          "audio": "assets/audio/b2/u04/un_moteur_de_recherche.mp3",
+          "note": "Un moteur is an engine, like in a car.",
+          "exampleFrench": "Quel moteur de recherche utilises-tu ?",
+          "exampleEnglish": "Which search engine do you use?"
+        },
+        {
+          "id": "depasse",
+          "type": "word",
+          "french": "Dépassé",
+          "english": "Out of date",
+          "pronunciation": "day-pa-SAY",
+          "audio": "assets/audio/b2/u04/depasse.mp3",
+          "note": "\"Overtaken\", like a car on the road. For an idea or a machine.",
+          "exampleFrench": "Ce modèle est déjà dépassé.",
+          "exampleEnglish": "This model is already out of date."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u04-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un appareil": "A device",
+            "Allumer": "To switch on",
+            "Concevoir": "To design",
+            "Une pièce": "A part",
+            "La recherche": "Research",
+            "Un résultat": "A result"
+          }
+        },
+        {
+          "id": "b2-u04-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is special about this pen?",
+          "french": "C'est le stylo avec lequel mon grand-père a écrit toutes ses lettres d'amour.",
+          "answer": "Grandfather's love letters",
+          "options": [
+            "Grandfather's love letters",
+            "It's automatic",
+            "It's worth a lot"
+          ],
+          "itemId": "avec-lequel",
+          "audio": "assets/audio/b2/u04/cest_le_stylo_avec_lequel_mon_grand_pere_a_ecrit_toutes_ses_lettres.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e3",
+          "type": "fillGap",
+          "prompt": "C'est un risque ___ il faut penser.",
+          "answer": "auquel",
+          "options": [
+            "auquel",
+            "dont",
+            "que"
+          ],
+          "itemId": "auquel"
+        },
+        {
+          "id": "b2-u04-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Quelqu'un a piraté mon compte !\" What happened?",
+          "answer": "Someone got into it",
+          "options": [
+            "Someone closed it by mistake",
+            "Someone got into it",
+            "Someone paid into it"
+          ],
+          "itemId": "pirater"
+        },
+        {
+          "id": "b2-u04-l3-e5",
+          "type": "wordCard",
+          "itemId": "les-donnees"
+        },
+        {
+          "id": "b2-u04-l3-e6",
+          "type": "shadowing",
+          "french": "Les données",
+          "itemId": "les-donnees",
+          "audio": "assets/audio/b2/u04/les_donnees.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e7",
+          "type": "wordCard",
+          "itemId": "lintelligence-artificielle"
+        },
+        {
+          "id": "b2-u04-l3-e8",
+          "type": "wordCard",
+          "itemId": "un-logiciel"
+        },
+        {
+          "id": "b2-u04-l3-e9",
+          "type": "shadowing",
+          "french": "Un logiciel",
+          "itemId": "un-logiciel",
+          "audio": "assets/audio/b2/u04/un_logiciel.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e10",
+          "type": "wordCard",
+          "itemId": "telecharger"
+        },
+        {
+          "id": "b2-u04-l3-e11",
+          "type": "wordCard",
+          "itemId": "pirater"
+        },
+        {
+          "id": "b2-u04-l3-e12",
+          "type": "shadowing",
+          "french": "Pirater",
+          "itemId": "pirater",
+          "audio": "assets/audio/b2/u04/pirater.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e13",
+          "type": "wordCard",
+          "itemId": "surveiller"
+        },
+        {
+          "id": "b2-u04-l3-e14",
+          "type": "wordCard",
+          "itemId": "si-bien-que"
+        },
+        {
+          "id": "b2-u04-l3-e15",
+          "type": "shadowing",
+          "french": "Si bien que",
+          "itemId": "si-bien-que",
+          "audio": "assets/audio/b2/u04/si_bien_que.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e16",
+          "type": "wordCard",
+          "itemId": "a-distance"
+        },
+        {
+          "id": "b2-u04-l3-e17",
+          "type": "wordCard",
+          "itemId": "un-moteur-de-recherche"
+        },
+        {
+          "id": "b2-u04-l3-e18",
+          "type": "shadowing",
+          "french": "Un moteur de recherche",
+          "itemId": "un-moteur-de-recherche",
+          "audio": "assets/audio/b2/u04/un_moteur_de_recherche.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e19",
+          "type": "wordCard",
+          "itemId": "depasse"
+        },
+        {
+          "id": "b2-u04-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she worry about?",
+          "french": "Cette appli est gratuite, mais que font-ils de mes données ? C'est ça qui m'inquiète.",
+          "answer": "Her data",
+          "options": [
+            "The language",
+            "Her data",
+            "The price"
+          ],
+          "itemId": "les-donnees",
+          "audio": "assets/audio/b2/u04/cette_appli_est_gratuite_mais_que_font_ils_de_mes_donnees_cest_ca_qui.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Pirater": "To hack",
+            "Télécharger": "To download",
+            "Surveiller": "To watch, to monitor",
+            "Un logiciel": "A piece of software",
+            "À distance": "Remotely"
+          }
+        },
+        {
+          "id": "b2-u04-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Your phone is ten years old, and no app works on it any more. What is it?",
+          "answer": "Dépassé",
+          "options": [
+            "Dépassé",
+            "Artificiel",
+            "Automatique"
+          ],
+          "itemId": "depasse"
+        },
+        {
+          "id": "b2-u04-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why did they lose a day's work?",
+          "french": "Le logiciel a planté, si bien qu'on a tout perdu et tout recommencé.",
+          "answer": "The software crashed",
+          "options": [
+            "The software crashed",
+            "They went home",
+            "Someone hacked them"
+          ],
+          "itemId": "si-bien-que",
+          "audio": "assets/audio/b2/u04/le_logiciel_a_plante_si_bien_quon_a_tout_perdu_et_tout_recommence.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Mon médecin est à Lyon, je suis à Dakar, et il me soigne.\" How does he do it?",
+          "answer": "À distance",
+          "options": [
+            "Sans données",
+            "En marchant",
+            "À distance"
+          ],
+          "itemId": "a-distance"
+        },
+        {
+          "id": "b2-u04-l3-e25",
+          "type": "match",
+          "prompt": "Match the word to an example.",
+          "pairs": {
+            "Un moteur de recherche": "on y tape une question",
+            "Un logiciel": "on y écrit un texte",
+            "Un mot de passe": "on le garde secret"
+          },
+          "itemId": "un-moteur-de-recherche"
+        },
+        {
+          "id": "b2-u04-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What can this program do?",
+          "french": "Grâce à l'intelligence artificielle, le programme reconnaît une maladie sur une simple photo.",
+          "answer": "Spot a disease in a photo",
+          "options": [
+            "Take photos",
+            "Cure a disease",
+            "Spot a disease in a photo"
+          ],
+          "itemId": "lintelligence-artificielle",
+          "audio": "assets/audio/b2/u04/grace_a_lintelligence_artificielle_le_programme_reconnait_une_maladie.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Télécharger",
+            "Pirater",
+            "Surveiller",
+            "Les données"
+          ],
+          "answer": "Les données",
+          "why": "The others are verbs.",
+          "itemId": "les-donnees"
+        },
+        {
+          "id": "b2-u04-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "There are cameras at every corner. What does the town do?",
+          "answer": "Elle surveille les rues.",
+          "options": [
+            "Elle surveille les rues.",
+            "Elle télécharge les rues.",
+            "Elle pirate les rues."
+          ],
+          "itemId": "surveiller"
+        },
+        {
+          "id": "b2-u04-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What must he do first?",
+          "french": "Pour lire le document, il faut d'abord télécharger le logiciel, c'est gratuit.",
+          "answer": "Download something",
+          "options": [
+            "Call someone",
+            "Pay",
+            "Download something"
+          ],
+          "itemId": "telecharger",
+          "audio": "assets/audio/b2/u04/pour_lire_le_document_il_faut_dabord_telecharger_le_logiciel_cest.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e30",
+          "type": "fillGap",
+          "prompt": "Vos ___ personnelles ne seront pas vendues.",
+          "answer": "données",
+          "options": [
+            "logiciels",
+            "données",
+            "distances"
+          ],
+          "itemId": "les-donnees"
+        },
+        {
+          "id": "b2-u04-l3-e31",
+          "type": "buildSentence",
+          "english": "Artificial intelligence will replace some jobs and create others.",
+          "tiles": [
+            "d'autres",
+            "métiers",
+            "artificielle",
+            "certains",
+            "créera",
+            "remplacera",
+            "l'intelligence",
+            "et",
+            "en"
+          ],
+          "answer": "L'intelligence artificielle remplacera certains métiers et en créera d'autres.",
+          "itemId": "lintelligence-artificielle"
+        },
+        {
+          "id": "b2-u04-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'ai télécharger la nouvelle version.",
+          "answer": "J'ai téléchargé la nouvelle version.",
+          "options": [
+            "téléchargez",
+            "téléchargé",
+            "télécharge"
+          ],
+          "why": "After ai, use the past form: téléchargé. It sounds the same.",
+          "itemId": "telecharger"
+        },
+        {
+          "id": "b2-u04-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il y avait une panne, ___ tout le monde est rentré chez soi.",
+          "answer": "si bien que",
+          "options": [
+            "si bien que",
+            "bien que",
+            "à moins que"
+          ],
+          "itemId": "si-bien-que"
+        },
+        {
+          "id": "b2-u04-l3-e34",
+          "type": "translate",
+          "english": "My account was hacked. (use on)",
+          "answer": "On a piraté mon compte.",
+          "itemId": "pirater"
+        },
+        {
+          "id": "b2-u04-l3-e35",
+          "type": "buildSentence",
+          "english": "Since last year, half of the team works remotely.",
+          "tiles": [
+            "distance",
+            "la",
+            "depuis",
+            "l'équipe",
+            "de",
+            "travaille",
+            "à",
+            "l'année",
+            "moitié",
+            "dernière"
+          ],
+          "answer": "Depuis l'année dernière, la moitié de l'équipe travaille à distance.",
+          "alsoCorrect": [
+            "La moitié de l'équipe travaille à distance depuis l'année dernière."
+          ],
+          "itemId": "a-distance"
+        },
+        {
+          "id": "b2-u04-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les parents surveille leurs enfants.",
+          "answer": "Les parents surveillent leurs enfants.",
+          "options": [
+            "surveillent",
+            "surveiller",
+            "surveilles"
+          ],
+          "why": "Several people: ils surveillent. It sounds the same.",
+          "itemId": "surveiller"
+        },
+        {
+          "id": "b2-u04-l3-e37",
+          "type": "fillGap",
+          "prompt": "Tape ta question dans un ___ de recherche.",
+          "answer": "moteur",
+          "options": [
+            "bouton",
+            "moteur",
+            "logiciel"
+          ],
+          "itemId": "un-moteur-de-recherche"
+        },
+        {
+          "id": "b2-u04-l3-e38",
+          "type": "buildSentence",
+          "english": "This software translates your words while you speak.",
+          "tiles": [
+            "logiciel",
+            "traduit",
+            "ce",
+            "pendant",
+            "parlez",
+            "vous",
+            "que",
+            "vos",
+            "mots"
+          ],
+          "answer": "Ce logiciel traduit vos mots pendant que vous parlez.",
+          "alsoCorrect": [
+            "Pendant que vous parlez, ce logiciel traduit vos mots."
+          ],
+          "itemId": "un-logiciel"
+        },
+        {
+          "id": "b2-u04-l3-e39",
+          "type": "translate",
+          "english": "This model is already out of date.",
+          "answer": "Ce modèle est déjà dépassé.",
+          "itemId": "depasse"
+        },
+        {
+          "id": "b2-u04-l3-e40",
+          "type": "dictation",
+          "answer": "Personne ne lit la page sur les données.",
+          "itemId": "les-donnees",
+          "audio": "assets/audio/b2/u04/personne_ne_lit_la_page_sur_les_donnees.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a changé de mot de passe, si bien que plus rien ne marche.",
+          "itemId": "si-bien-que",
+          "audio": "assets/audio/b2/u04/il_a_change_de_mot_de_passe_si_bien_que_plus_rien_ne_marche.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e42",
+          "type": "sayIt",
+          "english": "I work remotely.",
+          "answer": "Je travaille à distance.",
+          "alsoCorrect": [
+            "Je fais du télétravail."
+          ],
+          "itemId": "a-distance"
+        },
+        {
+          "id": "b2-u04-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce moteur de recherche surveille tout ce que je tape.",
+          "itemId": "un-moteur-de-recherche",
+          "audio": "assets/audio/b2/u04/ce_moteur_de_recherche_surveille_tout_ce_que_je_tape.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e44",
+          "type": "sayIt",
+          "english": "I downloaded the app.",
+          "answer": "J'ai téléchargé l'application.",
+          "alsoCorrect": [
+            "J'ai téléchargé l'appli."
+          ],
+          "itemId": "telecharger"
+        },
+        {
+          "id": "b2-u04-l3-e45",
+          "type": "sayIt",
+          "english": "Where does our data go?",
+          "answer": "Où vont nos données ?",
+          "itemId": "les-donnees"
+        },
+        {
+          "id": "b2-u04-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les idées aussi peuvent être dépassées.",
+          "itemId": "depasse",
+          "audio": "assets/audio/b2/u04/les_idees_aussi_peuvent_etre_depassees.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e47",
+          "type": "sayIt",
+          "english": "Someone hacked my account.",
+          "answer": "Quelqu'un a piraté mon compte.",
+          "alsoCorrect": [
+            "On a piraté mon compte."
+          ],
+          "itemId": "pirater"
+        },
+        {
+          "id": "b2-u04-l3-e48",
+          "type": "sayIt",
+          "english": "Does artificial intelligence worry you or excite you? Explain, with an example.",
+          "answer": "Ce qui m'inquiète, c'est… D'un autre côté…",
+          "itemId": "lintelligence-artificielle"
+        },
+        {
+          "id": "b2-u04-l3-e49",
+          "type": "dictation",
+          "answer": "Des caméras surveillent l'entrée.",
+          "itemId": "surveiller",
+          "audio": "assets/audio/b2/u04/des_cameras_surveillent_lentree.mp3"
+        },
+        {
+          "id": "b2-u04-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai été dépassé par les événements.\" How does the person feel?",
+          "answer": "It was all too much",
+          "options": [
+            "Everything was calm",
+            "It was all too much",
+            "They were very fast"
+          ],
+          "itemId": "depasse"
+        },
+        {
+          "id": "b2-u04-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Les données": "Data",
+            "L'intelligence artificielle": "Artificial intelligence",
+            "Un logiciel": "A piece of software",
+            "Pirater": "To hack",
+            "Surveiller": "To watch, to monitor",
+            "Si bien que": "So, as a result",
+            "Un moteur de recherche": "A search engine",
+            "Dépassé": "Out of date"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u04-l4",
+      "title": "By then, we'll have…",
+      "topic": "Progress and risk",
+      "outcome": "You can look ahead with j'aurai fini, and weigh up progress and risk.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jaurai-fini",
+          "type": "grammar",
+          "french": "J'aurai fini",
+          "english": "I will have finished",
+          "verb": "finir",
+          "pronunciation": "zhoh-ray fee-NEE",
+          "audio": "assets/audio/b2/u04/jaurai_fini.mp3",
+          "note": "The futur antérieur: the future of avoir or être, then the past form.",
+          "exampleFrench": "J'aurai fini avant midi.",
+          "exampleEnglish": "I'll have finished before noon."
+        },
+        {
+          "id": "quand-tu-seras-parti",
+          "type": "grammar",
+          "french": "Quand tu seras parti",
+          "english": "When you've left",
+          "verb": "partir",
+          "pronunciation": "kahn tew suh-rah par-TEE",
+          "audio": "assets/audio/b2/u04/quand_tu_seras_parti.mp3",
+          "note": "English says \"when you've left\"; French puts it in the future.",
+          "exampleFrench": "Je rangerai quand tu seras parti.",
+          "exampleEnglish": "I'll tidy up when you've left."
+        },
+        {
+          "id": "dici",
+          "type": "phrase",
+          "french": "D'ici dix ans",
+          "english": "Within ten years / Ten years from now",
+          "pronunciation": "dee-see dee ZAHN",
+          "audio": "assets/audio/b2/u04/dici_dix_ans.mp3",
+          "note": "D'ici and a length of time or a date: d'ici lundi, by Monday.",
+          "exampleFrench": "D'ici dix ans, tout aura changé.",
+          "exampleEnglish": "Within ten years, everything will have changed."
+        },
+        {
+          "id": "le-progres",
+          "type": "word",
+          "french": "Le progrès",
+          "english": "Progress",
+          "pronunciation": "luh pro-GREH",
+          "audio": "assets/audio/b2/u04/le_progres.mp3",
+          "note": "The verb is progresser. Faire des progrès: to make progress.",
+          "exampleFrench": "On n'arrête pas le progrès.",
+          "exampleEnglish": "You can't stop progress."
+        },
+        {
+          "id": "un-risque",
+          "type": "word",
+          "french": "Un risque",
+          "english": "A risk",
+          "pronunciation": "uhn REESK",
+          "audio": "assets/audio/b2/u04/un_risque.mp3",
+          "note": "Courir un risque: to run one, prendre un risque: to take one.",
+          "exampleFrench": "C'est un risque à prendre.",
+          "exampleEnglish": "It's a risk worth taking."
+        },
+        {
+          "id": "une-invention",
+          "type": "word",
+          "french": "Une invention",
+          "english": "An invention",
+          "pronunciation": "ewn nan-vahn-SYOHN",
+          "audio": "assets/audio/b2/u04/une_invention.mp3",
+          "note": "The person is un inventeur or une inventrice.",
+          "exampleFrench": "La roue est une belle invention.",
+          "exampleEnglish": "The wheel is a fine invention."
+        },
+        {
+          "id": "transformer",
+          "type": "word",
+          "french": "Transformer",
+          "english": "To transform",
+          "verb": "transformer",
+          "pronunciation": "trahnss-for-MAY",
+          "audio": "assets/audio/b2/u04/transformer.mp3",
+          "note": "To change completely. Transformer en: to turn into.",
+          "exampleFrench": "Le téléphone a transformé nos vies.",
+          "exampleEnglish": "The phone has transformed our lives."
+        },
+        {
+          "id": "dependre-de",
+          "type": "phrase",
+          "french": "Dépendre de",
+          "english": "To depend on",
+          "verb": "dépendre",
+          "pronunciation": "day-PAHN-druh duh",
+          "audio": "assets/audio/b2/u04/dependre_de.mp3",
+          "note": "You know ça dépend. Je ne veux dépendre de personne.",
+          "exampleFrench": "Tout dépend de la batterie.",
+          "exampleEnglish": "Everything depends on the battery."
+        },
+        {
+          "id": "se-passer-de",
+          "type": "phrase",
+          "french": "Se passer de",
+          "english": "To do without",
+          "verb": "se passer",
+          "pronunciation": "suh pa-SAY duh",
+          "audio": "assets/audio/b2/u04/se_passer_de.mp3",
+          "note": "Nothing to do with ça s'est passé! Here: to live without a thing.",
+          "exampleFrench": "Je peux me passer de télé.",
+          "exampleEnglish": "I can do without TV."
+        },
+        {
+          "id": "a-long-terme",
+          "type": "phrase",
+          "french": "À long terme",
+          "english": "In the long term",
+          "pronunciation": "ah lohn TEHRM",
+          "audio": "assets/audio/b2/u04/a_long_terme.mp3",
+          "note": "The opposite: à court terme.",
+          "exampleFrench": "À long terme, c'est moins cher.",
+          "exampleEnglish": "In the long term, it's cheaper."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u04-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Les données": "Data",
+            "Pirater": "To hack",
+            "Un logiciel": "A piece of software",
+            "À distance": "Remotely",
+            "Surveiller": "To watch, to monitor",
+            "Si bien que": "So, as a result"
+          }
+        },
+        {
+          "id": "b2-u04-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why did he change his phone?",
+          "french": "Mon téléphone était complètement dépassé : la moitié des applis ne marchaient plus.",
+          "answer": "It was too old for the apps",
+          "options": [
+            "It was too old for the apps",
+            "It was stolen",
+            "It was too heavy"
+          ],
+          "itemId": "depasse",
+          "audio": "assets/audio/b2/u04/mon_telephone_etait_completement_depasse_la_moitie_des_applis_ne.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "C'est un sujet auquel je m'intéresser beaucoup.",
+          "answer": "C'est un sujet auquel je m'intéresse beaucoup.",
+          "options": [
+            "m'intéressé",
+            "m'intéresses",
+            "m'intéresse"
+          ],
+          "why": "With je: je m'intéresse.",
+          "itemId": "auquel"
+        },
+        {
+          "id": "b2-u04-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'aurai fini avant midi.\" At noon, how is the work?",
+          "answer": "Finished",
+          "options": [
+            "Not started",
+            "Still going",
+            "Finished"
+          ],
+          "itemId": "jaurai-fini"
+        },
+        {
+          "id": "b2-u04-l4-e5",
+          "type": "wordCard",
+          "itemId": "jaurai-fini"
+        },
+        {
+          "id": "b2-u04-l4-e6",
+          "type": "shadowing",
+          "french": "J'aurai fini",
+          "itemId": "jaurai-fini",
+          "audio": "assets/audio/b2/u04/jaurai_fini.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e7",
+          "type": "wordCard",
+          "itemId": "quand-tu-seras-parti"
+        },
+        {
+          "id": "b2-u04-l4-e8",
+          "type": "wordCard",
+          "itemId": "dici"
+        },
+        {
+          "id": "b2-u04-l4-e9",
+          "type": "shadowing",
+          "french": "D'ici dix ans",
+          "itemId": "dici",
+          "audio": "assets/audio/b2/u04/dici_dix_ans.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e10",
+          "type": "wordCard",
+          "itemId": "le-progres"
+        },
+        {
+          "id": "b2-u04-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-risque"
+        },
+        {
+          "id": "b2-u04-l4-e12",
+          "type": "shadowing",
+          "french": "Un risque",
+          "itemId": "un-risque",
+          "audio": "assets/audio/b2/u04/un_risque.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e13",
+          "type": "wordCard",
+          "itemId": "une-invention"
+        },
+        {
+          "id": "b2-u04-l4-e14",
+          "type": "wordCard",
+          "itemId": "transformer"
+        },
+        {
+          "id": "b2-u04-l4-e15",
+          "type": "shadowing",
+          "french": "Transformer",
+          "itemId": "transformer",
+          "audio": "assets/audio/b2/u04/transformer.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e16",
+          "type": "wordCard",
+          "itemId": "dependre-de"
+        },
+        {
+          "id": "b2-u04-l4-e17",
+          "type": "wordCard",
+          "itemId": "se-passer-de"
+        },
+        {
+          "id": "b2-u04-l4-e18",
+          "type": "shadowing",
+          "french": "Se passer de",
+          "itemId": "se-passer-de",
+          "audio": "assets/audio/b2/u04/se_passer_de.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e19",
+          "type": "wordCard",
+          "itemId": "a-long-terme"
+        },
+        {
+          "id": "b2-u04-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "When will they have a treatment?",
+          "french": "D'après les chercheurs, on aura trouvé un traitement d'ici cinq ans.",
+          "answer": "Within five years",
+          "options": [
+            "Within five years",
+            "Five years ago",
+            "In fifteen years"
+          ],
+          "itemId": "dici",
+          "audio": "assets/audio/b2/u04/dapres_les_chercheurs_on_aura_trouve_un_traitement_dici_cinq_ans.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'aurai fini": "I will have finished",
+            "Le progrès": "Progress",
+            "Un risque": "A risk",
+            "Dépendre de": "To depend on",
+            "Se passer de": "To do without"
+          }
+        },
+        {
+          "id": "b2-u04-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You've lost your phone, and you're perfectly happy. What can you say?",
+          "answer": "Je peux m'en passer.",
+          "options": [
+            "Je le transforme.",
+            "J'en dépends.",
+            "Je peux m'en passer."
+          ],
+          "itemId": "se-passer-de"
+        },
+        {
+          "id": "b2-u04-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "When will she call?",
+          "french": "Je t'appellerai quand les enfants seront couchés, on sera plus tranquilles.",
+          "answer": "Once the children are in bed",
+          "options": [
+            "Once the children are in bed",
+            "Before dinner",
+            "Tomorrow morning"
+          ],
+          "itemId": "quand-tu-seras-parti",
+          "audio": "assets/audio/b2/u04/je_tappellerai_quand_les_enfants_seront_couches_on_sera_plus.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "It costs a lot now, but it will save money for thirty years. When is it a good choice?",
+          "answer": "À long terme",
+          "options": [
+            "À distance",
+            "À court terme",
+            "À long terme"
+          ],
+          "itemId": "a-long-terme"
+        },
+        {
+          "id": "b2-u04-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Un risque": "une sécurité",
+            "Dépendre de": "être libre de",
+            "À long terme": "à court terme",
+            "Transformer": "laisser comme avant"
+          },
+          "itemId": "transformer"
+        },
+        {
+          "id": "b2-u04-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of the electric scooter?",
+          "french": "C'est peut-être une belle invention, mais sur les trottoirs, c'est l'enfer !",
+          "answer": "Good idea, bad on pavements",
+          "options": [
+            "Good idea, bad on pavements",
+            "A perfect idea",
+            "Too slow"
+          ],
+          "itemId": "une-invention",
+          "audio": "assets/audio/b2/u04/cest_peut_etre_une_belle_invention_mais_sur_les_trottoirs_cest_lenfer.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Dépendre",
+            "Transformer",
+            "Se passer",
+            "Le progrès"
+          ],
+          "answer": "Le progrès",
+          "why": "The others are verbs.",
+          "itemId": "le-progres"
+        },
+        {
+          "id": "b2-u04-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Notre village dépend d'une seule usine.\" What happens if it closes?",
+          "answer": "The village is in trouble",
+          "options": [
+            "The village grows",
+            "The village is in trouble",
+            "Nothing changes"
+          ],
+          "itemId": "dependre-de"
+        },
+        {
+          "id": "b2-u04-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she want to do about the danger?",
+          "french": "Je sais que c'est un risque, mais je préfère essayer que regretter.",
+          "answer": "Take it",
+          "options": [
+            "Avoid it",
+            "Report it",
+            "Take it"
+          ],
+          "itemId": "un-risque",
+          "audio": "assets/audio/b2/u04/je_sais_que_cest_un_risque_mais_je_prefere_essayer_que_regretter.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e30",
+          "type": "fillGap",
+          "prompt": "Demain à cette heure-ci, nous ___ arrivés.",
+          "answer": "serons",
+          "options": [
+            "serons",
+            "aurons",
+            "sommes"
+          ],
+          "itemId": "quand-tu-seras-parti"
+        },
+        {
+          "id": "b2-u04-l4-e31",
+          "type": "buildSentence",
+          "english": "Within ten years, robots will have transformed our hospitals.",
+          "tiles": [
+            "les",
+            "ans",
+            "hôpitaux",
+            "dix",
+            "d'ici",
+            "auront",
+            "robots",
+            "transformé",
+            "nos"
+          ],
+          "answer": "D'ici dix ans, les robots auront transformé nos hôpitaux.",
+          "alsoCorrect": [
+            "Les robots auront transformé nos hôpitaux d'ici dix ans."
+          ],
+          "itemId": "dici"
+        },
+        {
+          "id": "b2-u04-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Quand j'aurai finir, je t'appellerai.",
+          "answer": "Quand j'aurai fini, je t'appellerai.",
+          "options": [
+            "finis",
+            "fini",
+            "finit"
+          ],
+          "why": "After aurai, use the past form: fini.",
+          "itemId": "jaurai-fini"
+        },
+        {
+          "id": "b2-u04-l4-e33",
+          "type": "fillGap",
+          "prompt": "Je ne peux pas me ___ de café le matin.",
+          "answer": "passer",
+          "options": [
+            "transformer",
+            "passer",
+            "dépendre"
+          ],
+          "itemId": "se-passer-de"
+        },
+        {
+          "id": "b2-u04-l4-e34",
+          "type": "translate",
+          "english": "Everything depends on you. (to a friend)",
+          "answer": "Tout dépend de toi.",
+          "itemId": "dependre-de"
+        },
+        {
+          "id": "b2-u04-l4-e35",
+          "type": "buildSentence",
+          "english": "You can't stop progress, but you can choose its direction. (use on)",
+          "tiles": [
+            "pas",
+            "progrès",
+            "n'arrête",
+            "on",
+            "direction",
+            "mais",
+            "choisir",
+            "on",
+            "peut",
+            "le",
+            "sa"
+          ],
+          "answer": "On n'arrête pas le progrès, mais on peut choisir sa direction.",
+          "itemId": "le-progres"
+        },
+        {
+          "id": "b2-u04-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils ont transformer l'usine en musée.",
+          "answer": "Ils ont transformé l'usine en musée.",
+          "options": [
+            "transforme",
+            "transformez",
+            "transformé"
+          ],
+          "why": "After ont, use the past form: transformé. It sounds the same.",
+          "itemId": "transformer"
+        },
+        {
+          "id": "b2-u04-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il a pris un gros ___, et il a gagné.",
+          "answer": "risque",
+          "options": [
+            "progrès",
+            "terme",
+            "risque"
+          ],
+          "itemId": "un-risque"
+        },
+        {
+          "id": "b2-u04-l4-e38",
+          "type": "buildSentence",
+          "english": "In the long term, this invention will save energy.",
+          "tiles": [
+            "à",
+            "économisera",
+            "invention",
+            "long",
+            "cette",
+            "l'énergie",
+            "terme",
+            "de"
+          ],
+          "answer": "À long terme, cette invention économisera de l'énergie.",
+          "alsoCorrect": [
+            "Cette invention économisera de l'énergie à long terme."
+          ],
+          "itemId": "a-long-terme"
+        },
+        {
+          "id": "b2-u04-l4-e39",
+          "type": "translate",
+          "english": "It's a fine invention.",
+          "answer": "C'est une belle invention.",
+          "itemId": "une-invention"
+        },
+        {
+          "id": "b2-u04-l4-e40",
+          "type": "dictation",
+          "answer": "D'ici là, nous aurons trouvé une solution.",
+          "itemId": "dici",
+          "audio": "assets/audio/b2/u04/dici_la_nous_aurons_trouve_une_solution.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je sortirai quand tu seras parti.",
+          "itemId": "quand-tu-seras-parti",
+          "audio": "assets/audio/b2/u04/je_sortirai_quand_tu_seras_parti.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e42",
+          "type": "sayIt",
+          "english": "I'll have finished before noon.",
+          "answer": "J'aurai fini avant midi.",
+          "alsoCorrect": [
+            "J'aurai terminé avant midi."
+          ],
+          "itemId": "jaurai-fini"
+        },
+        {
+          "id": "b2-u04-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À long terme, on ne pourra plus s'en passer.",
+          "itemId": "a-long-terme",
+          "audio": "assets/audio/b2/u04/a_long_terme_on_ne_pourra_plus_sen_passer.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e44",
+          "type": "sayIt",
+          "english": "It's a risk worth taking.",
+          "answer": "C'est un risque à prendre.",
+          "itemId": "un-risque"
+        },
+        {
+          "id": "b2-u04-l4-e45",
+          "type": "sayIt",
+          "english": "The phone has transformed our lives.",
+          "answer": "Le téléphone a transformé nos vies.",
+          "alsoCorrect": [
+            "Le téléphone a transformé notre vie."
+          ],
+          "itemId": "transformer"
+        },
+        {
+          "id": "b2-u04-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous dépendons tous de nos appareils.",
+          "itemId": "dependre-de",
+          "audio": "assets/audio/b2/u04/nous_dependons_tous_de_nos_appareils.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e47",
+          "type": "sayIt",
+          "english": "I can do without TV.",
+          "answer": "Je peux me passer de télé.",
+          "alsoCorrect": [
+            "Je peux me passer de la télé."
+          ],
+          "itemId": "se-passer-de"
+        },
+        {
+          "id": "b2-u04-l4-e48",
+          "type": "sayIt",
+          "english": "Where will you be in five years? What will you have done by then?",
+          "answer": "D'ici cinq ans, j'aurai…",
+          "itemId": "dici"
+        },
+        {
+          "id": "b2-u04-l4-e49",
+          "type": "dictation",
+          "answer": "Le progrès n'a pas que des avantages.",
+          "itemId": "le-progres",
+          "audio": "assets/audio/b2/u04/le_progres_na_pas_que_des_avantages.mp3"
+        },
+        {
+          "id": "b2-u04-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"La plus belle invention, c'est la sieste.\" What does this person love?",
+          "answer": "A nap",
+          "options": [
+            "A game",
+            "A nap",
+            "A machine"
+          ],
+          "itemId": "une-invention"
+        },
+        {
+          "id": "b2-u04-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurai fini": "I will have finished",
+            "Quand tu seras parti": "When you've left",
+            "D'ici dix ans": "Within ten years",
+            "Une invention": "An invention",
+            "Transformer": "To transform",
+            "Dépendre de": "To depend on",
+            "Se passer de": "To do without",
+            "À long terme": "In the long term"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u04-l5",
+      "title": "The robot",
+      "outcome": "You can ask how a new technology works and weigh up its risks.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u04-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un appareil": "A device",
+            "Un logiciel": "A piece of software",
+            "Les données": "Data",
+            "Un moteur de recherche": "A search engine",
+            "Un chercheur": "A researcher",
+            "Une étude": "A study",
+            "Le progrès": "Progress",
+            "Une invention": "An invention"
+          }
+        },
+        {
+          "id": "b2-u04-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Who designed the robot?",
+          "french": "Léo a été conçu par des chercheurs de Grenoble, avec des infirmières.",
+          "answer": "Researchers and nurses",
+          "options": [
+            "Researchers and nurses",
+            "A toy company",
+            "Students"
+          ],
+          "itemId": "concevoir",
+          "audio": "assets/audio/b2/u04/leo_a_ete_concu_par_des_chercheurs_de_grenoble_avec_des_infirmieres.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e3",
+          "type": "buildSentence",
+          "english": "It's a device thanks to which nobody will feel alone.",
+          "tiles": [
+            "seul",
+            "un",
+            "personne",
+            "auquel",
+            "grâce",
+            "ne",
+            "appareil",
+            "se",
+            "sentira",
+            "c'est"
+          ],
+          "answer": "C'est un appareil grâce auquel personne ne se sentira seul.",
+          "itemId": "grace-auquel"
+        },
+        {
+          "id": "b2-u04-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les données sera gardées ici.",
+          "answer": "Les données seront gardées ici.",
+          "options": [
+            "seront",
+            "serons",
+            "sera-t-il"
+          ],
+          "why": "Données is plural: elles seront.",
+          "itemId": "les-donnees"
+        },
+        {
+          "id": "b2-u04-l5-e5",
+          "type": "fillGap",
+          "prompt": "Selon une ___, parler le soir aide à dormir.",
+          "answer": "étude",
+          "options": [
+            "invention",
+            "pièce",
+            "étude"
+          ],
+          "itemId": "une-etude"
+        },
+        {
+          "id": "b2-u04-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "You ask \"Et si on le pirate ?\" What are you afraid of?",
+          "answer": "Someone breaking in",
+          "options": [
+            "The price",
+            "The noise",
+            "Someone breaking in"
+          ],
+          "itemId": "pirater"
+        },
+        {
+          "id": "b2-u04-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Allumer": "To switch on",
+            "Appuyer sur": "To press",
+            "Télécharger": "To download",
+            "Tester": "To test",
+            "Prouver": "To prove",
+            "Guérir": "To cure, to recover",
+            "Transformer": "To transform"
+          }
+        },
+        {
+          "id": "b2-u04-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "How does it start?",
+          "french": "Il suffit d'appuyer sur sa main, et Léo s'allume.",
+          "answer": "You press its hand",
+          "options": [
+            "You press its hand",
+            "You call its name",
+            "You wait for the night"
+          ],
+          "itemId": "appuyer",
+          "audio": "assets/audio/b2/u04/il_suffit_dappuyer_sur_sa_main_et_leo_sallume.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e9",
+          "type": "fillGap",
+          "prompt": "C'est une question ___ laquelle nous avons pensé.",
+          "answer": "à",
+          "options": [
+            "à",
+            "sur",
+            "de"
+          ],
+          "itemId": "auquel"
+        },
+        {
+          "id": "b2-u04-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Il manque": "une pièce.",
+            "Tout dépend": "de la batterie.",
+            "On ne peut pas se passer": "des infirmières."
+          },
+          "itemId": "une-piece"
+        },
+        {
+          "id": "b2-u04-l5-e11",
+          "type": "buildSentence",
+          "english": "In the long term, the risk is that people talk only to machines.",
+          "tiles": [
+            "gens",
+            "parlent",
+            "long",
+            "des",
+            "que",
+            "c'est",
+            "à",
+            "risque",
+            "le",
+            "qu'à",
+            "machines",
+            "ne",
+            "terme",
+            "les"
+          ],
+          "answer": "À long terme, le risque, c'est que les gens ne parlent qu'à des machines.",
+          "itemId": "un-risque"
+        },
+        {
+          "id": "b2-u04-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Quand on l'aura tester, on décidera.",
+          "answer": "Quand on l'aura testé, on décidera.",
+          "options": [
+            "testez",
+            "teste",
+            "testé"
+          ],
+          "why": "After aura, use the past form: testé. It sounds the same.",
+          "itemId": "tester"
+        },
+        {
+          "id": "b2-u04-l5-e13",
+          "type": "translate",
+          "english": "Everything is automatic.",
+          "answer": "Tout est automatique.",
+          "itemId": "automatique"
+        },
+        {
+          "id": "b2-u04-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the study not show?",
+          "french": "L'étude ne prouve pas que les robots guérissent la solitude. Elle montre qu'ils font sourire.",
+          "answer": "That robots cure loneliness",
+          "options": [
+            "That robots cure loneliness",
+            "That robots make people smile",
+            "That robots exist"
+          ],
+          "itemId": "guerir",
+          "audio": "assets/audio/b2/u04/letude_ne_prouve_pas_que_les_robots_guerissent_la_solitude_elle.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"D'ici six mois, on aura les résultats\", says Madame Vidal. When?",
+          "answer": "Within six months",
+          "options": [
+            "In six years",
+            "Six months ago",
+            "Within six months"
+          ],
+          "itemId": "dici"
+        },
+        {
+          "id": "b2-u04-l5-e16",
+          "type": "fillGap",
+          "prompt": "Je signerai quand j'___ lu tout le contrat.",
+          "answer": "aurai",
+          "options": [
+            "serai",
+            "aurai",
+            "avais"
+          ],
+          "itemId": "jaurai-fini"
+        },
+        {
+          "id": "b2-u04-l5-e17",
+          "type": "buildSentence",
+          "english": "It's a tool with which the nurses can monitor the residents.",
+          "tiles": [
+            "lequel",
+            "outil",
+            "avec",
+            "un",
+            "c'est",
+            "les",
+            "surveiller",
+            "peuvent",
+            "résidents",
+            "infirmières",
+            "les"
+          ],
+          "answer": "C'est un outil avec lequel les infirmières peuvent surveiller les résidents.",
+          "itemId": "surveiller"
+        },
+        {
+          "id": "b2-u04-l5-e18",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Une hypothèse": "une idée à vérifier",
+            "Un résultat": "ce qu'on trouve à la fin",
+            "Un logiciel": "un programme"
+          },
+          "itemId": "une-hypothese"
+        },
+        {
+          "id": "b2-u04-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il parle quatre langues, si bien de tout le monde le comprend.",
+          "answer": "Il parle quatre langues, si bien que tout le monde le comprend.",
+          "options": [
+            "à",
+            "que",
+            "quoi"
+          ],
+          "why": "The phrase is si bien que.",
+          "itemId": "si-bien-que"
+        },
+        {
+          "id": "b2-u04-l5-e20",
+          "type": "translate",
+          "english": "I can do without it. (use en)",
+          "answer": "Je peux m'en passer.",
+          "itemId": "se-passer-de"
+        },
+        {
+          "id": "b2-u04-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does your grandmother think?",
+          "french": "Moi, je veux bien parler à Léo, mais quand il sera éteint, qui me tiendra la main ?",
+          "answer": "She prefers people",
+          "options": [
+            "She loves machines",
+            "She wants to sleep",
+            "She prefers people"
+          ],
+          "itemId": "quand-tu-seras-parti",
+          "audio": "assets/audio/b2/u04/moi_je_veux_bien_parler_a_leo_mais_quand_il_sera_eteint_qui_me.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Allumer": "éteindre",
+            "À distance": "sur place",
+            "Dépassé": "moderne",
+            "Dépendre de": "se passer de"
+          },
+          "itemId": "depasse"
+        },
+        {
+          "id": "b2-u04-l5-e23",
+          "type": "fillGap",
+          "prompt": "On peut lui parler à ___, depuis son téléphone.",
+          "answer": "distance",
+          "options": [
+            "terme",
+            "distance",
+            "risque"
+          ],
+          "itemId": "a-distance"
+        },
+        {
+          "id": "b2-u04-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Transformer",
+            "La recherche",
+            "Télécharger",
+            "Concevoir"
+          ],
+          "answer": "La recherche",
+          "why": "The others are verbs.",
+          "itemId": "la-recherche"
+        },
+        {
+          "id": "b2-u04-l5-e25",
+          "type": "buildSentence",
+          "english": "Artificial intelligence can't do everything.",
+          "tiles": [
+            "ne",
+            "pas",
+            "l'intelligence",
+            "faire",
+            "tout",
+            "peut",
+            "artificielle"
+          ],
+          "answer": "L'intelligence artificielle ne peut pas tout faire.",
+          "itemId": "lintelligence-artificielle"
+        },
+        {
+          "id": "b2-u04-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"On n'arrête pas le progrès !\" says Madame Vidal, smiling. What does she think?",
+          "answer": "Change is coming anyway",
+          "options": [
+            "Change is coming anyway",
+            "Nothing will change",
+            "Progress must stop"
+          ],
+          "itemId": "le-progres"
+        },
+        {
+          "id": "b2-u04-l5-e27",
+          "type": "dictation",
+          "answer": "On l'a mis au point après deux ans de recherche.",
+          "itemId": "mettre-au-point",
+          "audio": "assets/audio/b2/u04/on_la_mis_au_point_apres_deux_ans_de_recherche.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un problème auquel il faut réfléchir.",
+          "itemId": "auquel",
+          "audio": "assets/audio/b2/u04/cest_un_probleme_auquel_il_faut_reflechir.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e29",
+          "type": "sayIt",
+          "english": "Nothing is proved yet.",
+          "answer": "Rien n'est encore prouvé.",
+          "alsoCorrect": [
+            "Rien n'est prouvé pour l'instant."
+          ],
+          "itemId": "prouver"
+        },
+        {
+          "id": "b2-u04-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Faisons d'abord une expérience d'un mois.",
+          "itemId": "faire-une-experience",
+          "audio": "assets/audio/b2/u04/faisons_dabord_une_experience_dun_mois.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e31",
+          "type": "sayIt",
+          "english": "It depends on the results.",
+          "answer": "Ça dépend des résultats.",
+          "alsoCorrect": [
+            "Cela dépend des résultats."
+          ],
+          "itemId": "dependre-de"
+        },
+        {
+          "id": "b2-u04-l5-e32",
+          "type": "sayIt",
+          "english": "I downloaded the software.",
+          "answer": "J'ai téléchargé le logiciel.",
+          "itemId": "telecharger"
+        },
+        {
+          "id": "b2-u04-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce robot va transformer nos nuits.",
+          "itemId": "transformer",
+          "audio": "assets/audio/b2/u04/ce_robot_va_transformer_nos_nuits.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e34",
+          "type": "sayIt",
+          "english": "It's a major discovery.",
+          "answer": "C'est une découverte majeure.",
+          "alsoCorrect": [
+            "C'est une découverte importante.",
+            "C'est une grande découverte."
+          ],
+          "itemId": "une-decouverte"
+        },
+        {
+          "id": "b2-u04-l5-e35",
+          "type": "sayIt",
+          "english": "Switch on the lamp! (to a friend)",
+          "answer": "Allume la lampe !",
+          "alsoCorrect": [
+            "Allume la lumière !"
+          ],
+          "itemId": "allumer"
+        },
+        {
+          "id": "b2-u04-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Madame Vidal your view: one advantage, one risk, one question about data, and a way to test Léo.",
+          "answer": "C'est un outil grâce auquel… Le risque, c'est que… D'ici un mois, …",
+          "itemId": "un-moteur-de-recherche"
+        },
+        {
+          "id": "b2-u04-l5-e37",
+          "type": "dictation",
+          "answer": "Les chercheurs reviendront avec une nouvelle version.",
+          "itemId": "un-chercheur",
+          "audio": "assets/audio/b2/u04/les_chercheurs_reviendront_avec_une_nouvelle_version.mp3"
+        },
+        {
+          "id": "b2-u04-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Léo says \"Bonne nuit, à demain.\" Your grandmother answers \"Bonne nuit, mon petit.\" What has happened?",
+          "answer": "She likes him",
+          "options": [
+            "She's angry",
+            "She likes him",
+            "She switched him off"
+          ],
+          "itemId": "un-appareil"
+        },
+        {
+          "id": "b2-u04-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "L'outil avec lequel je travaille": "The tool I work with",
+            "Le projet auquel je pense": "The project I'm thinking of",
+            "Grâce auquel": "Thanks to which",
+            "Mettre au point": "To develop",
+            "J'aurai fini": "I will have finished",
+            "Si bien que": "So, as a result",
+            "À long terme": "In the long term",
+            "Une hypothèse": "A hypothesis"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u04-rp",
+    "title": "The robot at the care home",
+    "setting": "A meeting at your grandmother's care home. The director wants to buy a robot that talks to the residents at night.",
+    "aiRole": "Madame Vidal, the director, enthusiastic about anything new, who has already chosen the robot's name",
+    "learnerGoal": "Ask how the robot works and what happens to the data, name one advantage and one risk, and suggest a way to test it first.",
+    "openingLine": "Alors voilà : il s'appelle Léo, il parle quatre langues, et il ne dort jamais. Qu'est-ce que vous en pensez ?",
+    "targetPhrases": [
+      "À quoi sert… ?",
+      "Les données seront-elles… ?",
+      "C'est un outil grâce auquel…",
+      "Le risque, c'est que…",
+      "D'ici un an, on aura…"
+    ],
+    "maxTurns": 8
+  }
+}

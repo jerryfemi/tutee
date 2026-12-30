@@ -289,61 +289,71 @@
           "id": "b2-u01",
           "number": 1,
           "title": "Debating",
-          "focus": "Full subjunctive"
+          "focus": "Full subjunctive",
+          "contentPath": "assets/content/b2/unit_01.json"
         },
         {
           "id": "b2-u02",
           "number": 2,
           "title": "Society",
-          "focus": "Current issues"
+          "focus": "Current issues",
+          "contentPath": "assets/content/b2/unit_02.json"
         },
         {
           "id": "b2-u03",
           "number": 3,
           "title": "Reported speech",
-          "focus": "Plus-que-parfait"
+          "focus": "Plus-que-parfait",
+          "contentPath": "assets/content/b2/unit_03.json"
         },
         {
           "id": "b2-u04",
           "number": 4,
           "title": "Science & tech",
-          "focus": "Technology vocabulary"
+          "focus": "Technology vocabulary",
+          "contentPath": "assets/content/b2/unit_04.json"
         },
         {
           "id": "b2-u05",
           "number": 5,
           "title": "Economy & work",
-          "focus": "The working world"
+          "focus": "The working world",
+          "contentPath": "assets/content/b2/unit_05.json"
         },
         {
           "id": "b2-u06",
           "number": 6,
           "title": "Formal style",
-          "focus": "Passive voice, nominalisation"
+          "focus": "Passive voice, nominalisation",
+          "contentPath": "assets/content/b2/unit_06.json"
         },
         {
           "id": "b2-u07",
           "number": 7,
           "title": "Education",
-          "focus": "Education systems"
+          "focus": "Education systems",
+          "contentPath": "assets/content/b2/unit_07.json"
         },
         {
           "id": "b2-u08",
           "number": 8,
           "title": "Reviews",
-          "focus": "Film, books and art"
+          "focus": "Film, books and art",
+          "contentPath": "assets/content/b2/unit_08.json"
         },
         {
           "id": "b2-u09",
           "number": 9,
           "title": "Regrets",
-          "focus": "Conditionnel passé"
+          "focus": "Conditionnel passé",
+          "contentPath": "assets/content/b2/unit_09.json"
         },
         {
           "id": "b2-u10",
           "number": 10,
           "title": "Essays & talks",
-          "focus": "Essay and oral presentation"
+          "focus": "Essay and oral presentation",
+          "contentPath": "assets/content/b2/unit_10.json"
         },
         {
           "id": "b2-u11",
