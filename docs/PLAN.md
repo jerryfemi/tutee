@@ -88,8 +88,9 @@ lib/
     srs/due_cards.dart      What to review now, and when more comes
     srs/review_session.dart One sitting of reviews
     srs/lesson_cards.dart   Turns a finished lesson into review cards
-    course/                 The next lesson, the learner's place on the road, and
-                            how long lessons and the next level take
+    course/                 The next lesson, what lessons are called, the learner's
+                            place on the road, and how long lessons and the next
+                            level take
     practice/               What can be practised, Pompon's pick, and one session
     today_plan.dart         What is on today's plan
     reminder_plan.dart      Which reminders to send, and when
@@ -273,10 +274,10 @@ Proves the lesson format before writing 50 more units in it.
   - **Written:** Lessons 1-5. A French speaker must check them.
   - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
-- [ ] **5.7b Nasal sound stops.** *Proposal, waiting for Oyindamola's yes. Don't build it before that.* Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
-  - **Stops 1 and 2 don't need the backend.** Stops 3 to 5 are written with their units.
-  - **The app needs:** the `soundAlike` screen (moved forward from 5.7), with a recording for each option so both can be played; a kind of lesson with 15-20 drills in four parts, and its own rules in `test/lesson_rules_test.dart`; and pair words that don't become review cards.
-  - **Recordings:** in Pompon's voice, once Oyindamola is happy with it. Listen to every pair: if *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
+- [ ] **5.7b Nasal sound stops.** Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
+  - **Built:** stops 1 (*on*) and 2 (*in*), the `soundAlike` drill and the `soundCard`. A lesson with `"kind": "sound"` has four parts and its own rules in `test/lesson_rules_test.dart`.
+  - **On hold until Oyindamola says yes:** stops 3 to 5, `soundAlike` in later warm-ups, and one way to write nasal sounds in the guides.
+  - **Still to do: the recordings,** `a1-u01-s1` and `a1-u02-s1`. Until then the device's own French voice says the lines, and a device without one says nothing. Listen to every pair: if *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
   - **Telling the learner which sound they said** needs more than Azure. For French it [gives scores without naming the sounds](https://learn.microsoft.com/en-ca/azure/ai-services/speech-service/how-to-pronunciation-assessment). Test a second candidate beside it in 5.4: [wav2vec2-french-phonemizer](https://huggingface.co/Cnam-LMSSC/wav2vec2-french-phonemizer), free (MIT), which writes down the sounds it hears, nasal vowels included. *Its published results are on French speech in general, not on learners, and it would run on our own server, which costs something.*
   - **The test for both:** the pairs said well and said wrong, by several people, West African accents included. Suggested pass mark: a good take is called wrong at most 1 time in 20. Until one passes, the learner judges by ear.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
@@ -422,3 +423,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
 | 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
 | 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
+| 2026-12-30 | Step 5.7b started: the first two sound stops, *on* and *in*, with a sound card and the sound-alikes drill. Not recorded yet |
