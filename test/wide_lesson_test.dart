@@ -8,6 +8,7 @@ import 'package:tutee/core/widgets/speech_bubble.dart';
 import 'package:tutee/core/widgets/squishy_button.dart';
 import 'package:tutee/core/widgets/stage_and_panel.dart';
 import 'package:tutee/core/widgets/stat_tile.dart';
+import 'package:tutee/core/widgets/word_chip.dart';
 import 'package:tutee/data/models/models.dart';
 
 import 'support/app_helpers.dart';
@@ -129,8 +130,13 @@ void main() {
       rect(tester, find.byType(StatRow)).left,
       greaterThan(rect(tester, find.byType(StandingPompon)).right),
     );
-    // Room for more words than on a phone.
-    expect(find.text('+4'), findsOneWidget);
+    // The words of the lesson stand on both sides of him.
+    final him = rect(tester, find.byType(StandingPompon));
+    final words = [
+      for (var i = 0; i < 6; i++) rect(tester, find.byType(WordChip).at(i)),
+    ];
+    expect(words.where((word) => word.right <= him.left), hasLength(3));
+    expect(words.where((word) => word.left >= him.right), hasLength(3));
   });
 
   testWidgets('the welcome has its buttons beside Pompon', (tester) async {
