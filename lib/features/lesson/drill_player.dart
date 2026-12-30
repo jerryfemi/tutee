@@ -141,12 +141,11 @@ class DrillPlayer extends HookConsumerWidget {
     final drillKey = ValueKey(turn.value);
     // Drills with a screen of their own. The rest share Pompon's layout.
     final ownScreen = switch (exercise) {
+      // No key: words that follow each other share a deck.
       WordCardExercise() when item != null => WordCard(
-        key: drillKey,
         item: item,
-        position:
-            '${lesson.items.indexOf(item) + 1} of '
-            '${lesson.items.length}',
+        number: lesson.items.indexOf(item) + 1,
+        total: lesson.items.length,
         onDone: () => answer(AnswerGrade.correct),
       ),
       SoundCardExercise() => SoundCard(
@@ -177,6 +176,7 @@ class DrillPlayer extends HookConsumerWidget {
     final drill =
         ownScreen ??
         DrillLayout(
+          turn: turn.value,
           label: drillLabel(exercise),
           tag: tag,
           question: DrillQuestion(exercise, answered: answered, sound: sound),
