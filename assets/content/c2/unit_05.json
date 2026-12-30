@@ -1,0 +1,2988 @@
+{
+  "id": "c2-u05",
+  "level": "C2",
+  "number": 5,
+  "title": "Humour and wordplay",
+  "summary": "Get the joke, make one yourself, and survive a French dinner table where everybody teases everybody.",
+  "goals": [
+    "Tease a friend without hurting them",
+    "Tell when somebody is joking with a straight face",
+    "Enjoy puns, riddles and double meanings",
+    "Catch the references everyone else is smiling at",
+    "Tell a short joke in French, and land it"
+  ],
+  "lessons": [
+    {
+      "id": "c2-u05-l1",
+      "title": "Only teasing",
+      "topic": "Teasing friends",
+      "outcome": "You can tease and be teased without a quarrel.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "se-moquer-de",
+          "type": "phrase",
+          "french": "Se moquer de",
+          "english": "To make fun of",
+          "verb": "se moquer",
+          "pronunciation": "suh mo-KAY duh",
+          "audio": "assets/audio/c2/u05/se_moquer_de.mp3",
+          "note": "Je m'en moque means something else: I don't care.",
+          "exampleFrench": "Ne te moque pas de moi !",
+          "exampleEnglish": "Don't make fun of me!"
+        },
+        {
+          "id": "taquiner",
+          "type": "word",
+          "french": "Taquiner",
+          "english": "To tease",
+          "verb": "taquiner",
+          "pronunciation": "ta-kee-NAY",
+          "audio": "assets/audio/c2/u05/taquiner.mp3",
+          "note": "Tender teasing, between people who like each other.",
+          "exampleFrench": "Mon frère adore me taquiner.",
+          "exampleEnglish": "My brother loves teasing me."
+        },
+        {
+          "id": "charrier",
+          "type": "word",
+          "french": "Charrier",
+          "english": "To tease / To go too far (informal)",
+          "verb": "charrier",
+          "pronunciation": "sha-RYAY",
+          "audio": "assets/audio/c2/u05/charrier.mp3",
+          "note": "Tu charries: you're pushing it. First meaning: to cart along.",
+          "exampleFrench": "Arrête de me charrier !",
+          "exampleEnglish": "Stop teasing me!"
+        },
+        {
+          "id": "faire-marcher",
+          "type": "phrase",
+          "french": "Faire marcher quelqu'un",
+          "english": "To pull someone's leg",
+          "verb": "faire",
+          "pronunciation": "fehr mar-SHAY kehl-KUHN",
+          "audio": "assets/audio/c2/u05/faire_marcher_quelquun.mp3",
+          "note": "You tell them something false, and they walk.",
+          "exampleFrench": "Mais non, je te fais marcher !",
+          "exampleEnglish": "No, I'm pulling your leg!"
+        },
+        {
+          "id": "une-blague",
+          "type": "word",
+          "french": "Une blague",
+          "english": "A joke",
+          "pronunciation": "ewn BLAG",
+          "audio": "assets/audio/c2/u05/une_blague.mp3",
+          "note": "Sans blague ?: no kidding?",
+          "exampleFrench": "Il raconte toujours la même blague.",
+          "exampleEnglish": "He always tells the same joke."
+        },
+        {
+          "id": "une-vanne",
+          "type": "word",
+          "french": "Une vanne",
+          "english": "A dig / A wisecrack (informal)",
+          "pronunciation": "ewn VAN",
+          "audio": "assets/audio/c2/u05/une_vanne.mp3",
+          "note": "Se vanner: to swap digs. A national sport among friends.",
+          "exampleFrench": "Elle m'a lancé une vanne.",
+          "exampleEnglish": "She had a dig at me."
+        },
+        {
+          "id": "rigoler",
+          "type": "word",
+          "french": "Rigoler",
+          "english": "To laugh / To joke (informal)",
+          "verb": "rigoler",
+          "pronunciation": "ree-go-LAY",
+          "audio": "assets/audio/c2/u05/rigoler.mp3",
+          "note": "The everyday word for rire and plaisanter.",
+          "exampleFrench": "On a bien rigolé.",
+          "exampleEnglish": "We had a good laugh."
+        },
+        {
+          "id": "mort-de-rire",
+          "type": "phrase",
+          "french": "Mort de rire",
+          "english": "Dying of laughter",
+          "pronunciation": "mor duh REER",
+          "audio": "assets/audio/c2/u05/mort_de_rire.mp3",
+          "note": "In messages: mdr, the French lol.",
+          "exampleFrench": "J'étais mort de rire.",
+          "exampleEnglish": "I was dying of laughter."
+        },
+        {
+          "id": "un-fou-rire",
+          "type": "phrase",
+          "french": "Un fou rire",
+          "english": "A fit of the giggles",
+          "pronunciation": "uhn foo REER",
+          "audio": "assets/audio/c2/u05/un_fou_rire.mp3",
+          "note": "It always comes at the wrong time: in church, in class.",
+          "exampleFrench": "On a eu un fou rire en plein cours.",
+          "exampleEnglish": "We got the giggles in the middle of class."
+        },
+        {
+          "id": "se-payer-la-tete-de",
+          "type": "phrase",
+          "french": "Se payer la tête de quelqu'un",
+          "english": "To take the mickey out of someone",
+          "verb": "se payer",
+          "pronunciation": "suh peh-YAY la TET duh kehl-KUHN",
+          "audio": "assets/audio/c2/u05/se_payer_la_tete_de_quelquun.mp3",
+          "note": "Less kind than taquiner.",
+          "exampleFrench": "Il se paie ma tête !",
+          "exampleEnglish": "He's making a fool of me!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u05-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Caduc": "Lapsed",
+            "Bénin": "Harmless",
+            "Une faille": "A security flaw",
+            "Un alibi": "An alibi",
+            "Un sarcasme": "A sarcastic remark",
+            "L'ironie": "Irony"
+          }
+        },
+        {
+          "id": "c2-u05-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the neighbour want to end?",
+          "french": "Vous avez reçu notre lettre ? Je préfère boire un café avec vous plutôt que ce litige sans fin.",
+          "answer": "A legal dispute",
+          "options": [
+            "A party",
+            "A friendship",
+            "A legal dispute"
+          ],
+          "itemId": "un-litige",
+          "audio": "assets/audio/c2/u05/vous_avez_recu_notre_lettre_je_prefere_boire_un_cafe_avec_vous_plutot.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Mes photos sont hébergé en Islande.",
+          "answer": "Mes photos sont hébergées en Islande.",
+          "options": [
+            "héberger",
+            "hébergez",
+            "hébergées"
+          ],
+          "why": "Photos: feminine, several: hébergées. It sounds the same.",
+          "itemId": "heberger"
+        },
+        {
+          "id": "c2-u05-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Tu as mis deux chaussures différentes !\" Everyone laughs at you. What are they doing?",
+          "answer": "Ils se moquent de toi",
+          "options": [
+            "Ils se moquent de toi",
+            "Ils te paient",
+            "Ils te soignent"
+          ],
+          "itemId": "se-moquer-de"
+        },
+        {
+          "id": "c2-u05-l1-e5",
+          "type": "wordCard",
+          "itemId": "se-moquer-de"
+        },
+        {
+          "id": "c2-u05-l1-e6",
+          "type": "shadowing",
+          "french": "Se moquer de",
+          "itemId": "se-moquer-de",
+          "audio": "assets/audio/c2/u05/se_moquer_de.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e7",
+          "type": "wordCard",
+          "itemId": "taquiner"
+        },
+        {
+          "id": "c2-u05-l1-e8",
+          "type": "wordCard",
+          "itemId": "charrier"
+        },
+        {
+          "id": "c2-u05-l1-e9",
+          "type": "shadowing",
+          "french": "Charrier",
+          "itemId": "charrier",
+          "audio": "assets/audio/c2/u05/charrier.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e10",
+          "type": "wordCard",
+          "itemId": "faire-marcher"
+        },
+        {
+          "id": "c2-u05-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-blague"
+        },
+        {
+          "id": "c2-u05-l1-e12",
+          "type": "shadowing",
+          "french": "Une blague",
+          "itemId": "une-blague",
+          "audio": "assets/audio/c2/u05/une_blague.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e13",
+          "type": "wordCard",
+          "itemId": "une-vanne"
+        },
+        {
+          "id": "c2-u05-l1-e14",
+          "type": "wordCard",
+          "itemId": "rigoler"
+        },
+        {
+          "id": "c2-u05-l1-e15",
+          "type": "shadowing",
+          "french": "Rigoler",
+          "itemId": "rigoler",
+          "audio": "assets/audio/c2/u05/rigoler.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e16",
+          "type": "wordCard",
+          "itemId": "mort-de-rire"
+        },
+        {
+          "id": "c2-u05-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-fou-rire"
+        },
+        {
+          "id": "c2-u05-l1-e18",
+          "type": "shadowing",
+          "french": "Un fou rire",
+          "itemId": "un-fou-rire",
+          "audio": "assets/audio/c2/u05/un_fou_rire.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e19",
+          "type": "wordCard",
+          "itemId": "se-payer-la-tete-de"
+        },
+        {
+          "id": "c2-u05-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the brother do?",
+          "french": "Il cache mes clés, il m'appelle « ma vieille »… Mon frère me taquine tout le temps, mais il m'adore.",
+          "answer": "Teases her lovingly",
+          "options": [
+            "Hates her",
+            "Ignores her",
+            "Teases her lovingly"
+          ],
+          "itemId": "taquiner",
+          "audio": "assets/audio/c2/u05/il_cache_mes_cles_il_mappelle_ma_vieille_mon_frere_me_taquine_tout_le.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Se moquer de": "To make fun of",
+            "Une blague": "A joke",
+            "Rigoler": "To laugh",
+            "Un fou rire": "A fit of the giggles",
+            "Faire marcher quelqu'un": "To pull someone's leg"
+          }
+        },
+        {
+          "id": "c2-u05-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "A friend says you've won a goat in a lottery. You start planning a shed. What is he doing?",
+          "answer": "Il te fait marcher",
+          "options": [
+            "Il te soigne",
+            "Il te fait marcher",
+            "Il te loue"
+          ],
+          "itemId": "faire-marcher"
+        },
+        {
+          "id": "c2-u05-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Has Karim gone too far?",
+          "french": "Me demander de payer ton loyer, ton taxi et ton dentiste ? Là, Karim, tu charries !",
+          "answer": "Yes, he asks too much",
+          "options": [
+            "He paid everything",
+            "No, he's shy",
+            "Yes, he asks too much"
+          ],
+          "itemId": "charrier",
+          "audio": "assets/audio/c2/u05/me_demander_de_payer_ton_loyer_ton_taxi_et_ton_dentiste_la_karim_tu.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Belle chemise ! Elle existe aussi pour adultes ?\" What has your friend just done?",
+          "answer": "Il t'a lancé une vanne",
+          "options": [
+            "Il a eu un fou rire",
+            "Il t'a fait un cadeau",
+            "Il t'a lancé une vanne"
+          ],
+          "itemId": "une-vanne"
+        },
+        {
+          "id": "c2-u05-l1-e25",
+          "type": "match",
+          "prompt": "Match the message to its meaning.",
+          "pairs": {
+            "mdr": "je suis mort de rire",
+            "sans blague ?": "c'est vrai ?",
+            "je m'en moque": "ça m'est égal"
+          },
+          "itemId": "mort-de-rire"
+        },
+        {
+          "id": "c2-u05-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Where did they get the giggles?",
+          "french": "Le silence, les fleurs, tante Odile qui ronfle… On a eu un fou rire au beau milieu de la cérémonie.",
+          "answer": "During a ceremony",
+          "options": [
+            "During a ceremony",
+            "At the cinema",
+            "On a bus"
+          ],
+          "itemId": "un-fou-rire",
+          "audio": "assets/audio/c2/u05/le_silence_les_fleurs_tante_odile_qui_ronfle_on_a_eu_un_fou_rire_au.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Rigoler",
+            "Pleurer",
+            "Râler",
+            "Bouder"
+          ],
+          "answer": "Rigoler",
+          "why": "The others aren't having fun.",
+          "itemId": "rigoler"
+        },
+        {
+          "id": "c2-u05-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "The garage charges you 400 euros to change a light bulb. What do you think?",
+          "answer": "Il se paie ma tête !",
+          "options": [
+            "Il rigole bien.",
+            "Il se paie ma tête !",
+            "Il est mort de rire."
+          ],
+          "itemId": "se-payer-la-tete-de"
+        },
+        {
+          "id": "c2-u05-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What's wrong with his joke?",
+          "french": "Ta blague est très bonne, Papi. Elle était déjà très bonne à Noël, et au Noël d'avant.",
+          "answer": "They've heard it before",
+          "options": [
+            "It's rude",
+            "They've heard it before",
+            "It's too long"
+          ],
+          "itemId": "une-blague",
+          "audio": "assets/audio/c2/u05/ta_blague_est_tres_bonne_papi_elle_etait_deja_tres_bonne_a_noel_et_au.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e30",
+          "type": "fillGap",
+          "prompt": "On a bien ___ hier soir, j'en ai mal au ventre !",
+          "answer": "rigolé",
+          "options": [
+            "taquiné",
+            "charrié",
+            "rigolé"
+          ],
+          "itemId": "rigoler"
+        },
+        {
+          "id": "c2-u05-l1-e31",
+          "type": "buildSentence",
+          "english": "I make fun of everybody, starting with myself. (use à commencer par)",
+          "tiles": [
+            "je",
+            "par",
+            "tout",
+            "me",
+            "monde",
+            "de",
+            "moque",
+            "à",
+            "commencer",
+            "le",
+            "moi"
+          ],
+          "answer": "Je me moque de tout le monde, à commencer par moi.",
+          "itemId": "se-moquer-de"
+        },
+        {
+          "id": "c2-u05-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mes collègues me taquine sur mon accent.",
+          "answer": "Mes collègues me taquinent sur mon accent.",
+          "options": [
+            "taquines",
+            "taquinent",
+            "taquiner"
+          ],
+          "why": "Several colleagues: ils taquinent. It sounds the same.",
+          "itemId": "taquiner"
+        },
+        {
+          "id": "c2-u05-l1-e33",
+          "type": "fillGap",
+          "prompt": "Mais non, il n'y a pas d'examen : je te fais ___ !",
+          "answer": "marcher",
+          "options": [
+            "courir",
+            "marcher",
+            "parler"
+          ],
+          "itemId": "faire-marcher"
+        },
+        {
+          "id": "c2-u05-l1-e34",
+          "type": "translate",
+          "english": "Stop teasing me! (use charrier)",
+          "answer": "Arrête de me charrier !",
+          "itemId": "charrier"
+        },
+        {
+          "id": "c2-u05-l1-e35",
+          "type": "buildSentence",
+          "english": "She had a dig at me, and the whole table laughed. (use lancer)",
+          "tiles": [
+            "toute",
+            "ri",
+            "une",
+            "elle",
+            "vanne",
+            "a",
+            "table",
+            "m'a",
+            "la",
+            "et",
+            "lancé"
+          ],
+          "answer": "Elle m'a lancé une vanne, et toute la table a ri.",
+          "itemId": "une-vanne"
+        },
+        {
+          "id": "c2-u05-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Nous étions mort de rire.",
+          "answer": "Nous étions morts de rire.",
+          "options": [
+            "morts",
+            "morte",
+            "mord"
+          ],
+          "why": "Several people: morts de rire. It sounds the same.",
+          "itemId": "mort-de-rire"
+        },
+        {
+          "id": "c2-u05-l1-e37",
+          "type": "fillGap",
+          "prompt": "Impossible de parler : j'ai un ___ rire !",
+          "answer": "fou",
+          "options": [
+            "bon",
+            "fou",
+            "faux"
+          ],
+          "itemId": "un-fou-rire"
+        },
+        {
+          "id": "c2-u05-l1-e38",
+          "type": "buildSentence",
+          "english": "He's making a fool of you, and you haven't even noticed! (to a friend, use tu n'as même pas remarqué)",
+          "tiles": [
+            "ta",
+            "tu",
+            "paie",
+            "même",
+            "remarqué",
+            "et",
+            "n'as",
+            "tête",
+            "il",
+            "pas",
+            "se"
+          ],
+          "answer": "Il se paie ta tête, et tu n'as même pas remarqué !",
+          "itemId": "se-payer-la-tete-de"
+        },
+        {
+          "id": "c2-u05-l1-e39",
+          "type": "translate",
+          "english": "He always tells the same joke.",
+          "answer": "Il raconte toujours la même blague.",
+          "itemId": "une-blague"
+        },
+        {
+          "id": "c2-u05-l1-e40",
+          "type": "dictation",
+          "answer": "Sans blague, tu me fais marcher ?",
+          "itemId": "faire-marcher",
+          "audio": "assets/audio/c2/u05/sans_blague_tu_me_fais_marcher.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ne te moque pas de moi !",
+          "itemId": "se-moquer-de",
+          "audio": "assets/audio/c2/u05/ne_te_moque_pas_de_moi.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e42",
+          "type": "sayIt",
+          "english": "We had a good laugh. (use on)",
+          "answer": "On a bien rigolé.",
+          "itemId": "rigoler"
+        },
+        {
+          "id": "c2-u05-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon frère adore me taquiner.",
+          "itemId": "taquiner",
+          "audio": "assets/audio/c2/u05/mon_frere_adore_me_taquiner.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e44",
+          "type": "sayIt",
+          "english": "I was dying of laughter.",
+          "answer": "J'étais mort de rire.",
+          "alsoCorrect": [
+            "J'étais morte de rire."
+          ],
+          "itemId": "mort-de-rire"
+        },
+        {
+          "id": "c2-u05-l1-e45",
+          "type": "sayIt",
+          "english": "We got the giggles in the middle of class. (use on)",
+          "answer": "On a eu un fou rire en plein cours.",
+          "alsoCorrect": [
+            "En plein cours, on a eu un fou rire."
+          ],
+          "itemId": "un-fou-rire"
+        },
+        {
+          "id": "c2-u05-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Là, tu charries un peu !",
+          "itemId": "charrier",
+          "audio": "assets/audio/c2/u05/la_tu_charries_un_peu.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e47",
+          "type": "sayIt",
+          "english": "He's making a fool of me! (use se payer)",
+          "answer": "Il se paie ma tête !",
+          "itemId": "se-payer-la-tete-de"
+        },
+        {
+          "id": "c2-u05-l1-e48",
+          "type": "sayIt",
+          "english": "A friend arrives an hour late, with an amazing excuse. Tease them, twice, kindly.",
+          "answer": "Sans blague ? Tu te… Allez, je te…",
+          "itemId": "une-vanne"
+        },
+        {
+          "id": "c2-u05-l1-e49",
+          "type": "dictation",
+          "answer": "Elle adore raconter des blagues.",
+          "itemId": "une-blague",
+          "audio": "assets/audio/c2/u05/elle_adore_raconter_des_blagues.mp3"
+        },
+        {
+          "id": "c2-u05-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je m'en moque\", says your colleague about the football score. What do they mean?",
+          "answer": "I don't care",
+          "options": [
+            "I'm making fun of it",
+            "I don't care",
+            "I'm laughing"
+          ],
+          "itemId": "se-moquer-de"
+        },
+        {
+          "id": "c2-u05-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Taquiner": "To tease",
+            "Charrier": "To tease, to go too far",
+            "Faire marcher quelqu'un": "To pull someone's leg",
+            "Une vanne": "A dig",
+            "Rigoler": "To laugh",
+            "Mort de rire": "Dying of laughter",
+            "Un fou rire": "A fit of the giggles",
+            "Se payer la tête de quelqu'un": "To take the mickey out of someone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u05-l2",
+      "title": "With a straight face",
+      "topic": "Kinds of humour",
+      "outcome": "You can say what kind of humour someone has.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "au-second-degre",
+          "type": "phrase",
+          "french": "Au second degré",
+          "english": "Tongue in cheek",
+          "pronunciation": "oh suh-gohn duh-GRAY",
+          "audio": "assets/audio/c2/u05/au_second_degre.mp3",
+          "note": "Au premier degré: word for word. The French ask: c'est du second degré ?",
+          "exampleFrench": "C'est à prendre au second degré.",
+          "exampleEnglish": "It's meant to be tongue in cheek."
+        },
+        {
+          "id": "pince-sans-rire",
+          "type": "word",
+          "french": "Pince-sans-rire",
+          "english": "Deadpan",
+          "pronunciation": "panss sahn REER",
+          "audio": "assets/audio/c2/u05/pince_sans_rire.mp3",
+          "note": "From an old game: pinch someone without laughing. It never changes.",
+          "exampleFrench": "Ma tante est très pince-sans-rire.",
+          "exampleEnglish": "My aunt is very deadpan."
+        },
+        {
+          "id": "lhumour-noir",
+          "type": "phrase",
+          "french": "L'humour noir",
+          "english": "Dark humour",
+          "pronunciation": "lew-moor NWAR",
+          "audio": "assets/audio/c2/u05/lhumour_noir.mp3",
+          "note": "Laughing at what is frightening.",
+          "exampleFrench": "Il aime l'humour noir.",
+          "exampleEnglish": "He likes dark humour."
+        },
+        {
+          "id": "lautoderision",
+          "type": "word",
+          "french": "L'autodérision",
+          "english": "Laughing at oneself",
+          "pronunciation": "loh-toh-day-ree-ZYOHN",
+          "audio": "assets/audio/c2/u05/lautoderision.mp3",
+          "note": "The most charming kind, at a French dinner.",
+          "exampleFrench": "Elle a le sens de l'autodérision.",
+          "exampleEnglish": "She can laugh at herself."
+        },
+        {
+          "id": "absurde",
+          "type": "word",
+          "french": "Absurde",
+          "english": "Absurd",
+          "pronunciation": "ap-SEWRD",
+          "audio": "assets/audio/c2/u05/absurde.mp3",
+          "note": "The b sounds like p.",
+          "exampleFrench": "Sa logique est absurde, mais drôle.",
+          "exampleEnglish": "His logic is absurd, but funny."
+        },
+        {
+          "id": "loufoque",
+          "type": "word",
+          "french": "Loufoque",
+          "english": "Zany",
+          "pronunciation": "loo-FOK",
+          "audio": "assets/audio/c2/u05/loufoque.mp3",
+          "note": "From the secret slang of Paris butchers, where fou became loufoque.",
+          "exampleFrench": "C'est une comédie loufoque.",
+          "exampleEnglish": "It's a zany comedy."
+        },
+        {
+          "id": "cocasse",
+          "type": "word",
+          "french": "Cocasse",
+          "english": "Comical / Funny in an odd way",
+          "pronunciation": "ko-KASS",
+          "audio": "assets/audio/c2/u05/cocasse.mp3",
+          "note": "For a situation, rather than a person.",
+          "exampleFrench": "La scène était cocasse.",
+          "exampleEnglish": "The scene was comical."
+        },
+        {
+          "id": "grincant",
+          "type": "word",
+          "french": "Grinçant",
+          "english": "Dark and jarring",
+          "pronunciation": "gran-SAHN",
+          "audio": "assets/audio/c2/u05/grincant.mp3",
+          "note": "From grincer, like a door that needs oil. You laugh, and it hurts.",
+          "exampleFrench": "C'est une satire grinçante.",
+          "exampleEnglish": "It's a dark, jarring satire."
+        },
+        {
+          "id": "une-caricature",
+          "type": "word",
+          "french": "Une caricature",
+          "english": "A caricature",
+          "pronunciation": "ewn ka-ree-ka-TEWR",
+          "audio": "assets/audio/c2/u05/une_caricature.mp3",
+          "note": "A long French tradition, from Daumier to today's papers.",
+          "exampleFrench": "Ce dessin est une caricature.",
+          "exampleEnglish": "This drawing is a caricature."
+        },
+        {
+          "id": "lourdingue",
+          "type": "word",
+          "french": "Lourdingue",
+          "english": "Heavy-handed (informal)",
+          "pronunciation": "loor-DANG",
+          "audio": "assets/audio/c2/u05/lourdingue.mp3",
+          "note": "From lourd, heavy: the joke that insists.",
+          "exampleFrench": "Ses blagues sont lourdingues.",
+          "exampleEnglish": "His jokes are heavy-handed."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u05-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une vanne": "A dig",
+            "Un fou rire": "A fit of the giggles",
+            "Taquiner": "To tease",
+            "Chiffrer": "To encrypt",
+            "Mordant": "Biting",
+            "Un cliché": "A cliché"
+          }
+        },
+        {
+          "id": "c2-u05-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Does the uncle really own a castle?",
+          "french": "Mon oncle m'a dit qu'il avait acheté un château. J'ai appelé toute la famille… Il m'avait fait marcher !",
+          "answer": "No, it was a joke",
+          "options": [
+            "No, it was a joke",
+            "Yes, a big one",
+            "He sold it"
+          ],
+          "itemId": "faire-marcher",
+          "audio": "assets/audio/c2/u05/mon_oncle_ma_dit_quil_avait_achete_un_chateau_jai_appele_toute_la.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e3",
+          "type": "fillGap",
+          "prompt": "Je suis ___ de rire, regarde sa tête !",
+          "answer": "mort",
+          "options": [
+            "mort",
+            "plein",
+            "fou"
+          ],
+          "itemId": "mort-de-rire"
+        },
+        {
+          "id": "c2-u05-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: your boss, serious as a judge: \"Félicitations, c'est la pire idée de l'année.\" Then she winks. How do you take it?",
+          "answer": "Au second degré",
+          "options": [
+            "Au sérieux",
+            "Au sens propre",
+            "Au second degré"
+          ],
+          "itemId": "au-second-degre"
+        },
+        {
+          "id": "c2-u05-l2-e5",
+          "type": "wordCard",
+          "itemId": "au-second-degre"
+        },
+        {
+          "id": "c2-u05-l2-e6",
+          "type": "shadowing",
+          "french": "Au second degré",
+          "itemId": "au-second-degre",
+          "audio": "assets/audio/c2/u05/au_second_degre.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e7",
+          "type": "wordCard",
+          "itemId": "pince-sans-rire"
+        },
+        {
+          "id": "c2-u05-l2-e8",
+          "type": "wordCard",
+          "itemId": "lhumour-noir"
+        },
+        {
+          "id": "c2-u05-l2-e9",
+          "type": "shadowing",
+          "french": "L'humour noir",
+          "itemId": "lhumour-noir",
+          "audio": "assets/audio/c2/u05/lhumour_noir.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e10",
+          "type": "wordCard",
+          "itemId": "lautoderision"
+        },
+        {
+          "id": "c2-u05-l2-e11",
+          "type": "wordCard",
+          "itemId": "absurde"
+        },
+        {
+          "id": "c2-u05-l2-e12",
+          "type": "shadowing",
+          "french": "Absurde",
+          "itemId": "absurde",
+          "audio": "assets/audio/c2/u05/absurde.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e13",
+          "type": "wordCard",
+          "itemId": "loufoque"
+        },
+        {
+          "id": "c2-u05-l2-e14",
+          "type": "wordCard",
+          "itemId": "cocasse"
+        },
+        {
+          "id": "c2-u05-l2-e15",
+          "type": "shadowing",
+          "french": "Cocasse",
+          "itemId": "cocasse",
+          "audio": "assets/audio/c2/u05/cocasse.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e16",
+          "type": "wordCard",
+          "itemId": "grincant"
+        },
+        {
+          "id": "c2-u05-l2-e17",
+          "type": "wordCard",
+          "itemId": "une-caricature"
+        },
+        {
+          "id": "c2-u05-l2-e18",
+          "type": "shadowing",
+          "french": "Une caricature",
+          "itemId": "une-caricature",
+          "audio": "assets/audio/c2/u05/une_caricature.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e19",
+          "type": "wordCard",
+          "itemId": "lourdingue"
+        },
+        {
+          "id": "c2-u05-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "How does Paul tell jokes?",
+          "french": "Paul te sort des énormités sans bouger un sourcil. On ne sait jamais s'il plaisante !",
+          "answer": "With a straight face",
+          "options": [
+            "With a hat",
+            "With big gestures",
+            "With a straight face"
+          ],
+          "itemId": "pince-sans-rire",
+          "audio": "assets/audio/c2/u05/paul_te_sort_des_enormites_sans_bouger_un_sourcil_on_ne_sait_jamais.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Au second degré": "Tongue in cheek",
+            "L'humour noir": "Dark humour",
+            "Absurde": "Absurd",
+            "Grinçant": "Dark and jarring",
+            "Lourdingue": "Heavy-handed"
+          }
+        },
+        {
+          "id": "c2-u05-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je cours comme une table\", she says after her marathon. What is this?",
+          "answer": "De l'autodérision",
+          "options": [
+            "De l'autodérision",
+            "Une vanne contre toi",
+            "Une insulte"
+          ],
+          "itemId": "lautoderision"
+        },
+        {
+          "id": "c2-u05-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the film like?",
+          "french": "Un pingouin devient ministre, un frigo tombe amoureux… C'est loufoque du début à la fin.",
+          "answer": "Zany",
+          "options": [
+            "Zany",
+            "Realistic",
+            "Sad"
+          ],
+          "itemId": "loufoque",
+          "audio": "assets/audio/c2/u05/un_pingouin_devient_ministre_un_frigo_tombe_amoureux_cest_loufoque_du.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "The undertaker's shop window says: \"Nos clients ne se plaignent jamais.\" What is it?",
+          "answer": "De l'humour noir",
+          "options": [
+            "Une charade",
+            "De l'humour noir",
+            "De l'autodérision"
+          ],
+          "itemId": "lhumour-noir"
+        },
+        {
+          "id": "c2-u05-l2-e25",
+          "type": "match",
+          "prompt": "Match the word to the example.",
+          "pairs": {
+            "Cocasse": "le maire coincé dans l'ascenseur qu'il inaugure",
+            "Une caricature": "un ministre dessiné avec un nez énorme",
+            "Lourdingue": "la même blague, dix fois"
+          },
+          "itemId": "une-caricature"
+        },
+        {
+          "id": "c2-u05-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "How do people laugh at this film?",
+          "french": "On rit, mais on a honte de rire : ce film grinçant parle de nous tous.",
+          "answer": "Uneasily",
+          "options": [
+            "Like children",
+            "Uneasily",
+            "They don't"
+          ],
+          "itemId": "grincant",
+          "audio": "assets/audio/c2/u05/on_rit_mais_on_a_honte_de_rire_ce_film_grincant_parle_de_nous_tous.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Sage",
+            "Raisonnable",
+            "Loufoque",
+            "Sérieux"
+          ],
+          "answer": "Loufoque",
+          "why": "The others are sensible.",
+          "itemId": "cocasse"
+        },
+        {
+          "id": "c2-u05-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Pourquoi l'éléphant porte-t-il des chaussettes ? Parce que c'est mardi.\" What kind of humour is it?",
+          "answer": "Absurde",
+          "options": [
+            "Noir",
+            "Absurde",
+            "Mordant"
+          ],
+          "itemId": "absurde"
+        },
+        {
+          "id": "c2-u05-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of his jokes?",
+          "french": "La première fois, c'était drôle. La cinquième, franchement, c'était lourdingue.",
+          "answer": "Heavy-handed",
+          "options": [
+            "Heavy-handed",
+            "Brilliant",
+            "Too short"
+          ],
+          "itemId": "lourdingue",
+          "audio": "assets/audio/c2/u05/la_premiere_fois_cetait_drole_la_cinquieme_franchement_cetait.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e30",
+          "type": "fillGap",
+          "prompt": "Ne te vexe pas : c'est à prendre au second ___ !",
+          "answer": "degré",
+          "options": [
+            "degré",
+            "sens",
+            "tour"
+          ],
+          "itemId": "au-second-degre"
+        },
+        {
+          "id": "c2-u05-l2-e31",
+          "type": "buildSentence",
+          "english": "My aunt is so deadpan that nobody dares laugh. (use si … que)",
+          "tiles": [
+            "tante",
+            "personne",
+            "pince-sans-rire",
+            "si",
+            "que",
+            "est",
+            "rire",
+            "ma",
+            "n'ose"
+          ],
+          "answer": "Ma tante est si pince-sans-rire que personne n'ose rire.",
+          "itemId": "pince-sans-rire"
+        },
+        {
+          "id": "c2-u05-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "La situation est assez cocasses.",
+          "answer": "La situation est assez cocasse.",
+          "options": [
+            "cocon",
+            "cocasse",
+            "cocassent"
+          ],
+          "why": "One situation: cocasse. It sounds the same.",
+          "itemId": "cocasse"
+        },
+        {
+          "id": "c2-u05-l2-e33",
+          "type": "fillGap",
+          "prompt": "Elle rit d'elle-même : quelle belle ___ !",
+          "answer": "autodérision",
+          "options": [
+            "vanne",
+            "caricature",
+            "autodérision"
+          ],
+          "itemId": "lautoderision"
+        },
+        {
+          "id": "c2-u05-l2-e34",
+          "type": "translate",
+          "english": "He likes dark humour.",
+          "answer": "Il aime l'humour noir.",
+          "itemId": "lhumour-noir"
+        },
+        {
+          "id": "c2-u05-l2-e35",
+          "type": "buildSentence",
+          "english": "This drawing is a caricature, not a portrait. (use ce dessin)",
+          "tiles": [
+            "est",
+            "dessin",
+            "portrait",
+            "un",
+            "pas",
+            "une",
+            "caricature",
+            "ce"
+          ],
+          "answer": "Ce dessin est une caricature, pas un portrait.",
+          "itemId": "une-caricature"
+        },
+        {
+          "id": "c2-u05-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Son humour est grinçante.",
+          "answer": "Son humour est grinçant.",
+          "options": [
+            "grinçant",
+            "grincé",
+            "grincer"
+          ],
+          "why": "Humour is masculine: grinçant, without the t sound.",
+          "itemId": "grincant"
+        },
+        {
+          "id": "c2-u05-l2-e37",
+          "type": "fillGap",
+          "prompt": "Un poisson à vélo ? C'est complètement ___ !",
+          "answer": "loufoque",
+          "options": [
+            "loufoque",
+            "grinçant",
+            "noir"
+          ],
+          "itemId": "loufoque"
+        },
+        {
+          "id": "c2-u05-l2-e38",
+          "type": "buildSentence",
+          "english": "The more he explains his joke, the more heavy-handed it is. (use plus … plus)",
+          "tiles": [
+            "est",
+            "lourdingue",
+            "elle",
+            "blague",
+            "il",
+            "plus",
+            "explique",
+            "plus",
+            "sa"
+          ],
+          "answer": "Plus il explique sa blague, plus elle est lourdingue.",
+          "itemId": "lourdingue"
+        },
+        {
+          "id": "c2-u05-l2-e39",
+          "type": "translate",
+          "english": "His logic is absurd, but funny.",
+          "answer": "Sa logique est absurde, mais drôle.",
+          "alsoCorrect": [
+            "Sa logique est absurde mais drôle."
+          ],
+          "itemId": "absurde"
+        },
+        {
+          "id": "c2-u05-l2-e40",
+          "type": "dictation",
+          "answer": "C'est de l'humour noir, au second degré.",
+          "itemId": "au-second-degre",
+          "audio": "assets/audio/c2/u05/cest_de_lhumour_noir_au_second_degre.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ma tante est très pince-sans-rire.",
+          "itemId": "pince-sans-rire",
+          "audio": "assets/audio/c2/u05/ma_tante_est_tres_pince_sans_rire.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e42",
+          "type": "sayIt",
+          "english": "She can laugh at herself. (use le sens de)",
+          "answer": "Elle a le sens de l'autodérision.",
+          "itemId": "lautoderision"
+        },
+        {
+          "id": "c2-u05-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une comédie loufoque.",
+          "itemId": "loufoque",
+          "audio": "assets/audio/c2/u05/cest_une_comedie_loufoque.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e44",
+          "type": "sayIt",
+          "english": "The scene was comical.",
+          "answer": "La scène était cocasse.",
+          "itemId": "cocasse"
+        },
+        {
+          "id": "c2-u05-l2-e45",
+          "type": "sayIt",
+          "english": "It's a dark, jarring satire.",
+          "answer": "C'est une satire grinçante.",
+          "itemId": "grincant"
+        },
+        {
+          "id": "c2-u05-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ses blagues sont lourdingues.",
+          "itemId": "lourdingue",
+          "audio": "assets/audio/c2/u05/ses_blagues_sont_lourdingues.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e47",
+          "type": "sayIt",
+          "english": "It's meant to be tongue in cheek.",
+          "answer": "C'est à prendre au second degré.",
+          "itemId": "au-second-degre"
+        },
+        {
+          "id": "c2-u05-l2-e48",
+          "type": "sayIt",
+          "english": "Describe the funniest person you know: what kind of humour, and what they never laugh at.",
+          "answer": "Il est très… Son humour est… Il ne rit jamais de…",
+          "itemId": "lhumour-noir"
+        },
+        {
+          "id": "c2-u05-l2-e49",
+          "type": "dictation",
+          "answer": "Cette caricature est cocasse.",
+          "itemId": "une-caricature",
+          "audio": "assets/audio/c2/u05/cette_caricature_est_cocasse.mp3"
+        },
+        {
+          "id": "c2-u05-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Au premier degré\" is word for word. Your friend says \"Super, ma voiture est morte.\" How should you take it?",
+          "answer": "Au second degré",
+          "options": [
+            "Au premier degré",
+            "Au second degré"
+          ],
+          "itemId": "au-second-degre"
+        },
+        {
+          "id": "c2-u05-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Pince-sans-rire": "Deadpan",
+            "L'humour noir": "Dark humour",
+            "L'autodérision": "Laughing at oneself",
+            "Absurde": "Absurd",
+            "Loufoque": "Zany",
+            "Cocasse": "Comical",
+            "Grinçant": "Dark and jarring",
+            "Une caricature": "A caricature"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u05-l3",
+      "title": "Playing with words",
+      "topic": "Puns and riddles",
+      "outcome": "You can get a French pun, and make one.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-jeu-de-mots",
+          "type": "phrase",
+          "french": "Un jeu de mots",
+          "english": "A pun / A play on words",
+          "pronunciation": "uhn zhuh duh MOH",
+          "audio": "assets/audio/c2/u05/un_jeu_de_mots.mp3",
+          "note": "French is perfect for it: so many words sound the same.",
+          "exampleFrench": "Quel mauvais jeu de mots !",
+          "exampleEnglish": "What a bad pun!"
+        },
+        {
+          "id": "un-calembour",
+          "type": "word",
+          "french": "Un calembour",
+          "english": "A pun (on sounds)",
+          "pronunciation": "uhn kah-lahm-BOOR",
+          "audio": "assets/audio/c2/u05/un_calembour.mp3",
+          "note": "Victor Hugo called it the droppings of the mind in flight, and made plenty.",
+          "exampleFrench": "Il est champion du calembour.",
+          "exampleEnglish": "He's a champion of puns."
+        },
+        {
+          "id": "une-contrepeterie",
+          "type": "word",
+          "french": "Une contrepèterie",
+          "english": "A spoonerism",
+          "pronunciation": "ewn kohn-truh-peh-TREE",
+          "audio": "assets/audio/c2/u05/une_contrepeterie.mp3",
+          "note": "Swap two sounds: un pot sale, un sot pâle. Most of them are rude!",
+          "exampleFrench": "Je ne comprends jamais les contrepèteries.",
+          "exampleEnglish": "I never get spoonerisms."
+        },
+        {
+          "id": "une-devinette",
+          "type": "word",
+          "french": "Une devinette",
+          "english": "A riddle",
+          "pronunciation": "ewn duh-vee-NEHT",
+          "audio": "assets/audio/c2/u05/une_devinette.mp3",
+          "note": "From deviner, to guess.",
+          "exampleFrench": "J'ai une devinette pour toi.",
+          "exampleEnglish": "I've got a riddle for you."
+        },
+        {
+          "id": "une-charade",
+          "type": "word",
+          "french": "Une charade",
+          "english": "A syllable riddle",
+          "pronunciation": "ewn sha-RAD",
+          "audio": "assets/audio/c2/u05/une_charade.mp3",
+          "note": "Mon premier…, mon second…, mon tout… Not the English game, which is le mime.",
+          "exampleFrench": "Les enfants adorent les charades.",
+          "exampleEnglish": "Children love syllable riddles."
+        },
+        {
+          "id": "un-quiproquo",
+          "type": "word",
+          "french": "Un quiproquo",
+          "english": "A mix-up",
+          "pronunciation": "uhn kee-pro-KOH",
+          "audio": "assets/audio/c2/u05/un_quiproquo.mp3",
+          "note": "Latin: one thing for another. The engine of every French farce.",
+          "exampleFrench": "Toute la pièce repose sur un quiproquo.",
+          "exampleEnglish": "The whole play rests on a mix-up."
+        },
+        {
+          "id": "a-double-sens",
+          "type": "phrase",
+          "french": "À double sens",
+          "english": "With a double meaning",
+          "pronunciation": "a doobl SAHNSS",
+          "audio": "assets/audio/c2/u05/a_double_sens.mp3",
+          "note": "A phrase, a joke, or a two-way street!",
+          "exampleFrench": "C'est une phrase à double sens.",
+          "exampleEnglish": "It's a sentence with a double meaning."
+        },
+        {
+          "id": "une-boutade",
+          "type": "word",
+          "french": "Une boutade",
+          "english": "A quip",
+          "pronunciation": "ewn boo-TAD",
+          "audio": "assets/audio/c2/u05/une_boutade.mp3",
+          "note": "Short, light, not to be taken seriously.",
+          "exampleFrench": "Ce n'était qu'une boutade.",
+          "exampleEnglish": "It was only a quip."
+        },
+        {
+          "id": "tomber-a-plat",
+          "type": "phrase",
+          "french": "Tomber à plat",
+          "english": "To fall flat",
+          "verb": "tomber",
+          "pronunciation": "tohn-BAY ah PLA",
+          "audio": "assets/audio/c2/u05/tomber_a_plat.mp3",
+          "note": "A joke, followed by silence.",
+          "exampleFrench": "Ma blague est tombée à plat.",
+          "exampleEnglish": "My joke fell flat."
+        },
+        {
+          "id": "un-virelangue",
+          "type": "word",
+          "french": "Un virelangue",
+          "english": "A tongue twister",
+          "pronunciation": "uhn veer-LAHNG",
+          "audio": "assets/audio/c2/u05/un_virelangue.mp3",
+          "note": "Les chaussettes de l'archiduchesse sont-elles sèches, archi-sèches ?",
+          "exampleFrench": "Répète ce virelangue trois fois !",
+          "exampleEnglish": "Repeat this tongue twister three times!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u05-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Loufoque": "Zany",
+            "Grinçant": "Dark and jarring",
+            "Absurde": "Absurd",
+            "Une blague": "A joke",
+            "Déployer": "To deploy",
+            "Rigoler": "To laugh"
+          }
+        },
+        {
+          "id": "c2-u05-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is Grandma serious?",
+          "french": "Mamie a dit, sans sourire, qu'elle partait vivre sur Mars. Elle est tellement pince-sans-rire !",
+          "answer": "No, she's deadpan",
+          "options": [
+            "No, she's deadpan",
+            "She's asleep",
+            "Yes, she's leaving"
+          ],
+          "itemId": "pince-sans-rire",
+          "audio": "assets/audio/c2/u05/mamie_a_dit_sans_sourire_quelle_partait_vivre_sur_mars_elle_est.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Ces dessin sont des caricatures.",
+          "answer": "Ces dessins sont des caricatures.",
+          "options": [
+            "desseins",
+            "dessins",
+            "dessine"
+          ],
+          "why": "Several: ces dessins. It sounds the same.",
+          "itemId": "une-caricature"
+        },
+        {
+          "id": "c2-u05-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Que fait un électricien mal informé ? Il n'est pas au courant !\" What is it?",
+          "answer": "Un jeu de mots",
+          "options": [
+            "Un proverbe",
+            "Un jeu de mots",
+            "Une dispute"
+          ],
+          "itemId": "un-jeu-de-mots"
+        },
+        {
+          "id": "c2-u05-l3-e5",
+          "type": "wordCard",
+          "itemId": "un-jeu-de-mots"
+        },
+        {
+          "id": "c2-u05-l3-e6",
+          "type": "shadowing",
+          "french": "Un jeu de mots",
+          "itemId": "un-jeu-de-mots",
+          "audio": "assets/audio/c2/u05/un_jeu_de_mots.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e7",
+          "type": "wordCard",
+          "itemId": "un-calembour"
+        },
+        {
+          "id": "c2-u05-l3-e8",
+          "type": "wordCard",
+          "itemId": "une-contrepeterie"
+        },
+        {
+          "id": "c2-u05-l3-e9",
+          "type": "shadowing",
+          "french": "Une contrepèterie",
+          "itemId": "une-contrepeterie",
+          "audio": "assets/audio/c2/u05/une_contrepeterie.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e10",
+          "type": "wordCard",
+          "itemId": "une-devinette"
+        },
+        {
+          "id": "c2-u05-l3-e11",
+          "type": "wordCard",
+          "itemId": "une-charade"
+        },
+        {
+          "id": "c2-u05-l3-e12",
+          "type": "shadowing",
+          "french": "Une charade",
+          "itemId": "une-charade",
+          "audio": "assets/audio/c2/u05/une_charade.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e13",
+          "type": "wordCard",
+          "itemId": "un-quiproquo"
+        },
+        {
+          "id": "c2-u05-l3-e14",
+          "type": "wordCard",
+          "itemId": "a-double-sens"
+        },
+        {
+          "id": "c2-u05-l3-e15",
+          "type": "shadowing",
+          "french": "À double sens",
+          "itemId": "a-double-sens",
+          "audio": "assets/audio/c2/u05/a_double_sens.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e16",
+          "type": "wordCard",
+          "itemId": "une-boutade"
+        },
+        {
+          "id": "c2-u05-l3-e17",
+          "type": "wordCard",
+          "itemId": "tomber-a-plat"
+        },
+        {
+          "id": "c2-u05-l3-e18",
+          "type": "shadowing",
+          "french": "Tomber à plat",
+          "itemId": "tomber-a-plat",
+          "audio": "assets/audio/c2/u05/tomber_a_plat.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-virelangue"
+        },
+        {
+          "id": "c2-u05-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did each of them believe?",
+          "french": "Elle parlait de son chien, il croyait qu'elle parlait de son mari. Quel quiproquo !",
+          "answer": "Two different things",
+          "options": [
+            "Nothing",
+            "The same thing",
+            "Two different things"
+          ],
+          "itemId": "un-quiproquo",
+          "audio": "assets/audio/c2/u05/elle_parlait_de_son_chien_il_croyait_quelle_parlait_de_son_mari_quel.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un calembour": "A pun on sounds",
+            "Un jeu de mots": "A play on words",
+            "Une charade": "A syllable riddle",
+            "Une boutade": "A quip",
+            "Un virelangue": "A tongue twister"
+          }
+        },
+        {
+          "id": "c2-u05-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Mon premier miaule, mon second se boit, mon tout abrite un roi.\" What is the answer?",
+          "answer": "Château",
+          "options": [
+            "Chapeau",
+            "Chameau",
+            "Château"
+          ],
+          "itemId": "une-charade"
+        },
+        {
+          "id": "c2-u05-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "How did the audience react?",
+          "french": "J'ai raconté ma meilleure blague. Silence. Une chaise a grincé. Quelqu'un a toussé.",
+          "answer": "It fell flat",
+          "options": [
+            "It fell flat",
+            "They roared with laughter",
+            "They clapped"
+          ],
+          "itemId": "tomber-a-plat",
+          "audio": "assets/audio/c2/u05/jai_raconte_ma_meilleure_blague_silence_une_chaise_a_grince_quelquun.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Un pot sale\" becomes \"un sot pâle\". What has happened?",
+          "answer": "Une contrepèterie",
+          "options": [
+            "Une charade",
+            "Un quiproquo",
+            "Une contrepèterie"
+          ],
+          "itemId": "une-contrepeterie"
+        },
+        {
+          "id": "c2-u05-l3-e25",
+          "type": "match",
+          "prompt": "Match the question to the wordplay.",
+          "pairs": {
+            "Répète très vite": "un virelangue",
+            "Devine !": "une devinette",
+            "Mon premier, mon second": "une charade",
+            "Il y a deux façons de comprendre": "une phrase à double sens"
+          },
+          "itemId": "a-double-sens"
+        },
+        {
+          "id": "c2-u05-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Did he mean it?",
+          "french": "« Je n'ai jamais eu tort, sauf le jour où j'ai cru avoir tort. » Ce n'était qu'une boutade, évidemment.",
+          "answer": "No, it was a light joke",
+          "options": [
+            "Yes, he's sure",
+            "No, it was a light joke",
+            "He apologised"
+          ],
+          "itemId": "une-boutade",
+          "audio": "assets/audio/c2/u05/je_nai_jamais_eu_tort_sauf_le_jour_ou_jai_cru_avoir_tort_ce_netait.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un procès",
+            "Un litige",
+            "Un verdict",
+            "Un calembour"
+          ],
+          "answer": "Un calembour",
+          "why": "The others belong in court.",
+          "itemId": "un-calembour"
+        },
+        {
+          "id": "c2-u05-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Un chasseur sachant chasser doit savoir chasser sans son chien.\" What do you feel?",
+          "answer": "My tongue is in knots",
+          "options": [
+            "I'm afraid of dogs",
+            "My tongue is in knots",
+            "I'm hungry"
+          ],
+          "itemId": "un-virelangue"
+        },
+        {
+          "id": "c2-u05-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the answer to the riddle?",
+          "french": "J'ai une devinette : plus j'ai de gardiens, moins je suis gardé. Qui suis-je ? Un secret !",
+          "answer": "A secret",
+          "options": [
+            "A prison",
+            "A secret",
+            "A goalkeeper"
+          ],
+          "itemId": "une-devinette",
+          "audio": "assets/audio/c2/u05/jai_une_devinette_plus_jai_de_gardiens_moins_je_suis_garde_qui_suis.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e30",
+          "type": "fillGap",
+          "prompt": "Ma blague est tombée à ___, personne n'a ri.",
+          "answer": "plat",
+          "options": [
+            "sens",
+            "bas",
+            "plat"
+          ],
+          "itemId": "tomber-a-plat"
+        },
+        {
+          "id": "c2-u05-l3-e31",
+          "type": "buildSentence",
+          "english": "What a bad pun, and I'm proud of it! (use en)",
+          "tiles": [
+            "jeu",
+            "suis",
+            "quel",
+            "mots",
+            "de",
+            "mauvais",
+            "j'en",
+            "fier",
+            "et"
+          ],
+          "answer": "Quel mauvais jeu de mots, et j'en suis fier !",
+          "itemId": "un-jeu-de-mots"
+        },
+        {
+          "id": "c2-u05-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette phrases est à double sens.",
+          "answer": "Cette phrase est à double sens.",
+          "options": [
+            "phrasé",
+            "phrase",
+            "phares"
+          ],
+          "why": "One sentence: cette phrase. It sounds the same.",
+          "itemId": "a-double-sens"
+        },
+        {
+          "id": "c2-u05-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il m'a pris pour le serveur : quel ___ !",
+          "answer": "quiproquo",
+          "options": [
+            "quiproquo",
+            "virelangue",
+            "calembour"
+          ],
+          "itemId": "un-quiproquo"
+        },
+        {
+          "id": "c2-u05-l3-e34",
+          "type": "translate",
+          "english": "I've got a riddle for you. (to a friend)",
+          "answer": "J'ai une devinette pour toi.",
+          "itemId": "une-devinette"
+        },
+        {
+          "id": "c2-u05-l3-e35",
+          "type": "buildSentence",
+          "english": "A good spoonerism is explained by nobody. (use n'est expliquée par)",
+          "tiles": [
+            "une",
+            "personne",
+            "n'est",
+            "contrepèterie",
+            "par",
+            "expliquée",
+            "bonne"
+          ],
+          "answer": "Une bonne contrepèterie n'est expliquée par personne.",
+          "itemId": "une-contrepeterie"
+        },
+        {
+          "id": "c2-u05-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il adorent les calembours.",
+          "answer": "Il adore les calembours.",
+          "options": [
+            "adorez",
+            "adores",
+            "adore"
+          ],
+          "why": "One man: il adore. It sounds the same.",
+          "itemId": "un-calembour"
+        },
+        {
+          "id": "c2-u05-l3-e37",
+          "type": "fillGap",
+          "prompt": "Mon premier, mon second, mon tout : c'est une ___.",
+          "answer": "charade",
+          "options": [
+            "vanne",
+            "caricature",
+            "charade"
+          ],
+          "itemId": "une-charade"
+        },
+        {
+          "id": "c2-u05-l3-e38",
+          "type": "buildSentence",
+          "english": "It was a quip, but the minister took it badly. (use mal prendre)",
+          "tiles": [
+            "l'a",
+            "une",
+            "boutade",
+            "c'était",
+            "ministre",
+            "le",
+            "mal",
+            "mais",
+            "prise"
+          ],
+          "answer": "C'était une boutade, mais le ministre l'a mal prise.",
+          "itemId": "une-boutade"
+        },
+        {
+          "id": "c2-u05-l3-e39",
+          "type": "translate",
+          "english": "Repeat this tongue twister three times! (to a friend)",
+          "answer": "Répète ce virelangue trois fois !",
+          "alsoCorrect": [
+            "Répète trois fois ce virelangue !"
+          ],
+          "itemId": "un-virelangue"
+        },
+        {
+          "id": "c2-u05-l3-e40",
+          "type": "dictation",
+          "answer": "Son calembour est tombé à plat.",
+          "itemId": "tomber-a-plat",
+          "audio": "assets/audio/c2/u05/son_calembour_est_tombe_a_plat.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est champion du calembour.",
+          "itemId": "un-calembour",
+          "audio": "assets/audio/c2/u05/il_est_champion_du_calembour.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e42",
+          "type": "sayIt",
+          "english": "It's a sentence with a double meaning.",
+          "answer": "C'est une phrase à double sens.",
+          "itemId": "a-double-sens"
+        },
+        {
+          "id": "c2-u05-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Toute la pièce repose sur un quiproquo.",
+          "itemId": "un-quiproquo",
+          "audio": "assets/audio/c2/u05/toute_la_piece_repose_sur_un_quiproquo.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e44",
+          "type": "sayIt",
+          "english": "Children love syllable riddles.",
+          "answer": "Les enfants adorent les charades.",
+          "itemId": "une-charade"
+        },
+        {
+          "id": "c2-u05-l3-e45",
+          "type": "sayIt",
+          "english": "It was only a quip.",
+          "answer": "Ce n'était qu'une boutade.",
+          "itemId": "une-boutade"
+        },
+        {
+          "id": "c2-u05-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les chaussettes de l'archiduchesse sont-elles sèches ?",
+          "itemId": "un-virelangue",
+          "audio": "assets/audio/c2/u05/les_chaussettes_de_larchiduchesse_sont_elles_seches.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e47",
+          "type": "sayIt",
+          "english": "What a bad pun!",
+          "answer": "Quel mauvais jeu de mots !",
+          "itemId": "un-jeu-de-mots"
+        },
+        {
+          "id": "c2-u05-l3-e48",
+          "type": "sayIt",
+          "english": "Ask a riddle, wait three seconds, give the answer, and apologise for it.",
+          "answer": "J'ai une… Alors ? C'est… Désolé, …",
+          "itemId": "une-devinette"
+        },
+        {
+          "id": "c2-u05-l3-e49",
+          "type": "dictation",
+          "answer": "Je ne comprends jamais les contrepèteries.",
+          "itemId": "une-contrepeterie",
+          "audio": "assets/audio/c2/u05/je_ne_comprends_jamais_les_contrepeteries.mp3"
+        },
+        {
+          "id": "c2-u05-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "In English you play \"charades\" with your hands. What do the French call that game?",
+          "answer": "Le mime",
+          "options": [
+            "La charade",
+            "Le mime",
+            "Le calembour"
+          ],
+          "itemId": "une-charade"
+        },
+        {
+          "id": "c2-u05-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un jeu de mots": "A play on words",
+            "Un calembour": "A pun on sounds",
+            "Une contrepèterie": "A spoonerism",
+            "Une devinette": "A riddle",
+            "Un quiproquo": "A mix-up",
+            "À double sens": "With a double meaning",
+            "Tomber à plat": "To fall flat",
+            "Un virelangue": "A tongue twister"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u05-l4",
+      "title": "Everyone smiled but me",
+      "topic": "Cultural references",
+      "outcome": "You can catch the references in a French conversation.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-replique-culte",
+          "type": "phrase",
+          "french": "Une réplique culte",
+          "english": "A famous line (from a film)",
+          "pronunciation": "ewn ray-pleek KEWLT",
+          "audio": "assets/audio/c2/u05/une_replique_culte.mp3",
+          "note": "The French quote whole films at dinner.",
+          "exampleFrench": "Il cite des répliques cultes toute la journée.",
+          "exampleEnglish": "He quotes famous lines all day long."
+        },
+        {
+          "id": "un-clin-doeil",
+          "type": "phrase",
+          "french": "Un clin d'œil",
+          "english": "A wink / A nod to something",
+          "pronunciation": "uhn klan DUH-y",
+          "audio": "assets/audio/c2/u05/un_clin_doeil.mp3",
+          "note": "En un clin d'œil: in the blink of an eye.",
+          "exampleFrench": "C'est un clin d'œil à Molière.",
+          "exampleEnglish": "It's a nod to Molière."
+        },
+        {
+          "id": "une-parodie",
+          "type": "word",
+          "french": "Une parodie",
+          "english": "A parody / A spoof",
+          "pronunciation": "ewn pa-ro-DEE",
+          "audio": "assets/audio/c2/u05/une_parodie.mp3",
+          "note": "You copy a style to laugh at it, or to say thank you.",
+          "exampleFrench": "C'est une parodie de film d'espionnage.",
+          "exampleEnglish": "It's a spoof of a spy film."
+        },
+        {
+          "id": "un-sketch",
+          "type": "word",
+          "french": "Un sketch",
+          "english": "A comedy sketch",
+          "pronunciation": "uhn SKETCH",
+          "audio": "assets/audio/c2/u05/un_sketch.mp3",
+          "note": "Never a drawing: that's un croquis.",
+          "exampleFrench": "Je connais ce sketch par cœur.",
+          "exampleEnglish": "I know this sketch by heart."
+        },
+        {
+          "id": "revenons-a-nos-moutons",
+          "type": "phrase",
+          "french": "Revenons à nos moutons",
+          "english": "Let's get back to the subject",
+          "verb": "revenir",
+          "pronunciation": "ruh-vuh-NOHN za noh moo-TOHN",
+          "audio": "assets/audio/c2/u05/revenons_a_nos_moutons.mp3",
+          "note": "\"To our sheep\": a judge says it in a farce from the fifteenth century.",
+          "exampleFrench": "Bon, revenons à nos moutons.",
+          "exampleEnglish": "Right, let's get back to the subject."
+        },
+        {
+          "id": "une-madeleine-de-proust",
+          "type": "phrase",
+          "french": "Une madeleine de Proust",
+          "english": "A taste or smell that brings back the past",
+          "pronunciation": "ewn mad-LEHN duh PROOST",
+          "audio": "assets/audio/c2/u05/une_madeleine_de_proust.mp3",
+          "note": "In Proust's novel, a small cake dipped in tea wakes a whole childhood.",
+          "exampleFrench": "Cette soupe, c'est ma madeleine de Proust.",
+          "exampleEnglish": "This soup takes me straight back to childhood."
+        },
+        {
+          "id": "le-talon-dachille",
+          "type": "phrase",
+          "french": "Le talon d'Achille",
+          "english": "The Achilles heel",
+          "pronunciation": "luh ta-LOHN da-SHEEL",
+          "audio": "assets/audio/c2/u05/le_talon_dachille.mp3",
+          "note": "Ch as in \"shoe\".",
+          "exampleFrench": "Le chocolat est mon talon d'Achille.",
+          "exampleEnglish": "Chocolate is my Achilles heel."
+        },
+        {
+          "id": "larroseur-arrose",
+          "type": "phrase",
+          "french": "L'arroseur arrosé",
+          "english": "The joker caught by his own joke",
+          "pronunciation": "la-roh-ZUHR a-roh-ZAY",
+          "audio": "assets/audio/c2/u05/larroseur_arrose.mp3",
+          "note": "A film by the Lumière brothers, 1895: one of the first comedies ever shown.",
+          "exampleFrench": "C'est l'arroseur arrosé !",
+          "exampleEnglish": "The joke's on him!"
+        },
+        {
+          "id": "cultiver-son-jardin",
+          "type": "phrase",
+          "french": "Cultiver son jardin",
+          "english": "To tend one's own garden",
+          "verb": "cultiver",
+          "pronunciation": "kewl-tee-VAY sohn zhar-DAN",
+          "audio": "assets/audio/c2/u05/cultiver_son_jardin.mp3",
+          "note": "The last words of Voltaire's Candide: do your own work well.",
+          "exampleFrench": "Depuis sa retraite, il cultive son jardin.",
+          "exampleEnglish": "Since he retired, he has tended his own garden."
+        },
+        {
+          "id": "faire-un-tabac",
+          "type": "phrase",
+          "french": "Faire un tabac",
+          "english": "To be a big hit",
+          "verb": "faire",
+          "pronunciation": "fehr uhn ta-BA",
+          "audio": "assets/audio/c2/u05/faire_un_tabac.mp3",
+          "note": "Nothing to do with smoking. The c isn't heard.",
+          "exampleFrench": "Son spectacle fait un tabac.",
+          "exampleEnglish": "Her show is a big hit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u05-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une boutade": "A quip",
+            "Un quiproquo": "A mix-up",
+            "Une devinette": "A riddle",
+            "Cocasse": "Comical",
+            "L'autodérision": "Laughing at oneself",
+            "Une clause": "A clause"
+          }
+        },
+        {
+          "id": "c2-u05-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is special about the shop's name?",
+          "french": "Le coiffeur s'appelle « Diminu'tif ». Un tif, c'est un cheveu : c'est un nom à double sens !",
+          "answer": "It has two meanings",
+          "options": [
+            "It's a family name",
+            "It has two meanings",
+            "It's English"
+          ],
+          "itemId": "a-double-sens",
+          "audio": "assets/audio/c2/u05/le_coiffeur_sappelle_diminutif_un_tif_cest_un_cheveu_cest_un_nom_a.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e3",
+          "type": "fillGap",
+          "prompt": "Un ___, ça se répète vite, et ça fait des nœuds !",
+          "answer": "virelangue",
+          "options": [
+            "virelangue",
+            "fou rire",
+            "quiproquo"
+          ],
+          "itemId": "un-virelangue"
+        },
+        {
+          "id": "c2-u05-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at table, someone says a line from an old film, and everybody finishes it together. What is it?",
+          "answer": "Une réplique culte",
+          "options": [
+            "Une réplique culte",
+            "Un mensonge",
+            "Un menu"
+          ],
+          "itemId": "une-replique-culte"
+        },
+        {
+          "id": "c2-u05-l4-e5",
+          "type": "wordCard",
+          "itemId": "une-replique-culte"
+        },
+        {
+          "id": "c2-u05-l4-e6",
+          "type": "shadowing",
+          "french": "Une réplique culte",
+          "itemId": "une-replique-culte",
+          "audio": "assets/audio/c2/u05/une_replique_culte.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-clin-doeil"
+        },
+        {
+          "id": "c2-u05-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-parodie"
+        },
+        {
+          "id": "c2-u05-l4-e9",
+          "type": "shadowing",
+          "french": "Une parodie",
+          "itemId": "une-parodie",
+          "audio": "assets/audio/c2/u05/une_parodie.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e10",
+          "type": "wordCard",
+          "itemId": "un-sketch"
+        },
+        {
+          "id": "c2-u05-l4-e11",
+          "type": "wordCard",
+          "itemId": "revenons-a-nos-moutons"
+        },
+        {
+          "id": "c2-u05-l4-e12",
+          "type": "shadowing",
+          "french": "Revenons à nos moutons",
+          "itemId": "revenons-a-nos-moutons",
+          "audio": "assets/audio/c2/u05/revenons_a_nos_moutons.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e13",
+          "type": "wordCard",
+          "itemId": "une-madeleine-de-proust"
+        },
+        {
+          "id": "c2-u05-l4-e14",
+          "type": "wordCard",
+          "itemId": "le-talon-dachille"
+        },
+        {
+          "id": "c2-u05-l4-e15",
+          "type": "shadowing",
+          "french": "Le talon d'Achille",
+          "itemId": "le-talon-dachille",
+          "audio": "assets/audio/c2/u05/le_talon_dachille.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e16",
+          "type": "wordCard",
+          "itemId": "larroseur-arrose"
+        },
+        {
+          "id": "c2-u05-l4-e17",
+          "type": "wordCard",
+          "itemId": "cultiver-son-jardin"
+        },
+        {
+          "id": "c2-u05-l4-e18",
+          "type": "shadowing",
+          "french": "Cultiver son jardin",
+          "itemId": "cultiver-son-jardin",
+          "audio": "assets/audio/c2/u05/cultiver_son_jardin.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e19",
+          "type": "wordCard",
+          "itemId": "faire-un-tabac"
+        },
+        {
+          "id": "c2-u05-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the smell do to him?",
+          "french": "L'odeur de la craie, c'est ma madeleine de Proust : j'ai de nouveau sept ans.",
+          "answer": "Takes him back to childhood",
+          "options": [
+            "Makes him sneeze",
+            "Takes him back to childhood",
+            "Makes him hungry"
+          ],
+          "itemId": "une-madeleine-de-proust",
+          "audio": "assets/audio/c2/u05/lodeur_de_la_craie_cest_ma_madeleine_de_proust_jai_de_nouveau_sept_ans.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une réplique culte": "A famous line",
+            "Une parodie": "A spoof",
+            "Un sketch": "A comedy sketch",
+            "Le talon d'Achille": "The Achilles heel",
+            "Faire un tabac": "To be a big hit"
+          }
+        },
+        {
+          "id": "c2-u05-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "He put salt in the sugar bowl to trap his sister, then forgot, and drank his coffee. Who is he?",
+          "answer": "L'arroseur arrosé",
+          "options": [
+            "Un griot",
+            "Un pirate",
+            "L'arroseur arrosé"
+          ],
+          "itemId": "larroseur-arrose"
+        },
+        {
+          "id": "c2-u05-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher want to do?",
+          "french": "Votre chat est très intéressant, Hugo, mais revenons à nos moutons : l'accord du participe passé.",
+          "answer": "Return to the lesson",
+          "options": [
+            "Return to the lesson",
+            "Go home",
+            "Talk about animals"
+          ],
+          "itemId": "revenons-a-nos-moutons",
+          "audio": "assets/audio/c2/u05/votre_chat_est_tres_interessant_hugo_mais_revenons_a_nos_moutons.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "The new film ends with a boy who runs to the sea, like in an old classic. What is it?",
+          "answer": "Un clin d'œil",
+          "options": [
+            "Un fou rire",
+            "Un clin d'œil",
+            "Un litige"
+          ],
+          "itemId": "un-clin-doeil"
+        },
+        {
+          "id": "c2-u05-l4-e25",
+          "type": "match",
+          "prompt": "Match the expression to its origin.",
+          "pairs": {
+            "Cultiver son jardin": "Voltaire",
+            "Le talon d'Achille": "la mythologie grecque",
+            "L'arroseur arrosé": "les frères Lumière"
+          },
+          "itemId": "cultiver-son-jardin"
+        },
+        {
+          "id": "c2-u05-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Are there any seats left?",
+          "french": "La pièce fait un tabac depuis septembre. Il faut réserver trois mois à l'avance !",
+          "answer": "Hardly, it's a big hit",
+          "options": [
+            "Yes, it's empty",
+            "It was cancelled",
+            "Hardly, it's a big hit"
+          ],
+          "itemId": "faire-un-tabac",
+          "audio": "assets/audio/c2/u05/la_piece_fait_un_tabac_depuis_septembre_il_faut_reserver_trois_mois_a.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un mouton",
+            "Un talon",
+            "Un sketch",
+            "Un jardin"
+          ],
+          "answer": "Un sketch",
+          "why": "The others aren't shows.",
+          "itemId": "un-sketch"
+        },
+        {
+          "id": "c2-u05-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "The spy orders a warm milk, trips over his cape and arrests himself. What are you watching?",
+          "answer": "Une parodie",
+          "options": [
+            "Un documentaire",
+            "Une parodie",
+            "Un procès"
+          ],
+          "itemId": "une-parodie"
+        },
+        {
+          "id": "c2-u05-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the champion's weak point?",
+          "french": "Elle gagne tout, sauf sur terre battue. C'est son talon d'Achille.",
+          "answer": "One kind of court",
+          "options": [
+            "Her heel",
+            "Her age",
+            "One kind of court"
+          ],
+          "itemId": "le-talon-dachille",
+          "audio": "assets/audio/c2/u05/elle_gagne_tout_sauf_sur_terre_battue_cest_son_talon_dachille.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e30",
+          "type": "fillGap",
+          "prompt": "Son livre a fait un ___ : cent mille exemplaires !",
+          "answer": "tabac",
+          "options": [
+            "tabac",
+            "jardin",
+            "sketch"
+          ],
+          "itemId": "faire-un-tabac"
+        },
+        {
+          "id": "c2-u05-l4-e31",
+          "type": "buildSentence",
+          "english": "This scene is a nod to the first comedies in cinema. (use du cinéma)",
+          "tiles": [
+            "aux",
+            "d'œil",
+            "comédies",
+            "un",
+            "clin",
+            "scène",
+            "du",
+            "premières",
+            "cette",
+            "est",
+            "cinéma"
+          ],
+          "answer": "Cette scène est un clin d'œil aux premières comédies du cinéma.",
+          "itemId": "un-clin-doeil"
+        },
+        {
+          "id": "c2-u05-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Revenons à nos mouton.",
+          "answer": "Revenons à nos moutons.",
+          "options": [
+            "montons",
+            "moulins",
+            "moutons"
+          ],
+          "why": "Always several sheep: nos moutons. It sounds the same.",
+          "itemId": "revenons-a-nos-moutons"
+        },
+        {
+          "id": "c2-u05-l4-e33",
+          "type": "fillGap",
+          "prompt": "Il voulait piéger les autres, et le voilà piégé : c'est l'arroseur ___ !",
+          "answer": "arrosé",
+          "options": [
+            "arrosé",
+            "arrosant",
+            "arrosoir"
+          ],
+          "itemId": "larroseur-arrose"
+        },
+        {
+          "id": "c2-u05-l4-e34",
+          "type": "translate",
+          "english": "Chocolate is my Achilles heel.",
+          "answer": "Le chocolat est mon talon d'Achille.",
+          "alsoCorrect": [
+            "Le chocolat, c'est mon talon d'Achille."
+          ],
+          "itemId": "le-talon-dachille"
+        },
+        {
+          "id": "c2-u05-l4-e35",
+          "type": "buildSentence",
+          "english": "He quotes famous lines that nobody knows any more.",
+          "tiles": [
+            "connaît",
+            "cultes",
+            "que",
+            "répliques",
+            "ne",
+            "personne",
+            "plus",
+            "des",
+            "il",
+            "cite"
+          ],
+          "answer": "Il cite des répliques cultes que personne ne connaît plus.",
+          "itemId": "une-replique-culte"
+        },
+        {
+          "id": "c2-u05-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ces parodies me fait rire.",
+          "answer": "Ces parodies me font rire.",
+          "options": [
+            "faits",
+            "font",
+            "fond"
+          ],
+          "why": "Several: elles font.",
+          "itemId": "une-parodie"
+        },
+        {
+          "id": "c2-u05-l4-e37",
+          "type": "fillGap",
+          "prompt": "Je connais ce ___ par cœur, je peux jouer les deux rôles !",
+          "answer": "sketch",
+          "options": [
+            "clin d'œil",
+            "sketch",
+            "tabac"
+          ],
+          "itemId": "un-sketch"
+        },
+        {
+          "id": "c2-u05-l4-e38",
+          "type": "buildSentence",
+          "english": "Rather than criticising others, tend your own garden. (to a friend, use ton)",
+          "tiles": [
+            "critiquer",
+            "ton",
+            "autres",
+            "jardin",
+            "que",
+            "plutôt",
+            "les",
+            "cultive",
+            "de"
+          ],
+          "answer": "Plutôt que de critiquer les autres, cultive ton jardin.",
+          "alsoCorrect": [
+            "Cultive ton jardin plutôt que de critiquer les autres."
+          ],
+          "itemId": "cultiver-son-jardin"
+        },
+        {
+          "id": "c2-u05-l4-e39",
+          "type": "translate",
+          "english": "This soup takes me straight back to childhood. (use madeleine)",
+          "answer": "Cette soupe, c'est ma madeleine de Proust.",
+          "alsoCorrect": [
+            "Cette soupe est ma madeleine de Proust."
+          ],
+          "itemId": "une-madeleine-de-proust"
+        },
+        {
+          "id": "c2-u05-l4-e40",
+          "type": "dictation",
+          "answer": "C'est un clin d'œil à un sketch célèbre.",
+          "itemId": "un-clin-doeil",
+          "audio": "assets/audio/c2/u05/cest_un_clin_doeil_a_un_sketch_celebre.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il cite des répliques cultes toute la journée.",
+          "itemId": "une-replique-culte",
+          "audio": "assets/audio/c2/u05/il_cite_des_repliques_cultes_toute_la_journee.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e42",
+          "type": "sayIt",
+          "english": "Right, let's get back to the subject. (use bon)",
+          "answer": "Bon, revenons à nos moutons.",
+          "itemId": "revenons-a-nos-moutons"
+        },
+        {
+          "id": "c2-u05-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est l'arroseur arrosé !",
+          "itemId": "larroseur-arrose",
+          "audio": "assets/audio/c2/u05/cest_larroseur_arrose.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e44",
+          "type": "sayIt",
+          "english": "Her show is a big hit.",
+          "answer": "Son spectacle fait un tabac.",
+          "itemId": "faire-un-tabac"
+        },
+        {
+          "id": "c2-u05-l4-e45",
+          "type": "sayIt",
+          "english": "I know this sketch by heart.",
+          "answer": "Je connais ce sketch par cœur.",
+          "itemId": "un-sketch"
+        },
+        {
+          "id": "c2-u05-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Depuis sa retraite, il cultive son jardin.",
+          "itemId": "cultiver-son-jardin",
+          "audio": "assets/audio/c2/u05/depuis_sa_retraite_il_cultive_son_jardin.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e47",
+          "type": "sayIt",
+          "english": "It's a spoof of a spy film.",
+          "answer": "C'est une parodie de film d'espionnage.",
+          "itemId": "une-parodie"
+        },
+        {
+          "id": "c2-u05-l4-e48",
+          "type": "sayIt",
+          "english": "What is your own \"madeleine de Proust\"? The smell, the place, the person.",
+          "answer": "Ma madeleine de Proust, c'est… Je revois…",
+          "itemId": "une-madeleine-de-proust"
+        },
+        {
+          "id": "c2-u05-l4-e49",
+          "type": "dictation",
+          "answer": "Le chocolat, voilà mon talon d'Achille.",
+          "itemId": "le-talon-dachille",
+          "audio": "assets/audio/c2/u05/le_chocolat_voila_mon_talon_dachille.mp3"
+        },
+        {
+          "id": "c2-u05-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "You ask an artist for \"un sketch\" of your dog. Why does she look surprised?",
+          "answer": "Un sketch is a comedy act",
+          "options": [
+            "Un sketch is a comedy act",
+            "It's too expensive",
+            "She's afraid of dogs"
+          ],
+          "itemId": "un-sketch"
+        },
+        {
+          "id": "c2-u05-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un clin d'œil": "A nod to something",
+            "Une réplique culte": "A famous line",
+            "Revenons à nos moutons": "Let's get back to the subject",
+            "Une madeleine de Proust": "A taste that brings back the past",
+            "L'arroseur arrosé": "The joker caught by his own joke",
+            "Cultiver son jardin": "To tend one's own garden",
+            "Une parodie": "A spoof",
+            "Faire un tabac": "To be a big hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u05-l5",
+      "title": "Five minutes on stage",
+      "outcome": "You can make a French audience laugh, and laugh at yourself.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c2-u05-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une blague": "A joke",
+            "Un sketch": "A comedy sketch",
+            "Pince-sans-rire": "Deadpan",
+            "Un jeu de mots": "A play on words",
+            "Tomber à plat": "To fall flat",
+            "Une boutade": "A quip",
+            "Une caricature": "A caricature",
+            "Un virelangue": "A tongue twister"
+          }
+        },
+        {
+          "id": "c2-u05-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Fanny say about last night's comedian?",
+          "french": "Hier, un type a fait dix minutes sur les belles-mères. Lourdingue ! Ma mère a quitté la salle.",
+          "answer": "He was heavy-handed",
+          "options": [
+            "He was ill",
+            "He was brilliant",
+            "He was heavy-handed"
+          ],
+          "itemId": "lourdingue",
+          "audio": "assets/audio/c2/u05/hier_un_type_a_fait_dix_minutes_sur_les_belles_meres_lourdingue_ma.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e3",
+          "type": "buildSentence",
+          "english": "Your joke on the train made me laugh, but the others fell flat. (to a friend)",
+          "tiles": [
+            "mais",
+            "tombées",
+            "à",
+            "le",
+            "ta",
+            "fait",
+            "autres",
+            "rire",
+            "train",
+            "les",
+            "sont",
+            "blague",
+            "plat",
+            "m'a",
+            "sur"
+          ],
+          "answer": "Ta blague sur le train m'a fait rire, mais les autres sont tombées à plat.",
+          "itemId": "tomber-a-plat"
+        },
+        {
+          "id": "c2-u05-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Tes jeux de mot sont trop longs.",
+          "answer": "Tes jeux de mots sont trop longs.",
+          "options": [
+            "mort",
+            "mots",
+            "mode"
+          ],
+          "why": "A play on words: always mots. It sounds the same.",
+          "itemId": "un-jeu-de-mots"
+        },
+        {
+          "id": "c2-u05-l5-e5",
+          "type": "fillGap",
+          "prompt": "Moi, je ne souris jamais : je suis ___.",
+          "answer": "pince-sans-rire",
+          "options": [
+            "loufoque",
+            "pince-sans-rire",
+            "lourdingue"
+          ],
+          "itemId": "pince-sans-rire"
+        },
+        {
+          "id": "c2-u05-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Le dernier débutant pleure encore dans la cuisine\", says Fanny, without a smile. How do you take it?",
+          "answer": "Au second degré",
+          "options": [
+            "Au second degré",
+            "Au premier degré"
+          ],
+          "itemId": "au-second-degre"
+        },
+        {
+          "id": "c2-u05-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Taquiner": "To tease",
+            "Se moquer de": "To make fun of",
+            "Rigoler": "To laugh",
+            "Une vanne": "A dig",
+            "Grinçant": "Dark and jarring",
+            "Loufoque": "Zany",
+            "Une parodie": "A spoof"
+          }
+        },
+        {
+          "id": "c2-u05-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What is her advice?",
+          "french": "Commence par rire de toi. L'autodérision, ça ouvre toutes les portes. Après, tu peux mordre.",
+          "answer": "Laugh at yourself first",
+          "options": [
+            "Laugh at yourself first",
+            "Attack the audience",
+            "Speak faster"
+          ],
+          "itemId": "lautoderision",
+          "audio": "assets/audio/c2/u05/commence_par_rire_de_toi_lautoderision_ca_ouvre_toutes_les_portes.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e9",
+          "type": "fillGap",
+          "prompt": "Douze spectateurs, une salle comble ? Tu te ___ ma tête !",
+          "answer": "paies",
+          "options": [
+            "prends",
+            "fais",
+            "paies"
+          ],
+          "itemId": "se-payer-la-tete-de"
+        },
+        {
+          "id": "c2-u05-l5-e10",
+          "type": "match",
+          "prompt": "Match the word to the example.",
+          "pairs": {
+            "L'humour noir": "rire de la mort",
+            "Une charade": "mon premier, mon second, mon tout",
+            "Un quiproquo": "prendre le roi pour le jardinier",
+            "Un fou rire": "ne plus pouvoir s'arrêter"
+          },
+          "itemId": "un-fou-rire"
+        },
+        {
+          "id": "c2-u05-l5-e11",
+          "type": "buildSentence",
+          "english": "She's pulling your leg: her mother isn't even in the room! (to a friend)",
+          "tiles": [
+            "sa",
+            "n'est",
+            "te",
+            "la",
+            "elle",
+            "même",
+            "fait",
+            "marcher",
+            "salle",
+            "dans",
+            "mère",
+            "pas"
+          ],
+          "answer": "Elle te fait marcher : sa mère n'est même pas dans la salle !",
+          "itemId": "faire-marcher"
+        },
+        {
+          "id": "c2-u05-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Arrêtez de me charriez !",
+          "answer": "Arrêtez de me charrier !",
+          "options": [
+            "charrier",
+            "charriés",
+            "charrié"
+          ],
+          "why": "After de: charrier. It sounds the same.",
+          "itemId": "charrier"
+        },
+        {
+          "id": "c2-u05-l5-e13",
+          "type": "translate",
+          "english": "My brother loves teasing me.",
+          "answer": "Mon frère adore me taquiner.",
+          "itemId": "taquiner"
+        },
+        {
+          "id": "c2-u05-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What joke do you open with?",
+          "french": "Je parle français depuis trois ans. Au début, je disais à tout le monde : « Je suis plein. » On me resservait !",
+          "answer": "A mix-up with your own French",
+          "options": [
+            "A joke about France",
+            "A riddle",
+            "A mix-up with your own French"
+          ],
+          "itemId": "un-quiproquo",
+          "audio": "assets/audio/c2/u05/je_parle_francais_depuis_trois_ans_au_debut_je_disais_a_tout_le_monde.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "You trip on the microphone, bow deeply, and say: \"Première blague.\" The room roars. What have you turned your fall into?",
+          "answer": "Un gag",
+          "options": [
+            "Un gag",
+            "Un procès",
+            "Un litige"
+          ],
+          "itemId": "cocasse"
+        },
+        {
+          "id": "c2-u05-l5-e16",
+          "type": "fillGap",
+          "prompt": "Et là, toute la salle est ___ de rire !",
+          "answer": "morte",
+          "options": [
+            "morte",
+            "folle",
+            "pleine"
+          ],
+          "itemId": "mort-de-rire"
+        },
+        {
+          "id": "c2-u05-l5-e17",
+          "type": "buildSentence",
+          "english": "A riddle for you: what gets wet while drying? (to a group, use qu'est-ce qui, se mouille)",
+          "tiles": [
+            "une",
+            "qu'est-ce",
+            "devinette",
+            "en",
+            "qui",
+            "vous",
+            "pour",
+            "séchant",
+            "mouille",
+            "se"
+          ],
+          "answer": "Une devinette pour vous : qu'est-ce qui se mouille en séchant ?",
+          "itemId": "une-devinette"
+        },
+        {
+          "id": "c2-u05-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Cultiver": "son jardin.",
+            "Revenons": "à nos moutons.",
+            "Faire": "un tabac.",
+            "Lancer": "une vanne."
+          },
+          "itemId": "cultiver-son-jardin"
+        },
+        {
+          "id": "c2-u05-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "C'est une satire grinçant.",
+          "answer": "C'est une satire grinçante.",
+          "options": [
+            "grincer",
+            "grinçante",
+            "grinçants"
+          ],
+          "why": "Satire is feminine: grinçante, and you hear the t.",
+          "itemId": "grincant"
+        },
+        {
+          "id": "c2-u05-l5-e20",
+          "type": "translate",
+          "english": "It's a sentence with a double meaning.",
+          "answer": "C'est une phrase à double sens.",
+          "itemId": "a-double-sens"
+        },
+        {
+          "id": "c2-u05-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What did the journalist in the back row write?",
+          "french": "Un humour absurde, un clin d'œil à Molière, et une autodérision irrésistible. À suivre !",
+          "answer": "A very good review",
+          "options": [
+            "A very good review",
+            "A bad review",
+            "A recipe"
+          ],
+          "itemId": "un-clin-doeil",
+          "audio": "assets/audio/c2/u05/un_humour_absurde_un_clin_doeil_a_moliere_et_une_autoderision.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e22",
+          "type": "match",
+          "prompt": "Match the expression to its meaning.",
+          "pairs": {
+            "L'arroseur arrosé": "le piégeur piégé",
+            "Le talon d'Achille": "le point faible",
+            "Revenons à nos moutons": "reprenons le sujet"
+          },
+          "itemId": "larroseur-arrose"
+        },
+        {
+          "id": "c2-u05-l5-e23",
+          "type": "fillGap",
+          "prompt": "Le public veut tout de suite une autre ___ !",
+          "answer": "blague",
+          "options": [
+            "blague",
+            "greffe",
+            "clause"
+          ],
+          "itemId": "une-blague"
+        },
+        {
+          "id": "c2-u05-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Sensé",
+            "Absurde",
+            "Rationnel",
+            "Logique"
+          ],
+          "answer": "Absurde",
+          "why": "The others make sense.",
+          "itemId": "absurde"
+        },
+        {
+          "id": "c2-u05-l5-e25",
+          "type": "buildSentence",
+          "english": "Fanny answers with a quip: my mother almost smiled. (use a failli)",
+          "tiles": [
+            "a",
+            "par",
+            "fanny",
+            "répond",
+            "une",
+            "sourire",
+            "ma",
+            "boutade",
+            "mère",
+            "failli"
+          ],
+          "answer": "Fanny répond par une boutade : ma mère a failli sourire.",
+          "itemId": "une-boutade"
+        },
+        {
+          "id": "c2-u05-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Un pot sale\", \"un sot pâle\"… Fanny's mother blushes. What was she afraid you'd say?",
+          "answer": "Une contrepèterie plus osée",
+          "options": [
+            "Une réplique culte",
+            "Une contrepèterie plus osée",
+            "Une charade"
+          ],
+          "itemId": "une-contrepeterie"
+        },
+        {
+          "id": "c2-u05-l5-e27",
+          "type": "dictation",
+          "answer": "Ce soir, l'accent est mon talon d'Achille.",
+          "itemId": "le-talon-dachille",
+          "audio": "assets/audio/c2/u05/ce_soir_laccent_est_mon_talon_dachille.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est champion du calembour.",
+          "itemId": "un-calembour",
+          "audio": "assets/audio/c2/u05/il_est_champion_du_calembour.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e29",
+          "type": "sayIt",
+          "english": "Right, let's get back to the subject. (use bon)",
+          "answer": "Bon, revenons à nos moutons.",
+          "itemId": "revenons-a-nos-moutons"
+        },
+        {
+          "id": "c2-u05-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il cite des répliques cultes toute la journée.",
+          "itemId": "une-replique-culte",
+          "audio": "assets/audio/c2/u05/il_cite_des_repliques_cultes_toute_la_journee.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e31",
+          "type": "sayIt",
+          "english": "He likes dark humour.",
+          "answer": "Il aime l'humour noir.",
+          "itemId": "lhumour-noir"
+        },
+        {
+          "id": "c2-u05-l5-e32",
+          "type": "sayIt",
+          "english": "Children love syllable riddles.",
+          "answer": "Les enfants adorent les charades.",
+          "itemId": "une-charade"
+        },
+        {
+          "id": "c2-u05-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce virelangue me rend fou.",
+          "itemId": "un-virelangue",
+          "audio": "assets/audio/c2/u05/ce_virelangue_me_rend_fou.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e34",
+          "type": "sayIt",
+          "english": "It's a spoof of a spy film.",
+          "answer": "C'est une parodie de film d'espionnage.",
+          "itemId": "une-parodie"
+        },
+        {
+          "id": "c2-u05-l5-e35",
+          "type": "sayIt",
+          "english": "This drawing is a caricature.",
+          "answer": "Ce dessin est une caricature.",
+          "itemId": "une-caricature"
+        },
+        {
+          "id": "c2-u05-l5-e36",
+          "type": "sayIt",
+          "english": "Your turn: thirty seconds on stage. Laugh at yourself, tell one joke, leave with a nod to the audience.",
+          "answer": "Bonsoir ! Moi, … L'autre jour, … Merci, vous êtes…",
+          "itemId": "un-sketch"
+        },
+        {
+          "id": "c2-u05-l5-e37",
+          "type": "dictation",
+          "answer": "L'odeur du théâtre, ma madeleine de Proust.",
+          "itemId": "une-madeleine-de-proust",
+          "audio": "assets/audio/c2/u05/lodeur_du_theatre_ma_madeleine_de_proust.mp3"
+        },
+        {
+          "id": "c2-u05-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Fanny hands you the programme. Your name is on it, for Saturday. \"Ma mère a insisté. Elle doit être malade.\" Did you do well?",
+          "answer": "Yes, you're a hit",
+          "options": [
+            "No, they hated it",
+            "Her mother is ill",
+            "Yes, you're a hit"
+          ],
+          "itemId": "faire-un-tabac"
+        },
+        {
+          "id": "c2-u05-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Se moquer de": "To make fun of",
+            "Charrier": "To tease, to go too far",
+            "Cocasse": "Comical",
+            "Loufoque": "Zany",
+            "Un sketch": "A comedy sketch",
+            "Se payer la tête de quelqu'un": "To take the mickey out of someone",
+            "Faire un tabac": "To be a big hit",
+            "Rigoler": "To laugh"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c2-u05-rp",
+    "title": "Five minutes on stage",
+    "setting": "A tiny comedy cellar in Montreuil. You go on tonight, for the first time.",
+    "aiRole": "Fanny, a deadpan comedian who runs the club, who never smiles, and who is much kinder than she sounds",
+    "learnerGoal": "Pitch your best joke, explain a pun that fell flat, take her teasing with humour, and tease her back.",
+    "openingLine": "Bonsoir. Il y a douze personnes dans la salle, dont ma mère. Elle ne rit jamais. Bon courage. Alors, ce numéro, il parle de quoi ?",
+    "targetPhrases": [
+      "Je te fais marcher !",
+      "C'est à prendre au second degré.",
+      "J'étais mort de rire.",
+      "C'est un jeu de mots.",
+      "Ma blague est tombée à plat."
+    ],
+    "maxTurns": 8
+  }
+}
