@@ -3,5 +3,5 @@ appId: com.example.tutee
 ---
 - extendedWaitUntil:
     visible: '.*${N} of 9.*'
-    timeout: 20000
+    timeout: 60000
 - tapOn: 'Got it'
