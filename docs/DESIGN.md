@@ -94,6 +94,8 @@ Motion explains what happened. With "reduce motion" on, use a fade or no movemen
 - **`Arrive`:** something new comes in with a short slide and fade, such as the next question and its answers. Pompon stays where he is. Only what is new moves in: the old question is simply gone.
 - **`GrowingPage`:** what opens from a card or a circle grows out of the spot that was tapped, and folds back into it. Settings and sign-in change the phone's usual way.
 - **On the Road** Pompon walks from where he was last seen, with small jumps. He only celebrates a new level.
+- **`Crowd`:** the words of a new lesson come out from behind Pompon and stand around him. Up to six, and tapping one opens it. `CountUp` counts the results. This is seen once, so it may take a second.
+- **On Home** a finished row gets its tick with a `Pop`, then its flame flies into the streak and the number goes up. Once a day at most.
 - **Nobody waits for motion.** A tap counts at once, and the movement follows it. Most take about a third of a second.
 - **One thing leads,** and the details come a moment later. No long spins, no text that writes itself.
 
