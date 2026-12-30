@@ -45,6 +45,23 @@ class RenderFlight extends RenderPlace implements InTheAir {
   bool resizes = false;
   bool still = false;
 
+  /// Goes along with whatever moves it, such as a scrolling page, instead of
+  /// sliding after it.
+  bool follows = false;
+
+  /// Off while its tab is closed. Shown again, it comes from wherever its [id]
+  /// was seen last, as if it were new.
+  bool get isShown => _isShown;
+  bool _isShown = true;
+  set isShown(bool value) {
+    if (value == _isShown) return;
+    _isShown = value;
+    _home = null;
+    _from = null;
+    _places.land(this);
+    if (value) markNeedsPaint();
+  }
+
   static const _highest = 24.0;
   static const _growth = 0.06;
 
@@ -105,6 +122,7 @@ class RenderFlight extends RenderPlace implements InTheAir {
     final isNew = _home == null;
     final from = _places.lastPlaceOf(_id);
     _home = home;
+    if (follows && !isNew) return;
     if (still || from == null || from == home) {
       _from = null;
       _places.land(this);
