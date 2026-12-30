@@ -106,6 +106,9 @@ abstract final class AppMotion {
   static const arriveStep = Duration(milliseconds: 45);
   /// One card leaving a deck and the next one stepping forward.
   static const deal = Duration(milliseconds: 420);
+  /// A page growing out of what was tapped, and folding back.
+  static const open = Duration(milliseconds: 380);
+  static const close = Duration(milliseconds: 280);
   /// Pompon's jump at a right answer, and the shake of one that isn't.
   static const hop = Duration(milliseconds: 520);
   static const nudge = Duration(milliseconds: 260);
@@ -120,6 +123,8 @@ abstract final class AppMotion {
   static const streakTick = Duration(milliseconds: 1000);
   static const confetti = Duration(milliseconds: 3200);
   static const levelUp = Duration(milliseconds: 1600);
+  /// Pompon's step on the road after a lesson, with a moment to look first.
+  static const roadStep = Duration(milliseconds: 1200);
   static const ease = Cubic(0.45, 0, 0.25, 1);
 }
 
