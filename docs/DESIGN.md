@@ -29,6 +29,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Beside each other on a wide screen.** `StageAndPanel` puts what there is to look at on the left and the white panel on the right, as a card. An upright tablet keeps the phone's arrangement, with answers at most 560 wide. It also does the intro, new words, speaking and every celebration. The welcome uses `TwoHalves`, without a panel.
 - **Blue screens** are for meeting a word and for Word flash.
 - **Feedback** appears under the answers with the Next button. Above the panel, Pompon steps aside to make room, as he does for the keyboard when the answer is typed. Beside it he stays.
+- **A sound stop** looks like a lesson. Its sound card is a word card with numbered steps for the mouth. After `soundAlike`, each option shows its meaning and has its own play button.
 - **The progress bar has one part per phase** of the lesson.
 - **The first lesson has one break,** after the new words: blue without confetti, the words they met, "Keep going", and a quiet "Take a tour of the app". No other lesson stops.
 - **After a lesson:** blue with confetti for the lesson, then coral for the streak, once a day. Coming back after a break is calm: soft cobalt, a wave, and never a word about missed days.
