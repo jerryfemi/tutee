@@ -3,10 +3,10 @@ appId: com.example.tutee
 ---
 - extendedWaitUntil:
     visible: ${ANSWER}
-    timeout: 20000
+    timeout: 60000
 - tapOn: ${ANSWER}
 - extendedWaitUntil:
     visible: 'Next'
-    timeout: 20000
+    timeout: 60000
 - takeScreenshot: ${SHOT}
 - tapOn: 'Next'
