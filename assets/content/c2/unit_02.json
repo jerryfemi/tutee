@@ -1,0 +1,3003 @@
+{
+  "id": "c2-u02",
+  "level": "C2",
+  "number": 2,
+  "title": "Style and rhetoric",
+  "summary": "See how a sentence charms, stings or convinces: images, irony, rhythm and the tricks of great speakers.",
+  "goals": [
+    "Name the main figures of speech and feel their effect",
+    "Recognise irony, even when nobody smiles",
+    "Hear the rhythm of a poem or a speech",
+    "Judge a speaker's methods, honest or not",
+    "Use one or two figures in your own French"
+  ],
+  "lessons": [
+    {
+      "id": "c2-u02-l1",
+      "title": "Saying it with pictures",
+      "topic": "Figures of speech",
+      "outcome": "You can name a figure of speech and explain its effect.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-figure-de-style",
+          "type": "phrase",
+          "french": "Une figure de style",
+          "english": "A figure of speech",
+          "pronunciation": "ewn fee-gewr duh STEEL",
+          "audio": "assets/audio/c2/u02/une_figure_de_style.mp3",
+          "note": "Any turn that makes a sentence more striking.",
+          "exampleFrench": "Le français adore les figures de style.",
+          "exampleEnglish": "French loves figures of speech."
+        },
+        {
+          "id": "une-metaphore",
+          "type": "word",
+          "french": "Une métaphore",
+          "english": "A metaphor",
+          "pronunciation": "ewn may-ta-FOR",
+          "audio": "assets/audio/c2/u02/une_metaphore.mp3",
+          "note": "A comparison without comme: cet homme est un lion.",
+          "exampleFrench": "« Un océan de larmes » est une métaphore.",
+          "exampleEnglish": "\"An ocean of tears\" is a metaphor."
+        },
+        {
+          "id": "une-litote",
+          "type": "word",
+          "french": "Une litote",
+          "english": "An understatement",
+          "pronunciation": "ewn lee-TOT",
+          "audio": "assets/audio/c2/u02/une_litote.mp3",
+          "note": "Saying less to mean more. « Va, je ne te hais point », in Corneille, means \"I love you\".",
+          "exampleFrench": "« Pas mal » est une litote.",
+          "exampleEnglish": "\"Not bad\" is an understatement."
+        },
+        {
+          "id": "un-euphemisme",
+          "type": "word",
+          "french": "Un euphémisme",
+          "english": "A euphemism",
+          "pronunciation": "uhn nuh-fay-MEESM",
+          "audio": "assets/audio/c2/u02/un_euphemisme.mp3",
+          "note": "A soft word for a hard thing: il nous a quittés.",
+          "exampleFrench": "« Non-voyant » est un euphémisme.",
+          "exampleEnglish": "\"Non-voyant\" is a euphemism."
+        },
+        {
+          "id": "une-hyperbole",
+          "type": "word",
+          "french": "Une hyperbole",
+          "english": "An exaggeration / A hyperbole",
+          "pronunciation": "ewn nee-pehr-BOL",
+          "audio": "assets/audio/c2/u02/une_hyperbole.mp3",
+          "note": "Je meurs de faim: the French use them all day.",
+          "exampleFrench": "« Je meurs de soif » est une hyperbole.",
+          "exampleEnglish": "\"I'm dying of thirst\" is an exaggeration."
+        },
+        {
+          "id": "un-oxymore",
+          "type": "word",
+          "french": "Un oxymore",
+          "english": "An oxymoron",
+          "pronunciation": "uhn nok-see-MOR",
+          "audio": "assets/audio/c2/u02/un_oxymore.mp3",
+          "note": "Two words that fight: un silence assourdissant.",
+          "exampleFrench": "« Une obscure clarté » est un oxymore.",
+          "exampleEnglish": "\"A dark brightness\" is an oxymoron."
+        },
+        {
+          "id": "evoquer",
+          "type": "word",
+          "french": "Évoquer",
+          "english": "To evoke / To mention",
+          "verb": "évoquer",
+          "pronunciation": "ay-vo-KAY",
+          "audio": "assets/audio/c2/u02/evoquer.mp3",
+          "note": "Calls up a memory or a picture.",
+          "exampleFrench": "Cette odeur évoque mon enfance.",
+          "exampleEnglish": "This smell brings back my childhood."
+        },
+        {
+          "id": "suggerer",
+          "type": "word",
+          "french": "Suggérer",
+          "english": "To suggest",
+          "verb": "suggérer",
+          "pronunciation": "sewg-zhay-RAY",
+          "audio": "assets/audio/c2/u02/suggerer.mp3",
+          "note": "Both g's are heard: g, then zh.",
+          "exampleFrench": "Le poète suggère, il n'explique pas.",
+          "exampleEnglish": "The poet suggests, he doesn't explain."
+        },
+        {
+          "id": "filer-une-metaphore",
+          "type": "phrase",
+          "french": "Filer une métaphore",
+          "english": "To extend a metaphor",
+          "verb": "filer",
+          "pronunciation": "fee-LAY ewn may-ta-FOR",
+          "audio": "assets/audio/c2/u02/filer_une_metaphore.mp3",
+          "note": "From spinning thread: the same image, sentence after sentence.",
+          "exampleFrench": "Il file la métaphore du voyage.",
+          "exampleEnglish": "He extends the metaphor of the journey."
+        },
+        {
+          "id": "une-antithese",
+          "type": "word",
+          "french": "Une antithèse",
+          "english": "An antithesis / A contrast",
+          "pronunciation": "ewn nahn-tee-TEHZ",
+          "audio": "assets/audio/c2/u02/une_antithese.mp3",
+          "note": "Two opposites, face to face. Also part two of a French essay.",
+          "exampleFrench": "L'antithèse frappe l'esprit.",
+          "exampleEnglish": "A contrast strikes the mind."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u02-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Songer à": "To think of",
+            "Une lueur": "A glimmer",
+            "La mélancolie": "Melancholy",
+            "Puisse": "May…, a wish",
+            "Implicite": "Implied",
+            "Atténuer": "To soften"
+          }
+        },
+        {
+          "id": "c2-u02-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "When does the scene take place?",
+          "french": "Le crépuscule descendait, et déjà les pêcheurs rangeaient leurs filets.",
+          "answer": "In the evening",
+          "options": [
+            "At noon",
+            "In the evening",
+            "At dawn"
+          ],
+          "itemId": "le-crepuscule",
+          "audio": "assets/audio/c2/u02/le_crepuscule_descendait_et_deja_les_pecheurs_rangeaient_leurs_filets.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e3",
+          "type": "fillGap",
+          "prompt": "Il ___ à elle chaque nuit, sans jamais le dire.",
+          "answer": "songeait",
+          "options": [
+            "contemplait",
+            "murmurait",
+            "songeait"
+          ],
+          "itemId": "songer"
+        },
+        {
+          "id": "c2-u02-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Cette femme est une tempête.\" She isn't really a storm. What is it?",
+          "answer": "Une métaphore",
+          "options": [
+            "Une météo",
+            "Une erreur",
+            "Une métaphore"
+          ],
+          "itemId": "une-metaphore"
+        },
+        {
+          "id": "c2-u02-l1-e5",
+          "type": "wordCard",
+          "itemId": "une-figure-de-style"
+        },
+        {
+          "id": "c2-u02-l1-e6",
+          "type": "shadowing",
+          "french": "Une figure de style",
+          "itemId": "une-figure-de-style",
+          "audio": "assets/audio/c2/u02/une_figure_de_style.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e7",
+          "type": "wordCard",
+          "itemId": "une-metaphore"
+        },
+        {
+          "id": "c2-u02-l1-e8",
+          "type": "wordCard",
+          "itemId": "une-litote"
+        },
+        {
+          "id": "c2-u02-l1-e9",
+          "type": "shadowing",
+          "french": "Une litote",
+          "itemId": "une-litote",
+          "audio": "assets/audio/c2/u02/une_litote.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-euphemisme"
+        },
+        {
+          "id": "c2-u02-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-hyperbole"
+        },
+        {
+          "id": "c2-u02-l1-e12",
+          "type": "shadowing",
+          "french": "Une hyperbole",
+          "itemId": "une-hyperbole",
+          "audio": "assets/audio/c2/u02/une_hyperbole.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e13",
+          "type": "wordCard",
+          "itemId": "un-oxymore"
+        },
+        {
+          "id": "c2-u02-l1-e14",
+          "type": "wordCard",
+          "itemId": "evoquer"
+        },
+        {
+          "id": "c2-u02-l1-e15",
+          "type": "shadowing",
+          "french": "Évoquer",
+          "itemId": "evoquer",
+          "audio": "assets/audio/c2/u02/evoquer.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e16",
+          "type": "wordCard",
+          "itemId": "suggerer"
+        },
+        {
+          "id": "c2-u02-l1-e17",
+          "type": "wordCard",
+          "itemId": "filer-une-metaphore"
+        },
+        {
+          "id": "c2-u02-l1-e18",
+          "type": "shadowing",
+          "french": "Filer une métaphore",
+          "itemId": "filer-une-metaphore",
+          "audio": "assets/audio/c2/u02/filer_une_metaphore.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e19",
+          "type": "wordCard",
+          "itemId": "une-antithese"
+        },
+        {
+          "id": "c2-u02-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the smell do?",
+          "french": "L'odeur du pain chaud évoque pour moi les matins chez ma grand-mère, à la campagne.",
+          "answer": "It brings back a memory",
+          "options": [
+            "It makes them hungry",
+            "It brings back a memory",
+            "It annoys them"
+          ],
+          "itemId": "evoquer",
+          "audio": "assets/audio/c2/u02/lodeur_du_pain_chaud_evoque_pour_moi_les_matins_chez_ma_grand_mere_a.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une métaphore": "A metaphor",
+            "Une litote": "An understatement",
+            "Un euphémisme": "A euphemism",
+            "Suggérer": "To suggest",
+            "Une antithèse": "A contrast"
+          }
+        },
+        {
+          "id": "c2-u02-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je te l'ai répété un million de fois !\" What is it?",
+          "answer": "Une hyperbole",
+          "options": [
+            "Un euphémisme",
+            "Une hyperbole",
+            "Une litote"
+          ],
+          "itemId": "une-hyperbole"
+        },
+        {
+          "id": "c2-u02-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the critic like?",
+          "french": "Dans ce tableau, rien n'est montré, tout est suggéré. On devine la guerre à une chaise vide.",
+          "answer": "It hints without showing",
+          "options": [
+            "It hints without showing",
+            "It shows everything",
+            "It's colourful"
+          ],
+          "itemId": "suggerer",
+          "audio": "assets/audio/c2/u02/dans_ce_tableau_rien_nest_montre_tout_est_suggere_on_devine_la_guerre.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'est pas bête\", says a proud father about his brilliant son. What is it?",
+          "answer": "Une litote",
+          "options": [
+            "Une hyperbole",
+            "Un oxymore",
+            "Une litote"
+          ],
+          "itemId": "une-litote"
+        },
+        {
+          "id": "c2-u02-l1-e25",
+          "type": "match",
+          "prompt": "Match the example to the figure.",
+          "pairs": {
+            "Il nous a quittés": "un euphémisme",
+            "Un silence assourdissant": "un oxymore",
+            "Petit ici, grand là-bas": "une antithèse",
+            "Je suis mort de rire": "une hyperbole"
+          },
+          "itemId": "un-oxymore"
+        },
+        {
+          "id": "c2-u02-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "How does the president build his speech?",
+          "french": "Il parle du pays comme d'un bateau : le capitaine, la tempête, le port. Il file la métaphore pendant dix minutes !",
+          "answer": "With one long image",
+          "options": [
+            "With figures",
+            "With a joke",
+            "With one long image"
+          ],
+          "itemId": "filer-une-metaphore",
+          "audio": "assets/audio/c2/u02/il_parle_du_pays_comme_dun_bateau_le_capitaine_la_tempete_le_port_il.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une figure de style",
+            "Filer",
+            "Évoquer",
+            "Suggérer"
+          ],
+          "answer": "Une figure de style",
+          "why": "The others are verbs.",
+          "itemId": "une-figure-de-style"
+        },
+        {
+          "id": "c2-u02-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "The company writes \"un plan de sauvegarde de l'emploi\". In fact, it's firing 200 people. What is it?",
+          "answer": "Un euphémisme",
+          "options": [
+            "Une métaphore",
+            "Une hyperbole",
+            "Un euphémisme"
+          ],
+          "itemId": "un-euphemisme"
+        },
+        {
+          "id": "c2-u02-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What makes this line strong?",
+          "french": "« Les riches deviennent plus riches, les pauvres deviennent plus pauvres. » L'antithèse est simple, et efficace.",
+          "answer": "Two opposites side by side",
+          "options": [
+            "A joke",
+            "A rhyme",
+            "Two opposites side by side"
+          ],
+          "itemId": "une-antithese",
+          "audio": "assets/audio/c2/u02/les_riches_deviennent_plus_riches_les_pauvres_deviennent_plus_pauvres.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e30",
+          "type": "fillGap",
+          "prompt": "« La mer de blé », c'est une ___ : on voit les vagues.",
+          "answer": "métaphore",
+          "options": [
+            "métaphore",
+            "antithèse",
+            "litote"
+          ],
+          "itemId": "une-metaphore"
+        },
+        {
+          "id": "c2-u02-l1-e31",
+          "type": "buildSentence",
+          "english": "This sad song brings back a love that is no more. (use évoquer)",
+          "tiles": [
+            "un",
+            "n'est",
+            "qui",
+            "évoque",
+            "plus",
+            "triste",
+            "chanson",
+            "amour",
+            "cette"
+          ],
+          "answer": "Cette chanson triste évoque un amour qui n'est plus.",
+          "itemId": "evoquer"
+        },
+        {
+          "id": "c2-u02-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ces mots suggère une rupture.",
+          "answer": "Ces mots suggèrent une rupture.",
+          "options": [
+            "suggères",
+            "suggérer",
+            "suggèrent"
+          ],
+          "why": "Several words: ils suggèrent. It sounds the same.",
+          "itemId": "suggerer"
+        },
+        {
+          "id": "c2-u02-l1-e33",
+          "type": "fillGap",
+          "prompt": "« Une douce violence » : quel bel ___ !",
+          "answer": "oxymore",
+          "options": [
+            "oxymore",
+            "auditoire",
+            "euphémisme"
+          ],
+          "itemId": "un-oxymore"
+        },
+        {
+          "id": "c2-u02-l1-e34",
+          "type": "translate",
+          "english": "\"Not bad\" is an understatement.",
+          "answer": "« Pas mal » est une litote.",
+          "alsoCorrect": [
+            "« Pas mal », c'est une litote."
+          ],
+          "itemId": "une-litote"
+        },
+        {
+          "id": "c2-u02-l1-e35",
+          "type": "buildSentence",
+          "english": "He extends the metaphor of the journey to the very last line.",
+          "tiles": [
+            "la",
+            "voyage",
+            "dernière",
+            "jusqu'à",
+            "file",
+            "ligne",
+            "du",
+            "il",
+            "la",
+            "métaphore"
+          ],
+          "answer": "Il file la métaphore du voyage jusqu'à la dernière ligne.",
+          "alsoCorrect": [
+            "Jusqu'à la dernière ligne, il file la métaphore du voyage."
+          ],
+          "itemId": "filer-une-metaphore"
+        },
+        {
+          "id": "c2-u02-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Cette euphémisme cache une réalité brutale.",
+          "answer": "Cet euphémisme cache une réalité brutale.",
+          "options": [
+            "Cet",
+            "C'est",
+            "Ces"
+          ],
+          "why": "Euphémisme is masculine, and starts with a vowel: cet. It sounds the same.",
+          "itemId": "un-euphemisme"
+        },
+        {
+          "id": "c2-u02-l1-e37",
+          "type": "fillGap",
+          "prompt": "« Je t'attends depuis mille ans » : tu aimes l'___, toi !",
+          "answer": "hyperbole",
+          "options": [
+            "euphémisme",
+            "hyperbole",
+            "antithèse"
+          ],
+          "itemId": "une-hyperbole"
+        },
+        {
+          "id": "c2-u02-l1-e38",
+          "type": "buildSentence",
+          "english": "A figure of speech is worthless if it says nothing. (use ne vaut rien)",
+          "tiles": [
+            "dit",
+            "ne",
+            "vaut",
+            "style",
+            "si",
+            "rien",
+            "de",
+            "rien",
+            "ne",
+            "elle",
+            "figure",
+            "une"
+          ],
+          "answer": "Une figure de style ne vaut rien si elle ne dit rien.",
+          "alsoCorrect": [
+            "Si elle ne dit rien, une figure de style ne vaut rien."
+          ],
+          "itemId": "une-figure-de-style"
+        },
+        {
+          "id": "c2-u02-l1-e39",
+          "type": "translate",
+          "english": "A contrast strikes the mind. (use antithèse)",
+          "answer": "L'antithèse frappe l'esprit.",
+          "alsoCorrect": [
+            "Une antithèse frappe l'esprit."
+          ],
+          "itemId": "une-antithese"
+        },
+        {
+          "id": "c2-u02-l1-e40",
+          "type": "dictation",
+          "answer": "Cette métaphore évoque la mer.",
+          "itemId": "une-metaphore",
+          "audio": "assets/audio/c2/u02/cette_metaphore_evoque_la_mer.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le poète suggère, il n'explique pas.",
+          "itemId": "suggerer",
+          "audio": "assets/audio/c2/u02/le_poete_suggere_il_nexplique_pas.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e42",
+          "type": "sayIt",
+          "english": "This smell brings back my childhood.",
+          "answer": "Cette odeur évoque mon enfance.",
+          "alsoCorrect": [
+            "Cette odeur m'évoque mon enfance."
+          ],
+          "itemId": "evoquer"
+        },
+        {
+          "id": "c2-u02-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Une obscure clarté » est un oxymore.",
+          "itemId": "un-oxymore",
+          "audio": "assets/audio/c2/u02/une_obscure_clarte_est_un_oxymore.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e44",
+          "type": "sayIt",
+          "english": "\"I'm dying of thirst\" is an exaggeration.",
+          "answer": "« Je meurs de soif » est une hyperbole.",
+          "alsoCorrect": [
+            "« Je meurs de soif », c'est une hyperbole."
+          ],
+          "itemId": "une-hyperbole"
+        },
+        {
+          "id": "c2-u02-l1-e45",
+          "type": "sayIt",
+          "english": "French loves figures of speech.",
+          "answer": "Le français adore les figures de style.",
+          "itemId": "une-figure-de-style"
+        },
+        {
+          "id": "c2-u02-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Il nous a quittés » est un euphémisme.",
+          "itemId": "un-euphemisme",
+          "audio": "assets/audio/c2/u02/il_nous_a_quittes_est_un_euphemisme.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e47",
+          "type": "sayIt",
+          "english": "He extends the metaphor of the journey.",
+          "answer": "Il file la métaphore du voyage.",
+          "itemId": "filer-une-metaphore"
+        },
+        {
+          "id": "c2-u02-l1-e48",
+          "type": "sayIt",
+          "english": "Describe your city with a metaphor, then an exaggeration, then an understatement.",
+          "answer": "Ma ville est une… On y meurt de… Ce n'est pas…",
+          "itemId": "une-antithese"
+        },
+        {
+          "id": "c2-u02-l1-e49",
+          "type": "dictation",
+          "answer": "C'est une litote, pas une critique.",
+          "itemId": "une-litote",
+          "audio": "assets/audio/c2/u02/cest_une_litote_pas_une_critique.mp3"
+        },
+        {
+          "id": "c2-u02-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'est plus tout jeune.\" How old is the man, really?",
+          "answer": "Old",
+          "options": [
+            "Old",
+            "Young",
+            "A baby"
+          ],
+          "itemId": "une-litote"
+        },
+        {
+          "id": "c2-u02-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une figure de style": "A figure of speech",
+            "Une métaphore": "A metaphor",
+            "Un euphémisme": "A euphemism",
+            "Une hyperbole": "An exaggeration",
+            "Un oxymore": "An oxymoron",
+            "Évoquer": "To evoke",
+            "Filer une métaphore": "To extend a metaphor",
+            "Une antithèse": "A contrast"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u02-l2",
+      "title": "The smile that bites",
+      "topic": "Irony",
+      "outcome": "You can recognise irony, sarcasm and a double meaning.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "lironie",
+          "type": "word",
+          "french": "L'ironie",
+          "english": "Irony",
+          "pronunciation": "lee-ro-NEE",
+          "audio": "assets/audio/c2/u02/lironie.mp3",
+          "note": "You say the opposite, and hope to be understood.",
+          "exampleFrench": "Personne n'a compris mon ironie.",
+          "exampleEnglish": "Nobody understood my irony."
+        },
+        {
+          "id": "une-question-rhetorique",
+          "type": "phrase",
+          "french": "Une question rhétorique",
+          "english": "A rhetorical question",
+          "pronunciation": "ewn kehs-tyohn ray-to-REEK",
+          "audio": "assets/audio/c2/u02/une_question_rhetorique.mp3",
+          "note": "It wants no answer. Qui n'a jamais menti ?",
+          "exampleFrench": "C'était une question rhétorique !",
+          "exampleEnglish": "It was a rhetorical question!"
+        },
+        {
+          "id": "feindre",
+          "type": "word",
+          "french": "Feindre",
+          "english": "To feign / To pretend",
+          "verb": "feindre",
+          "pronunciation": "FANDR",
+          "audio": "assets/audio/c2/u02/feindre.mp3",
+          "note": "The literary faire semblant de. Une feinte: a dummy, in football.",
+          "exampleFrench": "Il feint la surprise.",
+          "exampleEnglish": "He's feigning surprise."
+        },
+        {
+          "id": "un-sarcasme",
+          "type": "word",
+          "french": "Un sarcasme",
+          "english": "Sarcasm / A sarcastic remark",
+          "pronunciation": "uhn sar-KASM",
+          "audio": "assets/audio/c2/u02/un_sarcasme.mp3",
+          "note": "Irony that wants to hurt.",
+          "exampleFrench": "Épargne-moi tes sarcasmes.",
+          "exampleEnglish": "Spare me your sarcasm."
+        },
+        {
+          "id": "mordant",
+          "type": "word",
+          "french": "Mordant",
+          "english": "Biting",
+          "pronunciation": "mor-DAHN",
+          "audio": "assets/audio/c2/u02/mordant.mp3",
+          "note": "From mordre, to bite. For humour, cold or a pen.",
+          "exampleFrench": "Elle a un humour mordant.",
+          "exampleEnglish": "She has a biting sense of humour."
+        },
+        {
+          "id": "railler",
+          "type": "word",
+          "french": "Railler",
+          "english": "To mock (literary)",
+          "verb": "railler",
+          "pronunciation": "ra-YAY",
+          "audio": "assets/audio/c2/u02/railler.mp3",
+          "note": "La raillerie. In speech: se moquer de.",
+          "exampleFrench": "Molière raille les médecins.",
+          "exampleEnglish": "Molière mocks doctors."
+        },
+        {
+          "id": "un-pamphlet",
+          "type": "word",
+          "french": "Un pamphlet",
+          "english": "A satirical attack",
+          "pronunciation": "uhn pahn-FLEH",
+          "audio": "assets/audio/c2/u02/un_pamphlet.mp3",
+          "note": "A false friend: \"a pamphlet\" is une brochure.",
+          "exampleFrench": "Voltaire a écrit des pamphlets.",
+          "exampleEnglish": "Voltaire wrote satirical attacks."
+        },
+        {
+          "id": "prendre-a-partie",
+          "type": "phrase",
+          "french": "Prendre à partie",
+          "english": "To take to task / To lay into",
+          "verb": "prendre",
+          "pronunciation": "prahndr ah par-TEE",
+          "audio": "assets/audio/c2/u02/prendre_a_partie.mp3",
+          "note": "To attack somebody directly, in front of others.",
+          "exampleFrench": "Il a pris le ministre à partie.",
+          "exampleEnglish": "He laid into the minister."
+        },
+        {
+          "id": "au-sens-propre",
+          "type": "phrase",
+          "french": "Au sens propre",
+          "english": "Literally",
+          "pronunciation": "oh sahnss PROPR",
+          "audio": "assets/audio/c2/u02/au_sens_propre.mp3",
+          "note": "The first meaning of a word. The s of sens is heard.",
+          "exampleFrench": "Il est tombé des nues, pas au sens propre !",
+          "exampleEnglish": "He was stunned, not literally!"
+        },
+        {
+          "id": "au-sens-figure",
+          "type": "phrase",
+          "french": "Au sens figuré",
+          "english": "Figuratively",
+          "pronunciation": "oh sahnss fee-gew-RAY",
+          "audio": "assets/audio/c2/u02/au_sens_figure.mp3",
+          "note": "The picture behind the word.",
+          "exampleFrench": "Au sens figuré, un ours est un solitaire.",
+          "exampleEnglish": "Figuratively, a bear is a loner."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u02-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une métaphore": "A metaphor",
+            "Une litote": "An understatement",
+            "Un oxymore": "An oxymoron",
+            "Suggérer": "To suggest",
+            "Sous-entendre": "To imply",
+            "Un tabou": "A taboo"
+          }
+        },
+        {
+          "id": "c2-u02-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher point out?",
+          "french": "« Il pleut des cordes, je suis trempé jusqu'aux os » : voilà deux hyperboles en une seule phrase.",
+          "answer": "Two exaggerations",
+          "options": [
+            "Two mistakes",
+            "The weather",
+            "Two exaggerations"
+          ],
+          "itemId": "une-hyperbole",
+          "audio": "assets/audio/c2/u02/il_pleut_des_cordes_je_suis_trempe_jusquaux_os_voila_deux_hyperboles.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Cette image évoques l'hiver.",
+          "answer": "Cette image évoque l'hiver.",
+          "options": [
+            "évoquer",
+            "évoquent",
+            "évoque"
+          ],
+          "why": "One image: elle évoque. It sounds the same.",
+          "itemId": "evoquer"
+        },
+        {
+          "id": "c2-u02-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: it's pouring down on your picnic. \"Quel temps magnifique !\" says your friend. What is it?",
+          "answer": "De l'ironie",
+          "options": [
+            "De l'ironie",
+            "Un mensonge",
+            "Une erreur"
+          ],
+          "itemId": "lironie"
+        },
+        {
+          "id": "c2-u02-l2-e5",
+          "type": "wordCard",
+          "itemId": "lironie"
+        },
+        {
+          "id": "c2-u02-l2-e6",
+          "type": "shadowing",
+          "french": "L'ironie",
+          "itemId": "lironie",
+          "audio": "assets/audio/c2/u02/lironie.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e7",
+          "type": "wordCard",
+          "itemId": "une-question-rhetorique"
+        },
+        {
+          "id": "c2-u02-l2-e8",
+          "type": "wordCard",
+          "itemId": "feindre"
+        },
+        {
+          "id": "c2-u02-l2-e9",
+          "type": "shadowing",
+          "french": "Feindre",
+          "itemId": "feindre",
+          "audio": "assets/audio/c2/u02/feindre.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e10",
+          "type": "wordCard",
+          "itemId": "un-sarcasme"
+        },
+        {
+          "id": "c2-u02-l2-e11",
+          "type": "wordCard",
+          "itemId": "mordant"
+        },
+        {
+          "id": "c2-u02-l2-e12",
+          "type": "shadowing",
+          "french": "Mordant",
+          "itemId": "mordant",
+          "audio": "assets/audio/c2/u02/mordant.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e13",
+          "type": "wordCard",
+          "itemId": "railler"
+        },
+        {
+          "id": "c2-u02-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-pamphlet"
+        },
+        {
+          "id": "c2-u02-l2-e15",
+          "type": "shadowing",
+          "french": "Un pamphlet",
+          "itemId": "un-pamphlet",
+          "audio": "assets/audio/c2/u02/un_pamphlet.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e16",
+          "type": "wordCard",
+          "itemId": "prendre-a-partie"
+        },
+        {
+          "id": "c2-u02-l2-e17",
+          "type": "wordCard",
+          "itemId": "au-sens-propre"
+        },
+        {
+          "id": "c2-u02-l2-e18",
+          "type": "shadowing",
+          "french": "Au sens propre",
+          "itemId": "au-sens-propre",
+          "audio": "assets/audio/c2/u02/au_sens_propre.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e19",
+          "type": "wordCard",
+          "itemId": "au-sens-figure"
+        },
+        {
+          "id": "c2-u02-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Who does the play make fun of?",
+          "french": "Dans cette pièce, l'auteur raille les nouveaux riches et leurs grandes maisons vides.",
+          "answer": "New rich people",
+          "options": [
+            "Actors",
+            "New rich people",
+            "Poor people"
+          ],
+          "itemId": "railler",
+          "audio": "assets/audio/c2/u02/dans_cette_piece_lauteur_raille_les_nouveaux_riches_et_leurs_grandes.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "L'ironie": "Irony",
+            "Feindre": "To feign",
+            "Mordant": "Biting",
+            "Railler": "To mock",
+            "Un pamphlet": "A satirical attack"
+          }
+        },
+        {
+          "id": "c2-u02-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Est-ce que j'ai l'air d'une banque ?\" says your father. Does he want an answer?",
+          "answer": "No, it's rhetorical",
+          "options": [
+            "No, it's rhetorical",
+            "Yes, he's not sure"
+          ],
+          "itemId": "une-question-rhetorique"
+        },
+        {
+          "id": "c2-u02-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the comedian do?",
+          "french": "En plein spectacle, l'humoriste a pris à partie un spectateur qui regardait son téléphone.",
+          "answer": "He went for a member of the audience",
+          "options": [
+            "He went for a member of the audience",
+            "He left",
+            "He made a call"
+          ],
+          "itemId": "prendre-a-partie",
+          "audio": "assets/audio/c2/u02/en_plein_spectacle_lhumoriste_a_pris_a_partie_un_spectateur_qui.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Bravo, encore un verre cassé. Quel talent.\" How does the child feel?",
+          "answer": "Hurt by the sarcasm",
+          "options": [
+            "Proud",
+            "Hurt by the sarcasm",
+            "Encouraged"
+          ],
+          "itemId": "un-sarcasme"
+        },
+        {
+          "id": "c2-u02-l2-e25",
+          "type": "match",
+          "prompt": "Match the expression to its figurative meaning.",
+          "pairs": {
+            "Avoir le bras long": "avoir de l'influence",
+            "Être dans la lune": "être distrait",
+            "Jeter l'éponge": "abandonner"
+          },
+          "itemId": "au-sens-figure"
+        },
+        {
+          "id": "c2-u02-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is he pretending?",
+          "french": "Il feint de ne pas nous voir, mais il est rouge comme une tomate !",
+          "answer": "Not to see them",
+          "options": [
+            "Not to see them",
+            "To be ill",
+            "To be red"
+          ],
+          "itemId": "feindre",
+          "audio": "assets/audio/c2/u02/il_feint_de_ne_pas_nous_voir_mais_il_est_rouge_comme_une_tomate.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Gentil",
+            "Mordant",
+            "Tendre",
+            "Doux"
+          ],
+          "answer": "Mordant",
+          "why": "The others are kind.",
+          "itemId": "mordant"
+        },
+        {
+          "id": "c2-u02-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il a mis les pieds dans le plat.\" Your cousin really stepped in the dish of lasagne. How is it meant?",
+          "answer": "Au sens propre",
+          "options": [
+            "Au sens figuré",
+            "Au sens propre"
+          ],
+          "itemId": "au-sens-propre"
+        },
+        {
+          "id": "c2-u02-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did the writer risk?",
+          "french": "Pour un seul pamphlet contre le roi, on pouvait finir en prison.",
+          "answer": "Prison",
+          "options": [
+            "Nothing",
+            "A prize",
+            "Prison"
+          ],
+          "itemId": "un-pamphlet",
+          "audio": "assets/audio/c2/u02/pour_un_seul_pamphlet_contre_le_roi_on_pouvait_finir_en_prison.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e30",
+          "type": "fillGap",
+          "prompt": "Arrête avec tes ___, ça me blesse.",
+          "answer": "sarcasmes",
+          "options": [
+            "sarcasmes",
+            "pamphlets",
+            "métaphores"
+          ],
+          "itemId": "un-sarcasme"
+        },
+        {
+          "id": "c2-u02-l2-e31",
+          "type": "buildSentence",
+          "english": "He pretended to be surprised, but he knew everything. (use feint la surprise)",
+          "tiles": [
+            "la",
+            "a",
+            "il",
+            "savait",
+            "feint",
+            "tout",
+            "mais",
+            "il",
+            "surprise"
+          ],
+          "answer": "Il a feint la surprise, mais il savait tout.",
+          "itemId": "feindre"
+        },
+        {
+          "id": "c2-u02-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Sa réponse fut mordant.",
+          "answer": "Sa réponse fut mordante.",
+          "options": [
+            "mordante",
+            "mordre",
+            "mordants"
+          ],
+          "why": "Réponse is feminine: mordante, and you hear the t.",
+          "itemId": "mordant"
+        },
+        {
+          "id": "c2-u02-l2-e33",
+          "type": "fillGap",
+          "prompt": "Un « bras long », au sens ___, ça sert à attraper les pommes !",
+          "answer": "propre",
+          "options": [
+            "figuré",
+            "propre",
+            "unique"
+          ],
+          "itemId": "au-sens-propre"
+        },
+        {
+          "id": "c2-u02-l2-e34",
+          "type": "translate",
+          "english": "It was a rhetorical question!",
+          "answer": "C'était une question rhétorique !",
+          "itemId": "une-question-rhetorique"
+        },
+        {
+          "id": "c2-u02-l2-e35",
+          "type": "buildSentence",
+          "english": "Irony is dangerous in an email: nobody can hear your tone. (use on)",
+          "tiles": [
+            "dangereuse",
+            "l'ironie",
+            "n'entend",
+            "mail",
+            "est",
+            "un",
+            "pas",
+            "on",
+            "votre",
+            "ton",
+            "dans"
+          ],
+          "answer": "L'ironie est dangereuse dans un mail : on n'entend pas votre ton.",
+          "alsoCorrect": [
+            "Dans un mail, l'ironie est dangereuse : on n'entend pas votre ton."
+          ],
+          "itemId": "lironie"
+        },
+        {
+          "id": "c2-u02-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Molière raillent les faux savants.",
+          "answer": "Molière raille les faux savants.",
+          "options": [
+            "railler",
+            "railles",
+            "raille"
+          ],
+          "why": "One author: il raille. It sounds the same.",
+          "itemId": "railler"
+        },
+        {
+          "id": "c2-u02-l2-e37",
+          "type": "fillGap",
+          "prompt": "La députée a pris le ministre à ___ devant tout le monde.",
+          "answer": "partie",
+          "options": [
+            "part",
+            "partie",
+            "parti"
+          ],
+          "itemId": "prendre-a-partie"
+        },
+        {
+          "id": "c2-u02-l2-e38",
+          "type": "buildSentence",
+          "english": "This satirical attack still makes people laugh, three centuries later.",
+          "tiles": [
+            "plus",
+            "ce",
+            "pamphlet",
+            "tard",
+            "trois",
+            "siècles",
+            "encore",
+            "rire",
+            "fait"
+          ],
+          "answer": "Ce pamphlet fait encore rire, trois siècles plus tard.",
+          "alsoCorrect": [
+            "Trois siècles plus tard, ce pamphlet fait encore rire."
+          ],
+          "itemId": "un-pamphlet"
+        },
+        {
+          "id": "c2-u02-l2-e39",
+          "type": "translate",
+          "english": "Figuratively, a bear is a loner. (use solitaire)",
+          "answer": "Au sens figuré, un ours est un solitaire.",
+          "alsoCorrect": [
+            "Un ours, au sens figuré, est un solitaire."
+          ],
+          "itemId": "au-sens-figure"
+        },
+        {
+          "id": "c2-u02-l2-e40",
+          "type": "dictation",
+          "answer": "Son ironie est mordante.",
+          "itemId": "lironie",
+          "audio": "assets/audio/c2/u02/son_ironie_est_mordante.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Épargne-moi tes sarcasmes.",
+          "itemId": "un-sarcasme",
+          "audio": "assets/audio/c2/u02/epargne_moi_tes_sarcasmes.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e42",
+          "type": "sayIt",
+          "english": "Nobody understood my irony.",
+          "answer": "Personne n'a compris mon ironie.",
+          "itemId": "lironie"
+        },
+        {
+          "id": "c2-u02-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est vrai au sens propre comme au sens figuré.",
+          "itemId": "au-sens-propre",
+          "audio": "assets/audio/c2/u02/cest_vrai_au_sens_propre_comme_au_sens_figure.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e44",
+          "type": "sayIt",
+          "english": "She has a biting sense of humour.",
+          "answer": "Elle a un humour mordant.",
+          "itemId": "mordant"
+        },
+        {
+          "id": "c2-u02-l2-e45",
+          "type": "sayIt",
+          "english": "He's feigning surprise.",
+          "answer": "Il feint la surprise.",
+          "itemId": "feindre"
+        },
+        {
+          "id": "c2-u02-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qui n'a jamais menti ? C'est une question rhétorique.",
+          "itemId": "une-question-rhetorique",
+          "audio": "assets/audio/c2/u02/qui_na_jamais_menti_cest_une_question_rhetorique.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e47",
+          "type": "sayIt",
+          "english": "Molière mocks doctors. (use railler)",
+          "answer": "Molière raille les médecins.",
+          "itemId": "railler"
+        },
+        {
+          "id": "c2-u02-l2-e48",
+          "type": "sayIt",
+          "english": "Praise a terrible restaurant with irony: the wait, the soup, the bill.",
+          "answer": "Quel accueil ! J'ai adoré attendre… La soupe, …",
+          "itemId": "un-sarcasme"
+        },
+        {
+          "id": "c2-u02-l2-e49",
+          "type": "dictation",
+          "answer": "Il m'a pris à partie sans raison.",
+          "itemId": "prendre-a-partie",
+          "audio": "assets/audio/c2/u02/il_ma_pris_a_partie_sans_raison.mp3"
+        },
+        {
+          "id": "c2-u02-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "You need a tourist \"pamphlet\" in Paris. Which word do you ask for?",
+          "answer": "Une brochure",
+          "options": [
+            "Une brochure",
+            "Un sarcasme",
+            "Un pamphlet"
+          ],
+          "itemId": "un-pamphlet"
+        },
+        {
+          "id": "c2-u02-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une question rhétorique": "A rhetorical question",
+            "Feindre": "To feign",
+            "Un sarcasme": "A sarcastic remark",
+            "Mordant": "Biting",
+            "Un pamphlet": "A satirical attack",
+            "Prendre à partie": "To lay into",
+            "Au sens propre": "Literally",
+            "Au sens figuré": "Figuratively"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u02-l3",
+      "title": "The music of a sentence",
+      "topic": "Rhythm and sound",
+      "outcome": "You can hear and describe rhythm in a poem or a speech.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-anaphore",
+          "type": "word",
+          "french": "Une anaphore",
+          "english": "Repetition at the start of each sentence",
+          "pronunciation": "ewn na-na-FOR",
+          "audio": "assets/audio/c2/u02/une_anaphore.mp3",
+          "note": "« Moi président… », said fifteen times by François Hollande in 2012.",
+          "exampleFrench": "L'anaphore donne de la force.",
+          "exampleEnglish": "Repeating the opening gives strength."
+        },
+        {
+          "id": "une-enumeration",
+          "type": "word",
+          "french": "Une énumération",
+          "english": "A list / An enumeration",
+          "pronunciation": "ewn nay-new-may-ra-SYOHN",
+          "audio": "assets/audio/c2/u02/une_enumeration.mp3",
+          "note": "A long one can make you dizzy, on purpose.",
+          "exampleFrench": "L'énumération n'en finit pas.",
+          "exampleEnglish": "The list goes on and on."
+        },
+        {
+          "id": "une-gradation",
+          "type": "word",
+          "french": "Une gradation",
+          "english": "A build-up",
+          "pronunciation": "ewn gra-da-SYOHN",
+          "audio": "assets/audio/c2/u02/une_gradation.mp3",
+          "note": "Each word is stronger than the last: je viens, je cours, je vole.",
+          "exampleFrench": "La gradation crée de la tension.",
+          "exampleEnglish": "The build-up creates tension."
+        },
+        {
+          "id": "un-vers",
+          "type": "word",
+          "french": "Un vers",
+          "english": "A line of poetry",
+          "pronunciation": "uhn VEHR",
+          "audio": "assets/audio/c2/u02/un_vers.mp3",
+          "note": "Sounds like vert, verre and vers, towards! A verse is une strophe.",
+          "exampleFrench": "Je connais ces vers par cœur.",
+          "exampleEnglish": "I know these lines by heart."
+        },
+        {
+          "id": "une-rime",
+          "type": "word",
+          "french": "Une rime",
+          "english": "A rhyme",
+          "pronunciation": "ewn REEM",
+          "audio": "assets/audio/c2/u02/une_rime.mp3",
+          "note": "Ça ne rime à rien: it makes no sense.",
+          "exampleFrench": "« Amour » et « toujours » : la rime est facile.",
+          "exampleEnglish": "\"Amour\" and \"toujours\": it's an easy rhyme."
+        },
+        {
+          "id": "une-strophe",
+          "type": "word",
+          "french": "Une strophe",
+          "english": "A verse / A stanza",
+          "pronunciation": "ewn STROF",
+          "audio": "assets/audio/c2/u02/une_strophe.mp3",
+          "note": "A group of lines, with a white space after it.",
+          "exampleFrench": "Récite la première strophe.",
+          "exampleEnglish": "Recite the first verse."
+        },
+        {
+          "id": "la-sonorite",
+          "type": "word",
+          "french": "La sonorité",
+          "english": "The sound (of a word)",
+          "pronunciation": "la so-no-ree-TAY",
+          "audio": "assets/audio/c2/u02/la_sonorite.mp3",
+          "note": "Soft or hard: the p, t and k hit, the l and m stroke.",
+          "exampleFrench": "J'aime la sonorité de ce mot.",
+          "exampleEnglish": "I love the sound of this word."
+        },
+        {
+          "id": "scander",
+          "type": "word",
+          "french": "Scander",
+          "english": "To chant",
+          "verb": "scander",
+          "pronunciation": "skahn-DAY",
+          "audio": "assets/audio/c2/u02/scander.mp3",
+          "note": "A crowd's slogan, or a poem beaten out loud.",
+          "exampleFrench": "La foule scande son nom.",
+          "exampleEnglish": "The crowd is chanting his name."
+        },
+        {
+          "id": "marteler",
+          "type": "word",
+          "french": "Marteler",
+          "english": "To hammer home",
+          "verb": "marteler",
+          "pronunciation": "mar-tuh-LAY",
+          "audio": "assets/audio/c2/u02/marteler.mp3",
+          "note": "From le marteau, the hammer. Il martèle, with è.",
+          "exampleFrench": "Il martèle chaque mot.",
+          "exampleEnglish": "He hammers home every word."
+        },
+        {
+          "id": "le-souffle",
+          "type": "word",
+          "french": "Le souffle",
+          "english": "Breath / Power",
+          "pronunciation": "luh SOOFL",
+          "audio": "assets/audio/c2/u02/le_souffle.mp3",
+          "note": "Un discours sans souffle has no life in it. À couper le souffle: breathtaking.",
+          "exampleFrench": "Ce poème a du souffle.",
+          "exampleEnglish": "This poem has real power."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u02-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "L'ironie": "Irony",
+            "Mordant": "Biting",
+            "Feindre": "To feign",
+            "Au sens figuré": "Figuratively",
+            "Une hyperbole": "An exaggeration",
+            "Une transition": "A link"
+          }
+        },
+        {
+          "id": "c2-u02-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is the speaker really asking?",
+          "french": "Et qui a payé, à votre avis ? Qui paie toujours ? Nous, bien sûr !",
+          "answer": "No, it's rhetorical",
+          "options": [
+            "No, it's rhetorical",
+            "Yes, they don't know"
+          ],
+          "itemId": "une-question-rhetorique",
+          "audio": "assets/audio/c2/u02/et_qui_a_paye_a_votre_avis_qui_paie_toujours_nous_bien_sur.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e3",
+          "type": "fillGap",
+          "prompt": "C'est un bijou, au sens ___ : cette petite église vaut le détour.",
+          "answer": "figuré",
+          "options": [
+            "propre",
+            "figuré",
+            "mordant"
+          ],
+          "itemId": "au-sens-figure"
+        },
+        {
+          "id": "c2-u02-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré !\" What does de Gaulle do?",
+          "answer": "Il répète le même début.",
+          "options": [
+            "Il raconte une blague.",
+            "Il pose une question.",
+            "Il répète le même début."
+          ],
+          "itemId": "une-anaphore"
+        },
+        {
+          "id": "c2-u02-l3-e5",
+          "type": "wordCard",
+          "itemId": "une-anaphore"
+        },
+        {
+          "id": "c2-u02-l3-e6",
+          "type": "shadowing",
+          "french": "Une anaphore",
+          "itemId": "une-anaphore",
+          "audio": "assets/audio/c2/u02/une_anaphore.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e7",
+          "type": "wordCard",
+          "itemId": "une-enumeration"
+        },
+        {
+          "id": "c2-u02-l3-e8",
+          "type": "wordCard",
+          "itemId": "une-gradation"
+        },
+        {
+          "id": "c2-u02-l3-e9",
+          "type": "shadowing",
+          "french": "Une gradation",
+          "itemId": "une-gradation",
+          "audio": "assets/audio/c2/u02/une_gradation.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e10",
+          "type": "wordCard",
+          "itemId": "un-vers"
+        },
+        {
+          "id": "c2-u02-l3-e11",
+          "type": "wordCard",
+          "itemId": "une-rime"
+        },
+        {
+          "id": "c2-u02-l3-e12",
+          "type": "shadowing",
+          "french": "Une rime",
+          "itemId": "une-rime",
+          "audio": "assets/audio/c2/u02/une_rime.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e13",
+          "type": "wordCard",
+          "itemId": "une-strophe"
+        },
+        {
+          "id": "c2-u02-l3-e14",
+          "type": "wordCard",
+          "itemId": "la-sonorite"
+        },
+        {
+          "id": "c2-u02-l3-e15",
+          "type": "shadowing",
+          "french": "La sonorité",
+          "itemId": "la-sonorite",
+          "audio": "assets/audio/c2/u02/la_sonorite.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e16",
+          "type": "wordCard",
+          "itemId": "scander"
+        },
+        {
+          "id": "c2-u02-l3-e17",
+          "type": "wordCard",
+          "itemId": "marteler"
+        },
+        {
+          "id": "c2-u02-l3-e18",
+          "type": "shadowing",
+          "french": "Marteler",
+          "itemId": "marteler",
+          "audio": "assets/audio/c2/u02/marteler.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e19",
+          "type": "wordCard",
+          "itemId": "le-souffle"
+        },
+        {
+          "id": "c2-u02-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker do with his words?",
+          "french": "« Jamais. Je dis bien : ja-mais. » Il martèle le mot, le poing sur la table.",
+          "answer": "Hammers it home",
+          "options": [
+            "Hammers it home",
+            "Whispers it",
+            "Forgets it"
+          ],
+          "itemId": "marteler",
+          "audio": "assets/audio/c2/u02/jamais_je_dis_bien_ja_mais_il_martele_le_mot_le_poing_sur_la_table.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une anaphore": "Repetition at the start",
+            "Une gradation": "A build-up",
+            "Un vers": "A line of poetry",
+            "Une rime": "A rhyme",
+            "Scander": "To chant"
+          }
+        },
+        {
+          "id": "c2-u02-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Un pas, une course, une fuite, une panique !\" What is it?",
+          "answer": "Une gradation",
+          "options": [
+            "Une gradation",
+            "Une rime",
+            "Une litote"
+          ],
+          "itemId": "une-gradation"
+        },
+        {
+          "id": "c2-u02-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What must the pupil learn?",
+          "french": "Pour lundi, vous apprendrez les deux premières strophes, soit huit vers.",
+          "answer": "Two verses",
+          "options": [
+            "Eight pages",
+            "Two verses",
+            "A song"
+          ],
+          "itemId": "une-strophe",
+          "audio": "assets/audio/c2/u02/pour_lundi_vous_apprendrez_les_deux_premieres_strophes_soit_huit_vers.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Beau\" and \"bateau\", at the end of two lines. What are they?",
+          "answer": "Une rime",
+          "options": [
+            "Une strophe",
+            "Une rime",
+            "Un pamphlet"
+          ],
+          "itemId": "une-rime"
+        },
+        {
+          "id": "c2-u02-l3-e25",
+          "type": "match",
+          "prompt": "Match the sound to the feeling.",
+          "pairs": {
+            "Le p, le t, le k": "des sonorités dures",
+            "Le l, le m": "des sonorités douces",
+            "Un vers très court": "un rythme rapide"
+          },
+          "itemId": "la-sonorite"
+        },
+        {
+          "id": "c2-u02-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is in the bag?",
+          "french": "Dans son sac, il y avait des clés, un livre, une pomme, un tournevis, trois lettres, une photo… L'énumération fait sourire.",
+          "answer": "A long list of things",
+          "options": [
+            "Only letters",
+            "Nothing",
+            "A long list of things"
+          ],
+          "itemId": "une-enumeration",
+          "audio": "assets/audio/c2/u02/dans_son_sac_il_y_avait_des_cles_un_livre_une_pomme_un_tournevis.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Scander",
+            "Crier",
+            "Marteler",
+            "Une strophe"
+          ],
+          "answer": "Une strophe",
+          "why": "The others are ways of using your voice.",
+          "itemId": "scander"
+        },
+        {
+          "id": "c2-u02-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Heureux qui, comme Ulysse, a fait un beau voyage.\" It's one line of a poem. What is it?",
+          "answer": "Un vers",
+          "options": [
+            "Une strophe",
+            "Une énumération",
+            "Un vers"
+          ],
+          "itemId": "un-vers"
+        },
+        {
+          "id": "c2-u02-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the critic say about the actor?",
+          "french": "Il dit trois pages sans respirer, et c'est nous qui perdons le souffle.",
+          "answer": "He leaves them breathless",
+          "options": [
+            "He's ill",
+            "He's boring",
+            "He leaves them breathless"
+          ],
+          "itemId": "le-souffle",
+          "audio": "assets/audio/c2/u02/il_dit_trois_pages_sans_respirer_et_cest_nous_qui_perdons_le_souffle.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e30",
+          "type": "fillGap",
+          "prompt": "La foule ___ : « Li-ber-té ! »",
+          "answer": "scande",
+          "options": [
+            "scande",
+            "rime",
+            "manie"
+          ],
+          "itemId": "scander"
+        },
+        {
+          "id": "c2-u02-l3-e31",
+          "type": "buildSentence",
+          "english": "I love the sound of this word, even without understanding it.",
+          "tiles": [
+            "ce",
+            "de",
+            "même",
+            "j'aime",
+            "la",
+            "comprendre",
+            "sans",
+            "sonorité",
+            "le",
+            "mot"
+          ],
+          "answer": "J'aime la sonorité de ce mot, même sans le comprendre.",
+          "alsoCorrect": [
+            "Même sans le comprendre, j'aime la sonorité de ce mot."
+          ],
+          "itemId": "la-sonorite"
+        },
+        {
+          "id": "c2-u02-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il martelle ses arguments.",
+          "answer": "Il martèle ses arguments.",
+          "options": [
+            "marteler",
+            "martèlent",
+            "martèle"
+          ],
+          "why": "One l and an è: il martèle. It sounds the same.",
+          "itemId": "marteler"
+        },
+        {
+          "id": "c2-u02-l3-e33",
+          "type": "fillGap",
+          "prompt": "Ça ne ___ à rien, ton histoire !",
+          "answer": "rime",
+          "options": [
+            "rime",
+            "scande",
+            "vers"
+          ],
+          "itemId": "une-rime"
+        },
+        {
+          "id": "c2-u02-l3-e34",
+          "type": "translate",
+          "english": "Recite the first verse. (to a child)",
+          "answer": "Récite la première strophe.",
+          "itemId": "une-strophe"
+        },
+        {
+          "id": "c2-u02-l3-e35",
+          "type": "buildSentence",
+          "english": "The list of the victims' names lasted an hour. (use énumération)",
+          "tiles": [
+            "duré",
+            "l'énumération",
+            "des",
+            "heure",
+            "noms",
+            "une",
+            "a",
+            "victimes",
+            "des"
+          ],
+          "answer": "L'énumération des noms des victimes a duré une heure.",
+          "itemId": "une-enumeration"
+        },
+        {
+          "id": "c2-u02-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ces verres de Verlaine sont célèbres.",
+          "answer": "Ces vers de Verlaine sont célèbres.",
+          "options": [
+            "vère",
+            "vers",
+            "vert"
+          ],
+          "why": "Lines of poetry: des vers. It sounds the same as glasses!",
+          "itemId": "un-vers"
+        },
+        {
+          "id": "c2-u02-l3-e37",
+          "type": "fillGap",
+          "prompt": "Une vue à couper le ___.",
+          "answer": "souffle",
+          "options": [
+            "vers",
+            "souffle",
+            "rythme"
+          ],
+          "itemId": "le-souffle"
+        },
+        {
+          "id": "c2-u02-l3-e38",
+          "type": "buildSentence",
+          "english": "The build-up prepares the listener for the last word. (use prépare)",
+          "tiles": [
+            "au",
+            "l'auditeur",
+            "la",
+            "gradation",
+            "prépare",
+            "mot",
+            "dernier"
+          ],
+          "answer": "La gradation prépare l'auditeur au dernier mot.",
+          "itemId": "une-gradation"
+        },
+        {
+          "id": "c2-u02-l3-e39",
+          "type": "translate",
+          "english": "Repeating the opening gives strength. (use anaphore)",
+          "answer": "L'anaphore donne de la force.",
+          "itemId": "une-anaphore"
+        },
+        {
+          "id": "c2-u02-l3-e40",
+          "type": "dictation",
+          "answer": "La sonorité du vers est douce.",
+          "itemId": "la-sonorite",
+          "audio": "assets/audio/c2/u02/la_sonorite_du_vers_est_douce.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je connais ces vers par cœur.",
+          "itemId": "un-vers",
+          "audio": "assets/audio/c2/u02/je_connais_ces_vers_par_coeur.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e42",
+          "type": "sayIt",
+          "english": "The crowd is chanting his name.",
+          "answer": "La foule scande son nom.",
+          "itemId": "scander"
+        },
+        {
+          "id": "c2-u02-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'anaphore donne de la force à ce discours.",
+          "itemId": "une-anaphore",
+          "audio": "assets/audio/c2/u02/lanaphore_donne_de_la_force_a_ce_discours.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e44",
+          "type": "sayIt",
+          "english": "He hammers home every word.",
+          "answer": "Il martèle chaque mot.",
+          "itemId": "marteler"
+        },
+        {
+          "id": "c2-u02-l3-e45",
+          "type": "sayIt",
+          "english": "This poem has real power. (use souffle)",
+          "answer": "Ce poème a du souffle.",
+          "itemId": "le-souffle"
+        },
+        {
+          "id": "c2-u02-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La gradation crée de la tension.",
+          "itemId": "une-gradation",
+          "audio": "assets/audio/c2/u02/la_gradation_cree_de_la_tension.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e47",
+          "type": "sayIt",
+          "english": "It's an easy rhyme.",
+          "answer": "C'est une rime facile.",
+          "alsoCorrect": [
+            "La rime est facile."
+          ],
+          "itemId": "une-rime"
+        },
+        {
+          "id": "c2-u02-l3-e48",
+          "type": "sayIt",
+          "english": "Speak for thirty seconds on something you miss. Start every sentence with \"Il y avait…\".",
+          "answer": "Il y avait… Il y avait… Il y avait…",
+          "itemId": "une-enumeration"
+        },
+        {
+          "id": "c2-u02-l3-e49",
+          "type": "dictation",
+          "answer": "La première strophe est sans rime.",
+          "itemId": "une-strophe",
+          "audio": "assets/audio/c2/u02/la_premiere_strophe_est_sans_rime.mp3"
+        },
+        {
+          "id": "c2-u02-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"À couper le souffle\", says the guidebook. What is the view like?",
+          "answer": "Breathtaking",
+          "options": [
+            "Breathtaking",
+            "Closed",
+            "Windy"
+          ],
+          "itemId": "le-souffle"
+        },
+        {
+          "id": "c2-u02-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une anaphore": "Repetition at the start",
+            "Une énumération": "A list",
+            "Une gradation": "A build-up",
+            "Une strophe": "A verse",
+            "La sonorité": "The sound of a word",
+            "Marteler": "To hammer home",
+            "Le souffle": "Breath, power",
+            "Scander": "To chant"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u02-l4",
+      "title": "The art of convincing",
+      "topic": "Eloquence",
+      "outcome": "You can judge how a speaker wins over a room.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "leloquence",
+          "type": "word",
+          "french": "L'éloquence",
+          "english": "Eloquence",
+          "pronunciation": "lay-lo-KAHNSS",
+          "audio": "assets/audio/c2/u02/leloquence.mp3",
+          "note": "Un concours d'éloquence: a speaking contest, now a craze in French schools.",
+          "exampleFrench": "Son éloquence m'impressionne.",
+          "exampleEnglish": "Her eloquence impresses me."
+        },
+        {
+          "id": "un-orateur",
+          "type": "word",
+          "french": "Un orateur",
+          "english": "A speaker / An orator",
+          "pronunciation": "uhn no-ra-TUHR",
+          "audio": "assets/audio/c2/u02/un_orateur.mp3",
+          "note": "For a woman: une oratrice.",
+          "exampleFrench": "C'est un orateur brillant.",
+          "exampleEnglish": "He's a brilliant speaker."
+        },
+        {
+          "id": "persuader",
+          "type": "word",
+          "french": "Persuader",
+          "english": "To persuade",
+          "verb": "persuader",
+          "pronunciation": "pehr-swa-DAY",
+          "audio": "assets/audio/c2/u02/persuader.mp3",
+          "note": "Convaincre speaks to reason, persuader to feelings.",
+          "exampleFrench": "Elle m'a persuadé de rester.",
+          "exampleEnglish": "She persuaded me to stay."
+        },
+        {
+          "id": "un-auditoire",
+          "type": "word",
+          "french": "Un auditoire",
+          "english": "An audience (listening)",
+          "pronunciation": "uhn noh-dee-TWAR",
+          "audio": "assets/audio/c2/u02/un_auditoire.mp3",
+          "note": "Those who listen to a speech. For a show: le public.",
+          "exampleFrench": "L'auditoire était conquis.",
+          "exampleEnglish": "The audience was won over."
+        },
+        {
+          "id": "un-procede",
+          "type": "word",
+          "french": "Un procédé",
+          "english": "A device / A technique",
+          "pronunciation": "uhn pro-say-DAY",
+          "audio": "assets/audio/c2/u02/un_procede.mp3",
+          "note": "In style, in chemistry or in business.",
+          "exampleFrench": "Le procédé est un peu usé.",
+          "exampleEnglish": "The device is a bit worn out."
+        },
+        {
+          "id": "manier",
+          "type": "word",
+          "french": "Manier",
+          "english": "To handle",
+          "verb": "manier",
+          "pronunciation": "ma-NYAY",
+          "audio": "assets/audio/c2/u02/manier.mp3",
+          "note": "From la main. A tool, a sword or irony.",
+          "exampleFrench": "Il manie bien les mots.",
+          "exampleEnglish": "He handles words well."
+        },
+        {
+          "id": "un-cliche",
+          "type": "word",
+          "french": "Un cliché",
+          "english": "A cliché",
+          "pronunciation": "uhn klee-SHAY",
+          "audio": "assets/audio/c2/u02/un_cliche.mp3",
+          "note": "Also a photograph, in newspaper French.",
+          "exampleFrench": "« Belle comme le jour » est un cliché.",
+          "exampleEnglish": "\"As pretty as a picture\" is a cliché."
+        },
+        {
+          "id": "une-formule",
+          "type": "word",
+          "french": "Une formule",
+          "english": "A phrase / A formula",
+          "pronunciation": "ewn for-MEWL",
+          "audio": "assets/audio/c2/u02/une_formule.mp3",
+          "note": "Avoir le sens de la formule: to have a way with words. Also a set menu!",
+          "exampleFrench": "Il a le sens de la formule.",
+          "exampleEnglish": "He has a way with words."
+        },
+        {
+          "id": "galvaniser",
+          "type": "word",
+          "french": "Galvaniser",
+          "english": "To galvanise / To fire up",
+          "verb": "galvaniser",
+          "pronunciation": "gal-va-nee-ZAY",
+          "audio": "assets/audio/c2/u02/galvaniser.mp3",
+          "note": "From Galvani, and his electric frogs.",
+          "exampleFrench": "Son discours a galvanisé l'équipe.",
+          "exampleEnglish": "Her speech fired up the team."
+        },
+        {
+          "id": "la-demagogie",
+          "type": "word",
+          "french": "La démagogie",
+          "english": "Demagogy / Playing to the crowd",
+          "pronunciation": "la day-ma-go-ZHEE",
+          "audio": "assets/audio/c2/u02/la_demagogie.mp3",
+          "note": "Telling people what they want to hear. Un démagogue.",
+          "exampleFrench": "C'est de la pure démagogie !",
+          "exampleEnglish": "That's pure playing to the crowd!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u02-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une anaphore": "Repetition at the start",
+            "Scander": "To chant",
+            "Marteler": "To hammer home",
+            "Un sarcasme": "A sarcastic remark",
+            "Convaincre": "To convince",
+            "Un discours": "A speech"
+          }
+        },
+        {
+          "id": "c2-u02-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the poem do well?",
+          "french": "Chaque strophe ajoute un mot plus fort : ombre, nuit, gouffre, néant. Quelle gradation !",
+          "answer": "It gets stronger and stronger",
+          "options": [
+            "It gets stronger and stronger",
+            "It rhymes",
+            "It's funny"
+          ],
+          "itemId": "une-gradation",
+          "audio": "assets/audio/c2/u02/chaque_strophe_ajoute_un_mot_plus_fort_ombre_nuit_gouffre_neant.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "La sonorités de ce prénom me plaît.",
+          "answer": "La sonorité de ce prénom me plaît.",
+          "options": [
+            "sonorisé",
+            "sonorité",
+            "sonore"
+          ],
+          "why": "One sound: la sonorité. It sounds the same.",
+          "itemId": "la-sonorite"
+        },
+        {
+          "id": "c2-u02-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Elle a parlé dix minutes sans notes, et tout le monde pleurait. Quelle éloquence !\" What does she have?",
+          "answer": "A gift for speaking",
+          "options": [
+            "A gift for speaking",
+            "A good memory only",
+            "A cold"
+          ],
+          "itemId": "leloquence"
+        },
+        {
+          "id": "c2-u02-l4-e5",
+          "type": "wordCard",
+          "itemId": "leloquence"
+        },
+        {
+          "id": "c2-u02-l4-e6",
+          "type": "shadowing",
+          "french": "L'éloquence",
+          "itemId": "leloquence",
+          "audio": "assets/audio/c2/u02/leloquence.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-orateur"
+        },
+        {
+          "id": "c2-u02-l4-e8",
+          "type": "wordCard",
+          "itemId": "persuader"
+        },
+        {
+          "id": "c2-u02-l4-e9",
+          "type": "shadowing",
+          "french": "Persuader",
+          "itemId": "persuader",
+          "audio": "assets/audio/c2/u02/persuader.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e10",
+          "type": "wordCard",
+          "itemId": "un-auditoire"
+        },
+        {
+          "id": "c2-u02-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-procede"
+        },
+        {
+          "id": "c2-u02-l4-e12",
+          "type": "shadowing",
+          "french": "Un procédé",
+          "itemId": "un-procede",
+          "audio": "assets/audio/c2/u02/un_procede.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e13",
+          "type": "wordCard",
+          "itemId": "manier"
+        },
+        {
+          "id": "c2-u02-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-cliche"
+        },
+        {
+          "id": "c2-u02-l4-e15",
+          "type": "shadowing",
+          "french": "Un cliché",
+          "itemId": "un-cliche",
+          "audio": "assets/audio/c2/u02/un_cliche.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e16",
+          "type": "wordCard",
+          "itemId": "une-formule"
+        },
+        {
+          "id": "c2-u02-l4-e17",
+          "type": "wordCard",
+          "itemId": "galvaniser"
+        },
+        {
+          "id": "c2-u02-l4-e18",
+          "type": "shadowing",
+          "french": "Galvaniser",
+          "itemId": "galvaniser",
+          "audio": "assets/audio/c2/u02/galvaniser.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e19",
+          "type": "wordCard",
+          "itemId": "la-demagogie"
+        },
+        {
+          "id": "c2-u02-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with this promise?",
+          "french": "« Moins d'impôts, plus d'hôpitaux, et des vacances pour tous ! » C'est de la démagogie, rien d'autre.",
+          "answer": "It only aims to please",
+          "options": [
+            "It's too honest",
+            "It's too long",
+            "It only aims to please"
+          ],
+          "itemId": "la-demagogie",
+          "audio": "assets/audio/c2/u02/moins_dimpots_plus_dhopitaux_et_des_vacances_pour_tous_cest_de_la.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un orateur": "A speaker",
+            "Persuader": "To persuade",
+            "Un procédé": "A device",
+            "L'éloquence": "Eloquence",
+            "Galvaniser": "To fire up"
+          }
+        },
+        {
+          "id": "c2-u02-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Paris, ville de l'amour.\" What do you think of this title?",
+          "answer": "C'est un cliché.",
+          "options": [
+            "C'est un vers.",
+            "C'est un pamphlet.",
+            "C'est un cliché."
+          ],
+          "itemId": "un-cliche"
+        },
+        {
+          "id": "c2-u02-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What happened at half-time?",
+          "french": "À la mi-temps, on perdait trois à zéro. L'entraîneuse a dit dix phrases qui nous ont galvanisées. On a gagné !",
+          "answer": "Her words fired them up",
+          "options": [
+            "Her words fired them up",
+            "They went home",
+            "She shouted at the referee"
+          ],
+          "itemId": "galvaniser",
+          "audio": "assets/audio/c2/u02/a_la_mi_temps_on_perdait_trois_a_zero_lentraineuse_a_dit_dix_phrases.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "In an expensive café: \"Formule du midi : plat et dessert, 19 €.\" What is it?",
+          "answer": "A set menu",
+          "options": [
+            "A set menu",
+            "A clever phrase",
+            "A maths lesson"
+          ],
+          "itemId": "une-formule"
+        },
+        {
+          "id": "c2-u02-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Manier": "l'ironie.",
+            "Persuader": "un ami de rester.",
+            "Avoir": "le sens de la formule.",
+            "Conquérir": "son auditoire."
+          },
+          "itemId": "manier"
+        },
+        {
+          "id": "c2-u02-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "How did the listeners react?",
+          "french": "Au bout d'une minute, l'auditoire riait. Au bout de dix, il était debout.",
+          "answer": "They were won over",
+          "options": [
+            "They left",
+            "They were won over",
+            "They slept"
+          ],
+          "itemId": "un-auditoire",
+          "audio": "assets/audio/c2/u02/au_bout_dune_minute_lauditoire_riait_au_bout_de_dix_il_etait_debout.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un orateur",
+            "Un cliché",
+            "Une formule",
+            "Un procédé"
+          ],
+          "answer": "Un orateur",
+          "why": "The others are things that people say or use.",
+          "itemId": "un-orateur"
+        },
+        {
+          "id": "c2-u02-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "The speaker always starts with a story about his mother. It works every time. What is it?",
+          "answer": "Un procédé",
+          "options": [
+            "Un procédé",
+            "Une strophe",
+            "Un auditoire"
+          ],
+          "itemId": "un-procede"
+        },
+        {
+          "id": "c2-u02-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why did he stay?",
+          "french": "Je voulais démissionner. Elle m'a parlé de mes élèves, de leurs yeux, et elle m'a persuadé de rester un an.",
+          "answer": "She touched his feelings",
+          "options": [
+            "She threatened him",
+            "She offered money",
+            "She touched his feelings"
+          ],
+          "itemId": "persuader",
+          "audio": "assets/audio/c2/u02/je_voulais_demissionner_elle_ma_parle_de_mes_eleves_de_leurs_yeux_et.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e30",
+          "type": "fillGap",
+          "prompt": "Un bon ___ regarde la salle, pas ses notes.",
+          "answer": "orateur",
+          "options": [
+            "orateur",
+            "procédé",
+            "auditoire"
+          ],
+          "itemId": "un-orateur"
+        },
+        {
+          "id": "c2-u02-l4-e31",
+          "type": "buildSentence",
+          "english": "She handles irony as others handle a sword. (use d'autres)",
+          "tiles": [
+            "manient",
+            "manie",
+            "d'autres",
+            "comme",
+            "elle",
+            "l'épée",
+            "l'ironie"
+          ],
+          "answer": "Elle manie l'ironie comme d'autres manient l'épée.",
+          "itemId": "manier"
+        },
+        {
+          "id": "c2-u02-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Évitez les cliché fatigués.",
+          "answer": "Évitez les clichés fatigués.",
+          "options": [
+            "clicher",
+            "clichés",
+            "clocher"
+          ],
+          "why": "Several: les clichés. It sounds the same.",
+          "itemId": "un-cliche"
+        },
+        {
+          "id": "c2-u02-l4-e33",
+          "type": "fillGap",
+          "prompt": "Promettre tout à tout le monde, c'est de la ___.",
+          "answer": "démagogie",
+          "options": [
+            "formule",
+            "démagogie",
+            "gradation"
+          ],
+          "itemId": "la-demagogie"
+        },
+        {
+          "id": "c2-u02-l4-e34",
+          "type": "translate",
+          "english": "Her speech fired up the team.",
+          "answer": "Son discours a galvanisé l'équipe.",
+          "itemId": "galvaniser"
+        },
+        {
+          "id": "c2-u02-l4-e35",
+          "type": "buildSentence",
+          "english": "Eloquence isn't enough if you have nothing to say. (use on)",
+          "tiles": [
+            "ne",
+            "dire",
+            "si",
+            "rien",
+            "à",
+            "pas",
+            "on",
+            "n'a",
+            "suffit",
+            "l'éloquence"
+          ],
+          "answer": "L'éloquence ne suffit pas si on n'a rien à dire.",
+          "alsoCorrect": [
+            "Si on n'a rien à dire, l'éloquence ne suffit pas."
+          ],
+          "itemId": "leloquence"
+        },
+        {
+          "id": "c2-u02-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "L'auditoire étaient conquis.",
+          "answer": "L'auditoire était conquis.",
+          "options": [
+            "était",
+            "été",
+            "étais"
+          ],
+          "why": "L'auditoire is one group: il était. It sounds the same.",
+          "itemId": "un-auditoire"
+        },
+        {
+          "id": "c2-u02-l4-e37",
+          "type": "fillGap",
+          "prompt": "Elle m'a ___ de tenter ma chance.",
+          "answer": "persuadé",
+          "options": [
+            "persuadé",
+            "galvanisé",
+            "manié"
+          ],
+          "itemId": "persuader"
+        },
+        {
+          "id": "c2-u02-l4-e38",
+          "type": "buildSentence",
+          "english": "The device is simple: he repeats, he waits, he smiles.",
+          "tiles": [
+            "il",
+            "est",
+            "répète",
+            "simple",
+            "attend",
+            "procédé",
+            "il",
+            "il",
+            "le",
+            "sourit"
+          ],
+          "answer": "Le procédé est simple : il répète, il attend, il sourit.",
+          "itemId": "un-procede"
+        },
+        {
+          "id": "c2-u02-l4-e39",
+          "type": "translate",
+          "english": "He has a way with words. (use formule)",
+          "answer": "Il a le sens de la formule.",
+          "itemId": "une-formule"
+        },
+        {
+          "id": "c2-u02-l4-e40",
+          "type": "dictation",
+          "answer": "C'est un orateur qui manie bien le silence.",
+          "itemId": "manier",
+          "audio": "assets/audio/c2/u02/cest_un_orateur_qui_manie_bien_le_silence.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Son éloquence m'impressionne.",
+          "itemId": "leloquence",
+          "audio": "assets/audio/c2/u02/son_eloquence_mimpressionne.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e42",
+          "type": "sayIt",
+          "english": "He's a brilliant speaker.",
+          "answer": "C'est un orateur brillant.",
+          "alsoCorrect": [
+            "C'est un brillant orateur."
+          ],
+          "itemId": "un-orateur"
+        },
+        {
+          "id": "c2-u02-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est de la pure démagogie !",
+          "itemId": "la-demagogie",
+          "audio": "assets/audio/c2/u02/cest_de_la_pure_demagogie.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e44",
+          "type": "sayIt",
+          "english": "She persuaded me to stay.",
+          "answer": "Elle m'a persuadé de rester.",
+          "alsoCorrect": [
+            "Elle m'a persuadée de rester."
+          ],
+          "itemId": "persuader"
+        },
+        {
+          "id": "c2-u02-l4-e45",
+          "type": "sayIt",
+          "english": "The device is a bit worn out. (use usé)",
+          "answer": "Le procédé est un peu usé.",
+          "itemId": "un-procede"
+        },
+        {
+          "id": "c2-u02-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'auditoire était suspendu à ses lèvres.",
+          "itemId": "un-auditoire",
+          "audio": "assets/audio/c2/u02/lauditoire_etait_suspendu_a_ses_levres.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e47",
+          "type": "sayIt",
+          "english": "It's a cliché.",
+          "answer": "C'est un cliché.",
+          "itemId": "un-cliche"
+        },
+        {
+          "id": "c2-u02-l4-e48",
+          "type": "sayIt",
+          "english": "Persuade a tired friend to come to a concert tonight: feelings first, then one good phrase.",
+          "answer": "Imagine… Et puis, comme on dit, …",
+          "itemId": "une-formule"
+        },
+        {
+          "id": "c2-u02-l4-e49",
+          "type": "dictation",
+          "answer": "Ses mots galvanisent la foule.",
+          "itemId": "galvaniser",
+          "audio": "assets/audio/c2/u02/ses_mots_galvanisent_la_foule.mp3"
+        },
+        {
+          "id": "c2-u02-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Convaincre\" and \"persuader\": which one aims at the heart?",
+          "answer": "Persuader",
+          "options": [
+            "Convaincre",
+            "Persuader"
+          ],
+          "itemId": "persuader"
+        },
+        {
+          "id": "c2-u02-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "L'éloquence": "Eloquence",
+            "Un auditoire": "An audience",
+            "Un procédé": "A device",
+            "Un cliché": "A cliché",
+            "Une formule": "A phrase, a formula",
+            "La démagogie": "Playing to the crowd",
+            "Manier": "To handle",
+            "Un orateur": "A speaker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u02-l5",
+      "title": "The speech contest",
+      "outcome": "You can judge a speech and defend your choice.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c2-u02-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un orateur": "A speaker",
+            "Un auditoire": "An audience",
+            "Une figure de style": "A figure of speech",
+            "Un cliché": "A cliché",
+            "Une anaphore": "Repetition at the start",
+            "Une rime": "A rhyme",
+            "Une strophe": "A verse",
+            "Un pamphlet": "A satirical attack"
+          }
+        },
+        {
+          "id": "c2-u02-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the first speaker talk about?",
+          "french": "Le premier a filé la métaphore du train pendant huit minutes. J'ai eu envie de descendre.",
+          "answer": "Life as a train",
+          "options": [
+            "Holidays",
+            "Life as a train",
+            "Real trains"
+          ],
+          "itemId": "filer-une-metaphore",
+          "audio": "assets/audio/c2/u02/le_premier_a_file_la_metaphore_du_train_pendant_huit_minutes_jai_eu.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e3",
+          "type": "buildSentence",
+          "english": "He hammers home his words, but he forgets his audience.",
+          "tiles": [
+            "mots",
+            "mais",
+            "auditoire",
+            "martèle",
+            "ses",
+            "oublie",
+            "son",
+            "il",
+            "il"
+          ],
+          "answer": "Il martèle ses mots, mais il oublie son auditoire.",
+          "itemId": "marteler"
+        },
+        {
+          "id": "c2-u02-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Son discours manquent de souffle.",
+          "answer": "Son discours manque de souffle.",
+          "options": [
+            "manquer",
+            "manques",
+            "manque"
+          ],
+          "why": "One speech: il manque. It sounds the same.",
+          "itemId": "le-souffle"
+        },
+        {
+          "id": "c2-u02-l5-e5",
+          "type": "fillGap",
+          "prompt": "« Le temps, c'est de l'argent » : encore un ___ !",
+          "answer": "cliché",
+          "options": [
+            "sarcasme",
+            "oxymore",
+            "cliché"
+          ],
+          "itemId": "un-cliche"
+        },
+        {
+          "id": "c2-u02-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "The president says: \"Ce n'était pas inoubliable.\" What does he really think?",
+          "answer": "It was poor",
+          "options": [
+            "He forgot it",
+            "It was poor",
+            "It was unforgettable"
+          ],
+          "itemId": "une-litote"
+        },
+        {
+          "id": "c2-u02-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Évoquer": "To evoke",
+            "Suggérer": "To suggest",
+            "Feindre": "To feign",
+            "Railler": "To mock",
+            "Scander": "To chant",
+            "Manier": "To handle",
+            "Persuader": "To persuade"
+          }
+        },
+        {
+          "id": "c2-u02-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "How did Inaya, the second speaker, begin?",
+          "french": "« J'ai huit ans, et je porte mon frère sur mon dos. J'ai huit ans, et je marche. J'ai huit ans… »",
+          "answer": "By repeating the same words",
+          "options": [
+            "With figures",
+            "By repeating the same words",
+            "With a joke"
+          ],
+          "itemId": "une-anaphore",
+          "audio": "assets/audio/c2/u02/jai_huit_ans_et_je_porte_mon_frere_sur_mon_dos_jai_huit_ans_et_je.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e9",
+          "type": "fillGap",
+          "prompt": "On marche, on court, on fuit : quelle ___ !",
+          "answer": "gradation",
+          "options": [
+            "gradation",
+            "litote",
+            "rime"
+          ],
+          "itemId": "une-gradation"
+        },
+        {
+          "id": "c2-u02-l5-e10",
+          "type": "match",
+          "prompt": "Match the example to the figure.",
+          "pairs": {
+            "Un silence qui hurle": "un oxymore",
+            "Mille ans d'attente": "une hyperbole",
+            "Il s'est éteint": "un euphémisme",
+            "Eux ont tout, nous n'avons rien": "une antithèse"
+          },
+          "itemId": "une-antithese"
+        },
+        {
+          "id": "c2-u02-l5-e11",
+          "type": "buildSentence",
+          "english": "She evokes the war without ever naming it.",
+          "tiles": [
+            "jamais",
+            "la",
+            "évoque",
+            "nommer",
+            "la",
+            "guerre",
+            "sans",
+            "elle"
+          ],
+          "answer": "Elle évoque la guerre sans jamais la nommer.",
+          "itemId": "evoquer"
+        },
+        {
+          "id": "c2-u02-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Les images suggère plus qu'elles ne disent.",
+          "answer": "Les images suggèrent plus qu'elles ne disent.",
+          "options": [
+            "suggères",
+            "suggérer",
+            "suggèrent"
+          ],
+          "why": "Several images: elles suggèrent. It sounds the same.",
+          "itemId": "suggerer"
+        },
+        {
+          "id": "c2-u02-l5-e13",
+          "type": "translate",
+          "english": "The audience was won over. (use conquis)",
+          "answer": "L'auditoire était conquis.",
+          "itemId": "un-auditoire"
+        },
+        {
+          "id": "c2-u02-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What about the third speaker?",
+          "french": "Le troisième est drôle, mais il a pris à partie un professeur dans la salle. C'était cruel.",
+          "answer": "He attacked somebody",
+          "options": [
+            "He attacked somebody",
+            "He was silent",
+            "He was kind"
+          ],
+          "itemId": "prendre-a-partie",
+          "audio": "assets/audio/c2/u02/le_troisieme_est_drole_mais_il_a_pris_a_partie_un_professeur_dans_la.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Et vous trouvez ça drôle, vous ?\" asks the president. He isn't waiting for an answer. What is it?",
+          "answer": "Une question rhétorique",
+          "options": [
+            "Une question rhétorique",
+            "Une rime",
+            "Une énumération"
+          ],
+          "itemId": "une-question-rhetorique"
+        },
+        {
+          "id": "c2-u02-l5-e16",
+          "type": "fillGap",
+          "prompt": "Son humour est ___, mais ses sarcasmes blessent.",
+          "answer": "mordant",
+          "options": [
+            "propre",
+            "figuré",
+            "mordant"
+          ],
+          "itemId": "mordant"
+        },
+        {
+          "id": "c2-u02-l5-e17",
+          "type": "buildSentence",
+          "english": "Promising the moon to students is playing to the crowd. (use c'est)",
+          "tiles": [
+            "promettre",
+            "démagogie",
+            "de",
+            "c'est",
+            "étudiants",
+            "aux",
+            "lune",
+            "la",
+            "la"
+          ],
+          "answer": "Promettre la lune aux étudiants, c'est de la démagogie.",
+          "itemId": "la-demagogie"
+        },
+        {
+          "id": "c2-u02-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Au sens propre": "au sens figuré",
+            "Une litote": "une hyperbole",
+            "Railler": "admirer",
+            "Un cliché": "une idée neuve"
+          },
+          "itemId": "au-sens-propre"
+        },
+        {
+          "id": "c2-u02-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il feins l'indignation.",
+          "answer": "Il feint l'indignation.",
+          "options": [
+            "feindre",
+            "feint",
+            "fin"
+          ],
+          "why": "With il, the ending is -t: il feint. It sounds the same.",
+          "itemId": "feindre"
+        },
+        {
+          "id": "c2-u02-l5-e20",
+          "type": "translate",
+          "english": "Spare me your sarcasm. (to a friend)",
+          "answer": "Épargne-moi tes sarcasmes.",
+          "itemId": "un-sarcasme"
+        },
+        {
+          "id": "c2-u02-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What impressed the president?",
+          "french": "Une phrase, une seule : « La nuit était claire comme une menace. » Quel sens de la formule !",
+          "answer": "One striking phrase",
+          "options": [
+            "One striking phrase",
+            "Her age",
+            "Her dress"
+          ],
+          "itemId": "une-formule",
+          "audio": "assets/audio/c2/u02/une_phrase_une_seule_la_nuit_etait_claire_comme_une_menace_quel_sens.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un vers": "une ligne de poème",
+            "Une énumération": "une liste",
+            "La sonorité": "la musique d'un mot"
+          },
+          "itemId": "une-enumeration"
+        },
+        {
+          "id": "c2-u02-l5-e23",
+          "type": "fillGap",
+          "prompt": "« Claire comme une ___ » : tout l'auditoire a frémi.",
+          "answer": "menace",
+          "options": [
+            "menace",
+            "lampe",
+            "soupe"
+          ],
+          "itemId": "une-metaphore"
+        },
+        {
+          "id": "c2-u02-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Endormir",
+            "Lasser",
+            "Galvaniser",
+            "Ennuyer"
+          ],
+          "answer": "Galvaniser",
+          "why": "The others lose the audience.",
+          "itemId": "galvaniser"
+        },
+        {
+          "id": "c2-u02-l5-e25",
+          "type": "buildSentence",
+          "english": "Her eloquence isn't a device: she believes what she says.",
+          "tiles": [
+            "ce",
+            "pas",
+            "qu'elle",
+            "procédé",
+            "son",
+            "dit",
+            "éloquence",
+            "elle",
+            "croit",
+            "n'est",
+            "un"
+          ],
+          "answer": "Son éloquence n'est pas un procédé : elle croit ce qu'elle dit.",
+          "itemId": "un-procede"
+        },
+        {
+          "id": "c2-u02-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Elle m'a touché au cœur\", says the president. How does he mean it?",
+          "answer": "Au sens figuré",
+          "options": [
+            "Au sens figuré",
+            "Au sens propre"
+          ],
+          "itemId": "au-sens-figure"
+        },
+        {
+          "id": "c2-u02-l5-e27",
+          "type": "dictation",
+          "answer": "L'ironie est une arme difficile à manier.",
+          "itemId": "lironie",
+          "audio": "assets/audio/c2/u02/lironie_est_une_arme_difficile_a_manier.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cette strophe a une sonorité étrange.",
+          "itemId": "une-strophe",
+          "audio": "assets/audio/c2/u02/cette_strophe_a_une_sonorite_etrange.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e29",
+          "type": "sayIt",
+          "english": "I know these lines by heart. (a poem)",
+          "answer": "Je connais ces vers par cœur.",
+          "itemId": "un-vers"
+        },
+        {
+          "id": "c2-u02-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Voltaire raillait ses ennemis dans ses pamphlets.",
+          "itemId": "un-pamphlet",
+          "audio": "assets/audio/c2/u02/voltaire_raillait_ses_ennemis_dans_ses_pamphlets.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e31",
+          "type": "sayIt",
+          "english": "French loves figures of speech.",
+          "answer": "Le français adore les figures de style.",
+          "itemId": "une-figure-de-style"
+        },
+        {
+          "id": "c2-u02-l5-e32",
+          "type": "sayIt",
+          "english": "She persuaded me to stay.",
+          "answer": "Elle m'a persuadé de rester.",
+          "alsoCorrect": [
+            "Elle m'a persuadée de rester."
+          ],
+          "itemId": "persuader"
+        },
+        {
+          "id": "c2-u02-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Il nous a quittés » est un euphémisme.",
+          "itemId": "un-euphemisme",
+          "audio": "assets/audio/c2/u02/il_nous_a_quittes_est_un_euphemisme.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e34",
+          "type": "sayIt",
+          "english": "\"I'm dying of thirst\" is an exaggeration.",
+          "answer": "« Je meurs de soif » est une hyperbole.",
+          "alsoCorrect": [
+            "« Je meurs de soif », c'est une hyperbole."
+          ],
+          "itemId": "une-hyperbole"
+        },
+        {
+          "id": "c2-u02-l5-e35",
+          "type": "sayIt",
+          "english": "The crowd is chanting his name.",
+          "answer": "La foule scande son nom.",
+          "itemId": "scander"
+        },
+        {
+          "id": "c2-u02-l5-e36",
+          "type": "sayIt",
+          "english": "Convince the president that Inaya must win: two figures she used, one weakness, one strong last line.",
+          "answer": "Cette oratrice… Son anaphore… Certes, … Mais…",
+          "itemId": "un-orateur"
+        },
+        {
+          "id": "c2-u02-l5-e37",
+          "type": "dictation",
+          "answer": "Quel oxymore : une victoire triste !",
+          "itemId": "un-oxymore",
+          "audio": "assets/audio/c2/u02/quel_oxymore_une_victoire_triste.mp3"
+        },
+        {
+          "id": "c2-u02-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Inaya wins. The president hands her the cup: \"Pas mal, Mademoiselle. Pas mal du tout.\" His eyes are wet. What does he mean?",
+          "answer": "It was superb",
+          "options": [
+            "It was superb",
+            "It was average",
+            "He has a cold"
+          ],
+          "itemId": "leloquence"
+        },
+        {
+          "id": "c2-u02-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "La sonorité": "The sound of a word",
+            "Une rime": "A rhyme",
+            "Le souffle": "Breath, power",
+            "Mordant": "Biting",
+            "Prendre à partie": "To lay into",
+            "Filer une métaphore": "To extend a metaphor",
+            "Une gradation": "A build-up",
+            "Galvaniser": "To fire up"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c2-u02-rp",
+    "title": "The speech contest",
+    "setting": "The final of a student speaking contest in Paris. You're on the jury, and you must defend your favourite.",
+    "aiRole": "Maître Okoye, a famous barrister and president of the jury, who talks in metaphors and hates clichés",
+    "learnerGoal": "Say which speech you prefer, name two figures it used, admit one weakness, and convince the president.",
+    "openingLine": "Alors, cher collègue, trois orateurs, trois feux d'artifice… et beaucoup de fumée. Lequel vous a réchauffé ?",
+    "targetPhrases": [
+      "C'est une belle métaphore.",
+      "Il manie bien l'ironie.",
+      "C'est un cliché.",
+      "Au sens figuré, …",
+      "Cette formule m'a marqué."
+    ],
+    "maxTurns": 8
+  }
+}
