@@ -8,6 +8,7 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/feedback_panel.dart';
 import 'package:tutee/core/widgets/lesson_progress_bar.dart';
+import 'package:tutee/core/widgets/motion/hop.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/features/lesson/lesson_screen.dart';
@@ -86,6 +87,8 @@ void main() {
     await tapOn(
         tester, tile(first.options.firstWhere((o) => o != first.answer)));
     expect(find.text('Almost!'), findsOneWidget);
+    bool hops() => tester.widget<Hop>(find.byType(Hop)).when;
+    expect(hops(), isFalse);
     expect(progress(tester), 0);
     await tap(tester, 'Next');
 
@@ -97,6 +100,7 @@ void main() {
     expect(find.text('Done for today'), findsNothing);
     expect(progress(tester), lessThan(1));
     await tapOn(tester, tile(first.answer));
+    expect(hops(), isTrue);
     expect(progress(tester), 1);
     await tap(tester, 'Next');
 
