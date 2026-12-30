@@ -96,6 +96,7 @@ Motion explains what happened. With "reduce motion" on, use a fade or no movemen
 - **On the Road** Pompon walks from where he was last seen, with small jumps. He only celebrates a new level.
 - **`Crowd`:** the words of a new lesson come out from behind Pompon and stand around him. Up to six, and tapping one opens it. `CountUp` counts the results. This is seen once, so it may take a second.
 - **On Home** a finished row gets its tick with a `Pop`, then its flame flies into the streak and the number goes up. Once a day at most.
+- **Pompon is one character.** In a tab he is a `TabPompon`, and runs from his place in one tab to his place in the next. On Me he dives behind the tab bar.
 - **Nobody waits for motion.** A tap counts at once, and the movement follows it. Most take about a third of a second.
 - **One thing leads,** and the details come a moment later. No long spins, no text that writes itself.
 
