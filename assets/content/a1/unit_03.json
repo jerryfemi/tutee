@@ -28,6 +28,7 @@
           "audio": "assets/audio/a1/u03/oui.mp3",
           "note": "One short sound, like the English word \"we\".",
           "exampleFrench": "Oui, je suis de Lagos.",
+          "exampleAudio": "assets/audio/a1/u03/oui_je_suis_de_lagos.mp3",
           "exampleEnglish": "Yes, I'm from Lagos."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/a1/u03/non.mp3",
           "note": "Let it come through your nose, and stop before you say a full n. To be polite, say non, merci.",
           "exampleFrench": "Non, je suis de Dakar.",
+          "exampleAudio": "assets/audio/a1/u03/non_je_suis_de_dakar.mp3",
           "exampleEnglish": "No, I'm from Dakar."
         },
         {
@@ -51,6 +53,7 @@
           "audio": "assets/audio/a1/u03/tu_es_dou.mp3",
           "note": "Word for word: you are from where? The polite one is Vous êtes d'où ?",
           "exampleFrench": "Salut ! Tu es d'où ?",
+          "exampleAudio": "assets/audio/a1/u03/salut_tu_es_dou.mp3",
           "exampleEnglish": "Hi! Where are you from?"
         },
         {
@@ -62,6 +65,7 @@
           "audio": "assets/audio/a1/u03/nigerian.mp3",
           "note": "A woman is nigériane, and there you do hear the n. As an adjective, a nationality has no capital letter in French.",
           "exampleFrench": "Tunde est nigérian.",
+          "exampleAudio": "assets/audio/a1/u03/tunde_est_nigerian.mp3",
           "exampleEnglish": "Tunde is Nigerian."
         },
         {
@@ -73,6 +77,7 @@
           "audio": "assets/audio/a1/u03/francais.mp3",
           "note": "The last s is silent. A woman is française, and there you hear a z: frahn-SEZ.",
           "exampleFrench": "Lucas est français.",
+          "exampleAudio": "assets/audio/a1/u03/lucas_est_francais.mp3",
           "exampleEnglish": "Lucas is French."
         },
         {
@@ -84,6 +89,7 @@
           "audio": "assets/audio/a1/u03/ivoirien.mp3",
           "note": "From Côte d'Ivoire. A woman is ivoirienne, with a clear n: ee-vwah-RYEN.",
           "exampleFrench": "Yao est ivoirien.",
+          "exampleAudio": "assets/audio/a1/u03/yao_est_ivoirien.mp3",
           "exampleEnglish": "Yao is Ivorian."
         },
         {
@@ -95,6 +101,7 @@
           "audio": "assets/audio/a1/u03/senegalais.mp3",
           "note": "It works like français: a woman is sénégalaise, and there you hear a z.",
           "exampleFrench": "Moussa est sénégalais.",
+          "exampleAudio": "assets/audio/a1/u03/moussa_est_senegalais.mp3",
           "exampleEnglish": "Moussa is Senegalese."
         },
         {
@@ -106,6 +113,7 @@
           "audio": "assets/audio/a1/u03/canadien.mp3",
           "note": "It works like ivoirien: a woman is canadienne, with a clear n.",
           "exampleFrench": "Paul est canadien.",
+          "exampleAudio": "assets/audio/a1/u03/paul_est_canadien.mp3",
           "exampleEnglish": "Paul is Canadian."
         },
         {
@@ -117,6 +125,7 @@
           "audio": "assets/audio/a1/u03/americain.mp3",
           "note": "The n only comes through your nose. A woman is américaine, and there you do hear it: ah-may-ree-KEN.",
           "exampleFrench": "Je suis américain.",
+          "exampleAudio": "assets/audio/a1/u03/je_suis_americain.mp3",
           "exampleEnglish": "I'm American."
         },
         {
@@ -128,6 +137,7 @@
           "audio": "assets/audio/a1/u03/mais.mp3",
           "note": "The s is silent. It joins two ideas, like \"but\" in English.",
           "exampleFrench": "Je suis français, mais je suis de Dakar.",
+          "exampleAudio": "assets/audio/a1/u03/je_suis_francais_mais_je_suis_de_dakar.mp3",
           "exampleEnglish": "I'm French, but I'm from Dakar."
         }
       ],
@@ -647,6 +657,7 @@
           "audio": "assets/audio/a1/u03/jhabite_a.mp3",
           "note": "The verb is habiter. The h is silent, so je becomes j'. À goes before the name of a town.",
           "exampleFrench": "J'habite à Lagos.",
+          "exampleAudio": "assets/audio/a1/u03/jhabite_a_lagos.mp3",
           "exampleEnglish": "I live in Lagos."
         },
         {
@@ -659,6 +670,7 @@
           "audio": "assets/audio/a1/u03/tu_habites_ou.mp3",
           "note": "The s of habites is silent. In questions between friends, où often goes last.",
           "exampleFrench": "Salut, Emma ! Tu habites où ?",
+          "exampleAudio": "assets/audio/a1/u03/salut_emma_tu_habites_ou.mp3",
           "exampleEnglish": "Hi, Emma! Where do you live?"
         },
         {
@@ -671,6 +683,7 @@
           "audio": "assets/audio/a1/u03/il_habite.mp3",
           "note": "J'habite, tu habites, il habite: all three verbs sound the same. She lives is elle habite.",
           "exampleFrench": "Il habite à Abidjan.",
+          "exampleAudio": "assets/audio/a1/u03/il_habite_a_abidjan.mp3",
           "exampleEnglish": "He lives in Abidjan."
         },
         {
@@ -683,6 +696,7 @@
           "audio": "assets/audio/a1/u03/vous_habitez.mp3",
           "note": "With vous, the ending is -ez and sounds like \"ay\". The s of vous sounds like a z.",
           "exampleFrench": "Vous habitez où ?",
+          "exampleAudio": "assets/audio/a1/u03/vous_habitez_ou.mp3",
           "exampleEnglish": "Where do you live?"
         },
         {
@@ -694,6 +708,7 @@
           "audio": "assets/audio/a1/u03/en_france.mp3",
           "note": "Countries that are feminine take en. Most of them end in -e: en France, en Côte d'Ivoire.",
           "exampleFrench": "J'habite en France.",
+          "exampleAudio": "assets/audio/a1/u03/jhabite_en_france.mp3",
           "exampleEnglish": "I live in France."
         },
         {
@@ -705,6 +720,7 @@
           "audio": "assets/audio/a1/u03/au_nigeria.mp3",
           "note": "Masculine countries take au: au Nigeria, au Sénégal, au Canada.",
           "exampleFrench": "Il habite au Nigeria.",
+          "exampleAudio": "assets/audio/a1/u03/il_habite_au_nigeria.mp3",
           "exampleEnglish": "He lives in Nigeria."
         },
         {
@@ -716,6 +732,7 @@
           "audio": "assets/audio/a1/u03/une_ville.mp3",
           "note": "Une means \"a\" here. You'll meet un and une again in the next lesson.",
           "exampleFrench": "Lagos est une ville.",
+          "exampleAudio": "assets/audio/a1/u03/lagos_est_une_ville.mp3",
           "exampleEnglish": "Lagos is a city."
         },
         {
@@ -727,6 +744,7 @@
           "audio": "assets/audio/a1/u03/un_pays.mp3",
           "note": "Two sounds: pay, then ee. The s is silent.",
           "exampleFrench": "Le Sénégal est un pays.",
+          "exampleAudio": "assets/audio/a1/u03/le_senegal_est_un_pays.mp3",
           "exampleEnglish": "Senegal is a country."
         },
         {
@@ -738,6 +756,7 @@
           "audio": "assets/audio/a1/u03/ici.mp3",
           "note": "It means the place where you are now.",
           "exampleFrench": "J'habite ici.",
+          "exampleAudio": "assets/audio/a1/u03/jhabite_ici.mp3",
           "exampleEnglish": "I live here."
         },
         {
@@ -749,6 +768,7 @@
           "audio": "assets/audio/a1/u03/maintenant.mp3",
           "note": "You can skip the middle e. The last t is silent.",
           "exampleFrench": "Maintenant, j'habite à Paris.",
+          "exampleAudio": "assets/audio/a1/u03/maintenant_jhabite_a_paris.mp3",
           "exampleEnglish": "Now I live in Paris."
         }
       ],
@@ -1268,6 +1288,7 @@
           "audio": "assets/audio/a1/u03/une.mp3",
           "note": "Every French noun is masculine or feminine. Masculine words take un, feminine ones take une. In une you do hear the n.",
           "exampleFrench": "C'est une ville.",
+          "exampleAudio": "assets/audio/a1/u03/cest_une_ville.mp3",
           "exampleEnglish": "It's a city."
         },
         {
@@ -1280,6 +1301,7 @@
           "audio": "assets/audio/a1/u03/tu_fais_quoi_dans_la_vie.mp3",
           "note": "Word for word: you do what in life? The polite one is Vous faites quoi dans la vie ?",
           "exampleFrench": "Enchanté ! Tu fais quoi dans la vie ?",
+          "exampleAudio": "assets/audio/a1/u03/enchante_tu_fais_quoi_dans_la_vie.mp3",
           "exampleEnglish": "Nice to meet you! What do you do?"
         },
         {
@@ -1291,6 +1313,7 @@
           "audio": "assets/audio/a1/u03/professeur.mp3",
           "note": "French leaves out \"a\" when you say your job: Je suis professeur. A woman is a professeure. It sounds the same. Everyone shortens it to prof.",
           "exampleFrench": "Marc est professeur.",
+          "exampleAudio": "assets/audio/a1/u03/marc_est_professeur.mp3",
           "exampleEnglish": "Marc is a teacher."
         },
         {
@@ -1302,6 +1325,7 @@
           "audio": "assets/audio/a1/u03/medecin.mp3",
           "note": "The same word for a man and a woman. The middle e is silent.",
           "exampleFrench": "Inès est médecin.",
+          "exampleAudio": "assets/audio/a1/u03/ines_est_medecin.mp3",
           "exampleEnglish": "Inès is a doctor."
         },
         {
@@ -1313,6 +1337,7 @@
           "audio": "assets/audio/a1/u03/infirmier.mp3",
           "note": "A woman is an infirmière, with a clear r at the end: an-feer-MYEHR.",
           "exampleFrench": "Yao est infirmier.",
+          "exampleAudio": "assets/audio/a1/u03/yao_est_infirmier.mp3",
           "exampleEnglish": "Yao is a nurse."
         },
         {
@@ -1324,6 +1349,7 @@
           "audio": "assets/audio/a1/u03/vendeur.mp3",
           "note": "A woman is a vendeuse, and it ends in a z sound: vahn-DUHZ.",
           "exampleFrench": "Hugo est vendeur.",
+          "exampleAudio": "assets/audio/a1/u03/hugo_est_vendeur.mp3",
           "exampleEnglish": "Hugo is a shop assistant."
         },
         {
@@ -1335,6 +1361,7 @@
           "audio": "assets/audio/a1/u03/cuisinier.mp3",
           "note": "It works like infirmier: a woman is a cuisinière.",
           "exampleFrench": "Moussa est cuisinier.",
+          "exampleAudio": "assets/audio/a1/u03/moussa_est_cuisinier.mp3",
           "exampleEnglish": "Moussa is a cook."
         },
         {
@@ -1346,6 +1373,7 @@
           "audio": "assets/audio/a1/u03/ingenieur.mp3",
           "note": "A woman can write ingénieure. It sounds the same.",
           "exampleFrench": "Nadia est ingénieure.",
+          "exampleAudio": "assets/audio/a1/u03/nadia_est_ingenieure.mp3",
           "exampleEnglish": "Nadia is an engineer."
         },
         {
@@ -1358,6 +1386,7 @@
           "audio": "assets/audio/a1/u03/je_travaille.mp3",
           "note": "The end rhymes with \"my\". The verb is travailler. With tu it is tu travailles, and it sounds the same.",
           "exampleFrench": "Je travaille à Dakar.",
+          "exampleAudio": "assets/audio/a1/u03/je_travaille_a_dakar.mp3",
           "exampleEnglish": "I work in Dakar."
         },
         {
@@ -1370,6 +1399,7 @@
           "audio": "assets/audio/a1/u03/il_travaille.mp3",
           "note": "It has the same ending as il habite: just -e. With vous, it is vous travaillez.",
           "exampleFrench": "Il travaille ici.",
+          "exampleAudio": "assets/audio/a1/u03/il_travaille_ici.mp3",
           "exampleEnglish": "He works here."
         }
       ],
@@ -1892,6 +1922,7 @@
           "audio": "assets/audio/a1/u03/je_parle.mp3",
           "note": "The verb is parler. The final e is silent, so it ends on the l.",
           "exampleFrench": "Je parle avec Awa.",
+          "exampleAudio": "assets/audio/a1/u03/je_parle_avec_awa.mp3",
           "exampleEnglish": "I'm speaking with Awa."
         },
         {
@@ -1904,6 +1935,7 @@
           "audio": "assets/audio/a1/u03/tu_parles.mp3",
           "note": "It sounds just like je parle. The s is only there when you write.",
           "exampleFrench": "Tu parles français ?",
+          "exampleAudio": "assets/audio/a1/u03/tu_parles_francais.mp3",
           "exampleEnglish": "Do you speak French?"
         },
         {
@@ -1916,6 +1948,7 @@
           "audio": "assets/audio/a1/u03/il_parle.mp3",
           "note": "She speaks is elle parle. Learn the endings once: je -e, tu -es, il -e. Most French verbs work this way.",
           "exampleFrench": "Il parle bien.",
+          "exampleAudio": "assets/audio/a1/u03/il_parle_bien.mp3",
           "exampleEnglish": "He speaks well."
         },
         {
@@ -1928,6 +1961,7 @@
           "audio": "assets/audio/a1/u03/vous_parlez.mp3",
           "note": "The ending -ez sounds like \"ay\", as in vous habitez.",
           "exampleFrench": "Vous parlez français ?",
+          "exampleAudio": "assets/audio/a1/u03/vous_parlez_francais.mp3",
           "exampleEnglish": "Do you speak French?"
         },
         {
@@ -1939,6 +1973,7 @@
           "audio": "assets/audio/a1/u03/le_francais.mp3",
           "note": "The language is le français. After parler, leave out le: je parle français.",
           "exampleFrench": "Le français, c'est facile !",
+          "exampleAudio": "assets/audio/a1/u03/le_francais_cest_facile.mp3",
           "exampleEnglish": "French is easy!"
         },
         {
@@ -1950,6 +1985,7 @@
           "audio": "assets/audio/a1/u03/langlais.mp3",
           "note": "Le becomes l' before a vowel. The s is silent.",
           "exampleFrench": "Elle parle anglais.",
+          "exampleAudio": "assets/audio/a1/u03/elle_parle_anglais.mp3",
           "exampleEnglish": "She speaks English."
         },
         {
@@ -1961,6 +1997,7 @@
           "audio": "assets/audio/a1/u03/un_peu.mp3",
           "note": "Round your lips for peu, as for deux.",
           "exampleFrench": "Je parle un peu français.",
+          "exampleAudio": "assets/audio/a1/u03/je_parle_un_peu_francais.mp3",
           "exampleEnglish": "I speak a little French."
         },
         {
@@ -1973,6 +2010,7 @@
           "audio": "assets/audio/a1/u03/parlez_lentement_sil_vous_plait.mp3",
           "note": "To a friend: parle lentement, s'il te plaît.",
           "exampleFrench": "Désolé, parlez lentement, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u03/desole_parlez_lentement_sil_vous_plait.mp3",
           "exampleEnglish": "Sorry, speak slowly, please."
         },
         {
@@ -1985,6 +2023,7 @@
           "audio": "assets/audio/a1/u03/je_ne_comprends_pas.mp3",
           "note": "Learn it as one block for now. Unit 6 shows how ne… pas works.",
           "exampleFrench": "Désolé, je ne comprends pas.",
+          "exampleAudio": "assets/audio/a1/u03/desole_je_ne_comprends_pas.mp3",
           "exampleEnglish": "Sorry, I don't understand."
         },
         {
@@ -1996,6 +2035,7 @@
           "audio": "assets/audio/a1/u03/avec.mp3",
           "note": "You do hear the c at the end, like a k.",
           "exampleFrench": "Je travaille avec Marc.",
+          "exampleAudio": "assets/audio/a1/u03/je_travaille_avec_marc.mp3",
           "exampleEnglish": "I work with Marc."
         }
       ],
