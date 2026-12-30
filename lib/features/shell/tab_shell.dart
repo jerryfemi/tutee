@@ -12,6 +12,8 @@ import '../../core/widgets/app_side_bar.dart';
 import '../../core/widgets/app_tab.dart';
 import '../../core/widgets/app_tab_bar.dart';
 import '../../domain/srs/due_cards.dart';
+import '../home/continue_card.dart';
+import '../tour/bubble_place.dart';
 import '../tour/tour.dart';
 import '../tour/tour_layer.dart';
 
@@ -31,7 +33,7 @@ class TabShell extends HookConsumerWidget {
     final tour = ref.watch(tourProvider);
     final nextLesson = ref.watch(nextLessonProvider).value;
     final anchors = useMemoized(
-      () => [for (final _ in TourStep.values) GlobalKey()],
+      () => [for (var i = 0; i < 4; i++) GlobalKey()],
     );
 
     final size = ScreenSize.of(context);
@@ -41,9 +43,9 @@ class TabShell extends HookConsumerWidget {
     void open(int i) =>
         shell.goBranch(i, initialLocation: i == shell.currentIndex);
 
-    void backToLesson() {
+    void startLesson() {
       ref.read(tourProvider.notifier).end();
-      if (nextLesson != null) context.push(nextLesson.path);
+      context.push(nextLesson!.path);
     }
 
     final tabs = [
@@ -59,7 +61,10 @@ class TabShell extends HookConsumerWidget {
       AppTab(AppIcons.me, 'Me', anchor: anchors[3]),
     ];
     // The tour lights up the tab it talks about, without opening it.
-    final selected = tour?.index ?? shell.currentIndex;
+    final selected = tour?.tab ?? shell.currentIndex;
+
+    // Its last step points at the lesson card on Home instead.
+    final atLesson = tour == TourStep.start;
 
     return Scaffold(
       // Screens reach under the tab bar, and scroll clear of it (see AppPage).
@@ -91,11 +96,22 @@ class TabShell extends HookConsumerWidget {
                     if (tour != null)
                       TourLayer(
                         step: tour,
-                        tab: anchors[tour.index],
-                        side: !onPhone,
+                        target: atLesson
+                            ? ref.watch(lessonCardAnchorProvider)
+                            : anchors[tour.tab],
+                        side: switch (onPhone) {
+                          _ when atLesson => BubbleSide.below,
+                          true => BubbleSide.above,
+                          false => BubbleSide.right,
+                        },
+                        lit: atLesson && nextLesson != null
+                            ? ContinueCard(
+                                next: nextLesson,
+                                onPressed: startLesson,
+                              )
+                            : null,
                         onNext: ref.read(tourProvider.notifier).next,
                         onSkip: ref.read(tourProvider.notifier).end,
-                        onLesson: backToLesson,
                       ),
                   ],
                 ),
