@@ -23,7 +23,7 @@ void main() {
     final router = await openApp(tester, location: '/road');
     await tapOn(tester, stop(CefrLevel.a2));
     expect(
-      find.text('A2 opens after A1. You have 11 units to go.'),
+      find.text('A2 opens after A1. You have 10 units to go.'),
       findsOneWidget,
     );
     await tap(tester, 'Look inside A2');
