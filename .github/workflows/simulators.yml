@@ -67,19 +67,49 @@ jobs:
 
       - run: .maestro/run.sh iphone "$IPHONE"
 
-      # Not zipped, so the film can be played from its link.
+      # Half a gigabyte. The next job makes the one to watch.
       - uses: actions/upload-artifact@v7
         if: always()
         with:
+          name: iphone-raw
           path: build/tour/tutee-iphone.mp4
-          archive: false
-          retention-days: 30
+          retention-days: 1
 
       - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: tutee-iphone-pictures
           path: build/tour/pictures
+          retention-days: 30
+
+  # The iPhone simulator is slow without a graphics card, so its film is long.
+  # Done here rather than on the Mac, which can't read the film back.
+  iphone-film:
+    needs: iphone
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: iphone-raw
+          path: raw
+
+      - run: sudo apt-get update -q && sudo apt-get install -qy ffmpeg
+
+      - name: Make the film small, and four times as fast
+        run: |
+          ffmpeg -hide_banner -nostats -i raw/tutee-iphone.mp4 \
+            -vf 'setpts=PTS/4,fps=30,scale=590:-2,blackdetect=d=2' \
+            -an -c:v libx264 -crf 26 -pix_fmt yuv420p -movflags +faststart \
+            tutee-iphone.mp4
+          ffprobe -hide_banner tutee-iphone.mp4
+          ls -l tutee-iphone.mp4
+
+      # Not zipped, so the film can be played from its link.
+      - uses: actions/upload-artifact@v7
+        with:
+          path: tutee-iphone.mp4
+          archive: false
           retention-days: 30
 
   android:
@@ -143,7 +173,7 @@ jobs:
   publish:
     # A pull request only checks the tour.
     if: github.event_name == 'workflow_dispatch'
-    needs: [iphone, android]
+    needs: [iphone-film, android]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -151,6 +181,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v8
         with:
+          pattern: tutee-*
           path: tour
 
       - name: Publish the films and pictures
@@ -162,7 +193,7 @@ jobs:
           for phone in iphone android; do
             (cd "tour/tutee-$phone-pictures" && zip -qr "../../$phone-pictures.zip" .)
           done
-          find tour -name '*.mp4' -exec mv {} . \;
+          find tour -type f -name '*.mp4' -exec mv {} . \;
           gh release create "$TAG" ./*.mp4 ./*-pictures.zip --prerelease \
             --target "$GITHUB_SHA" \
             --title "Tutee on simulators, run $GITHUB_RUN_NUMBER" \
