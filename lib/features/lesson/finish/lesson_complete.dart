@@ -6,7 +6,8 @@ import '../../../core/widgets/celebration.dart';
 import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/stat_tile.dart';
 import '../../../core/widgets/text_link.dart';
-import '../intro/lesson_words.dart';
+import '../../../core/widgets/word_chip.dart';
+import '../../../core/widgets/word_sheet.dart';
 import 'lesson_result.dart';
 
 /// Pompon celebrates, and the learner sees what they did.
@@ -31,6 +32,14 @@ class LessonComplete extends StatelessWidget {
       title: 'Bravo !',
       message: lesson.outcome ?? 'Lesson complete.',
       confetti: true,
+      crowd: [
+        if (result.isNew)
+          for (final item in lesson.items)
+            WordChip(
+              item.french,
+              onPressed: () => showWordSheet(context, item),
+            ),
+      ],
       child: _Results(result: result, onNext: onNext, onDone: onDone),
     );
   }
@@ -64,12 +73,6 @@ class _Results extends StatelessWidget {
         if (result.isNew && items.isNotEmpty) ...[
           const SizedBox(height: AppSpace.lg),
           Text('Back for review tomorrow', style: AppText.label),
-          const SizedBox(height: AppSpace.sm),
-          LessonWords(
-            items,
-            // About one row on every screen.
-            shown: ScreenSize.of(context) == ScreenSize.phone ? 2 : 5,
-          ),
         ],
         const SizedBox(height: AppSpace.lg),
         if (onNext != null) ...[
