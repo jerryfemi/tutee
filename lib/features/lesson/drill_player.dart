@@ -15,6 +15,7 @@ import 'drill_layout.dart';
 import 'drill_question.dart';
 import 'drill_tag.dart';
 import 'drill_text.dart';
+import 'drills/sound_card.dart';
 import 'drills/speaking/speaking_drill.dart';
 import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
@@ -161,6 +162,11 @@ class DrillPlayer extends HookConsumerWidget {
             '${lesson.items.length}',
         onDone: () => answer(AnswerGrade.correct),
       ),
+      SoundCardExercise() => SoundCard(
+        key: drillKey,
+        exercise: exercise,
+        onDone: () => answer(AnswerGrade.correct),
+      ),
       SpeedRoundExercise() => WordFlash(
         key: drillKey,
         exercise: exercise,
@@ -177,7 +183,10 @@ class DrillPlayer extends HookConsumerWidget {
       _ => null,
     };
     final onBlue =
-        pausing.value || ownScreen is WordCard || ownScreen is WordFlash;
+        pausing.value ||
+        ownScreen is WordCard ||
+        ownScreen is SoundCard ||
+        ownScreen is WordFlash;
 
     final drill =
         ownScreen ??
