@@ -1,0 +1,28 @@
+# Says a line out loud, then plays on. Simulators may have no microphone:
+# then the learner's "I can't speak now" is the way on.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: '.*Start recording.*'
+    timeout: 20000
+- tapOn: '.*Start recording.*'
+- runFlow:
+    when:
+      visible: '.*Stop recording.*'
+    commands:
+      - waitForAnimationToEnd:
+          timeout: 2000
+      - takeScreenshot: ${SHOT}-recording
+      - tapOn: '.*Stop recording.*'
+- runFlow:
+    when:
+      visible: 'Sounds good'
+    commands:
+      - takeScreenshot: ${SHOT}-listen-back
+      - tapOn: 'Sounds good'
+- runFlow:
+    when:
+      visible: "I can't speak now"
+    commands:
+      - takeScreenshot: ${SHOT}-no-microphone
+      - tapOn: "I can't speak now"
