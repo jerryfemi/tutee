@@ -1,0 +1,3041 @@
+{
+  "id": "b2-u08",
+  "level": "B2",
+  "number": 8,
+  "title": "Reviews",
+  "summary": "Say what a film, a book or a show did to you, and why others should see it or skip it.",
+  "goals": [
+    "Sum up a plot without giving away the end",
+    "Judge acting, style and ideas",
+    "Use strong praise: le plus beau film que j'aie vu",
+    "Say what struck you, for better or worse",
+    "Write and give a short review"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u08-l1",
+      "title": "The plot",
+      "topic": "Telling the story",
+      "outcome": "You can sum up a film or a book.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-intrigue",
+          "type": "word",
+          "french": "Une intrigue",
+          "english": "A plot",
+          "pronunciation": "ewn nan-TREEG",
+          "audio": "assets/audio/b2/u08/une_intrigue.mp3",
+          "note": "The story of a film or a novel. Intriguer is to make curious.",
+          "exampleFrench": "L'intrigue est assez simple.",
+          "exampleEnglish": "The plot is quite simple."
+        },
+        {
+          "id": "un-personnage",
+          "type": "word",
+          "french": "Un personnage",
+          "english": "A character",
+          "pronunciation": "uhn pehr-so-NAZH",
+          "audio": "assets/audio/b2/u08/un_personnage.mp3",
+          "note": "In a story. Someone's nature is le caractère.",
+          "exampleFrench": "Le personnage principal est une juge.",
+          "exampleEnglish": "The main character is a judge."
+        },
+        {
+          "id": "un-roman",
+          "type": "word",
+          "french": "Un roman",
+          "english": "A novel",
+          "pronunciation": "uhn ro-MAHN",
+          "audio": "assets/audio/b2/u08/un_roman.mp3",
+          "note": "Un roman policier is a crime novel.",
+          "exampleFrench": "C'est son premier roman.",
+          "exampleEnglish": "It's their first novel."
+        },
+        {
+          "id": "se-derouler",
+          "type": "word",
+          "french": "Se dérouler",
+          "english": "To take place",
+          "verb": "se dérouler",
+          "pronunciation": "suh day-roo-LAY",
+          "audio": "assets/audio/b2/u08/se_derouler.mp3",
+          "note": "For a story, an event or a meeting.",
+          "exampleFrench": "L'histoire se déroule à Dakar.",
+          "exampleEnglish": "The story takes place in Dakar."
+        },
+        {
+          "id": "un-realisateur",
+          "type": "word",
+          "french": "Un réalisateur",
+          "english": "A film director",
+          "pronunciation": "uhn ray-a-lee-za-TUHR",
+          "audio": "assets/audio/b2/u08/un_realisateur.mp3",
+          "note": "From réaliser. A woman: une réalisatrice.",
+          "exampleFrench": "C'est une jeune réalisatrice belge.",
+          "exampleEnglish": "She's a young Belgian director."
+        },
+        {
+          "id": "une-scene",
+          "type": "word",
+          "french": "Une scène",
+          "english": "A scene / A stage",
+          "pronunciation": "ewn SEN",
+          "audio": "assets/audio/b2/u08/une_scene.mp3",
+          "note": "In a film, or the stage in a theatre. Faire une scène: to make a fuss.",
+          "exampleFrench": "La première scène est magnifique.",
+          "exampleEnglish": "The first scene is beautiful."
+        },
+        {
+          "id": "raconter",
+          "type": "word",
+          "french": "Raconter",
+          "english": "To tell (a story)",
+          "verb": "raconter",
+          "pronunciation": "ra-kohn-TAY",
+          "audio": "assets/audio/b2/u08/raconter.mp3",
+          "note": "You know raconte ! Raconter la fin is a crime in a film club.",
+          "exampleFrench": "Le film raconte la vie d'un pêcheur.",
+          "exampleEnglish": "The film tells the story of a fisherman's life."
+        },
+        {
+          "id": "le-denouement",
+          "type": "word",
+          "french": "Le dénouement",
+          "english": "The ending",
+          "pronunciation": "luh day-noo-MAHN",
+          "audio": "assets/audio/b2/u08/le_denouement.mp3",
+          "note": "The moment when the knot, le nœud, comes undone.",
+          "exampleFrench": "Le dénouement m'a surprise.",
+          "exampleEnglish": "The ending surprised me."
+        },
+        {
+          "id": "a-travers",
+          "type": "phrase",
+          "french": "À travers",
+          "english": "Through",
+          "pronunciation": "ah tra-VEHR",
+          "audio": "assets/audio/b2/u08/a_travers.mp3",
+          "note": "À travers la fenêtre, or à travers les yeux d'un enfant.",
+          "exampleFrench": "On voit la guerre à travers ses yeux.",
+          "exampleEnglish": "We see the war through his eyes."
+        },
+        {
+          "id": "incarner",
+          "type": "word",
+          "french": "Incarner",
+          "english": "To play (a role)",
+          "verb": "incarner",
+          "pronunciation": "an-kar-NAY",
+          "audio": "assets/audio/b2/u08/incarner.mp3",
+          "note": "For an actor. Also: jouer le rôle de.",
+          "exampleFrench": "Elle incarne une reine.",
+          "exampleEnglish": "She plays a queen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u08-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Quoi que tu fasses": "Whatever you do",
+            "Avoir du mal à": "To have trouble",
+            "Mériter": "To deserve",
+            "Un effort": "An effort",
+            "La pression": "Pressure",
+            "Par cœur": "By heart"
+          }
+        },
+        {
+          "id": "b2-u08-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher think?",
+          "french": "Plus les élèves jouent avec la langue, moins ils ont peur de se tromper.",
+          "answer": "Playing helps",
+          "options": [
+            "Playing is a waste of time",
+            "Tests help",
+            "Playing helps"
+          ],
+          "itemId": "plus-plus",
+          "audio": "assets/audio/b2/u08/plus_les_eleves_jouent_avec_la_langue_moins_ils_ont_peur_de_se_tromper.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e3",
+          "type": "fillGap",
+          "prompt": "N'importe ___ peut écrire un livre, mais pas un bon livre.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "quoi",
+            "quel"
+          ],
+          "itemId": "nimporte-qui"
+        },
+        {
+          "id": "b2-u08-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"L'histoire se déroule dans un petit village en 1950.\" What do you learn?",
+          "answer": "Where and when",
+          "options": [
+            "Who wrote it",
+            "Where and when",
+            "How it ends"
+          ],
+          "itemId": "se-derouler"
+        },
+        {
+          "id": "b2-u08-l1-e5",
+          "type": "wordCard",
+          "itemId": "une-intrigue"
+        },
+        {
+          "id": "b2-u08-l1-e6",
+          "type": "shadowing",
+          "french": "Une intrigue",
+          "itemId": "une-intrigue",
+          "audio": "assets/audio/b2/u08/une_intrigue.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-personnage"
+        },
+        {
+          "id": "b2-u08-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-roman"
+        },
+        {
+          "id": "b2-u08-l1-e9",
+          "type": "shadowing",
+          "french": "Un roman",
+          "itemId": "un-roman",
+          "audio": "assets/audio/b2/u08/un_roman.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e10",
+          "type": "wordCard",
+          "itemId": "se-derouler"
+        },
+        {
+          "id": "b2-u08-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-realisateur"
+        },
+        {
+          "id": "b2-u08-l1-e12",
+          "type": "shadowing",
+          "french": "Un réalisateur",
+          "itemId": "un-realisateur",
+          "audio": "assets/audio/b2/u08/un_realisateur.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e13",
+          "type": "wordCard",
+          "itemId": "une-scene"
+        },
+        {
+          "id": "b2-u08-l1-e14",
+          "type": "wordCard",
+          "itemId": "raconter"
+        },
+        {
+          "id": "b2-u08-l1-e15",
+          "type": "shadowing",
+          "french": "Raconter",
+          "itemId": "raconter",
+          "audio": "assets/audio/b2/u08/raconter.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e16",
+          "type": "wordCard",
+          "itemId": "le-denouement"
+        },
+        {
+          "id": "b2-u08-l1-e17",
+          "type": "wordCard",
+          "itemId": "a-travers"
+        },
+        {
+          "id": "b2-u08-l1-e18",
+          "type": "shadowing",
+          "french": "À travers",
+          "itemId": "a-travers",
+          "audio": "assets/audio/b2/u08/a_travers.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e19",
+          "type": "wordCard",
+          "itemId": "incarner"
+        },
+        {
+          "id": "b2-u08-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the film about?",
+          "french": "Le film raconte l'histoire de deux sœurs qui se retrouvent après trente ans de silence.",
+          "answer": "Two sisters",
+          "options": [
+            "A long war",
+            "Two sisters",
+            "Two cities"
+          ],
+          "itemId": "raconter",
+          "audio": "assets/audio/b2/u08/le_film_raconte_lhistoire_de_deux_soeurs_qui_se_retrouvent_apres.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une intrigue": "A plot",
+            "Un personnage": "A character",
+            "Se dérouler": "To take place",
+            "Le dénouement": "The ending",
+            "Incarner": "To play a role"
+          }
+        },
+        {
+          "id": "b2-u08-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Who tells the actors what to do?",
+          "answer": "Le réalisateur",
+          "options": [
+            "Le roman",
+            "Le personnage",
+            "Le réalisateur"
+          ],
+          "itemId": "un-realisateur"
+        },
+        {
+          "id": "b2-u08-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she ask?",
+          "french": "Ne me raconte surtout pas la fin ! Je vais le voir demain.",
+          "answer": "Not to tell her the ending",
+          "options": [
+            "To see it again",
+            "To buy her a ticket",
+            "Not to tell her the ending"
+          ],
+          "itemId": "raconter",
+          "audio": "assets/audio/b2/u08/ne_me_raconte_surtout_pas_la_fin_je_vais_le_voir_demain.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Un gros roman policier de six cents pages.\" What is it?",
+          "answer": "A book",
+          "options": [
+            "A police report",
+            "A book",
+            "A film"
+          ],
+          "itemId": "un-roman"
+        },
+        {
+          "id": "b2-u08-l1-e25",
+          "type": "match",
+          "prompt": "Put the story in order. Match.",
+          "pairs": {
+            "Au début": "on découvre les personnages",
+            "Au milieu": "l'intrigue se complique",
+            "À la fin": "c'est le dénouement"
+          },
+          "itemId": "le-denouement"
+        },
+        {
+          "id": "b2-u08-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who plays the president?",
+          "french": "C'est un acteur presque inconnu qui incarne le président, et il est incroyable.",
+          "answer": "A little-known actor",
+          "options": [
+            "A famous singer",
+            "A little-known actor",
+            "The real president"
+          ],
+          "itemId": "incarner",
+          "audio": "assets/audio/b2/u08/cest_un_acteur_presque_inconnu_qui_incarne_le_president_et_il_est.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un film",
+            "Un roman",
+            "Une pièce",
+            "Un personnage"
+          ],
+          "answer": "Un personnage",
+          "why": "The others are works.",
+          "itemId": "un-personnage"
+        },
+        {
+          "id": "b2-u08-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "The story of a village is told by its oldest tree. How do we see the village?",
+          "answer": "À travers l'arbre",
+          "options": [
+            "Sans l'arbre",
+            "À travers l'arbre",
+            "Contre l'arbre"
+          ],
+          "itemId": "a-travers"
+        },
+        {
+          "id": "b2-u08-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Which part did he like?",
+          "french": "La scène du repas est la meilleure : personne ne parle, et pourtant, on comprend tout.",
+          "answer": "The meal",
+          "options": [
+            "The fight",
+            "The meal",
+            "The ending"
+          ],
+          "itemId": "une-scene",
+          "audio": "assets/audio/b2/u08/la_scene_du_repas_est_la_meilleure_personne_ne_parle_et_pourtant_on.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e30",
+          "type": "fillGap",
+          "prompt": "L'histoire se ___ pendant la guerre.",
+          "answer": "déroule",
+          "options": [
+            "déroule",
+            "dérouler",
+            "raconte"
+          ],
+          "itemId": "se-derouler"
+        },
+        {
+          "id": "b2-u08-l1-e31",
+          "type": "buildSentence",
+          "english": "The main character is a woman who refuses to grow old.",
+          "tiles": [
+            "vieillir",
+            "le",
+            "femme",
+            "personnage",
+            "est",
+            "qui",
+            "refuse",
+            "principal",
+            "une",
+            "de"
+          ],
+          "answer": "Le personnage principal est une femme qui refuse de vieillir.",
+          "itemId": "un-personnage"
+        },
+        {
+          "id": "b2-u08-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette réalisateur a gagné trois prix.",
+          "answer": "Cette réalisatrice a gagné trois prix.",
+          "options": [
+            "réalisateurs",
+            "réaliser",
+            "réalisatrice"
+          ],
+          "why": "A woman: une réalisatrice.",
+          "itemId": "un-realisateur"
+        },
+        {
+          "id": "b2-u08-l1-e33",
+          "type": "fillGap",
+          "prompt": "L'___ est si compliquée que je n'ai rien compris.",
+          "answer": "intrigue",
+          "options": [
+            "intrigue",
+            "actrice",
+            "auteur"
+          ],
+          "itemId": "une-intrigue"
+        },
+        {
+          "id": "b2-u08-l1-e34",
+          "type": "translate",
+          "english": "It's his first novel.",
+          "answer": "C'est son premier roman.",
+          "itemId": "un-roman"
+        },
+        {
+          "id": "b2-u08-l1-e35",
+          "type": "buildSentence",
+          "english": "We discover the city through the eyes of a taxi driver. (use on)",
+          "tiles": [
+            "yeux",
+            "travers",
+            "la",
+            "on",
+            "d'un",
+            "chauffeur",
+            "de",
+            "taxi",
+            "à",
+            "ville",
+            "les",
+            "découvre"
+          ],
+          "answer": "On découvre la ville à travers les yeux d'un chauffeur de taxi.",
+          "itemId": "a-travers"
+        },
+        {
+          "id": "b2-u08-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Deux actrices incarne la même femme.",
+          "answer": "Deux actrices incarnent la même femme.",
+          "options": [
+            "incarner",
+            "incarnes",
+            "incarnent"
+          ],
+          "why": "Several people: elles incarnent. It sounds the same.",
+          "itemId": "incarner"
+        },
+        {
+          "id": "b2-u08-l1-e37",
+          "type": "fillGap",
+          "prompt": "Je n'ai pas vu venir le ___, quelle surprise !",
+          "answer": "dénouement",
+          "options": [
+            "roman",
+            "personnage",
+            "dénouement"
+          ],
+          "itemId": "le-denouement"
+        },
+        {
+          "id": "b2-u08-l1-e38",
+          "type": "buildSentence",
+          "english": "The first scene lasts ten minutes without a word.",
+          "tiles": [
+            "dure",
+            "mot",
+            "sans",
+            "dix",
+            "scène",
+            "première",
+            "minutes",
+            "la",
+            "un"
+          ],
+          "answer": "La première scène dure dix minutes sans un mot.",
+          "itemId": "une-scene"
+        },
+        {
+          "id": "b2-u08-l1-e39",
+          "type": "translate",
+          "english": "The film tells the story of a fisherman's life.",
+          "answer": "Le film raconte la vie d'un pêcheur.",
+          "itemId": "raconter"
+        },
+        {
+          "id": "b2-u08-l1-e40",
+          "type": "dictation",
+          "answer": "Ce roman raconte une histoire vraie.",
+          "itemId": "un-roman",
+          "audio": "assets/audio/b2/u08/ce_roman_raconte_une_histoire_vraie.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'intrigue est simple, mais le dénouement est génial.",
+          "itemId": "une-intrigue",
+          "audio": "assets/audio/b2/u08/lintrigue_est_simple_mais_le_denouement_est_genial.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e42",
+          "type": "sayIt",
+          "english": "The story takes place in Dakar.",
+          "answer": "L'histoire se déroule à Dakar.",
+          "alsoCorrect": [
+            "L'histoire se passe à Dakar."
+          ],
+          "itemId": "se-derouler"
+        },
+        {
+          "id": "b2-u08-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une réalisatrice qui aime ses personnages.",
+          "itemId": "un-realisateur",
+          "audio": "assets/audio/b2/u08/cest_une_realisatrice_qui_aime_ses_personnages.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e44",
+          "type": "sayIt",
+          "english": "She plays a queen. (use incarner)",
+          "answer": "Elle incarne une reine.",
+          "itemId": "incarner"
+        },
+        {
+          "id": "b2-u08-l1-e45",
+          "type": "sayIt",
+          "english": "The ending surprised me.",
+          "answer": "Le dénouement m'a surpris.",
+          "alsoCorrect": [
+            "Le dénouement m'a surprise.",
+            "La fin m'a surpris.",
+            "La fin m'a surprise."
+          ],
+          "itemId": "le-denouement"
+        },
+        {
+          "id": "b2-u08-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On devine tout à travers son silence.",
+          "itemId": "a-travers",
+          "audio": "assets/audio/b2/u08/on_devine_tout_a_travers_son_silence.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e47",
+          "type": "sayIt",
+          "english": "It's my favourite character.",
+          "answer": "C'est mon personnage préféré.",
+          "itemId": "un-personnage"
+        },
+        {
+          "id": "b2-u08-l1-e48",
+          "type": "sayIt",
+          "english": "Sum up a film you love in four sentences, and stop before the end!",
+          "answer": "L'histoire se déroule… Le personnage principal…",
+          "itemId": "une-intrigue"
+        },
+        {
+          "id": "b2-u08-l1-e49",
+          "type": "dictation",
+          "answer": "Cette scène a été filmée la nuit.",
+          "itemId": "une-scene",
+          "audio": "assets/audio/b2/u08/cette_scene_a_ete_filmee_la_nuit.mp3"
+        },
+        {
+          "id": "b2-u08-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il m'a fait une scène devant tout le monde !\" What did he do?",
+          "answer": "He made an angry fuss",
+          "options": [
+            "He made an angry fuss",
+            "He filmed the person",
+            "He sang"
+          ],
+          "itemId": "une-scene"
+        },
+        {
+          "id": "b2-u08-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une intrigue": "A plot",
+            "Un personnage": "A character",
+            "Un roman": "A novel",
+            "Se dérouler": "To take place",
+            "Un réalisateur": "A film director",
+            "Le dénouement": "The ending",
+            "À travers": "Through",
+            "Incarner": "To play a role"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u08-l2",
+      "title": "What struck me",
+      "topic": "Reactions",
+      "outcome": "You can say what a work did to you.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ce-qui-ma-frappe",
+          "type": "phrase",
+          "french": "Ce qui m'a frappé",
+          "english": "What struck me",
+          "verb": "frapper",
+          "pronunciation": "suh kee ma fra-PAY",
+          "audio": "assets/audio/b2/u08/ce_qui_ma_frappe.mp3",
+          "note": "Frapper is to hit or to knock. A woman may write frappée.",
+          "exampleFrench": "Ce qui m'a frappé, c'est la lumière.",
+          "exampleEnglish": "What struck me was the light."
+        },
+        {
+          "id": "bouleversant",
+          "type": "word",
+          "french": "Bouleversant",
+          "english": "Deeply moving",
+          "pronunciation": "bool-vehr-SAHN",
+          "audio": "assets/audio/b2/u08/bouleversant.mp3",
+          "note": "Stronger than émouvant. The verb is bouleverser.",
+          "exampleFrench": "C'est un film bouleversant.",
+          "exampleEnglish": "It's a deeply moving film."
+        },
+        {
+          "id": "decevant",
+          "type": "word",
+          "french": "Décevant",
+          "english": "Disappointing",
+          "pronunciation": "day-suh-VAHN",
+          "audio": "assets/audio/b2/u08/decevant.mp3",
+          "note": "From décevoir. You know déçu, how you feel.",
+          "exampleFrench": "La fin est décevante.",
+          "exampleEnglish": "The ending is disappointing."
+        },
+        {
+          "id": "emouvoir",
+          "type": "word",
+          "french": "Émouvoir",
+          "english": "To move (someone)",
+          "verb": "émouvoir",
+          "pronunciation": "ay-moo-VWAR",
+          "audio": "assets/audio/b2/u08/emouvoir.mp3",
+          "note": "Used most in: ça m'a ému, ça m'a émue. The adjective: émouvant.",
+          "exampleFrench": "Sa voix m'a ému.",
+          "exampleEnglish": "Her voice moved me."
+        },
+        {
+          "id": "sattendre-a",
+          "type": "phrase",
+          "french": "S'attendre à",
+          "english": "To expect",
+          "verb": "s'attendre",
+          "pronunciation": "sa-TAHNDR ah",
+          "audio": "assets/audio/b2/u08/sattendre_a.mp3",
+          "note": "Not attendre, to wait. Je m'attendais à mieux: I expected better.",
+          "exampleFrench": "Je ne m'attendais pas à ça.",
+          "exampleEnglish": "I wasn't expecting that."
+        },
+        {
+          "id": "passionnant",
+          "type": "word",
+          "french": "Passionnant",
+          "english": "Fascinating / Gripping",
+          "pronunciation": "pa-syo-NAHN",
+          "audio": "assets/audio/b2/u08/passionnant.mp3",
+          "note": "You can't put the book down. The opposite: ennuyeux.",
+          "exampleFrench": "Ce livre est passionnant.",
+          "exampleEnglish": "This book is gripping."
+        },
+        {
+          "id": "mediocre",
+          "type": "word",
+          "french": "Médiocre",
+          "english": "Mediocre / Poor",
+          "pronunciation": "may-DYOKR",
+          "audio": "assets/audio/b2/u08/mediocre.mp3",
+          "note": "Harsher in French than \"mediocre\" sounds in English.",
+          "exampleFrench": "Le jeu des acteurs est médiocre.",
+          "exampleEnglish": "The acting is poor."
+        },
+        {
+          "id": "convaincant",
+          "type": "word",
+          "french": "Convaincant",
+          "english": "Convincing",
+          "pronunciation": "kohn-van-KAHN",
+          "audio": "assets/audio/b2/u08/convaincant.mp3",
+          "note": "From convaincre, with a c: convaincant.",
+          "exampleFrench": "L'acteur est très convaincant.",
+          "exampleEnglish": "The actor is very convincing."
+        },
+        {
+          "id": "laisser-indifferent",
+          "type": "phrase",
+          "french": "Laisser indifférent",
+          "english": "To leave (someone) cold",
+          "verb": "laisser",
+          "pronunciation": "leh-say an-dee-fay-RAHN",
+          "audio": "assets/audio/b2/u08/laisser_indifferent.mp3",
+          "note": "Ça m'a laissé indifférent: I felt nothing.",
+          "exampleFrench": "Ce film ne laisse personne indifférent.",
+          "exampleEnglish": "This film leaves nobody cold."
+        },
+        {
+          "id": "un-chef-doeuvre",
+          "type": "word",
+          "french": "Un chef-d'œuvre",
+          "english": "A masterpiece",
+          "pronunciation": "uhn sheh-DUHVR",
+          "audio": "assets/audio/b2/u08/un_chef_doeuvre.mp3",
+          "note": "The f is silent. Several: des chefs-d'œuvre.",
+          "exampleFrench": "C'est un chef-d'œuvre !",
+          "exampleEnglish": "It's a masterpiece!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u08-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une intrigue": "A plot",
+            "Se dérouler": "To take place",
+            "À travers": "Through",
+            "Incarner": "To play a role",
+            "Raconter": "To tell a story",
+            "Encourager": "To encourage"
+          }
+        },
+        {
+          "id": "b2-u08-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How does she describe the main character?",
+          "french": "Le personnage principal n'est ni gentil ni méchant, et c'est ce qui le rend si vrai.",
+          "answer": "Neither good nor bad",
+          "options": [
+            "Evil",
+            "Very kind",
+            "Neither good nor bad"
+          ],
+          "itemId": "un-personnage",
+          "audio": "assets/audio/b2/u08/le_personnage_principal_nest_ni_gentil_ni_mechant_et_cest_ce_qui_le.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Le dénouement est annoncée dès la première page.",
+          "answer": "Le dénouement est annoncé dès la première page.",
+          "options": [
+            "annoncé",
+            "annoncer",
+            "annoncés"
+          ],
+          "why": "Dénouement is masculine: annoncé. It sounds the same.",
+          "itemId": "le-denouement"
+        },
+        {
+          "id": "b2-u08-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Tout le monde pleurait dans la salle. C'est bouleversant.\" How was the film?",
+          "answer": "Very moving",
+          "options": [
+            "Very funny",
+            "Very long",
+            "Very moving"
+          ],
+          "itemId": "bouleversant"
+        },
+        {
+          "id": "b2-u08-l2-e5",
+          "type": "wordCard",
+          "itemId": "ce-qui-ma-frappe"
+        },
+        {
+          "id": "b2-u08-l2-e6",
+          "type": "shadowing",
+          "french": "Ce qui m'a frappé",
+          "itemId": "ce-qui-ma-frappe",
+          "audio": "assets/audio/b2/u08/ce_qui_ma_frappe.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e7",
+          "type": "wordCard",
+          "itemId": "bouleversant"
+        },
+        {
+          "id": "b2-u08-l2-e8",
+          "type": "wordCard",
+          "itemId": "decevant"
+        },
+        {
+          "id": "b2-u08-l2-e9",
+          "type": "shadowing",
+          "french": "Décevant",
+          "itemId": "decevant",
+          "audio": "assets/audio/b2/u08/decevant.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e10",
+          "type": "wordCard",
+          "itemId": "emouvoir"
+        },
+        {
+          "id": "b2-u08-l2-e11",
+          "type": "wordCard",
+          "itemId": "sattendre-a"
+        },
+        {
+          "id": "b2-u08-l2-e12",
+          "type": "shadowing",
+          "french": "S'attendre à",
+          "itemId": "sattendre-a",
+          "audio": "assets/audio/b2/u08/sattendre_a.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e13",
+          "type": "wordCard",
+          "itemId": "passionnant"
+        },
+        {
+          "id": "b2-u08-l2-e14",
+          "type": "wordCard",
+          "itemId": "mediocre"
+        },
+        {
+          "id": "b2-u08-l2-e15",
+          "type": "shadowing",
+          "french": "Médiocre",
+          "itemId": "mediocre",
+          "audio": "assets/audio/b2/u08/mediocre.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e16",
+          "type": "wordCard",
+          "itemId": "convaincant"
+        },
+        {
+          "id": "b2-u08-l2-e17",
+          "type": "wordCard",
+          "itemId": "laisser-indifferent"
+        },
+        {
+          "id": "b2-u08-l2-e18",
+          "type": "shadowing",
+          "french": "Laisser indifférent",
+          "itemId": "laisser-indifferent",
+          "audio": "assets/audio/b2/u08/laisser_indifferent.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-chef-doeuvre"
+        },
+        {
+          "id": "b2-u08-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did he think of the new film?",
+          "french": "J'avais adoré son premier film. Celui-ci est décevant : longue attente, petite histoire.",
+          "answer": "It let him down",
+          "options": [
+            "He loved it",
+            "It let him down",
+            "He fell asleep"
+          ],
+          "itemId": "decevant",
+          "audio": "assets/audio/b2/u08/javais_adore_son_premier_film_celui_ci_est_decevant_longue_attente.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Bouleversant": "Deeply moving",
+            "Passionnant": "Gripping",
+            "Médiocre": "Mediocre, poor",
+            "Un chef-d'œuvre": "A masterpiece",
+            "S'attendre à": "To expect"
+          }
+        },
+        {
+          "id": "b2-u08-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je l'ai lu en une nuit, impossible de m'arrêter !\" How was the book?",
+          "answer": "Passionnant",
+          "options": [
+            "Médiocre",
+            "Décevant",
+            "Passionnant"
+          ],
+          "itemId": "passionnant"
+        },
+        {
+          "id": "b2-u08-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What struck her?",
+          "french": "Ce qui m'a frappée, ce n'est pas l'histoire, ce sont les couleurs.",
+          "answer": "The colours",
+          "options": [
+            "The story",
+            "The music",
+            "The colours"
+          ],
+          "itemId": "ce-qui-ma-frappe",
+          "audio": "assets/audio/b2/u08/ce_qui_ma_frappee_ce_nest_pas_lhistoire_ce_sont_les_couleurs.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Everyone says it's great. You felt nothing at all. What do you say?",
+          "answer": "Il m'a laissé indifférent.",
+          "options": [
+            "Il m'a laissé indifférent.",
+            "Je m'y attendais.",
+            "Il m'a ému."
+          ],
+          "itemId": "laisser-indifferent"
+        },
+        {
+          "id": "b2-u08-l2-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Passionnant": "ennuyeux",
+            "Un chef-d'œuvre": "un film médiocre",
+            "Émouvoir": "laisser indifférent",
+            "Une surprise": "on s'y attendait"
+          },
+          "itemId": "mediocre"
+        },
+        {
+          "id": "b2-u08-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Did he expect the ending?",
+          "french": "Je m'attendais à une fin heureuse, et pas du tout !",
+          "answer": "He expected something else",
+          "options": [
+            "He didn't see it",
+            "Yes, exactly that",
+            "He expected something else"
+          ],
+          "itemId": "sattendre-a",
+          "audio": "assets/audio/b2/u08/je_mattendais_a_une_fin_heureuse_et_pas_du_tout.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un chef-d'œuvre",
+            "Décevant",
+            "Médiocre",
+            "Passionnant"
+          ],
+          "answer": "Un chef-d'œuvre",
+          "why": "The others are adjectives.",
+          "itemId": "un-chef-doeuvre"
+        },
+        {
+          "id": "b2-u08-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "The actor plays a doctor, and you'd trust him with your health. How is he?",
+          "answer": "Convaincant",
+          "options": [
+            "Décevant",
+            "Convaincant",
+            "Indifférent"
+          ],
+          "itemId": "convaincant"
+        },
+        {
+          "id": "b2-u08-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What moved her?",
+          "french": "La lettre du père à son fils, à la fin, m'a vraiment émue.",
+          "answer": "A letter",
+          "options": [
+            "A song",
+            "A letter",
+            "A kiss"
+          ],
+          "itemId": "emouvoir",
+          "audio": "assets/audio/b2/u08/la_lettre_du_pere_a_son_fils_a_la_fin_ma_vraiment_emue.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e30",
+          "type": "fillGap",
+          "prompt": "Ce qui m'a ___, c'est le silence de la salle à la fin.",
+          "answer": "frappé",
+          "options": [
+            "attendu",
+            "laissé",
+            "frappé"
+          ],
+          "itemId": "ce-qui-ma-frappe"
+        },
+        {
+          "id": "b2-u08-l2-e31",
+          "type": "buildSentence",
+          "english": "I wasn't expecting such a violent ending.",
+          "tiles": [
+            "pas",
+            "m'attendais",
+            "une",
+            "ne",
+            "à",
+            "fin",
+            "aussi",
+            "je",
+            "violente"
+          ],
+          "answer": "Je ne m'attendais pas à une fin aussi violente.",
+          "itemId": "sattendre-a"
+        },
+        {
+          "id": "b2-u08-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je m'attendait à mieux.",
+          "answer": "Je m'attendais à mieux.",
+          "options": [
+            "m'attendre",
+            "m'attendent",
+            "m'attendais"
+          ],
+          "why": "With je, the ending is -ais: je m'attendais. It sounds the same.",
+          "itemId": "sattendre-a"
+        },
+        {
+          "id": "b2-u08-l2-e33",
+          "type": "fillGap",
+          "prompt": "Trois étoiles sur dix : la critique le trouve ___.",
+          "answer": "médiocre",
+          "options": [
+            "médiocre",
+            "convaincant",
+            "passionnant"
+          ],
+          "itemId": "mediocre"
+        },
+        {
+          "id": "b2-u08-l2-e34",
+          "type": "translate",
+          "english": "It's a masterpiece!",
+          "answer": "C'est un chef-d'œuvre !",
+          "itemId": "un-chef-doeuvre"
+        },
+        {
+          "id": "b2-u08-l2-e35",
+          "type": "buildSentence",
+          "english": "His voice moved me from the first song.",
+          "tiles": [
+            "ému",
+            "voix",
+            "la",
+            "sa",
+            "première",
+            "chanson",
+            "m'a",
+            "dès"
+          ],
+          "answer": "Sa voix m'a ému dès la première chanson.",
+          "alsoCorrect": [
+            "Dès la première chanson, sa voix m'a ému."
+          ],
+          "itemId": "emouvoir"
+        },
+        {
+          "id": "b2-u08-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "La fin est très décevant.",
+          "answer": "La fin est très décevante.",
+          "options": [
+            "décevante",
+            "décevants",
+            "décevoir"
+          ],
+          "why": "Fin is feminine: décevante, and you hear the t.",
+          "itemId": "decevant"
+        },
+        {
+          "id": "b2-u08-l2-e37",
+          "type": "fillGap",
+          "prompt": "Son livre est si ___ que j'ai oublié de descendre du bus.",
+          "answer": "passionnant",
+          "options": [
+            "décevant",
+            "médiocre",
+            "passionnant"
+          ],
+          "itemId": "passionnant"
+        },
+        {
+          "id": "b2-u08-l2-e38",
+          "type": "buildSentence",
+          "english": "The young actress is convincing from start to finish.",
+          "tiles": [
+            "la",
+            "est",
+            "fin",
+            "début",
+            "jeune",
+            "du",
+            "à",
+            "la",
+            "actrice",
+            "convaincante"
+          ],
+          "answer": "La jeune actrice est convaincante du début à la fin.",
+          "alsoCorrect": [
+            "Du début à la fin, la jeune actrice est convaincante."
+          ],
+          "itemId": "convaincant"
+        },
+        {
+          "id": "b2-u08-l2-e39",
+          "type": "translate",
+          "english": "It's a deeply moving story.",
+          "answer": "C'est une histoire bouleversante.",
+          "itemId": "bouleversant"
+        },
+        {
+          "id": "b2-u08-l2-e40",
+          "type": "dictation",
+          "answer": "Ce tableau ne laisse personne indifférent.",
+          "itemId": "laisser-indifferent",
+          "audio": "assets/audio/b2/u08/ce_tableau_ne_laisse_personne_indifferent.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce qui m'a frappé, c'est la beauté des images.",
+          "itemId": "ce-qui-ma-frappe",
+          "audio": "assets/audio/b2/u08/ce_qui_ma_frappe_cest_la_beaute_des_images.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e42",
+          "type": "sayIt",
+          "english": "I wasn't expecting that.",
+          "answer": "Je ne m'attendais pas à ça.",
+          "alsoCorrect": [
+            "Je m'attendais pas à ça.",
+            "Je ne m'y attendais pas."
+          ],
+          "itemId": "sattendre-a"
+        },
+        {
+          "id": "b2-u08-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un livre passionnant, un film médiocre.",
+          "itemId": "mediocre",
+          "audio": "assets/audio/b2/u08/un_livre_passionnant_un_film_mediocre.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e44",
+          "type": "sayIt",
+          "english": "The ending is disappointing.",
+          "answer": "La fin est décevante.",
+          "alsoCorrect": [
+            "Le dénouement est décevant."
+          ],
+          "itemId": "decevant"
+        },
+        {
+          "id": "b2-u08-l2-e45",
+          "type": "sayIt",
+          "english": "The actor is very convincing.",
+          "answer": "L'acteur est très convaincant.",
+          "itemId": "convaincant"
+        },
+        {
+          "id": "b2-u08-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Rien ne m'avait ému à ce point.",
+          "itemId": "emouvoir",
+          "audio": "assets/audio/b2/u08/rien_ne_mavait_emu_a_ce_point.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e47",
+          "type": "sayIt",
+          "english": "This book is gripping.",
+          "answer": "Ce livre est passionnant.",
+          "itemId": "passionnant"
+        },
+        {
+          "id": "b2-u08-l2-e48",
+          "type": "sayIt",
+          "english": "What was the last thing that moved you: a film, a song, a book? What struck you?",
+          "answer": "Ce qui m'a frappé, c'est… Je ne m'attendais pas à…",
+          "itemId": "bouleversant"
+        },
+        {
+          "id": "b2-u08-l2-e49",
+          "type": "dictation",
+          "answer": "Ce n'est pas un chef-d'œuvre, mais ça se regarde.",
+          "itemId": "un-chef-doeuvre",
+          "audio": "assets/audio/b2/u08/ce_nest_pas_un_chef_doeuvre_mais_ca_se_regarde.mp3"
+        },
+        {
+          "id": "b2-u08-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"La nouvelle l'a bouleversée.\" How is she?",
+          "answer": "Very upset",
+          "options": [
+            "Quite happy",
+            "Very upset",
+            "Indifferent"
+          ],
+          "itemId": "bouleversant"
+        },
+        {
+          "id": "b2-u08-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Ce qui m'a frappé": "What struck me",
+            "Bouleversant": "Deeply moving",
+            "Décevant": "Disappointing",
+            "Émouvoir": "To move someone",
+            "S'attendre à": "To expect",
+            "Médiocre": "Mediocre, poor",
+            "Convaincant": "Convincing",
+            "Laisser indifférent": "To leave someone cold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u08-l3",
+      "title": "The best I've ever seen",
+      "topic": "Praise and precision",
+      "outcome": "You can praise strongly with the superlative and the subjunctive.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "que-jaie-vu",
+          "type": "grammar",
+          "french": "Le plus beau film que j'aie vu",
+          "english": "The best film I've ever seen",
+          "verb": "voir",
+          "pronunciation": "luh plew boh FEELM kuh zhay VEW",
+          "audio": "assets/audio/b2/u08/le_plus_beau_film_que_jaie_vu.mp3",
+          "note": "After le plus, le meilleur, le seul… que, use the subjunctive: que j'aie vu.",
+          "exampleFrench": "C'est le plus beau film que j'aie vu.",
+          "exampleEnglish": "It's the best film I've ever seen."
+        },
+        {
+          "id": "le-seul-qui",
+          "type": "grammar",
+          "french": "Le seul qui sache…",
+          "english": "The only one who knows how to…",
+          "verb": "savoir",
+          "pronunciation": "luh SUHL kee SAHSH",
+          "audio": "assets/audio/b2/u08/le_seul_qui_sache.mp3",
+          "note": "Le seul, la seule, les seuls: the subjunctive often follows.",
+          "exampleFrench": "C'est la seule qui sache le faire.",
+          "exampleEnglish": "She's the only one who knows how to do it."
+        },
+        {
+          "id": "ayant",
+          "type": "grammar",
+          "french": "Ayant lu le livre",
+          "english": "Having read the book",
+          "verb": "avoir",
+          "pronunciation": "eh-yahn LEW luh LEEVR",
+          "audio": "assets/audio/b2/u08/ayant_lu_le_livre.mp3",
+          "note": "From avoir. With être verbs: étant arrivé. Mostly written.",
+          "exampleFrench": "Ayant lu le livre, je connaissais la fin.",
+          "exampleEnglish": "Having read the book, I knew the ending."
+        },
+        {
+          "id": "une-oeuvre",
+          "type": "word",
+          "french": "Une œuvre",
+          "english": "A work (of art)",
+          "pronunciation": "ewn UHVR",
+          "audio": "assets/audio/b2/u08/une_oeuvre.mp3",
+          "note": "A painting, a novel, a symphony… The work you do is le travail.",
+          "exampleFrench": "C'est son œuvre la plus connue.",
+          "exampleEnglish": "It's her best-known work."
+        },
+        {
+          "id": "un-tableau",
+          "type": "word",
+          "french": "Un tableau",
+          "english": "A painting",
+          "pronunciation": "uhn ta-BLOH",
+          "audio": "assets/audio/b2/u08/un_tableau.mp3",
+          "note": "Also the board in a classroom. Several: des tableaux.",
+          "exampleFrench": "Ce tableau vaut des millions.",
+          "exampleEnglish": "This painting is worth millions."
+        },
+        {
+          "id": "une-exposition",
+          "type": "word",
+          "french": "Une exposition",
+          "english": "An exhibition",
+          "pronunciation": "ewn nek-spo-zee-SYOHN",
+          "audio": "assets/audio/b2/u08/une_exposition.mp3",
+          "note": "People say une expo.",
+          "exampleFrench": "L'exposition dure jusqu'en mai.",
+          "exampleEnglish": "The exhibition runs until May."
+        },
+        {
+          "id": "un-auteur",
+          "type": "word",
+          "french": "Un auteur",
+          "english": "An author",
+          "pronunciation": "uhn noh-TUHR",
+          "audio": "assets/audio/b2/u08/un_auteur.mp3",
+          "note": "A woman: une autrice, or une auteure.",
+          "exampleFrench": "L'auteur a mis dix ans à l'écrire.",
+          "exampleEnglish": "The author took ten years to write it."
+        },
+        {
+          "id": "original",
+          "type": "word",
+          "french": "Original",
+          "english": "Original",
+          "pronunciation": "o-ree-zhee-NAL",
+          "audio": "assets/audio/b2/u08/original.mp3",
+          "note": "With a feminine word: originale. Several men or things: originaux.",
+          "exampleFrench": "L'idée est originale.",
+          "exampleEnglish": "The idea is original."
+        },
+        {
+          "id": "le-style",
+          "type": "word",
+          "french": "Le style",
+          "english": "The style",
+          "pronunciation": "luh STEEL",
+          "audio": "assets/audio/b2/u08/le_style.mp3",
+          "note": "How it's written, painted or worn.",
+          "exampleFrench": "Son style est très simple.",
+          "exampleEnglish": "Their style is very simple."
+        },
+        {
+          "id": "souligner",
+          "type": "word",
+          "french": "Souligner",
+          "english": "To underline / To point out",
+          "verb": "souligner",
+          "pronunciation": "soo-lee-NYAY",
+          "audio": "assets/audio/b2/u08/souligner.mp3",
+          "note": "With a pen, or in a speech.",
+          "exampleFrench": "La critique souligne la beauté du texte.",
+          "exampleEnglish": "The critics point out the beauty of the text."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u08-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Bouleversant": "Deeply moving",
+            "Décevant": "Disappointing",
+            "Passionnant": "Gripping",
+            "S'attendre à": "To expect",
+            "Un personnage": "A character",
+            "Laisser indifférent": "To leave someone cold"
+          }
+        },
+        {
+          "id": "b2-u08-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of the play?",
+          "french": "Franchement, la pièce est médiocre, mais l'actrice principale est si convaincante qu'on reste jusqu'au bout.",
+          "answer": "Weak play, great actress",
+          "options": [
+            "Everything is bad",
+            "Great play, weak actress",
+            "Weak play, great actress"
+          ],
+          "itemId": "convaincant",
+          "audio": "assets/audio/b2/u08/franchement_la_piece_est_mediocre_mais_lactrice_principale_est_si.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e3",
+          "type": "fillGap",
+          "prompt": "Je ne m'attendais pas ___ une telle foule.",
+          "answer": "à",
+          "options": [
+            "à",
+            "pour",
+            "de"
+          ],
+          "itemId": "sattendre-a"
+        },
+        {
+          "id": "b2-u08-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"C'est le plus beau concert que j'aie entendu.\" How was it?",
+          "answer": "The best ever",
+          "options": [
+            "The best ever",
+            "Quite nice",
+            "Too loud"
+          ],
+          "itemId": "que-jaie-vu"
+        },
+        {
+          "id": "b2-u08-l3-e5",
+          "type": "wordCard",
+          "itemId": "que-jaie-vu"
+        },
+        {
+          "id": "b2-u08-l3-e6",
+          "type": "shadowing",
+          "french": "Le plus beau film que j'aie vu",
+          "itemId": "que-jaie-vu",
+          "audio": "assets/audio/b2/u08/le_plus_beau_film_que_jaie_vu.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e7",
+          "type": "wordCard",
+          "itemId": "le-seul-qui"
+        },
+        {
+          "id": "b2-u08-l3-e8",
+          "type": "wordCard",
+          "itemId": "ayant"
+        },
+        {
+          "id": "b2-u08-l3-e9",
+          "type": "shadowing",
+          "french": "Ayant lu le livre",
+          "itemId": "ayant",
+          "audio": "assets/audio/b2/u08/ayant_lu_le_livre.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e10",
+          "type": "wordCard",
+          "itemId": "une-oeuvre"
+        },
+        {
+          "id": "b2-u08-l3-e11",
+          "type": "wordCard",
+          "itemId": "un-tableau"
+        },
+        {
+          "id": "b2-u08-l3-e12",
+          "type": "shadowing",
+          "french": "Un tableau",
+          "itemId": "un-tableau",
+          "audio": "assets/audio/b2/u08/un_tableau.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e13",
+          "type": "wordCard",
+          "itemId": "une-exposition"
+        },
+        {
+          "id": "b2-u08-l3-e14",
+          "type": "wordCard",
+          "itemId": "un-auteur"
+        },
+        {
+          "id": "b2-u08-l3-e15",
+          "type": "shadowing",
+          "french": "Un auteur",
+          "itemId": "un-auteur",
+          "audio": "assets/audio/b2/u08/un_auteur.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e16",
+          "type": "wordCard",
+          "itemId": "original"
+        },
+        {
+          "id": "b2-u08-l3-e17",
+          "type": "wordCard",
+          "itemId": "le-style"
+        },
+        {
+          "id": "b2-u08-l3-e18",
+          "type": "shadowing",
+          "french": "Le style",
+          "itemId": "le-style",
+          "audio": "assets/audio/b2/u08/le_style.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e19",
+          "type": "wordCard",
+          "itemId": "souligner"
+        },
+        {
+          "id": "b2-u08-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why wasn't she surprised?",
+          "french": "Ayant lu le roman trois fois, je savais exactement comment ça allait finir.",
+          "answer": "She knew the novel",
+          "options": [
+            "She left early",
+            "She knew the novel",
+            "Someone told her the end"
+          ],
+          "itemId": "ayant",
+          "audio": "assets/audio/b2/u08/ayant_lu_le_roman_trois_fois_je_savais_exactement_comment_ca_allait.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une œuvre": "A work of art",
+            "Un tableau": "A painting",
+            "Une exposition": "An exhibition",
+            "Le seul qui sache…": "The only one who knows how to…",
+            "Le plus beau film que j'aie vu": "The best film I've ever seen"
+          }
+        },
+        {
+          "id": "b2-u08-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Where do you go to see a hundred paintings by one artist?",
+          "answer": "À une exposition",
+          "options": [
+            "À une exposition",
+            "À un auteur",
+            "À un tableau"
+          ],
+          "itemId": "une-exposition"
+        },
+        {
+          "id": "b2-u08-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she say about him?",
+          "french": "De toute l'équipe, c'est le seul qui sache faire rire et pleurer dans la même scène.",
+          "answer": "Nobody else can do it",
+          "options": [
+            "Nobody else can do it",
+            "Everyone can do it",
+            "He can't do it"
+          ],
+          "itemId": "le-seul-qui",
+          "audio": "assets/audio/b2/u08/de_toute_lequipe_cest_le_seul_qui_sache_faire_rire_et_pleurer_dans_la.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Who wrote the novel?",
+          "answer": "L'auteur",
+          "options": [
+            "Le tableau",
+            "Le style",
+            "L'auteur"
+          ],
+          "itemId": "un-auteur"
+        },
+        {
+          "id": "b2-u08-l3-e25",
+          "type": "match",
+          "prompt": "Match the person to the work.",
+          "pairs": {
+            "Un auteur": "un roman",
+            "Un peintre": "un tableau",
+            "Un réalisateur": "un film",
+            "Un musicien": "une chanson"
+          },
+          "itemId": "un-tableau"
+        },
+        {
+          "id": "b2-u08-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What do the critics like most?",
+          "french": "Les journaux soulignent surtout l'humour des dialogues.",
+          "answer": "The humour",
+          "options": [
+            "The images",
+            "The humour",
+            "The music"
+          ],
+          "itemId": "souligner",
+          "audio": "assets/audio/b2/u08/les_journaux_soulignent_surtout_lhumour_des_dialogues.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un tableau",
+            "Une exposition",
+            "Une œuvre",
+            "Original"
+          ],
+          "answer": "Original",
+          "why": "The others are nouns.",
+          "itemId": "original"
+        },
+        {
+          "id": "b2-u08-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Des phrases courtes, peu d'adjectifs, aucun mot inutile.\" What is this about?",
+          "answer": "Le style",
+          "options": [
+            "Le dénouement",
+            "Le style",
+            "L'exposition"
+          ],
+          "itemId": "le-style"
+        },
+        {
+          "id": "b2-u08-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the guide say?",
+          "french": "Vous êtes devant l'œuvre la plus célèbre du musée. Elle mesure à peine cinquante centimètres.",
+          "answer": "A famous small work",
+          "options": [
+            "A new work",
+            "A famous big work",
+            "A famous small work"
+          ],
+          "itemId": "une-oeuvre",
+          "audio": "assets/audio/b2/u08/vous_etes_devant_loeuvre_la_plus_celebre_du_musee_elle_mesure_a_peine.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e30",
+          "type": "fillGap",
+          "prompt": "C'est le meilleur livre que j'___ lu cette année.",
+          "answer": "aie",
+          "options": [
+            "avais",
+            "aie",
+            "aurai"
+          ],
+          "itemId": "que-jaie-vu"
+        },
+        {
+          "id": "b2-u08-l3-e31",
+          "type": "buildSentence",
+          "english": "It's the only novel that has made me laugh out loud.",
+          "tiles": [
+            "voix",
+            "haute",
+            "fait",
+            "seul",
+            "rire",
+            "c'est",
+            "roman",
+            "qui",
+            "à",
+            "le",
+            "m'ait"
+          ],
+          "answer": "C'est le seul roman qui m'ait fait rire à voix haute.",
+          "itemId": "le-seul-qui"
+        },
+        {
+          "id": "b2-u08-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il y a trois tableau dans cette salle.",
+          "answer": "Il y a trois tableaux dans cette salle.",
+          "options": [
+            "tableu",
+            "tableaus",
+            "tableaux"
+          ],
+          "why": "Several: des tableaux, with an x. It sounds the same.",
+          "itemId": "un-tableau"
+        },
+        {
+          "id": "b2-u08-l3-e33",
+          "type": "fillGap",
+          "prompt": "___ perdu mon billet, je n'ai pas pu entrer.",
+          "answer": "Ayant",
+          "options": [
+            "Avoir",
+            "Ayant",
+            "Étant"
+          ],
+          "itemId": "ayant"
+        },
+        {
+          "id": "b2-u08-l3-e34",
+          "type": "translate",
+          "english": "The idea is original.",
+          "answer": "L'idée est originale.",
+          "itemId": "original"
+        },
+        {
+          "id": "b2-u08-l3-e35",
+          "type": "buildSentence",
+          "english": "The exhibition brings together two hundred works from all over the world.",
+          "tiles": [
+            "l'exposition",
+            "cents",
+            "monde",
+            "œuvres",
+            "du",
+            "deux",
+            "entier",
+            "réunit"
+          ],
+          "answer": "L'exposition réunit deux cents œuvres du monde entier.",
+          "itemId": "une-exposition"
+        },
+        {
+          "id": "b2-u08-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais soulignez un détail.",
+          "answer": "Je voudrais souligner un détail.",
+          "options": [
+            "souligner",
+            "souligne",
+            "souligné"
+          ],
+          "why": "After voudrais, the verb stays whole: souligner. It sounds the same.",
+          "itemId": "souligner"
+        },
+        {
+          "id": "b2-u08-l3-e37",
+          "type": "fillGap",
+          "prompt": "L'___ a signé son livre pour tous les lecteurs.",
+          "answer": "auteur",
+          "options": [
+            "intrigue",
+            "œuvre",
+            "auteur"
+          ],
+          "itemId": "un-auteur"
+        },
+        {
+          "id": "b2-u08-l3-e38",
+          "type": "buildSentence",
+          "english": "What I like about her is her style, simple and precise.",
+          "tiles": [
+            "et",
+            "elle",
+            "c'est",
+            "plaît",
+            "qui",
+            "me",
+            "style",
+            "simple",
+            "précis",
+            "son",
+            "chez",
+            "ce"
+          ],
+          "answer": "Ce qui me plaît chez elle, c'est son style, simple et précis.",
+          "alsoCorrect": [
+            "Ce qui me plaît chez elle, c'est son style, précis et simple."
+          ],
+          "itemId": "le-style"
+        },
+        {
+          "id": "b2-u08-l3-e39",
+          "type": "translate",
+          "english": "It's her best-known work.",
+          "answer": "C'est son œuvre la plus connue.",
+          "alsoCorrect": [
+            "C'est son œuvre la plus célèbre."
+          ],
+          "itemId": "une-oeuvre"
+        },
+        {
+          "id": "b2-u08-l3-e40",
+          "type": "dictation",
+          "answer": "C'est le seul tableau qu'elle ait vendu.",
+          "itemId": "un-tableau",
+          "audio": "assets/audio/b2/u08/cest_le_seul_tableau_quelle_ait_vendu.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est la plus belle œuvre que j'aie vue ici.",
+          "itemId": "que-jaie-vu",
+          "audio": "assets/audio/b2/u08/cest_la_plus_belle_oeuvre_que_jaie_vue_ici.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e42",
+          "type": "sayIt",
+          "english": "The exhibition runs until May.",
+          "answer": "L'exposition dure jusqu'en mai.",
+          "alsoCorrect": [
+            "L'expo dure jusqu'en mai."
+          ],
+          "itemId": "une-exposition"
+        },
+        {
+          "id": "b2-u08-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ayant vu le film, je préfère le livre.",
+          "itemId": "ayant",
+          "audio": "assets/audio/b2/u08/ayant_vu_le_film_je_prefere_le_livre.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e44",
+          "type": "sayIt",
+          "english": "It's the best film I've ever seen. (use beau)",
+          "answer": "C'est le plus beau film que j'aie vu.",
+          "alsoCorrect": [
+            "C'est le plus beau film que j'aie jamais vu."
+          ],
+          "itemId": "que-jaie-vu"
+        },
+        {
+          "id": "b2-u08-l3-e45",
+          "type": "sayIt",
+          "english": "His style is very simple.",
+          "answer": "Son style est très simple.",
+          "itemId": "le-style"
+        },
+        {
+          "id": "b2-u08-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est le seul auteur qui sache parler de l'enfance.",
+          "itemId": "le-seul-qui",
+          "audio": "assets/audio/b2/u08/cest_le_seul_auteur_qui_sache_parler_de_lenfance.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e47",
+          "type": "sayIt",
+          "english": "I'd like to point out one thing.",
+          "answer": "Je voudrais souligner une chose.",
+          "alsoCorrect": [
+            "J'aimerais souligner une chose."
+          ],
+          "itemId": "souligner"
+        },
+        {
+          "id": "b2-u08-l3-e48",
+          "type": "sayIt",
+          "english": "What is the most beautiful work you have ever seen? Describe it to someone who can't see it.",
+          "answer": "C'est la plus belle œuvre que j'aie vue…",
+          "itemId": "original"
+        },
+        {
+          "id": "b2-u08-l3-e49",
+          "type": "dictation",
+          "answer": "L'auteur souligne l'importance des détails.",
+          "itemId": "un-auteur",
+          "audio": "assets/audio/b2/u08/lauteur_souligne_limportance_des_details.mp3"
+        },
+        {
+          "id": "b2-u08-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il est un peu original, ton oncle.\" Said of a person, what does it often mean?",
+          "answer": "A bit odd",
+          "options": [
+            "A bit odd",
+            "Very famous",
+            "From abroad"
+          ],
+          "itemId": "original"
+        },
+        {
+          "id": "b2-u08-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le plus beau film que j'aie vu": "The best film I've ever seen",
+            "Ayant lu le livre": "Having read the book",
+            "Une œuvre": "A work of art",
+            "Un tableau": "A painting",
+            "Une exposition": "An exhibition",
+            "Un auteur": "An author",
+            "Le style": "The style",
+            "Souligner": "To point out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u08-l4",
+      "title": "To see or to skip",
+      "topic": "The verdict",
+      "outcome": "You can recommend a work, compare opinions and give a balanced review.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "recommander",
+          "type": "word",
+          "french": "Recommander",
+          "english": "To recommend",
+          "verb": "recommander",
+          "pronunciation": "ruh-ko-mahn-DAY",
+          "audio": "assets/audio/b2/u08/recommander.mp3",
+          "note": "Recommander quelque chose à quelqu'un.",
+          "exampleFrench": "Je vous le recommande.",
+          "exampleEnglish": "I recommend it to you."
+        },
+        {
+          "id": "une-critique",
+          "type": "word",
+          "french": "Une critique",
+          "english": "A review / A criticism",
+          "pronunciation": "ewn kree-TEEK",
+          "audio": "assets/audio/b2/u08/une_critique.mp3",
+          "note": "Un critique is the person who writes it.",
+          "exampleFrench": "Les critiques sont excellentes.",
+          "exampleEnglish": "The reviews are excellent."
+        },
+        {
+          "id": "le-public",
+          "type": "word",
+          "french": "Le public",
+          "english": "The audience",
+          "pronunciation": "luh pew-BLEEK",
+          "audio": "assets/audio/b2/u08/le_public.mp3",
+          "note": "Le grand public: ordinary people.",
+          "exampleFrench": "Le public a applaudi dix minutes.",
+          "exampleEnglish": "The audience applauded for ten minutes."
+        },
+        {
+          "id": "a-ne-pas-manquer",
+          "type": "phrase",
+          "french": "À ne pas manquer",
+          "english": "Not to be missed",
+          "pronunciation": "ah nuh pah mahn-KAY",
+          "audio": "assets/audio/b2/u08/a_ne_pas_manquer.mp3",
+          "note": "On posters everywhere. In speech: ne le rate pas !",
+          "exampleFrench": "Une exposition à ne pas manquer !",
+          "exampleEnglish": "An exhibition not to be missed!"
+        },
+        {
+          "id": "dans-lensemble",
+          "type": "phrase",
+          "french": "Dans l'ensemble",
+          "english": "On the whole",
+          "pronunciation": "dahn lahn-SAHNBL",
+          "audio": "assets/audio/b2/u08/dans_lensemble.mp3",
+          "note": "The view from above, before the details.",
+          "exampleFrench": "Dans l'ensemble, c'est réussi.",
+          "exampleEnglish": "On the whole, it's a success."
+        },
+        {
+          "id": "un-succes",
+          "type": "word",
+          "french": "Un succès",
+          "english": "A success / A hit",
+          "pronunciation": "uhn sewk-SEH",
+          "audio": "assets/audio/b2/u08/un_succes.mp3",
+          "note": "Avoir du succès: to be popular.",
+          "exampleFrench": "Le film a eu un succès énorme.",
+          "exampleEnglish": "The film was a huge success."
+        },
+        {
+          "id": "surestime",
+          "type": "word",
+          "french": "Surestimé",
+          "english": "Overrated",
+          "pronunciation": "sewr-ess-tee-MAY",
+          "audio": "assets/audio/b2/u08/surestime.mp3",
+          "note": "The opposite: sous-estimé.",
+          "exampleFrench": "À mon avis, il est surestimé.",
+          "exampleEnglish": "In my opinion, it's overrated."
+        },
+        {
+          "id": "etre-tire-de",
+          "type": "phrase",
+          "french": "Être tiré de",
+          "english": "To be based on",
+          "verb": "tirer",
+          "pronunciation": "eh-truh tee-RAY duh",
+          "audio": "assets/audio/b2/u08/etre_tire_de.mp3",
+          "note": "Tiré d'un roman, tiré d'une histoire vraie.",
+          "exampleFrench": "Le film est tiré d'un roman.",
+          "exampleEnglish": "The film is based on a novel."
+        },
+        {
+          "id": "les-sous-titres",
+          "type": "word",
+          "french": "Les sous-titres",
+          "english": "Subtitles",
+          "pronunciation": "lay soo-TEETR",
+          "audio": "assets/audio/b2/u08/les_sous_titres.mp3",
+          "note": "En version originale, with subtitles: en VO sous-titrée.",
+          "exampleFrench": "Je regarde les films avec les sous-titres.",
+          "exampleEnglish": "I watch films with subtitles."
+        },
+        {
+          "id": "tomber-sur",
+          "type": "phrase",
+          "french": "Tomber sur",
+          "english": "To come across",
+          "verb": "tomber",
+          "pronunciation": "tohn-BAY SEWR",
+          "audio": "assets/audio/b2/u08/tomber_sur.mp3",
+          "note": "By chance: a book, a film or an old friend.",
+          "exampleFrench": "Je suis tombé sur ce livre par hasard.",
+          "exampleEnglish": "I came across this book by chance."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u08-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une œuvre": "A work of art",
+            "Un auteur": "An author",
+            "Souligner": "To point out",
+            "Une exposition": "An exhibition",
+            "Médiocre": "Mediocre, poor",
+            "Le dénouement": "The ending"
+          }
+        },
+        {
+          "id": "b2-u08-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why does he prefer the book?",
+          "french": "Ayant lu le livre avant, je trouve le film trop rapide. On perd la moitié des personnages.",
+          "answer": "The film cuts too much",
+          "options": [
+            "The film cuts too much",
+            "The film is too long",
+            "The book is shorter"
+          ],
+          "itemId": "ayant",
+          "audio": "assets/audio/b2/u08/ayant_lu_le_livre_avant_je_trouve_le_film_trop_rapide_on_perd_la.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Cette histoire est très original.",
+          "answer": "Cette histoire est très originale.",
+          "options": [
+            "originaux",
+            "originalité",
+            "originale"
+          ],
+          "why": "Histoire is feminine: originale. It sounds the same.",
+          "itemId": "original"
+        },
+        {
+          "id": "b2-u08-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a poster says \"À ne pas manquer !\" What does it want you to do?",
+          "answer": "Go and see it",
+          "options": [
+            "Stay away",
+            "Arrive late",
+            "Go and see it"
+          ],
+          "itemId": "a-ne-pas-manquer"
+        },
+        {
+          "id": "b2-u08-l4-e5",
+          "type": "wordCard",
+          "itemId": "recommander"
+        },
+        {
+          "id": "b2-u08-l4-e6",
+          "type": "shadowing",
+          "french": "Recommander",
+          "itemId": "recommander",
+          "audio": "assets/audio/b2/u08/recommander.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e7",
+          "type": "wordCard",
+          "itemId": "une-critique"
+        },
+        {
+          "id": "b2-u08-l4-e8",
+          "type": "wordCard",
+          "itemId": "le-public"
+        },
+        {
+          "id": "b2-u08-l4-e9",
+          "type": "shadowing",
+          "french": "Le public",
+          "itemId": "le-public",
+          "audio": "assets/audio/b2/u08/le_public.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e10",
+          "type": "wordCard",
+          "itemId": "a-ne-pas-manquer"
+        },
+        {
+          "id": "b2-u08-l4-e11",
+          "type": "wordCard",
+          "itemId": "dans-lensemble"
+        },
+        {
+          "id": "b2-u08-l4-e12",
+          "type": "shadowing",
+          "french": "Dans l'ensemble",
+          "itemId": "dans-lensemble",
+          "audio": "assets/audio/b2/u08/dans_lensemble.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-succes"
+        },
+        {
+          "id": "b2-u08-l4-e14",
+          "type": "wordCard",
+          "itemId": "surestime"
+        },
+        {
+          "id": "b2-u08-l4-e15",
+          "type": "shadowing",
+          "french": "Surestimé",
+          "itemId": "surestime",
+          "audio": "assets/audio/b2/u08/surestime.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e16",
+          "type": "wordCard",
+          "itemId": "etre-tire-de"
+        },
+        {
+          "id": "b2-u08-l4-e17",
+          "type": "wordCard",
+          "itemId": "les-sous-titres"
+        },
+        {
+          "id": "b2-u08-l4-e18",
+          "type": "shadowing",
+          "french": "Les sous-titres",
+          "itemId": "les-sous-titres",
+          "audio": "assets/audio/b2/u08/les_sous_titres.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e19",
+          "type": "wordCard",
+          "itemId": "tomber-sur"
+        },
+        {
+          "id": "b2-u08-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does her friend say?",
+          "french": "Va le voir les yeux fermés, je te le recommande !",
+          "answer": "Go and see it",
+          "options": [
+            "Close your eyes",
+            "Go and see it",
+            "Don't go"
+          ],
+          "itemId": "recommander",
+          "audio": "assets/audio/b2/u08/va_le_voir_les_yeux_fermes_je_te_le_recommande.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une critique": "A review",
+            "Le public": "The audience",
+            "Surestimé": "Overrated",
+            "Les sous-titres": "Subtitles",
+            "À ne pas manquer": "Not to be missed"
+          }
+        },
+        {
+          "id": "b2-u08-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Tout le monde adore, et moi, je ne comprends pas pourquoi.\" What does this person think of the film?",
+          "answer": "Il est surestimé.",
+          "options": [
+            "Il est sous-titré.",
+            "C'est un succès mérité.",
+            "Il est surestimé."
+          ],
+          "itemId": "surestime"
+        },
+        {
+          "id": "b2-u08-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is the story invented?",
+          "french": "Le film est tiré d'une histoire vraie, celle d'une infirmière de Marseille.",
+          "answer": "No, it really happened",
+          "options": [
+            "Nobody knows",
+            "Yes, all of it",
+            "No, it really happened"
+          ],
+          "itemId": "etre-tire-de",
+          "audio": "assets/audio/b2/u08/le_film_est_tire_dune_histoire_vraie_celle_dune_infirmiere_de.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "The actors speak Korean, and you don't. What do you need?",
+          "answer": "Des sous-titres",
+          "options": [
+            "Des sous-titres",
+            "Une critique",
+            "Un succès"
+          ],
+          "itemId": "les-sous-titres"
+        },
+        {
+          "id": "b2-u08-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Un succès": "un échec",
+            "Surestimé": "sous-estimé",
+            "Dans l'ensemble": "en détail",
+            "Recommander": "déconseiller"
+          },
+          "itemId": "dans-lensemble"
+        },
+        {
+          "id": "b2-u08-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "How did he find the book?",
+          "french": "Je cherchais un guide de voyage, et je suis tombé sur ce petit roman extraordinaire.",
+          "answer": "By chance",
+          "options": [
+            "A friend recommended it",
+            "By chance",
+            "He ordered it"
+          ],
+          "itemId": "tomber-sur",
+          "audio": "assets/audio/b2/u08/je_cherchais_un_guide_de_voyage_et_je_suis_tombe_sur_ce_petit_roman.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Le public",
+            "Un livre",
+            "Une critique",
+            "Un article"
+          ],
+          "answer": "Le public",
+          "why": "The others are things you read.",
+          "itemId": "le-public"
+        },
+        {
+          "id": "b2-u08-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Three million tickets sold in a month. What is it?",
+          "answer": "Un succès",
+          "options": [
+            "Un public",
+            "Un sous-titre",
+            "Un succès"
+          ],
+          "itemId": "un-succes"
+        },
+        {
+          "id": "b2-u08-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What do the papers say?",
+          "french": "Les critiques sont partagées : certains crient au génie, d'autres s'ennuient.",
+          "answer": "They don't agree",
+          "options": [
+            "They all love it",
+            "They don't agree",
+            "They all hate it"
+          ],
+          "itemId": "une-critique",
+          "audio": "assets/audio/b2/u08/les_critiques_sont_partagees_certains_crient_au_genie_dautres.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e30",
+          "type": "fillGap",
+          "prompt": "Dans l'___, j'ai aimé, malgré quelques longueurs.",
+          "answer": "ensemble",
+          "options": [
+            "intrigue",
+            "ensemble",
+            "exposition"
+          ],
+          "itemId": "dans-lensemble"
+        },
+        {
+          "id": "b2-u08-l4-e31",
+          "type": "buildSentence",
+          "english": "I recommend this film to everyone who loves Africa.",
+          "tiles": [
+            "ceux",
+            "qui",
+            "recommande",
+            "je",
+            "tous",
+            "ce",
+            "film",
+            "à",
+            "aiment",
+            "l'Afrique"
+          ],
+          "answer": "Je recommande ce film à tous ceux qui aiment l'Afrique.",
+          "itemId": "recommander"
+        },
+        {
+          "id": "b2-u08-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette série est tiré d'un roman anglais.",
+          "answer": "Cette série est tirée d'un roman anglais.",
+          "options": [
+            "tirée",
+            "tirés",
+            "tirer"
+          ],
+          "why": "Série is feminine: tirée. It sounds the same.",
+          "itemId": "etre-tire-de"
+        },
+        {
+          "id": "b2-u08-l4-e33",
+          "type": "fillGap",
+          "prompt": "Le ___ s'est levé pour applaudir.",
+          "answer": "public",
+          "options": [
+            "scénario",
+            "public",
+            "succès"
+          ],
+          "itemId": "le-public"
+        },
+        {
+          "id": "b2-u08-l4-e34",
+          "type": "translate",
+          "english": "It's an exhibition not to be missed.",
+          "answer": "C'est une exposition à ne pas manquer.",
+          "itemId": "a-ne-pas-manquer"
+        },
+        {
+          "id": "b2-u08-l4-e35",
+          "type": "buildSentence",
+          "english": "This author is overrated, in my opinion.",
+          "tiles": [
+            "auteur",
+            "mon",
+            "est",
+            "à",
+            "surestimé",
+            "avis",
+            "cet"
+          ],
+          "answer": "Cet auteur est surestimé, à mon avis.",
+          "alsoCorrect": [
+            "À mon avis, cet auteur est surestimé."
+          ],
+          "itemId": "surestime"
+        },
+        {
+          "id": "b2-u08-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je suis tombée sous une vieille photo par hasard.",
+          "answer": "Je suis tombée sur une vieille photo par hasard.",
+          "options": [
+            "dans",
+            "avec",
+            "sur"
+          ],
+          "why": "To come across: tomber sur.",
+          "itemId": "tomber-sur"
+        },
+        {
+          "id": "b2-u08-l4-e37",
+          "type": "fillGap",
+          "prompt": "J'ai lu une très bonne ___ dans le journal.",
+          "answer": "critique",
+          "options": [
+            "public",
+            "scène",
+            "critique"
+          ],
+          "itemId": "une-critique"
+        },
+        {
+          "id": "b2-u08-l4-e38",
+          "type": "buildSentence",
+          "english": "Without subtitles, I would have understood nothing.",
+          "tiles": [
+            "rien",
+            "sous-titres",
+            "les",
+            "compris",
+            "je",
+            "n'aurais",
+            "sans"
+          ],
+          "answer": "Sans les sous-titres, je n'aurais rien compris.",
+          "alsoCorrect": [
+            "Je n'aurais rien compris sans les sous-titres."
+          ],
+          "itemId": "les-sous-titres"
+        },
+        {
+          "id": "b2-u08-l4-e39",
+          "type": "translate",
+          "english": "The film was a huge success.",
+          "answer": "Le film a eu un succès énorme.",
+          "alsoCorrect": [
+            "Le film a eu un énorme succès.",
+            "Le film a été un énorme succès.",
+            "Le film a été un succès énorme."
+          ],
+          "itemId": "un-succes"
+        },
+        {
+          "id": "b2-u08-l4-e40",
+          "type": "dictation",
+          "answer": "Dans l'ensemble, le public est content.",
+          "itemId": "dans-lensemble",
+          "audio": "assets/audio/b2/u08/dans_lensemble_le_public_est_content.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Une œuvre à ne pas manquer cette année.",
+          "itemId": "a-ne-pas-manquer",
+          "audio": "assets/audio/b2/u08/une_oeuvre_a_ne_pas_manquer_cette_annee.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e42",
+          "type": "sayIt",
+          "english": "I recommend it to you. (polite)",
+          "answer": "Je vous le recommande.",
+          "itemId": "recommander"
+        },
+        {
+          "id": "b2-u08-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le succès de ce livre a surpris son auteur.",
+          "itemId": "un-succes",
+          "audio": "assets/audio/b2/u08/le_succes_de_ce_livre_a_surpris_son_auteur.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e44",
+          "type": "sayIt",
+          "english": "The film is based on a novel.",
+          "answer": "Le film est tiré d'un roman.",
+          "itemId": "etre-tire-de"
+        },
+        {
+          "id": "b2-u08-l4-e45",
+          "type": "sayIt",
+          "english": "I came across this book by chance.",
+          "answer": "Je suis tombé sur ce livre par hasard.",
+          "alsoCorrect": [
+            "Je suis tombée sur ce livre par hasard."
+          ],
+          "itemId": "tomber-sur"
+        },
+        {
+          "id": "b2-u08-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le public adore, les critiques détestent.",
+          "itemId": "une-critique",
+          "audio": "assets/audio/b2/u08/le_public_adore_les_critiques_detestent.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e47",
+          "type": "sayIt",
+          "english": "In my opinion, it's overrated.",
+          "answer": "À mon avis, il est surestimé.",
+          "alsoCorrect": [
+            "À mon avis, c'est surestimé.",
+            "À mon avis, elle est surestimée.",
+            "Selon moi, il est surestimé."
+          ],
+          "itemId": "surestime"
+        },
+        {
+          "id": "b2-u08-l4-e48",
+          "type": "sayIt",
+          "english": "Give a one-minute review: what it is, one strength, one weakness, who it's for.",
+          "answer": "Dans l'ensemble… Je le recommande à…",
+          "itemId": "le-public"
+        },
+        {
+          "id": "b2-u08-l4-e49",
+          "type": "dictation",
+          "answer": "Je préfère les films avec des sous-titres.",
+          "itemId": "les-sous-titres",
+          "audio": "assets/audio/b2/u08/je_prefere_les_films_avec_des_sous_titres.mp3"
+        },
+        {
+          "id": "b2-u08-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ça a eu un succès fou.\" What was the reaction?",
+          "answer": "People loved it",
+          "options": [
+            "Nobody came",
+            "People loved it",
+            "People went mad and left"
+          ],
+          "itemId": "un-succes"
+        },
+        {
+          "id": "b2-u08-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Recommander": "To recommend",
+            "Une critique": "A review",
+            "Le public": "The audience",
+            "À ne pas manquer": "Not to be missed",
+            "Dans l'ensemble": "On the whole",
+            "Surestimé": "Overrated",
+            "Être tiré de": "To be based on",
+            "Tomber sur": "To come across"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u08-l5",
+      "title": "The film club",
+      "outcome": "You can discuss a film: its story, its strengths and its weak points.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u08-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une intrigue": "A plot",
+            "Un personnage": "A character",
+            "Un roman": "A novel",
+            "Une scène": "A scene",
+            "Un réalisateur": "A film director",
+            "Une œuvre": "A work of art",
+            "Un succès": "A success",
+            "Les sous-titres": "Subtitles"
+          }
+        },
+        {
+          "id": "b2-u08-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Inès tell the club?",
+          "french": "Le film que nous venons de voir est tiré d'un roman paru en 1968.",
+          "answer": "It comes from a novel",
+          "options": [
+            "It's a true story",
+            "It comes from a novel",
+            "It's from 1998"
+          ],
+          "itemId": "etre-tire-de",
+          "audio": "assets/audio/b2/u08/le_film_que_nous_venons_de_voir_est_tire_dun_roman_paru_en_1968.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e3",
+          "type": "buildSentence",
+          "english": "The story takes place in a village where nobody speaks any more.",
+          "tiles": [
+            "déroule",
+            "se",
+            "parle",
+            "village",
+            "plus",
+            "ne",
+            "dans",
+            "personne",
+            "un",
+            "où",
+            "l'histoire"
+          ],
+          "answer": "L'histoire se déroule dans un village où plus personne ne parle.",
+          "itemId": "se-derouler"
+        },
+        {
+          "id": "b2-u08-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Ce qui m'a frapper, c'est la musique.",
+          "answer": "Ce qui m'a frappé, c'est la musique.",
+          "options": [
+            "frappé",
+            "frappez",
+            "frappe"
+          ],
+          "why": "After a, use the past form: frappé. It sounds the same.",
+          "itemId": "ce-qui-ma-frappe"
+        },
+        {
+          "id": "b2-u08-l5-e5",
+          "type": "fillGap",
+          "prompt": "Je m'___ à pleurer, et j'ai ri !",
+          "answer": "attendais",
+          "options": [
+            "attendre",
+            "attendais",
+            "attendait"
+          ],
+          "itemId": "sattendre-a"
+        },
+        {
+          "id": "b2-u08-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Inès says \"C'est le plus beau film que j'aie vu cette année.\" How many better films has she seen this year?",
+          "answer": "None",
+          "options": [
+            "None",
+            "Many",
+            "A few"
+          ],
+          "itemId": "que-jaie-vu"
+        },
+        {
+          "id": "b2-u08-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Bouleversant": "Deeply moving",
+            "Décevant": "Disappointing",
+            "Passionnant": "Gripping",
+            "Médiocre": "Mediocre, poor",
+            "Convaincant": "Convincing",
+            "Original": "Original in its ideas",
+            "Surestimé": "Overrated"
+          }
+        },
+        {
+          "id": "b2-u08-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Who is the lead?",
+          "french": "L'actrice qui incarne la mère n'avait jamais joué avant. Elle tenait un café à Lille !",
+          "answer": "A former café owner",
+          "options": [
+            "A famous star",
+            "The director's mother",
+            "A former café owner"
+          ],
+          "itemId": "incarner",
+          "audio": "assets/audio/b2/u08/lactrice_qui_incarne_la_mere_navait_jamais_joue_avant_elle_tenait_un.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e9",
+          "type": "fillGap",
+          "prompt": "On comprend sa peur à ___ ses gestes.",
+          "answer": "travers",
+          "options": [
+            "côté",
+            "travers",
+            "peine"
+          ],
+          "itemId": "a-travers"
+        },
+        {
+          "id": "b2-u08-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "C'est le seul acteur": "qui sache pleurer comme ça.",
+            "Ayant lu le roman,": "je connaissais la fin.",
+            "Ce film ne laisse": "personne indifférent."
+          },
+          "itemId": "le-seul-qui"
+        },
+        {
+          "id": "b2-u08-l5-e11",
+          "type": "buildSentence",
+          "english": "The style is original, but the ending is disappointing.",
+          "tiles": [
+            "style",
+            "le",
+            "original",
+            "est",
+            "la",
+            "fin",
+            "décevante",
+            "est",
+            "mais"
+          ],
+          "answer": "Le style est original, mais la fin est décevante.",
+          "itemId": "decevant"
+        },
+        {
+          "id": "b2-u08-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Les personnages sont peu convaincant.",
+          "answer": "Les personnages sont peu convaincants.",
+          "options": [
+            "convaincante",
+            "convaincants",
+            "convaincre"
+          ],
+          "why": "Several characters: convaincants. It sounds the same.",
+          "itemId": "convaincant"
+        },
+        {
+          "id": "b2-u08-l5-e13",
+          "type": "translate",
+          "english": "This scene moved me. (use émouvoir)",
+          "answer": "Cette scène m'a ému.",
+          "alsoCorrect": [
+            "Cette scène m'a émue."
+          ],
+          "itemId": "emouvoir"
+        },
+        {
+          "id": "b2-u08-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What did the critics write?",
+          "french": "Un critique a écrit : « Deux heures de ma vie que personne ne me rendra. » C'est dur !",
+          "answer": "A very bad review",
+          "options": [
+            "A very bad review",
+            "Nothing",
+            "A very good review"
+          ],
+          "itemId": "une-critique",
+          "audio": "assets/audio/b2/u08/un_critique_a_ecrit_deux_heures_de_ma_vie_que_personne_ne_me_rendra.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Ne racontez pas le dénouement à ceux qui arrivent !\" says Inès. Why?",
+          "answer": "To keep the surprise",
+          "options": [
+            "Because it's sad",
+            "To save time",
+            "To keep the surprise"
+          ],
+          "itemId": "le-denouement"
+        },
+        {
+          "id": "b2-u08-l5-e16",
+          "type": "fillGap",
+          "prompt": "___ travaillé dans un cinéma, je connais bien ce réalisateur.",
+          "answer": "Ayant",
+          "options": [
+            "Étant",
+            "Avoir",
+            "Ayant"
+          ],
+          "itemId": "ayant"
+        },
+        {
+          "id": "b2-u08-l5-e17",
+          "type": "buildSentence",
+          "english": "On the whole, the audience left happy.",
+          "tiles": [
+            "sorti",
+            "public",
+            "dans",
+            "l'ensemble",
+            "content",
+            "le",
+            "est"
+          ],
+          "answer": "Dans l'ensemble, le public est sorti content.",
+          "alsoCorrect": [
+            "Le public est sorti content, dans l'ensemble."
+          ],
+          "itemId": "dans-lensemble"
+        },
+        {
+          "id": "b2-u08-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Bouleversant": "qui laisse froid",
+            "Médiocre": "excellent",
+            "Passionnant": "ennuyeux",
+            "Un chef-d'œuvre": "un échec total"
+          },
+          "itemId": "un-chef-doeuvre"
+        },
+        {
+          "id": "b2-u08-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Je vous recommandes ce livre.",
+          "answer": "Je vous recommande ce livre.",
+          "options": [
+            "recommande",
+            "recommander",
+            "recommandent"
+          ],
+          "why": "With je, the ending is -e: je recommande. It sounds the same.",
+          "itemId": "recommander"
+        },
+        {
+          "id": "b2-u08-l5-e20",
+          "type": "translate",
+          "english": "It's a deeply moving film.",
+          "answer": "C'est un film bouleversant.",
+          "itemId": "bouleversant"
+        },
+        {
+          "id": "b2-u08-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How did Inès discover it?",
+          "french": "Je suis tombée sur ce film une nuit, à la télé, et je n'ai pas pu dormir après.",
+          "answer": "By chance, on TV",
+          "options": [
+            "At a festival",
+            "Through a friend",
+            "By chance, on TV"
+          ],
+          "itemId": "tomber-sur",
+          "audio": "assets/audio/b2/u08/je_suis_tombee_sur_ce_film_une_nuit_a_la_tele_et_je_nai_pas_pu_dormir.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Le public": "les gens dans la salle",
+            "Un auteur": "celui qui écrit",
+            "Un tableau": "une œuvre peinte"
+          },
+          "itemId": "un-auteur"
+        },
+        {
+          "id": "b2-u08-l5-e23",
+          "type": "fillGap",
+          "prompt": "La réalisatrice veut ___ la solitude du vieil homme.",
+          "answer": "souligner",
+          "options": [
+            "souligné",
+            "souligner",
+            "dérouler"
+          ],
+          "itemId": "souligner"
+        },
+        {
+          "id": "b2-u08-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Une exposition",
+            "Une chanson",
+            "Un roman",
+            "Un film"
+          ],
+          "answer": "Une exposition",
+          "why": "The others tell or sing something.",
+          "itemId": "une-exposition"
+        },
+        {
+          "id": "b2-u08-l5-e25",
+          "type": "buildSentence",
+          "english": "It isn't a masterpiece, but it's a gripping story.",
+          "tiles": [
+            "mais",
+            "c'est",
+            "ce",
+            "n'est",
+            "une",
+            "un",
+            "pas",
+            "histoire",
+            "chef-d'œuvre",
+            "passionnante"
+          ],
+          "answer": "Ce n'est pas un chef-d'œuvre, mais c'est une histoire passionnante.",
+          "itemId": "passionnant"
+        },
+        {
+          "id": "b2-u08-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Il m'a laissée indifférente\", says a woman at the back. What did she feel?",
+          "answer": "Nothing",
+          "options": [
+            "Joy",
+            "Anger",
+            "Nothing"
+          ],
+          "itemId": "laisser-indifferent"
+        },
+        {
+          "id": "b2-u08-l5-e27",
+          "type": "dictation",
+          "answer": "L'image finale ressemble à un tableau.",
+          "itemId": "un-tableau",
+          "audio": "assets/audio/b2/u08/limage_finale_ressemble_a_un_tableau.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le personnage du père est le plus réussi.",
+          "itemId": "un-personnage",
+          "audio": "assets/audio/b2/u08/le_personnage_du_pere_est_le_plus_reussi.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e29",
+          "type": "sayIt",
+          "english": "The film tells the story of two brothers. (use raconter)",
+          "answer": "Le film raconte l'histoire de deux frères.",
+          "itemId": "raconter"
+        },
+        {
+          "id": "b2-u08-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'intrigue est un peu médiocre, je trouve.",
+          "itemId": "mediocre",
+          "audio": "assets/audio/b2/u08/lintrigue_est_un_peu_mediocre_je_trouve.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e31",
+          "type": "sayIt",
+          "english": "It's not to be missed.",
+          "answer": "C'est à ne pas manquer.",
+          "alsoCorrect": [
+            "Il est à ne pas manquer.",
+            "C'est un film à ne pas manquer."
+          ],
+          "itemId": "a-ne-pas-manquer"
+        },
+        {
+          "id": "b2-u08-l5-e32",
+          "type": "sayIt",
+          "english": "The first scene is beautiful.",
+          "answer": "La première scène est magnifique.",
+          "alsoCorrect": [
+            "La première scène est très belle."
+          ],
+          "itemId": "une-scene"
+        },
+        {
+          "id": "b2-u08-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le roman est meilleur que le film.",
+          "itemId": "un-roman",
+          "audio": "assets/audio/b2/u08/le_roman_est_meilleur_que_le_film.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e34",
+          "type": "sayIt",
+          "english": "It was a huge success.",
+          "answer": "Ça a été un énorme succès.",
+          "alsoCorrect": [
+            "Ça a été un succès énorme.",
+            "C'était un énorme succès.",
+            "Il a eu un énorme succès.",
+            "Il a eu un succès énorme."
+          ],
+          "itemId": "un-succes"
+        },
+        {
+          "id": "b2-u08-l5-e35",
+          "type": "sayIt",
+          "english": "In my opinion, it's overrated.",
+          "answer": "À mon avis, il est surestimé.",
+          "alsoCorrect": [
+            "À mon avis, c'est surestimé.",
+            "Selon moi, il est surestimé."
+          ],
+          "itemId": "surestime"
+        },
+        {
+          "id": "b2-u08-l5-e36",
+          "type": "sayIt",
+          "english": "Your turn: sum up the film, say what struck you, and give a mark out of ten.",
+          "answer": "L'histoire se déroule… Ce qui m'a frappé… Je lui donne…",
+          "itemId": "le-style"
+        },
+        {
+          "id": "b2-u08-l5-e37",
+          "type": "dictation",
+          "answer": "J'aime ce réalisateur pour son style.",
+          "itemId": "un-realisateur",
+          "audio": "assets/audio/b2/u08/jaime_ce_realisateur_pour_son_style.mp3"
+        },
+        {
+          "id": "b2-u08-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"Et vous, vous n'avez vraiment rien ressenti ?\" asks Inès. You smile: \"Si. J'avais oublié mes mouchoirs.\" What do you admit?",
+          "answer": "You were moved too",
+          "options": [
+            "You had a cold",
+            "You were bored",
+            "You were moved too"
+          ],
+          "itemId": "une-oeuvre"
+        },
+        {
+          "id": "b2-u08-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Se dérouler": "To take place",
+            "Ce qui m'a frappé": "What struck me",
+            "S'attendre à": "To expect",
+            "À travers": "Through",
+            "Le dénouement": "The ending",
+            "Dans l'ensemble": "On the whole",
+            "Être tiré de": "To be based on",
+            "Un chef-d'œuvre": "A masterpiece"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u08-rp",
+    "title": "The film club",
+    "setting": "The foyer of a small cinema. The film has just ended, and the film club is starting its discussion.",
+    "aiRole": "Inès, who runs the club, cried twice, and wants to know why you didn't",
+    "learnerGoal": "Sum up the film in two sentences, say what struck you and what disappointed you, and give your mark out of ten.",
+    "openingLine": "Alors ? Moi, j'ai pleuré deux fois ! Ne me dites pas que vous n'avez rien ressenti !",
+    "targetPhrases": [
+      "L'histoire se déroule à…",
+      "Ce qui m'a frappé, c'est…",
+      "C'est le plus beau… que j'aie vu",
+      "Je m'attendais à…",
+      "Je le recommande à…"
+    ],
+    "maxTurns": 8
+  }
+}

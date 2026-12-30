@@ -1,0 +1,3035 @@
+{
+  "id": "b2-u09",
+  "level": "B2",
+  "number": 9,
+  "title": "Regrets",
+  "summary": "Talk about what might have been, share regrets, and learn from them.",
+  "goals": [
+    "Say what you would have done: j'aurais voulu, je serais venu",
+    "Imagine a different past: si j'avais su",
+    "Share regrets and reproaches: j'aurais dû, tu aurais pu",
+    "Comfort someone who blames themselves",
+    "Talk about chances missed and lessons learnt"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u09-l1",
+      "title": "I would have come",
+      "topic": "The past conditional",
+      "outcome": "You can say what would have happened.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jaurais-voulu",
+          "type": "grammar",
+          "french": "J'aurais voulu",
+          "english": "I would have liked",
+          "verb": "vouloir",
+          "pronunciation": "zhoh-reh voo-LEW",
+          "audio": "assets/audio/b2/u09/jaurais_voulu.mp3",
+          "note": "The conditionnel passé: j'aurais, then the past form.",
+          "exampleFrench": "J'aurais voulu te parler.",
+          "exampleEnglish": "I would have liked to talk to you."
+        },
+        {
+          "id": "je-serais-venu",
+          "type": "grammar",
+          "french": "Je serais venu",
+          "english": "I would have come",
+          "verb": "venir",
+          "pronunciation": "zhuh suh-reh vuh-NEW",
+          "audio": "assets/audio/b2/u09/je_serais_venu.mp3",
+          "note": "With être verbs: je serais venu, elle serait partie.",
+          "exampleFrench": "Je serais venu avec plaisir.",
+          "exampleEnglish": "I would have come with pleasure."
+        },
+        {
+          "id": "ca-aurait-ete",
+          "type": "grammar",
+          "french": "Ça aurait été mieux",
+          "english": "It would have been better",
+          "verb": "être",
+          "pronunciation": "sah oh-reh tay-tay MYUH",
+          "audio": "assets/audio/b2/u09/ca_aurait_ete_mieux.mp3",
+          "note": "From être: ç'aurait été in careful writing.",
+          "exampleFrench": "Ça aurait été plus simple.",
+          "exampleEnglish": "It would have been simpler."
+        },
+        {
+          "id": "on-aurait-dit",
+          "type": "phrase",
+          "french": "On aurait dit…",
+          "english": "It looked like… / You'd have thought it was…",
+          "verb": "dire",
+          "pronunciation": "ohn noh-reh DEE",
+          "audio": "assets/audio/b2/u09/on_aurait_dit.mp3",
+          "note": "For what something seemed to be.",
+          "exampleFrench": "On aurait dit un château.",
+          "exampleEnglish": "It looked like a castle."
+        },
+        {
+          "id": "je-naurais-jamais-cru",
+          "type": "grammar",
+          "french": "Je n'aurais jamais cru",
+          "english": "I would never have believed it",
+          "verb": "croire",
+          "pronunciation": "zhuh noh-reh zha-meh KREW",
+          "audio": "assets/audio/b2/u09/je_naurais_jamais_cru.mp3",
+          "note": "From croire: cru.",
+          "exampleFrench": "Je n'aurais jamais cru ça de lui.",
+          "exampleEnglish": "I'd never have believed it of him."
+        },
+        {
+          "id": "autrement",
+          "type": "word",
+          "french": "Autrement",
+          "english": "Differently / Otherwise",
+          "pronunciation": "oh-truh-MAHN",
+          "audio": "assets/audio/b2/u09/autrement.mp3",
+          "note": "Faire autrement: to do it another way.",
+          "exampleFrench": "J'aurais fait autrement.",
+          "exampleEnglish": "I'd have done it differently."
+        },
+        {
+          "id": "ailleurs",
+          "type": "word",
+          "french": "Ailleurs",
+          "english": "Elsewhere",
+          "pronunciation": "a-YUHR",
+          "audio": "assets/audio/b2/u09/ailleurs.mp3",
+          "note": "D'ailleurs, with d', means \"by the way\" or \"besides\".",
+          "exampleFrench": "Je serais allé vivre ailleurs.",
+          "exampleEnglish": "I would have gone to live elsewhere."
+        },
+        {
+          "id": "accepter",
+          "type": "word",
+          "french": "Accepter",
+          "english": "To accept",
+          "verb": "accepter",
+          "pronunciation": "ak-sep-TAY",
+          "audio": "assets/audio/b2/u09/accepter.mp3",
+          "note": "With de and a verb: accepter de partir.",
+          "exampleFrench": "À ta place, j'aurais accepté.",
+          "exampleEnglish": "In your place, I'd have accepted."
+        },
+        {
+          "id": "une-carriere",
+          "type": "word",
+          "french": "Une carrière",
+          "english": "A career",
+          "pronunciation": "ewn ka-RYEHR",
+          "audio": "assets/audio/b2/u09/une_carriere.mp3",
+          "note": "Faire carrière: to make a career. Une carrière is also a quarry!",
+          "exampleFrench": "Il aurait eu une belle carrière.",
+          "exampleEnglish": "He would have had a fine career."
+        },
+        {
+          "id": "jai-failli",
+          "type": "phrase",
+          "french": "J'ai failli tomber",
+          "english": "I nearly fell",
+          "verb": "faillir",
+          "pronunciation": "zhay fa-YEE tohn-BAY",
+          "audio": "assets/audio/b2/u09/jai_failli_tomber.mp3",
+          "note": "Faillir and a whole verb: it nearly happened.",
+          "exampleFrench": "J'ai failli rater mon train.",
+          "exampleEnglish": "I nearly missed my train."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u09-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une œuvre": "A work of art",
+            "Recommander": "To recommend",
+            "Dans l'ensemble": "On the whole",
+            "Tomber sur": "To come across",
+            "S'attendre à": "To expect",
+            "Un effort": "An effort"
+          }
+        },
+        {
+          "id": "b2-u09-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What surprised her?",
+          "french": "Je m'attendais à une comédie, et j'ai pleuré du début à la fin.",
+          "answer": "The film was sad",
+          "options": [
+            "The film was short",
+            "The film was sad",
+            "The film was funny"
+          ],
+          "itemId": "sattendre-a",
+          "audio": "assets/audio/b2/u09/je_mattendais_a_une_comedie_et_jai_pleure_du_debut_a_la_fin.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e3",
+          "type": "fillGap",
+          "prompt": "C'est la plus belle lettre que j'___ reçue.",
+          "answer": "aie",
+          "options": [
+            "aurai",
+            "aie",
+            "ai"
+          ],
+          "itemId": "que-jaie-vu"
+        },
+        {
+          "id": "b2-u09-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je serais venu, mais j'étais malade.\" Did the person come?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "je-serais-venu"
+        },
+        {
+          "id": "b2-u09-l1-e5",
+          "type": "wordCard",
+          "itemId": "jaurais-voulu"
+        },
+        {
+          "id": "b2-u09-l1-e6",
+          "type": "shadowing",
+          "french": "J'aurais voulu",
+          "itemId": "jaurais-voulu",
+          "audio": "assets/audio/b2/u09/jaurais_voulu.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e7",
+          "type": "wordCard",
+          "itemId": "je-serais-venu"
+        },
+        {
+          "id": "b2-u09-l1-e8",
+          "type": "wordCard",
+          "itemId": "ca-aurait-ete"
+        },
+        {
+          "id": "b2-u09-l1-e9",
+          "type": "shadowing",
+          "french": "Ça aurait été mieux",
+          "itemId": "ca-aurait-ete",
+          "audio": "assets/audio/b2/u09/ca_aurait_ete_mieux.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e10",
+          "type": "wordCard",
+          "itemId": "on-aurait-dit"
+        },
+        {
+          "id": "b2-u09-l1-e11",
+          "type": "wordCard",
+          "itemId": "je-naurais-jamais-cru"
+        },
+        {
+          "id": "b2-u09-l1-e12",
+          "type": "shadowing",
+          "french": "Je n'aurais jamais cru",
+          "itemId": "je-naurais-jamais-cru",
+          "audio": "assets/audio/b2/u09/je_naurais_jamais_cru.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e13",
+          "type": "wordCard",
+          "itemId": "autrement"
+        },
+        {
+          "id": "b2-u09-l1-e14",
+          "type": "wordCard",
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l1-e15",
+          "type": "shadowing",
+          "french": "Ailleurs",
+          "itemId": "ailleurs",
+          "audio": "assets/audio/b2/u09/ailleurs.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e16",
+          "type": "wordCard",
+          "itemId": "accepter"
+        },
+        {
+          "id": "b2-u09-l1-e17",
+          "type": "wordCard",
+          "itemId": "une-carriere"
+        },
+        {
+          "id": "b2-u09-l1-e18",
+          "type": "shadowing",
+          "french": "Une carrière",
+          "itemId": "une-carriere",
+          "audio": "assets/audio/b2/u09/une_carriere.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e19",
+          "type": "wordCard",
+          "itemId": "jai-failli"
+        },
+        {
+          "id": "b2-u09-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What would he have wanted?",
+          "french": "J'aurais voulu être musicien, mais mon père ne voulait pas en entendre parler.",
+          "answer": "To be a musician",
+          "options": [
+            "To stop music",
+            "To be a musician",
+            "To be like his father"
+          ],
+          "itemId": "jaurais-voulu",
+          "audio": "assets/audio/b2/u09/jaurais_voulu_etre_musicien_mais_mon_pere_ne_voulait_pas_en_entendre.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je serais venu": "I would have come",
+            "Ailleurs": "Elsewhere",
+            "Autrement": "Differently",
+            "Accepter": "To accept",
+            "J'ai failli tomber": "I nearly fell"
+          }
+        },
+        {
+          "id": "b2-u09-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai failli me marier avec lui.\" Are they married?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "jai-failli"
+        },
+        {
+          "id": "b2-u09-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the house look like?",
+          "french": "La maison était immense et vide. On aurait dit un musée.",
+          "answer": "A museum",
+          "options": [
+            "A shop",
+            "A school",
+            "A museum"
+          ],
+          "itemId": "on-aurait-dit",
+          "audio": "assets/audio/b2/u09/la_maison_etait_immense_et_vide_on_aurait_dit_un_musee.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You hear that your shy cousin has become a singer. What do you say?",
+          "answer": "Je n'aurais jamais cru ça !",
+          "options": [
+            "J'aurais accepté !",
+            "Je n'aurais jamais cru ça !",
+            "Je serais venu !"
+          ],
+          "itemId": "je-naurais-jamais-cru"
+        },
+        {
+          "id": "b2-u09-l1-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Elle aurait": "préféré rester.",
+            "Je serais": "parti avec elle.",
+            "Ils auraient": "eu peur.",
+            "Nous serions": "arrivés plus tôt."
+          },
+          "itemId": "ca-aurait-ete"
+        },
+        {
+          "id": "b2-u09-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the solution?",
+          "french": "On a passé trois heures à tout réécrire. Ça aurait été plus simple de demander.",
+          "answer": "Asking was easier",
+          "options": [
+            "Writing was easier",
+            "Nothing was easy",
+            "Asking was easier"
+          ],
+          "itemId": "ca-aurait-ete",
+          "audio": "assets/audio/b2/u09/on_a_passe_trois_heures_a_tout_reecrire_ca_aurait_ete_plus_simple_de.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Ailleurs",
+            "Autrement",
+            "Une carrière",
+            "Presque"
+          ],
+          "answer": "Une carrière",
+          "why": "The others say where or how.",
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Someone offers you a job on a boat, and you say yes. What do you do?",
+          "answer": "J'accepte.",
+          "options": [
+            "J'accepte.",
+            "Je refuse.",
+            "Je tombe."
+          ],
+          "itemId": "accepter"
+        },
+        {
+          "id": "b2-u09-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did he give up?",
+          "french": "Il avait une grande carrière devant lui, et il a tout quitté pour élever ses enfants.",
+          "answer": "His career",
+          "options": [
+            "His career",
+            "His children",
+            "His house"
+          ],
+          "itemId": "une-carriere",
+          "audio": "assets/audio/b2/u09/il_avait_une_grande_carriere_devant_lui_et_il_a_tout_quitte_pour.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e30",
+          "type": "fillGap",
+          "prompt": "Elle ___ venue si tu l'avais invitée.",
+          "answer": "serait",
+          "options": [
+            "aurait",
+            "sera",
+            "serait"
+          ],
+          "itemId": "je-serais-venu"
+        },
+        {
+          "id": "b2-u09-l1-e31",
+          "type": "buildSentence",
+          "english": "I would never have believed that he could sing.",
+          "tiles": [
+            "jamais",
+            "savait",
+            "n'aurais",
+            "chanter",
+            "cru",
+            "qu'il",
+            "je"
+          ],
+          "answer": "Je n'aurais jamais cru qu'il savait chanter.",
+          "itemId": "je-naurais-jamais-cru"
+        },
+        {
+          "id": "b2-u09-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'aurais voulais partir plus tôt.",
+          "answer": "J'aurais voulu partir plus tôt.",
+          "options": [
+            "veux",
+            "vouloir",
+            "voulu"
+          ],
+          "why": "After aurais, use the past form: voulu.",
+          "itemId": "jaurais-voulu"
+        },
+        {
+          "id": "b2-u09-l1-e33",
+          "type": "fillGap",
+          "prompt": "Avec les mêmes moyens, j'aurais fait ___.",
+          "answer": "autrement",
+          "options": [
+            "ailleurs",
+            "autrement",
+            "presque"
+          ],
+          "itemId": "autrement"
+        },
+        {
+          "id": "b2-u09-l1-e34",
+          "type": "translate",
+          "english": "I nearly missed my train.",
+          "answer": "J'ai failli rater mon train.",
+          "alsoCorrect": [
+            "J'ai failli manquer mon train."
+          ],
+          "itemId": "jai-failli"
+        },
+        {
+          "id": "b2-u09-l1-e35",
+          "type": "buildSentence",
+          "english": "In this fog, it looked like another planet. (use on)",
+          "tiles": [
+            "aurait",
+            "ce",
+            "dans",
+            "on",
+            "brouillard",
+            "autre",
+            "une",
+            "planète",
+            "dit"
+          ],
+          "answer": "Dans ce brouillard, on aurait dit une autre planète.",
+          "alsoCorrect": [
+            "On aurait dit une autre planète, dans ce brouillard."
+          ],
+          "itemId": "on-aurait-dit"
+        },
+        {
+          "id": "b2-u09-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils aurait accepté tout de suite.",
+          "answer": "Ils auraient accepté tout de suite.",
+          "options": [
+            "auront",
+            "aurais",
+            "auraient"
+          ],
+          "why": "Several people: ils auraient. It sounds the same.",
+          "itemId": "accepter"
+        },
+        {
+          "id": "b2-u09-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il n'y avait plus de place, alors on est allés ___.",
+          "answer": "ailleurs",
+          "options": [
+            "ailleurs",
+            "presque",
+            "autrement"
+          ],
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l1-e38",
+          "type": "buildSentence",
+          "english": "With a little luck, she would have had a fine career.",
+          "tiles": [
+            "une",
+            "belle",
+            "de",
+            "peu",
+            "aurait",
+            "avec",
+            "elle",
+            "un",
+            "carrière",
+            "chance",
+            "eu"
+          ],
+          "answer": "Avec un peu de chance, elle aurait eu une belle carrière.",
+          "alsoCorrect": [
+            "Elle aurait eu une belle carrière, avec un peu de chance."
+          ],
+          "itemId": "une-carriere"
+        },
+        {
+          "id": "b2-u09-l1-e39",
+          "type": "translate",
+          "english": "It would have been better.",
+          "answer": "Ça aurait été mieux.",
+          "alsoCorrect": [
+            "Ç'aurait été mieux.",
+            "Cela aurait été mieux."
+          ],
+          "itemId": "ca-aurait-ete"
+        },
+        {
+          "id": "b2-u09-l1-e40",
+          "type": "dictation",
+          "answer": "Je serais venu si j'avais pu.",
+          "itemId": "je-serais-venu",
+          "audio": "assets/audio/b2/u09/je_serais_venu_si_javais_pu.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aurais voulu naître à une autre époque.",
+          "itemId": "jaurais-voulu",
+          "audio": "assets/audio/b2/u09/jaurais_voulu_naitre_a_une_autre_epoque.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e42",
+          "type": "sayIt",
+          "english": "I would have come with pleasure.",
+          "answer": "Je serais venu avec plaisir.",
+          "alsoCorrect": [
+            "Je serais venue avec plaisir."
+          ],
+          "itemId": "je-serais-venu"
+        },
+        {
+          "id": "b2-u09-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai failli tout abandonner.",
+          "itemId": "jai-failli",
+          "audio": "assets/audio/b2/u09/jai_failli_tout_abandonner.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e44",
+          "type": "sayIt",
+          "english": "I'd never have believed it.",
+          "answer": "Je n'aurais jamais cru ça.",
+          "alsoCorrect": [
+            "Je ne l'aurais jamais cru.",
+            "J'aurais jamais cru ça."
+          ],
+          "itemId": "je-naurais-jamais-cru"
+        },
+        {
+          "id": "b2-u09-l1-e45",
+          "type": "sayIt",
+          "english": "I'd have done it differently.",
+          "answer": "J'aurais fait autrement.",
+          "alsoCorrect": [
+            "Je l'aurais fait autrement."
+          ],
+          "itemId": "autrement"
+        },
+        {
+          "id": "b2-u09-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On aurait dit deux enfants.",
+          "itemId": "on-aurait-dit",
+          "audio": "assets/audio/b2/u09/on_aurait_dit_deux_enfants.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e47",
+          "type": "sayIt",
+          "english": "It would have been simpler.",
+          "answer": "Ça aurait été plus simple.",
+          "alsoCorrect": [
+            "Ç'aurait été plus simple.",
+            "Cela aurait été plus simple."
+          ],
+          "itemId": "ca-aurait-ete"
+        },
+        {
+          "id": "b2-u09-l1-e48",
+          "type": "sayIt",
+          "english": "What would you have liked to be, in another life? Where would you have lived?",
+          "answer": "J'aurais voulu être… Je serais allé vivre…",
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l1-e49",
+          "type": "dictation",
+          "answer": "Il a accepté sans réfléchir.",
+          "itemId": "accepter",
+          "audio": "assets/audio/b2/u09/il_a_accepte_sans_reflechir.mp3"
+        },
+        {
+          "id": "b2-u09-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'est pas d'ici, et d'ailleurs, ça s'entend.\" What does \"d'ailleurs\" do here?",
+          "answer": "Adds a remark",
+          "options": [
+            "Names a place",
+            "Adds a remark",
+            "Asks a question"
+          ],
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurais voulu": "I would have liked",
+            "Je serais venu": "I would have come",
+            "Ça aurait été mieux": "It would have been better",
+            "On aurait dit…": "It looked like…",
+            "Autrement": "Differently",
+            "Accepter": "To accept",
+            "Une carrière": "A career",
+            "J'ai failli tomber": "I nearly fell"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u09-l2",
+      "title": "If I had known",
+      "topic": "A different past",
+      "outcome": "You can imagine another past with si and the plus-que-parfait.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "si-javais-su",
+          "type": "grammar",
+          "french": "Si j'avais su",
+          "english": "If I had known",
+          "verb": "savoir",
+          "pronunciation": "see zha-veh SEW",
+          "audio": "assets/audio/b2/u09/si_javais_su.mp3",
+          "note": "Si and the plus-que-parfait, then the conditionnel passé.",
+          "exampleFrench": "Si j'avais su, je serais resté.",
+          "exampleEnglish": "If I had known, I'd have stayed."
+        },
+        {
+          "id": "si-javais-pu",
+          "type": "grammar",
+          "french": "Si j'avais pu",
+          "english": "If I had been able to",
+          "verb": "pouvoir",
+          "pronunciation": "see zha-veh PEW",
+          "audio": "assets/audio/b2/u09/si_javais_pu.mp3",
+          "note": "From pouvoir: pu.",
+          "exampleFrench": "Si j'avais pu, je t'aurais aidé.",
+          "exampleEnglish": "If I'd been able to, I'd have helped you."
+        },
+        {
+          "id": "si-tu-etais-venu",
+          "type": "grammar",
+          "french": "Si tu étais venu",
+          "english": "If you had come",
+          "verb": "venir",
+          "pronunciation": "see tew ay-teh vuh-NEW",
+          "audio": "assets/audio/b2/u09/si_tu_etais_venu.mp3",
+          "note": "Être verbs keep être: si tu étais venu, si elle était restée.",
+          "exampleFrench": "Si tu étais venu, tu aurais compris.",
+          "exampleEnglish": "If you had come, you'd have understood."
+        },
+        {
+          "id": "sans-toi",
+          "type": "phrase",
+          "french": "Sans toi, j'aurais abandonné",
+          "english": "Without you, I'd have given up",
+          "verb": "abandonner",
+          "pronunciation": "sahn TWAH zhoh-reh za-bahn-do-NAY",
+          "audio": "assets/audio/b2/u09/sans_toi_jaurais_abandonne.mp3",
+          "note": "Sans and a person can replace the whole si part.",
+          "exampleFrench": "Sans toi, j'aurais abandonné.",
+          "exampleEnglish": "Without you, I'd have given up."
+        },
+        {
+          "id": "laisser-tomber",
+          "type": "word",
+          "french": "Laisser tomber",
+          "english": "To drop it / To give up",
+          "verb": "laisser",
+          "pronunciation": "leh-say tohn-BAY",
+          "audio": "assets/audio/b2/u09/laisser_tomber.mp3",
+          "note": "Familiar. Laisse tomber ! is \"Never mind!\"",
+          "exampleFrench": "J'ai laissé tomber le piano.",
+          "exampleEnglish": "I gave up the piano."
+        },
+        {
+          "id": "le-destin",
+          "type": "word",
+          "french": "Le destin",
+          "english": "Fate",
+          "pronunciation": "luh dess-TAN",
+          "audio": "assets/audio/b2/u09/le_destin.mp3",
+          "note": "Some believe in it, others prefer le hasard.",
+          "exampleFrench": "C'était le destin.",
+          "exampleEnglish": "It was fate."
+        },
+        {
+          "id": "rater-une-occasion",
+          "type": "phrase",
+          "french": "Rater une occasion",
+          "english": "To miss an opportunity",
+          "verb": "rater",
+          "pronunciation": "ra-TAY ewn no-ka-ZYOHN",
+          "audio": "assets/audio/b2/u09/rater_une_occasion.mp3",
+          "note": "Also: laisser passer sa chance.",
+          "exampleFrench": "J'ai raté une belle occasion.",
+          "exampleEnglish": "I missed a great opportunity."
+        },
+        {
+          "id": "a-temps",
+          "type": "phrase",
+          "french": "À temps",
+          "english": "In time",
+          "pronunciation": "ah TAHN",
+          "audio": "assets/audio/b2/u09/a_temps.mp3",
+          "note": "Not late. À l'heure is on time, exactly.",
+          "exampleFrench": "L'ambulance est arrivée à temps.",
+          "exampleEnglish": "The ambulance arrived in time."
+        },
+        {
+          "id": "empecher",
+          "type": "word",
+          "french": "Empêcher",
+          "english": "To prevent",
+          "verb": "empêcher",
+          "pronunciation": "ahn-peh-SHAY",
+          "audio": "assets/audio/b2/u09/empecher.mp3",
+          "note": "Empêcher quelqu'un de faire quelque chose. N'empêche ! is \"Even so!\"",
+          "exampleFrench": "Rien n'aurait pu l'empêcher.",
+          "exampleEnglish": "Nothing could have prevented it."
+        },
+        {
+          "id": "agir",
+          "type": "word",
+          "french": "Agir",
+          "english": "To act",
+          "verb": "agir",
+          "pronunciation": "a-ZHEER",
+          "audio": "assets/audio/b2/u09/agir.mp3",
+          "note": "Like finir: j'agis. Il s'agit de… means \"it's about…\"",
+          "exampleFrench": "Il fallait agir plus tôt.",
+          "exampleEnglish": "We should have acted sooner."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u09-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurais voulu": "I would have liked",
+            "Autrement": "Differently",
+            "Accepter": "To accept",
+            "J'ai failli tomber": "I nearly fell",
+            "On aurait dit…": "It looked like…",
+            "Une critique": "A review"
+          }
+        },
+        {
+          "id": "b2-u09-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he say about his evening?",
+          "french": "La soirée était si calme qu'on aurait dit un dimanche.",
+          "answer": "It felt like a Sunday",
+          "options": [
+            "It was a Sunday",
+            "It was noisy",
+            "It felt like a Sunday"
+          ],
+          "itemId": "on-aurait-dit",
+          "audio": "assets/audio/b2/u09/la_soiree_etait_si_calme_quon_aurait_dit_un_dimanche.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je serais aller vivre ailleurs.",
+          "answer": "Je serais allé vivre ailleurs.",
+          "options": [
+            "allé",
+            "allez",
+            "allais"
+          ],
+          "why": "After serais, use the past form: allé. It sounds the same.",
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Si j'avais su, je serais resté chez moi.\" Did the person go out?",
+          "answer": "Yes, and regrets it",
+          "options": [
+            "Yes, and regrets it",
+            "No, they stayed at home"
+          ],
+          "itemId": "si-javais-su"
+        },
+        {
+          "id": "b2-u09-l2-e5",
+          "type": "wordCard",
+          "itemId": "si-javais-su"
+        },
+        {
+          "id": "b2-u09-l2-e6",
+          "type": "shadowing",
+          "french": "Si j'avais su",
+          "itemId": "si-javais-su",
+          "audio": "assets/audio/b2/u09/si_javais_su.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e7",
+          "type": "wordCard",
+          "itemId": "si-javais-pu"
+        },
+        {
+          "id": "b2-u09-l2-e8",
+          "type": "wordCard",
+          "itemId": "si-tu-etais-venu"
+        },
+        {
+          "id": "b2-u09-l2-e9",
+          "type": "shadowing",
+          "french": "Si tu étais venu",
+          "itemId": "si-tu-etais-venu",
+          "audio": "assets/audio/b2/u09/si_tu_etais_venu.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e10",
+          "type": "wordCard",
+          "itemId": "sans-toi"
+        },
+        {
+          "id": "b2-u09-l2-e11",
+          "type": "wordCard",
+          "itemId": "laisser-tomber"
+        },
+        {
+          "id": "b2-u09-l2-e12",
+          "type": "shadowing",
+          "french": "Laisser tomber",
+          "itemId": "laisser-tomber",
+          "audio": "assets/audio/b2/u09/laisser_tomber.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e13",
+          "type": "wordCard",
+          "itemId": "le-destin"
+        },
+        {
+          "id": "b2-u09-l2-e14",
+          "type": "wordCard",
+          "itemId": "rater-une-occasion"
+        },
+        {
+          "id": "b2-u09-l2-e15",
+          "type": "shadowing",
+          "french": "Rater une occasion",
+          "itemId": "rater-une-occasion",
+          "audio": "assets/audio/b2/u09/rater_une_occasion.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e16",
+          "type": "wordCard",
+          "itemId": "a-temps"
+        },
+        {
+          "id": "b2-u09-l2-e17",
+          "type": "wordCard",
+          "itemId": "empecher"
+        },
+        {
+          "id": "b2-u09-l2-e18",
+          "type": "shadowing",
+          "french": "Empêcher",
+          "itemId": "empecher",
+          "audio": "assets/audio/b2/u09/empecher.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e19",
+          "type": "wordCard",
+          "itemId": "agir"
+        },
+        {
+          "id": "b2-u09-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why didn't she help?",
+          "french": "Si j'avais pu, je t'aurais prêté l'argent, mais je n'avais rien non plus.",
+          "answer": "She had no money either",
+          "options": [
+            "She didn't know",
+            "She had no money either",
+            "She didn't want to"
+          ],
+          "itemId": "si-javais-pu",
+          "audio": "assets/audio/b2/u09/si_javais_pu_je_taurais_prete_largent_mais_je_navais_rien_non_plus.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Si j'avais su": "If I had known",
+            "Le destin": "Fate",
+            "À temps": "In time",
+            "Empêcher": "To prevent",
+            "Agir": "To act"
+          }
+        },
+        {
+          "id": "b2-u09-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Sans toi, j'aurais abandonné.\" Did the person give up?",
+          "answer": "No, thanks to the friend",
+          "options": [
+            "No, thanks to the friend",
+            "Yes, because of the friend"
+          ],
+          "itemId": "sans-toi"
+        },
+        {
+          "id": "b2-u09-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the doctors say?",
+          "french": "Une heure de plus, et c'était trop tard. Heureusement, vous êtes arrivés à temps.",
+          "answer": "They came early enough",
+          "options": [
+            "They came for nothing",
+            "They came early enough",
+            "They came too late"
+          ],
+          "itemId": "a-temps",
+          "audio": "assets/audio/b2/u09/une_heure_de_plus_et_cetait_trop_tard_heureusement_vous_etes_arrives.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Your friend is trying to explain a joke for the third time. What do they finally say?",
+          "answer": "Laisse tomber !",
+          "options": [
+            "Il faut agir !",
+            "Laisse tomber !",
+            "C'est le destin !"
+          ],
+          "itemId": "laisser-tomber"
+        },
+        {
+          "id": "b2-u09-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Si tu étais venu,": "on se serait bien amusés.",
+            "Si j'avais eu de l'argent,": "je l'aurais acheté.",
+            "S'il avait plu,": "on serait restés à la maison."
+          },
+          "itemId": "si-tu-etais-venu"
+        },
+        {
+          "id": "b2-u09-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he regret?",
+          "french": "On m'avait proposé un poste à Tokyo. J'ai dit non. J'ai raté l'occasion de ma vie.",
+          "answer": "Refusing a job",
+          "options": [
+            "Refusing a job",
+            "Living in Tokyo",
+            "Losing money"
+          ],
+          "itemId": "rater-une-occasion",
+          "audio": "assets/audio/b2/u09/on_mavait_propose_un_poste_a_tokyo_jai_dit_non_jai_rate_loccasion_de.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Laisser tomber",
+            "Agir",
+            "Empêcher",
+            "Le destin"
+          ],
+          "answer": "Le destin",
+          "why": "The others are verbs.",
+          "itemId": "le-destin"
+        },
+        {
+          "id": "b2-u09-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je l'ai empêchée de sauter.\" Did she jump?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "empecher"
+        },
+        {
+          "id": "b2-u09-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she want people to do?",
+          "french": "On a assez parlé. Maintenant, il est temps d'agir.",
+          "answer": "Do something",
+          "options": [
+            "Do something",
+            "Talk more",
+            "Go home"
+          ],
+          "itemId": "agir",
+          "audio": "assets/audio/b2/u09/on_a_assez_parle_maintenant_il_est_temps_dagir.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e30",
+          "type": "fillGap",
+          "prompt": "Si j'___ su, je n'aurais rien dit.",
+          "answer": "avais",
+          "options": [
+            "aurais",
+            "avais",
+            "étais"
+          ],
+          "itemId": "si-javais-su"
+        },
+        {
+          "id": "b2-u09-l2-e31",
+          "type": "buildSentence",
+          "english": "If you had come, you would have met my sister. (to a friend)",
+          "tiles": [
+            "ma",
+            "rencontré",
+            "tu",
+            "sœur",
+            "aurais",
+            "si",
+            "étais",
+            "venu",
+            "tu"
+          ],
+          "answer": "Si tu étais venu, tu aurais rencontré ma sœur.",
+          "alsoCorrect": [
+            "Tu aurais rencontré ma sœur si tu étais venu."
+          ],
+          "itemId": "si-tu-etais-venu"
+        },
+        {
+          "id": "b2-u09-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Si on aurait pu, on t'aurait aidé.",
+          "answer": "Si on avait pu, on t'aurait aidé.",
+          "options": [
+            "était",
+            "avait",
+            "aura"
+          ],
+          "why": "After si, never the conditional: si on avait pu.",
+          "itemId": "si-javais-pu"
+        },
+        {
+          "id": "b2-u09-l2-e33",
+          "type": "fillGap",
+          "prompt": "Elle a laissé ___ ses études pour voyager.",
+          "answer": "tomber",
+          "options": [
+            "empêcher",
+            "agir",
+            "tomber"
+          ],
+          "itemId": "laisser-tomber"
+        },
+        {
+          "id": "b2-u09-l2-e34",
+          "type": "translate",
+          "english": "Without you, I'd have given up. (to a friend, use abandonner)",
+          "answer": "Sans toi, j'aurais abandonné.",
+          "itemId": "sans-toi"
+        },
+        {
+          "id": "b2-u09-l2-e35",
+          "type": "buildSentence",
+          "english": "We arrived just in time to say goodbye to her.",
+          "tiles": [
+            "nous",
+            "revoir",
+            "lui",
+            "sommes",
+            "au",
+            "pour",
+            "juste",
+            "à",
+            "arrivés",
+            "dire",
+            "temps"
+          ],
+          "answer": "Nous sommes arrivés juste à temps pour lui dire au revoir.",
+          "itemId": "a-temps"
+        },
+        {
+          "id": "b2-u09-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Rien ne m'empêchera à partir.",
+          "answer": "Rien ne m'empêchera de partir.",
+          "options": [
+            "pour",
+            "de",
+            "que"
+          ],
+          "why": "The phrase is empêcher quelqu'un de.",
+          "itemId": "empecher"
+        },
+        {
+          "id": "b2-u09-l2-e37",
+          "type": "fillGap",
+          "prompt": "On ne se connaissait pas, et on s'est assis côte à côte : c'était le ___.",
+          "answer": "destin",
+          "options": [
+            "destin",
+            "défaut",
+            "temps"
+          ],
+          "itemId": "le-destin"
+        },
+        {
+          "id": "b2-u09-l2-e38",
+          "type": "buildSentence",
+          "english": "I don't want to miss this opportunity.",
+          "tiles": [
+            "cette",
+            "occasion",
+            "veux",
+            "ne",
+            "pas",
+            "je",
+            "rater"
+          ],
+          "answer": "Je ne veux pas rater cette occasion.",
+          "itemId": "rater-une-occasion"
+        },
+        {
+          "id": "b2-u09-l2-e39",
+          "type": "translate",
+          "english": "We must act now. (use il faut)",
+          "answer": "Il faut agir maintenant.",
+          "itemId": "agir"
+        },
+        {
+          "id": "b2-u09-l2-e40",
+          "type": "dictation",
+          "answer": "Si j'avais su, j'aurais agi autrement.",
+          "itemId": "agir",
+          "audio": "assets/audio/b2/u09/si_javais_su_jaurais_agi_autrement.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Si tu étais venue, tout aurait été différent.",
+          "itemId": "si-tu-etais-venu",
+          "audio": "assets/audio/b2/u09/si_tu_etais_venue_tout_aurait_ete_different.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e42",
+          "type": "sayIt",
+          "english": "If I had known…",
+          "answer": "Si j'avais su…",
+          "itemId": "si-javais-su"
+        },
+        {
+          "id": "b2-u09-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Sans vous, nous aurions tout perdu.",
+          "itemId": "sans-toi",
+          "audio": "assets/audio/b2/u09/sans_vous_nous_aurions_tout_perdu.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e44",
+          "type": "sayIt",
+          "english": "Never mind! (to a friend, use laisser)",
+          "answer": "Laisse tomber !",
+          "itemId": "laisser-tomber"
+        },
+        {
+          "id": "b2-u09-l2-e45",
+          "type": "sayIt",
+          "english": "I missed a great opportunity.",
+          "answer": "J'ai raté une belle occasion.",
+          "alsoCorrect": [
+            "J'ai raté une super occasion.",
+            "J'ai raté une bonne occasion."
+          ],
+          "itemId": "rater-une-occasion"
+        },
+        {
+          "id": "b2-u09-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne crois pas au destin.",
+          "itemId": "le-destin",
+          "audio": "assets/audio/b2/u09/je_ne_crois_pas_au_destin.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e47",
+          "type": "sayIt",
+          "english": "If I had been able to, I'd have helped you. (to a friend)",
+          "answer": "Si j'avais pu, je t'aurais aidé.",
+          "alsoCorrect": [
+            "Si j'avais pu, je t'aurais aidée.",
+            "Je t'aurais aidé si j'avais pu."
+          ],
+          "itemId": "si-javais-pu"
+        },
+        {
+          "id": "b2-u09-l2-e48",
+          "type": "sayIt",
+          "english": "Think of a small choice that changed your life. What would have happened otherwise?",
+          "answer": "Si je n'avais pas…, je n'aurais jamais…",
+          "itemId": "empecher"
+        },
+        {
+          "id": "b2-u09-l2-e49",
+          "type": "dictation",
+          "answer": "Le médecin est arrivé juste à temps.",
+          "itemId": "a-temps",
+          "audio": "assets/audio/b2/u09/le_medecin_est_arrive_juste_a_temps.mp3"
+        },
+        {
+          "id": "b2-u09-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il s'agit d'un malentendu.\" What does it mean?",
+          "answer": "It's a misunderstanding",
+          "options": [
+            "It's a misunderstanding",
+            "Someone must act",
+            "He's acting"
+          ],
+          "itemId": "agir"
+        },
+        {
+          "id": "b2-u09-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Sans toi, j'aurais abandonné": "Without you, I'd have given up",
+            "Si j'avais pu": "If I had been able to",
+            "Si tu étais venu": "If you had come",
+            "Laisser tomber": "To drop it, to give up",
+            "Le destin": "Fate",
+            "Rater une occasion": "To miss an opportunity",
+            "Empêcher": "To prevent",
+            "À temps": "In time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u09-l3",
+      "title": "I should have",
+      "topic": "Regrets and reproaches",
+      "outcome": "You can say what you or someone else should have done.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jaurais-du",
+          "type": "grammar",
+          "french": "J'aurais dû",
+          "english": "I should have",
+          "verb": "devoir",
+          "pronunciation": "zhoh-reh DEW",
+          "audio": "assets/audio/b2/u09/jaurais_du.mp3",
+          "note": "Devoir in the conditionnel passé, then a whole verb. Dû has a hat.",
+          "exampleFrench": "J'aurais dû t'écouter.",
+          "exampleEnglish": "I should have listened to you."
+        },
+        {
+          "id": "tu-aurais-pu",
+          "type": "grammar",
+          "french": "Tu aurais pu",
+          "english": "You could have",
+          "verb": "pouvoir",
+          "pronunciation": "tew oh-reh PEW",
+          "audio": "assets/audio/b2/u09/tu_aurais_pu.mp3",
+          "note": "A reproach, or a chance missed. Tone does the rest.",
+          "exampleFrench": "Tu aurais pu m'appeler !",
+          "exampleEnglish": "You could have called me!"
+        },
+        {
+          "id": "il-aurait-fallu",
+          "type": "grammar",
+          "french": "Il aurait fallu",
+          "english": "It would have been necessary to / We should have",
+          "verb": "falloir",
+          "pronunciation": "eel oh-reh fa-LEW",
+          "audio": "assets/audio/b2/u09/il_aurait_fallu.mp3",
+          "note": "From il faut.",
+          "exampleFrench": "Il aurait fallu partir plus tôt.",
+          "exampleEnglish": "We should have left earlier."
+        },
+        {
+          "id": "regretter-de",
+          "type": "phrase",
+          "french": "Regretter de",
+          "english": "To regret",
+          "verb": "regretter",
+          "pronunciation": "ruh-greh-TAY duh",
+          "audio": "assets/audio/b2/u09/regretter_de.mp3",
+          "note": "For something done: regretter d'avoir fait. Je ne regrette rien, sang Édith Piaf.",
+          "exampleFrench": "Je regrette de lui avoir menti.",
+          "exampleEnglish": "I regret lying to him."
+        },
+        {
+          "id": "sen-vouloir",
+          "type": "phrase",
+          "french": "S'en vouloir",
+          "english": "To blame oneself",
+          "verb": "s'en vouloir",
+          "pronunciation": "sahn voo-LWAR",
+          "audio": "assets/audio/b2/u09/sen_vouloir.mp3",
+          "note": "Je m'en veux: I'm angry with myself.",
+          "exampleFrench": "Je m'en veux de ne pas avoir appelé.",
+          "exampleEnglish": "I'm angry with myself for not calling."
+        },
+        {
+          "id": "un-remords",
+          "type": "word",
+          "french": "Un remords",
+          "english": "Remorse",
+          "pronunciation": "uhn ruh-MOR",
+          "audio": "assets/audio/b2/u09/un_remords.mp3",
+          "note": "You feel it for what you did. Un regret is for what you didn't do, says the proverb.",
+          "exampleFrench": "Il est rongé par les remords.",
+          "exampleEnglish": "He's eaten up with remorse."
+        },
+        {
+          "id": "se-rattraper",
+          "type": "word",
+          "french": "Se rattraper",
+          "english": "To make up for it",
+          "verb": "se rattraper",
+          "pronunciation": "suh ra-tra-PAY",
+          "audio": "assets/audio/b2/u09/se_rattraper.mp3",
+          "note": "Also to catch up on work, or to catch your balance.",
+          "exampleFrench": "Laisse-moi me rattraper.",
+          "exampleEnglish": "Let me make up for it."
+        },
+        {
+          "id": "decevoir",
+          "type": "word",
+          "french": "Décevoir",
+          "english": "To disappoint",
+          "verb": "décevoir",
+          "pronunciation": "day-suh-VWAR",
+          "audio": "assets/audio/b2/u09/decevoir.mp3",
+          "note": "Like recevoir: je déçois, j'ai déçu.",
+          "exampleFrench": "Je ne voulais pas te décevoir.",
+          "exampleEnglish": "I didn't want to disappoint you."
+        },
+        {
+          "id": "une-betise",
+          "type": "word",
+          "french": "Une bêtise",
+          "english": "A silly thing / A mistake",
+          "pronunciation": "ewn beh-TEEZ",
+          "audio": "assets/audio/b2/u09/une_betise.mp3",
+          "note": "Faire une bêtise, dire des bêtises.",
+          "exampleFrench": "J'ai fait une grosse bêtise.",
+          "exampleEnglish": "I did something really stupid."
+        },
+        {
+          "id": "tant-pis",
+          "type": "phrase",
+          "french": "Tant pis",
+          "english": "Never mind / Too bad",
+          "pronunciation": "tahn PEE",
+          "audio": "assets/audio/b2/u09/tant_pis.mp3",
+          "note": "The opposite: tant mieux, so much the better.",
+          "exampleFrench": "Tant pis, on ira demain.",
+          "exampleEnglish": "Never mind, we'll go tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u09-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Si j'avais su": "If I had known",
+            "Empêcher": "To prevent",
+            "Agir": "To act",
+            "À temps": "In time",
+            "Laisser tomber": "To drop it, to give up",
+            "Convaincant": "Convincing"
+          }
+        },
+        {
+          "id": "b2-u09-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What saved him?",
+          "french": "Sans ma voisine, qui a appelé les pompiers, je ne serais plus là pour vous parler.",
+          "answer": "His neighbour's call",
+          "options": [
+            "His dog",
+            "His neighbour's call",
+            "Luck alone"
+          ],
+          "itemId": "sans-toi",
+          "audio": "assets/audio/b2/u09/sans_ma_voisine_qui_a_appele_les_pompiers_je_ne_serais_plus_la_pour.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "S'il était arriver plus tôt, il nous aurait vus.",
+          "answer": "S'il était arrivé plus tôt, il nous aurait vus.",
+          "options": [
+            "arrivait",
+            "arrivé",
+            "arrive"
+          ],
+          "why": "After était, use the past form: arrivé. It sounds the same.",
+          "itemId": "si-tu-etais-venu"
+        },
+        {
+          "id": "b2-u09-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'aurais dû prendre un parapluie !\" What is the weather like?",
+          "answer": "It's raining",
+          "options": [
+            "It's raining",
+            "It's sunny"
+          ],
+          "itemId": "jaurais-du"
+        },
+        {
+          "id": "b2-u09-l3-e5",
+          "type": "wordCard",
+          "itemId": "jaurais-du"
+        },
+        {
+          "id": "b2-u09-l3-e6",
+          "type": "shadowing",
+          "french": "J'aurais dû",
+          "itemId": "jaurais-du",
+          "audio": "assets/audio/b2/u09/jaurais_du.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e7",
+          "type": "wordCard",
+          "itemId": "tu-aurais-pu"
+        },
+        {
+          "id": "b2-u09-l3-e8",
+          "type": "wordCard",
+          "itemId": "il-aurait-fallu"
+        },
+        {
+          "id": "b2-u09-l3-e9",
+          "type": "shadowing",
+          "french": "Il aurait fallu",
+          "itemId": "il-aurait-fallu",
+          "audio": "assets/audio/b2/u09/il_aurait_fallu.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e10",
+          "type": "wordCard",
+          "itemId": "regretter-de"
+        },
+        {
+          "id": "b2-u09-l3-e11",
+          "type": "wordCard",
+          "itemId": "sen-vouloir"
+        },
+        {
+          "id": "b2-u09-l3-e12",
+          "type": "shadowing",
+          "french": "S'en vouloir",
+          "itemId": "sen-vouloir",
+          "audio": "assets/audio/b2/u09/sen_vouloir.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e13",
+          "type": "wordCard",
+          "itemId": "un-remords"
+        },
+        {
+          "id": "b2-u09-l3-e14",
+          "type": "wordCard",
+          "itemId": "se-rattraper"
+        },
+        {
+          "id": "b2-u09-l3-e15",
+          "type": "shadowing",
+          "french": "Se rattraper",
+          "itemId": "se-rattraper",
+          "audio": "assets/audio/b2/u09/se_rattraper.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e16",
+          "type": "wordCard",
+          "itemId": "decevoir"
+        },
+        {
+          "id": "b2-u09-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-betise"
+        },
+        {
+          "id": "b2-u09-l3-e18",
+          "type": "shadowing",
+          "french": "Une bêtise",
+          "itemId": "une-betise",
+          "audio": "assets/audio/b2/u09/une_betise.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e19",
+          "type": "wordCard",
+          "itemId": "tant-pis"
+        },
+        {
+          "id": "b2-u09-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he regret?",
+          "french": "Je regrette de ne pas avoir appris à nager quand j'étais petit.",
+          "answer": "Not learning to swim",
+          "options": [
+            "Not learning to swim",
+            "Swimming too far",
+            "Being small"
+          ],
+          "itemId": "regretter-de",
+          "audio": "assets/audio/b2/u09/je_regrette_de_ne_pas_avoir_appris_a_nager_quand_jetais_petit.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'aurais dû": "I should have",
+            "Un remords": "Remorse",
+            "Se rattraper": "To make up for it",
+            "Décevoir": "To disappoint",
+            "Tant pis": "Never mind, too bad"
+          }
+        },
+        {
+          "id": "b2-u09-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Your friend arrives two hours late and hasn't called. What do you say?",
+          "answer": "Tu aurais pu m'appeler !",
+          "options": [
+            "Je m'en veux !",
+            "Tant mieux !",
+            "Tu aurais pu m'appeler !"
+          ],
+          "itemId": "tu-aurais-pu"
+        },
+        {
+          "id": "b2-u09-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why is she angry with herself?",
+          "french": "Je m'en veux tellement : elle m'avait demandé de l'aide, et je n'ai pas vu que c'était grave.",
+          "answer": "She missed a call for help",
+          "options": [
+            "She lost her phone",
+            "She missed a call for help",
+            "She asked for help"
+          ],
+          "itemId": "sen-vouloir",
+          "audio": "assets/audio/b2/u09/je_men_veux_tellement_elle_mavait_demande_de_laide_et_je_nai_pas_vu.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "The museum is closed on Tuesdays, and it's Tuesday. You stay calm. What do you say?",
+          "answer": "Tant pis !",
+          "options": [
+            "Quel remords !",
+            "Quelle bêtise !",
+            "Tant pis !"
+          ],
+          "itemId": "tant-pis"
+        },
+        {
+          "id": "b2-u09-l3-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Il aurait fallu": "réserver avant.",
+            "Je regrette": "de l'avoir vendu.",
+            "Laisse-moi": "me rattraper."
+          },
+          "itemId": "il-aurait-fallu"
+        },
+        {
+          "id": "b2-u09-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What did the child do?",
+          "french": "Qui a dessiné sur le mur ? Allez, dis-moi, tu as fait une bêtise ?",
+          "answer": "Drew on the wall",
+          "options": [
+            "Drew on the wall",
+            "Told a joke",
+            "Broke a glass"
+          ],
+          "itemId": "une-betise",
+          "audio": "assets/audio/b2/u09/qui_a_dessine_sur_le_mur_allez_dis_moi_tu_as_fait_une_betise.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un remords",
+            "Se rattraper",
+            "Décevoir",
+            "Regretter"
+          ],
+          "answer": "Un remords",
+          "why": "The others are verbs.",
+          "itemId": "un-remords"
+        },
+        {
+          "id": "b2-u09-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai oublié ton anniversaire. Ce soir, je t'emmène au restaurant !\" What is this friend doing?",
+          "answer": "Il se rattrape.",
+          "options": [
+            "Il s'en va.",
+            "Il te déçoit.",
+            "Il se rattrape."
+          ],
+          "itemId": "se-rattraper"
+        },
+        {
+          "id": "b2-u09-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why did he say nothing?",
+          "french": "Je ne t'ai rien dit pour l'examen, parce que j'avais peur de te décevoir.",
+          "answer": "He was afraid to disappoint",
+          "options": [
+            "He was afraid to disappoint",
+            "He had passed",
+            "He had forgotten"
+          ],
+          "itemId": "decevoir",
+          "audio": "assets/audio/b2/u09/je_ne_tai_rien_dit_pour_lexamen_parce_que_javais_peur_de_te_decevoir.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e30",
+          "type": "fillGap",
+          "prompt": "J'aurais ___ réfléchir avant de parler.",
+          "answer": "dû",
+          "options": [
+            "dû",
+            "doit",
+            "devais"
+          ],
+          "itemId": "jaurais-du"
+        },
+        {
+          "id": "b2-u09-l3-e31",
+          "type": "buildSentence",
+          "english": "You could have told me the truth from the start. (to a friend)",
+          "tiles": [
+            "le",
+            "tu",
+            "la",
+            "début",
+            "dire",
+            "me",
+            "aurais",
+            "pu",
+            "dès",
+            "vérité"
+          ],
+          "answer": "Tu aurais pu me dire la vérité dès le début.",
+          "alsoCorrect": [
+            "Dès le début, tu aurais pu me dire la vérité."
+          ],
+          "itemId": "tu-aurais-pu"
+        },
+        {
+          "id": "b2-u09-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu aurais dû fermé la porte.",
+          "answer": "Tu aurais dû fermer la porte.",
+          "options": [
+            "ferme",
+            "fermes",
+            "fermer"
+          ],
+          "why": "After dû, the verb stays whole: fermer. It sounds the same.",
+          "itemId": "jaurais-du"
+        },
+        {
+          "id": "b2-u09-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je regrette ___ lui avoir menti.",
+          "answer": "de",
+          "options": [
+            "pour",
+            "de",
+            "à"
+          ],
+          "itemId": "regretter-de"
+        },
+        {
+          "id": "b2-u09-l3-e34",
+          "type": "translate",
+          "english": "Never mind, we'll go tomorrow. (casual)",
+          "answer": "Tant pis, on ira demain.",
+          "alsoCorrect": [
+            "Tant pis, on y va demain.",
+            "Tant pis, on ira demain !"
+          ],
+          "itemId": "tant-pis"
+        },
+        {
+          "id": "b2-u09-l3-e35",
+          "type": "buildSentence",
+          "english": "I'm angry with myself for shouting at the children.",
+          "tiles": [
+            "je",
+            "m'en",
+            "veux",
+            "crié",
+            "d'avoir",
+            "enfants",
+            "les",
+            "sur"
+          ],
+          "answer": "Je m'en veux d'avoir crié sur les enfants.",
+          "itemId": "sen-vouloir"
+        },
+        {
+          "id": "b2-u09-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Tu ne m'as jamais décevoir.",
+          "answer": "Tu ne m'as jamais déçu.",
+          "options": [
+            "déçois",
+            "déçu",
+            "déçoit"
+          ],
+          "why": "After as, use the past form: déçu.",
+          "itemId": "decevoir"
+        },
+        {
+          "id": "b2-u09-l3-e37",
+          "type": "fillGap",
+          "prompt": "Il aurait ___ prévenir tout le monde.",
+          "answer": "fallu",
+          "options": [
+            "fallu",
+            "falloir",
+            "faut"
+          ],
+          "itemId": "il-aurait-fallu"
+        },
+        {
+          "id": "b2-u09-l3-e38",
+          "type": "buildSentence",
+          "english": "I did something stupid, and I'd like to make up for it.",
+          "tiles": [
+            "j'aimerais",
+            "j'ai",
+            "bêtise",
+            "et",
+            "rattraper",
+            "me",
+            "une",
+            "fait"
+          ],
+          "answer": "J'ai fait une bêtise, et j'aimerais me rattraper.",
+          "itemId": "se-rattraper"
+        },
+        {
+          "id": "b2-u09-l3-e39",
+          "type": "translate",
+          "english": "I don't want to disappoint you. (to a friend)",
+          "answer": "Je ne veux pas te décevoir.",
+          "alsoCorrect": [
+            "Je veux pas te décevoir."
+          ],
+          "itemId": "decevoir"
+        },
+        {
+          "id": "b2-u09-l3-e40",
+          "type": "dictation",
+          "answer": "Mieux vaut des remords que des regrets.",
+          "itemId": "un-remords",
+          "audio": "assets/audio/b2/u09/mieux_vaut_des_remords_que_des_regrets.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aurais dû t'écouter, comme toujours.",
+          "itemId": "jaurais-du",
+          "audio": "assets/audio/b2/u09/jaurais_du_tecouter_comme_toujours.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e42",
+          "type": "sayIt",
+          "english": "You could have called me! (to a friend)",
+          "answer": "Tu aurais pu m'appeler !",
+          "alsoCorrect": [
+            "T'aurais pu m'appeler !"
+          ],
+          "itemId": "tu-aurais-pu"
+        },
+        {
+          "id": "b2-u09-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il aurait fallu agir tout de suite.",
+          "itemId": "il-aurait-fallu",
+          "audio": "assets/audio/b2/u09/il_aurait_fallu_agir_tout_de_suite.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e44",
+          "type": "sayIt",
+          "english": "I did something really stupid. (use bêtise)",
+          "answer": "J'ai fait une grosse bêtise.",
+          "alsoCorrect": [
+            "J'ai fait une énorme bêtise.",
+            "J'ai fait une vraie bêtise."
+          ],
+          "itemId": "une-betise"
+        },
+        {
+          "id": "b2-u09-l3-e45",
+          "type": "sayIt",
+          "english": "I'm angry with myself.",
+          "answer": "Je m'en veux.",
+          "itemId": "sen-vouloir"
+        },
+        {
+          "id": "b2-u09-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle ne regrette pas d'avoir essayé.",
+          "itemId": "regretter-de",
+          "audio": "assets/audio/b2/u09/elle_ne_regrette_pas_davoir_essaye.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e47",
+          "type": "sayIt",
+          "english": "Let me make up for it. (to a friend)",
+          "answer": "Laisse-moi me rattraper.",
+          "itemId": "se-rattraper"
+        },
+        {
+          "id": "b2-u09-l3-e48",
+          "type": "sayIt",
+          "english": "Tell a regret, and what you should have done instead. How could you make up for it?",
+          "answer": "Je regrette de… J'aurais dû…",
+          "itemId": "un-remords"
+        },
+        {
+          "id": "b2-u09-l3-e49",
+          "type": "dictation",
+          "answer": "On s'est trompés de jour, tant pis !",
+          "itemId": "tant-pis",
+          "audio": "assets/audio/b2/u09/on_sest_trompes_de_jour_tant_pis.mp3"
+        },
+        {
+          "id": "b2-u09-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Arrête de dire des bêtises !\" What should the person stop?",
+          "answer": "Talking nonsense",
+          "options": [
+            "Working",
+            "Breaking things",
+            "Talking nonsense"
+          ],
+          "itemId": "une-betise"
+        },
+        {
+          "id": "b2-u09-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurais dû": "I should have",
+            "Tu aurais pu": "You could have",
+            "Il aurait fallu": "We should have",
+            "Regretter de": "To regret",
+            "S'en vouloir": "To blame oneself",
+            "Se rattraper": "To make up for it",
+            "Décevoir": "To disappoint",
+            "Une bêtise": "A silly thing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u09-l4",
+      "title": "It's never too late",
+      "topic": "Moving on",
+      "outcome": "You can comfort someone and talk about what you have learnt.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-ny-a-pas-de-mal",
+          "type": "phrase",
+          "french": "Il n'y a pas de mal",
+          "english": "No harm done",
+          "pronunciation": "eel nya pah duh MAL",
+          "audio": "assets/audio/b2/u09/il_ny_a_pas_de_mal.mp3",
+          "note": "After someone says sorry. Also: ce n'est rien.",
+          "exampleFrench": "Ne t'excuse pas, il n'y a pas de mal.",
+          "exampleEnglish": "Don't apologise, no harm done."
+        },
+        {
+          "id": "parfait",
+          "type": "word",
+          "french": "Parfait",
+          "english": "Perfect",
+          "pronunciation": "par-FEH",
+          "audio": "assets/audio/b2/u09/parfait.mp3",
+          "note": "A woman: parfaite, and you hear the t. C'est parfait !",
+          "exampleFrench": "Personne n'est parfait.",
+          "exampleEnglish": "Nobody's perfect."
+        },
+        {
+          "id": "une-lecon",
+          "type": "word",
+          "french": "Une leçon",
+          "english": "A lesson",
+          "pronunciation": "ewn luh-SOHN",
+          "audio": "assets/audio/b2/u09/une_lecon.mp3",
+          "note": "Tirer une leçon de: to learn from. Ça m'a servi de leçon.",
+          "exampleFrench": "J'en ai tiré une leçon.",
+          "exampleEnglish": "I learnt a lesson from it."
+        },
+        {
+          "id": "repartir-a-zero",
+          "type": "phrase",
+          "french": "Repartir à zéro",
+          "english": "To start again from scratch",
+          "verb": "repartir",
+          "pronunciation": "ruh-par-TEER ah zay-ROH",
+          "audio": "assets/audio/b2/u09/repartir_a_zero.mp3",
+          "note": "Zero, like on a new counter.",
+          "exampleFrench": "On repart à zéro ?",
+          "exampleEnglish": "Shall we start again from scratch?"
+        },
+        {
+          "id": "consoler",
+          "type": "word",
+          "french": "Consoler",
+          "english": "To comfort",
+          "verb": "consoler",
+          "pronunciation": "kohn-so-LAY",
+          "audio": "assets/audio/b2/u09/consoler.mp3",
+          "note": "With words, arms, or chocolate.",
+          "exampleFrench": "Elle m'a consolé toute la nuit.",
+          "exampleEnglish": "She comforted me all night."
+        },
+        {
+          "id": "avec-le-recul",
+          "type": "phrase",
+          "french": "Avec le recul",
+          "english": "Looking back / With hindsight",
+          "pronunciation": "ah-vek luh ruh-KEWL",
+          "audio": "assets/audio/b2/u09/avec_le_recul.mp3",
+          "note": "Reculer is to step back. From further away, you see better.",
+          "exampleFrench": "Avec le recul, c'était une chance.",
+          "exampleEnglish": "Looking back, it was lucky."
+        },
+        {
+          "id": "se-perdre-de-vue",
+          "type": "phrase",
+          "french": "Se perdre de vue",
+          "english": "To lose touch",
+          "verb": "se perdre",
+          "pronunciation": "suh pehrdr duh VEW",
+          "audio": "assets/audio/b2/u09/se_perdre_de_vue.mp3",
+          "note": "Friends who slowly stop meeting. The opposite: garder contact.",
+          "exampleFrench": "On s'est perdus de vue après le lycée.",
+          "exampleEnglish": "We lost touch after high school."
+        },
+        {
+          "id": "une-deuxieme-chance",
+          "type": "phrase",
+          "french": "Une deuxième chance",
+          "english": "A second chance",
+          "pronunciation": "ewn duh-zyem SHAHNSS",
+          "audio": "assets/audio/b2/u09/une_deuxieme_chance.mp3",
+          "note": "Donner, demander, mériter une deuxième chance.",
+          "exampleFrench": "Tout le monde mérite une deuxième chance.",
+          "exampleEnglish": "Everyone deserves a second chance."
+        },
+        {
+          "id": "assumer",
+          "type": "word",
+          "french": "Assumer",
+          "english": "To take responsibility for",
+          "verb": "assumer",
+          "pronunciation": "a-sew-MAY",
+          "audio": "assets/audio/b2/u09/assumer.mp3",
+          "note": "A false friend: \"to assume\" is supposer.",
+          "exampleFrench": "J'assume mes choix.",
+          "exampleEnglish": "I take responsibility for my choices."
+        },
+        {
+          "id": "a-lepoque",
+          "type": "phrase",
+          "french": "À l'époque",
+          "english": "At the time / Back then",
+          "pronunciation": "ah lay-POK",
+          "audio": "assets/audio/b2/u09/a_lepoque.mp3",
+          "note": "Une époque is an era.",
+          "exampleFrench": "À l'époque, on n'avait pas de téléphone.",
+          "exampleEnglish": "Back then, we had no phone."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u09-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurais dû": "I should have",
+            "Décevoir": "To disappoint",
+            "Se rattraper": "To make up for it",
+            "Tant pis": "Never mind, too bad",
+            "Ailleurs": "Elsewhere",
+            "Le public": "The audience"
+          }
+        },
+        {
+          "id": "b2-u09-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the father say?",
+          "french": "Il aurait fallu m'en parler avant, mais ce qui est fait est fait. On va trouver une solution.",
+          "answer": "You should have told me",
+          "options": [
+            "You did nothing wrong",
+            "You should have told me",
+            "It's not my problem"
+          ],
+          "itemId": "il-aurait-fallu",
+          "audio": "assets/audio/b2/u09/il_aurait_fallu_men_parler_avant_mais_ce_qui_est_fait_est_fait_on_va.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je m'en ___ encore d'être parti sans un mot.",
+          "answer": "veux",
+          "options": [
+            "veux",
+            "vais",
+            "fais"
+          ],
+          "itemId": "sen-vouloir"
+        },
+        {
+          "id": "b2-u09-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"On était inséparables, puis on s'est perdus de vue.\" Do they still see each other?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "se-perdre-de-vue"
+        },
+        {
+          "id": "b2-u09-l4-e5",
+          "type": "wordCard",
+          "itemId": "il-ny-a-pas-de-mal"
+        },
+        {
+          "id": "b2-u09-l4-e6",
+          "type": "shadowing",
+          "french": "Il n'y a pas de mal",
+          "itemId": "il-ny-a-pas-de-mal",
+          "audio": "assets/audio/b2/u09/il_ny_a_pas_de_mal.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e7",
+          "type": "wordCard",
+          "itemId": "parfait"
+        },
+        {
+          "id": "b2-u09-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-lecon"
+        },
+        {
+          "id": "b2-u09-l4-e9",
+          "type": "shadowing",
+          "french": "Une leçon",
+          "itemId": "une-lecon",
+          "audio": "assets/audio/b2/u09/une_lecon.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e10",
+          "type": "wordCard",
+          "itemId": "repartir-a-zero"
+        },
+        {
+          "id": "b2-u09-l4-e11",
+          "type": "wordCard",
+          "itemId": "consoler"
+        },
+        {
+          "id": "b2-u09-l4-e12",
+          "type": "shadowing",
+          "french": "Consoler",
+          "itemId": "consoler",
+          "audio": "assets/audio/b2/u09/consoler.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e13",
+          "type": "wordCard",
+          "itemId": "avec-le-recul"
+        },
+        {
+          "id": "b2-u09-l4-e14",
+          "type": "wordCard",
+          "itemId": "se-perdre-de-vue"
+        },
+        {
+          "id": "b2-u09-l4-e15",
+          "type": "shadowing",
+          "french": "Se perdre de vue",
+          "itemId": "se-perdre-de-vue",
+          "audio": "assets/audio/b2/u09/se_perdre_de_vue.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e16",
+          "type": "wordCard",
+          "itemId": "une-deuxieme-chance"
+        },
+        {
+          "id": "b2-u09-l4-e17",
+          "type": "wordCard",
+          "itemId": "assumer"
+        },
+        {
+          "id": "b2-u09-l4-e18",
+          "type": "shadowing",
+          "french": "Assumer",
+          "itemId": "assumer",
+          "audio": "assets/audio/b2/u09/assumer.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e19",
+          "type": "wordCard",
+          "itemId": "a-lepoque"
+        },
+        {
+          "id": "b2-u09-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she think now?",
+          "french": "Avec le recul, je suis contente d'avoir raté ce concours. J'aurais détesté ce métier.",
+          "answer": "Failing was a good thing",
+          "options": [
+            "She'll try again",
+            "Failing was a good thing",
+            "Failing ruined her life"
+          ],
+          "itemId": "avec-le-recul",
+          "audio": "assets/audio/b2/u09/avec_le_recul_je_suis_contente_davoir_rate_ce_concours_jaurais.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Se perdre de vue": "To lose touch",
+            "Consoler": "To comfort",
+            "Assumer": "To take responsibility for",
+            "Une leçon": "A lesson",
+            "Repartir à zéro": "To start again from scratch"
+          }
+        },
+        {
+          "id": "b2-u09-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Someone steps on your foot and says sorry. What do you answer?",
+          "answer": "Il n'y a pas de mal.",
+          "options": [
+            "J'assume.",
+            "Je repars à zéro.",
+            "Il n'y a pas de mal."
+          ],
+          "itemId": "il-ny-a-pas-de-mal"
+        },
+        {
+          "id": "b2-u09-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What was life like?",
+          "french": "À l'époque, on se retrouvait tous les soirs au même café, sans jamais se prévenir.",
+          "answer": "They met every evening",
+          "options": [
+            "They met every evening",
+            "They never met",
+            "They met once a year"
+          ],
+          "itemId": "a-lepoque",
+          "audio": "assets/audio/b2/u09/a_lepoque_on_se_retrouvait_tous_les_soirs_au_meme_cafe_sans_jamais_se.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai pris cette décision, et je ne cherche pas d'excuse.\" What does the person do?",
+          "answer": "Il assume.",
+          "options": [
+            "Il se console.",
+            "Il assume.",
+            "Il abandonne."
+          ],
+          "itemId": "assumer"
+        },
+        {
+          "id": "b2-u09-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Se perdre de vue": "garder contact",
+            "Consoler": "faire pleurer",
+            "À l'époque": "aujourd'hui",
+            "Parfait": "plein de défauts"
+          },
+          "itemId": "parfait"
+        },
+        {
+          "id": "b2-u09-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he ask for?",
+          "french": "Je sais que j'ai tout gâché. Je te demande juste une deuxième chance.",
+          "answer": "Another chance",
+          "options": [
+            "A reason",
+            "Another chance",
+            "Some money"
+          ],
+          "itemId": "une-deuxieme-chance",
+          "audio": "assets/audio/b2/u09/je_sais_que_jai_tout_gache_je_te_demande_juste_une_deuxieme_chance.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Consoler",
+            "Assumer",
+            "Repartir",
+            "Une leçon"
+          ],
+          "answer": "Une leçon",
+          "why": "The others are verbs.",
+          "itemId": "consoler"
+        },
+        {
+          "id": "b2-u09-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "After a fire, a family rebuilds everything. What do they do?",
+          "answer": "Ils repartent à zéro.",
+          "options": [
+            "Ils tirent une leçon.",
+            "Ils se perdent de vue.",
+            "Ils repartent à zéro."
+          ],
+          "itemId": "repartir-a-zero"
+        },
+        {
+          "id": "b2-u09-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did this story teach her?",
+          "french": "J'ai prêté de l'argent à un inconnu. Je ne l'ai jamais revu, et ça m'a servi de leçon !",
+          "answer": "To be careful with money",
+          "options": [
+            "To trust everyone",
+            "To travel more",
+            "To be careful with money"
+          ],
+          "itemId": "une-lecon",
+          "audio": "assets/audio/b2/u09/jai_prete_de_largent_a_un_inconnu_je_ne_lai_jamais_revu_et_ca_ma.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e30",
+          "type": "fillGap",
+          "prompt": "On s'est perdus de ___ il y a dix ans.",
+          "answer": "vue",
+          "options": [
+            "recul",
+            "vue",
+            "voir"
+          ],
+          "itemId": "se-perdre-de-vue"
+        },
+        {
+          "id": "b2-u09-l4-e31",
+          "type": "buildSentence",
+          "english": "I'd have liked to give you a second chance. (to a friend)",
+          "tiles": [
+            "aimé",
+            "deuxième",
+            "donner",
+            "une",
+            "j'aurais",
+            "te",
+            "chance"
+          ],
+          "answer": "J'aurais aimé te donner une deuxième chance.",
+          "itemId": "une-deuxieme-chance"
+        },
+        {
+          "id": "b2-u09-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Personne n'est parfaite.",
+          "answer": "Personne n'est parfait.",
+          "options": [
+            "perfect",
+            "parfaits",
+            "parfait"
+          ],
+          "why": "After personne, always masculine: parfait.",
+          "itemId": "parfait"
+        },
+        {
+          "id": "b2-u09-l4-e33",
+          "type": "fillGap",
+          "prompt": "Avec le ___, je comprends mieux mes parents.",
+          "answer": "recul",
+          "options": [
+            "recul",
+            "mal",
+            "zéro"
+          ],
+          "itemId": "avec-le-recul"
+        },
+        {
+          "id": "b2-u09-l4-e34",
+          "type": "translate",
+          "english": "I take responsibility for my choices.",
+          "answer": "J'assume mes choix.",
+          "itemId": "assumer"
+        },
+        {
+          "id": "b2-u09-l4-e35",
+          "type": "buildSentence",
+          "english": "What lesson did you learn from this failure? (polite)",
+          "tiles": [
+            "leçon",
+            "quelle",
+            "tirée",
+            "avez-vous",
+            "échec",
+            "cet",
+            "de"
+          ],
+          "answer": "Quelle leçon avez-vous tirée de cet échec ?",
+          "itemId": "une-lecon"
+        },
+        {
+          "id": "b2-u09-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Nous repartont à zéro.",
+          "answer": "Nous repartons à zéro.",
+          "options": [
+            "repartons",
+            "repartent",
+            "repartez"
+          ],
+          "why": "With nous, the ending is -ons: nous repartons.",
+          "itemId": "repartir-a-zero"
+        },
+        {
+          "id": "b2-u09-l4-e37",
+          "type": "fillGap",
+          "prompt": "À l'___, tout le monde fumait dans les trains.",
+          "answer": "époque",
+          "options": [
+            "instant",
+            "époque",
+            "avenir"
+          ],
+          "itemId": "a-lepoque"
+        },
+        {
+          "id": "b2-u09-l4-e38",
+          "type": "buildSentence",
+          "english": "Nobody managed to comfort her. (use réussir)",
+          "tiles": [
+            "personne",
+            "n'a",
+            "réussi",
+            "la",
+            "consoler",
+            "à"
+          ],
+          "answer": "Personne n'a réussi à la consoler.",
+          "itemId": "consoler"
+        },
+        {
+          "id": "b2-u09-l4-e39",
+          "type": "translate",
+          "english": "Don't worry, no harm done. (to a friend)",
+          "answer": "Ne t'inquiète pas, il n'y a pas de mal.",
+          "alsoCorrect": [
+            "T'inquiète pas, il n'y a pas de mal.",
+            "Ne t'inquiète pas, y a pas de mal."
+          ],
+          "itemId": "il-ny-a-pas-de-mal"
+        },
+        {
+          "id": "b2-u09-l4-e40",
+          "type": "dictation",
+          "answer": "Avec le recul, j'aurais fait pareil.",
+          "itemId": "avec-le-recul",
+          "audio": "assets/audio/b2/u09/avec_le_recul_jaurais_fait_pareil.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On efface tout, et on repart à zéro.",
+          "itemId": "repartir-a-zero",
+          "audio": "assets/audio/b2/u09/on_efface_tout_et_on_repart_a_zero.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e42",
+          "type": "sayIt",
+          "english": "Nobody's perfect.",
+          "answer": "Personne n'est parfait.",
+          "itemId": "parfait"
+        },
+        {
+          "id": "b2-u09-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'en ai tiré une belle leçon.",
+          "itemId": "une-lecon",
+          "audio": "assets/audio/b2/u09/jen_ai_tire_une_belle_lecon.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e44",
+          "type": "sayIt",
+          "english": "We lost touch after high school. (casual)",
+          "answer": "On s'est perdus de vue après le lycée.",
+          "alsoCorrect": [
+            "On s'est perdues de vue après le lycée.",
+            "Après le lycée, on s'est perdus de vue."
+          ],
+          "itemId": "se-perdre-de-vue"
+        },
+        {
+          "id": "b2-u09-l4-e45",
+          "type": "sayIt",
+          "english": "No harm done.",
+          "answer": "Il n'y a pas de mal.",
+          "alsoCorrect": [
+            "Y a pas de mal."
+          ],
+          "itemId": "il-ny-a-pas-de-mal"
+        },
+        {
+          "id": "b2-u09-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Donne-moi une deuxième chance.",
+          "itemId": "une-deuxieme-chance",
+          "audio": "assets/audio/b2/u09/donne_moi_une_deuxieme_chance.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e47",
+          "type": "sayIt",
+          "english": "Back then, we had no phone. (casual)",
+          "answer": "À l'époque, on n'avait pas de téléphone.",
+          "alsoCorrect": [
+            "On n'avait pas de téléphone à l'époque."
+          ],
+          "itemId": "a-lepoque"
+        },
+        {
+          "id": "b2-u09-l4-e48",
+          "type": "sayIt",
+          "english": "Comfort a friend who has just failed an exam. What would you say, and what would you avoid?",
+          "answer": "Tu n'as rien à te reprocher… Avec le recul, …",
+          "itemId": "consoler"
+        },
+        {
+          "id": "b2-u09-l4-e49",
+          "type": "dictation",
+          "answer": "Elle assume tout ce qu'elle a dit.",
+          "itemId": "assumer",
+          "audio": "assets/audio/b2/u09/elle_assume_tout_ce_quelle_a_dit.mp3"
+        },
+        {
+          "id": "b2-u09-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'était l'époque où tout semblait possible.\" What is the speaker talking about?",
+          "answer": "A past time",
+          "options": [
+            "A lesson",
+            "A past time",
+            "Tomorrow"
+          ],
+          "itemId": "a-lepoque"
+        },
+        {
+          "id": "b2-u09-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Parfait": "Perfect",
+            "Une leçon": "A lesson",
+            "Repartir à zéro": "To start again from scratch",
+            "Consoler": "To comfort",
+            "Avec le recul": "Looking back",
+            "Se perdre de vue": "To lose touch",
+            "Une deuxième chance": "A second chance",
+            "Assumer": "To take responsibility for"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u09-l5",
+      "title": "The reunion",
+      "outcome": "You can talk about the past without bitterness and start again.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u09-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurais voulu": "I would have liked",
+            "J'aurais dû": "I should have",
+            "Tu aurais pu": "You could have",
+            "Si j'avais su": "If I had known",
+            "Se perdre de vue": "To lose touch",
+            "Regretter de": "To regret",
+            "À l'époque": "Back then",
+            "Le destin": "Fate"
+          }
+        },
+        {
+          "id": "b2-u09-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Karim say about your silence?",
+          "french": "Tu aurais pu m'écrire, au moins une fois. J'ai attendu tout l'été.",
+          "answer": "You never wrote",
+          "options": [
+            "You came in summer",
+            "You wrote too much",
+            "You never wrote"
+          ],
+          "itemId": "tu-aurais-pu",
+          "audio": "assets/audio/b2/u09/tu_aurais_pu_mecrire_au_moins_une_fois_jai_attendu_tout_lete.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e3",
+          "type": "buildSentence",
+          "english": "If I had known that you were waiting for a letter, I would have written. (to a friend)",
+          "tiles": [
+            "si",
+            "écrit",
+            "tu",
+            "une",
+            "j'avais",
+            "lettre",
+            "attendais",
+            "j'aurais",
+            "su",
+            "que"
+          ],
+          "answer": "Si j'avais su que tu attendais une lettre, j'aurais écrit.",
+          "alsoCorrect": [
+            "J'aurais écrit si j'avais su que tu attendais une lettre."
+          ],
+          "itemId": "si-javais-su"
+        },
+        {
+          "id": "b2-u09-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Je regrette d'être partir sans rien dire.",
+          "answer": "Je regrette d'être parti sans rien dire.",
+          "options": [
+            "pars",
+            "parti",
+            "partais"
+          ],
+          "why": "After être, use the past form: parti.",
+          "itemId": "regretter-de"
+        },
+        {
+          "id": "b2-u09-l5-e5",
+          "type": "fillGap",
+          "prompt": "Une lettre, ça ___ été plus simple.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "serait",
+            "avait"
+          ],
+          "itemId": "ca-aurait-ete"
+        },
+        {
+          "id": "b2-u09-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Karim says \"Laisse tomber, c'est vieux.\" What does he pretend?",
+          "answer": "That it doesn't matter",
+          "options": [
+            "That he's old",
+            "That it doesn't matter",
+            "That he fell"
+          ],
+          "itemId": "laisser-tomber"
+        },
+        {
+          "id": "b2-u09-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Accepter": "To accept",
+            "Agir": "To act",
+            "Empêcher": "To prevent",
+            "Décevoir": "To disappoint",
+            "Consoler": "To comfort",
+            "Assumer": "To take responsibility for",
+            "Se rattraper": "To make up for it"
+          }
+        },
+        {
+          "id": "b2-u09-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What nearly happened in 2010?",
+          "french": "J'ai failli venir te voir à Lyon, en 2010. J'étais devant ta porte, et je suis reparti.",
+          "answer": "He nearly rang the bell",
+          "options": [
+            "He nearly rang the bell",
+            "He moved to Lyon",
+            "He called you"
+          ],
+          "itemId": "jai-failli",
+          "audio": "assets/audio/b2/u09/jai_failli_venir_te_voir_a_lyon_en_2010_jetais_devant_ta_porte_et_je.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e9",
+          "type": "fillGap",
+          "prompt": "Rien ne t'empêchait ___ sonner !",
+          "answer": "de",
+          "options": [
+            "que",
+            "à",
+            "de"
+          ],
+          "itemId": "empecher"
+        },
+        {
+          "id": "b2-u09-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Si tu avais sonné,": "je t'aurais ouvert.",
+            "Si on s'était parlé,": "on ne se serait pas perdus de vue.",
+            "Sans cette dispute,": "on serait restés amis."
+          },
+          "itemId": "si-tu-etais-venu"
+        },
+        {
+          "id": "b2-u09-l5-e11",
+          "type": "buildSentence",
+          "english": "I'm angry with myself for disappointing you. (to a friend, use décevoir)",
+          "tiles": [
+            "m'en",
+            "de",
+            "je",
+            "t'avoir",
+            "veux",
+            "déçu"
+          ],
+          "answer": "Je m'en veux de t'avoir déçu.",
+          "itemId": "sen-vouloir"
+        },
+        {
+          "id": "b2-u09-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Il aurait falloir se parler.",
+          "answer": "Il aurait fallu se parler.",
+          "options": [
+            "faut",
+            "fallait",
+            "fallu"
+          ],
+          "why": "After aurait, use the past form: fallu.",
+          "itemId": "il-aurait-fallu"
+        },
+        {
+          "id": "b2-u09-l5-e13",
+          "type": "translate",
+          "english": "We were young, nobody's perfect. (casual)",
+          "answer": "On était jeunes, personne n'est parfait.",
+          "itemId": "parfait"
+        },
+        {
+          "id": "b2-u09-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of the quarrel now?",
+          "french": "Avec le recul, c'était une bêtise : deux têtes dures, et une fille qui n'aimait ni l'un ni l'autre !",
+          "answer": "It was silly",
+          "options": [
+            "It was his fault only",
+            "It was silly",
+            "It was serious"
+          ],
+          "itemId": "une-betise",
+          "audio": "assets/audio/b2/u09/avec_le_recul_cetait_une_betise_deux_tetes_dures_et_une_fille_qui.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"J'aurais voulu que tu sois à mon mariage\", he says. Were you there?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "jaurais-voulu"
+        },
+        {
+          "id": "b2-u09-l5-e16",
+          "type": "fillGap",
+          "prompt": "Je serais ___ si tu m'avais invité.",
+          "answer": "venu",
+          "options": [
+            "venais",
+            "venir",
+            "venu"
+          ],
+          "itemId": "je-serais-venu"
+        },
+        {
+          "id": "b2-u09-l5-e17",
+          "type": "buildSentence",
+          "english": "We missed twenty years, but we met again in time. (casual)",
+          "tiles": [
+            "raté",
+            "temps",
+            "vingt",
+            "on",
+            "mais",
+            "s'est",
+            "a",
+            "retrouvés",
+            "à",
+            "on",
+            "ans"
+          ],
+          "answer": "On a raté vingt ans, mais on s'est retrouvés à temps.",
+          "itemId": "a-temps"
+        },
+        {
+          "id": "b2-u09-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Tant pis": "tant mieux",
+            "Repartir à zéro": "continuer comme avant",
+            "Accepter": "refuser",
+            "Ailleurs": "ici"
+          },
+          "itemId": "tant-pis"
+        },
+        {
+          "id": "b2-u09-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "J'en ai tirer une leçon.",
+          "answer": "J'en ai tiré une leçon.",
+          "options": [
+            "tire",
+            "tiré",
+            "tirez"
+          ],
+          "why": "After ai, use the past form: tiré. It sounds the same.",
+          "itemId": "une-lecon"
+        },
+        {
+          "id": "b2-u09-l5-e20",
+          "type": "translate",
+          "english": "Everyone deserves a second chance.",
+          "answer": "Tout le monde mérite une deuxième chance.",
+          "alsoCorrect": [
+            "Tout le monde mérite une seconde chance.",
+            "Chacun mérite une deuxième chance."
+          ],
+          "itemId": "une-deuxieme-chance"
+        },
+        {
+          "id": "b2-u09-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What became of his music?",
+          "french": "À l'époque, je rêvais d'une carrière de musicien. Aujourd'hui, j'enseigne le piano, et ça me rend heureux.",
+          "answer": "He teaches piano",
+          "options": [
+            "He's famous",
+            "He teaches piano",
+            "He gave up music"
+          ],
+          "itemId": "une-carriere",
+          "audio": "assets/audio/b2/u09/a_lepoque_je_revais_dune_carriere_de_musicien_aujourdhui_jenseigne_le.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un remords": "le regret d'une faute",
+            "Le destin": "ce qui devait arriver",
+            "Une leçon": "ce qu'on apprend d'une erreur"
+          },
+          "itemId": "un-remords"
+        },
+        {
+          "id": "b2-u09-l5-e23",
+          "type": "fillGap",
+          "prompt": "Avec le ___, je vois les choses autrement.",
+          "answer": "recul",
+          "options": [
+            "zéro",
+            "remords",
+            "recul"
+          ],
+          "itemId": "avec-le-recul"
+        },
+        {
+          "id": "b2-u09-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Agir",
+            "Consoler",
+            "Assumer",
+            "Ailleurs"
+          ],
+          "answer": "Ailleurs",
+          "why": "The others are verbs.",
+          "itemId": "ailleurs"
+        },
+        {
+          "id": "b2-u09-l5-e25",
+          "type": "buildSentence",
+          "english": "Without you, I would never have learnt to play. (to a friend)",
+          "tiles": [
+            "à",
+            "je",
+            "jouer",
+            "toi",
+            "appris",
+            "n'aurais",
+            "sans",
+            "jamais"
+          ],
+          "answer": "Sans toi, je n'aurais jamais appris à jouer.",
+          "itemId": "sans-toi"
+        },
+        {
+          "id": "b2-u09-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "You both laugh: \"On aurait dit deux vieux au café !\" What do you look like?",
+          "answer": "Two old men or women",
+          "options": [
+            "Two children",
+            "Two waiters",
+            "Two old men or women"
+          ],
+          "itemId": "on-aurait-dit"
+        },
+        {
+          "id": "b2-u09-l5-e27",
+          "type": "dictation",
+          "answer": "Je n'aurais jamais cru que tu gardais mes lettres.",
+          "itemId": "je-naurais-jamais-cru",
+          "audio": "assets/audio/b2/u09/je_naurais_jamais_cru_que_tu_gardais_mes_lettres.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aurais dû agir autrement.",
+          "itemId": "autrement",
+          "audio": "assets/audio/b2/u09/jaurais_du_agir_autrement.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e29",
+          "type": "sayIt",
+          "english": "No harm done.",
+          "answer": "Il n'y a pas de mal.",
+          "alsoCorrect": [
+            "Y a pas de mal."
+          ],
+          "itemId": "il-ny-a-pas-de-mal"
+        },
+        {
+          "id": "b2-u09-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il aurait accepté tes excuses tout de suite.",
+          "itemId": "accepter",
+          "audio": "assets/audio/b2/u09/il_aurait_accepte_tes_excuses_tout_de_suite.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e31",
+          "type": "sayIt",
+          "english": "I should have called you. (to a friend)",
+          "answer": "J'aurais dû t'appeler.",
+          "itemId": "jaurais-du"
+        },
+        {
+          "id": "b2-u09-l5-e32",
+          "type": "sayIt",
+          "english": "We have to act now. (use il faut)",
+          "answer": "Il faut agir maintenant.",
+          "itemId": "agir"
+        },
+        {
+          "id": "b2-u09-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne voudrais plus jamais te décevoir.",
+          "itemId": "decevoir",
+          "audio": "assets/audio/b2/u09/je_ne_voudrais_plus_jamais_te_decevoir.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e34",
+          "type": "sayIt",
+          "english": "Let me make up for it. (to a friend)",
+          "answer": "Laisse-moi me rattraper.",
+          "itemId": "se-rattraper"
+        },
+        {
+          "id": "b2-u09-l5-e35",
+          "type": "sayIt",
+          "english": "If I had been able to, I'd have stayed.",
+          "answer": "Si j'avais pu, je serais resté.",
+          "alsoCorrect": [
+            "Si j'avais pu, je serais restée.",
+            "Je serais resté si j'avais pu.",
+            "Je serais restée si j'avais pu."
+          ],
+          "itemId": "si-javais-pu"
+        },
+        {
+          "id": "b2-u09-l5-e36",
+          "type": "sayIt",
+          "english": "Karim asks \"Et maintenant ?\" Answer him: what you regret, what you take responsibility for, and what you'd like.",
+          "answer": "J'assume… Il n'est jamais trop tard pour…",
+          "itemId": "assumer"
+        },
+        {
+          "id": "b2-u09-l5-e37",
+          "type": "dictation",
+          "answer": "On repart à zéro, d'accord ?",
+          "itemId": "repartir-a-zero",
+          "audio": "assets/audio/b2/u09/on_repart_a_zero_daccord.mp3"
+        },
+        {
+          "id": "b2-u09-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "He takes an old photo out of his bag. \"Je l'avais gardée. Au cas où.\" What does it tell you?",
+          "answer": "He hoped to see you again",
+          "options": [
+            "He sells photos",
+            "He had forgotten you",
+            "He hoped to see you again"
+          ],
+          "itemId": "consoler"
+        },
+        {
+          "id": "b2-u09-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "On aurait dit…": "It looked like…",
+            "J'ai failli tomber": "I nearly fell",
+            "Rater une occasion": "To miss an opportunity",
+            "Laisser tomber": "To drop it, to give up",
+            "S'en vouloir": "To blame oneself",
+            "Avec le recul": "Looking back",
+            "Une deuxième chance": "A second chance",
+            "Autrement": "Differently"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u09-rp",
+    "title": "The reunion",
+    "setting": "A café near your old school. Twenty years later, you run into the friend you had fallen out with.",
+    "aiRole": "Karim, your old friend, who has kept every letter and pretends he doesn't care",
+    "learnerGoal": "Say what you regret, explain why you didn't write, listen to his side, and suggest starting again.",
+    "openingLine": "Ça alors… Vingt ans ! Je n'aurais jamais cru te revoir ici. Tu n'as pas changé. Enfin, presque.",
+    "targetPhrases": [
+      "J'aurais dû…",
+      "Si j'avais su…",
+      "Je regrette de…",
+      "Tu aurais pu…",
+      "Il n'est jamais trop tard."
+    ],
+    "maxTurns": 8
+  }
+}

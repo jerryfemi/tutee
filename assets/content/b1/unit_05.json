@@ -1,0 +1,3014 @@
+{
+  "id": "b1-u05",
+  "level": "B1",
+  "number": 5,
+  "title": "Environment",
+  "summary": "Talk about the planet and your town, and say what we can all do.",
+  "goals": [
+    "Describe problems: pollution, waste, noise",
+    "Say how to do something: en triant, en marchant",
+    "Say that things are changing: de plus en plus",
+    "Talk about life in a town",
+    "Suggest solutions"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u05-l1",
+      "title": "What a waste!",
+      "topic": "The planet",
+      "outcome": "You can talk about the main problems of the planet.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "la-planete",
+          "type": "word",
+          "french": "La planète",
+          "english": "The planet",
+          "pronunciation": "la pla-NET",
+          "audio": "assets/audio/b1/u05/la_planete.mp3",
+          "note": "Feminine, even though it comes from Greek.",
+          "exampleFrench": "Il faut protéger la planète.",
+          "exampleEnglish": "We must protect the planet."
+        },
+        {
+          "id": "la-pollution",
+          "type": "word",
+          "french": "La pollution",
+          "english": "Pollution",
+          "pronunciation": "la poh-lew-SYOHN",
+          "audio": "assets/audio/b1/u05/la_pollution.mp3",
+          "note": "The verb is polluer, and the adjective is pollué.",
+          "exampleFrench": "La pollution est forte aujourd'hui.",
+          "exampleEnglish": "Pollution is high today."
+        },
+        {
+          "id": "les-dechets",
+          "type": "word",
+          "french": "Les déchets",
+          "english": "Waste / Rubbish",
+          "pronunciation": "lay day-SHEH",
+          "audio": "assets/audio/b1/u05/les_dechets.mp3",
+          "note": "All that we throw away. The bin itself is la poubelle.",
+          "exampleFrench": "Il y a des déchets sur la plage.",
+          "exampleEnglish": "There's rubbish on the beach."
+        },
+        {
+          "id": "jeter",
+          "type": "word",
+          "french": "Jeter",
+          "english": "To throw away",
+          "verb": "jeter",
+          "pronunciation": "zhuh-TAY",
+          "audio": "assets/audio/b1/u05/jeter.mp3",
+          "note": "Je jette, with two t's, but nous jetons.",
+          "exampleFrench": "Ne jette pas ça, c'est encore bon !",
+          "exampleEnglish": "Don't throw that away, it's still good!"
+        },
+        {
+          "id": "gaspiller",
+          "type": "word",
+          "french": "Gaspiller",
+          "english": "To waste",
+          "verb": "gaspiller",
+          "pronunciation": "gass-pee-YAY",
+          "audio": "assets/audio/b1/u05/gaspiller.mp3",
+          "note": "Food, water, time or money. The noun is le gaspillage.",
+          "exampleFrench": "On gaspille trop d'eau.",
+          "exampleEnglish": "We waste too much water."
+        },
+        {
+          "id": "proteger",
+          "type": "word",
+          "french": "Protéger",
+          "english": "To protect",
+          "verb": "protéger",
+          "pronunciation": "proh-tay-ZHAY",
+          "audio": "assets/audio/b1/u05/proteger.mp3",
+          "note": "Je protège, with the accent the other way.",
+          "exampleFrench": "Cette loi protège les animaux.",
+          "exampleEnglish": "This law protects animals."
+        },
+        {
+          "id": "le-climat",
+          "type": "word",
+          "french": "Le climat",
+          "english": "The climate",
+          "pronunciation": "luh klee-MAH",
+          "audio": "assets/audio/b1/u05/le_climat.mp3",
+          "note": "The t is silent. Le temps is today's weather, and le climat is over many years.",
+          "exampleFrench": "Le climat change très vite.",
+          "exampleEnglish": "The climate is changing very fast."
+        },
+        {
+          "id": "un-animal",
+          "type": "word",
+          "french": "Un animal",
+          "english": "An animal",
+          "pronunciation": "uhn na-nee-MAL",
+          "audio": "assets/audio/b1/u05/un_animal.mp3",
+          "note": "Several: des animaux, like un journal, des journaux.",
+          "exampleFrench": "Beaucoup d'animaux disparaissent.",
+          "exampleEnglish": "Many animals are disappearing."
+        },
+        {
+          "id": "disparaitre",
+          "type": "word",
+          "french": "Disparaître",
+          "english": "To disappear",
+          "verb": "disparaître",
+          "pronunciation": "deess-pa-REH-truh",
+          "audio": "assets/audio/b1/u05/disparaitre.mp3",
+          "note": "For a species, a forest, or your keys. In the past: il a disparu.",
+          "exampleFrench": "Mon chat a disparu.",
+          "exampleEnglish": "My cat has disappeared."
+        },
+        {
+          "id": "en-danger",
+          "type": "phrase",
+          "french": "En danger",
+          "english": "In danger",
+          "pronunciation": "ahn dahn-ZHAY",
+          "audio": "assets/audio/b1/u05/en_danger.mp3",
+          "note": "For people, animals and places. You know dangereux.",
+          "exampleFrench": "La forêt est en danger.",
+          "exampleEnglish": "The forest is in danger."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u05-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ne t'inquiète pas": "Don't worry",
+            "La confiance": "Trust",
+            "Pour que": "So that",
+            "Pourvu que…": "Let's hope that…",
+            "Que tu fasses": "That you do",
+            "Soulagé": "Relieved"
+          }
+        },
+        {
+          "id": "b1-u05-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the mother want?",
+          "french": "Je veux que tu me dises où tu vas quand tu sors le soir.",
+          "answer": "To know where her child goes",
+          "options": [
+            "To know where her child goes",
+            "To stay at home",
+            "To go out too"
+          ],
+          "itemId": "je-veux-que",
+          "audio": "assets/audio/b1/u05/je_veux_que_tu_me_dises_ou_tu_vas_quand_tu_sors_le_soir.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il faut que je suis à l'heure.",
+          "answer": "Il faut que je sois à l'heure.",
+          "options": [
+            "sois",
+            "soit",
+            "serai"
+          ],
+          "why": "After il faut que: que je sois.",
+          "itemId": "que-tu-sois"
+        },
+        {
+          "id": "b1-u05-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Ne jette pas ce pain, il ne faut pas gaspiller !\" What is the message?",
+          "answer": "Use it, don't waste it",
+          "options": [
+            "Throw it away",
+            "Buy more",
+            "Use it, don't waste it"
+          ],
+          "itemId": "gaspiller"
+        },
+        {
+          "id": "b1-u05-l1-e5",
+          "type": "wordCard",
+          "itemId": "la-planete"
+        },
+        {
+          "id": "b1-u05-l1-e6",
+          "type": "shadowing",
+          "french": "La planète",
+          "itemId": "la-planete",
+          "audio": "assets/audio/b1/u05/la_planete.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e7",
+          "type": "wordCard",
+          "itemId": "la-pollution"
+        },
+        {
+          "id": "b1-u05-l1-e8",
+          "type": "wordCard",
+          "itemId": "les-dechets"
+        },
+        {
+          "id": "b1-u05-l1-e9",
+          "type": "shadowing",
+          "french": "Les déchets",
+          "itemId": "les-dechets",
+          "audio": "assets/audio/b1/u05/les_dechets.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e10",
+          "type": "wordCard",
+          "itemId": "jeter"
+        },
+        {
+          "id": "b1-u05-l1-e11",
+          "type": "wordCard",
+          "itemId": "gaspiller"
+        },
+        {
+          "id": "b1-u05-l1-e12",
+          "type": "shadowing",
+          "french": "Gaspiller",
+          "itemId": "gaspiller",
+          "audio": "assets/audio/b1/u05/gaspiller.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e13",
+          "type": "wordCard",
+          "itemId": "proteger"
+        },
+        {
+          "id": "b1-u05-l1-e14",
+          "type": "wordCard",
+          "itemId": "le-climat"
+        },
+        {
+          "id": "b1-u05-l1-e15",
+          "type": "shadowing",
+          "french": "Le climat",
+          "itemId": "le-climat",
+          "audio": "assets/audio/b1/u05/le_climat.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-animal"
+        },
+        {
+          "id": "b1-u05-l1-e17",
+          "type": "wordCard",
+          "itemId": "disparaitre"
+        },
+        {
+          "id": "b1-u05-l1-e18",
+          "type": "shadowing",
+          "french": "Disparaître",
+          "itemId": "disparaitre",
+          "audio": "assets/audio/b1/u05/disparaitre.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e19",
+          "type": "wordCard",
+          "itemId": "en-danger"
+        },
+        {
+          "id": "b1-u05-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did they find on the beach?",
+          "french": "On voulait se baigner, mais la plage était pleine de déchets.",
+          "answer": "Rubbish",
+          "options": [
+            "Rubbish",
+            "People",
+            "Animals"
+          ],
+          "itemId": "les-dechets",
+          "audio": "assets/audio/b1/u05/on_voulait_se_baigner_mais_la_plage_etait_pleine_de_dechets.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La planète": "The planet",
+            "Jeter": "To throw away",
+            "Gaspiller": "To waste",
+            "Protéger": "To protect",
+            "Disparaître": "To disappear"
+          }
+        },
+        {
+          "id": "b1-u05-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You can hardly see the end of the street, and people are coughing. What is it?",
+          "answer": "La pollution",
+          "options": [
+            "Le climat",
+            "La planète",
+            "La pollution"
+          ],
+          "itemId": "la-pollution"
+        },
+        {
+          "id": "b1-u05-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is happening to the bees?",
+          "french": "Les abeilles disparaissent, et c'est grave, parce qu'on a besoin d'elles.",
+          "answer": "They are disappearing",
+          "options": [
+            "They are coming back",
+            "They are disappearing",
+            "They are moving house"
+          ],
+          "itemId": "disparaitre",
+          "audio": "assets/audio/b1/u05/les_abeilles_disparaissent_et_cest_grave_parce_quon_a_besoin_delles.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il fait plus chaud chaque année.\" What is this about?",
+          "answer": "Le climat",
+          "options": [
+            "Les déchets",
+            "Le climat",
+            "Le bruit"
+          ],
+          "itemId": "le-climat"
+        },
+        {
+          "id": "b1-u05-l1-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Protéger": "mettre en danger",
+            "Jeter": "garder",
+            "Gaspiller": "économiser"
+          },
+          "itemId": "proteger"
+        },
+        {
+          "id": "b1-u05-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she tell her son?",
+          "french": "Ne jette pas cette bouteille par terre, il y a une poubelle là-bas !",
+          "answer": "To use the bin",
+          "options": [
+            "To buy a bottle",
+            "To drink his water",
+            "To use the bin"
+          ],
+          "itemId": "jeter",
+          "audio": "assets/audio/b1/u05/ne_jette_pas_cette_bouteille_par_terre_il_y_a_une_poubelle_la_bas.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Gaspiller",
+            "Protéger",
+            "La pollution",
+            "Jeter"
+          ],
+          "answer": "La pollution",
+          "why": "The others are verbs.",
+          "itemId": "la-planete"
+        },
+        {
+          "id": "b1-u05-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Lions, elephants, birds and fish: what are they?",
+          "answer": "Des animaux",
+          "options": [
+            "Des déchets",
+            "Des animaux",
+            "Des planètes"
+          ],
+          "itemId": "un-animal"
+        },
+        {
+          "id": "b1-u05-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is in danger?",
+          "french": "Il ne reste que quelques arbres. La forêt est en danger.",
+          "answer": "The forest",
+          "options": [
+            "The town",
+            "The forest",
+            "The beach"
+          ],
+          "itemId": "en-danger",
+          "audio": "assets/audio/b1/u05/il_ne_reste_que_quelques_arbres_la_foret_est_en_danger.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e30",
+          "type": "fillGap",
+          "prompt": "Il ne faut pas ___ l'eau : ferme le robinet !",
+          "answer": "gaspiller",
+          "options": [
+            "gaspille",
+            "protéger",
+            "gaspiller"
+          ],
+          "itemId": "gaspiller"
+        },
+        {
+          "id": "b1-u05-l1-e31",
+          "type": "buildSentence",
+          "english": "We must protect the animals of this forest.",
+          "tiles": [
+            "protéger",
+            "cette",
+            "de",
+            "animaux",
+            "forêt",
+            "il",
+            "les",
+            "faut"
+          ],
+          "answer": "Il faut protéger les animaux de cette forêt.",
+          "itemId": "proteger"
+        },
+        {
+          "id": "b1-u05-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les animals disparaissent.",
+          "answer": "Les animaux disparaissent.",
+          "options": [
+            "animales",
+            "animal",
+            "animaux"
+          ],
+          "why": "One animal, several animaux.",
+          "itemId": "un-animal"
+        },
+        {
+          "id": "b1-u05-l1-e33",
+          "type": "fillGap",
+          "prompt": "Il y a trop de ___ dans la rue : des bouteilles, du papier…",
+          "answer": "déchets",
+          "options": [
+            "animaux",
+            "déchets",
+            "climat"
+          ],
+          "itemId": "les-dechets"
+        },
+        {
+          "id": "b1-u05-l1-e34",
+          "type": "translate",
+          "english": "The planet is in danger.",
+          "answer": "La planète est en danger.",
+          "itemId": "la-planete"
+        },
+        {
+          "id": "b1-u05-l1-e35",
+          "type": "buildSentence",
+          "english": "The climate is changing faster than before.",
+          "tiles": [
+            "change",
+            "qu'avant",
+            "le",
+            "climat",
+            "vite",
+            "plus"
+          ],
+          "answer": "Le climat change plus vite qu'avant.",
+          "itemId": "le-climat"
+        },
+        {
+          "id": "b1-u05-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ne jettes pas ça !",
+          "answer": "Ne jette pas ça !",
+          "options": [
+            "jetez",
+            "jeter",
+            "jette"
+          ],
+          "why": "An order to a friend: jette, with two t's and no s.",
+          "itemId": "jeter"
+        },
+        {
+          "id": "b1-u05-l1-e37",
+          "type": "fillGap",
+          "prompt": "À cause de la ___, les enfants toussent.",
+          "answer": "pollution",
+          "options": [
+            "planète",
+            "pollution",
+            "confiance"
+          ],
+          "itemId": "la-pollution"
+        },
+        {
+          "id": "b1-u05-l1-e38",
+          "type": "buildSentence",
+          "english": "These birds are in danger, there are only ten left. (casual)",
+          "tiles": [
+            "n'en",
+            "reste",
+            "que",
+            "sont",
+            "ces",
+            "en",
+            "danger",
+            "oiseaux",
+            "dix",
+            "il"
+          ],
+          "answer": "Ces oiseaux sont en danger, il n'en reste que dix.",
+          "itemId": "en-danger"
+        },
+        {
+          "id": "b1-u05-l1-e39",
+          "type": "translate",
+          "english": "My keys have disappeared!",
+          "answer": "Mes clés ont disparu !",
+          "itemId": "disparaitre"
+        },
+        {
+          "id": "b1-u05-l1-e40",
+          "type": "dictation",
+          "answer": "On gaspille trop de temps.",
+          "itemId": "gaspiller",
+          "audio": "assets/audio/b1/u05/on_gaspille_trop_de_temps.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les déchets mettent les animaux en danger.",
+          "itemId": "les-dechets",
+          "audio": "assets/audio/b1/u05/les_dechets_mettent_les_animaux_en_danger.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e42",
+          "type": "sayIt",
+          "english": "We must protect the planet.",
+          "answer": "Il faut protéger la planète.",
+          "alsoCorrect": [
+            "On doit protéger la planète."
+          ],
+          "itemId": "la-planete"
+        },
+        {
+          "id": "b1-u05-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le climat change, et les glaces disparaissent.",
+          "itemId": "le-climat",
+          "audio": "assets/audio/b1/u05/le_climat_change_et_les_glaces_disparaissent.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e44",
+          "type": "sayIt",
+          "english": "Don't throw that away! (to a friend)",
+          "answer": "Ne jette pas ça !",
+          "alsoCorrect": [
+            "Jette pas ça !"
+          ],
+          "itemId": "jeter"
+        },
+        {
+          "id": "b1-u05-l1-e45",
+          "type": "sayIt",
+          "english": "There's a lot of pollution here.",
+          "answer": "Il y a beaucoup de pollution ici.",
+          "alsoCorrect": [
+            "Ici, il y a beaucoup de pollution."
+          ],
+          "itemId": "la-pollution"
+        },
+        {
+          "id": "b1-u05-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ces animaux ont presque disparu.",
+          "itemId": "un-animal",
+          "audio": "assets/audio/b1/u05/ces_animaux_ont_presque_disparu.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e47",
+          "type": "sayIt",
+          "english": "We waste too much water. (casual)",
+          "answer": "On gaspille trop d'eau.",
+          "itemId": "gaspiller"
+        },
+        {
+          "id": "b1-u05-l1-e48",
+          "type": "sayIt",
+          "english": "What worries you most about the planet, and why?",
+          "answer": "Ce qui m'inquiète, c'est…",
+          "itemId": "en-danger"
+        },
+        {
+          "id": "b1-u05-l1-e49",
+          "type": "dictation",
+          "answer": "Cette loi protège les animaux en danger.",
+          "itemId": "proteger",
+          "audio": "assets/audio/b1/u05/cette_loi_protege_les_animaux_en_danger.mp3"
+        },
+        {
+          "id": "b1-u05-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Le temps est froid, mais le climat se réchauffe.\" Is this possible?",
+          "answer": "Yes: today is cold, but the years get hotter",
+          "options": [
+            "No, it makes no sense",
+            "Yes: today is cold, but the years get hotter"
+          ],
+          "itemId": "le-climat"
+        },
+        {
+          "id": "b1-u05-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "La pollution": "Pollution",
+            "Les déchets": "Waste",
+            "Jeter": "To throw away",
+            "Le climat": "The climate",
+            "Un animal": "An animal",
+            "Disparaître": "To disappear",
+            "En danger": "In danger",
+            "Protéger": "To protect"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-l2",
+      "title": "More and more",
+      "topic": "Changes",
+      "outcome": "You can say how much things are changing, and for how many people.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "de-plus-en-plus",
+          "type": "phrase",
+          "french": "De plus en plus",
+          "english": "More and more",
+          "pronunciation": "duh plew-zahn PLEWSS",
+          "audio": "assets/audio/b1/u05/de_plus_en_plus.mp3",
+          "note": "In front of a word: de plus en plus cher. In front of a thing: de plus en plus de voitures.",
+          "exampleFrench": "Il y a de plus en plus de voitures.",
+          "exampleEnglish": "There are more and more cars."
+        },
+        {
+          "id": "de-moins-en-moins",
+          "type": "phrase",
+          "french": "De moins en moins",
+          "english": "Less and less / Fewer and fewer",
+          "pronunciation": "duh mwan zahn MWAN",
+          "audio": "assets/audio/b1/u05/de_moins_en_moins.mp3",
+          "note": "The same pattern the other way.",
+          "exampleFrench": "Il pleut de moins en moins.",
+          "exampleEnglish": "It rains less and less."
+        },
+        {
+          "id": "la-plupart",
+          "type": "phrase",
+          "french": "La plupart des gens",
+          "english": "Most people",
+          "pronunciation": "la plew-PAR day ZHAHN",
+          "audio": "assets/audio/b1/u05/la_plupart_des_gens.mp3",
+          "note": "The verb is plural: la plupart des gens pensent.",
+          "exampleFrench": "La plupart des gens sont d'accord.",
+          "exampleEnglish": "Most people agree."
+        },
+        {
+          "id": "la-moitie",
+          "type": "word",
+          "french": "La moitié",
+          "english": "Half",
+          "pronunciation": "la mwa-TYAY",
+          "audio": "assets/audio/b1/u05/la_moitie.mp3",
+          "note": "La moitié de: half of. For half an hour: une demi-heure.",
+          "exampleFrench": "J'ai mangé la moitié du gâteau.",
+          "exampleEnglish": "I ate half the cake."
+        },
+        {
+          "id": "augmenter",
+          "type": "word",
+          "french": "Augmenter",
+          "english": "To go up / To increase",
+          "verb": "augmenter",
+          "pronunciation": "ohg-mahn-TAY",
+          "audio": "assets/audio/b1/u05/augmenter.mp3",
+          "note": "For prices, numbers and heat.",
+          "exampleFrench": "Les prix augmentent chaque année.",
+          "exampleEnglish": "Prices go up every year."
+        },
+        {
+          "id": "baisser",
+          "type": "word",
+          "french": "Baisser",
+          "english": "To go down / To lower",
+          "verb": "baisser",
+          "pronunciation": "beh-SAY",
+          "audio": "assets/audio/b1/u05/baisser.mp3",
+          "note": "Baisse le son ! Turn the sound down!",
+          "exampleFrench": "La température va baisser.",
+          "exampleEnglish": "The temperature is going to go down."
+        },
+        {
+          "id": "la-temperature",
+          "type": "word",
+          "french": "La température",
+          "english": "The temperature",
+          "pronunciation": "la tahn-pay-ra-TEWR",
+          "audio": "assets/audio/b1/u05/la_temperature.mp3",
+          "note": "For the weather, and for a fever too.",
+          "exampleFrench": "La température monte.",
+          "exampleEnglish": "The temperature is rising."
+        },
+        {
+          "id": "environ",
+          "type": "word",
+          "french": "Environ",
+          "english": "About / Roughly",
+          "pronunciation": "ahn-vee-ROHN",
+          "audio": "assets/audio/b1/u05/environ.mp3",
+          "note": "Before a number. L'environnement, the environment, is its big cousin.",
+          "exampleFrench": "Il y a environ mille personnes.",
+          "exampleEnglish": "There are about a thousand people."
+        },
+        {
+          "id": "lenergie",
+          "type": "word",
+          "french": "L'énergie",
+          "english": "Energy",
+          "pronunciation": "lay-nehr-ZHEE",
+          "audio": "assets/audio/b1/u05/lenergie.mp3",
+          "note": "For electricity, and for people too.",
+          "exampleFrench": "Le soleil est une énergie gratuite.",
+          "exampleEnglish": "The sun is a free source of energy."
+        },
+        {
+          "id": "actuellement",
+          "type": "word",
+          "french": "Actuellement",
+          "english": "Currently / At the moment",
+          "pronunciation": "ak-tew-el-MAHN",
+          "audio": "assets/audio/b1/u05/actuellement.mp3",
+          "note": "Not \"actually\", which is en fait!",
+          "exampleFrench": "Actuellement, je cherche un appartement.",
+          "exampleEnglish": "I'm currently looking for a flat."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u05-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Les déchets": "Waste",
+            "Gaspiller": "To waste",
+            "Le climat": "The climate",
+            "Disparaître": "To disappear",
+            "La planète": "The planet",
+            "Pardonner": "To forgive"
+          }
+        },
+        {
+          "id": "b1-u05-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is the beach closed?",
+          "french": "La plage est fermée à cause de la pollution de l'eau.",
+          "answer": "The water is polluted",
+          "options": [
+            "The water is polluted",
+            "The sea is too cold",
+            "There are sharks"
+          ],
+          "itemId": "la-pollution",
+          "audio": "assets/audio/b1/u05/la_plage_est_fermee_a_cause_de_la_pollution_de_leau.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e3",
+          "type": "fillGap",
+          "prompt": "Il faut ___ les forêts, pas les couper !",
+          "answer": "protéger",
+          "options": [
+            "gaspiller",
+            "protéger",
+            "protège"
+          ],
+          "itemId": "proteger"
+        },
+        {
+          "id": "b1-u05-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: ten years ago, 100 cars passed each day. Now it's 1,000. What do you say?",
+          "answer": "Il y a de plus en plus de voitures.",
+          "options": [
+            "Il y a de plus en plus de voitures.",
+            "Il y a de moins en moins de voitures."
+          ],
+          "itemId": "de-plus-en-plus"
+        },
+        {
+          "id": "b1-u05-l2-e5",
+          "type": "wordCard",
+          "itemId": "de-plus-en-plus"
+        },
+        {
+          "id": "b1-u05-l2-e6",
+          "type": "shadowing",
+          "french": "De plus en plus",
+          "itemId": "de-plus-en-plus",
+          "audio": "assets/audio/b1/u05/de_plus_en_plus.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e7",
+          "type": "wordCard",
+          "itemId": "de-moins-en-moins"
+        },
+        {
+          "id": "b1-u05-l2-e8",
+          "type": "wordCard",
+          "itemId": "la-plupart"
+        },
+        {
+          "id": "b1-u05-l2-e9",
+          "type": "shadowing",
+          "french": "La plupart des gens",
+          "itemId": "la-plupart",
+          "audio": "assets/audio/b1/u05/la_plupart_des_gens.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e10",
+          "type": "wordCard",
+          "itemId": "la-moitie"
+        },
+        {
+          "id": "b1-u05-l2-e11",
+          "type": "wordCard",
+          "itemId": "augmenter"
+        },
+        {
+          "id": "b1-u05-l2-e12",
+          "type": "shadowing",
+          "french": "Augmenter",
+          "itemId": "augmenter",
+          "audio": "assets/audio/b1/u05/augmenter.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e13",
+          "type": "wordCard",
+          "itemId": "baisser"
+        },
+        {
+          "id": "b1-u05-l2-e14",
+          "type": "wordCard",
+          "itemId": "la-temperature"
+        },
+        {
+          "id": "b1-u05-l2-e15",
+          "type": "shadowing",
+          "french": "La température",
+          "itemId": "la-temperature",
+          "audio": "assets/audio/b1/u05/la_temperature.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e16",
+          "type": "wordCard",
+          "itemId": "environ"
+        },
+        {
+          "id": "b1-u05-l2-e17",
+          "type": "wordCard",
+          "itemId": "lenergie"
+        },
+        {
+          "id": "b1-u05-l2-e18",
+          "type": "shadowing",
+          "french": "L'énergie",
+          "itemId": "lenergie",
+          "audio": "assets/audio/b1/u05/lenergie.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e19",
+          "type": "wordCard",
+          "itemId": "actuellement"
+        },
+        {
+          "id": "b1-u05-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is changing in the village?",
+          "french": "Dans mon village, il y a de moins en moins de jeunes : ils partent en ville.",
+          "answer": "Fewer young people",
+          "options": [
+            "Fewer young people",
+            "More houses",
+            "More young people"
+          ],
+          "itemId": "de-moins-en-moins",
+          "audio": "assets/audio/b1/u05/dans_mon_village_il_y_a_de_moins_en_moins_de_jeunes_ils_partent_en.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "De plus en plus": "More and more",
+            "Augmenter": "To go up",
+            "Baisser": "To go down",
+            "La moitié": "Half",
+            "Environ": "About, roughly"
+          }
+        },
+        {
+          "id": "b1-u05-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Out of 100 people, 80 say yes. What do you say?",
+          "answer": "La plupart des gens disent oui.",
+          "options": [
+            "La moitié des gens disent oui.",
+            "Peu de gens disent oui.",
+            "La plupart des gens disent oui."
+          ],
+          "itemId": "la-plupart"
+        },
+        {
+          "id": "b1-u05-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "How many people came?",
+          "french": "Il y avait environ deux cents personnes à la réunion.",
+          "answer": "About 200",
+          "options": [
+            "Exactly 200",
+            "About 1,200",
+            "About 200"
+          ],
+          "itemId": "environ",
+          "audio": "assets/audio/b1/u05/il_y_avait_environ_deux_cents_personnes_a_la_reunion.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Yesterday it was 32 degrees, and today it's 24. What happened to the temperature?",
+          "answer": "Elle a baissé.",
+          "options": [
+            "Elle a augmenté.",
+            "Elle a baissé.",
+            "Elle a disparu."
+          ],
+          "itemId": "baisser"
+        },
+        {
+          "id": "b1-u05-l2-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "De plus en plus": "de moins en moins",
+            "Augmenter": "baisser",
+            "La plupart": "très peu"
+          },
+          "itemId": "augmenter"
+        },
+        {
+          "id": "b1-u05-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is he doing these days?",
+          "french": "Actuellement, je travaille à la maison, trois jours par semaine.",
+          "answer": "Working from home",
+          "options": [
+            "Looking for work",
+            "Working from home",
+            "Travelling"
+          ],
+          "itemId": "actuellement",
+          "audio": "assets/audio/b1/u05/actuellement_je_travaille_a_la_maison_trois_jours_par_semaine.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La plupart",
+            "Environ",
+            "La moitié",
+            "L'énergie"
+          ],
+          "answer": "L'énergie",
+          "why": "The others say how much or how many.",
+          "itemId": "lenergie"
+        },
+        {
+          "id": "b1-u05-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"La moitié des habitants a voté.\" There are 1,000 people. How many voted?",
+          "answer": "500",
+          "options": [
+            "500",
+            "250",
+            "900"
+          ],
+          "itemId": "la-moitie"
+        },
+        {
+          "id": "b1-u05-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What do they expect for tomorrow?",
+          "french": "Demain, les températures vont monter jusqu'à quarante degrés.",
+          "answer": "Great heat",
+          "options": [
+            "Rain",
+            "Cold",
+            "Great heat"
+          ],
+          "itemId": "la-temperature",
+          "audio": "assets/audio/b1/u05/demain_les_temperatures_vont_monter_jusqua_quarante_degres.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e30",
+          "type": "fillGap",
+          "prompt": "Les prix montent : tout est ___ cher.",
+          "answer": "de plus en plus",
+          "options": [
+            "de plus en plus",
+            "de moins en moins",
+            "plus en plus"
+          ],
+          "itemId": "de-plus-en-plus"
+        },
+        {
+          "id": "b1-u05-l2-e31",
+          "type": "buildSentence",
+          "english": "Most people prefer to go there by car.",
+          "tiles": [
+            "des",
+            "y",
+            "préfèrent",
+            "voiture",
+            "gens",
+            "plupart",
+            "en",
+            "aller",
+            "la"
+          ],
+          "answer": "La plupart des gens préfèrent y aller en voiture.",
+          "itemId": "la-plupart"
+        },
+        {
+          "id": "b1-u05-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "La plupart des gens pense comme toi.",
+          "answer": "La plupart des gens pensent comme toi.",
+          "options": [
+            "penses",
+            "pensent",
+            "penser"
+          ],
+          "why": "Most people is plural: ils pensent.",
+          "itemId": "la-plupart"
+        },
+        {
+          "id": "b1-u05-l2-e33",
+          "type": "fillGap",
+          "prompt": "J'ai froid, on peut ___ la température ?",
+          "answer": "augmenter",
+          "options": [
+            "augmenter",
+            "disparaître",
+            "baisser"
+          ],
+          "itemId": "augmenter"
+        },
+        {
+          "id": "b1-u05-l2-e34",
+          "type": "translate",
+          "english": "There is less and less water.",
+          "answer": "Il y a de moins en moins d'eau.",
+          "itemId": "de-moins-en-moins"
+        },
+        {
+          "id": "b1-u05-l2-e35",
+          "type": "buildSentence",
+          "english": "Half of the food ends up in the bin.",
+          "tiles": [
+            "la",
+            "poubelle",
+            "nourriture",
+            "la",
+            "à",
+            "finit",
+            "de",
+            "moitié",
+            "la"
+          ],
+          "answer": "La moitié de la nourriture finit à la poubelle.",
+          "itemId": "la-moitie"
+        },
+        {
+          "id": "b1-u05-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Le prix du pain a augmenter.",
+          "answer": "Le prix du pain a augmenté.",
+          "options": [
+            "augmente",
+            "augmentent",
+            "augmenté"
+          ],
+          "why": "After a, use the past form: augmenté. It sounds the same.",
+          "itemId": "augmenter"
+        },
+        {
+          "id": "b1-u05-l2-e37",
+          "type": "fillGap",
+          "prompt": "Il y a ___ cinquante arbres, je ne les ai pas comptés.",
+          "answer": "environ",
+          "options": [
+            "actuellement",
+            "environ",
+            "la plupart"
+          ],
+          "itemId": "environ"
+        },
+        {
+          "id": "b1-u05-l2-e38",
+          "type": "buildSentence",
+          "english": "The sun gives us free energy.",
+          "tiles": [
+            "gratuite",
+            "l'énergie",
+            "le",
+            "nous",
+            "donne",
+            "de",
+            "soleil"
+          ],
+          "answer": "Le soleil nous donne de l'énergie gratuite.",
+          "itemId": "lenergie"
+        },
+        {
+          "id": "b1-u05-l2-e39",
+          "type": "translate",
+          "english": "The temperature is going down.",
+          "answer": "La température baisse.",
+          "alsoCorrect": [
+            "La température est en train de baisser.",
+            "La température descend."
+          ],
+          "itemId": "la-temperature"
+        },
+        {
+          "id": "b1-u05-l2-e40",
+          "type": "dictation",
+          "answer": "Actuellement, les prix baissent.",
+          "itemId": "baisser",
+          "audio": "assets/audio/b1/u05/actuellement_les_prix_baissent.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a de plus en plus de monde ici.",
+          "itemId": "de-plus-en-plus",
+          "audio": "assets/audio/b1/u05/il_y_a_de_plus_en_plus_de_monde_ici.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e42",
+          "type": "sayIt",
+          "english": "Most people agree.",
+          "answer": "La plupart des gens sont d'accord.",
+          "itemId": "la-plupart"
+        },
+        {
+          "id": "b1-u05-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La moitié de cette énergie est gaspillée.",
+          "itemId": "la-moitie",
+          "audio": "assets/audio/b1/u05/la_moitie_de_cette_energie_est_gaspillee.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e44",
+          "type": "sayIt",
+          "english": "Prices are going up.",
+          "answer": "Les prix augmentent.",
+          "alsoCorrect": [
+            "Les prix montent."
+          ],
+          "itemId": "augmenter"
+        },
+        {
+          "id": "b1-u05-l2-e45",
+          "type": "sayIt",
+          "english": "About a hundred people.",
+          "answer": "Environ cent personnes.",
+          "itemId": "environ"
+        },
+        {
+          "id": "b1-u05-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il neige de moins en moins en hiver.",
+          "itemId": "de-moins-en-moins",
+          "audio": "assets/audio/b1/u05/il_neige_de_moins_en_moins_en_hiver.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e47",
+          "type": "sayIt",
+          "english": "I'm currently looking for a job.",
+          "answer": "Actuellement, je cherche du travail.",
+          "alsoCorrect": [
+            "Je cherche actuellement du travail.",
+            "Actuellement, je cherche un travail."
+          ],
+          "itemId": "actuellement"
+        },
+        {
+          "id": "b1-u05-l2-e48",
+          "type": "sayIt",
+          "english": "How has your town changed in ten years? Use de plus en plus and de moins en moins.",
+          "answer": "Il y a de plus en plus de… et de moins en moins de…",
+          "itemId": "de-plus-en-plus"
+        },
+        {
+          "id": "b1-u05-l2-e49",
+          "type": "dictation",
+          "answer": "La température augmente d'environ un degré.",
+          "itemId": "la-temperature",
+          "audio": "assets/audio/b1/u05/la_temperature_augmente_denviron_un_degre.mp3"
+        },
+        {
+          "id": "b1-u05-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je n'ai plus d'énergie ce soir.\" What is the person?",
+          "answer": "Tired",
+          "options": [
+            "Rich",
+            "Cold",
+            "Tired"
+          ],
+          "itemId": "lenergie"
+        },
+        {
+          "id": "b1-u05-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "De plus en plus": "More and more",
+            "De moins en moins": "Less and less",
+            "La plupart des gens": "Most people",
+            "La moitié": "Half",
+            "Baisser": "To go down",
+            "Environ": "About, roughly",
+            "L'énergie": "Energy",
+            "Actuellement": "Currently"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-l3",
+      "title": "By walking, by sorting",
+      "topic": "What we can do",
+      "outcome": "You can say how to do something, with en and the -ant form.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-triant",
+          "type": "grammar",
+          "french": "En triant",
+          "english": "By sorting",
+          "verb": "trier",
+          "pronunciation": "ahn tree-AHN",
+          "audio": "assets/audio/b1/u05/en_triant.mp3",
+          "note": "En and the -ant form say how. Take nous trions, drop -ons, add -ant.",
+          "exampleFrench": "On aide la planète en triant ses déchets.",
+          "exampleEnglish": "You help the planet by sorting your rubbish."
+        },
+        {
+          "id": "en-marchant",
+          "type": "grammar",
+          "french": "En marchant",
+          "english": "By walking / While walking",
+          "verb": "marcher",
+          "pronunciation": "ahn mar-SHAHN",
+          "audio": "assets/audio/b1/u05/en_marchant.mp3",
+          "note": "The same form also says that two things happen together.",
+          "exampleFrench": "J'écoute la radio en marchant.",
+          "exampleEnglish": "I listen to the radio while walking."
+        },
+        {
+          "id": "en-faisant",
+          "type": "grammar",
+          "french": "En faisant",
+          "english": "By doing / While doing",
+          "verb": "faire",
+          "pronunciation": "ahn fuh-ZAHN",
+          "audio": "assets/audio/b1/u05/en_faisant.mp3",
+          "note": "From nous faisons, and the sound is \"fuh\" again.",
+          "exampleFrench": "On apprend en faisant des erreurs.",
+          "exampleEnglish": "You learn by making mistakes."
+        },
+        {
+          "id": "reduire",
+          "type": "word",
+          "french": "Réduire",
+          "english": "To reduce",
+          "verb": "réduire",
+          "pronunciation": "ray-DWEER",
+          "audio": "assets/audio/b1/u05/reduire.mp3",
+          "note": "Je réduis, il réduit, nous réduisons.",
+          "exampleFrench": "Il faut réduire nos déchets.",
+          "exampleEnglish": "We must reduce our waste."
+        },
+        {
+          "id": "recycler",
+          "type": "word",
+          "french": "Recycler",
+          "english": "To recycle",
+          "verb": "recycler",
+          "pronunciation": "ruh-see-KLAY",
+          "audio": "assets/audio/b1/u05/recycler.mp3",
+          "note": "Paper, glass and plastic.",
+          "exampleFrench": "Le verre se recycle très bien.",
+          "exampleEnglish": "Glass recycles very well."
+        },
+        {
+          "id": "eteindre",
+          "type": "word",
+          "french": "Éteindre",
+          "english": "To switch off",
+          "verb": "éteindre",
+          "pronunciation": "ay-TAN-druh",
+          "audio": "assets/audio/b1/u05/eteindre.mp3",
+          "note": "J'éteins, il éteint. The opposite is allumer, to switch on.",
+          "exampleFrench": "Éteins la lumière !",
+          "exampleEnglish": "Switch off the light!"
+        },
+        {
+          "id": "reparer",
+          "type": "word",
+          "french": "Réparer",
+          "english": "To repair",
+          "verb": "réparer",
+          "pronunciation": "ray-pa-RAY",
+          "audio": "assets/audio/b1/u05/reparer.mp3",
+          "note": "Instead of throwing away and buying again.",
+          "exampleFrench": "Mon oncle répare des vélos.",
+          "exampleEnglish": "My uncle repairs bikes."
+        },
+        {
+          "id": "eviter",
+          "type": "word",
+          "french": "Éviter",
+          "english": "To avoid",
+          "verb": "éviter",
+          "pronunciation": "ay-vee-TAY",
+          "audio": "assets/audio/b1/u05/eviter.mp3",
+          "note": "A thing, or éviter de and a verb.",
+          "exampleFrench": "J'évite de prendre l'avion.",
+          "exampleEnglish": "I avoid flying."
+        },
+        {
+          "id": "la-lumiere",
+          "type": "word",
+          "french": "La lumière",
+          "english": "The light",
+          "pronunciation": "la lew-MYEHR",
+          "audio": "assets/audio/b1/u05/la_lumiere.mp3",
+          "note": "From the sun or from a lamp.",
+          "exampleFrench": "La lumière est restée allumée.",
+          "exampleEnglish": "The light stayed on."
+        },
+        {
+          "id": "un-geste",
+          "type": "word",
+          "french": "Un geste",
+          "english": "A gesture / A small action",
+          "pronunciation": "uhn ZHEST",
+          "audio": "assets/audio/b1/u05/un_geste.mp3",
+          "note": "For the planet, un petit geste is a small thing that anyone can do.",
+          "exampleFrench": "Chaque geste compte.",
+          "exampleEnglish": "Every little action counts."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u05-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "De plus en plus": "More and more",
+            "La plupart des gens": "Most people",
+            "Augmenter": "To go up",
+            "La moitié": "Half",
+            "Environ": "About, roughly",
+            "Jeter": "To throw away"
+          }
+        },
+        {
+          "id": "b1-u05-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say about prices?",
+          "french": "Tout coûte de plus en plus cher, surtout le riz.",
+          "answer": "They're going up",
+          "options": [
+            "They're going down",
+            "They're going up",
+            "They don't change"
+          ],
+          "itemId": "de-plus-en-plus",
+          "audio": "assets/audio/b1/u05/tout_coute_de_plus_en_plus_cher_surtout_le_riz.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il y a de moins et moins d'oiseaux.",
+          "answer": "Il y a de moins en moins d'oiseaux.",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "The pattern is de moins en moins.",
+          "itemId": "de-moins-en-moins"
+        },
+        {
+          "id": "b1-u05-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je vais au travail en marchant.\" How does this person go to work?",
+          "answer": "On foot",
+          "options": [
+            "On foot",
+            "By bus",
+            "By car"
+          ],
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l3-e5",
+          "type": "wordCard",
+          "itemId": "en-triant"
+        },
+        {
+          "id": "b1-u05-l3-e6",
+          "type": "shadowing",
+          "french": "En triant",
+          "itemId": "en-triant",
+          "audio": "assets/audio/b1/u05/en_triant.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e7",
+          "type": "wordCard",
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l3-e8",
+          "type": "wordCard",
+          "itemId": "en-faisant"
+        },
+        {
+          "id": "b1-u05-l3-e9",
+          "type": "shadowing",
+          "french": "En faisant",
+          "itemId": "en-faisant",
+          "audio": "assets/audio/b1/u05/en_faisant.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e10",
+          "type": "wordCard",
+          "itemId": "reduire"
+        },
+        {
+          "id": "b1-u05-l3-e11",
+          "type": "wordCard",
+          "itemId": "recycler"
+        },
+        {
+          "id": "b1-u05-l3-e12",
+          "type": "shadowing",
+          "french": "Recycler",
+          "itemId": "recycler",
+          "audio": "assets/audio/b1/u05/recycler.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e13",
+          "type": "wordCard",
+          "itemId": "eteindre"
+        },
+        {
+          "id": "b1-u05-l3-e14",
+          "type": "wordCard",
+          "itemId": "reparer"
+        },
+        {
+          "id": "b1-u05-l3-e15",
+          "type": "shadowing",
+          "french": "Réparer",
+          "itemId": "reparer",
+          "audio": "assets/audio/b1/u05/reparer.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e16",
+          "type": "wordCard",
+          "itemId": "eviter"
+        },
+        {
+          "id": "b1-u05-l3-e17",
+          "type": "wordCard",
+          "itemId": "la-lumiere"
+        },
+        {
+          "id": "b1-u05-l3-e18",
+          "type": "shadowing",
+          "french": "La lumière",
+          "itemId": "la-lumiere",
+          "audio": "assets/audio/b1/u05/la_lumiere.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-geste"
+        },
+        {
+          "id": "b1-u05-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "How does she help the planet?",
+          "french": "Chez nous, on trie tout : le papier, le verre, le plastique. En triant, on jette moins.",
+          "answer": "By sorting",
+          "options": [
+            "By sorting",
+            "By walking",
+            "By planting trees"
+          ],
+          "itemId": "en-triant",
+          "audio": "assets/audio/b1/u05/chez_nous_on_trie_tout_le_papier_le_verre_le_plastique_en_triant_on.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "En marchant": "By walking",
+            "Recycler": "To recycle",
+            "Éteindre": "To switch off",
+            "Réparer": "To repair",
+            "Éviter": "To avoid"
+          }
+        },
+        {
+          "id": "b1-u05-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "You leave the room, and it's bright inside. What should you do?",
+          "answer": "Éteindre la lumière",
+          "options": [
+            "Recycler la lumière",
+            "Réparer la porte",
+            "Éteindre la lumière"
+          ],
+          "itemId": "eteindre"
+        },
+        {
+          "id": "b1-u05-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did he do with his old phone?",
+          "french": "Mon téléphone était cassé, mais je l'ai fait réparer pour vingt euros.",
+          "answer": "Had it repaired",
+          "options": [
+            "Sold it",
+            "Threw it away",
+            "Had it repaired"
+          ],
+          "itemId": "reparer",
+          "audio": "assets/audio/b1/u05/mon_telephone_etait_casse_mais_je_lai_fait_reparer_pour_vingt_euros.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"On apprend en faisant.\" What is the idea?",
+          "answer": "You learn by doing",
+          "options": [
+            "You learn by doing",
+            "You learn by watching",
+            "You learn by reading"
+          ],
+          "itemId": "en-faisant"
+        },
+        {
+          "id": "b1-u05-l3-e25",
+          "type": "match",
+          "prompt": "How? Match each goal to a way.",
+          "pairs": {
+            "Avoir moins de déchets": "en recyclant",
+            "Être en forme": "en faisant du sport",
+            "Payer moins d'électricité": "en éteignant la lumière"
+          },
+          "itemId": "recycler"
+        },
+        {
+          "id": "b1-u05-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she avoid?",
+          "french": "J'évite d'acheter des bouteilles en plastique.",
+          "answer": "Plastic bottles",
+          "options": [
+            "Water",
+            "Plastic bottles",
+            "Glass bottles"
+          ],
+          "itemId": "eviter",
+          "audio": "assets/audio/b1/u05/jevite_dacheter_des_bouteilles_en_plastique.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Éviter",
+            "Réduire",
+            "Éteindre",
+            "La lumière"
+          ],
+          "answer": "La lumière",
+          "why": "The others are verbs.",
+          "itemId": "la-lumiere"
+        },
+        {
+          "id": "b1-u05-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Chaque petit geste compte.\" What does it mean?",
+          "answer": "Small actions matter",
+          "options": [
+            "Only big actions matter",
+            "Small actions matter",
+            "Count your actions"
+          ],
+          "itemId": "un-geste"
+        },
+        {
+          "id": "b1-u05-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the town want to do?",
+          "french": "La ville veut réduire le nombre de voitures dans le centre.",
+          "answer": "Have fewer cars",
+          "options": [
+            "Build a road",
+            "Have more cars",
+            "Have fewer cars"
+          ],
+          "itemId": "reduire",
+          "audio": "assets/audio/b1/u05/la_ville_veut_reduire_le_nombre_de_voitures_dans_le_centre.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e30",
+          "type": "fillGap",
+          "prompt": "Il chante en ___ la vaisselle.",
+          "answer": "faisant",
+          "options": [
+            "faisant",
+            "fait",
+            "faire"
+          ],
+          "itemId": "en-faisant"
+        },
+        {
+          "id": "b1-u05-l3-e31",
+          "type": "buildSentence",
+          "english": "I listen to music while walking.",
+          "tiles": [
+            "la",
+            "j'écoute",
+            "musique",
+            "en",
+            "marchant",
+            "de"
+          ],
+          "answer": "J'écoute de la musique en marchant.",
+          "alsoCorrect": [
+            "En marchant, j'écoute de la musique."
+          ],
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "On aide la planète en trier les déchets.",
+          "answer": "On aide la planète en triant les déchets.",
+          "options": [
+            "triant",
+            "trié",
+            "triez"
+          ],
+          "why": "After en, use the -ant form: en triant.",
+          "itemId": "en-triant"
+        },
+        {
+          "id": "b1-u05-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il fait jour, ___ la lumière !",
+          "answer": "éteins",
+          "options": [
+            "éteint",
+            "éteindre",
+            "éteins"
+          ],
+          "itemId": "eteindre"
+        },
+        {
+          "id": "b1-u05-l3-e34",
+          "type": "translate",
+          "english": "We must reduce our waste.",
+          "answer": "Il faut réduire nos déchets.",
+          "alsoCorrect": [
+            "Nous devons réduire nos déchets.",
+            "On doit réduire nos déchets."
+          ],
+          "itemId": "reduire"
+        },
+        {
+          "id": "b1-u05-l3-e35",
+          "type": "buildSentence",
+          "english": "You can repair this bike instead of throwing it away. (to a friend)",
+          "tiles": [
+            "lieu",
+            "réparer",
+            "vélo",
+            "le",
+            "jeter",
+            "tu",
+            "de",
+            "au",
+            "ce",
+            "peux"
+          ],
+          "answer": "Tu peux réparer ce vélo au lieu de le jeter.",
+          "alsoCorrect": [
+            "Au lieu de le jeter, tu peux réparer ce vélo."
+          ],
+          "itemId": "reparer"
+        },
+        {
+          "id": "b1-u05-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'évite à prendre la voiture.",
+          "answer": "J'évite de prendre la voiture.",
+          "options": [
+            "de",
+            "en",
+            "pour"
+          ],
+          "why": "Éviter de, then a whole verb.",
+          "itemId": "eviter"
+        },
+        {
+          "id": "b1-u05-l3-e37",
+          "type": "fillGap",
+          "prompt": "Le verre et le papier, on peut les ___.",
+          "answer": "recycler",
+          "options": [
+            "recycler",
+            "éteindre",
+            "éviter"
+          ],
+          "itemId": "recycler"
+        },
+        {
+          "id": "b1-u05-l3-e38",
+          "type": "buildSentence",
+          "english": "It's a small gesture, but it's important.",
+          "tiles": [
+            "petit",
+            "un",
+            "c'est",
+            "mais",
+            "important",
+            "c'est",
+            "geste"
+          ],
+          "answer": "C'est un petit geste, mais c'est important.",
+          "itemId": "un-geste"
+        },
+        {
+          "id": "b1-u05-l3-e39",
+          "type": "translate",
+          "english": "There isn't enough light here.",
+          "answer": "Il n'y a pas assez de lumière ici.",
+          "alsoCorrect": [
+            "Ici, il n'y a pas assez de lumière."
+          ],
+          "itemId": "la-lumiere"
+        },
+        {
+          "id": "b1-u05-l3-e40",
+          "type": "dictation",
+          "answer": "On apprend en faisant des erreurs.",
+          "itemId": "en-faisant",
+          "audio": "assets/audio/b1/u05/on_apprend_en_faisant_des_erreurs.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'évite de gaspiller en achetant moins.",
+          "itemId": "eviter",
+          "audio": "assets/audio/b1/u05/jevite_de_gaspiller_en_achetant_moins.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e42",
+          "type": "sayIt",
+          "english": "Switch off the light! (to a friend)",
+          "answer": "Éteins la lumière !",
+          "itemId": "eteindre"
+        },
+        {
+          "id": "b1-u05-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En triant, on réduit nos déchets.",
+          "itemId": "en-triant",
+          "audio": "assets/audio/b1/u05/en_triant_on_reduit_nos_dechets.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e44",
+          "type": "sayIt",
+          "english": "You can repair it. (to a friend, use le)",
+          "answer": "Tu peux le réparer.",
+          "alsoCorrect": [
+            "On peut le réparer."
+          ],
+          "itemId": "reparer"
+        },
+        {
+          "id": "b1-u05-l3-e45",
+          "type": "sayIt",
+          "english": "I'm thinking while walking.",
+          "answer": "Je réfléchis en marchant.",
+          "alsoCorrect": [
+            "Je pense en marchant."
+          ],
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La lumière du soir est magnifique.",
+          "itemId": "la-lumiere",
+          "audio": "assets/audio/b1/u05/la_lumiere_du_soir_est_magnifique.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e47",
+          "type": "sayIt",
+          "english": "We recycle glass. (casual)",
+          "answer": "On recycle le verre.",
+          "itemId": "recycler"
+        },
+        {
+          "id": "b1-u05-l3-e48",
+          "type": "sayIt",
+          "english": "What three small things do you do, or could you do, for the planet?",
+          "answer": "J'évite de… Je réduis… en…",
+          "itemId": "un-geste"
+        },
+        {
+          "id": "b1-u05-l3-e49",
+          "type": "dictation",
+          "answer": "Il faut réduire la pollution.",
+          "itemId": "reduire",
+          "audio": "assets/audio/b1/u05/il_faut_reduire_la_pollution.mp3"
+        },
+        {
+          "id": "b1-u05-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Elle est tombée en courant.\" When did she fall?",
+          "answer": "While she was running",
+          "options": [
+            "Before she ran",
+            "After the race",
+            "While she was running"
+          ],
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "En triant": "By sorting",
+            "En marchant": "By walking",
+            "En faisant": "By doing",
+            "Réduire": "To reduce",
+            "Éteindre": "To switch off",
+            "Éviter": "To avoid",
+            "La lumière": "The light",
+            "Un geste": "A small action"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-l4",
+      "title": "My neighbourhood",
+      "topic": "Life in town",
+      "outcome": "You can describe the good and bad sides of a town, and suggest changes.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-quartier",
+          "type": "word",
+          "french": "Un quartier",
+          "english": "A neighbourhood",
+          "pronunciation": "uhn kar-TYAY",
+          "audio": "assets/audio/b1/u05/un_quartier.mp3",
+          "note": "Quart is a quarter, and un quartier is one part of a town.",
+          "exampleFrench": "C'est un quartier très vivant.",
+          "exampleEnglish": "It's a very lively neighbourhood."
+        },
+        {
+          "id": "un-habitant",
+          "type": "word",
+          "french": "Un habitant",
+          "english": "A resident / An inhabitant",
+          "pronunciation": "uhn na-bee-TAHN",
+          "audio": "assets/audio/b1/u05/un_habitant.mp3",
+          "note": "From habiter.",
+          "exampleFrench": "La ville a cent mille habitants.",
+          "exampleEnglish": "The town has a hundred thousand inhabitants."
+        },
+        {
+          "id": "les-transports",
+          "type": "word",
+          "french": "Les transports en commun",
+          "english": "Public transport",
+          "pronunciation": "lay trahnss-por ahn koh-MUHN",
+          "audio": "assets/audio/b1/u05/les_transports_en_commun.mp3",
+          "note": "En commun: together. Buses, trains and trams.",
+          "exampleFrench": "Je prends les transports en commun.",
+          "exampleEnglish": "I use public transport."
+        },
+        {
+          "id": "un-bouchon",
+          "type": "word",
+          "french": "Un bouchon",
+          "english": "A traffic jam",
+          "pronunciation": "uhn boo-SHOHN",
+          "audio": "assets/audio/b1/u05/un_bouchon.mp3",
+          "note": "Also the cork of a bottle: nothing comes through.",
+          "exampleFrench": "Il y a un bouchon sur le pont.",
+          "exampleEnglish": "There's a traffic jam on the bridge."
+        },
+        {
+          "id": "construire",
+          "type": "word",
+          "french": "Construire",
+          "english": "To build",
+          "verb": "construire",
+          "pronunciation": "kohn-STRWEER",
+          "audio": "assets/audio/b1/u05/construire.mp3",
+          "note": "Like réduire: je construis. In the past: construit.",
+          "exampleFrench": "On construit une école ici.",
+          "exampleEnglish": "They're building a school here."
+        },
+        {
+          "id": "un-espace-vert",
+          "type": "phrase",
+          "french": "Un espace vert",
+          "english": "A green space",
+          "pronunciation": "uhn ness-pass VEHR",
+          "audio": "assets/audio/b1/u05/un_espace_vert.mp3",
+          "note": "A park, a garden or a bit of grass.",
+          "exampleFrench": "Il manque des espaces verts.",
+          "exampleEnglish": "There aren't enough green spaces."
+        },
+        {
+          "id": "le-maire",
+          "type": "word",
+          "french": "Le maire",
+          "english": "The mayor",
+          "pronunciation": "luh MEHR",
+          "audio": "assets/audio/b1/u05/le_maire.mp3",
+          "note": "It sounds like la mer and la mère. A woman: la maire.",
+          "exampleFrench": "Le maire habite dans ma rue.",
+          "exampleEnglish": "The mayor lives in my street."
+        },
+        {
+          "id": "bruyant",
+          "type": "word",
+          "french": "Bruyant",
+          "english": "Noisy",
+          "pronunciation": "brew-ee-YAHN",
+          "audio": "assets/audio/b1/u05/bruyant.mp3",
+          "note": "From le bruit. With a feminine word: bruyante.",
+          "exampleFrench": "Cette rue est trop bruyante.",
+          "exampleEnglish": "This street is too noisy."
+        },
+        {
+          "id": "une-solution",
+          "type": "word",
+          "french": "Une solution",
+          "english": "A solution",
+          "pronunciation": "ewn so-lew-SYOHN",
+          "audio": "assets/audio/b1/u05/une_solution.mp3",
+          "note": "Trouver une solution: to find a way out.",
+          "exampleFrench": "Il doit y avoir une solution.",
+          "exampleEnglish": "There must be a solution."
+        },
+        {
+          "id": "ameliorer",
+          "type": "word",
+          "french": "Améliorer",
+          "english": "To improve",
+          "verb": "améliorer",
+          "pronunciation": "a-may-lyo-RAY",
+          "audio": "assets/audio/b1/u05/ameliorer.mp3",
+          "note": "From meilleur. To get better by itself: s'améliorer.",
+          "exampleFrench": "Comment améliorer la vie en ville ?",
+          "exampleEnglish": "How can we improve life in town?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u05-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "En triant": "By sorting",
+            "Réduire": "To reduce",
+            "Éviter": "To avoid",
+            "Réparer": "To repair",
+            "Un geste": "A small action",
+            "De moins en moins": "Less and less"
+          }
+        },
+        {
+          "id": "b1-u05-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "How did he lose weight?",
+          "french": "J'ai perdu dix kilos en mangeant moins de sucre.",
+          "answer": "By eating less sugar",
+          "options": [
+            "By sleeping more",
+            "By running",
+            "By eating less sugar"
+          ],
+          "itemId": "en-faisant",
+          "audio": "assets/audio/b1/u05/jai_perdu_dix_kilos_en_mangeant_moins_de_sucre.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e3",
+          "type": "fillGap",
+          "prompt": "Ferme la porte en ___, s'il te plaît.",
+          "answer": "sortant",
+          "options": [
+            "sors",
+            "sortant",
+            "sortir"
+          ],
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je suis en retard, il y avait un bouchon sur l'autoroute.\" What was the problem?",
+          "answer": "A traffic jam",
+          "options": [
+            "A closed shop",
+            "An accident at home",
+            "A traffic jam"
+          ],
+          "itemId": "un-bouchon"
+        },
+        {
+          "id": "b1-u05-l4-e5",
+          "type": "wordCard",
+          "itemId": "un-quartier"
+        },
+        {
+          "id": "b1-u05-l4-e6",
+          "type": "shadowing",
+          "french": "Un quartier",
+          "itemId": "un-quartier",
+          "audio": "assets/audio/b1/u05/un_quartier.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-habitant"
+        },
+        {
+          "id": "b1-u05-l4-e8",
+          "type": "wordCard",
+          "itemId": "les-transports"
+        },
+        {
+          "id": "b1-u05-l4-e9",
+          "type": "shadowing",
+          "french": "Les transports en commun",
+          "itemId": "les-transports",
+          "audio": "assets/audio/b1/u05/les_transports_en_commun.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e10",
+          "type": "wordCard",
+          "itemId": "un-bouchon"
+        },
+        {
+          "id": "b1-u05-l4-e11",
+          "type": "wordCard",
+          "itemId": "construire"
+        },
+        {
+          "id": "b1-u05-l4-e12",
+          "type": "shadowing",
+          "french": "Construire",
+          "itemId": "construire",
+          "audio": "assets/audio/b1/u05/construire.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-espace-vert"
+        },
+        {
+          "id": "b1-u05-l4-e14",
+          "type": "wordCard",
+          "itemId": "le-maire"
+        },
+        {
+          "id": "b1-u05-l4-e15",
+          "type": "shadowing",
+          "french": "Le maire",
+          "itemId": "le-maire",
+          "audio": "assets/audio/b1/u05/le_maire.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e16",
+          "type": "wordCard",
+          "itemId": "bruyant"
+        },
+        {
+          "id": "b1-u05-l4-e17",
+          "type": "wordCard",
+          "itemId": "une-solution"
+        },
+        {
+          "id": "b1-u05-l4-e18",
+          "type": "shadowing",
+          "french": "Une solution",
+          "itemId": "une-solution",
+          "audio": "assets/audio/b1/u05/une_solution.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e19",
+          "type": "wordCard",
+          "itemId": "ameliorer"
+        },
+        {
+          "id": "b1-u05-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is missing here?",
+          "french": "Il n'y a que des immeubles ici. Il nous faut un espace vert pour les enfants.",
+          "answer": "A green space",
+          "options": [
+            "A shop",
+            "A green space",
+            "A school"
+          ],
+          "itemId": "un-espace-vert",
+          "audio": "assets/audio/b1/u05/il_ny_a_que_des_immeubles_ici_il_nous_faut_un_espace_vert_pour_les.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un quartier": "A neighbourhood",
+            "Un habitant": "A resident",
+            "Construire": "To build",
+            "Améliorer": "To improve",
+            "Un bouchon": "A traffic jam"
+          }
+        },
+        {
+          "id": "b1-u05-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Who runs the town?",
+          "answer": "Le maire",
+          "options": [
+            "Le vendeur",
+            "Le voisin",
+            "Le maire"
+          ],
+          "itemId": "le-maire"
+        },
+        {
+          "id": "b1-u05-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "How does she get to work?",
+          "french": "Je n'ai pas de voiture. Je prends les transports en commun, c'est moins cher.",
+          "answer": "By public transport",
+          "options": [
+            "By car",
+            "On foot",
+            "By public transport"
+          ],
+          "itemId": "les-transports",
+          "audio": "assets/audio/b1/u05/je_nai_pas_de_voiture_je_prends_les_transports_en_commun_cest_moins.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je dors mal, il y a un bar sous ma fenêtre.\" What is the street like?",
+          "answer": "Bruyante",
+          "options": [
+            "Calme",
+            "Bruyante",
+            "Vide"
+          ],
+          "itemId": "bruyant"
+        },
+        {
+          "id": "b1-u05-l4-e25",
+          "type": "match",
+          "prompt": "Match the problem to a solution.",
+          "pairs": {
+            "Il y a trop de voitures": "améliorer les transports",
+            "Il n'y a pas assez d'écoles": "construire une école",
+            "Il fait trop chaud": "planter des arbres"
+          },
+          "itemId": "une-solution"
+        },
+        {
+          "id": "b1-u05-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What are they building?",
+          "french": "On construit un nouvel hôpital à côté de la gare.",
+          "answer": "A hospital",
+          "options": [
+            "A hospital",
+            "A station",
+            "A hotel"
+          ],
+          "itemId": "construire",
+          "audio": "assets/audio/b1/u05/on_construit_un_nouvel_hopital_a_cote_de_la_gare.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un habitant",
+            "Un voisin",
+            "Un maire",
+            "Un quartier"
+          ],
+          "answer": "Un quartier",
+          "why": "The others are people.",
+          "itemId": "un-habitant"
+        },
+        {
+          "id": "b1-u05-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"La ville a amélioré les bus.\" What are the buses like now?",
+          "answer": "Better",
+          "options": [
+            "Better",
+            "Worse",
+            "Slower"
+          ],
+          "itemId": "ameliorer"
+        },
+        {
+          "id": "b1-u05-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is this part of town like?",
+          "french": "C'est un quartier très vivant, avec des marchés et de la musique.",
+          "answer": "Lively",
+          "options": [
+            "Lively",
+            "Dangerous",
+            "Quiet"
+          ],
+          "itemId": "un-quartier",
+          "audio": "assets/audio/b1/u05/cest_un_quartier_tres_vivant_avec_des_marches_et_de_la_musique.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e30",
+          "type": "fillGap",
+          "prompt": "Mon ___ est calme, mais il n'y a pas de magasins.",
+          "answer": "quartier",
+          "options": [
+            "habitant",
+            "quartier",
+            "bouchon"
+          ],
+          "itemId": "un-quartier"
+        },
+        {
+          "id": "b1-u05-l4-e31",
+          "type": "buildSentence",
+          "english": "The inhabitants are asking for more public transport.",
+          "tiles": [
+            "commun",
+            "demandent",
+            "habitants",
+            "de",
+            "transports",
+            "plus",
+            "les",
+            "en"
+          ],
+          "answer": "Les habitants demandent plus de transports en commun.",
+          "itemId": "les-transports"
+        },
+        {
+          "id": "b1-u05-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ma rue est très bruyant la nuit.",
+          "answer": "Ma rue est très bruyante la nuit.",
+          "options": [
+            "bruit",
+            "bruyants",
+            "bruyante"
+          ],
+          "why": "Rue is feminine: bruyante, and you hear the t.",
+          "itemId": "bruyant"
+        },
+        {
+          "id": "b1-u05-l4-e33",
+          "type": "fillGap",
+          "prompt": "Il y a un ___ de cinq kilomètres sur la route.",
+          "answer": "bouchon",
+          "options": [
+            "maire",
+            "quartier",
+            "bouchon"
+          ],
+          "itemId": "un-bouchon"
+        },
+        {
+          "id": "b1-u05-l4-e34",
+          "type": "translate",
+          "english": "We must find a solution.",
+          "answer": "Il faut trouver une solution.",
+          "alsoCorrect": [
+            "On doit trouver une solution.",
+            "Nous devons trouver une solution."
+          ],
+          "itemId": "une-solution"
+        },
+        {
+          "id": "b1-u05-l4-e35",
+          "type": "buildSentence",
+          "english": "They have built houses instead of a green space. (use ils)",
+          "tiles": [
+            "des",
+            "vert",
+            "ont",
+            "d'un",
+            "maisons",
+            "lieu",
+            "construit",
+            "au",
+            "ils",
+            "espace"
+          ],
+          "answer": "Ils ont construit des maisons au lieu d'un espace vert.",
+          "alsoCorrect": [
+            "Au lieu d'un espace vert, ils ont construit des maisons."
+          ],
+          "itemId": "un-espace-vert"
+        },
+        {
+          "id": "b1-u05-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils ont construire un pont.",
+          "answer": "Ils ont construit un pont.",
+          "options": [
+            "construit",
+            "construisent",
+            "construisez"
+          ],
+          "why": "After ont, use the past form: construit.",
+          "itemId": "construire"
+        },
+        {
+          "id": "b1-u05-l4-e37",
+          "type": "fillGap",
+          "prompt": "La ville a environ dix mille ___.",
+          "answer": "habitants",
+          "options": [
+            "habitants",
+            "quartiers",
+            "maires"
+          ],
+          "itemId": "un-habitant"
+        },
+        {
+          "id": "b1-u05-l4-e38",
+          "type": "buildSentence",
+          "english": "The mayor wants to improve the neighbourhood.",
+          "tiles": [
+            "le",
+            "améliorer",
+            "maire",
+            "quartier",
+            "veut",
+            "le"
+          ],
+          "answer": "Le maire veut améliorer le quartier.",
+          "itemId": "ameliorer"
+        },
+        {
+          "id": "b1-u05-l4-e39",
+          "type": "translate",
+          "english": "I use public transport.",
+          "answer": "Je prends les transports en commun.",
+          "alsoCorrect": [
+            "J'utilise les transports en commun."
+          ],
+          "itemId": "les-transports"
+        },
+        {
+          "id": "b1-u05-l4-e40",
+          "type": "dictation",
+          "answer": "Le maire écoute les habitants.",
+          "itemId": "le-maire",
+          "audio": "assets/audio/b1/u05/le_maire_ecoute_les_habitants.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a encore un bouchon ce matin !",
+          "itemId": "un-bouchon",
+          "audio": "assets/audio/b1/u05/il_y_a_encore_un_bouchon_ce_matin.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e42",
+          "type": "sayIt",
+          "english": "My neighbourhood is very quiet.",
+          "answer": "Mon quartier est très calme.",
+          "itemId": "un-quartier"
+        },
+        {
+          "id": "b1-u05-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On pourrait construire un espace vert.",
+          "itemId": "construire",
+          "audio": "assets/audio/b1/u05/on_pourrait_construire_un_espace_vert.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e44",
+          "type": "sayIt",
+          "english": "This street is noisy.",
+          "answer": "Cette rue est bruyante.",
+          "alsoCorrect": [
+            "La rue est bruyante."
+          ],
+          "itemId": "bruyant"
+        },
+        {
+          "id": "b1-u05-l4-e45",
+          "type": "sayIt",
+          "english": "I have a solution.",
+          "answer": "J'ai une solution.",
+          "itemId": "une-solution"
+        },
+        {
+          "id": "b1-u05-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le maire a promis d'améliorer les transports.",
+          "itemId": "ameliorer",
+          "audio": "assets/audio/b1/u05/le_maire_a_promis_dameliorer_les_transports.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e47",
+          "type": "sayIt",
+          "english": "Who is the mayor?",
+          "answer": "Qui est le maire ?",
+          "alsoCorrect": [
+            "C'est qui, le maire ?"
+          ],
+          "itemId": "le-maire"
+        },
+        {
+          "id": "b1-u05-l4-e48",
+          "type": "sayIt",
+          "english": "Describe your neighbourhood: one good thing, one problem, one solution.",
+          "answer": "Mon quartier est… Le problème, c'est… On pourrait…",
+          "itemId": "un-espace-vert"
+        },
+        {
+          "id": "b1-u05-l4-e49",
+          "type": "dictation",
+          "answer": "Les habitants cherchent une solution.",
+          "itemId": "un-habitant",
+          "audio": "assets/audio/b1/u05/les_habitants_cherchent_une_solution.mp3"
+        },
+        {
+          "id": "b1-u05-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"En commun\" means \"together\". So what is \"un compte en commun\" at a bank?",
+          "answer": "A shared account",
+          "options": [
+            "An empty account",
+            "A shared account",
+            "A cheap account"
+          ],
+          "itemId": "les-transports"
+        },
+        {
+          "id": "b1-u05-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un quartier": "A neighbourhood",
+            "Un habitant": "A resident",
+            "Un bouchon": "A traffic jam",
+            "Construire": "To build",
+            "Un espace vert": "A green space",
+            "Bruyant": "Noisy",
+            "Une solution": "A solution",
+            "Améliorer": "To improve"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-l5",
+      "title": "The empty field",
+      "outcome": "You can describe a problem in your town and defend an idea.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u05-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "La planète": "The planet",
+            "La pollution": "Pollution",
+            "Les déchets": "Waste",
+            "Le climat": "The climate",
+            "Un animal": "An animal",
+            "L'énergie": "Energy",
+            "La lumière": "The light",
+            "La température": "The temperature"
+          }
+        },
+        {
+          "id": "b1-u05-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "The mayor opens the meeting. What is the question?",
+          "french": "Que faire de ce terrain vide ? Un parking ou un espace vert ?",
+          "answer": "What to do with the field",
+          "options": [
+            "What to do with the field",
+            "When to clean the field",
+            "Who bought the field"
+          ],
+          "itemId": "un-espace-vert",
+          "audio": "assets/audio/b1/u05/que_faire_de_ce_terrain_vide_un_parking_ou_un_espace_vert.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e3",
+          "type": "buildSentence",
+          "english": "There are more and more cars in the neighbourhood.",
+          "tiles": [
+            "quartier",
+            "plus",
+            "y",
+            "il",
+            "plus",
+            "de",
+            "voitures",
+            "de",
+            "dans",
+            "en",
+            "a",
+            "le"
+          ],
+          "answer": "Il y a de plus en plus de voitures dans le quartier.",
+          "alsoCorrect": [
+            "Dans le quartier, il y a de plus en plus de voitures."
+          ],
+          "itemId": "de-plus-en-plus"
+        },
+        {
+          "id": "b1-u05-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "La plupart des habitants veut un parc.",
+          "answer": "La plupart des habitants veulent un parc.",
+          "options": [
+            "veux",
+            "veulent",
+            "vouloir"
+          ],
+          "why": "La plupart is plural here: ils veulent.",
+          "itemId": "la-plupart"
+        },
+        {
+          "id": "b1-u05-l5-e5",
+          "type": "fillGap",
+          "prompt": "On pourrait ___ un parc avec des arbres.",
+          "answer": "construire",
+          "options": [
+            "construire",
+            "disparaître",
+            "construit"
+          ],
+          "itemId": "construire"
+        },
+        {
+          "id": "b1-u05-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "The mayor asks \"Et ça coûte combien, environ ?\" What does she want?",
+          "answer": "A rough price",
+          "options": [
+            "The exact price",
+            "A discount",
+            "A rough price"
+          ],
+          "itemId": "environ"
+        },
+        {
+          "id": "b1-u05-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Gaspiller": "To waste",
+            "Protéger": "To protect",
+            "Réduire": "To reduce",
+            "Recycler": "To recycle",
+            "Éteindre": "To switch off",
+            "Réparer": "To repair",
+            "Éviter": "To avoid",
+            "Disparaître": "To disappear"
+          }
+        },
+        {
+          "id": "b1-u05-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does the woman propose?",
+          "french": "En plantant des arbres, on peut faire baisser la température dans la rue.",
+          "answer": "To plant trees",
+          "options": [
+            "To close the street",
+            "To plant trees",
+            "To cut the trees"
+          ],
+          "itemId": "baisser",
+          "audio": "assets/audio/b1/u05/en_plantant_des_arbres_on_peut_faire_baisser_la_temperature_dans_la.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e9",
+          "type": "fillGap",
+          "prompt": "On peut aider ___ faisant de petites choses.",
+          "answer": "en",
+          "options": [
+            "à",
+            "en",
+            "par"
+          ],
+          "itemId": "en-faisant"
+        },
+        {
+          "id": "b1-u05-l5-e10",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Augmenter": "baisser",
+            "Bruyant": "calme",
+            "Jeter": "garder",
+            "De plus en plus": "de moins en moins"
+          },
+          "itemId": "augmenter"
+        },
+        {
+          "id": "b1-u05-l5-e11",
+          "type": "buildSentence",
+          "english": "We must find a solution for the waste.",
+          "tiles": [
+            "solution",
+            "pour",
+            "une",
+            "les",
+            "faut",
+            "déchets",
+            "trouver",
+            "il"
+          ],
+          "answer": "Il faut trouver une solution pour les déchets.",
+          "alsoCorrect": [
+            "Pour les déchets, il faut trouver une solution."
+          ],
+          "itemId": "une-solution"
+        },
+        {
+          "id": "b1-u05-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Je fais des photos en marcher.",
+          "answer": "Je fais des photos en marchant.",
+          "options": [
+            "marchant",
+            "marchez",
+            "marché"
+          ],
+          "why": "After en, use the -ant form: en marchant.",
+          "itemId": "en-marchant"
+        },
+        {
+          "id": "b1-u05-l5-e13",
+          "type": "translate",
+          "english": "Every little gesture counts.",
+          "answer": "Chaque geste compte.",
+          "alsoCorrect": [
+            "Chaque petit geste compte."
+          ],
+          "itemId": "un-geste"
+        },
+        {
+          "id": "b1-u05-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the old man regret?",
+          "french": "Avant, il y avait des oiseaux ici. Maintenant, il y en a de moins en moins.",
+          "answer": "Fewer birds",
+          "options": [
+            "Fewer houses",
+            "Fewer friends",
+            "Fewer birds"
+          ],
+          "itemId": "de-moins-en-moins",
+          "audio": "assets/audio/b1/u05/avant_il_y_avait_des_oiseaux_ici_maintenant_il_y_en_a_de_moins_en.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Ne jetez plus vos vieux meubles !\" What could people do?",
+          "answer": "Les réparer",
+          "options": [
+            "Les gaspiller",
+            "Les éteindre",
+            "Les réparer"
+          ],
+          "itemId": "reparer"
+        },
+        {
+          "id": "b1-u05-l5-e16",
+          "type": "fillGap",
+          "prompt": "La rivière est en ___ à cause de l'usine.",
+          "answer": "danger",
+          "options": [
+            "énergie",
+            "danger",
+            "geste"
+          ],
+          "itemId": "en-danger"
+        },
+        {
+          "id": "b1-u05-l5-e17",
+          "type": "buildSentence",
+          "english": "Currently, half of the inhabitants use the bus.",
+          "tiles": [
+            "bus",
+            "moitié",
+            "prend",
+            "actuellement",
+            "la",
+            "habitants",
+            "le",
+            "des"
+          ],
+          "answer": "Actuellement, la moitié des habitants prend le bus.",
+          "itemId": "la-moitie"
+        },
+        {
+          "id": "b1-u05-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Trier": "les déchets",
+            "Éteindre": "la lumière",
+            "Prendre": "les transports en commun",
+            "Protéger": "les animaux"
+          },
+          "itemId": "en-triant"
+        },
+        {
+          "id": "b1-u05-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Le climat a changer.",
+          "answer": "Le climat a changé.",
+          "options": [
+            "changez",
+            "changes",
+            "changé"
+          ],
+          "why": "After a, use the past form: changé. It sounds the same.",
+          "itemId": "le-climat"
+        },
+        {
+          "id": "b1-u05-l5-e20",
+          "type": "translate",
+          "english": "Don't waste water! (to a friend)",
+          "answer": "Ne gaspille pas l'eau !",
+          "alsoCorrect": [
+            "Gaspille pas l'eau !",
+            "Ne gaspille pas d'eau !"
+          ],
+          "itemId": "gaspiller"
+        },
+        {
+          "id": "b1-u05-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Why is she late for the meeting?",
+          "french": "Pardon pour le retard, il y avait un énorme bouchon.",
+          "answer": "A traffic jam",
+          "options": [
+            "A problem at work",
+            "A broken bus",
+            "A traffic jam"
+          ],
+          "itemId": "un-bouchon",
+          "audio": "assets/audio/b1/u05/pardon_pour_le_retard_il_y_avait_un_enorme_bouchon.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Le maire": "la personne qui dirige la ville",
+            "Un quartier": "une partie de la ville",
+            "Un habitant": "une personne qui vit là"
+          },
+          "itemId": "un-habitant"
+        },
+        {
+          "id": "b1-u05-l5-e23",
+          "type": "fillGap",
+          "prompt": "On construit trop : la nature est en train de ___.",
+          "answer": "disparaître",
+          "options": [
+            "disparaître",
+            "disparaît",
+            "recycler"
+          ],
+          "itemId": "disparaitre"
+        },
+        {
+          "id": "b1-u05-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "L'énergie",
+            "Un espace vert",
+            "Une rue",
+            "Un quartier"
+          ],
+          "answer": "L'énergie",
+          "why": "The others are parts of a town.",
+          "itemId": "lenergie"
+        },
+        {
+          "id": "b1-u05-l5-e25",
+          "type": "buildSentence",
+          "english": "We could improve public transport. (casual)",
+          "tiles": [
+            "les",
+            "améliorer",
+            "transports",
+            "en",
+            "pourrait",
+            "on",
+            "commun"
+          ],
+          "answer": "On pourrait améliorer les transports en commun.",
+          "itemId": "ameliorer"
+        },
+        {
+          "id": "b1-u05-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Actuellement, je suis contre.\" What does the speaker mean?",
+          "answer": "Against it, for now",
+          "options": [
+            "Actually in favour",
+            "Against it, for now",
+            "Against it for ever"
+          ],
+          "itemId": "actuellement"
+        },
+        {
+          "id": "b1-u05-l5-e27",
+          "type": "dictation",
+          "answer": "Ces arbres protègent le quartier du bruit.",
+          "itemId": "proteger",
+          "audio": "assets/audio/b1/u05/ces_arbres_protegent_le_quartier_du_bruit.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Évitons de construire un parking.",
+          "itemId": "eviter",
+          "audio": "assets/audio/b1/u05/evitons_de_construire_un_parking.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e29",
+          "type": "sayIt",
+          "english": "My neighbourhood is noisy.",
+          "answer": "Mon quartier est bruyant.",
+          "itemId": "bruyant"
+        },
+        {
+          "id": "b1-u05-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La pollution augmente chaque année.",
+          "itemId": "la-pollution",
+          "audio": "assets/audio/b1/u05/la_pollution_augmente_chaque_annee.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e31",
+          "type": "sayIt",
+          "english": "Switch off the light! (to a friend)",
+          "answer": "Éteins la lumière !",
+          "itemId": "la-lumiere"
+        },
+        {
+          "id": "b1-u05-l5-e32",
+          "type": "sayIt",
+          "english": "We recycle paper. (casual)",
+          "answer": "On recycle le papier.",
+          "itemId": "recycler"
+        },
+        {
+          "id": "b1-u05-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le maire veut réduire les déchets.",
+          "itemId": "reduire",
+          "audio": "assets/audio/b1/u05/le_maire_veut_reduire_les_dechets.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e34",
+          "type": "sayIt",
+          "english": "The planet is in danger.",
+          "answer": "La planète est en danger.",
+          "itemId": "la-planete"
+        },
+        {
+          "id": "b1-u05-l5-e35",
+          "type": "sayIt",
+          "english": "The temperature is going up.",
+          "answer": "La température augmente.",
+          "alsoCorrect": [
+            "La température monte."
+          ],
+          "itemId": "la-temperature"
+        },
+        {
+          "id": "b1-u05-l5-e36",
+          "type": "sayIt",
+          "english": "Tell the mayor your idea for the field: the problem, your idea, and how it helps.",
+          "answer": "Le problème, c'est… On pourrait… En…",
+          "itemId": "une-solution"
+        },
+        {
+          "id": "b1-u05-l5-e37",
+          "type": "dictation",
+          "answer": "Ne jette pas ces fleurs.",
+          "itemId": "jeter",
+          "audio": "assets/audio/b1/u05/ne_jette_pas_ces_fleurs.mp3"
+        },
+        {
+          "id": "b1-u05-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Madame Koné says \"C'est un beau geste.\" What does she think of your idea?",
+          "answer": "It's a kind action",
+          "options": [
+            "It's a kind action",
+            "It's too expensive",
+            "It's a bad idea"
+          ],
+          "itemId": "un-geste"
+        },
+        {
+          "id": "b1-u05-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "De plus en plus": "More and more",
+            "La plupart des gens": "Most people",
+            "La moitié": "Half",
+            "Actuellement": "Currently",
+            "En triant": "By sorting",
+            "En danger": "In danger",
+            "Un maire": "A mayor",
+            "Améliorer": "To improve"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u05-rp",
+    "title": "The empty field",
+    "setting": "A town meeting. There is an empty field near your home, and the town wants ideas: a park, a car park, or shops.",
+    "aiRole": "Madame Koné, the mayor, who listens but always asks what it costs",
+    "learnerGoal": "Say what is wrong in the area today, propose your idea, explain how it helps people and the planet, and answer her questions.",
+    "openingLine": "Bonsoir à tous. Alors, que faire de ce terrain vide ? Je vous écoute.",
+    "targetPhrases": [
+      "Le problème, c'est que…",
+      "On pourrait…",
+      "Il y a de plus en plus de…",
+      "En plantant des arbres, …",
+      "La plupart des habitants…"
+    ],
+    "maxTurns": 8
+  }
+}

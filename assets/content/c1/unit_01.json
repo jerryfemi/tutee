@@ -1,0 +1,3031 @@
+{
+  "id": "c1-u01",
+  "level": "C1",
+  "number": 1,
+  "title": "Register",
+  "summary": "Say the same thing to a friend, a colleague and a minister, and hear which one is being spoken.",
+  "goals": [
+    "Understand the familiar French that people really speak: bosser, piger, crevé",
+    "Recognise verlan and shortened phrases",
+    "Make very polite, formal requests",
+    "Match your words to the person and the place",
+    "Repair a slip of register"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u01-l1",
+      "title": "Between friends",
+      "topic": "Everyday slang",
+      "outcome": "You can follow the familiar words that friends use all day.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "bosser",
+          "type": "word",
+          "french": "Bosser",
+          "english": "To work (familiar)",
+          "verb": "bosser",
+          "pronunciation": "boh-SAY",
+          "audio": "assets/audio/c1/u01/bosser.mp3",
+          "note": "The noun is le boulot. Fine with friends and close colleagues.",
+          "exampleFrench": "Je bosse samedi.",
+          "exampleEnglish": "I'm working on Saturday."
+        },
+        {
+          "id": "un-truc",
+          "type": "word",
+          "french": "Un truc",
+          "english": "A thing / A thingy",
+          "pronunciation": "uhn TREWK",
+          "audio": "assets/audio/c1/u01/un_truc.mp3",
+          "note": "For anything you can't or won't name. Also a trick or a tip.",
+          "exampleFrench": "J'ai un truc à te dire.",
+          "exampleEnglish": "I've got something to tell you."
+        },
+        {
+          "id": "le-fric",
+          "type": "word",
+          "french": "Le fric",
+          "english": "Money / Cash (familiar)",
+          "pronunciation": "luh FREEK",
+          "audio": "assets/audio/c1/u01/le_fric.mp3",
+          "note": "Also la thune, le blé, l'oseille. There are dozens!",
+          "exampleFrench": "J'ai plus de fric.",
+          "exampleEnglish": "I've got no cash left."
+        },
+        {
+          "id": "un-mec",
+          "type": "word",
+          "french": "Un mec",
+          "english": "A guy",
+          "pronunciation": "uhn MEK",
+          "audio": "assets/audio/c1/u01/un_mec.mp3",
+          "note": "Mon mec: my boyfriend. For a woman: une nana, une meuf.",
+          "exampleFrench": "C'est un mec bien.",
+          "exampleEnglish": "He's a good guy."
+        },
+        {
+          "id": "creve",
+          "type": "word",
+          "french": "Crevé",
+          "english": "Knackered / Exhausted",
+          "pronunciation": "kruh-VAY",
+          "audio": "assets/audio/c1/u01/creve.mp3",
+          "note": "Un pneu crevé is a flat tyre.",
+          "exampleFrench": "Je suis crevée ce soir.",
+          "exampleEnglish": "I'm knackered tonight."
+        },
+        {
+          "id": "se-marrer",
+          "type": "word",
+          "french": "Se marrer",
+          "english": "To have a laugh",
+          "verb": "se marrer",
+          "pronunciation": "suh ma-RAY",
+          "audio": "assets/audio/c1/u01/se_marrer.mp3",
+          "note": "C'est marrant: it's funny. But j'en ai marre: I'm fed up!",
+          "exampleFrench": "On s'est bien marrés.",
+          "exampleEnglish": "We had a good laugh."
+        },
+        {
+          "id": "piger",
+          "type": "word",
+          "french": "Piger",
+          "english": "To get it / To understand (familiar)",
+          "verb": "piger",
+          "pronunciation": "pee-ZHAY",
+          "audio": "assets/audio/c1/u01/piger.mp3",
+          "note": "Like manger: nous pigeons. Un pigeon is also a fool.",
+          "exampleFrench": "J'ai rien pigé.",
+          "exampleEnglish": "I didn't get any of it."
+        },
+        {
+          "id": "une-bagnole",
+          "type": "word",
+          "french": "Une bagnole",
+          "english": "A car (familiar)",
+          "pronunciation": "ewn ba-NYOL",
+          "audio": "assets/audio/c1/u01/une_bagnole.mp3",
+          "note": "Said by all ages.",
+          "exampleFrench": "Ma bagnole est en panne.",
+          "exampleEnglish": "My car has broken down."
+        },
+        {
+          "id": "la-bouffe",
+          "type": "word",
+          "french": "La bouffe",
+          "english": "Food / Grub",
+          "pronunciation": "la BOOF",
+          "audio": "assets/audio/c1/u01/la_bouffe.mp3",
+          "note": "The verb bouffer is ruder than manger. Une bouffe is a meal with friends.",
+          "exampleFrench": "Qui apporte la bouffe ?",
+          "exampleEnglish": "Who's bringing the food?"
+        },
+        {
+          "id": "fauche-adj",
+          "type": "word",
+          "french": "Fauché",
+          "english": "Broke / Skint",
+          "pronunciation": "foh-SHAY",
+          "audio": "assets/audio/c1/u01/fauche.mp3",
+          "note": "Very common at the end of the month.",
+          "exampleFrench": "Je suis fauché jusqu'à vendredi.",
+          "exampleEnglish": "I'm broke until Friday."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u01-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "En conclusion": "In conclusion",
+            "Notamment": "In particular",
+            "Reformuler": "To rephrase",
+            "Or": "Yet, as it happens",
+            "Se demander": "To wonder",
+            "Un aspect": "An aspect"
+          }
+        },
+        {
+          "id": "c1-u01-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will the speaker talk about first?",
+          "french": "Dans un premier temps, j'aborderai les causes de l'accident.",
+          "answer": "The causes",
+          "options": [
+            "The solutions",
+            "The victims",
+            "The causes"
+          ],
+          "itemId": "dans-un-premier-temps",
+          "audio": "assets/audio/c1/u01/dans_un_premier_temps_jaborderai_les_causes_de_laccident.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e3",
+          "type": "fillGap",
+          "prompt": "___ à moi, je préfère écouter.",
+          "answer": "Quant",
+          "options": [
+            "Selon",
+            "Quand",
+            "Quant"
+          ],
+          "itemId": "quant-a"
+        },
+        {
+          "id": "c1-u01-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'ai bossé jusqu'à minuit, et mon chef n'a même pas dit merci.\" What was the person doing?",
+          "answer": "Working",
+          "options": [
+            "Working",
+            "Sleeping",
+            "Dancing"
+          ],
+          "itemId": "bosser"
+        },
+        {
+          "id": "c1-u01-l1-e5",
+          "type": "wordCard",
+          "itemId": "bosser"
+        },
+        {
+          "id": "c1-u01-l1-e6",
+          "type": "shadowing",
+          "french": "Bosser",
+          "itemId": "bosser",
+          "audio": "assets/audio/c1/u01/bosser.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-truc"
+        },
+        {
+          "id": "c1-u01-l1-e8",
+          "type": "wordCard",
+          "itemId": "le-fric"
+        },
+        {
+          "id": "c1-u01-l1-e9",
+          "type": "shadowing",
+          "french": "Le fric",
+          "itemId": "le-fric",
+          "audio": "assets/audio/c1/u01/le_fric.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-mec"
+        },
+        {
+          "id": "c1-u01-l1-e11",
+          "type": "wordCard",
+          "itemId": "creve"
+        },
+        {
+          "id": "c1-u01-l1-e12",
+          "type": "shadowing",
+          "french": "Crevé",
+          "itemId": "creve",
+          "audio": "assets/audio/c1/u01/creve.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e13",
+          "type": "wordCard",
+          "itemId": "se-marrer"
+        },
+        {
+          "id": "c1-u01-l1-e14",
+          "type": "wordCard",
+          "itemId": "piger"
+        },
+        {
+          "id": "c1-u01-l1-e15",
+          "type": "shadowing",
+          "french": "Piger",
+          "itemId": "piger",
+          "audio": "assets/audio/c1/u01/piger.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e16",
+          "type": "wordCard",
+          "itemId": "une-bagnole"
+        },
+        {
+          "id": "c1-u01-l1-e17",
+          "type": "wordCard",
+          "itemId": "la-bouffe"
+        },
+        {
+          "id": "c1-u01-l1-e18",
+          "type": "shadowing",
+          "french": "La bouffe",
+          "itemId": "la-bouffe",
+          "audio": "assets/audio/c1/u01/la_bouffe.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e19",
+          "type": "wordCard",
+          "itemId": "fauche-adj"
+        },
+        {
+          "id": "c1-u01-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem with the car?",
+          "french": "Encore en panne, cette vieille bagnole ! Je vais finir par la vendre.",
+          "answer": "It has broken down",
+          "options": [
+            "It has broken down",
+            "It's too small",
+            "It was stolen"
+          ],
+          "itemId": "une-bagnole",
+          "audio": "assets/audio/c1/u01/encore_en_panne_cette_vieille_bagnole_je_vais_finir_par_la_vendre.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e21",
+          "type": "match",
+          "prompt": "Match the slang to the English.",
+          "pairs": {
+            "Bosser": "To work",
+            "Piger": "To get it",
+            "Un mec": "A guy",
+            "Crevé": "Knackered",
+            "Fauché": "Broke"
+          }
+        },
+        {
+          "id": "c1-u01-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"On s'est bien marrés hier soir !\" How was the evening?",
+          "answer": "Fun",
+          "options": [
+            "Long",
+            "Sad",
+            "Fun"
+          ],
+          "itemId": "se-marrer"
+        },
+        {
+          "id": "c1-u01-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why can't Léo come to the restaurant?",
+          "french": "Désolé, je peux pas venir : je suis fauché, et on est que le vingt !",
+          "answer": "He has no money",
+          "options": [
+            "He has no money",
+            "He's ill",
+            "He has to work"
+          ],
+          "itemId": "fauche-adj",
+          "audio": "assets/audio/c1/u01/desole_je_peux_pas_venir_je_suis_fauche_et_on_est_que_le_vingt.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Passe-moi le truc, là, à côté du machin.\" What do you know about the object?",
+          "answer": "Almost nothing",
+          "options": [
+            "Almost nothing",
+            "It's expensive",
+            "It's a book"
+          ],
+          "itemId": "un-truc"
+        },
+        {
+          "id": "c1-u01-l1-e25",
+          "type": "match",
+          "prompt": "Match the slang to standard French.",
+          "pairs": {
+            "Le fric": "l'argent",
+            "La bouffe": "la nourriture",
+            "Un mec": "un homme",
+            "Piger": "comprendre"
+          },
+          "itemId": "le-fric"
+        },
+        {
+          "id": "c1-u01-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who does she talk about?",
+          "french": "Le nouveau, au bureau ? C'est un mec super sympa, il aide tout le monde.",
+          "answer": "A new colleague",
+          "options": [
+            "Her brother",
+            "A dog",
+            "A new colleague"
+          ],
+          "itemId": "un-mec",
+          "audio": "assets/audio/c1/u01/le_nouveau_au_bureau_cest_un_mec_super_sympa_il_aide_tout_le_monde.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un truc",
+            "La bouffe",
+            "Le fric",
+            "Crevé"
+          ],
+          "answer": "Crevé",
+          "why": "The others are nouns.",
+          "itemId": "creve"
+        },
+        {
+          "id": "c1-u01-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Your friend explains the rules twice. You still don't understand. What do you say?",
+          "answer": "J'ai rien pigé.",
+          "options": [
+            "Je suis fauché.",
+            "J'ai rien pigé.",
+            "On s'est bien marrés."
+          ],
+          "itemId": "piger"
+        },
+        {
+          "id": "c1-u01-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What must Nadia bring?",
+          "french": "Moi, je m'occupe de la musique, et toi, Nadia, tu apportes la bouffe.",
+          "answer": "Food",
+          "options": [
+            "Music",
+            "Food",
+            "Chairs"
+          ],
+          "itemId": "la-bouffe",
+          "audio": "assets/audio/c1/u01/moi_je_moccupe_de_la_musique_et_toi_nadia_tu_apportes_la_bouffe.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e30",
+          "type": "fillGap",
+          "prompt": "J'ai pas dormi de la nuit, je suis ___.",
+          "answer": "crevé",
+          "options": [
+            "crevé",
+            "pigé",
+            "marrant"
+          ],
+          "itemId": "creve"
+        },
+        {
+          "id": "c1-u01-l1-e31",
+          "type": "buildSentence",
+          "english": "I've got something to show you. (use truc)",
+          "tiles": [
+            "montrer",
+            "à",
+            "j'ai",
+            "te",
+            "truc",
+            "un"
+          ],
+          "answer": "J'ai un truc à te montrer.",
+          "itemId": "un-truc"
+        },
+        {
+          "id": "c1-u01-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "On s'est bien marrer hier soir.",
+          "answer": "On s'est bien marrés hier soir.",
+          "options": [
+            "marre",
+            "marrez",
+            "marrés"
+          ],
+          "why": "After s'est, use the past form: marrés. It sounds the same.",
+          "itemId": "se-marrer"
+        },
+        {
+          "id": "c1-u01-l1-e33",
+          "type": "fillGap",
+          "prompt": "Tu ___ où, en ce moment ? – Dans une banque.",
+          "answer": "bosses",
+          "options": [
+            "piges",
+            "marres",
+            "bosses"
+          ],
+          "itemId": "bosser"
+        },
+        {
+          "id": "c1-u01-l1-e34",
+          "type": "translate",
+          "english": "I've got no cash left. (use plus de fric)",
+          "answer": "Je n'ai plus de fric.",
+          "alsoCorrect": [
+            "J'ai plus de fric."
+          ],
+          "itemId": "le-fric"
+        },
+        {
+          "id": "c1-u01-l1-e35",
+          "type": "buildSentence",
+          "english": "His car costs more than my flat. (use bagnole)",
+          "tiles": [
+            "sa",
+            "cher",
+            "que",
+            "bagnole",
+            "appartement",
+            "coûte",
+            "plus",
+            "mon"
+          ],
+          "answer": "Sa bagnole coûte plus cher que mon appartement.",
+          "itemId": "une-bagnole"
+        },
+        {
+          "id": "c1-u01-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle est complètement fauché.",
+          "answer": "Elle est complètement fauchée.",
+          "options": [
+            "fauchée",
+            "faucher",
+            "fauchés"
+          ],
+          "why": "For a woman: fauchée. It sounds the same.",
+          "itemId": "fauche-adj"
+        },
+        {
+          "id": "c1-u01-l1-e37",
+          "type": "fillGap",
+          "prompt": "C'est un ___ bien, tu peux lui faire confiance.",
+          "answer": "mec",
+          "options": [
+            "truc",
+            "fric",
+            "mec"
+          ],
+          "itemId": "un-mec"
+        },
+        {
+          "id": "c1-u01-l1-e38",
+          "type": "buildSentence",
+          "english": "I don't get any of what he says.",
+          "tiles": [
+            "pige",
+            "qu'il",
+            "je",
+            "ne",
+            "rien",
+            "ce",
+            "à",
+            "dit"
+          ],
+          "answer": "Je ne pige rien à ce qu'il dit.",
+          "itemId": "piger"
+        },
+        {
+          "id": "c1-u01-l1-e39",
+          "type": "translate",
+          "english": "Who's bringing the food? (use bouffe)",
+          "answer": "Qui apporte la bouffe ?",
+          "alsoCorrect": [
+            "Qui est-ce qui apporte la bouffe ?",
+            "Qui amène la bouffe ?"
+          ],
+          "itemId": "la-bouffe"
+        },
+        {
+          "id": "c1-u01-l1-e40",
+          "type": "dictation",
+          "answer": "Je bosse avec un mec très drôle.",
+          "itemId": "bosser",
+          "audio": "assets/audio/c1/u01/je_bosse_avec_un_mec_tres_drole.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai un truc à te dire.",
+          "itemId": "un-truc",
+          "audio": "assets/audio/c1/u01/jai_un_truc_a_te_dire.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e42",
+          "type": "sayIt",
+          "english": "I'm working on Saturday. (to a friend, use bosser)",
+          "answer": "Je bosse samedi.",
+          "alsoCorrect": [
+            "Samedi, je bosse."
+          ],
+          "itemId": "bosser"
+        },
+        {
+          "id": "c1-u01-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu as pigé, ou je recommence ?",
+          "itemId": "piger",
+          "audio": "assets/audio/c1/u01/tu_as_pige_ou_je_recommence.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e44",
+          "type": "sayIt",
+          "english": "I'm knackered tonight.",
+          "answer": "Je suis crevé ce soir.",
+          "alsoCorrect": [
+            "Je suis crevée ce soir.",
+            "Ce soir, je suis crevé."
+          ],
+          "itemId": "creve"
+        },
+        {
+          "id": "c1-u01-l1-e45",
+          "type": "sayIt",
+          "english": "My car has broken down. (use bagnole)",
+          "answer": "Ma bagnole est en panne.",
+          "alsoCorrect": [
+            "Ma bagnole est tombée en panne."
+          ],
+          "itemId": "une-bagnole"
+        },
+        {
+          "id": "c1-u01-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On s'est marrés du début à la fin.",
+          "itemId": "se-marrer",
+          "audio": "assets/audio/c1/u01/on_sest_marres_du_debut_a_la_fin.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e47",
+          "type": "sayIt",
+          "english": "He's a good guy.",
+          "answer": "C'est un mec bien.",
+          "itemId": "un-mec"
+        },
+        {
+          "id": "c1-u01-l1-e48",
+          "type": "sayIt",
+          "english": "Tell a friend about your week in familiar French: work, money, and one funny thing.",
+          "answer": "J'ai bossé… Je suis fauché… On s'est marrés quand…",
+          "itemId": "fauche-adj"
+        },
+        {
+          "id": "c1-u01-l1-e49",
+          "type": "dictation",
+          "answer": "La bouffe est bonne et pas chère.",
+          "itemId": "la-bouffe",
+          "audio": "assets/audio/c1/u01/la_bouffe_est_bonne_et_pas_chere.mp3"
+        },
+        {
+          "id": "c1-u01-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il est plein aux as, il a un fric fou !\" What is he?",
+          "answer": "Very rich",
+          "options": [
+            "Very rich",
+            "Very tired",
+            "Very funny"
+          ],
+          "itemId": "le-fric"
+        },
+        {
+          "id": "c1-u01-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Bosser": "To work",
+            "Un truc": "A thing",
+            "Le fric": "Money",
+            "Se marrer": "To have a laugh",
+            "Piger": "To get it",
+            "Une bagnole": "A car",
+            "La bouffe": "Food",
+            "Fauché": "Broke"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u01-l2",
+      "title": "Backwards",
+      "topic": "Short phrases and verlan",
+      "outcome": "You can recognise verlan and the short phrases of the street.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "tinquiete",
+          "type": "phrase",
+          "french": "T'inquiète !",
+          "english": "Don't worry! / No sweat!",
+          "pronunciation": "tan-KYET",
+          "audio": "assets/audio/c1/u01/tinquiete.mp3",
+          "note": "From ne t'inquiète pas: both ne and pas are gone.",
+          "exampleFrench": "T'inquiète, je gère.",
+          "exampleEnglish": "No sweat, I've got this."
+        },
+        {
+          "id": "pas-de-souci",
+          "type": "phrase",
+          "french": "Pas de souci",
+          "english": "No problem",
+          "pronunciation": "pah duh soo-SEE",
+          "audio": "assets/audio/c1/u01/pas_de_souci.mp3",
+          "note": "Heard everywhere. Purists prefer pas de problème.",
+          "exampleFrench": "Pas de souci, on se voit demain.",
+          "exampleEnglish": "No problem, see you tomorrow."
+        },
+        {
+          "id": "le-verlan",
+          "type": "word",
+          "french": "Le verlan",
+          "english": "Verlan / Back slang",
+          "pronunciation": "luh vehr-LAHN",
+          "audio": "assets/audio/c1/u01/le_verlan.mp3",
+          "note": "Slang that swaps syllables: l'envers becomes verlan.",
+          "exampleFrench": "« Meuf », c'est du verlan.",
+          "exampleEnglish": "\"Meuf\" is verlan."
+        },
+        {
+          "id": "relou",
+          "type": "word",
+          "french": "Relou",
+          "english": "Annoying / A pain",
+          "pronunciation": "ruh-LOO",
+          "audio": "assets/audio/c1/u01/relou.mp3",
+          "note": "Verlan for lourd, heavy.",
+          "exampleFrench": "Il est relou, ton frère !",
+          "exampleEnglish": "Your brother's such a pain!"
+        },
+        {
+          "id": "de-ouf",
+          "type": "phrase",
+          "french": "De ouf",
+          "english": "Crazy / Insane (familiar)",
+          "pronunciation": "duh OOF",
+          "audio": "assets/audio/c1/u01/de_ouf.mp3",
+          "note": "Verlan for fou. Un truc de ouf: something insane.",
+          "exampleFrench": "C'était un concert de ouf !",
+          "exampleEnglish": "It was an insane concert!"
+        },
+        {
+          "id": "la-flemme",
+          "type": "phrase",
+          "french": "Avoir la flemme",
+          "english": "Can't be bothered",
+          "pronunciation": "a-vwar la FLEM",
+          "audio": "assets/audio/c1/u01/avoir_la_flemme.mp3",
+          "note": "With de and a verb. The answer to many invitations!",
+          "exampleFrench": "J'ai la flemme de cuisiner.",
+          "exampleEnglish": "I can't be bothered to cook."
+        },
+        {
+          "id": "faire-gaffe",
+          "type": "phrase",
+          "french": "Faire gaffe",
+          "english": "To watch out (familiar)",
+          "verb": "faire",
+          "pronunciation": "fehr GAF",
+          "audio": "assets/audio/c1/u01/faire_gaffe.mp3",
+          "note": "Fais gaffe ! But faire une gaffe is to put your foot in it.",
+          "exampleFrench": "Fais gaffe à la marche !",
+          "exampleEnglish": "Watch the step!"
+        },
+        {
+          "id": "ca-craint",
+          "type": "phrase",
+          "french": "Ça craint",
+          "english": "That sucks / That's bad news",
+          "pronunciation": "sah KRAN",
+          "audio": "assets/audio/c1/u01/ca_craint.mp3",
+          "note": "From craindre, to fear.",
+          "exampleFrench": "Plus de train ? Ça craint !",
+          "exampleEnglish": "No more trains? That sucks!"
+        },
+        {
+          "id": "se-planter",
+          "type": "word",
+          "french": "Se planter",
+          "english": "To mess up / To crash",
+          "verb": "se planter",
+          "pronunciation": "suh plahn-TAY",
+          "audio": "assets/audio/c1/u01/se_planter.mp3",
+          "note": "An exam, a road, a sum: you can se planter in all of them.",
+          "exampleFrench": "Je me suis planté à l'examen.",
+          "exampleEnglish": "I messed up the exam."
+        },
+        {
+          "id": "kiffer",
+          "type": "word",
+          "french": "Kiffer",
+          "english": "To love / To be into (familiar)",
+          "verb": "kiffer",
+          "pronunciation": "kee-FAY",
+          "audio": "assets/audio/c1/u01/kiffer.mp3",
+          "note": "From Arabic. Written with one f or two.",
+          "exampleFrench": "Je kiffe cette chanson.",
+          "exampleEnglish": "I love this song."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u01-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Bosser": "To work",
+            "Le fric": "Money",
+            "Crevé": "Knackered",
+            "Piger": "To get it",
+            "Une bagnole": "A car",
+            "Se marrer": "To have a laugh"
+          }
+        },
+        {
+          "id": "c1-u01-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he want to borrow?",
+          "french": "Dis, tu peux me prêter ta bagnole samedi ? Je déménage.",
+          "answer": "A car",
+          "options": [
+            "A box",
+            "Some money",
+            "A car"
+          ],
+          "itemId": "une-bagnole",
+          "audio": "assets/audio/c1/u01/dis_tu_peux_me_preter_ta_bagnole_samedi_je_demenage.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Mes copains sont tous fauché.",
+          "answer": "Mes copains sont tous fauchés.",
+          "options": [
+            "fauchée",
+            "fauchés",
+            "faucher"
+          ],
+          "why": "Several friends: fauchés. It sounds the same.",
+          "itemId": "fauche-adj"
+        },
+        {
+          "id": "c1-u01-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you break a glass at a friend's. \"T'inquiète !\" says the friend. What does it mean?",
+          "answer": "It doesn't matter",
+          "options": [
+            "You must pay",
+            "It doesn't matter",
+            "Get out"
+          ],
+          "itemId": "tinquiete"
+        },
+        {
+          "id": "c1-u01-l2-e5",
+          "type": "wordCard",
+          "itemId": "tinquiete"
+        },
+        {
+          "id": "c1-u01-l2-e6",
+          "type": "shadowing",
+          "french": "T'inquiète !",
+          "itemId": "tinquiete",
+          "audio": "assets/audio/c1/u01/tinquiete.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e7",
+          "type": "wordCard",
+          "itemId": "pas-de-souci"
+        },
+        {
+          "id": "c1-u01-l2-e8",
+          "type": "wordCard",
+          "itemId": "le-verlan"
+        },
+        {
+          "id": "c1-u01-l2-e9",
+          "type": "shadowing",
+          "french": "Le verlan",
+          "itemId": "le-verlan",
+          "audio": "assets/audio/c1/u01/le_verlan.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e10",
+          "type": "wordCard",
+          "itemId": "relou"
+        },
+        {
+          "id": "c1-u01-l2-e11",
+          "type": "wordCard",
+          "itemId": "de-ouf"
+        },
+        {
+          "id": "c1-u01-l2-e12",
+          "type": "shadowing",
+          "french": "De ouf",
+          "itemId": "de-ouf",
+          "audio": "assets/audio/c1/u01/de_ouf.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e13",
+          "type": "wordCard",
+          "itemId": "la-flemme"
+        },
+        {
+          "id": "c1-u01-l2-e14",
+          "type": "wordCard",
+          "itemId": "faire-gaffe"
+        },
+        {
+          "id": "c1-u01-l2-e15",
+          "type": "shadowing",
+          "french": "Faire gaffe",
+          "itemId": "faire-gaffe",
+          "audio": "assets/audio/c1/u01/faire_gaffe.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e16",
+          "type": "wordCard",
+          "itemId": "ca-craint"
+        },
+        {
+          "id": "c1-u01-l2-e17",
+          "type": "wordCard",
+          "itemId": "se-planter"
+        },
+        {
+          "id": "c1-u01-l2-e18",
+          "type": "shadowing",
+          "french": "Se planter",
+          "itemId": "se-planter",
+          "audio": "assets/audio/c1/u01/se_planter.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e19",
+          "type": "wordCard",
+          "itemId": "kiffer"
+        },
+        {
+          "id": "c1-u01-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why isn't he going out?",
+          "french": "Franchement, il pleut, je suis bien sous ma couette. J'ai la flemme.",
+          "answer": "He can't be bothered",
+          "options": [
+            "He's working",
+            "He's ill",
+            "He can't be bothered"
+          ],
+          "itemId": "la-flemme",
+          "audio": "assets/audio/c1/u01/franchement_il_pleut_je_suis_bien_sous_ma_couette_jai_la_flemme.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e21",
+          "type": "match",
+          "prompt": "Match the slang to the English.",
+          "pairs": {
+            "T'inquiète !": "Don't worry!",
+            "Faire gaffe": "To watch out",
+            "Kiffer": "To love",
+            "Se planter": "To mess up",
+            "Relou": "Annoying"
+          }
+        },
+        {
+          "id": "c1-u01-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Bizarre\" becomes \"zarbi\". What is it?",
+          "answer": "Du verlan",
+          "options": [
+            "Du latin",
+            "Du français soutenu",
+            "Du verlan"
+          ],
+          "itemId": "le-verlan"
+        },
+        {
+          "id": "c1-u01-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the party?",
+          "french": "C'était une soirée de ouf ! On a dansé jusqu'à six heures !",
+          "answer": "It was amazing",
+          "options": [
+            "It was amazing",
+            "It was boring",
+            "It was too short"
+          ],
+          "itemId": "de-ouf",
+          "audio": "assets/audio/c1/u01/cetait_une_soiree_de_ouf_on_a_danse_jusqua_six_heures.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "You missed the last bus, and it's snowing. What do you say?",
+          "answer": "Ça craint !",
+          "options": [
+            "Je kiffe !",
+            "Ça craint !",
+            "Pas de souci !"
+          ],
+          "itemId": "ca-craint"
+        },
+        {
+          "id": "c1-u01-l2-e25",
+          "type": "match",
+          "prompt": "Verlan or not? Match the word to where it comes from.",
+          "pairs": {
+            "Relou": "lourd",
+            "Ouf": "fou",
+            "Meuf": "femme",
+            "Zarbi": "bizarre"
+          },
+          "itemId": "relou"
+        },
+        {
+          "id": "c1-u01-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What happened in the exam?",
+          "french": "Je me suis complètement planté : j'ai répondu à la mauvaise question !",
+          "answer": "It went badly",
+          "options": [
+            "It went badly",
+            "It went well",
+            "It was cancelled"
+          ],
+          "itemId": "se-planter",
+          "audio": "assets/audio/c1/u01/je_me_suis_completement_plante_jai_repondu_a_la_mauvaise_question.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Se planter",
+            "Kiffer",
+            "Avoir la flemme",
+            "Faire gaffe"
+          ],
+          "answer": "Kiffer",
+          "why": "You do the others with no pleasure.",
+          "itemId": "kiffer"
+        },
+        {
+          "id": "c1-u01-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je serai dix minutes en retard.\" \"Pas de souci !\" Is your friend annoyed?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "pas-de-souci"
+        },
+        {
+          "id": "c1-u01-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What should you watch?",
+          "french": "Fais gaffe au chien, il est gentil, mais il vole les chaussures !",
+          "answer": "The dog",
+          "options": [
+            "The dog",
+            "The door",
+            "The stairs"
+          ],
+          "itemId": "faire-gaffe",
+          "audio": "assets/audio/c1/u01/fais_gaffe_au_chien_il_est_gentil_mais_il_vole_les_chaussures.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e30",
+          "type": "fillGap",
+          "prompt": "Fais ___ : la route est glissante.",
+          "answer": "gaffe",
+          "options": [
+            "flemme",
+            "gaffe",
+            "ouf"
+          ],
+          "itemId": "faire-gaffe"
+        },
+        {
+          "id": "c1-u01-l2-e31",
+          "type": "buildSentence",
+          "english": "I can't be bothered to do the washing-up tonight.",
+          "tiles": [
+            "de",
+            "flemme",
+            "la",
+            "la",
+            "faire",
+            "vaisselle",
+            "ce",
+            "j'ai",
+            "soir"
+          ],
+          "answer": "J'ai la flemme de faire la vaisselle ce soir.",
+          "alsoCorrect": [
+            "Ce soir, j'ai la flemme de faire la vaisselle."
+          ],
+          "itemId": "la-flemme"
+        },
+        {
+          "id": "c1-u01-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle s'est planter dans ses calculs.",
+          "answer": "Elle s'est plantée dans ses calculs.",
+          "options": [
+            "plante",
+            "plantée",
+            "plantez"
+          ],
+          "why": "After s'est, use the past form: plantée. It sounds the same.",
+          "itemId": "se-planter"
+        },
+        {
+          "id": "c1-u01-l2-e33",
+          "type": "fillGap",
+          "prompt": "Arrête de chanter, t'es ___ !",
+          "answer": "relou",
+          "options": [
+            "verlan",
+            "kiffé",
+            "relou"
+          ],
+          "itemId": "relou"
+        },
+        {
+          "id": "c1-u01-l2-e34",
+          "type": "translate",
+          "english": "I love this song. (use kiffer)",
+          "answer": "Je kiffe cette chanson.",
+          "alsoCorrect": [
+            "Je kife cette chanson."
+          ],
+          "itemId": "kiffer"
+        },
+        {
+          "id": "c1-u01-l2-e35",
+          "type": "buildSentence",
+          "english": "Verlan is slang that changes every ten years.",
+          "tiles": [
+            "est",
+            "les",
+            "dix",
+            "change",
+            "le",
+            "tous",
+            "ans",
+            "qui",
+            "verlan",
+            "un",
+            "argot"
+          ],
+          "answer": "Le verlan est un argot qui change tous les dix ans.",
+          "itemId": "le-verlan"
+        },
+        {
+          "id": "c1-u01-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les jeunes kiffe cette série.",
+          "answer": "Les jeunes kiffent cette série.",
+          "options": [
+            "kiffes",
+            "kiffent",
+            "kiffer"
+          ],
+          "why": "Several people: ils kiffent. It sounds the same.",
+          "itemId": "kiffer"
+        },
+        {
+          "id": "c1-u01-l2-e37",
+          "type": "fillGap",
+          "prompt": "C'est un truc de ___, tu vas pas me croire !",
+          "answer": "ouf",
+          "options": [
+            "gaffe",
+            "ouf",
+            "souci"
+          ],
+          "itemId": "de-ouf"
+        },
+        {
+          "id": "c1-u01-l2-e38",
+          "type": "buildSentence",
+          "english": "No problem, we can see each other tomorrow. (use on)",
+          "tiles": [
+            "se",
+            "de",
+            "souci",
+            "peut",
+            "voir",
+            "on",
+            "pas",
+            "demain"
+          ],
+          "answer": "Pas de souci, on peut se voir demain.",
+          "alsoCorrect": [
+            "Pas de souci, demain, on peut se voir."
+          ],
+          "itemId": "pas-de-souci"
+        },
+        {
+          "id": "c1-u01-l2-e39",
+          "type": "translate",
+          "english": "Don't worry, I've got this! (slang, use gérer)",
+          "answer": "T'inquiète, je gère !",
+          "alsoCorrect": [
+            "T'inquiète pas, je gère !"
+          ],
+          "itemId": "tinquiete"
+        },
+        {
+          "id": "c1-u01-l2-e40",
+          "type": "dictation",
+          "answer": "Plus de réseau ? Ça craint !",
+          "itemId": "ca-craint",
+          "audio": "assets/audio/c1/u01/plus_de_reseau_ca_craint.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "T'inquiète, ça va aller.",
+          "itemId": "tinquiete",
+          "audio": "assets/audio/c1/u01/tinquiete_ca_va_aller.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e42",
+          "type": "sayIt",
+          "english": "Watch the step! (to a friend, slang)",
+          "answer": "Fais gaffe à la marche !",
+          "itemId": "faire-gaffe"
+        },
+        {
+          "id": "c1-u01-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça craint, on a raté le dernier train.",
+          "itemId": "ca-craint",
+          "audio": "assets/audio/c1/u01/ca_craint_on_a_rate_le_dernier_train.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e44",
+          "type": "sayIt",
+          "english": "I messed up. (use se planter)",
+          "answer": "Je me suis planté.",
+          "alsoCorrect": [
+            "Je me suis plantée."
+          ],
+          "itemId": "se-planter"
+        },
+        {
+          "id": "c1-u01-l2-e45",
+          "type": "sayIt",
+          "english": "Your brother's such a pain! (use relou)",
+          "answer": "Il est relou, ton frère !",
+          "alsoCorrect": [
+            "Ton frère est relou !",
+            "Qu'est-ce qu'il est relou, ton frère !"
+          ],
+          "itemId": "relou"
+        },
+        {
+          "id": "c1-u01-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je connais trois mots de verlan.",
+          "itemId": "le-verlan",
+          "audio": "assets/audio/c1/u01/je_connais_trois_mots_de_verlan.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e47",
+          "type": "sayIt",
+          "english": "It was an insane concert!",
+          "answer": "C'était un concert de ouf !",
+          "itemId": "de-ouf"
+        },
+        {
+          "id": "c1-u01-l2-e48",
+          "type": "sayIt",
+          "english": "A friend invites you to a party. Say no in slang, with a reason, and stay friends.",
+          "answer": "J'ai la flemme… Je suis crevé… T'inquiète, …",
+          "itemId": "la-flemme"
+        },
+        {
+          "id": "c1-u01-l2-e49",
+          "type": "dictation",
+          "answer": "Pas de souci, je kiffe ce resto.",
+          "itemId": "pas-de-souci",
+          "audio": "assets/audio/c1/u01/pas_de_souci_je_kiffe_ce_resto.mp3"
+        },
+        {
+          "id": "c1-u01-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il a fait une gaffe devant le patron.\" What did he do?",
+          "answer": "Said the wrong thing",
+          "options": [
+            "Watched out",
+            "Worked hard",
+            "Said the wrong thing"
+          ],
+          "itemId": "faire-gaffe"
+        },
+        {
+          "id": "c1-u01-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "T'inquiète !": "Don't worry!",
+            "Pas de souci": "No problem",
+            "Le verlan": "Back slang",
+            "De ouf": "Crazy, insane",
+            "Avoir la flemme": "Can't be bothered",
+            "Ça craint": "That sucks",
+            "Kiffer": "To love",
+            "Se planter": "To mess up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u01-l3",
+      "title": "With all due respect",
+      "topic": "Very formal requests",
+      "outcome": "You can write and make a very polite, formal request.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "solliciter",
+          "type": "word",
+          "french": "Solliciter",
+          "english": "To request / To seek",
+          "verb": "solliciter",
+          "pronunciation": "so-lee-see-TAY",
+          "audio": "assets/audio/c1/u01/solliciter.mp3",
+          "note": "An interview, a grant, a meeting. Nothing rude about it.",
+          "exampleFrench": "Je sollicite un entretien.",
+          "exampleEnglish": "I am requesting an interview."
+        },
+        {
+          "id": "auriez-vous-lobligeance",
+          "type": "phrase",
+          "french": "Auriez-vous l'obligeance de…?",
+          "english": "Would you be so kind as to…?",
+          "pronunciation": "oh-ryay-VOO lo-blee-ZHAHNSS duh",
+          "audio": "assets/audio/c1/u01/auriez_vous_lobligeance_de.mp3",
+          "note": "Very formal. Between friends, it's a joke!",
+          "exampleFrench": "Auriez-vous l'obligeance de patienter ?",
+          "exampleEnglish": "Would you be so kind as to wait?"
+        },
+        {
+          "id": "je-vous-saurais-gre",
+          "type": "phrase",
+          "french": "Je vous saurais gré de…",
+          "english": "I would be grateful if you would…",
+          "pronunciation": "zhuh voo soh-reh GRAY duh",
+          "audio": "assets/audio/c1/u01/je_vous_saurais_gre_de.mp3",
+          "note": "From savoir, not être: je vous saurais gré.",
+          "exampleFrench": "Je vous saurais gré de me répondre.",
+          "exampleEnglish": "I would be grateful if you would answer me."
+        },
+        {
+          "id": "je-me-permets",
+          "type": "phrase",
+          "french": "Je me permets de…",
+          "english": "I am taking the liberty of…",
+          "verb": "se permettre",
+          "pronunciation": "zhuh muh pehr-MEH duh",
+          "audio": "assets/audio/c1/u01/je_me_permets_de.mp3",
+          "note": "The polite way to bother somebody.",
+          "exampleFrench": "Je me permets de vous écrire.",
+          "exampleEnglish": "I am taking the liberty of writing to you."
+        },
+        {
+          "id": "etre-en-mesure-de",
+          "type": "phrase",
+          "french": "Être en mesure de",
+          "english": "To be in a position to",
+          "verb": "être",
+          "pronunciation": "ehtr ahn muh-ZEWR duh",
+          "audio": "assets/audio/c1/u01/etre_en_mesure_de.mp3",
+          "note": "The formal pouvoir.",
+          "exampleFrench": "Je ne suis pas en mesure de répondre.",
+          "exampleEnglish": "I am not in a position to answer."
+        },
+        {
+          "id": "faire-part-de",
+          "type": "phrase",
+          "french": "Faire part de",
+          "english": "To inform of / To share",
+          "verb": "faire",
+          "pronunciation": "fehr PAR duh",
+          "audio": "assets/audio/c1/u01/faire_part_de.mp3",
+          "note": "Un faire-part is the card that announces a birth or a wedding.",
+          "exampleFrench": "Il m'a fait part de ses doutes.",
+          "exampleEnglish": "He shared his doubts with me."
+        },
+        {
+          "id": "veuillez-agreer",
+          "type": "phrase",
+          "french": "Je vous prie d'agréer…",
+          "english": "Yours faithfully…",
+          "pronunciation": "zhuh voo pree da-gray-AY",
+          "audio": "assets/audio/c1/u01/je_vous_prie_dagreer.mp3",
+          "note": "The start of a formal ending: …mes salutations distinguées.",
+          "exampleFrench": "Je vous prie d'agréer mes salutations distinguées.",
+          "exampleEnglish": "Yours faithfully."
+        },
+        {
+          "id": "dans-lattente-de",
+          "type": "phrase",
+          "french": "Dans l'attente de",
+          "english": "Looking forward to / Awaiting",
+          "pronunciation": "dahn la-TAHNT duh",
+          "audio": "assets/audio/c1/u01/dans_lattente_de.mp3",
+          "note": "Closes a letter: dans l'attente de votre réponse.",
+          "exampleFrench": "Dans l'attente de vous lire.",
+          "exampleEnglish": "Looking forward to hearing from you."
+        },
+        {
+          "id": "la-bienveillance",
+          "type": "word",
+          "french": "La bienveillance",
+          "english": "Kindness / Goodwill",
+          "pronunciation": "la byan-veh-YAHNSS",
+          "audio": "assets/audio/c1/u01/la_bienveillance.mp3",
+          "note": "Bienveillant: kind, wishing others well.",
+          "exampleFrench": "Je vous remercie de votre bienveillance.",
+          "exampleEnglish": "Thank you for your kindness."
+        },
+        {
+          "id": "une-audience",
+          "type": "word",
+          "french": "Une audience",
+          "english": "A formal meeting / An audience",
+          "pronunciation": "ewn oh-DYAHNSS",
+          "audio": "assets/audio/c1/u01/une_audience.mp3",
+          "note": "With a mayor, a minister or a judge. Also the audience of a TV show.",
+          "exampleFrench": "Le maire m'a accordé une audience.",
+          "exampleEnglish": "The mayor granted me a meeting."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u01-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "T'inquiète !": "Don't worry!",
+            "Faire gaffe": "To watch out",
+            "Relou": "Annoying",
+            "Avoir la flemme": "Can't be bothered",
+            "Veuillez…": "Please, kindly…",
+            "Afin de": "In order to"
+          }
+        },
+        {
+          "id": "c1-u01-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the friend advise?",
+          "french": "Fais gaffe, ce mec vend des voitures volées !",
+          "answer": "Be careful",
+          "options": [
+            "Be careful",
+            "Call him",
+            "Buy a car"
+          ],
+          "itemId": "faire-gaffe",
+          "audio": "assets/audio/c1/u01/fais_gaffe_ce_mec_vend_des_voitures_volees.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e3",
+          "type": "fillGap",
+          "prompt": "J'ai la ___ de sortir, il fait trop froid.",
+          "answer": "flemme",
+          "options": [
+            "bouffe",
+            "gaffe",
+            "flemme"
+          ],
+          "itemId": "la-flemme"
+        },
+        {
+          "id": "c1-u01-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je sollicite un rendez-vous avec Monsieur le Maire.\" What does the writer want?",
+          "answer": "A meeting",
+          "options": [
+            "A job",
+            "An apology",
+            "A meeting"
+          ],
+          "itemId": "solliciter"
+        },
+        {
+          "id": "c1-u01-l3-e5",
+          "type": "wordCard",
+          "itemId": "solliciter"
+        },
+        {
+          "id": "c1-u01-l3-e6",
+          "type": "shadowing",
+          "french": "Solliciter",
+          "itemId": "solliciter",
+          "audio": "assets/audio/c1/u01/solliciter.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e7",
+          "type": "wordCard",
+          "itemId": "auriez-vous-lobligeance"
+        },
+        {
+          "id": "c1-u01-l3-e8",
+          "type": "wordCard",
+          "itemId": "je-vous-saurais-gre"
+        },
+        {
+          "id": "c1-u01-l3-e9",
+          "type": "shadowing",
+          "french": "Je vous saurais gré de…",
+          "itemId": "je-vous-saurais-gre",
+          "audio": "assets/audio/c1/u01/je_vous_saurais_gre_de.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e10",
+          "type": "wordCard",
+          "itemId": "je-me-permets"
+        },
+        {
+          "id": "c1-u01-l3-e11",
+          "type": "wordCard",
+          "itemId": "etre-en-mesure-de"
+        },
+        {
+          "id": "c1-u01-l3-e12",
+          "type": "shadowing",
+          "french": "Être en mesure de",
+          "itemId": "etre-en-mesure-de",
+          "audio": "assets/audio/c1/u01/etre_en_mesure_de.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e13",
+          "type": "wordCard",
+          "itemId": "faire-part-de"
+        },
+        {
+          "id": "c1-u01-l3-e14",
+          "type": "wordCard",
+          "itemId": "veuillez-agreer"
+        },
+        {
+          "id": "c1-u01-l3-e15",
+          "type": "shadowing",
+          "french": "Je vous prie d'agréer…",
+          "itemId": "veuillez-agreer",
+          "audio": "assets/audio/c1/u01/je_vous_prie_dagreer.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e16",
+          "type": "wordCard",
+          "itemId": "dans-lattente-de"
+        },
+        {
+          "id": "c1-u01-l3-e17",
+          "type": "wordCard",
+          "itemId": "la-bienveillance"
+        },
+        {
+          "id": "c1-u01-l3-e18",
+          "type": "shadowing",
+          "french": "La bienveillance",
+          "itemId": "la-bienveillance",
+          "audio": "assets/audio/c1/u01/la_bienveillance.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e19",
+          "type": "wordCard",
+          "itemId": "une-audience"
+        },
+        {
+          "id": "c1-u01-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What can't the ministry do?",
+          "french": "Nous ne sommes pas en mesure de répondre à votre question avant lundi.",
+          "answer": "Answer now",
+          "options": [
+            "Answer now",
+            "Read the letter",
+            "Open on Monday"
+          ],
+          "itemId": "etre-en-mesure-de",
+          "audio": "assets/audio/c1/u01/nous_ne_sommes_pas_en_mesure_de_repondre_a_votre_question_avant_lundi.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Solliciter": "To request",
+            "Être en mesure de": "To be in a position to",
+            "Faire part de": "To inform of",
+            "La bienveillance": "Kindness",
+            "Une audience": "A formal meeting"
+          }
+        },
+        {
+          "id": "c1-u01-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "How does a formal letter end?",
+          "answer": "Je vous prie d'agréer mes salutations distinguées.",
+          "options": [
+            "Je vous prie d'agréer mes salutations distinguées.",
+            "T'inquiète !",
+            "Allez, bisous !"
+          ],
+          "itemId": "veuillez-agreer"
+        },
+        {
+          "id": "c1-u01-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the caller apologise for, in a way?",
+          "french": "Je me permets de vous déranger un dimanche, Docteur, car mon fils a de la fièvre.",
+          "answer": "Calling on a Sunday",
+          "options": [
+            "Being ill",
+            "Being late",
+            "Calling on a Sunday"
+          ],
+          "itemId": "je-me-permets",
+          "audio": "assets/audio/c1/u01/je_me_permets_de_vous_deranger_un_dimanche_docteur_car_mon_fils_a_de.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je vous saurais gré de fermer cette fenêtre.\" What should you do?",
+          "answer": "Shut the window",
+          "options": [
+            "Open the window",
+            "Say thank you",
+            "Shut the window"
+          ],
+          "itemId": "je-vous-saurais-gre"
+        },
+        {
+          "id": "c1-u01-l3-e25",
+          "type": "match",
+          "prompt": "Same idea, two registers. Match.",
+          "pairs": {
+            "Je peux": "je suis en mesure de",
+            "Je veux un rendez-vous": "je sollicite une audience",
+            "Tu peux attendre ?": "auriez-vous l'obligeance de patienter ?"
+          },
+          "itemId": "auriez-vous-lobligeance"
+        },
+        {
+          "id": "c1-u01-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What did the director share?",
+          "french": "La directrice nous a fait part de son départ avec beaucoup d'émotion.",
+          "answer": "She's leaving",
+          "options": [
+            "She's leaving",
+            "She's getting married",
+            "She's staying"
+          ],
+          "itemId": "faire-part-de",
+          "audio": "assets/audio/c1/u01/la_directrice_nous_a_fait_part_de_son_depart_avec_beaucoup_demotion.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Solliciter",
+            "Permettre",
+            "Une audience",
+            "Agréer"
+          ],
+          "answer": "Une audience",
+          "why": "The others are verbs.",
+          "itemId": "une-audience"
+        },
+        {
+          "id": "c1-u01-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "Where does \"Dans l'attente de votre réponse\" go in a letter?",
+          "answer": "At the end",
+          "options": [
+            "In the address",
+            "At the end",
+            "At the start"
+          ],
+          "itemId": "dans-lattente-de"
+        },
+        {
+          "id": "c1-u01-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did the student thank the jury for?",
+          "french": "Je tiens à remercier le jury de sa bienveillance : j'étais mort de peur.",
+          "answer": "Their kindness",
+          "options": [
+            "Their money",
+            "Their questions",
+            "Their kindness"
+          ],
+          "itemId": "la-bienveillance",
+          "audio": "assets/audio/c1/u01/je_tiens_a_remercier_le_jury_de_sa_bienveillance_jetais_mort_de_peur.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e30",
+          "type": "fillGap",
+          "prompt": "Je ___ votre aide pour un projet d'école.",
+          "answer": "sollicite",
+          "options": [
+            "sollicite",
+            "saurais",
+            "permets"
+          ],
+          "itemId": "solliciter"
+        },
+        {
+          "id": "c1-u01-l3-e31",
+          "type": "buildSentence",
+          "english": "I am taking the liberty of writing to you about the flat. (use au sujet de)",
+          "tiles": [
+            "me",
+            "au",
+            "je",
+            "écrire",
+            "sujet",
+            "permets",
+            "l'appartement",
+            "de",
+            "vous",
+            "de"
+          ],
+          "answer": "Je me permets de vous écrire au sujet de l'appartement.",
+          "itemId": "je-me-permets"
+        },
+        {
+          "id": "c1-u01-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je vous serais gré de me répondre vite.",
+          "answer": "Je vous saurais gré de me répondre vite.",
+          "options": [
+            "sauras",
+            "saurais",
+            "ferais"
+          ],
+          "why": "The verb is savoir: je vous saurais gré. Many French people get it wrong.",
+          "itemId": "je-vous-saurais-gre"
+        },
+        {
+          "id": "c1-u01-l3-e33",
+          "type": "fillGap",
+          "prompt": "Auriez-vous l'___ de me rappeler ?",
+          "answer": "obligeance",
+          "options": [
+            "attente",
+            "audience",
+            "obligeance"
+          ],
+          "itemId": "auriez-vous-lobligeance"
+        },
+        {
+          "id": "c1-u01-l3-e34",
+          "type": "translate",
+          "english": "I am not in a position to answer.",
+          "answer": "Je ne suis pas en mesure de répondre.",
+          "alsoCorrect": [
+            "Je ne suis pas en mesure de vous répondre."
+          ],
+          "itemId": "etre-en-mesure-de"
+        },
+        {
+          "id": "c1-u01-l3-e35",
+          "type": "buildSentence",
+          "english": "Awaiting your reply, I remain at your disposal.",
+          "tiles": [
+            "à",
+            "disposition",
+            "je",
+            "reste",
+            "l'attente",
+            "réponse",
+            "votre",
+            "votre",
+            "dans",
+            "de"
+          ],
+          "answer": "Dans l'attente de votre réponse, je reste à votre disposition.",
+          "alsoCorrect": [
+            "Je reste à votre disposition dans l'attente de votre réponse."
+          ],
+          "itemId": "dans-lattente-de"
+        },
+        {
+          "id": "c1-u01-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il nous a fait pare de ses inquiétudes.",
+          "answer": "Il nous a fait part de ses inquiétudes.",
+          "options": [
+            "par",
+            "part",
+            "parts"
+          ],
+          "why": "Faire part, with a silent t. It sounds the same.",
+          "itemId": "faire-part-de"
+        },
+        {
+          "id": "c1-u01-l3-e37",
+          "type": "fillGap",
+          "prompt": "Je vous prie d'___ mes salutations distinguées.",
+          "answer": "agréer",
+          "options": [
+            "attendre",
+            "obliger",
+            "agréer"
+          ],
+          "itemId": "veuillez-agreer"
+        },
+        {
+          "id": "c1-u01-l3-e38",
+          "type": "buildSentence",
+          "english": "The minister granted him an audience of ten minutes.",
+          "tiles": [
+            "dix",
+            "le",
+            "audience",
+            "minutes",
+            "lui",
+            "ministre",
+            "une",
+            "accordé",
+            "a",
+            "de"
+          ],
+          "answer": "Le ministre lui a accordé une audience de dix minutes.",
+          "itemId": "une-audience"
+        },
+        {
+          "id": "c1-u01-l3-e39",
+          "type": "translate",
+          "english": "Thank you for your kindness. (formal, use bienveillance)",
+          "answer": "Je vous remercie de votre bienveillance.",
+          "alsoCorrect": [
+            "Je vous remercie pour votre bienveillance.",
+            "Merci de votre bienveillance.",
+            "Merci pour votre bienveillance."
+          ],
+          "itemId": "la-bienveillance"
+        },
+        {
+          "id": "c1-u01-l3-e40",
+          "type": "dictation",
+          "answer": "Je me permets de solliciter une audience.",
+          "itemId": "solliciter",
+          "audio": "assets/audio/c1/u01/je_me_permets_de_solliciter_une_audience.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Auriez-vous l'obligeance de patienter ?",
+          "itemId": "auriez-vous-lobligeance",
+          "audio": "assets/audio/c1/u01/auriez_vous_lobligeance_de_patienter.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e42",
+          "type": "sayIt",
+          "english": "I am taking the liberty of writing to you.",
+          "answer": "Je me permets de vous écrire.",
+          "itemId": "je-me-permets"
+        },
+        {
+          "id": "c1-u01-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous saurais gré de me répondre.",
+          "itemId": "je-vous-saurais-gre",
+          "audio": "assets/audio/c1/u01/je_vous_saurais_gre_de_me_repondre.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e44",
+          "type": "sayIt",
+          "english": "He shared his doubts with me. (use faire part)",
+          "answer": "Il m'a fait part de ses doutes.",
+          "itemId": "faire-part-de"
+        },
+        {
+          "id": "c1-u01-l3-e45",
+          "type": "sayIt",
+          "english": "I am requesting an interview. (formal)",
+          "answer": "Je sollicite un entretien.",
+          "itemId": "solliciter"
+        },
+        {
+          "id": "c1-u01-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous prie d'agréer mes salutations distinguées.",
+          "itemId": "veuillez-agreer",
+          "audio": "assets/audio/c1/u01/je_vous_prie_dagreer_mes_salutations_distinguees.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e47",
+          "type": "sayIt",
+          "english": "Looking forward to hearing from you. (formal)",
+          "answer": "Dans l'attente de vous lire.",
+          "alsoCorrect": [
+            "Dans l'attente de votre réponse."
+          ],
+          "itemId": "dans-lattente-de"
+        },
+        {
+          "id": "c1-u01-l3-e48",
+          "type": "sayIt",
+          "english": "Ask a mayor for permission to hold a street party: a very polite request, in three sentences.",
+          "answer": "Je me permets de… Auriez-vous l'obligeance de… Dans l'attente de…",
+          "itemId": "une-audience"
+        },
+        {
+          "id": "c1-u01-l3-e49",
+          "type": "dictation",
+          "answer": "Nous sommes en mesure de vous aider.",
+          "itemId": "etre-en-mesure-de",
+          "audio": "assets/audio/c1/u01/nous_sommes_en_mesure_de_vous_aider.mp3"
+        },
+        {
+          "id": "c1-u01-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "A teacher is \"bienveillante\". How is she with her pupils?",
+          "answer": "Kind",
+          "options": [
+            "Absent",
+            "Strict",
+            "Kind"
+          ],
+          "itemId": "la-bienveillance"
+        },
+        {
+          "id": "c1-u01-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Solliciter": "To request",
+            "Auriez-vous l'obligeance de…?": "Would you be so kind as to…?",
+            "Je vous saurais gré de…": "I would be grateful if…",
+            "Je me permets de…": "I am taking the liberty of…",
+            "Faire part de": "To inform of",
+            "Dans l'attente de": "Awaiting",
+            "Une audience": "A formal meeting",
+            "Je vous prie d'agréer…": "Yours faithfully…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u01-l4",
+      "title": "The right tone",
+      "topic": "Choosing your register",
+      "outcome": "You can match your words to the person, and repair a slip.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-registre",
+          "type": "word",
+          "french": "Le registre",
+          "english": "Register / Level of language",
+          "pronunciation": "luh ruh-ZHEESTR",
+          "audio": "assets/audio/c1/u01/le_registre.mp3",
+          "note": "Familiar, everyday or formal. Also a register of names.",
+          "exampleFrench": "Il faut changer de registre.",
+          "exampleEnglish": "You need to change register."
+        },
+        {
+          "id": "soutenu",
+          "type": "word",
+          "french": "Soutenu",
+          "english": "Formal / Elevated (of language)",
+          "pronunciation": "soot-NEW",
+          "audio": "assets/audio/c1/u01/soutenu.mp3",
+          "note": "Le français soutenu: careful, rather literary French.",
+          "exampleFrench": "« Demeurer » est soutenu.",
+          "exampleEnglish": "\"Demeurer\" is formal."
+        },
+        {
+          "id": "courant",
+          "type": "word",
+          "french": "Courant",
+          "english": "Standard / Everyday",
+          "pronunciation": "koo-RAHN",
+          "audio": "assets/audio/c1/u01/courant.mp3",
+          "note": "Le français courant fits almost everywhere. Couramment: fluently.",
+          "exampleFrench": "C'est un mot courant.",
+          "exampleEnglish": "It's an everyday word."
+        },
+        {
+          "id": "familier",
+          "type": "word",
+          "french": "Familier",
+          "english": "Informal / Familiar",
+          "pronunciation": "fa-mee-LYAY",
+          "audio": "assets/audio/c1/u01/familier.mp3",
+          "note": "A false friend at times: un ton trop familier is over-friendly.",
+          "exampleFrench": "« Bosser » est familier.",
+          "exampleEnglish": "\"Bosser\" is informal."
+        },
+        {
+          "id": "vouvoyer",
+          "type": "word",
+          "french": "Vouvoyer",
+          "english": "To say \"vous\" to",
+          "verb": "vouvoyer",
+          "pronunciation": "voo-vwa-YAY",
+          "audio": "assets/audio/c1/u01/vouvoyer.mp3",
+          "note": "Some couples still do it!",
+          "exampleFrench": "Je vouvoie ma belle-mère.",
+          "exampleEnglish": "I say \"vous\" to my mother-in-law."
+        },
+        {
+          "id": "deplace",
+          "type": "word",
+          "french": "Déplacé",
+          "english": "Out of place / Inappropriate",
+          "pronunciation": "day-pla-SAY",
+          "audio": "assets/audio/c1/u01/deplace.mp3",
+          "note": "For a joke, a remark or a gesture.",
+          "exampleFrench": "Sa blague était déplacée.",
+          "exampleEnglish": "His joke was out of place."
+        },
+        {
+          "id": "grossier",
+          "type": "word",
+          "french": "Grossier",
+          "english": "Rude / Coarse",
+          "pronunciation": "groh-SYAY",
+          "audio": "assets/audio/c1/u01/grossier.mp3",
+          "note": "Un gros mot: a swear word.",
+          "exampleFrench": "Ne sois pas grossier !",
+          "exampleEnglish": "Don't be rude!"
+        },
+        {
+          "id": "le-ton",
+          "type": "word",
+          "french": "Le ton",
+          "english": "The tone",
+          "pronunciation": "luh TOHN",
+          "audio": "assets/audio/c1/u01/le_ton.mp3",
+          "note": "Of a voice or a letter. The same sound as ton, your.",
+          "exampleFrench": "Je n'aime pas ce ton.",
+          "exampleEnglish": "I don't like that tone."
+        },
+        {
+          "id": "un-interlocuteur",
+          "type": "word",
+          "french": "Un interlocuteur",
+          "english": "The person you're speaking to",
+          "pronunciation": "uhn nan-tehr-lo-kew-TUHR",
+          "audio": "assets/audio/c1/u01/un_interlocuteur.mp3",
+          "note": "For a woman: une interlocutrice.",
+          "exampleFrench": "Écoutez votre interlocuteur.",
+          "exampleEnglish": "Listen to the person you're speaking to."
+        },
+        {
+          "id": "sexprimer",
+          "type": "word",
+          "french": "S'exprimer",
+          "english": "To express oneself",
+          "verb": "s'exprimer",
+          "pronunciation": "sek-spree-MAY",
+          "audio": "assets/audio/c1/u01/sexprimer.mp3",
+          "note": "Une expression belongs to the same family.",
+          "exampleFrench": "Elle s'exprime très bien.",
+          "exampleEnglish": "She expresses herself very well."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u01-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Solliciter": "To request",
+            "Être en mesure de": "To be in a position to",
+            "La bienveillance": "Kindness",
+            "Je me permets de…": "I am taking the liberty of…",
+            "Se planter": "To mess up",
+            "Une audience": "A formal meeting"
+          }
+        },
+        {
+          "id": "c1-u01-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the message about?",
+          "french": "Je vous fais part, avec une grande joie, de la naissance de notre petite Zoé.",
+          "answer": "A birth",
+          "options": [
+            "A wedding",
+            "A birth",
+            "A new job"
+          ],
+          "itemId": "faire-part-de",
+          "audio": "assets/audio/c1/u01/je_vous_fais_part_avec_une_grande_joie_de_la_naissance_de_notre.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je me permet de vous rappeler notre rendez-vous.",
+          "answer": "Je me permets de vous rappeler notre rendez-vous.",
+          "options": [
+            "permettre",
+            "permis",
+            "permets"
+          ],
+          "why": "With je, the ending is -s: je permets. It sounds the same.",
+          "itemId": "je-me-permets"
+        },
+        {
+          "id": "c1-u01-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Bagnole\", \"voiture\", \"automobile\". Same thing, three levels. What changes?",
+          "answer": "Le registre",
+          "options": [
+            "Le prix",
+            "Le moteur",
+            "Le registre"
+          ],
+          "itemId": "le-registre"
+        },
+        {
+          "id": "c1-u01-l4-e5",
+          "type": "wordCard",
+          "itemId": "le-registre"
+        },
+        {
+          "id": "c1-u01-l4-e6",
+          "type": "shadowing",
+          "french": "Le registre",
+          "itemId": "le-registre",
+          "audio": "assets/audio/c1/u01/le_registre.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e7",
+          "type": "wordCard",
+          "itemId": "soutenu"
+        },
+        {
+          "id": "c1-u01-l4-e8",
+          "type": "wordCard",
+          "itemId": "courant"
+        },
+        {
+          "id": "c1-u01-l4-e9",
+          "type": "shadowing",
+          "french": "Courant",
+          "itemId": "courant",
+          "audio": "assets/audio/c1/u01/courant.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e10",
+          "type": "wordCard",
+          "itemId": "familier"
+        },
+        {
+          "id": "c1-u01-l4-e11",
+          "type": "wordCard",
+          "itemId": "vouvoyer"
+        },
+        {
+          "id": "c1-u01-l4-e12",
+          "type": "shadowing",
+          "french": "Vouvoyer",
+          "itemId": "vouvoyer",
+          "audio": "assets/audio/c1/u01/vouvoyer.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e13",
+          "type": "wordCard",
+          "itemId": "deplace"
+        },
+        {
+          "id": "c1-u01-l4-e14",
+          "type": "wordCard",
+          "itemId": "grossier"
+        },
+        {
+          "id": "c1-u01-l4-e15",
+          "type": "shadowing",
+          "french": "Grossier",
+          "itemId": "grossier",
+          "audio": "assets/audio/c1/u01/grossier.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e16",
+          "type": "wordCard",
+          "itemId": "le-ton"
+        },
+        {
+          "id": "c1-u01-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-interlocuteur"
+        },
+        {
+          "id": "c1-u01-l4-e18",
+          "type": "shadowing",
+          "french": "Un interlocuteur",
+          "itemId": "un-interlocuteur",
+          "audio": "assets/audio/c1/u01/un_interlocuteur.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e19",
+          "type": "wordCard",
+          "itemId": "sexprimer"
+        },
+        {
+          "id": "c1-u01-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What shocked the guests?",
+          "french": "Faire une blague sur le divorce pendant un mariage, c'était vraiment déplacé.",
+          "answer": "A joke",
+          "options": [
+            "A joke",
+            "The food",
+            "The music"
+          ],
+          "itemId": "deplace",
+          "audio": "assets/audio/c1/u01/faire_une_blague_sur_le_divorce_pendant_un_mariage_cetait_vraiment.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le registre": "The level of language",
+            "Vouvoyer": "To say vous",
+            "Grossier": "Rude, coarse",
+            "S'exprimer": "To express oneself",
+            "Le ton": "The tone"
+          }
+        },
+        {
+          "id": "c1-u01-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je bosse.\" Which register is it?",
+          "answer": "Familier",
+          "options": [
+            "Familier",
+            "Soutenu",
+            "Courant"
+          ],
+          "itemId": "familier"
+        },
+        {
+          "id": "c1-u01-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he do with his neighbour, after thirty years?",
+          "french": "Je connais Monsieur Blanc depuis trente ans, et nous nous vouvoyons toujours.",
+          "answer": "He says vous to him",
+          "options": [
+            "He says tu to him",
+            "He says vous to him",
+            "He doesn't speak to him"
+          ],
+          "itemId": "vouvoyer",
+          "audio": "assets/audio/c1/u01/je_connais_monsieur_blanc_depuis_trente_ans_et_nous_nous_vouvoyons.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je travaille.\" Which register is it?",
+          "answer": "Courant",
+          "options": [
+            "Grossier",
+            "Courant",
+            "Familier"
+          ],
+          "itemId": "courant"
+        },
+        {
+          "id": "c1-u01-l4-e25",
+          "type": "match",
+          "prompt": "Match the word to its register.",
+          "pairs": {
+            "Bouquin": "familier",
+            "Livre": "courant",
+            "Ouvrage": "soutenu"
+          },
+          "itemId": "soutenu"
+        },
+        {
+          "id": "c1-u01-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What bothers her?",
+          "french": "Ce n'est pas ce que tu dis qui me gêne, c'est le ton que tu prends.",
+          "answer": "How he says it",
+          "options": [
+            "How he says it",
+            "That he's late",
+            "What he says"
+          ],
+          "itemId": "le-ton",
+          "audio": "assets/audio/c1/u01/ce_nest_pas_ce_que_tu_dis_qui_me_gene_cest_le_ton_que_tu_prends.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Grossier",
+            "Un interlocuteur",
+            "Soutenu",
+            "Familier"
+          ],
+          "answer": "Un interlocuteur",
+          "why": "The others describe a way of speaking.",
+          "itemId": "un-interlocuteur"
+        },
+        {
+          "id": "c1-u01-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "A child says a swear word. What does the grandmother say?",
+          "answer": "Ne sois pas grossier !",
+          "options": [
+            "Ne sois pas courant !",
+            "Ne sois pas grossier !",
+            "Tu t'exprimes très bien !"
+          ],
+          "itemId": "grossier"
+        },
+        {
+          "id": "c1-u01-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher want?",
+          "french": "Ne répondez pas par oui ou par non. Exprimez-vous, défendez votre idée !",
+          "answer": "Full opinions",
+          "options": [
+            "Full opinions",
+            "Short answers",
+            "Silence"
+          ],
+          "itemId": "sexprimer",
+          "audio": "assets/audio/c1/u01/ne_repondez_pas_par_oui_ou_par_non_exprimez_vous_defendez_votre_idee.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e30",
+          "type": "fillGap",
+          "prompt": "On ne parle pas à un juge comme à un copain : il faut changer de ___.",
+          "answer": "registre",
+          "options": [
+            "truc",
+            "registre",
+            "souci"
+          ],
+          "itemId": "le-registre"
+        },
+        {
+          "id": "c1-u01-l4-e31",
+          "type": "buildSentence",
+          "english": "Adapt your words to the person you're speaking to. (use interlocuteur)",
+          "tiles": [
+            "adaptez",
+            "à",
+            "votre",
+            "vos",
+            "mots",
+            "interlocuteur"
+          ],
+          "answer": "Adaptez vos mots à votre interlocuteur.",
+          "itemId": "un-interlocuteur"
+        },
+        {
+          "id": "c1-u01-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette remarque est déplacé.",
+          "answer": "Cette remarque est déplacée.",
+          "options": [
+            "déplacés",
+            "déplacer",
+            "déplacée"
+          ],
+          "why": "Remarque is feminine: déplacée. It sounds the same.",
+          "itemId": "deplace"
+        },
+        {
+          "id": "c1-u01-l4-e33",
+          "type": "fillGap",
+          "prompt": "Sur ce ___, tu n'obtiendras rien de moi.",
+          "answer": "ton",
+          "options": [
+            "gaffe",
+            "ton",
+            "flemme"
+          ],
+          "itemId": "le-ton"
+        },
+        {
+          "id": "c1-u01-l4-e34",
+          "type": "translate",
+          "english": "I say \"vous\" to my mother-in-law. (use vouvoyer)",
+          "answer": "Je vouvoie ma belle-mère.",
+          "itemId": "vouvoyer"
+        },
+        {
+          "id": "c1-u01-l4-e35",
+          "type": "buildSentence",
+          "english": "He expresses himself in formal language, even with his dog.",
+          "tiles": [
+            "soutenu",
+            "langage",
+            "un",
+            "avec",
+            "chien",
+            "s'exprime",
+            "il",
+            "son",
+            "même",
+            "dans"
+          ],
+          "answer": "Il s'exprime dans un langage soutenu, même avec son chien.",
+          "alsoCorrect": [
+            "Même avec son chien, il s'exprime dans un langage soutenu."
+          ],
+          "itemId": "soutenu"
+        },
+        {
+          "id": "c1-u01-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Cette expression est trop familier.",
+          "answer": "Cette expression est trop familière.",
+          "options": [
+            "familiers",
+            "famille",
+            "familière"
+          ],
+          "why": "Expression is feminine: familière, and you hear the r.",
+          "itemId": "familier"
+        },
+        {
+          "id": "c1-u01-l4-e37",
+          "type": "fillGap",
+          "prompt": "C'est un mot ___, tout le monde l'emploie.",
+          "answer": "courant",
+          "options": [
+            "courant",
+            "déplacé",
+            "soutenu"
+          ],
+          "itemId": "courant"
+        },
+        {
+          "id": "c1-u01-l4-e38",
+          "type": "buildSentence",
+          "english": "Excuse me, I was too familiar. (use familier)",
+          "tiles": [
+            "été",
+            "trop",
+            "j'ai",
+            "familier",
+            "excusez-moi"
+          ],
+          "answer": "Excusez-moi, j'ai été trop familier.",
+          "itemId": "familier"
+        },
+        {
+          "id": "c1-u01-l4-e39",
+          "type": "translate",
+          "english": "She expresses herself very well.",
+          "answer": "Elle s'exprime très bien.",
+          "itemId": "sexprimer"
+        },
+        {
+          "id": "c1-u01-l4-e40",
+          "type": "dictation",
+          "answer": "Il est grossier avec tout le monde.",
+          "itemId": "grossier",
+          "audio": "assets/audio/c1/u01/il_est_grossier_avec_tout_le_monde.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je n'aime pas ce ton.",
+          "itemId": "le-ton",
+          "audio": "assets/audio/c1/u01/je_naime_pas_ce_ton.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e42",
+          "type": "sayIt",
+          "english": "His joke was out of place.",
+          "answer": "Sa blague était déplacée.",
+          "itemId": "deplace"
+        },
+        {
+          "id": "c1-u01-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Demeurer » appartient au registre soutenu.",
+          "itemId": "soutenu",
+          "audio": "assets/audio/c1/u01/demeurer_appartient_au_registre_soutenu.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e44",
+          "type": "sayIt",
+          "english": "It's an everyday word. (use courant)",
+          "answer": "C'est un mot courant.",
+          "itemId": "courant"
+        },
+        {
+          "id": "c1-u01-l4-e45",
+          "type": "sayIt",
+          "english": "Don't be rude! (to a friend)",
+          "answer": "Ne sois pas grossier !",
+          "alsoCorrect": [
+            "Ne sois pas grossière !"
+          ],
+          "itemId": "grossier"
+        },
+        {
+          "id": "c1-u01-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En France, on vouvoie les inconnus.",
+          "itemId": "vouvoyer",
+          "audio": "assets/audio/c1/u01/en_france_on_vouvoie_les_inconnus.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e47",
+          "type": "sayIt",
+          "english": "You need to change register.",
+          "answer": "Il faut changer de registre.",
+          "alsoCorrect": [
+            "Tu dois changer de registre.",
+            "Vous devez changer de registre."
+          ],
+          "itemId": "le-registre"
+        },
+        {
+          "id": "c1-u01-l4-e48",
+          "type": "sayIt",
+          "english": "You called your boss \"mec\" by accident. Apologise, in the right register.",
+          "answer": "Excusez-moi, … Je voulais dire… C'était déplacé…",
+          "itemId": "sexprimer"
+        },
+        {
+          "id": "c1-u01-l4-e49",
+          "type": "dictation",
+          "answer": "Mon interlocuteur ne m'écoutait pas.",
+          "itemId": "un-interlocuteur",
+          "audio": "assets/audio/c1/u01/mon_interlocuteur_ne_mecoutait_pas.mp3"
+        },
+        {
+          "id": "c1-u01-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je parle couramment le français.\" How well do you speak?",
+          "answer": "Fluently",
+          "options": [
+            "Fluently",
+            "A little",
+            "Rudely"
+          ],
+          "itemId": "courant"
+        },
+        {
+          "id": "c1-u01-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le registre": "Register, level of language",
+            "Soutenu": "Formal, elevated",
+            "Courant": "Standard, everyday",
+            "Familier": "Informal",
+            "Déplacé": "Out of place",
+            "Le ton": "The tone",
+            "Un interlocuteur": "The person you're speaking to",
+            "Vouvoyer": "To say vous"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u01-l5",
+      "title": "Two phone calls",
+      "outcome": "You can move from slang to very formal French, and back.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u01-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un truc": "A thing",
+            "Un mec": "A guy",
+            "La bouffe": "Food",
+            "Une bagnole": "A car",
+            "Le fric": "Money",
+            "Crevé": "Knackered",
+            "Fauché": "Broke",
+            "Piger": "To get it"
+          }
+        },
+        {
+          "id": "c1-u01-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Sam want?",
+          "french": "Allô, c'est Sam ! Dis, t'aurais pas cent balles ? Je suis fauché.",
+          "answer": "Money",
+          "options": [
+            "Advice",
+            "Money",
+            "A lift"
+          ],
+          "itemId": "fauche-adj",
+          "audio": "assets/audio/c1/u01/allo_cest_sam_dis_taurais_pas_cent_balles_je_suis_fauche.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e3",
+          "type": "buildSentence",
+          "english": "I can't be bothered to go out, I worked all night. (use bosser)",
+          "tiles": [
+            "sortir",
+            "j'ai",
+            "la",
+            "flemme",
+            "j'ai",
+            "nuit",
+            "bossé",
+            "la",
+            "toute",
+            "de"
+          ],
+          "answer": "J'ai la flemme de sortir, j'ai bossé toute la nuit.",
+          "itemId": "la-flemme"
+        },
+        {
+          "id": "c1-u01-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les gars, faites gaffes au chien !",
+          "answer": "Les gars, faites gaffe au chien !",
+          "options": [
+            "gaffer",
+            "gaffé",
+            "gaffe"
+          ],
+          "why": "Faire gaffe never changes. It sounds the same.",
+          "itemId": "faire-gaffe"
+        },
+        {
+          "id": "c1-u01-l5-e5",
+          "type": "fillGap",
+          "prompt": "Je me suis ___ de numéro, désolé !",
+          "answer": "planté",
+          "options": [
+            "planté",
+            "marré",
+            "pigé"
+          ],
+          "itemId": "se-planter"
+        },
+        {
+          "id": "c1-u01-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Sam says \"Laisse tomber, t'es relou !\" and laughs. What does he think of you?",
+          "answer": "You're no fun today",
+          "options": [
+            "You're right",
+            "You're no fun today",
+            "You're too heavy"
+          ],
+          "itemId": "relou"
+        },
+        {
+          "id": "c1-u01-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "T'inquiète !": "Don't worry!",
+            "Pas de souci": "No problem",
+            "De ouf": "Crazy, insane",
+            "Ça craint": "That sucks",
+            "Kiffer": "To love",
+            "Se marrer": "To have a laugh",
+            "Le verlan": "Back slang"
+          }
+        },
+        {
+          "id": "c1-u01-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What did Sam love?",
+          "french": "Ce concert, je l'ai kiffé du début à la fin ! Un truc de ouf !",
+          "answer": "A concert",
+          "options": [
+            "A concert",
+            "A meal",
+            "A film"
+          ],
+          "itemId": "de-ouf",
+          "audio": "assets/audio/c1/u01/ce_concert_je_lai_kiffe_du_debut_a_la_fin_un_truc_de_ouf.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e9",
+          "type": "fillGap",
+          "prompt": "On va bien se ___, viens avec nous !",
+          "answer": "marrer",
+          "options": [
+            "marrer",
+            "marré",
+            "piger"
+          ],
+          "itemId": "se-marrer"
+        },
+        {
+          "id": "c1-u01-l5-e10",
+          "type": "match",
+          "prompt": "Match the slang to standard French.",
+          "pairs": {
+            "Ça craint": "c'est ennuyeux",
+            "T'inquiète": "ne t'inquiète pas",
+            "J'ai pigé": "j'ai compris",
+            "Je kiffe": "j'adore"
+          },
+          "itemId": "ca-craint"
+        },
+        {
+          "id": "c1-u01-l5-e11",
+          "type": "buildSentence",
+          "english": "Can you lend me your car? No problem! (slang)",
+          "tiles": [
+            "me",
+            "de",
+            "prêter",
+            "ta",
+            "tu",
+            "souci",
+            "peux",
+            "pas",
+            "bagnole"
+          ],
+          "answer": "Tu peux me prêter ta bagnole ? Pas de souci !",
+          "itemId": "pas-de-souci"
+        },
+        {
+          "id": "c1-u01-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Ce mec parles en verlan.",
+          "answer": "Ce mec parle en verlan.",
+          "options": [
+            "parler",
+            "parle",
+            "parlent"
+          ],
+          "why": "With ce mec, the ending is -e. It sounds the same.",
+          "itemId": "le-verlan"
+        },
+        {
+          "id": "c1-u01-l5-e13",
+          "type": "translate",
+          "english": "Don't worry, I've understood! (slang, use piger)",
+          "answer": "T'inquiète, j'ai pigé !",
+          "alsoCorrect": [
+            "T'inquiète pas, j'ai pigé !"
+          ],
+          "itemId": "tinquiete"
+        },
+        {
+          "id": "c1-u01-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Who is calling now?",
+          "french": "Bonjour, ici le secrétariat de Monsieur le Maire. Vous avez sollicité une audience, je crois ?",
+          "answer": "The mayor's office",
+          "options": [
+            "The mayor's office",
+            "A shop",
+            "Sam again"
+          ],
+          "itemId": "solliciter",
+          "audio": "assets/audio/c1/u01/bonjour_ici_le_secretariat_de_monsieur_le_maire_vous_avez_sollicite.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "You are still in slang mode, and answer \"Ouais, c'est ça.\" What have you done?",
+          "answer": "Used the wrong register",
+          "options": [
+            "Used the wrong register",
+            "Told a lie",
+            "Been very polite"
+          ],
+          "itemId": "le-registre"
+        },
+        {
+          "id": "c1-u01-l5-e16",
+          "type": "fillGap",
+          "prompt": "Pardon, Madame, ce n'était pas le bon ___.",
+          "answer": "ton",
+          "options": [
+            "gaffe",
+            "ton",
+            "flemme"
+          ],
+          "itemId": "le-ton"
+        },
+        {
+          "id": "c1-u01-l5-e17",
+          "type": "buildSentence",
+          "english": "I am taking the liberty of requesting a formal meeting with Monsieur le Maire.",
+          "tiles": [
+            "auprès",
+            "solliciter",
+            "de",
+            "de",
+            "audience",
+            "le",
+            "je",
+            "monsieur",
+            "maire",
+            "permets",
+            "me",
+            "une"
+          ],
+          "answer": "Je me permets de solliciter une audience auprès de Monsieur le Maire.",
+          "itemId": "une-audience"
+        },
+        {
+          "id": "c1-u01-l5-e18",
+          "type": "match",
+          "prompt": "Same idea, two registers. Match.",
+          "pairs": {
+            "Tu peux répéter ?": "Auriez-vous l'obligeance de répéter ?",
+            "Je peux pas venir": "Je ne suis pas en mesure de venir",
+            "Dis-moi ce que tu penses": "Veuillez me faire part de votre avis"
+          },
+          "itemId": "auriez-vous-lobligeance"
+        },
+        {
+          "id": "c1-u01-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Je vous serais gré de me confirmer la date.",
+          "answer": "Je vous saurais gré de me confirmer la date.",
+          "options": [
+            "sauras",
+            "saurais",
+            "ferais"
+          ],
+          "why": "The verb is savoir: je vous saurais gré.",
+          "itemId": "je-vous-saurais-gre"
+        },
+        {
+          "id": "c1-u01-l5-e20",
+          "type": "translate",
+          "english": "I am not in a position to answer.",
+          "answer": "Je ne suis pas en mesure de répondre.",
+          "alsoCorrect": [
+            "Je ne suis pas en mesure de vous répondre."
+          ],
+          "itemId": "etre-en-mesure-de"
+        },
+        {
+          "id": "c1-u01-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame de Brissac think of slang?",
+          "french": "Entre nous, mes petits-enfants me parlent en verlan, et je trouve cela délicieux.",
+          "answer": "She enjoys it",
+          "options": [
+            "She enjoys it",
+            "She hates it",
+            "She doesn't know it"
+          ],
+          "itemId": "familier",
+          "audio": "assets/audio/c1/u01/entre_nous_mes_petits_enfants_me_parlent_en_verlan_et_je_trouve_cela.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to its register.",
+          "pairs": {
+            "Un bouquin": "familier",
+            "Un livre": "courant",
+            "Un ouvrage": "soutenu"
+          },
+          "itemId": "courant"
+        },
+        {
+          "id": "c1-u01-l5-e23",
+          "type": "fillGap",
+          "prompt": "Dans l'___ de votre réponse, je vous souhaite une bonne journée.",
+          "answer": "attente",
+          "options": [
+            "obligeance",
+            "attente",
+            "audience"
+          ],
+          "itemId": "dans-lattente-de"
+        },
+        {
+          "id": "c1-u01-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Solliciter",
+            "Vouvoyer",
+            "Se marrer",
+            "S'exprimer"
+          ],
+          "answer": "Se marrer",
+          "why": "The others aren't slang.",
+          "itemId": "sexprimer"
+        },
+        {
+          "id": "c1-u01-l5-e25",
+          "type": "buildSentence",
+          "english": "I would like to share my concerns with him. (use faire part)",
+          "tiles": [
+            "je",
+            "mes",
+            "inquiétudes",
+            "voudrais",
+            "faire",
+            "de",
+            "lui",
+            "part"
+          ],
+          "answer": "Je voudrais lui faire part de mes inquiétudes.",
+          "itemId": "faire-part-de"
+        },
+        {
+          "id": "c1-u01-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Mon interlocuteur a raccroché.\" What happened?",
+          "answer": "The other person hung up",
+          "options": [
+            "The other person hung up",
+            "You called back",
+            "The phone is broken"
+          ],
+          "itemId": "un-interlocuteur"
+        },
+        {
+          "id": "c1-u01-l5-e27",
+          "type": "dictation",
+          "answer": "Votre remarque était déplacée et grossière.",
+          "itemId": "deplace",
+          "audio": "assets/audio/c1/u01/votre_remarque_etait_deplacee_et_grossiere.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous remercie de votre bienveillance.",
+          "itemId": "la-bienveillance",
+          "audio": "assets/audio/c1/u01/je_vous_remercie_de_votre_bienveillance.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e29",
+          "type": "sayIt",
+          "english": "Thank you, Madam. I am taking the liberty of insisting. (formal)",
+          "answer": "Merci, Madame. Je me permets d'insister.",
+          "alsoCorrect": [
+            "Je vous remercie, Madame. Je me permets d'insister."
+          ],
+          "itemId": "je-me-permets"
+        },
+        {
+          "id": "c1-u01-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai un truc à te raconter, tu vas te marrer.",
+          "itemId": "un-truc",
+          "audio": "assets/audio/c1/u01/jai_un_truc_a_te_raconter_tu_vas_te_marrer.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e31",
+          "type": "sayIt",
+          "english": "I say \"vous\" to everybody at work. (use vouvoyer)",
+          "answer": "Je vouvoie tout le monde au travail.",
+          "alsoCorrect": [
+            "Au travail, je vouvoie tout le monde."
+          ],
+          "itemId": "vouvoyer"
+        },
+        {
+          "id": "c1-u01-l5-e32",
+          "type": "sayIt",
+          "english": "I'm working on Saturday. (to a friend, use bosser)",
+          "answer": "Je bosse samedi.",
+          "alsoCorrect": [
+            "Samedi, je bosse."
+          ],
+          "itemId": "bosser"
+        },
+        {
+          "id": "c1-u01-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous prie d'agréer mes salutations distinguées.",
+          "itemId": "veuillez-agreer",
+          "audio": "assets/audio/c1/u01/je_vous_prie_dagreer_mes_salutations_distinguees.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e34",
+          "type": "sayIt",
+          "english": "I love this song. (use kiffer)",
+          "answer": "Je kiffe cette chanson.",
+          "alsoCorrect": [
+            "Je kife cette chanson."
+          ],
+          "itemId": "kiffer"
+        },
+        {
+          "id": "c1-u01-l5-e35",
+          "type": "sayIt",
+          "english": "Who's bringing the food? (use bouffe)",
+          "answer": "Qui apporte la bouffe ?",
+          "alsoCorrect": [
+            "Qui est-ce qui apporte la bouffe ?",
+            "Qui amène la bouffe ?"
+          ],
+          "itemId": "la-bouffe"
+        },
+        {
+          "id": "c1-u01-l5-e36",
+          "type": "sayIt",
+          "english": "Say \"I need money for a project\" twice: once to a friend, once to a bank.",
+          "answer": "J'ai besoin de fric… / Je sollicite un prêt…",
+          "itemId": "soutenu"
+        },
+        {
+          "id": "c1-u01-l5-e37",
+          "type": "dictation",
+          "answer": "Je suis crevé, mais j'ai compris ce mec.",
+          "itemId": "creve",
+          "audio": "assets/audio/c1/u01/je_suis_creve_mais_jai_compris_ce_mec.mp3"
+        },
+        {
+          "id": "c1-u01-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Sam sends a text: \"Alors, t'as pigé son français de ouf ?\" What is he asking?",
+          "answer": "Did you understand her?",
+          "options": [
+            "Did you understand her?",
+            "Did you like her?",
+            "Did you see her?"
+          ],
+          "itemId": "grossier"
+        },
+        {
+          "id": "c1-u01-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Le registre": "Register",
+            "Soutenu": "Formal, elevated",
+            "Familier": "Informal",
+            "Grossier": "Rude, coarse",
+            "Déplacé": "Out of place",
+            "Solliciter": "To request",
+            "La bienveillance": "Kindness",
+            "Une audience": "A formal meeting"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u01-rp",
+    "title": "Two phone calls",
+    "setting": "Your Monday morning. First your best friend rings, then the secretary of the mayor.",
+    "aiRole": "Sam, a chatty friend who speaks only slang, and then Madame de Brissac, the mayor's very formal secretary",
+    "learnerGoal": "Turn down Sam's plan in everyday French, then ask Madame de Brissac politely for an appointment. Don't mix the two!",
+    "openingLine": "Allô ? Ouais, c'est Sam ! Dis, t'as cinq minutes ? J'ai un truc de ouf à te raconter !",
+    "targetPhrases": [
+      "T'inquiète !",
+      "J'ai la flemme.",
+      "Auriez-vous l'obligeance de… ?",
+      "Je me permets de vous appeler.",
+      "Excusez-moi, je voulais dire…"
+    ],
+    "maxTurns": 8
+  }
+}

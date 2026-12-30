@@ -1,0 +1,2956 @@
+{
+  "id": "a1-u04",
+  "level": "A1",
+  "number": 4,
+  "title": "Family & people",
+  "summary": "Talk about your family, describe people, and say what you like.",
+  "goals": [
+    "Name the people in your family",
+    "Use mon, ma, mes and ton, ta, tes",
+    "Describe a man, a woman or a child",
+    "Say what you like and ask others",
+    "Use aimer, chercher and regarder with je, tu, il and vous"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u04-l1",
+      "title": "My family",
+      "topic": "Family",
+      "outcome": "You can say who is in your family.",
+      "phaseSizes": [4, 13, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ma-mere",
+          "type": "phrase",
+          "french": "Ma mère",
+          "english": "My mother",
+          "pronunciation": "ma MEHR",
+          "audio": "assets/audio/a1/u04/ma_mere.mp3",
+          "note": "My changes with the word after it. Mère is feminine, so it takes ma. To talk to her, say maman.",
+          "exampleFrench": "Ma mère est médecin.",
+          "exampleEnglish": "My mother is a doctor."
+        },
+        {
+          "id": "mon-pere",
+          "type": "phrase",
+          "french": "Mon père",
+          "english": "My father",
+          "pronunciation": "mohn PEHR",
+          "audio": "assets/audio/a1/u04/mon_pere.mp3",
+          "note": "Père is masculine, so it takes mon. It doesn't matter if you are a man or a woman.",
+          "exampleFrench": "Mon père habite à Lagos.",
+          "exampleEnglish": "My father lives in Lagos."
+        },
+        {
+          "id": "ma-soeur",
+          "type": "phrase",
+          "french": "Ma sœur",
+          "english": "My sister",
+          "pronunciation": "ma SUHR",
+          "audio": "assets/audio/a1/u04/ma_soeur.mp3",
+          "note": "The o and the e are written together: œ. They make one sound, a bit like \"ur\" in \"fur\".",
+          "exampleFrench": "Ma sœur a dix ans.",
+          "exampleEnglish": "My sister is ten."
+        },
+        {
+          "id": "mon-frere",
+          "type": "phrase",
+          "french": "Mon frère",
+          "english": "My brother",
+          "pronunciation": "mohn FREHR",
+          "audio": "assets/audio/a1/u04/mon_frere.mp3",
+          "note": "It rhymes with père and mère. Two r sounds, both at the back of the throat.",
+          "exampleFrench": "Mon frère est étudiant.",
+          "exampleEnglish": "My brother is a student."
+        },
+        {
+          "id": "mes-parents",
+          "type": "phrase",
+          "french": "Mes parents",
+          "english": "My parents",
+          "pronunciation": "may pa-RAHN",
+          "audio": "assets/audio/a1/u04/mes_parents.mp3",
+          "note": "For more than one person or thing, my is always mes. The final ts is silent.",
+          "exampleFrench": "Mes parents habitent à Dakar.",
+          "exampleEnglish": "My parents live in Dakar."
+        },
+        {
+          "id": "ta-famille",
+          "type": "phrase",
+          "french": "Ta famille",
+          "english": "Your family (to a friend)",
+          "pronunciation": "ta fa-MEE-yuh",
+          "audio": "assets/audio/a1/u04/ta_famille.mp3",
+          "note": "Your works like my: ton père, ta mère, tes parents. The ll sounds like a y at the end.",
+          "exampleFrench": "Ta famille habite où ?",
+          "exampleEnglish": "Where does your family live?"
+        },
+        {
+          "id": "un-fils",
+          "type": "word",
+          "french": "Un fils",
+          "english": "A son",
+          "pronunciation": "uhn FEESS",
+          "audio": "assets/audio/a1/u04/un_fils.mp3",
+          "note": "Watch out: you don't hear the l, but you do hear the s.",
+          "exampleFrench": "Ils ont un fils.",
+          "exampleEnglish": "They have a son."
+        },
+        {
+          "id": "une-fille",
+          "type": "word",
+          "french": "Une fille",
+          "english": "A daughter / A girl",
+          "pronunciation": "ewn FEE-yuh",
+          "audio": "assets/audio/a1/u04/une_fille.mp3",
+          "note": "It ends like famille, with a soft y. Une fille is a girl, ma fille is my daughter.",
+          "exampleFrench": "J'ai une fille.",
+          "exampleEnglish": "I have a daughter."
+        },
+        {
+          "id": "un-enfant",
+          "type": "word",
+          "french": "Un enfant",
+          "english": "A child",
+          "pronunciation": "uhn nahn-FAHN",
+          "audio": "assets/audio/a1/u04/un_enfant.mp3",
+          "note": "You hear the n of un here, because a vowel follows. The plural is des enfants.",
+          "exampleFrench": "Nous avons un enfant.",
+          "exampleEnglish": "We have a child."
+        },
+        {
+          "id": "tu-as-des-freres",
+          "type": "phrase",
+          "french": "Tu as des frères et sœurs ?",
+          "english": "Do you have brothers and sisters?",
+          "verb": "avoir",
+          "pronunciation": "tew ah day frehr ay SUHR",
+          "audio": "assets/audio/a1/u04/tu_as_des_freres_et_soeurs.mp3",
+          "note": "Des means \"some\". You need it in French where English says nothing.",
+          "exampleFrench": "Et toi, tu as des frères et sœurs ?",
+          "exampleEnglish": "And you, do you have brothers and sisters?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u04-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un peu": "A little",
+            "Avec": "With",
+            "Maintenant": "Now",
+            "Médecin": "Doctor",
+            "Je parle": "I speak",
+            "Une ville": "A city"
+          }
+        },
+        {
+          "id": "a1-u04-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she do?",
+          "french": "Elle travaille à Paris.",
+          "answer": "She works in Paris",
+          "options": [
+            "She lives in Paris",
+            "She works in Paris",
+            "She is from Paris"
+          ],
+          "itemId": "il-travaille",
+          "audio": "assets/audio/a1/u04/elle_travaille_a_paris.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e3",
+          "type": "fillGap",
+          "prompt": "Vous ___ anglais ?",
+          "answer": "parlez",
+          "options": [
+            "parlez",
+            "parle",
+            "parles"
+          ],
+          "itemId": "vous-parlez"
+        },
+        {
+          "id": "a1-u04-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Ada shows you a photo and says \"Ma mère.\" Who is it?",
+          "answer": "Her mother",
+          "options": [
+            "Her doctor",
+            "Her sister",
+            "Her mother"
+          ],
+          "itemId": "ma-mere"
+        },
+        {
+          "id": "a1-u04-l1-e5",
+          "type": "wordCard",
+          "itemId": "ma-mere"
+        },
+        {
+          "id": "a1-u04-l1-e6",
+          "type": "shadowing",
+          "french": "Ma mère",
+          "itemId": "ma-mere",
+          "audio": "assets/audio/a1/u04/ma_mere.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e7",
+          "type": "wordCard",
+          "itemId": "mon-pere"
+        },
+        {
+          "id": "a1-u04-l1-e8",
+          "type": "wordCard",
+          "itemId": "ma-soeur"
+        },
+        {
+          "id": "a1-u04-l1-e9",
+          "type": "wordCard",
+          "itemId": "mon-frere"
+        },
+        {
+          "id": "a1-u04-l1-e10",
+          "type": "shadowing",
+          "french": "Mon frère",
+          "itemId": "mon-frere",
+          "audio": "assets/audio/a1/u04/mon_frere.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e11",
+          "type": "wordCard",
+          "itemId": "mes-parents"
+        },
+        {
+          "id": "a1-u04-l1-e12",
+          "type": "wordCard",
+          "itemId": "ta-famille"
+        },
+        {
+          "id": "a1-u04-l1-e13",
+          "type": "wordCard",
+          "itemId": "un-fils"
+        },
+        {
+          "id": "a1-u04-l1-e14",
+          "type": "shadowing",
+          "french": "Un fils",
+          "itemId": "un-fils",
+          "audio": "assets/audio/a1/u04/un_fils.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e15",
+          "type": "wordCard",
+          "itemId": "une-fille"
+        },
+        {
+          "id": "a1-u04-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-enfant"
+        },
+        {
+          "id": "a1-u04-l1-e17",
+          "type": "wordCard",
+          "itemId": "tu-as-des-freres"
+        },
+        {
+          "id": "a1-u04-l1-e18",
+          "type": "listenAndChoose",
+          "prompt": "Who is it?",
+          "french": "Mon frère",
+          "answer": "My brother",
+          "options": [
+            "My father",
+            "My brother",
+            "My mother"
+          ],
+          "itemId": "mon-frere",
+          "audio": "assets/audio/a1/u04/mon_frere.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e19",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Ma mère": "My mother",
+            "Mon père": "My father",
+            "Ma sœur": "My sister",
+            "Mon frère": "My brother",
+            "Mes parents": "My parents"
+          }
+        },
+        {
+          "id": "a1-u04-l1-e20",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Ma sœur",
+          "options": [
+            "Ma sœur",
+            "Mes sœur",
+            "Mon sœur"
+          ],
+          "itemId": "ma-soeur"
+        },
+        {
+          "id": "a1-u04-l1-e21",
+          "type": "listenAndChoose",
+          "prompt": "Who does he have?",
+          "french": "Il a une fille.",
+          "answer": "A daughter",
+          "options": [
+            "A sister",
+            "A daughter",
+            "A son"
+          ],
+          "itemId": "une-fille",
+          "audio": "assets/audio/a1/u04/il_a_une_fille.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Kofi is a boy. His parents talk about him. What do they call him?",
+          "answer": "Un fils",
+          "options": [
+            "Un fils",
+            "Une fille",
+            "Un père"
+          ],
+          "itemId": "un-fils"
+        },
+        {
+          "id": "a1-u04-l1-e23",
+          "type": "match",
+          "prompt": "Match each small word to its partner.",
+          "pairs": {
+            "Mon": "père",
+            "Ma": "mère",
+            "Mes": "parents"
+          },
+          "itemId": "mes-parents"
+        },
+        {
+          "id": "a1-u04-l1-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want to know?",
+          "french": "Tu as des frères et sœurs ?",
+          "answer": "If you have brothers and sisters",
+          "options": [
+            "If you have children",
+            "If you live with your parents",
+            "If you have brothers and sisters"
+          ],
+          "itemId": "tu-as-des-freres",
+          "audio": "assets/audio/a1/u04/tu_as_des_freres_et_soeurs.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e25",
+          "type": "oddOneOut",
+          "options": [
+            "Une ville",
+            "Un enfant",
+            "Un fils",
+            "Une fille"
+          ],
+          "answer": "Une ville",
+          "why": "The others are people.",
+          "itemId": "un-enfant"
+        },
+        {
+          "id": "a1-u04-l1-e26",
+          "type": "multipleChoice",
+          "prompt": "A friend asks \"Ta famille habite où ?\" What do they want to know?",
+          "answer": "Where your family lives",
+          "options": [
+            "Where your family lives",
+            "Where you live",
+            "How big your family is"
+          ],
+          "itemId": "ta-famille"
+        },
+        {
+          "id": "a1-u04-l1-e27",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Un enfant",
+          "answer": "Un enfant",
+          "options": [
+            "Un an",
+            "Un infirmier",
+            "Un enfant"
+          ],
+          "itemId": "un-enfant",
+          "audio": "assets/audio/a1/u04/un_enfant.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e28",
+          "type": "fillGap",
+          "prompt": "___ mère est professeure.",
+          "answer": "Ma",
+          "options": [
+            "Mes",
+            "Mon",
+            "Ma"
+          ],
+          "itemId": "ma-mere"
+        },
+        {
+          "id": "a1-u04-l1-e29",
+          "type": "buildSentence",
+          "english": "My father works in Lagos.",
+          "tiles": [
+            "travaille",
+            "à",
+            "Lagos",
+            "père",
+            "mon"
+          ],
+          "answer": "Mon père travaille à Lagos.",
+          "alsoCorrect": [
+            "À Lagos, mon père travaille."
+          ],
+          "itemId": "mon-pere"
+        },
+        {
+          "id": "a1-u04-l1-e30",
+          "type": "fixTheMistake",
+          "wrong": "Mon sœur a vingt ans.",
+          "answer": "Ma sœur a vingt ans.",
+          "options": [
+            "tu",
+            "ma",
+            "mes"
+          ],
+          "why": "Sœur is feminine, so it takes ma. It doesn't matter who is speaking.",
+          "itemId": "ma-soeur"
+        },
+        {
+          "id": "a1-u04-l1-e31",
+          "type": "fillGap",
+          "prompt": "___ parents sont de Dakar.",
+          "answer": "Mes",
+          "options": [
+            "Mon",
+            "Ma",
+            "Mes"
+          ],
+          "itemId": "mes-parents"
+        },
+        {
+          "id": "a1-u04-l1-e32",
+          "type": "buildSentence",
+          "english": "Do you have brothers and sisters? (to a friend)",
+          "tiles": [
+            "frères",
+            "as",
+            "sœurs",
+            "tu",
+            "et",
+            "des"
+          ],
+          "answer": "Tu as des frères et sœurs ?",
+          "itemId": "tu-as-des-freres"
+        },
+        {
+          "id": "a1-u04-l1-e33",
+          "type": "translate",
+          "english": "I have a daughter.",
+          "answer": "J'ai une fille.",
+          "itemId": "une-fille"
+        },
+        {
+          "id": "a1-u04-l1-e34",
+          "type": "fixTheMistake",
+          "wrong": "Ton famille habite ici ?",
+          "answer": "Ta famille habite ici ?",
+          "options": [
+            "ta",
+            "tes",
+            "tu"
+          ],
+          "why": "Famille is feminine, so it takes ta.",
+          "itemId": "ta-famille"
+        },
+        {
+          "id": "a1-u04-l1-e35",
+          "type": "fillGap",
+          "prompt": "Paul a un ___. Il a six ans.",
+          "answer": "fils",
+          "options": [
+            "fille",
+            "fils",
+            "sœur"
+          ],
+          "itemId": "un-fils"
+        },
+        {
+          "id": "a1-u04-l1-e36",
+          "type": "buildSentence",
+          "english": "They have a child, and we have a son.",
+          "tiles": [
+            "un",
+            "et",
+            "ils",
+            "un",
+            "fils",
+            "ont",
+            "enfant",
+            "nous",
+            "avons"
+          ],
+          "answer": "Ils ont un enfant et nous avons un fils.",
+          "itemId": "un-enfant"
+        },
+        {
+          "id": "a1-u04-l1-e37",
+          "type": "translate",
+          "english": "My brother",
+          "answer": "Mon frère",
+          "alsoCorrect": [
+            "Mon frangin"
+          ],
+          "itemId": "mon-frere"
+        },
+        {
+          "id": "a1-u04-l1-e38",
+          "type": "dictation",
+          "answer": "Mon père est médecin.",
+          "itemId": "mon-pere",
+          "audio": "assets/audio/a1/u04/mon_pere_est_medecin.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu as des frères et sœurs ?",
+          "itemId": "tu-as-des-freres",
+          "audio": "assets/audio/a1/u04/tu_as_des_freres_et_soeurs.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e40",
+          "type": "sayIt",
+          "english": "I have a sister.",
+          "answer": "J'ai une sœur.",
+          "itemId": "ma-soeur"
+        },
+        {
+          "id": "a1-u04-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mes parents habitent à Dakar.",
+          "itemId": "mes-parents",
+          "audio": "assets/audio/a1/u04/mes_parents_habitent_a_dakar.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e42",
+          "type": "sayIt",
+          "english": "My mother is a doctor.",
+          "answer": "Ma mère est médecin.",
+          "alsoCorrect": [
+            "Ma mère est docteur."
+          ],
+          "itemId": "ma-mere"
+        },
+        {
+          "id": "a1-u04-l1-e43",
+          "type": "sayIt",
+          "english": "They have a son.",
+          "answer": "Ils ont un fils.",
+          "alsoCorrect": [
+            "Elles ont un fils."
+          ],
+          "itemId": "un-fils"
+        },
+        {
+          "id": "a1-u04-l1-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ta famille habite où ?",
+          "itemId": "ta-famille",
+          "audio": "assets/audio/a1/u04/ta_famille_habite_ou.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e45",
+          "type": "sayIt",
+          "english": "My brother lives in Paris.",
+          "answer": "Mon frère habite à Paris.",
+          "alsoCorrect": [
+            "Mon frère vit à Paris."
+          ],
+          "itemId": "mon-frere"
+        },
+        {
+          "id": "a1-u04-l1-e46",
+          "type": "sayIt",
+          "english": "We have a child.",
+          "answer": "Nous avons un enfant.",
+          "alsoCorrect": [
+            "On a un enfant."
+          ],
+          "itemId": "un-enfant"
+        },
+        {
+          "id": "a1-u04-l1-e47",
+          "type": "dictation",
+          "answer": "J'ai une fille.",
+          "itemId": "une-fille",
+          "audio": "assets/audio/a1/u04/jai_une_fille.mp3"
+        },
+        {
+          "id": "a1-u04-l1-e48",
+          "type": "multipleChoice",
+          "prompt": "Awa, a woman, talks about her father. What does she say?",
+          "answer": "Mon père",
+          "options": [
+            "Mes père",
+            "Ma père",
+            "Mon père"
+          ],
+          "itemId": "mon-pere"
+        },
+        {
+          "id": "a1-u04-l1-e49",
+          "type": "speedRound",
+          "pairs": {
+            "Ma mère": "My mother",
+            "Mon frère": "My brother",
+            "Un fils": "A son",
+            "Une fille": "A daughter",
+            "Tu as des frères et sœurs ?": "Do you have brothers and sisters?",
+            "Mes parents": "My parents",
+            "Ta famille": "Your family",
+            "Ma sœur": "My sister"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l2",
+      "title": "What is she like?",
+      "topic": "Describing people",
+      "outcome": "You can describe a man, a woman or a child.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-homme",
+          "type": "word",
+          "french": "Un homme",
+          "english": "A man",
+          "pronunciation": "uhn NUM",
+          "audio": "assets/audio/a1/u04/un_homme.mp3",
+          "note": "The h is silent, so you hear the n of un: uhn NUM.",
+          "exampleFrench": "C'est un homme.",
+          "exampleEnglish": "It's a man."
+        },
+        {
+          "id": "une-femme",
+          "type": "word",
+          "french": "Une femme",
+          "english": "A woman",
+          "pronunciation": "ewn FAM",
+          "audio": "assets/audio/a1/u04/une_femme.mp3",
+          "note": "Written with an e, but said with an a. Ma femme means \"my wife\".",
+          "exampleFrench": "C'est une femme.",
+          "exampleEnglish": "It's a woman."
+        },
+        {
+          "id": "il-est-comment",
+          "type": "phrase",
+          "french": "Il est comment ?",
+          "english": "What is he like?",
+          "verb": "être",
+          "pronunciation": "eel eh koh-MAHN",
+          "audio": "assets/audio/a1/u04/il_est_comment.mp3",
+          "note": "It asks about looks and character. For a woman: Elle est comment ?",
+          "exampleFrench": "Ton frère, il est comment ?",
+          "exampleEnglish": "What is your brother like?"
+        },
+        {
+          "id": "grand",
+          "type": "word",
+          "french": "Grand",
+          "english": "Tall / Big (a man)",
+          "pronunciation": "grahn",
+          "audio": "assets/audio/a1/u04/grand.mp3",
+          "note": "The d is silent. For a woman, grande: there you do hear it. It is also the word for a big town: une grande ville.",
+          "exampleFrench": "Mon père est grand.",
+          "exampleEnglish": "My father is tall."
+        },
+        {
+          "id": "petit",
+          "type": "word",
+          "french": "Petit",
+          "english": "Small / Short (a man)",
+          "pronunciation": "puh-TEE",
+          "audio": "assets/audio/a1/u04/petit.mp3",
+          "note": "The last t is silent. For a woman, petite: there you hear it. Petit goes before the noun: un petit enfant.",
+          "exampleFrench": "Mon fils est petit.",
+          "exampleEnglish": "My son is small."
+        },
+        {
+          "id": "jeune",
+          "type": "word",
+          "french": "Jeune",
+          "english": "Young",
+          "pronunciation": "zhuhn",
+          "audio": "assets/audio/a1/u04/jeune.mp3",
+          "note": "The same for a man and a woman. It goes before the noun: une jeune femme.",
+          "exampleFrench": "Ta mère est jeune !",
+          "exampleEnglish": "Your mother is young!"
+        },
+        {
+          "id": "gentil",
+          "type": "word",
+          "french": "Gentil",
+          "english": "Kind (a man)",
+          "pronunciation": "zhahn-TEE",
+          "audio": "assets/audio/a1/u04/gentil.mp3",
+          "note": "The l is silent. For a woman, gentille ends like fille.",
+          "exampleFrench": "Ton père est gentil.",
+          "exampleEnglish": "Your father is kind."
+        },
+        {
+          "id": "sympa",
+          "type": "word",
+          "french": "Sympa",
+          "english": "Nice / Friendly",
+          "pronunciation": "san-PA",
+          "audio": "assets/audio/a1/u04/sympa.mp3",
+          "note": "Casual, and very common. It never changes for a woman.",
+          "exampleFrench": "Elle est sympa !",
+          "exampleEnglish": "She's nice!"
+        },
+        {
+          "id": "marie",
+          "type": "word",
+          "french": "Marié",
+          "english": "Married (a man)",
+          "pronunciation": "ma-RYAY",
+          "audio": "assets/audio/a1/u04/marie.mp3",
+          "note": "A woman writes mariée. It sounds the same.",
+          "exampleFrench": "Je suis marié.",
+          "exampleEnglish": "I'm married."
+        },
+        {
+          "id": "celibataire",
+          "type": "word",
+          "french": "Célibataire",
+          "english": "Single (not married)",
+          "pronunciation": "say-lee-ba-TEHR",
+          "audio": "assets/audio/a1/u04/celibataire.mp3",
+          "note": "The same for a man and a woman.",
+          "exampleFrench": "Mon frère est célibataire.",
+          "exampleEnglish": "My brother is single."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u04-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ma mère": "My mother",
+            "Mon père": "My father",
+            "Un fils": "A son",
+            "Un enfant": "A child",
+            "Mes parents": "My parents",
+            "Ma sœur": "My sister"
+          }
+        },
+        {
+          "id": "a1-u04-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Who lives here?",
+          "french": "Ma sœur habite ici.",
+          "answer": "My sister",
+          "options": [
+            "My brother",
+            "My sister",
+            "My family"
+          ],
+          "itemId": "ma-soeur",
+          "audio": "assets/audio/a1/u04/ma_soeur_habite_ici.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e3",
+          "type": "fillGap",
+          "prompt": "Tu as ___ frères et sœurs ?",
+          "answer": "des",
+          "options": [
+            "un",
+            "mon",
+            "des"
+          ],
+          "itemId": "tu-as-des-freres"
+        },
+        {
+          "id": "a1-u04-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Lucas is two metres tall. \"Il est grand !\" What does it say about him?",
+          "answer": "He is tall",
+          "options": [
+            "He is old",
+            "He is tall",
+            "He is kind"
+          ],
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l2-e5",
+          "type": "wordCard",
+          "itemId": "un-homme"
+        },
+        {
+          "id": "a1-u04-l2-e6",
+          "type": "wordCard",
+          "itemId": "une-femme"
+        },
+        {
+          "id": "a1-u04-l2-e7",
+          "type": "shadowing",
+          "french": "Une femme",
+          "itemId": "une-femme",
+          "audio": "assets/audio/a1/u04/une_femme.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e8",
+          "type": "wordCard",
+          "itemId": "il-est-comment"
+        },
+        {
+          "id": "a1-u04-l2-e9",
+          "type": "shadowing",
+          "french": "Il est comment ?",
+          "itemId": "il-est-comment",
+          "audio": "assets/audio/a1/u04/il_est_comment.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e10",
+          "type": "wordCard",
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l2-e11",
+          "type": "wordCard",
+          "itemId": "petit"
+        },
+        {
+          "id": "a1-u04-l2-e12",
+          "type": "wordCard",
+          "itemId": "jeune"
+        },
+        {
+          "id": "a1-u04-l2-e13",
+          "type": "shadowing",
+          "french": "Jeune",
+          "itemId": "jeune",
+          "audio": "assets/audio/a1/u04/jeune.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e14",
+          "type": "wordCard",
+          "itemId": "gentil"
+        },
+        {
+          "id": "a1-u04-l2-e15",
+          "type": "shadowing",
+          "french": "Gentil",
+          "itemId": "gentil",
+          "audio": "assets/audio/a1/u04/gentil.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e16",
+          "type": "wordCard",
+          "itemId": "sympa"
+        },
+        {
+          "id": "a1-u04-l2-e17",
+          "type": "wordCard",
+          "itemId": "marie"
+        },
+        {
+          "id": "a1-u04-l2-e18",
+          "type": "wordCard",
+          "itemId": "celibataire"
+        },
+        {
+          "id": "a1-u04-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want to know?",
+          "french": "Elle est comment ?",
+          "answer": "What she is like",
+          "options": [
+            "What she is like",
+            "What her name is",
+            "Where she is"
+          ],
+          "itemId": "il-est-comment",
+          "audio": "assets/audio/a1/u04/elle_est_comment.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Grand": "Tall",
+            "Petit": "Small",
+            "Jeune": "Young",
+            "Gentil": "Kind",
+            "Célibataire": "Single"
+          }
+        },
+        {
+          "id": "a1-u04-l2-e21",
+          "type": "listenAndChoose",
+          "prompt": "Is it a man or a woman?",
+          "french": "Elle est grande.",
+          "answer": "A woman",
+          "options": [
+            "A man",
+            "A woman"
+          ],
+          "itemId": "grand",
+          "audio": "assets/audio/a1/u04/elle_est_grande.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Your friend has a husband. What does she say?",
+          "answer": "Je suis mariée.",
+          "options": [
+            "Je suis mariée.",
+            "Je suis grande.",
+            "Je suis célibataire."
+          ],
+          "itemId": "marie"
+        },
+        {
+          "id": "a1-u04-l2-e23",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Grand": "petit",
+            "Marié": "célibataire",
+            "Un homme": "une femme"
+          }
+        },
+        {
+          "id": "a1-u04-l2-e24",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Une femme",
+          "answer": "Une femme",
+          "options": [
+            "Un homme",
+            "Une famille",
+            "Une femme"
+          ],
+          "itemId": "une-femme",
+          "audio": "assets/audio/a1/u04/une_femme.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e25",
+          "type": "multipleChoice",
+          "prompt": "Which one is right for a woman?",
+          "answer": "Elle est petite.",
+          "options": [
+            "Elle est petit.",
+            "Elle est petite.",
+            "Elle est petits."
+          ],
+          "itemId": "petit"
+        },
+        {
+          "id": "a1-u04-l2-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Une femme",
+            "Jeune",
+            "Gentil",
+            "Sympa"
+          ],
+          "answer": "Une femme",
+          "why": "The others say what someone is like.",
+          "itemId": "sympa"
+        },
+        {
+          "id": "a1-u04-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "What do we learn about her?",
+          "french": "Elle est très gentille.",
+          "answer": "She is very kind",
+          "options": [
+            "She is very tall",
+            "She is very kind",
+            "She is very young"
+          ],
+          "itemId": "gentil",
+          "audio": "assets/audio/a1/u04/elle_est_tres_gentille.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Your friend tells you about his new colleague: \"Il est sympa.\" What does he think of him?",
+          "answer": "He likes him",
+          "options": [
+            "He likes him",
+            "He doesn't know him",
+            "He finds him strange"
+          ],
+          "itemId": "sympa"
+        },
+        {
+          "id": "a1-u04-l2-e29",
+          "type": "fillGap",
+          "prompt": "Ma mère est ___.",
+          "answer": "grande",
+          "options": [
+            "grands",
+            "grand",
+            "grande"
+          ],
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l2-e30",
+          "type": "buildSentence",
+          "english": "What is your sister like? (to a friend)",
+          "tiles": [
+            "elle",
+            "ta",
+            "sœur",
+            "est",
+            "comment"
+          ],
+          "answer": "Elle est comment, ta sœur ?",
+          "alsoCorrect": [
+            "Ta sœur, elle est comment ?"
+          ],
+          "itemId": "il-est-comment"
+        },
+        {
+          "id": "a1-u04-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Ma sœur est petit.",
+          "answer": "Ma sœur est petite.",
+          "options": [
+            "petits",
+            "peu",
+            "petite"
+          ],
+          "why": "Sœur is feminine, so the word takes an e: petite. Then you hear the t.",
+          "itemId": "petit"
+        },
+        {
+          "id": "a1-u04-l2-e32",
+          "type": "fillGap",
+          "prompt": "C'est ___ homme.",
+          "answer": "un",
+          "options": [
+            "un",
+            "ma",
+            "une"
+          ],
+          "itemId": "un-homme"
+        },
+        {
+          "id": "a1-u04-l2-e33",
+          "type": "translate",
+          "english": "She is young.",
+          "answer": "Elle est jeune.",
+          "itemId": "jeune"
+        },
+        {
+          "id": "a1-u04-l2-e34",
+          "type": "buildSentence",
+          "english": "It's a young woman.",
+          "tiles": [
+            "c'est",
+            "une",
+            "femme",
+            "jeune"
+          ],
+          "answer": "C'est une jeune femme.",
+          "itemId": "une-femme"
+        },
+        {
+          "id": "a1-u04-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "Awa est très gentil.",
+          "answer": "Awa est très gentille.",
+          "options": [
+            "jeune",
+            "gentils",
+            "gentille"
+          ],
+          "why": "Awa is a woman, so it is gentille. It ends like fille.",
+          "itemId": "gentil"
+        },
+        {
+          "id": "a1-u04-l2-e36",
+          "type": "buildSentence",
+          "english": "My brother is single, and he is nice.",
+          "tiles": [
+            "sympa",
+            "frère",
+            "mon",
+            "célibataire",
+            "il",
+            "est",
+            "et",
+            "est"
+          ],
+          "answer": "Mon frère est célibataire et il est sympa.",
+          "alsoCorrect": [
+            "Mon frère est sympa et il est célibataire."
+          ],
+          "itemId": "celibataire"
+        },
+        {
+          "id": "a1-u04-l2-e37",
+          "type": "translate",
+          "english": "He is married.",
+          "answer": "Il est marié.",
+          "itemId": "marie"
+        },
+        {
+          "id": "a1-u04-l2-e38",
+          "type": "fillGap",
+          "prompt": "Il est ___ ? — Il est grand et sympa.",
+          "answer": "comment",
+          "options": [
+            "quel",
+            "où",
+            "comment"
+          ],
+          "itemId": "il-est-comment"
+        },
+        {
+          "id": "a1-u04-l2-e39",
+          "type": "dictation",
+          "answer": "C'est un petit homme.",
+          "itemId": "un-homme",
+          "audio": "assets/audio/a1/u04/cest_un_petit_homme.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est comment ?",
+          "itemId": "il-est-comment",
+          "audio": "assets/audio/a1/u04/il_est_comment.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e41",
+          "type": "sayIt",
+          "english": "My father is tall.",
+          "answer": "Mon père est grand.",
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ma sœur est très gentille.",
+          "itemId": "gentil",
+          "audio": "assets/audio/a1/u04/ma_soeur_est_tres_gentille.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e43",
+          "type": "sayIt",
+          "english": "He is nice.",
+          "answer": "Il est sympa.",
+          "alsoCorrect": [
+            "Il est gentil."
+          ],
+          "itemId": "sympa"
+        },
+        {
+          "id": "a1-u04-l2-e44",
+          "type": "sayIt",
+          "english": "It's a woman.",
+          "answer": "C'est une femme.",
+          "itemId": "une-femme"
+        },
+        {
+          "id": "a1-u04-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis célibataire.",
+          "itemId": "celibataire",
+          "audio": "assets/audio/a1/u04/je_suis_celibataire.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e46",
+          "type": "sayIt",
+          "english": "I'm married.",
+          "answer": "Je suis marié.",
+          "alsoCorrect": [
+            "Je suis mariée."
+          ],
+          "itemId": "marie"
+        },
+        {
+          "id": "a1-u04-l2-e47",
+          "type": "sayIt",
+          "english": "My mother is… (describe her with two words)",
+          "answer": "Ma mère est… et…",
+          "itemId": "petit"
+        },
+        {
+          "id": "a1-u04-l2-e48",
+          "type": "dictation",
+          "answer": "Elle est jeune et sympa.",
+          "itemId": "jeune",
+          "audio": "assets/audio/a1/u04/elle_est_jeune_et_sympa.mp3"
+        },
+        {
+          "id": "a1-u04-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "Which one means \"a big city\"?",
+          "answer": "Une grande ville",
+          "options": [
+            "Une grande ville",
+            "Une petite ville",
+            "Une ville jeune"
+          ],
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Un homme": "A man",
+            "Une femme": "A woman",
+            "Grand": "Tall",
+            "Petit": "Small",
+            "Jeune": "Young",
+            "Gentil": "Kind",
+            "Marié": "Married",
+            "Célibataire": "Single"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l3",
+      "title": "What do you like?",
+      "topic": "Likes",
+      "outcome": "You can say what you like and ask others.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jaime",
+          "type": "grammar",
+          "french": "J'aime",
+          "english": "I like / I love",
+          "verb": "aimer",
+          "pronunciation": "ZHEM",
+          "audio": "assets/audio/a1/u04/jaime.mp3",
+          "note": "The verb is aimer. For things it means \"like\". For a person, je t'aime means \"I love you\".",
+          "exampleFrench": "J'aime Lagos.",
+          "exampleEnglish": "I like Lagos."
+        },
+        {
+          "id": "tu-aimes",
+          "type": "grammar",
+          "french": "Tu aimes",
+          "english": "You like (to a friend)",
+          "verb": "aimer",
+          "pronunciation": "tew EM",
+          "audio": "assets/audio/a1/u04/tu_aimes.mp3",
+          "note": "The endings are the ones you know: j'aime, tu aimes, il aime.",
+          "exampleFrench": "Tu aimes Paris ?",
+          "exampleEnglish": "Do you like Paris?"
+        },
+        {
+          "id": "il-aime",
+          "type": "grammar",
+          "french": "Il aime",
+          "english": "He likes",
+          "verb": "aimer",
+          "pronunciation": "eel EM",
+          "audio": "assets/audio/a1/u04/il_aime.mp3",
+          "note": "The l of il joins the next word. With vous, it is vous aimez.",
+          "exampleFrench": "Il aime Awa.",
+          "exampleEnglish": "He likes Awa."
+        },
+        {
+          "id": "jadore",
+          "type": "phrase",
+          "french": "J'adore",
+          "english": "I love",
+          "verb": "adorer",
+          "pronunciation": "zha-DOR",
+          "audio": "assets/audio/a1/u04/jadore.mp3",
+          "note": "Stronger than j'aime, and very common for food, music or films.",
+          "exampleFrench": "J'adore ta sœur !",
+          "exampleEnglish": "I love your sister!"
+        },
+        {
+          "id": "la-musique",
+          "type": "word",
+          "french": "La musique",
+          "english": "Music",
+          "pronunciation": "la mew-ZEEK",
+          "audio": "assets/audio/a1/u04/la_musique.mp3",
+          "note": "After aimer, French always adds the: le, la or les. \"I like music\" is j'aime la musique.",
+          "exampleFrench": "J'aime la musique.",
+          "exampleEnglish": "I like music."
+        },
+        {
+          "id": "le-foot",
+          "type": "word",
+          "french": "Le foot",
+          "english": "Football (soccer)",
+          "pronunciation": "luh FOOT",
+          "audio": "assets/audio/a1/u04/le_foot.mp3",
+          "note": "Short for le football. The oo sounds as in \"boot\".",
+          "exampleFrench": "Il aime le foot.",
+          "exampleEnglish": "He likes football."
+        },
+        {
+          "id": "le-cinema",
+          "type": "word",
+          "french": "Le cinéma",
+          "english": "The cinema / Films",
+          "pronunciation": "luh see-nay-MA",
+          "audio": "assets/audio/a1/u04/le_cinema.mp3",
+          "note": "It is the place, and also films in general.",
+          "exampleFrench": "Elle aime le cinéma.",
+          "exampleEnglish": "She likes the cinema."
+        },
+        {
+          "id": "les-livres",
+          "type": "word",
+          "french": "Les livres",
+          "english": "Books",
+          "pronunciation": "lay LEEVR",
+          "audio": "assets/audio/a1/u04/les_livres.mp3",
+          "note": "Les is \"the\" for more than one. One book is un livre. The end is very light.",
+          "exampleFrench": "J'aime les livres.",
+          "exampleEnglish": "I like books."
+        },
+        {
+          "id": "beaucoup",
+          "type": "word",
+          "french": "Beaucoup",
+          "english": "A lot",
+          "pronunciation": "boh-KOO",
+          "audio": "assets/audio/a1/u04/beaucoup.mp3",
+          "note": "It goes right after the verb: j'aime beaucoup la musique. The p is silent.",
+          "exampleFrench": "J'aime beaucoup Dakar.",
+          "exampleEnglish": "I like Dakar a lot."
+        },
+        {
+          "id": "quest-ce-que-tu-aimes",
+          "type": "phrase",
+          "french": "Qu'est-ce que tu aimes ?",
+          "english": "What do you like?",
+          "verb": "aimer",
+          "pronunciation": "kess kuh tew EM",
+          "audio": "assets/audio/a1/u04/quest_ce_que_tu_aimes.mp3",
+          "note": "Qu'est-ce que asks \"what\". It looks long, but it is just three quick sounds: kess-kuh.",
+          "exampleFrench": "Et toi, qu'est-ce que tu aimes ?",
+          "exampleEnglish": "And you, what do you like?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u04-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Grand": "Tall",
+            "Petit": "Small",
+            "Gentil": "Kind",
+            "Jeune": "Young",
+            "Un homme": "A man",
+            "Célibataire": "Single"
+          }
+        },
+        {
+          "id": "a1-u04-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is she like?",
+          "french": "Elle est petite et très sympa.",
+          "answer": "Short and very nice",
+          "options": [
+            "Short and very nice",
+            "Tall and very nice",
+            "Young and married"
+          ],
+          "itemId": "petit",
+          "audio": "assets/audio/a1/u04/elle_est_petite_et_tres_sympa.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère est grand.",
+          "answer": "Ma mère est grande.",
+          "options": [
+            "gentil",
+            "grands",
+            "grande"
+          ],
+          "why": "Mère is feminine, so it is grande. Then you hear the d.",
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo says \"J'adore la musique !\" What is he telling you?",
+          "answer": "He loves music",
+          "options": [
+            "He is a musician",
+            "He loves music",
+            "He is tired of music"
+          ],
+          "itemId": "jadore"
+        },
+        {
+          "id": "a1-u04-l3-e5",
+          "type": "wordCard",
+          "itemId": "jaime"
+        },
+        {
+          "id": "a1-u04-l3-e6",
+          "type": "shadowing",
+          "french": "J'aime",
+          "itemId": "jaime",
+          "audio": "assets/audio/a1/u04/jaime.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e7",
+          "type": "wordCard",
+          "itemId": "tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e8",
+          "type": "wordCard",
+          "itemId": "il-aime"
+        },
+        {
+          "id": "a1-u04-l3-e9",
+          "type": "wordCard",
+          "itemId": "jadore"
+        },
+        {
+          "id": "a1-u04-l3-e10",
+          "type": "shadowing",
+          "french": "J'adore",
+          "itemId": "jadore",
+          "audio": "assets/audio/a1/u04/jadore.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e11",
+          "type": "wordCard",
+          "itemId": "la-musique"
+        },
+        {
+          "id": "a1-u04-l3-e12",
+          "type": "wordCard",
+          "itemId": "le-foot"
+        },
+        {
+          "id": "a1-u04-l3-e13",
+          "type": "wordCard",
+          "itemId": "le-cinema"
+        },
+        {
+          "id": "a1-u04-l3-e14",
+          "type": "shadowing",
+          "french": "Le cinéma",
+          "itemId": "le-cinema",
+          "audio": "assets/audio/a1/u04/le_cinema.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e15",
+          "type": "wordCard",
+          "itemId": "les-livres"
+        },
+        {
+          "id": "a1-u04-l3-e16",
+          "type": "shadowing",
+          "french": "Les livres",
+          "itemId": "les-livres",
+          "audio": "assets/audio/a1/u04/les_livres.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e17",
+          "type": "wordCard",
+          "itemId": "beaucoup"
+        },
+        {
+          "id": "a1-u04-l3-e18",
+          "type": "wordCard",
+          "itemId": "quest-ce-que-tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Qu'est-ce que tu aimes ?",
+          "answer": "What do you like?",
+          "options": [
+            "What do you do?",
+            "Who do you like?",
+            "What do you like?"
+          ],
+          "itemId": "quest-ce-que-tu-aimes",
+          "audio": "assets/audio/a1/u04/quest_ce_que_tu_aimes.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La musique": "Music",
+            "Le foot": "Football",
+            "Le cinéma": "The cinema",
+            "Les livres": "Books",
+            "Beaucoup": "A lot"
+          }
+        },
+        {
+          "id": "a1-u04-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one is stronger than \"J'aime\"?",
+          "answer": "J'adore",
+          "options": [
+            "Je parle",
+            "J'adore",
+            "J'habite"
+          ],
+          "itemId": "jadore"
+        },
+        {
+          "id": "a1-u04-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does Emma like?",
+          "french": "Emma aime les livres.",
+          "answer": "Books",
+          "options": [
+            "Music",
+            "Films",
+            "Books"
+          ],
+          "itemId": "les-livres",
+          "audio": "assets/audio/a1/u04/emma_aime_les_livres.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "J'aime la musique.",
+          "options": [
+            "J'aime une musique.",
+            "J'aime la musique.",
+            "J'aime musique."
+          ],
+          "itemId": "la-musique"
+        },
+        {
+          "id": "a1-u04-l3-e24",
+          "type": "match",
+          "prompt": "Match each word to its verb.",
+          "pairs": {
+            "J'": "aime le foot",
+            "Tu": "aimes le foot ?",
+            "Vous": "aimez le foot ?"
+          },
+          "itemId": "tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "How much does he like it?",
+          "french": "Il aime beaucoup le cinéma.",
+          "answer": "A lot",
+          "options": [
+            "Not at all",
+            "A lot",
+            "A little"
+          ],
+          "itemId": "beaucoup",
+          "audio": "assets/audio/a1/u04/il_aime_beaucoup_le_cinema.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Beaucoup",
+            "Le foot",
+            "Le cinéma",
+            "La musique"
+          ],
+          "answer": "Beaucoup",
+          "why": "The others are things you can like. Beaucoup says how much.",
+          "itemId": "le-foot"
+        },
+        {
+          "id": "a1-u04-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "Who likes football?",
+          "french": "Il aime le foot.",
+          "answer": "A man",
+          "options": [
+            "Several people",
+            "A woman",
+            "A man"
+          ],
+          "itemId": "il-aime",
+          "audio": "assets/audio/a1/u04/il_aime_le_foot.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "A friend asks \"Tu aimes Paris ?\" You like it. What do you say?",
+          "answer": "Oui, j'aime beaucoup Paris.",
+          "options": [
+            "Oui, j'aime beaucoup Paris.",
+            "Oui, j'habite à Paris.",
+            "Oui, je suis de Paris."
+          ],
+          "itemId": "jaime"
+        },
+        {
+          "id": "a1-u04-l3-e29",
+          "type": "fillGap",
+          "prompt": "J'___ la musique.",
+          "answer": "aime",
+          "options": [
+            "aime",
+            "aimez",
+            "aimes"
+          ],
+          "itemId": "jaime"
+        },
+        {
+          "id": "a1-u04-l3-e30",
+          "type": "buildSentence",
+          "english": "Do you like football? (to a friend)",
+          "tiles": [
+            "tu",
+            "aimes",
+            "foot",
+            "le"
+          ],
+          "answer": "Tu aimes le foot ?",
+          "itemId": "tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Vous aimes le foot ?",
+          "answer": "Vous aimez le foot ?",
+          "options": [
+            "aimer",
+            "aime",
+            "aimez"
+          ],
+          "why": "With vous, the verb ends in -ez: vous aimez.",
+          "itemId": "tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e32",
+          "type": "fillGap",
+          "prompt": "Elle ___ les livres.",
+          "answer": "aime",
+          "options": [
+            "aimes",
+            "aimez",
+            "aime"
+          ],
+          "itemId": "il-aime"
+        },
+        {
+          "id": "a1-u04-l3-e33",
+          "type": "translate",
+          "english": "I love the cinema!",
+          "answer": "J'adore le cinéma !",
+          "alsoCorrect": [
+            "J'adore les films !"
+          ],
+          "itemId": "jadore"
+        },
+        {
+          "id": "a1-u04-l3-e34",
+          "type": "buildSentence",
+          "english": "My sister likes music a lot.",
+          "tiles": [
+            "musique",
+            "sœur",
+            "ma",
+            "beaucoup",
+            "la",
+            "aime"
+          ],
+          "answer": "Ma sœur aime beaucoup la musique.",
+          "itemId": "beaucoup"
+        },
+        {
+          "id": "a1-u04-l3-e35",
+          "type": "fillGap",
+          "prompt": "Qu'est-ce ___ tu aimes ?",
+          "answer": "que",
+          "options": [
+            "quoi",
+            "que",
+            "quel"
+          ],
+          "itemId": "quest-ce-que-tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'aime le livres.",
+          "answer": "J'aime les livres.",
+          "options": [
+            "les",
+            "un",
+            "la"
+          ],
+          "why": "Livres is plural here, so \"the\" is les.",
+          "itemId": "les-livres"
+        },
+        {
+          "id": "a1-u04-l3-e37",
+          "type": "buildSentence",
+          "english": "What do you like, Kofi? (to a friend)",
+          "tiles": [
+            "qu'est-ce",
+            "aimes",
+            "que",
+            "Kofi",
+            "tu"
+          ],
+          "answer": "Qu'est-ce que tu aimes, Kofi ?",
+          "alsoCorrect": [
+            "Kofi, qu'est-ce que tu aimes ?"
+          ],
+          "itemId": "quest-ce-que-tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e38",
+          "type": "translate",
+          "english": "He likes football.",
+          "answer": "Il aime le foot.",
+          "alsoCorrect": [
+            "Il aime le football."
+          ],
+          "itemId": "le-foot"
+        },
+        {
+          "id": "a1-u04-l3-e39",
+          "type": "dictation",
+          "answer": "Tu aimes le cinéma ?",
+          "itemId": "le-cinema",
+          "audio": "assets/audio/a1/u04/tu_aimes_le_cinema.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qu'est-ce que tu aimes ?",
+          "itemId": "quest-ce-que-tu-aimes",
+          "audio": "assets/audio/a1/u04/quest_ce_que_tu_aimes.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e41",
+          "type": "sayIt",
+          "english": "I like music.",
+          "answer": "J'aime la musique.",
+          "alsoCorrect": [
+            "J'aime bien la musique."
+          ],
+          "itemId": "la-musique"
+        },
+        {
+          "id": "a1-u04-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'adore les livres !",
+          "itemId": "les-livres",
+          "audio": "assets/audio/a1/u04/jadore_les_livres.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e43",
+          "type": "sayIt",
+          "english": "Do you like the cinema? (to a friend)",
+          "answer": "Tu aimes le cinéma ?",
+          "alsoCorrect": [
+            "Est-ce que tu aimes le cinéma ?",
+            "Aimes-tu le cinéma ?"
+          ],
+          "itemId": "tu-aimes"
+        },
+        {
+          "id": "a1-u04-l3-e44",
+          "type": "sayIt",
+          "english": "She likes Dakar a lot.",
+          "answer": "Elle aime beaucoup Dakar.",
+          "itemId": "beaucoup"
+        },
+        {
+          "id": "a1-u04-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il aime le foot.",
+          "itemId": "il-aime",
+          "audio": "assets/audio/a1/u04/il_aime_le_foot.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e46",
+          "type": "sayIt",
+          "english": "I love football!",
+          "answer": "J'adore le foot !",
+          "alsoCorrect": [
+            "J'adore le football !"
+          ],
+          "itemId": "jadore"
+        },
+        {
+          "id": "a1-u04-l3-e47",
+          "type": "sayIt",
+          "english": "I like… and I love… (say two things about yourself)",
+          "answer": "J'aime… et j'adore…",
+          "itemId": "jaime"
+        },
+        {
+          "id": "a1-u04-l3-e48",
+          "type": "dictation",
+          "answer": "J'aime beaucoup la musique.",
+          "itemId": "la-musique",
+          "audio": "assets/audio/a1/u04/jaime_beaucoup_la_musique.mp3"
+        },
+        {
+          "id": "a1-u04-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "You want to ask an older neighbour if she likes films. What do you say?",
+          "answer": "Vous aimez le cinéma ?",
+          "options": [
+            "Elle aime le cinéma ?",
+            "Vous aimez le cinéma ?",
+            "Tu aimes le cinéma ?"
+          ],
+          "itemId": "le-cinema"
+        },
+        {
+          "id": "a1-u04-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "J'aime": "I like",
+            "J'adore": "I love",
+            "Tu aimes": "You like",
+            "Il aime": "He likes",
+            "Beaucoup": "A lot",
+            "Les livres": "Books",
+            "Qu'est-ce que tu aimes ?": "What do you like?",
+            "Le foot": "Football"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l4",
+      "title": "Who is it?",
+      "topic": "People in photos",
+      "outcome": "You can talk about the people in a photo.",
+      "phaseSizes": [4, 14, 11, 11, 8, 3],
+      "items": [
+        {
+          "id": "cest-qui",
+          "type": "phrase",
+          "french": "C'est qui ?",
+          "english": "Who is it?",
+          "verb": "être",
+          "pronunciation": "seh KEE",
+          "audio": "assets/audio/a1/u04/cest_qui.mp3",
+          "note": "Casual, and what you will hear most. The careful version is Qui est-ce ?",
+          "exampleFrench": "C'est qui, là ?",
+          "exampleEnglish": "Who is that, there?"
+        },
+        {
+          "id": "voici",
+          "type": "word",
+          "french": "Voici",
+          "english": "Here is / This is",
+          "pronunciation": "vwah-SEE",
+          "audio": "assets/audio/a1/u04/voici.mp3",
+          "note": "Handy to introduce someone or to hand something over. It needs no verb.",
+          "exampleFrench": "Voici mon frère.",
+          "exampleEnglish": "This is my brother."
+        },
+        {
+          "id": "une-photo",
+          "type": "word",
+          "french": "Une photo",
+          "english": "A photo",
+          "pronunciation": "ewn foh-TOH",
+          "audio": "assets/audio/a1/u04/une_photo.mp3",
+          "note": "Feminine, even though it ends in -o. It is short for photographie.",
+          "exampleFrench": "Voici une photo.",
+          "exampleEnglish": "Here is a photo."
+        },
+        {
+          "id": "un-ami",
+          "type": "word",
+          "french": "Un ami",
+          "english": "A friend (a man)",
+          "pronunciation": "uhn na-MEE",
+          "audio": "assets/audio/a1/u04/un_ami.mp3",
+          "note": "A woman is une amie. It sounds the same, but une tells you. Mon amie takes mon, because of the vowel.",
+          "exampleFrench": "Marc est un ami.",
+          "exampleEnglish": "Marc is a friend."
+        },
+        {
+          "id": "son-sa-ses",
+          "type": "grammar",
+          "french": "Son, sa, ses",
+          "english": "His / Her",
+          "pronunciation": "sohn, sa, SAY",
+          "audio": "assets/audio/a1/u04/son_sa_ses.mp3",
+          "note": "The word after it decides, not the person. Son père is both his father and her father.",
+          "exampleFrench": "Awa cherche sa sœur et son père.",
+          "exampleEnglish": "Awa is looking for her sister and her father."
+        },
+        {
+          "id": "je-cherche",
+          "type": "grammar",
+          "french": "Je cherche",
+          "english": "I'm looking for",
+          "verb": "chercher",
+          "pronunciation": "zhuh SHERSH",
+          "audio": "assets/audio/a1/u04/je_cherche.mp3",
+          "note": "The verb is chercher. \"For\" is already in it, so add nothing: je cherche Awa.",
+          "exampleFrench": "Je cherche mon ami.",
+          "exampleEnglish": "I'm looking for my friend."
+        },
+        {
+          "id": "tu-cherches",
+          "type": "grammar",
+          "french": "Tu cherches",
+          "english": "You're looking for (to a friend)",
+          "verb": "chercher",
+          "pronunciation": "tew SHERSH",
+          "audio": "assets/audio/a1/u04/tu_cherches.mp3",
+          "note": "It sounds just like je cherche. With vous, it is vous cherchez.",
+          "exampleFrench": "Tu cherches qui ?",
+          "exampleEnglish": "Who are you looking for?"
+        },
+        {
+          "id": "je-regarde",
+          "type": "grammar",
+          "french": "Je regarde",
+          "english": "I'm looking at / I'm watching",
+          "verb": "regarder",
+          "pronunciation": "zhuh ruh-GARD",
+          "audio": "assets/audio/a1/u04/je_regarde.mp3",
+          "note": "The verb is regarder. \"At\" is already in it: je regarde une photo.",
+          "exampleFrench": "Je regarde la photo.",
+          "exampleEnglish": "I'm looking at the photo."
+        },
+        {
+          "id": "il-regarde",
+          "type": "grammar",
+          "french": "Il regarde",
+          "english": "He's looking at / He's watching",
+          "verb": "regarder",
+          "pronunciation": "eel ruh-GARD",
+          "audio": "assets/audio/a1/u04/il_regarde.mp3",
+          "note": "French has one present: il regarde is both \"he watches\" and \"he is watching\".",
+          "exampleFrench": "Il regarde le foot.",
+          "exampleEnglish": "He's watching football."
+        },
+        {
+          "id": "la",
+          "type": "word",
+          "french": "Là",
+          "english": "There / Here",
+          "pronunciation": "lah",
+          "audio": "assets/audio/a1/u04/la.mp3",
+          "note": "The accent keeps it apart from la, \"the\". On the phone, je suis là means \"I'm here\".",
+          "exampleFrench": "Ma mère est là.",
+          "exampleEnglish": "My mother is there."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u04-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'aime": "I like",
+            "J'adore": "I love",
+            "La musique": "Music",
+            "Beaucoup": "A lot",
+            "Les livres": "Books",
+            "Une femme": "A woman"
+          }
+        },
+        {
+          "id": "a1-u04-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she love?",
+          "french": "Elle adore le foot.",
+          "answer": "Football",
+          "options": [
+            "Books",
+            "Football",
+            "Films"
+          ],
+          "itemId": "jadore",
+          "audio": "assets/audio/a1/u04/elle_adore_le_foot.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e3",
+          "type": "buildSentence",
+          "english": "What do you like? (to a friend)",
+          "tiles": [
+            "tu",
+            "que",
+            "aimes",
+            "qu'est-ce"
+          ],
+          "answer": "Qu'est-ce que tu aimes ?",
+          "itemId": "quest-ce-que-tu-aimes"
+        },
+        {
+          "id": "a1-u04-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Léa points at a photo and asks \"C'est qui ?\" What does she want to know?",
+          "answer": "Who it is",
+          "options": [
+            "Where it is",
+            "How old it is",
+            "Who it is"
+          ],
+          "itemId": "cest-qui"
+        },
+        {
+          "id": "a1-u04-l4-e5",
+          "type": "wordCard",
+          "itemId": "cest-qui"
+        },
+        {
+          "id": "a1-u04-l4-e6",
+          "type": "shadowing",
+          "french": "C'est qui ?",
+          "itemId": "cest-qui",
+          "audio": "assets/audio/a1/u04/cest_qui.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e7",
+          "type": "wordCard",
+          "itemId": "voici"
+        },
+        {
+          "id": "a1-u04-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-photo"
+        },
+        {
+          "id": "a1-u04-l4-e9",
+          "type": "wordCard",
+          "itemId": "un-ami"
+        },
+        {
+          "id": "a1-u04-l4-e10",
+          "type": "shadowing",
+          "french": "Un ami",
+          "itemId": "un-ami",
+          "audio": "assets/audio/a1/u04/un_ami.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e11",
+          "type": "wordCard",
+          "itemId": "son-sa-ses"
+        },
+        {
+          "id": "a1-u04-l4-e12",
+          "type": "shadowing",
+          "french": "Son, sa, ses",
+          "itemId": "son-sa-ses",
+          "audio": "assets/audio/a1/u04/son_sa_ses.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e13",
+          "type": "wordCard",
+          "itemId": "je-cherche"
+        },
+        {
+          "id": "a1-u04-l4-e14",
+          "type": "wordCard",
+          "itemId": "tu-cherches"
+        },
+        {
+          "id": "a1-u04-l4-e15",
+          "type": "wordCard",
+          "itemId": "je-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e16",
+          "type": "shadowing",
+          "french": "Je regarde",
+          "itemId": "je-regarde",
+          "audio": "assets/audio/a1/u04/je_regarde.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e17",
+          "type": "wordCard",
+          "itemId": "il-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e18",
+          "type": "wordCard",
+          "itemId": "la"
+        },
+        {
+          "id": "a1-u04-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Voici mon ami.",
+          "answer": "This is my friend",
+          "options": [
+            "I like my friend",
+            "Where is my friend?",
+            "This is my friend"
+          ],
+          "itemId": "voici",
+          "audio": "assets/audio/a1/u04/voici_mon_ami.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Voici": "Here is",
+            "Une photo": "A photo",
+            "Un ami": "A friend",
+            "Là": "There",
+            "C'est qui ?": "Who is it?"
+          }
+        },
+        {
+          "id": "a1-u04-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "Ada says \"Je cherche ma mère.\" What is she doing?",
+          "answer": "Looking for her mother",
+          "options": [
+            "Talking to her mother",
+            "Looking for her mother",
+            "Looking at her mother"
+          ],
+          "itemId": "je-cherche"
+        },
+        {
+          "id": "a1-u04-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "What is he doing?",
+          "french": "Il regarde le foot.",
+          "answer": "Watching football",
+          "options": [
+            "Watching football",
+            "Playing football",
+            "Looking for a ball"
+          ],
+          "itemId": "il-regarde",
+          "audio": "assets/audio/a1/u04/il_regarde_le_foot.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "It is Paul's sister. Which one is right?",
+          "answer": "Sa sœur",
+          "options": [
+            "Son sœur",
+            "Sa sœur",
+            "Ses sœur"
+          ],
+          "itemId": "son-sa-ses"
+        },
+        {
+          "id": "a1-u04-l4-e24",
+          "type": "match",
+          "prompt": "Match each small word to its partner.",
+          "pairs": {
+            "Son": "père",
+            "Sa": "mère",
+            "Ses": "parents"
+          },
+          "itemId": "son-sa-ses"
+        },
+        {
+          "id": "a1-u04-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Tu cherches qui ?",
+          "answer": "Tu cherches qui ?",
+          "options": [
+            "Tu regardes qui ?",
+            "Tu cherches qui ?",
+            "C'est qui ?"
+          ],
+          "itemId": "tu-cherches",
+          "audio": "assets/audio/a1/u04/tu_cherches_qui.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Elle est là.\" What does it say?",
+          "answer": "She is there",
+          "options": [
+            "She is there",
+            "She is tall",
+            "She is tired"
+          ],
+          "itemId": "la"
+        },
+        {
+          "id": "a1-u04-l4-e27",
+          "type": "listenAndChoose",
+          "prompt": "Is the friend a man or a woman?",
+          "french": "C'est une amie.",
+          "answer": "A woman",
+          "options": [
+            "A woman",
+            "A man"
+          ],
+          "itemId": "un-ami",
+          "audio": "assets/audio/a1/u04/cest_une_amie.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Une sœur",
+            "Une mère",
+            "Une amie",
+            "Une photo"
+          ],
+          "answer": "Une photo",
+          "why": "The others are people.",
+          "itemId": "une-photo"
+        },
+        {
+          "id": "a1-u04-l4-e29",
+          "type": "multipleChoice",
+          "prompt": "Someone asks what you are doing with that photo. What do you say?",
+          "answer": "Je regarde la photo.",
+          "options": [
+            "Je parle la photo.",
+            "Je regarde la photo.",
+            "J'habite la photo."
+          ],
+          "itemId": "je-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e30",
+          "type": "fillGap",
+          "prompt": "C'est ___ ? — C'est mon frère.",
+          "answer": "qui",
+          "options": [
+            "quoi",
+            "où",
+            "qui"
+          ],
+          "itemId": "cest-qui"
+        },
+        {
+          "id": "a1-u04-l4-e31",
+          "type": "buildSentence",
+          "english": "This is my sister and her son.",
+          "tiles": [
+            "et",
+            "fils",
+            "sœur",
+            "ma",
+            "son",
+            "voici"
+          ],
+          "answer": "Voici ma sœur et son fils.",
+          "itemId": "voici"
+        },
+        {
+          "id": "a1-u04-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tu cherche qui ?",
+          "answer": "Tu cherches qui ?",
+          "options": [
+            "chercher",
+            "cherches",
+            "cherchez"
+          ],
+          "why": "With tu, the verb ends in -es, even if you don't hear it.",
+          "itemId": "tu-cherches"
+        },
+        {
+          "id": "a1-u04-l4-e33",
+          "type": "fillGap",
+          "prompt": "Je ___ une photo.",
+          "answer": "regarde",
+          "options": [
+            "regarde",
+            "regardes",
+            "regardez"
+          ],
+          "itemId": "je-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e34",
+          "type": "translate",
+          "english": "I'm looking for my brother.",
+          "answer": "Je cherche mon frère.",
+          "alsoCorrect": [
+            "Moi, je cherche mon frère."
+          ],
+          "itemId": "je-cherche"
+        },
+        {
+          "id": "a1-u04-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "C'est Marc et son mère.",
+          "answer": "C'est Marc et sa mère.",
+          "options": [
+            "ses",
+            "sa",
+            "ton"
+          ],
+          "why": "Mère is feminine, so it takes sa, even though Marc is a man.",
+          "itemId": "son-sa-ses"
+        },
+        {
+          "id": "a1-u04-l4-e36",
+          "type": "buildSentence",
+          "english": "Who are you looking for? (to a friend)",
+          "tiles": [
+            "cherches",
+            "tu",
+            "qui"
+          ],
+          "answer": "Tu cherches qui ?",
+          "alsoCorrect": [
+            "Qui tu cherches ?"
+          ],
+          "itemId": "tu-cherches"
+        },
+        {
+          "id": "a1-u04-l4-e37",
+          "type": "fillGap",
+          "prompt": "Mes parents sont ___.",
+          "answer": "là",
+          "options": [
+            "la",
+            "là",
+            "les"
+          ],
+          "itemId": "la"
+        },
+        {
+          "id": "a1-u04-l4-e38",
+          "type": "buildSentence",
+          "english": "He's looking at a photo of Dakar.",
+          "tiles": [
+            "une",
+            "regarde",
+            "photo",
+            "de",
+            "Dakar",
+            "il"
+          ],
+          "answer": "Il regarde une photo de Dakar.",
+          "itemId": "il-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e39",
+          "type": "translate",
+          "english": "It's a friend. (a man)",
+          "answer": "C'est un ami.",
+          "alsoCorrect": [
+            "C'est un copain.",
+            "C'est un pote."
+          ],
+          "itemId": "un-ami"
+        },
+        {
+          "id": "a1-u04-l4-e40",
+          "type": "dictation",
+          "answer": "Voici une photo.",
+          "itemId": "une-photo",
+          "audio": "assets/audio/a1/u04/voici_une_photo.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est qui ?",
+          "itemId": "cest-qui",
+          "audio": "assets/audio/a1/u04/cest_qui.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e42",
+          "type": "sayIt",
+          "english": "This is my mother.",
+          "answer": "Voici ma mère.",
+          "alsoCorrect": [
+            "C'est ma mère."
+          ],
+          "itemId": "voici"
+        },
+        {
+          "id": "a1-u04-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je cherche mon ami.",
+          "itemId": "je-cherche",
+          "audio": "assets/audio/a1/u04/je_cherche_mon_ami.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e44",
+          "type": "sayIt",
+          "english": "He's watching football.",
+          "answer": "Il regarde le foot.",
+          "alsoCorrect": [
+            "Il regarde le football."
+          ],
+          "itemId": "il-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e45",
+          "type": "sayIt",
+          "english": "I'm looking at the photo.",
+          "answer": "Je regarde la photo.",
+          "itemId": "je-regarde"
+        },
+        {
+          "id": "a1-u04-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Marie est là, avec ses parents.",
+          "itemId": "la",
+          "audio": "assets/audio/a1/u04/marie_est_la_avec_ses_parents.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e47",
+          "type": "sayIt",
+          "english": "Who are you looking for? (to a friend)",
+          "answer": "Tu cherches qui ?",
+          "alsoCorrect": [
+            "Qui cherches-tu ?",
+            "Qui est-ce que tu cherches ?",
+            "Qui tu cherches ?"
+          ],
+          "itemId": "tu-cherches"
+        },
+        {
+          "id": "a1-u04-l4-e48",
+          "type": "sayIt",
+          "english": "Here is a photo of… (say who is in a photo you like)",
+          "answer": "Voici une photo de…",
+          "itemId": "une-photo"
+        },
+        {
+          "id": "a1-u04-l4-e49",
+          "type": "dictation",
+          "answer": "C'est qui, là ?",
+          "itemId": "cest-qui",
+          "audio": "assets/audio/a1/u04/cest_qui_la.mp3"
+        },
+        {
+          "id": "a1-u04-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Voici Awa et son père.\" Whose father is he?",
+          "answer": "Awa's",
+          "options": [
+            "We can't know",
+            "Mine",
+            "Awa's"
+          ],
+          "itemId": "son-sa-ses"
+        },
+        {
+          "id": "a1-u04-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Voici": "Here is",
+            "C'est qui ?": "Who is it?",
+            "Un ami": "A friend",
+            "Là": "There",
+            "Je cherche": "I'm looking for",
+            "Je regarde": "I'm looking at",
+            "Il regarde": "He's looking at",
+            "Une photo": "A photo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l5",
+      "title": "The family photo",
+      "outcome": "You can show a photo and talk about everyone in it.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u04-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ma mère": "My mother",
+            "Mon père": "My father",
+            "Ma sœur": "My sister",
+            "Mon frère": "My brother",
+            "Un fils": "A son",
+            "Une fille": "A daughter",
+            "Mes parents": "My parents",
+            "Un enfant": "A child"
+          }
+        },
+        {
+          "id": "a1-u04-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Tante Marie sees your phone. What does she ask?",
+          "french": "Oh, une photo ! C'est qui ?",
+          "answer": "Who is in the photo",
+          "options": [
+            "Who is in the photo",
+            "Where the photo is",
+            "If you like photos"
+          ],
+          "itemId": "cest-qui",
+          "audio": "assets/audio/a1/u04/oh_une_photo_cest_qui.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e3",
+          "type": "buildSentence",
+          "english": "This is my family.",
+          "tiles": [
+            "famille",
+            "voici",
+            "ma"
+          ],
+          "answer": "Voici ma famille.",
+          "itemId": "voici"
+        },
+        {
+          "id": "a1-u04-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "C'est mon mère.",
+          "answer": "C'est ma mère.",
+          "options": [
+            "ta",
+            "mes",
+            "ma"
+          ],
+          "why": "Mère is feminine, so it takes ma.",
+          "itemId": "ma-mere"
+        },
+        {
+          "id": "a1-u04-l5-e5",
+          "type": "fillGap",
+          "prompt": "Tu as des frères et ___ ?",
+          "answer": "sœurs",
+          "options": [
+            "parents",
+            "sœurs",
+            "fils"
+          ],
+          "itemId": "tu-as-des-freres"
+        },
+        {
+          "id": "a1-u04-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Tante Marie says \"Ta famille est grande !\" What does she mean?",
+          "answer": "You have a big family",
+          "options": [
+            "Your family is tall",
+            "Your family is kind",
+            "You have a big family"
+          ],
+          "itemId": "ta-famille"
+        },
+        {
+          "id": "a1-u04-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Grand": "Tall",
+            "Petit": "Small",
+            "Jeune": "Young",
+            "Sympa": "Nice",
+            "Gentil": "Kind",
+            "Marié": "Married",
+            "Célibataire": "Single",
+            "Un homme": "A man"
+          }
+        },
+        {
+          "id": "a1-u04-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does she ask about your brother?",
+          "french": "Il est comment ?",
+          "answer": "What he is like",
+          "options": [
+            "What he is like",
+            "Where he is",
+            "What his name is"
+          ],
+          "itemId": "il-est-comment",
+          "audio": "assets/audio/a1/u04/il_est_comment.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e9",
+          "type": "fillGap",
+          "prompt": "Mon frère est ___. Il a dix ans.",
+          "answer": "petit",
+          "options": [
+            "petit",
+            "mariée",
+            "petite"
+          ],
+          "itemId": "petit"
+        },
+        {
+          "id": "a1-u04-l5-e10",
+          "type": "fixTheMistake",
+          "wrong": "Ma sœur est très gentil.",
+          "answer": "Ma sœur est très gentille.",
+          "options": [
+            "gentils",
+            "gentille",
+            "petit"
+          ],
+          "why": "Sœur is feminine, so it is gentille. It ends like fille.",
+          "itemId": "gentil"
+        },
+        {
+          "id": "a1-u04-l5-e11",
+          "type": "buildSentence",
+          "english": "She is a young woman.",
+          "tiles": [
+            "c'est",
+            "femme",
+            "une",
+            "jeune"
+          ],
+          "answer": "C'est une jeune femme.",
+          "itemId": "une-femme"
+        },
+        {
+          "id": "a1-u04-l5-e12",
+          "type": "translate",
+          "english": "My father is tall.",
+          "answer": "Mon père est grand.",
+          "itemId": "grand"
+        },
+        {
+          "id": "a1-u04-l5-e13",
+          "type": "multipleChoice",
+          "prompt": "\"Ma sœur est mariée et elle a un fils.\" What do you know about her?",
+          "answer": "She has a husband and a son",
+          "options": [
+            "She lives alone",
+            "She has a husband and a son",
+            "She has two sons"
+          ],
+          "itemId": "marie"
+        },
+        {
+          "id": "a1-u04-l5-e14",
+          "type": "speedRound",
+          "pairs": {
+            "J'aime": "I like",
+            "Tu aimes": "You like",
+            "J'adore": "I love",
+            "Le foot": "Football",
+            "Le cinéma": "The cinema",
+            "La musique": "Music",
+            "Les livres": "Books"
+          }
+        },
+        {
+          "id": "a1-u04-l5-e15",
+          "type": "listenAndChoose",
+          "prompt": "What does Tante Marie ask?",
+          "french": "Et toi, qu'est-ce que tu aimes ?",
+          "answer": "What you like",
+          "options": [
+            "What you like",
+            "Who you like",
+            "Where you live"
+          ],
+          "itemId": "quest-ce-que-tu-aimes",
+          "audio": "assets/audio/a1/u04/et_toi_quest_ce_que_tu_aimes.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e16",
+          "type": "fillGap",
+          "prompt": "J'aime ___ musique.",
+          "answer": "la",
+          "options": [
+            "le",
+            "les",
+            "la"
+          ],
+          "itemId": "la-musique"
+        },
+        {
+          "id": "a1-u04-l5-e17",
+          "type": "buildSentence",
+          "english": "My father likes books a lot.",
+          "tiles": [
+            "livres",
+            "beaucoup",
+            "père",
+            "les",
+            "aime",
+            "mon"
+          ],
+          "answer": "Mon père aime beaucoup les livres.",
+          "itemId": "beaucoup"
+        },
+        {
+          "id": "a1-u04-l5-e18",
+          "type": "fixTheMistake",
+          "wrong": "Tu aime le cinéma ?",
+          "answer": "Tu aimes le cinéma ?",
+          "options": [
+            "aimez",
+            "aimes",
+            "aimer"
+          ],
+          "why": "With tu, the verb ends in -es: tu aimes.",
+          "itemId": "tu-aimes"
+        },
+        {
+          "id": "a1-u04-l5-e19",
+          "type": "multipleChoice",
+          "prompt": "Which one says that he loves football?",
+          "answer": "Il adore le foot.",
+          "options": [
+            "Il adore le foot.",
+            "Il regarde le foot.",
+            "Il cherche le foot."
+          ],
+          "itemId": "jadore"
+        },
+        {
+          "id": "a1-u04-l5-e20",
+          "type": "translate",
+          "english": "He likes music.",
+          "answer": "Il aime la musique.",
+          "alsoCorrect": [
+            "Il aime bien la musique."
+          ],
+          "itemId": "il-aime"
+        },
+        {
+          "id": "a1-u04-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say?",
+          "french": "Je cherche mon ami.",
+          "answer": "I'm looking for my friend",
+          "options": [
+            "I'm looking for my friend",
+            "I like my friend",
+            "I'm looking at my friend"
+          ],
+          "itemId": "je-cherche",
+          "audio": "assets/audio/a1/u04/je_cherche_mon_ami.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "C'est qui ?": "C'est mon frère.",
+            "Il est comment ?": "Grand et sympa.",
+            "Tu cherches qui ?": "Je cherche Awa.",
+            "Il a quel âge ?": "Il a dix ans."
+          },
+          "itemId": "tu-cherches"
+        },
+        {
+          "id": "a1-u04-l5-e23",
+          "type": "fillGap",
+          "prompt": "Awa ___ la photo.",
+          "answer": "regarde",
+          "itemId": "il-regarde"
+        },
+        {
+          "id": "a1-u04-l5-e24",
+          "type": "fixTheMistake",
+          "wrong": "Voici Paul et ses sœur.",
+          "answer": "Voici Paul et sa sœur.",
+          "options": [
+            "son",
+            "sa",
+            "mon"
+          ],
+          "why": "One sister, and sœur is feminine: sa sœur.",
+          "itemId": "son-sa-ses"
+        },
+        {
+          "id": "a1-u04-l5-e25",
+          "type": "oddOneOut",
+          "options": [
+            "Là",
+            "Un enfant",
+            "Une amie",
+            "Un ami"
+          ],
+          "answer": "Là",
+          "why": "The others are people. Là means \"there\".",
+          "itemId": "la"
+        },
+        {
+          "id": "a1-u04-l5-e26",
+          "type": "buildSentence",
+          "english": "I'm looking at a photo of my parents.",
+          "tiles": [
+            "je",
+            "photo",
+            "une",
+            "de",
+            "parents",
+            "mes",
+            "regarde"
+          ],
+          "answer": "Je regarde une photo de mes parents.",
+          "itemId": "je-regarde"
+        },
+        {
+          "id": "a1-u04-l5-e27",
+          "type": "dictation",
+          "answer": "C'est une amie.",
+          "itemId": "un-ami",
+          "audio": "assets/audio/a1/u04/cest_une_amie.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est qui, là ?",
+          "itemId": "cest-qui",
+          "audio": "assets/audio/a1/u04/cest_qui_la.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e29",
+          "type": "sayIt",
+          "english": "This is my brother.",
+          "answer": "Voici mon frère.",
+          "alsoCorrect": [
+            "C'est mon frère."
+          ],
+          "itemId": "mon-frere"
+        },
+        {
+          "id": "a1-u04-l5-e30",
+          "type": "sayIt",
+          "english": "She is very kind.",
+          "answer": "Elle est très gentille.",
+          "alsoCorrect": [
+            "Elle est très sympa."
+          ],
+          "itemId": "gentil"
+        },
+        {
+          "id": "a1-u04-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon père est grand, et ma mère est petite.",
+          "itemId": "mon-pere",
+          "audio": "assets/audio/a1/u04/mon_pere_est_grand_et_ma_mere_est_petite.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e32",
+          "type": "sayIt",
+          "english": "I have a brother and a sister.",
+          "answer": "J'ai un frère et une sœur.",
+          "alsoCorrect": [
+            "J'ai une sœur et un frère."
+          ],
+          "itemId": "ma-soeur"
+        },
+        {
+          "id": "a1-u04-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qu'est-ce que tu aimes ?",
+          "itemId": "quest-ce-que-tu-aimes",
+          "audio": "assets/audio/a1/u04/quest_ce_que_tu_aimes.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e34",
+          "type": "sayIt",
+          "english": "He is single.",
+          "answer": "Il est célibataire.",
+          "itemId": "celibataire"
+        },
+        {
+          "id": "a1-u04-l5-e35",
+          "type": "sayIt",
+          "english": "Do you have children? (polite)",
+          "answer": "Vous avez des enfants ?",
+          "alsoCorrect": [
+            "Est-ce que vous avez des enfants ?",
+            "Avez-vous des enfants ?"
+          ],
+          "itemId": "un-enfant"
+        },
+        {
+          "id": "a1-u04-l5-e36",
+          "type": "sayIt",
+          "english": "My mother is… and she likes… (talk about your mother or a friend)",
+          "answer": "Ma mère est… et elle aime…",
+          "itemId": "ma-mere"
+        },
+        {
+          "id": "a1-u04-l5-e37",
+          "type": "dictation",
+          "answer": "Voici une photo de ma famille.",
+          "itemId": "une-photo",
+          "audio": "assets/audio/a1/u04/voici_une_photo_de_ma_famille.mp3"
+        },
+        {
+          "id": "a1-u04-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Tante Marie says \"Ta fille est jeune !\" Who is she talking about?",
+          "answer": "Your daughter",
+          "options": [
+            "Your wife",
+            "Your daughter",
+            "Your son"
+          ],
+          "itemId": "une-fille"
+        },
+        {
+          "id": "a1-u04-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Voici": "Here is",
+            "Un ami": "A friend",
+            "Une femme": "A woman",
+            "Je regarde": "I'm looking at",
+            "Là": "There",
+            "Beaucoup": "A lot",
+            "Sympa": "Nice",
+            "Ta famille": "Your family"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u04-rp",
+    "title": "Family photos",
+    "setting": "A family lunch in Montréal. Your friend's aunt wants to see the photos on your phone.",
+    "aiRole": "Tante Marie, your friend's warm and curious aunt",
+    "learnerGoal": "Show your photos: say who is in them, describe one person, and say what they like. Ask Tante Marie about her family.",
+    "openingLine": "Oh, une photo ! C'est qui ?",
+    "targetPhrases": [
+      "C'est ma mère",
+      "Voici mon frère",
+      "Il est grand",
+      "Elle est très gentille",
+      "Il aime la musique",
+      "Vous avez des enfants ?"
+    ],
+    "maxTurns": 8
+  }
+}

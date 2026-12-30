@@ -1,0 +1,3036 @@
+{
+  "id": "c1-u05",
+  "level": "C1",
+  "number": 5,
+  "title": "Nuance",
+  "summary": "Give ground, set conditions, show how sure you are, and choose between two words that are almost the same.",
+  "goals": [
+    "Concede a point without giving up: quoique, il n'empêche que",
+    "Link causes, aims and conditions precisely: pour peu que, d'où",
+    "Show how sure you are: vraisemblablement, si tant est que",
+    "Soften or strengthen a word: quasiment, voire",
+    "Hear what somebody is hinting at"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u05-l1",
+      "title": "Yes, but",
+      "topic": "Conceding a point",
+      "outcome": "You can give ground without giving up.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "quoique",
+          "type": "word",
+          "french": "Quoique",
+          "english": "Although / Then again…",
+          "pronunciation": "KWAHK",
+          "audio": "assets/audio/c1/u05/quoique.mp3",
+          "note": "Like bien que, with the subjunctive. Alone at the end, it shows second thoughts.",
+          "exampleFrench": "Il est gentil, quoique têtu.",
+          "exampleEnglish": "He's kind, although stubborn."
+        },
+        {
+          "id": "quand-bien-meme",
+          "type": "phrase",
+          "french": "Quand bien même",
+          "english": "Even if",
+          "pronunciation": "kahn byan MEHM",
+          "audio": "assets/audio/c1/u05/quand_bien_meme.mp3",
+          "note": "With the conditional: quand bien même tu me paierais…",
+          "exampleFrench": "Quand bien même il viendrait, je partirais.",
+          "exampleEnglish": "Even if he came, I'd leave."
+        },
+        {
+          "id": "en-depit-de",
+          "type": "phrase",
+          "french": "En dépit de",
+          "english": "In spite of",
+          "pronunciation": "ahn day-PEE duh",
+          "audio": "assets/audio/c1/u05/en_depit_de.mp3",
+          "note": "A more formal malgré. En dépit du bon sens: any old how.",
+          "exampleFrench": "Il est sorti en dépit de la pluie.",
+          "exampleEnglish": "He went out in spite of the rain."
+        },
+        {
+          "id": "conceder",
+          "type": "word",
+          "french": "Concéder",
+          "english": "To concede / To grant",
+          "verb": "concéder",
+          "pronunciation": "kohn-say-DAY",
+          "audio": "assets/audio/c1/u05/conceder.mp3",
+          "note": "A point in a debate, or a goal in a match.",
+          "exampleFrench": "Je vous concède ce point.",
+          "exampleEnglish": "I grant you that point."
+        },
+        {
+          "id": "il-nempeche-que",
+          "type": "phrase",
+          "french": "Il n'empêche que",
+          "english": "The fact remains that",
+          "pronunciation": "eel nahn-PEHSH kuh",
+          "audio": "assets/audio/c1/u05/il_nempeche_que.mp3",
+          "note": "From empêcher. After a concession, back to your point.",
+          "exampleFrench": "Il n'empêche que c'est cher.",
+          "exampleEnglish": "The fact remains that it's expensive."
+        },
+        {
+          "id": "encore-que",
+          "type": "phrase",
+          "french": "Encore que",
+          "english": "Although / Mind you",
+          "pronunciation": "ahn-KOR kuh",
+          "audio": "assets/audio/c1/u05/encore_que.mp3",
+          "note": "Adds a doubt to what you've just said. With the subjunctive.",
+          "exampleFrench": "C'est facile, encore que ce soit long.",
+          "exampleEnglish": "It's easy, although it takes a while."
+        },
+        {
+          "id": "quitte-a",
+          "type": "phrase",
+          "french": "Quitte à",
+          "english": "Even if it means",
+          "pronunciation": "KEET ah",
+          "audio": "assets/audio/c1/u05/quitte_a.mp3",
+          "note": "You accept the price. With a whole verb.",
+          "exampleFrench": "Je dirai non, quitte à le vexer.",
+          "exampleEnglish": "I'll say no, even if it means upsetting him."
+        },
+        {
+          "id": "a-la-rigueur",
+          "type": "phrase",
+          "french": "À la rigueur",
+          "english": "At a push / If need be",
+          "pronunciation": "ah la ree-GUHR",
+          "audio": "assets/audio/c1/u05/a_la_rigueur.mp3",
+          "note": "Not ideal, but possible.",
+          "exampleFrench": "À la rigueur, on peut dormir ici.",
+          "exampleEnglish": "At a push, we can sleep here."
+        },
+        {
+          "id": "en-convenir",
+          "type": "phrase",
+          "french": "En convenir",
+          "english": "To admit it / To agree",
+          "verb": "convenir",
+          "pronunciation": "ahn kohn-vuh-NEER",
+          "audio": "assets/audio/c1/u05/en_convenir.mp3",
+          "note": "J'en conviens: I admit it. Formal and elegant.",
+          "exampleFrench": "C'est risqué, j'en conviens.",
+          "exampleEnglish": "It's risky, I admit it."
+        },
+        {
+          "id": "tetu",
+          "type": "word",
+          "french": "Têtu",
+          "english": "Stubborn",
+          "pronunciation": "teh-TEW",
+          "audio": "assets/audio/c1/u05/tetu.mp3",
+          "note": "Têtu comme une mule: stubborn as a mule.",
+          "exampleFrench": "Mon grand-père est très têtu.",
+          "exampleEnglish": "My grandfather is very stubborn."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u05-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Dans quelle mesure": "To what extent",
+            "En soi": "In itself",
+            "Faire preuve de": "To show a quality",
+            "Un paradoxe": "A paradox",
+            "Néanmoins": "Nevertheless",
+            "Certes": "Admittedly"
+          }
+        },
+        {
+          "id": "c1-u05-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the doctor's worry?",
+          "french": "Ce traitement sauve des vies. Mais il pose un problème d'éthique, et on ne peut pas l'ignorer.",
+          "answer": "Whether it's right",
+          "options": [
+            "Whether it's right",
+            "What it costs",
+            "Whether it works"
+          ],
+          "itemId": "lethique",
+          "audio": "assets/audio/c1/u05/ce_traitement_sauve_des_vies_mais_il_pose_un_probleme_dethique_et_on.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e3",
+          "type": "fillGap",
+          "prompt": "Il faut faire ___ de patience avec elle.",
+          "answer": "preuve",
+          "options": [
+            "preuve",
+            "atteinte",
+            "part"
+          ],
+          "itemId": "faire-preuve-de"
+        },
+        {
+          "id": "c1-u05-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il est gentil, quoique un peu bavard.\" What does \"quoique\" announce?",
+          "answer": "A small \"but\"",
+          "options": [
+            "A reason",
+            "A result",
+            "A small \"but\""
+          ],
+          "itemId": "quoique"
+        },
+        {
+          "id": "c1-u05-l1-e5",
+          "type": "wordCard",
+          "itemId": "quoique"
+        },
+        {
+          "id": "c1-u05-l1-e6",
+          "type": "shadowing",
+          "french": "Quoique",
+          "itemId": "quoique",
+          "audio": "assets/audio/c1/u05/quoique.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e7",
+          "type": "wordCard",
+          "itemId": "quand-bien-meme"
+        },
+        {
+          "id": "c1-u05-l1-e8",
+          "type": "wordCard",
+          "itemId": "en-depit-de"
+        },
+        {
+          "id": "c1-u05-l1-e9",
+          "type": "shadowing",
+          "french": "En dépit de",
+          "itemId": "en-depit-de",
+          "audio": "assets/audio/c1/u05/en_depit_de.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e10",
+          "type": "wordCard",
+          "itemId": "conceder"
+        },
+        {
+          "id": "c1-u05-l1-e11",
+          "type": "wordCard",
+          "itemId": "il-nempeche-que"
+        },
+        {
+          "id": "c1-u05-l1-e12",
+          "type": "shadowing",
+          "french": "Il n'empêche que",
+          "itemId": "il-nempeche-que",
+          "audio": "assets/audio/c1/u05/il_nempeche_que.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e13",
+          "type": "wordCard",
+          "itemId": "encore-que"
+        },
+        {
+          "id": "c1-u05-l1-e14",
+          "type": "wordCard",
+          "itemId": "quitte-a"
+        },
+        {
+          "id": "c1-u05-l1-e15",
+          "type": "shadowing",
+          "french": "Quitte à",
+          "itemId": "quitte-a",
+          "audio": "assets/audio/c1/u05/quitte_a.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e16",
+          "type": "wordCard",
+          "itemId": "a-la-rigueur"
+        },
+        {
+          "id": "c1-u05-l1-e17",
+          "type": "wordCard",
+          "itemId": "en-convenir"
+        },
+        {
+          "id": "c1-u05-l1-e18",
+          "type": "shadowing",
+          "french": "En convenir",
+          "itemId": "en-convenir",
+          "audio": "assets/audio/c1/u05/en_convenir.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e19",
+          "type": "wordCard",
+          "itemId": "tetu"
+        },
+        {
+          "id": "c1-u05-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What will she do if he apologises?",
+          "french": "Quand bien même il s'excuserait à genoux, je ne lui pardonnerais pas.",
+          "answer": "Still refuse",
+          "options": [
+            "Still refuse",
+            "Forgive him",
+            "Cry"
+          ],
+          "itemId": "quand-bien-meme",
+          "audio": "assets/audio/c1/u05/quand_bien_meme_il_sexcuserait_a_genoux_je_ne_lui_pardonnerais_pas.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Quoique": "Although",
+            "En dépit de": "In spite of",
+            "Concéder": "To grant, to concede",
+            "À la rigueur": "At a push",
+            "Têtu": "Stubborn"
+          }
+        },
+        {
+          "id": "c1-u05-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"C'est un bon film, j'en conviens. Il n'empêche que je me suis endormi.\" What is the speaker's main point?",
+          "answer": "The film sent them to sleep",
+          "options": [
+            "The film sent them to sleep",
+            "The film is good",
+            "They love films"
+          ],
+          "itemId": "il-nempeche-que"
+        },
+        {
+          "id": "c1-u05-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he admit?",
+          "french": "Votre idée est meilleure que la mienne, j'en conviens volontiers.",
+          "answer": "The other idea is better",
+          "options": [
+            "His idea is better",
+            "The other idea is better",
+            "There's no idea"
+          ],
+          "itemId": "en-convenir",
+          "audio": "assets/audio/c1/u05/votre_idee_est_meilleure_que_la_mienne_jen_conviens_volontiers.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You'll speak up, and maybe lose your job. How do you put it?",
+          "answer": "Je parlerai, quitte à perdre mon poste.",
+          "options": [
+            "Je parlerai, à force de perdre mon poste.",
+            "Je parlerai, quitte à perdre mon poste.",
+            "Je parlerai, faute de perdre mon poste."
+          ],
+          "itemId": "quitte-a"
+        },
+        {
+          "id": "c1-u05-l1-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "En dépit": "du bon sens.",
+            "Je vous concède": "ce point.",
+            "À la rigueur,": "on prendra le bus.",
+            "Têtu": "comme une mule."
+          },
+          "itemId": "en-depit-de"
+        },
+        {
+          "id": "c1-u05-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Does the speaker like the idea of the sofa?",
+          "french": "Je préfère un vrai lit. Mais à la rigueur, le canapé fera l'affaire.",
+          "answer": "Only if there's no choice",
+          "options": [
+            "No, never",
+            "Yes, very much",
+            "Only if there's no choice"
+          ],
+          "itemId": "a-la-rigueur",
+          "audio": "assets/audio/c1/u05/je_prefere_un_vrai_lit_mais_a_la_rigueur_le_canape_fera_laffaire.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "En dépit de",
+            "Encore que",
+            "Têtu",
+            "Quoique"
+          ],
+          "answer": "Têtu",
+          "why": "The others link ideas.",
+          "itemId": "tetu"
+        },
+        {
+          "id": "c1-u05-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je partirai demain. Encore que… il y a cette fête, samedi.\" How sure is the person now?",
+          "answer": "Less sure than before",
+          "options": [
+            "Less sure than before",
+            "Surer than before",
+            "Completely sure"
+          ],
+          "itemId": "encore-que"
+        },
+        {
+          "id": "c1-u05-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did the minister do in the debate?",
+          "french": "Le ministre a concédé que la mesure était impopulaire, mais il ne la retirera pas.",
+          "answer": "He admitted one point",
+          "options": [
+            "He admitted one point",
+            "He withdrew the measure",
+            "He resigned"
+          ],
+          "itemId": "conceder",
+          "audio": "assets/audio/c1/u05/le_ministre_a_concede_que_la_mesure_etait_impopulaire_mais_il_ne_la.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e30",
+          "type": "fillGap",
+          "prompt": "Elle est venue en ___ de sa fièvre.",
+          "answer": "dépit",
+          "options": [
+            "faute",
+            "raison",
+            "dépit"
+          ],
+          "itemId": "en-depit-de"
+        },
+        {
+          "id": "c1-u05-l1-e31",
+          "type": "buildSentence",
+          "english": "I grant you that point, but not the rest. (polite)",
+          "tiles": [
+            "vous",
+            "ce",
+            "concède",
+            "le",
+            "reste",
+            "point",
+            "mais",
+            "pas",
+            "je"
+          ],
+          "answer": "Je vous concède ce point, mais pas le reste.",
+          "itemId": "conceder"
+        },
+        {
+          "id": "c1-u05-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il n'empêchent que nous sommes en retard.",
+          "answer": "Il n'empêche que nous sommes en retard.",
+          "options": [
+            "n'empêches",
+            "n'empêcher",
+            "n'empêche"
+          ],
+          "why": "Always il n'empêche: the phrase never changes. It sounds the same.",
+          "itemId": "il-nempeche-que"
+        },
+        {
+          "id": "c1-u05-l1-e33",
+          "type": "fillGap",
+          "prompt": "Je finirai ce soir, ___ à ne pas dormir.",
+          "answer": "quitte",
+          "options": [
+            "rigueur",
+            "quitte",
+            "dépit"
+          ],
+          "itemId": "quitte-a"
+        },
+        {
+          "id": "c1-u05-l1-e34",
+          "type": "translate",
+          "english": "My grandfather is very stubborn.",
+          "answer": "Mon grand-père est très têtu.",
+          "itemId": "tetu"
+        },
+        {
+          "id": "c1-u05-l1-e35",
+          "type": "buildSentence",
+          "english": "Even if it rained, the party would take place. (use quand bien même)",
+          "tiles": [
+            "pleuvrait",
+            "aurait",
+            "lieu",
+            "quand",
+            "bien",
+            "il",
+            "même",
+            "fête",
+            "la"
+          ],
+          "answer": "Quand bien même il pleuvrait, la fête aurait lieu.",
+          "alsoCorrect": [
+            "La fête aurait lieu quand bien même il pleuvrait."
+          ],
+          "itemId": "quand-bien-meme"
+        },
+        {
+          "id": "c1-u05-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "C'est une bonne idée, quoiqu'elle est chère.",
+          "answer": "C'est une bonne idée, quoiqu'elle soit chère.",
+          "options": [
+            "sera",
+            "sois",
+            "soit"
+          ],
+          "why": "After quoique, the subjunctive: elle soit.",
+          "itemId": "quoique"
+        },
+        {
+          "id": "c1-u05-l1-e37",
+          "type": "fillGap",
+          "prompt": "C'est risqué, j'en ___, mais je le ferai.",
+          "answer": "conviens",
+          "options": [
+            "conviens",
+            "concède",
+            "convient"
+          ],
+          "itemId": "en-convenir"
+        },
+        {
+          "id": "c1-u05-l1-e38",
+          "type": "buildSentence",
+          "english": "It's a fine flat, although the kitchen is small. (use encore que)",
+          "tiles": [
+            "soit",
+            "un",
+            "bel",
+            "petite",
+            "appartement",
+            "cuisine",
+            "la",
+            "c'est",
+            "que",
+            "encore"
+          ],
+          "answer": "C'est un bel appartement, encore que la cuisine soit petite.",
+          "itemId": "encore-que"
+        },
+        {
+          "id": "c1-u05-l1-e39",
+          "type": "translate",
+          "english": "At a push, we can sleep here. (use on)",
+          "answer": "À la rigueur, on peut dormir ici.",
+          "alsoCorrect": [
+            "On peut dormir ici, à la rigueur."
+          ],
+          "itemId": "a-la-rigueur"
+        },
+        {
+          "id": "c1-u05-l1-e40",
+          "type": "dictation",
+          "answer": "Il a réussi en dépit de tout.",
+          "itemId": "en-depit-de",
+          "audio": "assets/audio/c1/u05/il_a_reussi_en_depit_de_tout.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous concède ce point.",
+          "itemId": "conceder",
+          "audio": "assets/audio/c1/u05/je_vous_concede_ce_point.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e42",
+          "type": "sayIt",
+          "english": "The fact remains that it's expensive.",
+          "answer": "Il n'empêche que c'est cher.",
+          "itemId": "il-nempeche-que"
+        },
+        {
+          "id": "c1-u05-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quand bien même tu aurais raison, tais-toi.",
+          "itemId": "quand-bien-meme",
+          "audio": "assets/audio/c1/u05/quand_bien_meme_tu_aurais_raison_tais_toi.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e44",
+          "type": "sayIt",
+          "english": "It's risky, I admit it. (use convenir)",
+          "answer": "C'est risqué, j'en conviens.",
+          "alsoCorrect": [
+            "J'en conviens, c'est risqué."
+          ],
+          "itemId": "en-convenir"
+        },
+        {
+          "id": "c1-u05-l1-e45",
+          "type": "sayIt",
+          "english": "I'll say no, even if it means upsetting him.",
+          "answer": "Je dirai non, quitte à le vexer.",
+          "itemId": "quitte-a"
+        },
+        {
+          "id": "c1-u05-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est facile, encore que ce soit long.",
+          "itemId": "encore-que",
+          "audio": "assets/audio/c1/u05/cest_facile_encore_que_ce_soit_long.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e47",
+          "type": "sayIt",
+          "english": "He's kind, although stubborn. (use quoique)",
+          "answer": "Il est gentil, quoique têtu.",
+          "alsoCorrect": [
+            "Il est gentil quoique têtu."
+          ],
+          "itemId": "quoique"
+        },
+        {
+          "id": "c1-u05-l1-e48",
+          "type": "sayIt",
+          "english": "\"City life is better.\" Concede one point, then come back to yours.",
+          "answer": "J'en conviens… Il n'empêche que… Quoique…",
+          "itemId": "tetu"
+        },
+        {
+          "id": "c1-u05-l1-e49",
+          "type": "dictation",
+          "answer": "À la rigueur, on peut attendre demain.",
+          "itemId": "a-la-rigueur",
+          "audio": "assets/audio/c1/u05/a_la_rigueur_on_peut_attendre_demain.mp3"
+        },
+        {
+          "id": "c1-u05-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il conduit en dépit du bon sens !\" How does he drive?",
+          "answer": "Dangerously",
+          "options": [
+            "Dangerously",
+            "Slowly",
+            "Well"
+          ],
+          "itemId": "en-depit-de"
+        },
+        {
+          "id": "c1-u05-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Quoique": "Although",
+            "Quand bien même": "Even if",
+            "Concéder": "To grant",
+            "Il n'empêche que": "The fact remains that",
+            "Encore que": "Mind you",
+            "Quitte à": "Even if it means",
+            "En convenir": "To admit it",
+            "Têtu": "Stubborn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u05-l2",
+      "title": "Why and what for",
+      "topic": "Precise links",
+      "outcome": "You can show exactly how a cause, an aim or a condition works.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "etant-donne-que",
+          "type": "phrase",
+          "french": "Étant donné que",
+          "english": "Given that",
+          "pronunciation": "ay-tahn do-NAY kuh",
+          "audio": "assets/audio/c1/u05/etant_donne_que.mp3",
+          "note": "For a fact both sides know already.",
+          "exampleFrench": "Étant donné qu'il pleut, on reste.",
+          "exampleEnglish": "Given that it's raining, we're staying in."
+        },
+        {
+          "id": "sous-pretexte-que",
+          "type": "phrase",
+          "french": "Sous prétexte que",
+          "english": "On the pretext that",
+          "pronunciation": "soo pray-TEKST kuh",
+          "audio": "assets/audio/c1/u05/sous_pretexte_que.mp3",
+          "note": "A false reason, says the speaker.",
+          "exampleFrench": "Il est parti sous prétexte qu'il était malade.",
+          "exampleEnglish": "He left on the pretext that he was ill."
+        },
+        {
+          "id": "a-force-de",
+          "type": "phrase",
+          "french": "À force de",
+          "english": "By dint of / By doing something so much",
+          "pronunciation": "ah FORSS duh",
+          "audio": "assets/audio/c1/u05/a_force_de.mp3",
+          "note": "Doing it again and again has an effect.",
+          "exampleFrench": "À force de crier, il n'a plus de voix.",
+          "exampleEnglish": "He's shouted so much that he's lost his voice."
+        },
+        {
+          "id": "dou",
+          "type": "word",
+          "french": "D'où",
+          "english": "Hence",
+          "pronunciation": "DOO",
+          "audio": "assets/audio/c1/u05/dou.mp3",
+          "note": "Followed by a noun, with no verb.",
+          "exampleFrench": "Il pleuvait, d'où notre retard.",
+          "exampleEnglish": "It was raining, hence our late arrival."
+        },
+        {
+          "id": "de-sorte-que",
+          "type": "phrase",
+          "french": "De sorte que",
+          "english": "So that",
+          "pronunciation": "duh SORT kuh",
+          "audio": "assets/audio/c1/u05/de_sorte_que.mp3",
+          "note": "With the subjunctive for an aim, the normal form for a result.",
+          "exampleFrench": "Parle fort, de sorte qu'on t'entende.",
+          "exampleEnglish": "Speak up, so that we can hear you."
+        },
+        {
+          "id": "faute-de-quoi",
+          "type": "phrase",
+          "french": "Faute de quoi",
+          "english": "Otherwise / Failing which",
+          "pronunciation": "foht duh KWAH",
+          "audio": "assets/audio/c1/u05/faute_de_quoi.mp3",
+          "note": "Formal, and a little threatening.",
+          "exampleFrench": "Payez, faute de quoi nous fermerons la ligne.",
+          "exampleEnglish": "Pay, failing which we will close the line."
+        },
+        {
+          "id": "pour-peu-que",
+          "type": "phrase",
+          "french": "Pour peu que",
+          "english": "If only / As long as… even a little",
+          "pronunciation": "poor PUH kuh",
+          "audio": "assets/audio/c1/u05/pour_peu_que.mp3",
+          "note": "One tiny condition is enough. With the subjunctive.",
+          "exampleFrench": "Pour peu qu'on l'écoute, elle parle.",
+          "exampleEnglish": "You only have to listen, and she'll talk."
+        },
+        {
+          "id": "en-vue-de",
+          "type": "phrase",
+          "french": "En vue de",
+          "english": "With a view to",
+          "pronunciation": "ahn VEW duh",
+          "audio": "assets/audio/c1/u05/en_vue_de.mp3",
+          "note": "A plan for the future. En vue alone means well known.",
+          "exampleFrench": "Elle étudie en vue de devenir juge.",
+          "exampleEnglish": "She's studying with a view to becoming a judge."
+        },
+        {
+          "id": "du-moment-que",
+          "type": "phrase",
+          "french": "Du moment que",
+          "english": "As long as",
+          "pronunciation": "dew mo-MAHN kuh",
+          "audio": "assets/audio/c1/u05/du_moment_que.mp3",
+          "note": "Not about time! The only condition that matters.",
+          "exampleFrench": "Du moment que tu es là, ça va.",
+          "exampleEnglish": "As long as you're here, it's fine."
+        },
+        {
+          "id": "a-tel-point-que",
+          "type": "phrase",
+          "french": "À tel point que",
+          "english": "So much so that",
+          "pronunciation": "ah tel PWAN kuh",
+          "audio": "assets/audio/c1/u05/a_tel_point_que.mp3",
+          "note": "A strong result.",
+          "exampleFrench": "Il a ri, à tel point qu'il pleurait.",
+          "exampleEnglish": "He laughed so much that he was crying."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u05-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Quoique": "Although",
+            "Il n'empêche que": "The fact remains that",
+            "À la rigueur": "At a push",
+            "Têtu": "Stubborn",
+            "Faute de": "For lack of",
+            "Si bien que": "So, as a result"
+          }
+        },
+        {
+          "id": "c1-u05-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did he accept?",
+          "french": "Je prendrai le train de cinq heures, quitte à ne pas dormir de la nuit.",
+          "answer": "A sleepless night",
+          "options": [
+            "A late train",
+            "A lift",
+            "A sleepless night"
+          ],
+          "itemId": "quitte-a",
+          "audio": "assets/audio/c1/u05/je_prendrai_le_train_de_cinq_heures_quitte_a_ne_pas_dormir_de_la_nuit.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "C'est un travail difficile, j'en convient.",
+          "answer": "C'est un travail difficile, j'en conviens.",
+          "options": [
+            "convention",
+            "convenir",
+            "conviens"
+          ],
+          "why": "With je, the ending is -s: j'en conviens. It sounds the same.",
+          "itemId": "en-convenir"
+        },
+        {
+          "id": "c1-u05-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Étant donné que tout le monde est là, commençons.\" Why start?",
+          "answer": "Everybody has arrived",
+          "options": [
+            "Everybody has arrived",
+            "It's late",
+            "Nobody came"
+          ],
+          "itemId": "etant-donne-que"
+        },
+        {
+          "id": "c1-u05-l2-e5",
+          "type": "wordCard",
+          "itemId": "etant-donne-que"
+        },
+        {
+          "id": "c1-u05-l2-e6",
+          "type": "shadowing",
+          "french": "Étant donné que",
+          "itemId": "etant-donne-que",
+          "audio": "assets/audio/c1/u05/etant_donne_que.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e7",
+          "type": "wordCard",
+          "itemId": "sous-pretexte-que"
+        },
+        {
+          "id": "c1-u05-l2-e8",
+          "type": "wordCard",
+          "itemId": "a-force-de"
+        },
+        {
+          "id": "c1-u05-l2-e9",
+          "type": "shadowing",
+          "french": "À force de",
+          "itemId": "a-force-de",
+          "audio": "assets/audio/c1/u05/a_force_de.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e10",
+          "type": "wordCard",
+          "itemId": "dou"
+        },
+        {
+          "id": "c1-u05-l2-e11",
+          "type": "wordCard",
+          "itemId": "de-sorte-que"
+        },
+        {
+          "id": "c1-u05-l2-e12",
+          "type": "shadowing",
+          "french": "De sorte que",
+          "itemId": "de-sorte-que",
+          "audio": "assets/audio/c1/u05/de_sorte_que.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e13",
+          "type": "wordCard",
+          "itemId": "faute-de-quoi"
+        },
+        {
+          "id": "c1-u05-l2-e14",
+          "type": "wordCard",
+          "itemId": "pour-peu-que"
+        },
+        {
+          "id": "c1-u05-l2-e15",
+          "type": "shadowing",
+          "french": "Pour peu que",
+          "itemId": "pour-peu-que",
+          "audio": "assets/audio/c1/u05/pour_peu_que.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e16",
+          "type": "wordCard",
+          "itemId": "en-vue-de"
+        },
+        {
+          "id": "c1-u05-l2-e17",
+          "type": "wordCard",
+          "itemId": "du-moment-que"
+        },
+        {
+          "id": "c1-u05-l2-e18",
+          "type": "shadowing",
+          "french": "Du moment que",
+          "itemId": "du-moment-que",
+          "audio": "assets/audio/c1/u05/du_moment_que.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e19",
+          "type": "wordCard",
+          "itemId": "a-tel-point-que"
+        },
+        {
+          "id": "c1-u05-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she really think of his reason?",
+          "french": "Il n'est pas venu travailler, sous prétexte qu'il avait mal à la tête. On l'a vu à la plage !",
+          "answer": "It was false",
+          "options": [
+            "It was false",
+            "It was true",
+            "It was funny"
+          ],
+          "itemId": "sous-pretexte-que",
+          "audio": "assets/audio/c1/u05/il_nest_pas_venu_travailler_sous_pretexte_quil_avait_mal_a_la_tete_on.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "D'où": "Hence",
+            "De sorte que": "So that",
+            "Faute de quoi": "Otherwise, failing which",
+            "En vue de": "With a view to",
+            "Étant donné que": "Given that"
+          }
+        },
+        {
+          "id": "c1-u05-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Répondez avant lundi, faute de quoi votre demande sera annulée.\" What happens if you answer on Tuesday?",
+          "answer": "It's cancelled",
+          "options": [
+            "It's accepted",
+            "It's cancelled",
+            "Nothing"
+          ],
+          "itemId": "faute-de-quoi"
+        },
+        {
+          "id": "c1-u05-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "How did he learn Spanish?",
+          "french": "À force de regarder des séries en espagnol, il a fini par tout comprendre.",
+          "answer": "By watching a lot of series",
+          "options": [
+            "By watching a lot of series",
+            "By living in Spain",
+            "With a teacher"
+          ],
+          "itemId": "a-force-de",
+          "audio": "assets/audio/c1/u05/a_force_de_regarder_des_series_en_espagnol_il_a_fini_par_tout.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "The only thing that matters to your grandmother is that you eat. What does she say?",
+          "answer": "Du moment que tu manges, je suis contente.",
+          "options": [
+            "Du moment que tu manges, je suis contente.",
+            "Sous prétexte que tu manges, je suis contente.",
+            "Faute de quoi tu manges, je suis contente."
+          ],
+          "itemId": "du-moment-que"
+        },
+        {
+          "id": "c1-u05-l2-e25",
+          "type": "match",
+          "prompt": "Match the link to what it gives.",
+          "pairs": {
+            "Étant donné que": "une cause connue",
+            "Sous prétexte que": "une fausse raison",
+            "En vue de": "un but",
+            "À tel point que": "une conséquence forte"
+          },
+          "itemId": "en-vue-de"
+        },
+        {
+          "id": "c1-u05-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does it take to cheer the boy up?",
+          "french": "C'est un enfant facile : pour peu qu'on lui raconte une histoire, il oublie son chagrin.",
+          "answer": "Just a story",
+          "options": [
+            "A present",
+            "Just a story",
+            "A long walk"
+          ],
+          "itemId": "pour-peu-que",
+          "audio": "assets/audio/c1/u05/cest_un_enfant_facile_pour_peu_quon_lui_raconte_une_histoire_il.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "À condition que",
+            "D'où",
+            "Du moment que",
+            "Pour peu que"
+          ],
+          "answer": "D'où",
+          "why": "The others set a condition.",
+          "itemId": "dou"
+        },
+        {
+          "id": "c1-u05-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il y avait du bruit, à tel point que les vitres tremblaient.\" How loud was it?",
+          "answer": "Extremely",
+          "options": [
+            "Extremely",
+            "Not at all",
+            "A little"
+          ],
+          "itemId": "a-tel-point-que"
+        },
+        {
+          "id": "c1-u05-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why did they build a ramp?",
+          "french": "La mairie a construit une rampe, de sorte que chacun puisse entrer.",
+          "answer": "So everyone can get in",
+          "options": [
+            "To slow cars down",
+            "So everyone can get in",
+            "For decoration"
+          ],
+          "itemId": "de-sorte-que",
+          "audio": "assets/audio/c1/u05/la_mairie_a_construit_une_rampe_de_sorte_que_chacun_puisse_entrer.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e30",
+          "type": "fillGap",
+          "prompt": "Le train était en panne, ___ ce retard.",
+          "answer": "d'où",
+          "options": [
+            "d'où",
+            "de sorte que",
+            "dont"
+          ],
+          "itemId": "dou"
+        },
+        {
+          "id": "c1-u05-l2-e31",
+          "type": "buildSentence",
+          "english": "Given that the shop is closed, let's go home. (use on)",
+          "tiles": [
+            "donné",
+            "rentre",
+            "on",
+            "le",
+            "fermé",
+            "est",
+            "étant",
+            "magasin",
+            "que"
+          ],
+          "answer": "Étant donné que le magasin est fermé, on rentre.",
+          "alsoCorrect": [
+            "On rentre, étant donné que le magasin est fermé."
+          ],
+          "itemId": "etant-donne-que"
+        },
+        {
+          "id": "c1-u05-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Pour peu qu'il fait beau, on mange dehors.",
+          "answer": "Pour peu qu'il fasse beau, on mange dehors.",
+          "options": [
+            "fera",
+            "fasse",
+            "faisait"
+          ],
+          "why": "After pour peu que, the subjunctive: il fasse.",
+          "itemId": "pour-peu-que"
+        },
+        {
+          "id": "c1-u05-l2-e33",
+          "type": "fillGap",
+          "prompt": "À ___ de répéter, tu connaîtras ton texte.",
+          "answer": "force",
+          "options": [
+            "force",
+            "tort",
+            "peine"
+          ],
+          "itemId": "a-force-de"
+        },
+        {
+          "id": "c1-u05-l2-e34",
+          "type": "translate",
+          "english": "It was raining, hence our late arrival.",
+          "answer": "Il pleuvait, d'où notre retard.",
+          "itemId": "dou"
+        },
+        {
+          "id": "c1-u05-l2-e35",
+          "type": "buildSentence",
+          "english": "She's saving up with a view to buying a house. (use économiser)",
+          "tiles": [
+            "d'acheter",
+            "maison",
+            "vue",
+            "elle",
+            "en",
+            "économise",
+            "une"
+          ],
+          "answer": "Elle économise en vue d'acheter une maison.",
+          "alsoCorrect": [
+            "En vue d'acheter une maison, elle économise."
+          ],
+          "itemId": "en-vue-de"
+        },
+        {
+          "id": "c1-u05-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Du moment que tu es heureux, le reste m'est égale.",
+          "answer": "Du moment que tu es heureux, le reste m'est égal.",
+          "options": [
+            "égaux",
+            "égal",
+            "égalé"
+          ],
+          "why": "Le reste is masculine: égal. It sounds the same.",
+          "itemId": "du-moment-que"
+        },
+        {
+          "id": "c1-u05-l2-e37",
+          "type": "fillGap",
+          "prompt": "Signez ici, ___ de quoi le contrat ne sera pas valable.",
+          "answer": "faute",
+          "options": [
+            "dépit",
+            "force",
+            "faute"
+          ],
+          "itemId": "faute-de-quoi"
+        },
+        {
+          "id": "c1-u05-l2-e38",
+          "type": "buildSentence",
+          "english": "He refuses to help on the pretext that he doesn't have time.",
+          "tiles": [
+            "le",
+            "d'aider",
+            "prétexte",
+            "il",
+            "sous",
+            "refuse",
+            "qu'il",
+            "pas",
+            "temps",
+            "n'a"
+          ],
+          "answer": "Il refuse d'aider sous prétexte qu'il n'a pas le temps.",
+          "alsoCorrect": [
+            "Sous prétexte qu'il n'a pas le temps, il refuse d'aider."
+          ],
+          "itemId": "sous-pretexte-que"
+        },
+        {
+          "id": "c1-u05-l2-e39",
+          "type": "translate",
+          "english": "Speak up, so that we can hear you. (to a friend, use on)",
+          "answer": "Parle fort, de sorte qu'on t'entende.",
+          "alsoCorrect": [
+            "Parle plus fort, de sorte qu'on t'entende."
+          ],
+          "itemId": "de-sorte-que"
+        },
+        {
+          "id": "c1-u05-l2-e40",
+          "type": "dictation",
+          "answer": "Elle a changé, à tel point que je ne l'ai pas reconnue.",
+          "itemId": "a-tel-point-que",
+          "audio": "assets/audio/c1/u05/elle_a_change_a_tel_point_que_je_ne_lai_pas_reconnue.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Étant donné qu'il pleut, on reste.",
+          "itemId": "etant-donne-que",
+          "audio": "assets/audio/c1/u05/etant_donne_quil_pleut_on_reste.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e42",
+          "type": "sayIt",
+          "english": "As long as you're here, it's fine. (to a friend)",
+          "answer": "Du moment que tu es là, ça va.",
+          "itemId": "du-moment-que"
+        },
+        {
+          "id": "c1-u05-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Pour peu qu'on l'écoute, elle parle.",
+          "itemId": "pour-peu-que",
+          "audio": "assets/audio/c1/u05/pour_peu_quon_lecoute_elle_parle.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e44",
+          "type": "sayIt",
+          "english": "He's shouted so much that he's lost his voice. (use à force de)",
+          "answer": "À force de crier, il n'a plus de voix.",
+          "alsoCorrect": [
+            "À force de crier, il a perdu la voix."
+          ],
+          "itemId": "a-force-de"
+        },
+        {
+          "id": "c1-u05-l2-e45",
+          "type": "sayIt",
+          "english": "She's studying with a view to becoming a judge.",
+          "answer": "Elle étudie en vue de devenir juge.",
+          "itemId": "en-vue-de"
+        },
+        {
+          "id": "c1-u05-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Payez avant lundi, faute de quoi nous fermerons la ligne.",
+          "itemId": "faute-de-quoi",
+          "audio": "assets/audio/c1/u05/payez_avant_lundi_faute_de_quoi_nous_fermerons_la_ligne.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e47",
+          "type": "sayIt",
+          "english": "He laughed so much that he was crying. (use à tel point que)",
+          "answer": "Il a ri, à tel point qu'il pleurait.",
+          "alsoCorrect": [
+            "Il a ri à tel point qu'il pleurait."
+          ],
+          "itemId": "a-tel-point-que"
+        },
+        {
+          "id": "c1-u05-l2-e48",
+          "type": "sayIt",
+          "english": "Explain a rule at your work or school: why it exists, for whom, and what happens if you break it.",
+          "answer": "Étant donné que… de sorte que… faute de quoi…",
+          "itemId": "de-sorte-que"
+        },
+        {
+          "id": "c1-u05-l2-e49",
+          "type": "dictation",
+          "answer": "Il est parti sous prétexte qu'il avait froid.",
+          "itemId": "sous-pretexte-que",
+          "audio": "assets/audio/c1/u05/il_est_parti_sous_pretexte_quil_avait_froid.mp3"
+        },
+        {
+          "id": "c1-u05-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'est un avocat très en vue.\" What do you know about the lawyer?",
+          "answer": "He's well known",
+          "options": [
+            "He's tall",
+            "He's nearby",
+            "He's well known"
+          ],
+          "itemId": "en-vue-de"
+        },
+        {
+          "id": "c1-u05-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Étant donné que": "Given that",
+            "Sous prétexte que": "On the pretext that",
+            "À force de": "By dint of",
+            "D'où": "Hence",
+            "Pour peu que": "If only… even a little",
+            "Du moment que": "As long as",
+            "À tel point que": "So much so that",
+            "En vue de": "With a view to"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u05-l3",
+      "title": "How sure are you?",
+      "topic": "Degrees of certainty",
+      "outcome": "You can show exactly how certain you are.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-semblerait-que",
+          "type": "phrase",
+          "french": "Il semblerait que",
+          "english": "It would seem that",
+          "verb": "sembler",
+          "pronunciation": "eel sahn-bluh-REH kuh",
+          "audio": "assets/audio/c1/u05/il_semblerait_que.mp3",
+          "note": "Careful, and a favourite of journalists.",
+          "exampleFrench": "Il semblerait que le vol soit annulé.",
+          "exampleEnglish": "It would seem that the flight is cancelled."
+        },
+        {
+          "id": "vraisemblablement",
+          "type": "word",
+          "french": "Vraisemblablement",
+          "english": "In all likelihood",
+          "pronunciation": "vreh-sahn-bla-bluh-MAHN",
+          "audio": "assets/audio/c1/u05/vraisemblablement.mp3",
+          "note": "From vraisemblable, likely. The s is an S here, not a Z.",
+          "exampleFrench": "Il viendra vraisemblablement seul.",
+          "exampleEnglish": "In all likelihood he'll come alone."
+        },
+        {
+          "id": "a-coup-sur",
+          "type": "phrase",
+          "french": "À coup sûr",
+          "english": "Without a doubt / For certain",
+          "pronunciation": "ah koo SEWR",
+          "audio": "assets/audio/c1/u05/a_coup_sur.mp3",
+          "note": "From hunting: a shot that can't miss.",
+          "exampleFrench": "Elle va gagner à coup sûr.",
+          "exampleEnglish": "She'll win for certain."
+        },
+        {
+          "id": "soi-disant",
+          "type": "word",
+          "french": "Soi-disant",
+          "english": "So-called / Supposedly",
+          "pronunciation": "swah-dee-ZAHN",
+          "audio": "assets/audio/c1/u05/soi_disant.mp3",
+          "note": "Never changes: ses soi-disant amis. Never \"soit-disant\"!",
+          "exampleFrench": "Il est soi-disant malade.",
+          "exampleEnglish": "He's supposedly ill."
+        },
+        {
+          "id": "a-ma-connaissance",
+          "type": "phrase",
+          "french": "À ma connaissance",
+          "english": "As far as I know",
+          "pronunciation": "ah ma ko-neh-SAHNSS",
+          "audio": "assets/audio/c1/u05/a_ma_connaissance.mp3",
+          "note": "Pas à ma connaissance: not that I know of.",
+          "exampleFrench": "À ma connaissance, il vit seul.",
+          "exampleEnglish": "As far as I know, he lives alone."
+        },
+        {
+          "id": "supposer",
+          "type": "word",
+          "french": "Supposer",
+          "english": "To suppose / To assume",
+          "verb": "supposer",
+          "pronunciation": "sew-poh-ZAY",
+          "audio": "assets/audio/c1/u05/supposer.mp3",
+          "note": "À supposer que, with the subjunctive: supposing that.",
+          "exampleFrench": "Je suppose que tu as faim.",
+          "exampleEnglish": "I suppose you're hungry."
+        },
+        {
+          "id": "tout-au-plus",
+          "type": "phrase",
+          "french": "Tout au plus",
+          "english": "At the very most",
+          "pronunciation": "too toh PLEWSS",
+          "audio": "assets/audio/c1/u05/tout_au_plus.mp3",
+          "note": "The opposite: tout au moins, at the very least.",
+          "exampleFrench": "Il a vingt ans tout au plus.",
+          "exampleEnglish": "He's twenty at the very most."
+        },
+        {
+          "id": "ne-serait-ce-que",
+          "type": "phrase",
+          "french": "Ne serait-ce que",
+          "english": "If only / Even just",
+          "pronunciation": "nuh suh-reh-skuh",
+          "audio": "assets/audio/c1/u05/ne_serait_ce_que.mp3",
+          "note": "A small amount would do: ne serait-ce qu'une minute.",
+          "exampleFrench": "Viens, ne serait-ce qu'une heure.",
+          "exampleEnglish": "Come, even just for an hour."
+        },
+        {
+          "id": "si-tant-est-que",
+          "type": "phrase",
+          "french": "Si tant est que",
+          "english": "If indeed",
+          "pronunciation": "see tahn TEH kuh",
+          "audio": "assets/audio/c1/u05/si_tant_est_que.mp3",
+          "note": "A big doubt. With the subjunctive.",
+          "exampleFrench": "Aide-le, si tant est qu'il le veuille.",
+          "exampleEnglish": "Help him, if indeed he wants it."
+        },
+        {
+          "id": "mettre-en-doute",
+          "type": "phrase",
+          "french": "Mettre en doute",
+          "english": "To cast doubt on",
+          "verb": "mettre",
+          "pronunciation": "mehtr ahn DOOT",
+          "audio": "assets/audio/c1/u05/mettre_en_doute.mp3",
+          "note": "Je ne mets pas en doute votre parole.",
+          "exampleFrench": "Personne ne met en doute son talent.",
+          "exampleEnglish": "Nobody questions her talent."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u05-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "D'où": "Hence",
+            "Sous prétexte que": "On the pretext that",
+            "À force de": "By dint of",
+            "Quitte à": "Even if it means",
+            "Probablement": "Probably",
+            "Il se peut que…": "It may be that…"
+          }
+        },
+        {
+          "id": "c1-u05-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will happen without an answer?",
+          "french": "Merci de confirmer avant midi, faute de quoi votre table sera donnée à d'autres clients.",
+          "answer": "The table goes to others",
+          "options": [
+            "The table goes to others",
+            "They'll call back",
+            "Lunch is free"
+          ],
+          "itemId": "faute-de-quoi",
+          "audio": "assets/audio/c1/u05/merci_de_confirmer_avant_midi_faute_de_quoi_votre_table_sera_donnee_a.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e3",
+          "type": "fillGap",
+          "prompt": "___ donné que personne ne répond, je propose de voter.",
+          "answer": "Étant",
+          "options": [
+            "Ayant",
+            "Soit",
+            "Étant"
+          ],
+          "itemId": "etant-donne-que"
+        },
+        {
+          "id": "c1-u05-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il semblerait que le directeur démissionne.\" How sure is the journalist?",
+          "answer": "Not completely",
+          "options": [
+            "Completely",
+            "Not completely",
+            "Not at all interested"
+          ],
+          "itemId": "il-semblerait-que"
+        },
+        {
+          "id": "c1-u05-l3-e5",
+          "type": "wordCard",
+          "itemId": "il-semblerait-que"
+        },
+        {
+          "id": "c1-u05-l3-e6",
+          "type": "shadowing",
+          "french": "Il semblerait que",
+          "itemId": "il-semblerait-que",
+          "audio": "assets/audio/c1/u05/il_semblerait_que.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e7",
+          "type": "wordCard",
+          "itemId": "vraisemblablement"
+        },
+        {
+          "id": "c1-u05-l3-e8",
+          "type": "wordCard",
+          "itemId": "a-coup-sur"
+        },
+        {
+          "id": "c1-u05-l3-e9",
+          "type": "shadowing",
+          "french": "À coup sûr",
+          "itemId": "a-coup-sur",
+          "audio": "assets/audio/c1/u05/a_coup_sur.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e10",
+          "type": "wordCard",
+          "itemId": "soi-disant"
+        },
+        {
+          "id": "c1-u05-l3-e11",
+          "type": "wordCard",
+          "itemId": "a-ma-connaissance"
+        },
+        {
+          "id": "c1-u05-l3-e12",
+          "type": "shadowing",
+          "french": "À ma connaissance",
+          "itemId": "a-ma-connaissance",
+          "audio": "assets/audio/c1/u05/a_ma_connaissance.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e13",
+          "type": "wordCard",
+          "itemId": "supposer"
+        },
+        {
+          "id": "c1-u05-l3-e14",
+          "type": "wordCard",
+          "itemId": "tout-au-plus"
+        },
+        {
+          "id": "c1-u05-l3-e15",
+          "type": "shadowing",
+          "french": "Tout au plus",
+          "itemId": "tout-au-plus",
+          "audio": "assets/audio/c1/u05/tout_au_plus.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e16",
+          "type": "wordCard",
+          "itemId": "ne-serait-ce-que"
+        },
+        {
+          "id": "c1-u05-l3-e17",
+          "type": "wordCard",
+          "itemId": "si-tant-est-que"
+        },
+        {
+          "id": "c1-u05-l3-e18",
+          "type": "shadowing",
+          "french": "Si tant est que",
+          "itemId": "si-tant-est-que",
+          "audio": "assets/audio/c1/u05/si_tant_est_que.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e19",
+          "type": "wordCard",
+          "itemId": "mettre-en-doute"
+        },
+        {
+          "id": "c1-u05-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Does the speaker believe him?",
+          "french": "Il est soi-disant en réunion. Bizarre, j'entends la mer derrière lui !",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "soi-disant",
+          "audio": "assets/audio/c1/u05/il_est_soi_disant_en_reunion_bizarre_jentends_la_mer_derriere_lui.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Il semblerait que": "It would seem that",
+            "Vraisemblablement": "In all likelihood",
+            "À ma connaissance": "As far as I know",
+            "Tout au plus": "At the very most",
+            "Supposer": "To suppose, to assume"
+          }
+        },
+        {
+          "id": "c1-u05-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Y avait-il du monde ?\" \"Dix personnes, tout au plus.\" How many could there have been?",
+          "answer": "Eight",
+          "options": [
+            "Eight",
+            "Twenty",
+            "Twelve"
+          ],
+          "itemId": "tout-au-plus"
+        },
+        {
+          "id": "c1-u05-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she ask for?",
+          "french": "Passe nous voir, ne serait-ce que cinq minutes. Ta grand-mère serait si contente !",
+          "answer": "A short visit",
+          "options": [
+            "A short visit",
+            "A phone call",
+            "A long stay"
+          ],
+          "itemId": "ne-serait-ce-que",
+          "audio": "assets/audio/c1/u05/passe_nous_voir_ne_serait_ce_que_cinq_minutes_ta_grand_mere_serait_si.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Which one shows the most doubt?",
+          "answer": "Il viendra, si tant est qu'il ait reçu la lettre.",
+          "options": [
+            "Il viendra vraisemblablement.",
+            "Il viendra à coup sûr.",
+            "Il viendra, si tant est qu'il ait reçu la lettre."
+          ],
+          "itemId": "si-tant-est-que"
+        },
+        {
+          "id": "c1-u05-l3-e25",
+          "type": "match",
+          "prompt": "From sure to unsure. Match.",
+          "pairs": {
+            "100 %": "à coup sûr",
+            "80 %": "vraisemblablement",
+            "50 %": "peut-être",
+            "5 %": "si tant est que…"
+          },
+          "itemId": "a-coup-sur"
+        },
+        {
+          "id": "c1-u05-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does nobody question?",
+          "french": "On peut critiquer son caractère, mais personne n'a jamais mis en doute son honnêteté.",
+          "answer": "Her honesty",
+          "options": [
+            "Her character",
+            "Her honesty",
+            "Her age"
+          ],
+          "itemId": "mettre-en-doute",
+          "audio": "assets/audio/c1/u05/on_peut_critiquer_son_caractere_mais_personne_na_jamais_mis_en_doute.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Supposer",
+            "Constater",
+            "Être certain",
+            "Savoir"
+          ],
+          "answer": "Supposer",
+          "why": "The others leave no doubt.",
+          "itemId": "supposer"
+        },
+        {
+          "id": "c1-u05-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"La boulangerie est ouverte le lundi ?\" \"Pas à ma connaissance.\" What does the answer mean?",
+          "answer": "I don't think so",
+          "options": [
+            "Yes",
+            "I don't think so",
+            "I've never been there"
+          ],
+          "itemId": "a-ma-connaissance"
+        },
+        {
+          "id": "c1-u05-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "When will the results come?",
+          "french": "Les résultats arriveront vraisemblablement jeudi, mais je ne vous promets rien.",
+          "answer": "Probably Thursday",
+          "options": [
+            "Not this week",
+            "Probably Thursday",
+            "Certainly Thursday"
+          ],
+          "itemId": "vraisemblablement",
+          "audio": "assets/audio/c1/u05/les_resultats_arriveront_vraisemblablement_jeudi_mais_je_ne_vous.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e30",
+          "type": "fillGap",
+          "prompt": "Ses ___ amis ne sont jamais venus le voir à l'hôpital.",
+          "answer": "soi-disant",
+          "options": [
+            "à coup sûr",
+            "tout au plus",
+            "soi-disant"
+          ],
+          "itemId": "soi-disant"
+        },
+        {
+          "id": "c1-u05-l3-e31",
+          "type": "buildSentence",
+          "english": "As far as I know, nobody has signed the contract yet.",
+          "tiles": [
+            "n'a",
+            "le",
+            "personne",
+            "ma",
+            "connaissance",
+            "encore",
+            "contrat",
+            "à",
+            "signé"
+          ],
+          "answer": "À ma connaissance, personne n'a encore signé le contrat.",
+          "itemId": "a-ma-connaissance"
+        },
+        {
+          "id": "c1-u05-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il semblerait que le train a du retard.",
+          "answer": "Il semblerait que le train ait du retard.",
+          "options": [
+            "aura",
+            "ait",
+            "avait"
+          ],
+          "why": "After il semblerait que, the subjunctive: il ait.",
+          "itemId": "il-semblerait-que"
+        },
+        {
+          "id": "c1-u05-l3-e33",
+          "type": "fillGap",
+          "prompt": "Ça coûte vingt euros tout au ___.",
+          "answer": "plus",
+          "options": [
+            "moins",
+            "plus",
+            "sûr"
+          ],
+          "itemId": "tout-au-plus"
+        },
+        {
+          "id": "c1-u05-l3-e34",
+          "type": "translate",
+          "english": "I suppose you're hungry. (to a friend)",
+          "answer": "Je suppose que tu as faim.",
+          "itemId": "supposer"
+        },
+        {
+          "id": "c1-u05-l3-e35",
+          "type": "buildSentence",
+          "english": "This team will win the final for certain.",
+          "tiles": [
+            "cette",
+            "finale",
+            "équipe",
+            "la",
+            "à",
+            "va",
+            "sûr",
+            "gagner",
+            "coup"
+          ],
+          "answer": "Cette équipe va gagner la finale à coup sûr.",
+          "alsoCorrect": [
+            "À coup sûr, cette équipe va gagner la finale."
+          ],
+          "itemId": "a-coup-sur"
+        },
+        {
+          "id": "c1-u05-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Personne ne mets en doute votre parole.",
+          "answer": "Personne ne met en doute votre parole.",
+          "options": [
+            "met",
+            "mettre",
+            "mais"
+          ],
+          "why": "Personne takes il: personne ne met. It sounds the same.",
+          "itemId": "mettre-en-doute"
+        },
+        {
+          "id": "c1-u05-l3-e37",
+          "type": "fillGap",
+          "prompt": "J'aimerais la revoir, ne ___ qu'une fois.",
+          "answer": "serait-ce",
+          "options": [
+            "serait-ce",
+            "suppose",
+            "semblerait"
+          ],
+          "itemId": "ne-serait-ce-que"
+        },
+        {
+          "id": "c1-u05-l3-e38",
+          "type": "buildSentence",
+          "english": "We'll eat outside, if indeed the sun comes back. (use on)",
+          "tiles": [
+            "revienne",
+            "dehors",
+            "on",
+            "si",
+            "tant",
+            "soleil",
+            "est",
+            "que",
+            "mangera",
+            "le"
+          ],
+          "answer": "On mangera dehors, si tant est que le soleil revienne.",
+          "itemId": "si-tant-est-que"
+        },
+        {
+          "id": "c1-u05-l3-e39",
+          "type": "translate",
+          "english": "In all likelihood he'll come alone.",
+          "answer": "Il viendra vraisemblablement seul.",
+          "alsoCorrect": [
+            "Vraisemblablement, il viendra seul.",
+            "Il viendra seul, vraisemblablement."
+          ],
+          "itemId": "vraisemblablement"
+        },
+        {
+          "id": "c1-u05-l3-e40",
+          "type": "dictation",
+          "answer": "Il est soi-disant trop occupé.",
+          "itemId": "soi-disant",
+          "audio": "assets/audio/c1/u05/il_est_soi_disant_trop_occupe.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il semblerait que le vol soit annulé.",
+          "itemId": "il-semblerait-que",
+          "audio": "assets/audio/c1/u05/il_semblerait_que_le_vol_soit_annule.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e42",
+          "type": "sayIt",
+          "english": "As far as I know, he lives alone.",
+          "answer": "À ma connaissance, il vit seul.",
+          "alsoCorrect": [
+            "Il vit seul, à ma connaissance."
+          ],
+          "itemId": "a-ma-connaissance"
+        },
+        {
+          "id": "c1-u05-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Aide-le, si tant est qu'il le veuille.",
+          "itemId": "si-tant-est-que",
+          "audio": "assets/audio/c1/u05/aide_le_si_tant_est_quil_le_veuille.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e44",
+          "type": "sayIt",
+          "english": "She'll win for certain.",
+          "answer": "Elle va gagner à coup sûr.",
+          "alsoCorrect": [
+            "À coup sûr, elle va gagner.",
+            "Elle gagnera à coup sûr."
+          ],
+          "itemId": "a-coup-sur"
+        },
+        {
+          "id": "c1-u05-l3-e45",
+          "type": "sayIt",
+          "english": "Come, even just for an hour. (to a friend)",
+          "answer": "Viens, ne serait-ce qu'une heure.",
+          "alsoCorrect": [
+            "Viens, ne serait-ce que pour une heure."
+          ],
+          "itemId": "ne-serait-ce-que"
+        },
+        {
+          "id": "c1-u05-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vraisemblablement, nous arriverons après minuit.",
+          "itemId": "vraisemblablement",
+          "audio": "assets/audio/c1/u05/vraisemblablement_nous_arriverons_apres_minuit.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e47",
+          "type": "sayIt",
+          "english": "He's twenty at the very most.",
+          "answer": "Il a vingt ans tout au plus.",
+          "alsoCorrect": [
+            "Il a tout au plus vingt ans."
+          ],
+          "itemId": "tout-au-plus"
+        },
+        {
+          "id": "c1-u05-l3-e48",
+          "type": "sayIt",
+          "english": "What will your town be like in fifty years? Say one thing that's certain, one likely, one doubtful.",
+          "answer": "À coup sûr, … Vraisemblablement, … Il semblerait que…",
+          "itemId": "supposer"
+        },
+        {
+          "id": "c1-u05-l3-e49",
+          "type": "dictation",
+          "answer": "Personne ne met en doute son talent.",
+          "itemId": "mettre-en-doute",
+          "audio": "assets/audio/c1/u05/personne_ne_met_en_doute_son_talent.mp3"
+        },
+        {
+          "id": "c1-u05-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"À supposer qu'il dise vrai, que faisons-nous ?\" Does the speaker believe him?",
+          "answer": "They're not sure",
+          "options": [
+            "They know he's lying",
+            "They're not sure",
+            "Yes, completely"
+          ],
+          "itemId": "supposer"
+        },
+        {
+          "id": "c1-u05-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il semblerait que": "It would seem that",
+            "Vraisemblablement": "In all likelihood",
+            "À coup sûr": "For certain",
+            "Soi-disant": "Supposedly",
+            "Tout au plus": "At the very most",
+            "Ne serait-ce que": "Even just",
+            "Si tant est que": "If indeed",
+            "Mettre en doute": "To cast doubt on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u05-l4",
+      "title": "The exact shade",
+      "topic": "Soft and strong",
+      "outcome": "You can soften or strengthen a word and hear a hint.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-nuance",
+          "type": "word",
+          "french": "Une nuance",
+          "english": "A shade / A subtle difference",
+          "pronunciation": "ewn new-AHNSS",
+          "audio": "assets/audio/c1/u05/une_nuance.mp3",
+          "note": "Of colour or of meaning. Nuance ! alone: there's a difference!",
+          "exampleFrench": "Il y a une nuance entre les deux.",
+          "exampleEnglish": "There's a subtle difference between the two."
+        },
+        {
+          "id": "sous-entendre",
+          "type": "word",
+          "french": "Sous-entendre",
+          "english": "To imply / To hint at",
+          "verb": "sous-entendre",
+          "pronunciation": "soo-zahn-TAHNDR",
+          "audio": "assets/audio/c1/u05/sous_entendre.mp3",
+          "note": "Un sous-entendu: a hint, often a naughty one.",
+          "exampleFrench": "Que sous-entendez-vous ?",
+          "exampleEnglish": "What are you implying?"
+        },
+        {
+          "id": "sans-pour-autant",
+          "type": "phrase",
+          "french": "Sans pour autant",
+          "english": "Without necessarily",
+          "pronunciation": "sahn poor oh-TAHN",
+          "audio": "assets/audio/c1/u05/sans_pour_autant.mp3",
+          "note": "With a whole verb. Pour autant alone: for all that.",
+          "exampleFrench": "Je comprends, sans pour autant approuver.",
+          "exampleEnglish": "I understand, without necessarily approving."
+        },
+        {
+          "id": "voire",
+          "type": "word",
+          "french": "Voire",
+          "english": "Or even / Indeed",
+          "pronunciation": "VWAR",
+          "audio": "assets/audio/c1/u05/voire.mp3",
+          "note": "A step stronger. Written with an e, unlike voir.",
+          "exampleFrench": "C'est difficile, voire impossible.",
+          "exampleEnglish": "It's difficult, or even impossible."
+        },
+        {
+          "id": "en-quelque-sorte",
+          "type": "phrase",
+          "french": "En quelque sorte",
+          "english": "In a way / As it were",
+          "pronunciation": "ahn kel-kuh SORT",
+          "audio": "assets/audio/c1/u05/en_quelque_sorte.mp3",
+          "note": "You know that the word isn't exact.",
+          "exampleFrench": "C'est en quelque sorte mon frère.",
+          "exampleEnglish": "He's a brother to me, in a way."
+        },
+        {
+          "id": "quasiment",
+          "type": "word",
+          "french": "Quasiment",
+          "english": "Virtually / Almost",
+          "pronunciation": "ka-zee-MAHN",
+          "audio": "assets/audio/c1/u05/quasiment.mp3",
+          "note": "A stronger presque. Less careful than pratiquement.",
+          "exampleFrench": "La salle était quasiment vide.",
+          "exampleEnglish": "The room was virtually empty."
+        },
+        {
+          "id": "loin-de",
+          "type": "phrase",
+          "french": "Loin de",
+          "english": "Far from",
+          "pronunciation": "LWAN duh",
+          "audio": "assets/audio/c1/u05/loin_de.mp3",
+          "note": "Loin de là !: far from it!",
+          "exampleFrench": "Elle est loin d'être bête.",
+          "exampleEnglish": "She's far from stupid."
+        },
+        {
+          "id": "a-proprement-parler",
+          "type": "phrase",
+          "french": "À proprement parler",
+          "english": "Strictly speaking",
+          "pronunciation": "ah pro-pruh-mahn par-LAY",
+          "audio": "assets/audio/c1/u05/a_proprement_parler.mp3",
+          "note": "Propre here means proper, not clean.",
+          "exampleFrench": "Ce n'est pas un vol à proprement parler.",
+          "exampleEnglish": "It isn't theft, strictly speaking."
+        },
+        {
+          "id": "attenuer",
+          "type": "word",
+          "french": "Atténuer",
+          "english": "To soften / To lessen",
+          "verb": "atténuer",
+          "pronunciation": "a-tay-new-AY",
+          "audio": "assets/audio/c1/u05/attenuer.mp3",
+          "note": "Pain, a colour, a criticism.",
+          "exampleFrench": "Il a atténué sa critique.",
+          "exampleEnglish": "He softened his criticism."
+        },
+        {
+          "id": "categorique",
+          "type": "word",
+          "french": "Catégorique",
+          "english": "Categorical / Adamant",
+          "pronunciation": "ka-tay-go-REEK",
+          "audio": "assets/audio/c1/u05/categorique.mp3",
+          "note": "No room for doubt. Un refus catégorique: a flat refusal.",
+          "exampleFrench": "Le médecin est catégorique.",
+          "exampleEnglish": "The doctor is adamant."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u05-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "À coup sûr": "For certain",
+            "Tout au plus": "At the very most",
+            "Supposer": "To suppose, to assume",
+            "Mettre en doute": "To cast doubt on",
+            "Du moment que": "As long as",
+            "Nuancer": "To qualify, to add nuance"
+          }
+        },
+        {
+          "id": "c1-u05-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker want?",
+          "french": "Si je pouvais dormir, ne serait-ce qu'une heure, je serais un autre homme.",
+          "answer": "A little sleep",
+          "options": [
+            "A long holiday",
+            "Another job",
+            "A little sleep"
+          ],
+          "itemId": "ne-serait-ce-que",
+          "audio": "assets/audio/c1/u05/si_je_pouvais_dormir_ne_serait_ce_quune_heure_je_serais_un_autre_homme.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il viendra, si tant est qu'il a compris l'adresse.",
+          "answer": "Il viendra, si tant est qu'il ait compris l'adresse.",
+          "options": [
+            "avait",
+            "aura",
+            "ait"
+          ],
+          "why": "After si tant est que, the subjunctive: il ait.",
+          "itemId": "si-tant-est-que"
+        },
+        {
+          "id": "c1-u05-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je n'ai pas dit qu'il mentait. J'ai dit qu'il se trompait. Nuance !\" What does \"nuance\" point to?",
+          "answer": "A small but real difference",
+          "options": [
+            "A colour",
+            "A small but real difference",
+            "A mistake"
+          ],
+          "itemId": "une-nuance"
+        },
+        {
+          "id": "c1-u05-l4-e5",
+          "type": "wordCard",
+          "itemId": "une-nuance"
+        },
+        {
+          "id": "c1-u05-l4-e6",
+          "type": "shadowing",
+          "french": "Une nuance",
+          "itemId": "une-nuance",
+          "audio": "assets/audio/c1/u05/une_nuance.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e7",
+          "type": "wordCard",
+          "itemId": "sous-entendre"
+        },
+        {
+          "id": "c1-u05-l4-e8",
+          "type": "wordCard",
+          "itemId": "sans-pour-autant"
+        },
+        {
+          "id": "c1-u05-l4-e9",
+          "type": "shadowing",
+          "french": "Sans pour autant",
+          "itemId": "sans-pour-autant",
+          "audio": "assets/audio/c1/u05/sans_pour_autant.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e10",
+          "type": "wordCard",
+          "itemId": "voire"
+        },
+        {
+          "id": "c1-u05-l4-e11",
+          "type": "wordCard",
+          "itemId": "en-quelque-sorte"
+        },
+        {
+          "id": "c1-u05-l4-e12",
+          "type": "shadowing",
+          "french": "En quelque sorte",
+          "itemId": "en-quelque-sorte",
+          "audio": "assets/audio/c1/u05/en_quelque_sorte.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e13",
+          "type": "wordCard",
+          "itemId": "quasiment"
+        },
+        {
+          "id": "c1-u05-l4-e14",
+          "type": "wordCard",
+          "itemId": "loin-de"
+        },
+        {
+          "id": "c1-u05-l4-e15",
+          "type": "shadowing",
+          "french": "Loin de",
+          "itemId": "loin-de",
+          "audio": "assets/audio/c1/u05/loin_de.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e16",
+          "type": "wordCard",
+          "itemId": "a-proprement-parler"
+        },
+        {
+          "id": "c1-u05-l4-e17",
+          "type": "wordCard",
+          "itemId": "attenuer"
+        },
+        {
+          "id": "c1-u05-l4-e18",
+          "type": "shadowing",
+          "french": "Atténuer",
+          "itemId": "attenuer",
+          "audio": "assets/audio/c1/u05/attenuer.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e19",
+          "type": "wordCard",
+          "itemId": "categorique"
+        },
+        {
+          "id": "c1-u05-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "How hard will it be?",
+          "french": "Finir avant vendredi ? Ce sera difficile, voire impossible.",
+          "answer": "Perhaps impossible",
+          "options": [
+            "Perhaps impossible",
+            "Easy",
+            "A bit long"
+          ],
+          "itemId": "voire",
+          "audio": "assets/audio/c1/u05/finir_avant_vendredi_ce_sera_difficile_voire_impossible.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une nuance": "A subtle difference",
+            "Sous-entendre": "To imply",
+            "Quasiment": "Virtually",
+            "Atténuer": "To soften",
+            "Catégorique": "Adamant"
+          }
+        },
+        {
+          "id": "c1-u05-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Vous arrivez tôt, aujourd'hui\", says the boss, with a smile, to a man who is always late. What is he doing?",
+          "answer": "Il sous-entend quelque chose.",
+          "options": [
+            "Il sous-entend quelque chose.",
+            "Il parle à proprement parler.",
+            "Il est catégorique."
+          ],
+          "itemId": "sous-entendre"
+        },
+        {
+          "id": "c1-u05-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the choice?",
+          "french": "Je respecte votre choix, sans pour autant le partager.",
+          "answer": "She disagrees, politely",
+          "options": [
+            "She's angry",
+            "She agrees",
+            "She disagrees, politely"
+          ],
+          "itemId": "sans-pour-autant",
+          "audio": "assets/audio/c1/u05/je_respecte_votre_choix_sans_pour_autant_le_partager.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il est bête, ton frère ?\" \"Loin de là !\" What do you think of him?",
+          "answer": "He's clever",
+          "options": [
+            "He's clever",
+            "He lives far away",
+            "He's stupid"
+          ],
+          "itemId": "loin-de"
+        },
+        {
+          "id": "c1-u05-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Un refus": "catégorique.",
+            "La salle est": "quasiment vide.",
+            "C'est long,": "voire interminable.",
+            "Elle est loin": "d'avoir fini."
+          },
+          "itemId": "categorique"
+        },
+        {
+          "id": "c1-u05-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "How does he describe his neighbour?",
+          "french": "Elle me garde mes clés, elle me fait à manger. C'est en quelque sorte ma deuxième mère.",
+          "answer": "Like a mother",
+          "options": [
+            "Like a mother",
+            "A real cousin",
+            "A stranger"
+          ],
+          "itemId": "en-quelque-sorte",
+          "audio": "assets/audio/c1/u05/elle_me_garde_mes_cles_elle_me_fait_a_manger_cest_en_quelque_sorte_ma.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Souligner",
+            "Atténuer",
+            "Insister",
+            "Exagérer"
+          ],
+          "answer": "Atténuer",
+          "why": "The others make it stronger.",
+          "itemId": "attenuer"
+        },
+        {
+          "id": "c1-u05-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Ce n'est pas un château à proprement parler, mais une grande maison.\" Is it a castle?",
+          "answer": "Not exactly",
+          "options": [
+            "Not exactly",
+            "Yes"
+          ],
+          "itemId": "a-proprement-parler"
+        },
+        {
+          "id": "c1-u05-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "How many seats are left?",
+          "french": "Dépêchez-vous, il n'y a quasiment plus de places pour samedi !",
+          "answer": "Almost none",
+          "options": [
+            "None at all",
+            "Almost none",
+            "Many"
+          ],
+          "itemId": "quasiment",
+          "audio": "assets/audio/c1/u05/depechez_vous_il_ny_a_quasiment_plus_de_places_pour_samedi.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e30",
+          "type": "fillGap",
+          "prompt": "Le texte est long, ___ interminable.",
+          "answer": "voire",
+          "options": [
+            "voir",
+            "loin",
+            "voire"
+          ],
+          "itemId": "voire"
+        },
+        {
+          "id": "c1-u05-l4-e31",
+          "type": "buildSentence",
+          "english": "I listen to you without necessarily believing you. (to a friend)",
+          "tiles": [
+            "t'écoute",
+            "sans",
+            "croire",
+            "autant",
+            "je",
+            "pour",
+            "te"
+          ],
+          "answer": "Je t'écoute, sans pour autant te croire.",
+          "itemId": "sans-pour-autant"
+        },
+        {
+          "id": "c1-u05-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Que sous-entends-vous par là ?",
+          "answer": "Que sous-entendez-vous par là ?",
+          "options": [
+            "sous-entendre-vous",
+            "sous-entendu-vous",
+            "sous-entendez-vous"
+          ],
+          "why": "With vous, the ending is -ez.",
+          "itemId": "sous-entendre"
+        },
+        {
+          "id": "c1-u05-l4-e33",
+          "type": "fillGap",
+          "prompt": "C'est une ___, mais elle change tout.",
+          "answer": "nuance",
+          "options": [
+            "rigueur",
+            "nuance",
+            "sorte"
+          ],
+          "itemId": "une-nuance"
+        },
+        {
+          "id": "c1-u05-l4-e34",
+          "type": "translate",
+          "english": "The room was virtually empty.",
+          "answer": "La salle était quasiment vide.",
+          "itemId": "quasiment"
+        },
+        {
+          "id": "c1-u05-l4-e35",
+          "type": "buildSentence",
+          "english": "We are far from having understood everything. (use nous)",
+          "tiles": [
+            "compris",
+            "loin",
+            "d'avoir",
+            "nous",
+            "sommes",
+            "tout"
+          ],
+          "answer": "Nous sommes loin d'avoir tout compris.",
+          "itemId": "loin-de"
+        },
+        {
+          "id": "c1-u05-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Le médecin a été catégoriques : pas de sport !",
+          "answer": "Le médecin a été catégorique : pas de sport !",
+          "options": [
+            "catégorique",
+            "catégories",
+            "catégorie"
+          ],
+          "why": "One doctor: catégorique, with no s. It sounds the same.",
+          "itemId": "categorique"
+        },
+        {
+          "id": "c1-u05-l4-e37",
+          "type": "fillGap",
+          "prompt": "Ce médicament ___ la douleur, mais ne la supprime pas.",
+          "answer": "atténue",
+          "options": [
+            "guérit",
+            "exagère",
+            "atténue"
+          ],
+          "itemId": "attenuer"
+        },
+        {
+          "id": "c1-u05-l4-e38",
+          "type": "buildSentence",
+          "english": "This isn't a novel, strictly speaking, but a long letter.",
+          "tiles": [
+            "proprement",
+            "roman",
+            "une",
+            "parler",
+            "lettre",
+            "ce",
+            "mais",
+            "longue",
+            "un",
+            "à",
+            "n'est",
+            "pas"
+          ],
+          "answer": "Ce n'est pas un roman à proprement parler, mais une longue lettre.",
+          "alsoCorrect": [
+            "Ce n'est pas, à proprement parler, un roman, mais une longue lettre."
+          ],
+          "itemId": "a-proprement-parler"
+        },
+        {
+          "id": "c1-u05-l4-e39",
+          "type": "translate",
+          "english": "He's a brother to me, in a way. (use c'est)",
+          "answer": "C'est en quelque sorte mon frère.",
+          "alsoCorrect": [
+            "C'est mon frère, en quelque sorte."
+          ],
+          "itemId": "en-quelque-sorte"
+        },
+        {
+          "id": "c1-u05-l4-e40",
+          "type": "dictation",
+          "answer": "C'est rare, voire unique.",
+          "itemId": "voire",
+          "audio": "assets/audio/c1/u05/cest_rare_voire_unique.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Que sous-entendez-vous ?",
+          "itemId": "sous-entendre",
+          "audio": "assets/audio/c1/u05/que_sous_entendez_vous.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e42",
+          "type": "sayIt",
+          "english": "It's difficult, or even impossible.",
+          "answer": "C'est difficile, voire impossible.",
+          "itemId": "voire"
+        },
+        {
+          "id": "c1-u05-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a une nuance entre les deux mots.",
+          "itemId": "une-nuance",
+          "audio": "assets/audio/c1/u05/il_y_a_une_nuance_entre_les_deux_mots.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e44",
+          "type": "sayIt",
+          "english": "She's far from stupid.",
+          "answer": "Elle est loin d'être bête.",
+          "itemId": "loin-de"
+        },
+        {
+          "id": "c1-u05-l4-e45",
+          "type": "sayIt",
+          "english": "The doctor is adamant.",
+          "answer": "Le médecin est catégorique.",
+          "alsoCorrect": [
+            "La médecin est catégorique."
+          ],
+          "itemId": "categorique"
+        },
+        {
+          "id": "c1-u05-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je comprends, sans pour autant approuver.",
+          "itemId": "sans-pour-autant",
+          "audio": "assets/audio/c1/u05/je_comprends_sans_pour_autant_approuver.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e47",
+          "type": "sayIt",
+          "english": "He softened his criticism.",
+          "answer": "Il a atténué sa critique.",
+          "itemId": "attenuer"
+        },
+        {
+          "id": "c1-u05-l4-e48",
+          "type": "sayIt",
+          "english": "A friend's cooking was awful. Tell them honestly, but gently, with three nuances.",
+          "answer": "C'était en quelque sorte… Pas mauvais à proprement parler… voire…",
+          "itemId": "en-quelque-sorte"
+        },
+        {
+          "id": "c1-u05-l4-e49",
+          "type": "dictation",
+          "answer": "J'ai quasiment fini.",
+          "itemId": "quasiment",
+          "audio": "assets/audio/c1/u05/jai_quasiment_fini.mp3"
+        },
+        {
+          "id": "c1-u05-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'est plein de sous-entendus, ce message !\" What is in the message?",
+          "answer": "Hidden meanings",
+          "options": [
+            "Good news",
+            "Spelling mistakes",
+            "Hidden meanings"
+          ],
+          "itemId": "sous-entendre"
+        },
+        {
+          "id": "c1-u05-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une nuance": "A subtle difference",
+            "Sous-entendre": "To imply",
+            "Sans pour autant": "Without necessarily",
+            "Voire": "Or even",
+            "En quelque sorte": "In a way",
+            "Loin de": "Far from",
+            "À proprement parler": "Strictly speaking",
+            "Atténuer": "To soften"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u05-l5",
+      "title": "The co-owners' meeting",
+      "outcome": "You can negotiate with nuance and get a clear answer.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u05-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Concéder": "To grant, to concede",
+            "En convenir": "To admit it",
+            "Têtu": "Stubborn",
+            "Supposer": "To suppose",
+            "Atténuer": "To soften",
+            "Sous-entendre": "To imply",
+            "Mettre en doute": "To cast doubt on",
+            "Catégorique": "Adamant"
+          }
+        },
+        {
+          "id": "c1-u05-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame Lefort admit?",
+          "french": "Le toit est vieux, j'en conviens. Encore que… il a toujours été vieux !",
+          "answer": "The roof is old",
+          "options": [
+            "The roof is old",
+            "The roof is new",
+            "She has no money"
+          ],
+          "itemId": "en-convenir",
+          "audio": "assets/audio/c1/u05/le_toit_est_vieux_jen_conviens_encore_que_il_a_toujours_ete_vieux.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e3",
+          "type": "buildSentence",
+          "english": "I grant you that it's expensive; the fact remains that it's raining in my flat. (polite, use concéder)",
+          "tiles": [
+            "qu'il",
+            "je",
+            "cher",
+            "mon",
+            "dans",
+            "il",
+            "appartement",
+            "n'empêche",
+            "concède",
+            "que",
+            "pleut",
+            "c'est",
+            "vous"
+          ],
+          "answer": "Je vous concède que c'est cher ; il n'empêche qu'il pleut dans mon appartement.",
+          "itemId": "il-nempeche-que"
+        },
+        {
+          "id": "c1-u05-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Quoiqu'il est vieux, ce toit reste solide.",
+          "answer": "Quoiqu'il soit vieux, ce toit reste solide.",
+          "options": [
+            "sera",
+            "sois",
+            "soit"
+          ],
+          "why": "After quoique, the subjunctive: il soit.",
+          "itemId": "quoique"
+        },
+        {
+          "id": "c1-u05-l5-e5",
+          "type": "fillGap",
+          "prompt": "Il faut agir maintenant, ___ à emprunter.",
+          "answer": "quitte",
+          "options": [
+            "force",
+            "quitte",
+            "faute"
+          ],
+          "itemId": "quitte-a"
+        },
+        {
+          "id": "c1-u05-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"À la rigueur, on pourrait réparer un petit bout…\" says Monsieur Petit. How keen is he?",
+          "answer": "Not very",
+          "options": [
+            "He refuses",
+            "Very",
+            "Not very"
+          ],
+          "itemId": "a-la-rigueur"
+        },
+        {
+          "id": "c1-u05-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Étant donné que": "Given that",
+            "D'où": "Hence",
+            "À force de": "By dint of",
+            "Du moment que": "As long as",
+            "En vue de": "With a view to",
+            "En dépit de": "In spite of",
+            "À tel point que": "So much so that"
+          }
+        },
+        {
+          "id": "c1-u05-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why does the president insist?",
+          "french": "L'eau est entrée au cinquième étage, à tel point que le plafond est tombé !",
+          "answer": "A ceiling fell",
+          "options": [
+            "The lift broke",
+            "The roof was stolen",
+            "A ceiling fell"
+          ],
+          "itemId": "a-tel-point-que",
+          "audio": "assets/audio/c1/u05/leau_est_entree_au_cinquieme_etage_a_tel_point_que_le_plafond_est.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e9",
+          "type": "fillGap",
+          "prompt": "Il y a une fuite, ___ ces taches sur le mur.",
+          "answer": "d'où",
+          "options": [
+            "d'où",
+            "quoique",
+            "voire"
+          ],
+          "itemId": "dou"
+        },
+        {
+          "id": "c1-u05-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "À force de réparer,": "on paie deux fois.",
+            "Du moment que je dors au sec,": "tout me va.",
+            "Nous économisons": "en vue des travaux.",
+            "Il a refusé": "en dépit de nos conseils."
+          },
+          "itemId": "a-force-de"
+        },
+        {
+          "id": "c1-u05-l5-e11",
+          "type": "buildSentence",
+          "english": "Given that everybody is here, let's vote. (use votons)",
+          "tiles": [
+            "que",
+            "étant",
+            "donné",
+            "là",
+            "votons",
+            "monde",
+            "le",
+            "est",
+            "tout"
+          ],
+          "answer": "Étant donné que tout le monde est là, votons.",
+          "alsoCorrect": [
+            "Votons, étant donné que tout le monde est là."
+          ],
+          "itemId": "etant-donne-que"
+        },
+        {
+          "id": "c1-u05-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Pour peu que chacun paie sa part, c'est possibles.",
+          "answer": "Pour peu que chacun paie sa part, c'est possible.",
+          "options": [
+            "possible",
+            "passible",
+            "possiblement"
+          ],
+          "why": "C'est with an adjective: always masculine singular. It sounds the same.",
+          "itemId": "pour-peu-que"
+        },
+        {
+          "id": "c1-u05-l5-e13",
+          "type": "translate",
+          "english": "As long as everybody pays, it's fine. (use ça va)",
+          "answer": "Du moment que tout le monde paie, ça va.",
+          "alsoCorrect": [
+            "Ça va, du moment que tout le monde paie."
+          ],
+          "itemId": "du-moment-que"
+        },
+        {
+          "id": "c1-u05-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame Lefort hint at?",
+          "french": "Votre beau-frère est couvreur, je crois ? Quelle heureuse coïncidence…",
+          "answer": "You'd profit from the job",
+          "options": [
+            "Her brother is a roofer",
+            "You'd profit from the job",
+            "The price is fair"
+          ],
+          "itemId": "sous-entendre",
+          "audio": "assets/audio/c1/u05/votre_beau_frere_est_couvreur_je_crois_quelle_heureuse_coincidence.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "You answer: \"Que sous-entendez-vous ? Mon beau-frère est boulanger !\" Then she says \"Soi-disant…\" What does she mean?",
+          "answer": "She doesn't believe you",
+          "options": [
+            "She's sorry",
+            "She doesn't believe you",
+            "She's hungry"
+          ],
+          "itemId": "soi-disant"
+        },
+        {
+          "id": "c1-u05-l5-e16",
+          "type": "fillGap",
+          "prompt": "Je ne mets pas en ___ votre honnêteté, mais demandons trois devis.",
+          "answer": "doute",
+          "options": [
+            "vue",
+            "dépit",
+            "doute"
+          ],
+          "itemId": "mettre-en-doute"
+        },
+        {
+          "id": "c1-u05-l5-e17",
+          "type": "buildSentence",
+          "english": "As far as I know, the work will take two months at the very most.",
+          "tiles": [
+            "travaux",
+            "tout",
+            "dureront",
+            "connaissance",
+            "les",
+            "ma",
+            "à",
+            "au",
+            "plus",
+            "deux",
+            "mois"
+          ],
+          "answer": "À ma connaissance, les travaux dureront deux mois tout au plus.",
+          "alsoCorrect": [
+            "À ma connaissance, les travaux dureront tout au plus deux mois."
+          ],
+          "itemId": "tout-au-plus"
+        },
+        {
+          "id": "c1-u05-l5-e18",
+          "type": "match",
+          "prompt": "From sure to unsure. Match.",
+          "pairs": {
+            "100 %": "à coup sûr",
+            "80 %": "vraisemblablement",
+            "50 %": "il semblerait que",
+            "5 %": "si tant est que"
+          },
+          "itemId": "a-coup-sur"
+        },
+        {
+          "id": "c1-u05-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il semblerait que le prix peut baisser.",
+          "answer": "Il semblerait que le prix puisse baisser.",
+          "options": [
+            "pourra",
+            "puisse",
+            "pouvait"
+          ],
+          "why": "After il semblerait que, the subjunctive: il puisse.",
+          "itemId": "il-semblerait-que"
+        },
+        {
+          "id": "c1-u05-l5-e20",
+          "type": "translate",
+          "english": "In all likelihood, it will be expensive. (use ce sera)",
+          "answer": "Ce sera vraisemblablement cher.",
+          "alsoCorrect": [
+            "Vraisemblablement, ce sera cher."
+          ],
+          "itemId": "vraisemblablement"
+        },
+        {
+          "id": "c1-u05-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is the deal?",
+          "french": "Commençons par le côté nord, de sorte que chacun puisse payer en deux fois.",
+          "answer": "Work in two stages",
+          "options": [
+            "Work in two stages",
+            "No work at all",
+            "One big payment"
+          ],
+          "itemId": "de-sorte-que",
+          "audio": "assets/audio/c1/u05/commencons_par_le_cote_nord_de_sorte_que_chacun_puisse_payer_en_deux.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Quasiment tout": "presque rien",
+            "Catégorique": "qui hésite",
+            "Têtu": "qui change d'avis",
+            "Atténuer": "exagérer"
+          },
+          "itemId": "quasiment"
+        },
+        {
+          "id": "c1-u05-l5-e23",
+          "type": "fillGap",
+          "prompt": "C'est un bon début, ___ une bonne solution.",
+          "answer": "voire",
+          "options": [
+            "voire",
+            "loin",
+            "quitte"
+          ],
+          "itemId": "voire"
+        },
+        {
+          "id": "c1-u05-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "À peu près",
+            "Loin de",
+            "Presque",
+            "Quasiment"
+          ],
+          "answer": "Loin de",
+          "why": "The others mean \"nearly\".",
+          "itemId": "loin-de"
+        },
+        {
+          "id": "c1-u05-l5-e25",
+          "type": "buildSentence",
+          "english": "I understand her fears, without necessarily sharing them.",
+          "tiles": [
+            "pour",
+            "je",
+            "sans",
+            "comprends",
+            "ses",
+            "les",
+            "craintes",
+            "partager",
+            "autant"
+          ],
+          "answer": "Je comprends ses craintes, sans pour autant les partager.",
+          "itemId": "sans-pour-autant"
+        },
+        {
+          "id": "c1-u05-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Répondez-nous ce soir, faute de quoi nous voterons sans vous.\" What is Madame Lefort told?",
+          "answer": "Decide now",
+          "options": [
+            "Decide now",
+            "Go home",
+            "Take your time"
+          ],
+          "itemId": "faute-de-quoi"
+        },
+        {
+          "id": "c1-u05-l5-e27",
+          "type": "dictation",
+          "answer": "Quand bien même je serais seule, je voterais non.",
+          "itemId": "quand-bien-meme",
+          "audio": "assets/audio/c1/u05/quand_bien_meme_je_serais_seule_je_voterais_non.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À ma connaissance, personne n'est contre.",
+          "itemId": "a-ma-connaissance",
+          "audio": "assets/audio/c1/u05/a_ma_connaissance_personne_nest_contre.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e29",
+          "type": "sayIt",
+          "english": "She's stubborn, but she's far from stupid.",
+          "answer": "Elle est têtue, mais elle est loin d'être bête.",
+          "alsoCorrect": [
+            "Elle est têtue, mais loin d'être bête."
+          ],
+          "itemId": "tetu"
+        },
+        {
+          "id": "c1-u05-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Dites un mot, ne serait-ce que « peut-être ».",
+          "itemId": "ne-serait-ce-que",
+          "audio": "assets/audio/c1/u05/dites_un_mot_ne_serait_ce_que_peut_etre.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e31",
+          "type": "sayIt",
+          "english": "There's a subtle difference between the two.",
+          "answer": "Il y a une nuance entre les deux.",
+          "itemId": "une-nuance"
+        },
+        {
+          "id": "c1-u05-l5-e32",
+          "type": "sayIt",
+          "english": "I grant you that point. (polite)",
+          "answer": "Je vous concède ce point.",
+          "itemId": "conceder"
+        },
+        {
+          "id": "c1-u05-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce n'est pas un oui à proprement parler.",
+          "itemId": "a-proprement-parler",
+          "audio": "assets/audio/c1/u05/ce_nest_pas_un_oui_a_proprement_parler.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e34",
+          "type": "sayIt",
+          "english": "He refused on the pretext that it was late.",
+          "answer": "Il a refusé sous prétexte qu'il était tard.",
+          "alsoCorrect": [
+            "Il a refusé sous prétexte que c'était tard."
+          ],
+          "itemId": "sous-pretexte-que"
+        },
+        {
+          "id": "c1-u05-l5-e35",
+          "type": "sayIt",
+          "english": "It's in a way a victory. (use c'est)",
+          "answer": "C'est en quelque sorte une victoire.",
+          "alsoCorrect": [
+            "C'est une victoire, en quelque sorte."
+          ],
+          "itemId": "en-quelque-sorte"
+        },
+        {
+          "id": "c1-u05-l5-e36",
+          "type": "sayIt",
+          "english": "Your turn: tell a friend how the meeting went, what you conceded, and what you got.",
+          "answer": "J'ai concédé que… Il n'empêche que… Vraisemblablement, …",
+          "itemId": "encore-que"
+        },
+        {
+          "id": "c1-u05-l5-e37",
+          "type": "dictation",
+          "answer": "On votera, si tant est qu'elle se décide.",
+          "itemId": "si-tant-est-que",
+          "audio": "assets/audio/c1/u05/on_votera_si_tant_est_quelle_se_decide.mp3"
+        },
+        {
+          "id": "c1-u05-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Madame Lefort raises her hand: \"D'accord. Quoique…\" The whole room answers \"MADAME LEFORT !\" What did they fear?",
+          "answer": "Another \"but\"",
+          "options": [
+            "The rain",
+            "Another \"but\"",
+            "A flat yes"
+          ],
+          "itemId": "categorique"
+        },
+        {
+          "id": "c1-u05-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Quand bien même": "Even if",
+            "Pour peu que": "If only… even a little",
+            "De sorte que": "So that",
+            "En vue de": "With a view to",
+            "En dépit de": "In spite of",
+            "Ne serait-ce que": "Even just",
+            "Supposer": "To suppose",
+            "Encore que": "Mind you"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u05-rp",
+    "title": "The co-owners' meeting",
+    "setting": "The yearly meeting of your building in Lille. The question: should the roof be redone now, for forty thousand euros?",
+    "aiRole": "Madame Lefort, a neighbour who agrees with everything, \"but\"… and never says yes or no",
+    "learnerGoal": "Concede one of her points, stay firm on another, show how sure you are, and get a clear answer out of her.",
+    "openingLine": "Oh, moi, je ne suis pas contre, hein. Quoique… Quarante mille euros, tout de même. Vous en pensez quoi, vous ?",
+    "targetPhrases": [
+      "Quoique…",
+      "Il n'empêche que…",
+      "À ma connaissance, …",
+      "Vous sous-entendez que… ?",
+      "Sans pour autant…"
+    ],
+    "maxTurns": 8
+  }
+}

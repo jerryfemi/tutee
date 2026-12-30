@@ -27,6 +27,9 @@ MOST_TOGETHER = 12
 # How closely the model keeps to the voice. The makers' own setting.
 LIKENESS = 2.0
 
+# More loud noise than this after the last word is a clank, not an "s".
+MOST_NOISE_SECONDS = 0.23
+
 # Kept after the last word, so its ending isn't cut. save_mp3.dart trims it.
 TAIL_SECONDS = 0.25
 
@@ -55,6 +58,109 @@ def without_clank(samples, rate):
     return samples[: end * step]
 
 
+def without_noise(samples, rate):
+    """The line without the rumble under the voice and the breath around words.
+
+    After each sound the breath fades out quickly, to near silence. Levels are in dB below the loudest moment of the line.
+    """
+    margin = np.zeros(rate // 5)
+    line = np.concatenate([margin, samples, margin])
+
+    # Nothing in his voice is this low, so it is only rumble.
+    waves = np.fft.rfft(line)
+    pitch = np.fft.rfftfreq(len(line), 1 / rate)
+    line = np.fft.irfft(waves * np.clip((pitch - 50) / 30, 0, 1), len(line))
+
+    # How loud and how bright the sound is, every 10 ms.
+    step = rate // 100
+    count = len(line) // step - 1
+    parts = np.stack([line[i * step : (i + 2) * step] for i in range(count)])
+    loud = 20 * np.log10(np.sqrt((parts**2).mean(axis=1)) + 1e-7)
+    loud -= loud.max()
+    power = np.abs(np.fft.rfft(parts * np.hanning(2 * step), axis=1)) ** 2
+    power += 1e-12
+    tones = np.fft.rfftfreq(2 * step, 1 / rate)
+    bright = (power * tones).sum(axis=1) / power.sum(axis=1)
+
+    # Vowels are loud, "s" and "f" are bright, and a fading voice is dark.
+    # Breath is quiet and in between.
+    speech = (
+        (loud > -22)
+        | ((loud > -38) & (bright > 4200))
+        | ((loud > -34) & (bright < 700))
+    )
+    # Quieter by this many dB: 40 is near silence.
+    softer = np.full(count, 40.0)
+
+    def let_through(first, after, whole, slope):
+        """Keeps [whole] steps after [first], then fades by [slope] dB a step."""
+        for i in range(first, min(count, first + after)):
+            softer[i] = min(softer[i], max(0, i - first - whole) * slope)
+
+    last = -100
+    for i in range(count):
+        if speech[i]:
+            # A "k", "p" or "t" that starts a word is a soft puff of up to
+            # 80 ms before the vowel.
+            first = i
+            while first > max(0, i - 8) and loud[first - 1] > -36:
+                first -= 1
+            softer[max(0, min(first - 1, i - 3)) : i + 1] = 0
+            let_through(i, 14, 4, 4)
+            last = i
+        elif (
+            loud[i] > -34
+            and i - last <= 22
+            and loud[max(0, i - 3) : i].min(initial=0) < loud[i] - 14
+        ):
+            # The small burst that ends a "t", "k" or "p".
+            softer[max(0, i - 1) : i + 1] = 0
+            let_through(i, 10, 3, 5)
+
+    # Smoothed over 50 ms, so nothing clicks.
+    softer = np.convolve(np.pad(softer, 2, "edge"), np.ones(5) / 5, "valid")
+    times = np.arange(1, count + 1) * step
+    softer_now = np.interp(np.arange(len(line)), times, softer)
+    line *= 10 ** (-softer_now / 20)
+    kept = np.flatnonzero(softer < 30)
+    return line[kept[0] * step : (kept[-1] + 3) * step]
+
+
+def loud_noise_after_voice(samples, rate):
+    """Seconds of loud noise after the last sound his voice makes.
+
+    The model sometimes adds a burst of noise right after the last word, as
+    loud as the word itself. A final "s" is noise too, but shorter.
+    """
+    step, size = rate // 200, rate // 33
+    count = (len(samples) - size) // step
+    window = np.hanning(size)
+    # How much a window alone resembles its shifted self, to compare with.
+    alone = np.fft.irfft(np.abs(np.fft.rfft(window, 2048)) ** 2)
+    shortest, longest = rate // 400, rate // 73  # 73 to 400 Hz
+    loud = np.full(count, -100.0)
+    hum = np.zeros(count)
+    deep = np.zeros(count)
+    low = np.fft.rfftfreq(2048, 1 / rate) < 900
+    for i in range(count):
+        part = samples[i * step : i * step + size]
+        part = part - part.mean()
+        loud[i] = 10 * np.log10((part**2).mean() + 1e-10)
+        power = np.abs(np.fft.rfft(part * window, 2048)) ** 2
+        deep[i] = power[low].sum() / (power.sum() + 1e-12)
+        same = np.fft.irfft(power)
+        repeats = same[shortest:longest] / alone[shortest:longest]
+        hum[i] = (repeats * alone[0] / (same[0] + 1e-12)).max()
+    loud -= loud.max()
+    voice = (hum > 0.7) & (loud > -34) & (deep > 0.2)
+    # Noise can pass for a voice, but not for 40 ms in a row.
+    steady = np.flatnonzero(np.convolve(voice, np.ones(8), "valid") == 8)
+    if not len(steady):
+        return len(samples) / rate
+    after = loud[steady[-1] + 11 :]
+    return (after > -24).sum() * step / rate
+
+
 def say(tts, voice, lines):
     """The sound of each line."""
     scripts = [tts.prepare_script([line], padding_between=1) for line in lines]
@@ -72,7 +178,7 @@ def say(tts, voice, lines):
             sys.exit(f'No end found for "{line}". Run it again.')
         seconds = (end + 1) / tts.mimi.frame_rate + TAIL_SECONDS
         line_sound = np.clip(samples[: int(seconds * rate)], -1, 1)
-        yield without_clank(line_sound, rate), rate
+        yield without_noise(without_clank(line_sound, rate), rate), rate
 
 
 def main():
@@ -94,6 +200,8 @@ def main():
         group = lines[first : first + MOST_TOGETHER]
         for i, (samples, rate) in enumerate(say(tts, voice, group), first):
             soundfile.write(f"{job['out']}/{i}.wav", samples, rate)
+            if loud_noise_after_voice(samples, rate) > MOST_NOISE_SECONDS:
+                print(f'Noise after "{lines[i]}": use --take.', file=sys.stderr)
 
 
 main()

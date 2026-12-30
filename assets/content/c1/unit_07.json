@@ -1,0 +1,3050 @@
+{
+  "id": "c1-u07",
+  "level": "C1",
+  "number": 7,
+  "title": "Speeches and meetings",
+  "summary": "Run a meeting, get a decision, give a short speech, and raise a glass to someone.",
+  "goals": [
+    "Open, run and close a meeting",
+    "Get a group to decide, and deal with disagreement",
+    "Give a short speech without notes",
+    "Pay tribute to somebody and propose a toast",
+    "Save the day when something goes wrong"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u07-l1",
+      "title": "On the agenda",
+      "topic": "Running a meeting",
+      "outcome": "You can call, open and close a meeting.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "convoquer",
+          "type": "word",
+          "french": "Convoquer",
+          "english": "To summon / To call (a meeting)",
+          "verb": "convoquer",
+          "pronunciation": "kohn-vo-KAY",
+          "audio": "assets/audio/c1/u07/convoquer.mp3",
+          "note": "Une convocation: the official letter that tells you to come.",
+          "exampleFrench": "Le directeur m'a convoquée.",
+          "exampleEnglish": "The director has summoned me."
+        },
+        {
+          "id": "lordre-du-jour",
+          "type": "phrase",
+          "french": "L'ordre du jour",
+          "english": "The agenda",
+          "pronunciation": "lordr dew ZHOOR",
+          "audio": "assets/audio/c1/u07/lordre_du_jour.mp3",
+          "note": "Un agenda in French is a diary!",
+          "exampleFrench": "Voici l'ordre du jour.",
+          "exampleEnglish": "Here is the agenda."
+        },
+        {
+          "id": "un-compte-rendu",
+          "type": "word",
+          "french": "Un compte rendu",
+          "english": "Minutes / A report",
+          "pronunciation": "uhn kohnt rahn-DEW",
+          "audio": "assets/audio/c1/u07/un_compte_rendu.mp3",
+          "note": "What was said and decided, sent round afterwards.",
+          "exampleFrench": "Qui fait le compte rendu ?",
+          "exampleEnglish": "Who's writing the minutes?"
+        },
+        {
+          "id": "presider",
+          "type": "word",
+          "french": "Présider",
+          "english": "To chair",
+          "verb": "présider",
+          "pronunciation": "pray-zee-DAY",
+          "audio": "assets/audio/c1/u07/presider.mp3",
+          "note": "A meeting, a jury, a club. Le président does it.",
+          "exampleFrench": "C'est elle qui préside la réunion.",
+          "exampleEnglish": "She's the one chairing the meeting."
+        },
+        {
+          "id": "faire-le-point",
+          "type": "phrase",
+          "french": "Faire le point",
+          "english": "To take stock",
+          "verb": "faire",
+          "pronunciation": "fehr luh PWAN",
+          "audio": "assets/audio/c1/u07/faire_le_point.mp3",
+          "note": "From sailors, who work out where the ship is.",
+          "exampleFrench": "Faisons le point.",
+          "exampleEnglish": "Let's take stock."
+        },
+        {
+          "id": "un-tour-de-table",
+          "type": "phrase",
+          "french": "Un tour de table",
+          "english": "Going round the table",
+          "pronunciation": "uhn toor duh TABL",
+          "audio": "assets/audio/c1/u07/un_tour_de_table.mp3",
+          "note": "Everyone says a few words in turn. Also raising money from investors.",
+          "exampleFrench": "Commençons par un tour de table.",
+          "exampleEnglish": "Let's start by going round the table."
+        },
+        {
+          "id": "reporter",
+          "type": "word",
+          "french": "Reporter",
+          "english": "To postpone",
+          "verb": "reporter",
+          "pronunciation": "ruh-por-TAY",
+          "audio": "assets/audio/c1/u07/reporter.mp3",
+          "note": "A false friend: a journalist is un reporter, said \"ruh-por-TEHR\".",
+          "exampleFrench": "La réunion est reportée à jeudi.",
+          "exampleEnglish": "The meeting is postponed to Thursday."
+        },
+        {
+          "id": "etre-excuse",
+          "type": "word",
+          "french": "Excusé",
+          "english": "Sending apologies",
+          "pronunciation": "eks-kew-ZAY",
+          "audio": "assets/audio/c1/u07/excuse.mp3",
+          "note": "Absent, and polite enough to have said so. Written in the minutes.",
+          "exampleFrench": "Madame Roy est excusée.",
+          "exampleEnglish": "Madame Roy sends her apologies."
+        },
+        {
+          "id": "le-temps-de-parole",
+          "type": "phrase",
+          "french": "Le temps de parole",
+          "english": "Speaking time",
+          "pronunciation": "luh tahn duh pa-ROL",
+          "audio": "assets/audio/c1/u07/le_temps_de_parole.mp3",
+          "note": "Counted to the second in election debates.",
+          "exampleFrench": "Respectez votre temps de parole.",
+          "exampleEnglish": "Keep to your speaking time."
+        },
+        {
+          "id": "lever-la-seance",
+          "type": "phrase",
+          "french": "Lever la séance",
+          "english": "To close the meeting",
+          "verb": "lever",
+          "pronunciation": "luh-vay la say-AHNSS",
+          "audio": "assets/audio/c1/u07/lever_la_seance.mp3",
+          "note": "Une séance is also a film showing.",
+          "exampleFrench": "La séance est levée !",
+          "exampleEnglish": "The meeting is closed!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u07-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Du coup": "So, as a result",
+            "En gros": "Roughly",
+            "Saisir": "To catch, to grasp",
+            "Décrocher": "To lose the thread",
+            "Prendre la parole": "To speak in public",
+            "Un compromis": "A compromise"
+          }
+        },
+        {
+          "id": "c1-u07-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the listener do?",
+          "french": "Le conférencier lisait ses notes d'une voix plate. J'ai décroché au bout de trois minutes.",
+          "answer": "Stopped listening",
+          "options": [
+            "Asked a question",
+            "Took notes",
+            "Stopped listening"
+          ],
+          "itemId": "decrocher",
+          "audio": "assets/audio/c1/u07/le_conferencier_lisait_ses_notes_dune_voix_plate_jai_decroche_au_bout.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e3",
+          "type": "fillGap",
+          "prompt": "Pardon, je n'ai pas ___ votre nom.",
+          "answer": "saisi",
+          "options": [
+            "avalé",
+            "ralenti",
+            "saisi"
+          ],
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u07-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Vous êtes convoqué chez le directeur demain à neuf heures.\" What must you do?",
+          "answer": "Go and see the director",
+          "options": [
+            "Stay at home",
+            "Go and see the director",
+            "Call a friend"
+          ],
+          "itemId": "convoquer"
+        },
+        {
+          "id": "c1-u07-l1-e5",
+          "type": "wordCard",
+          "itemId": "convoquer"
+        },
+        {
+          "id": "c1-u07-l1-e6",
+          "type": "shadowing",
+          "french": "Convoquer",
+          "itemId": "convoquer",
+          "audio": "assets/audio/c1/u07/convoquer.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e7",
+          "type": "wordCard",
+          "itemId": "lordre-du-jour"
+        },
+        {
+          "id": "c1-u07-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-compte-rendu"
+        },
+        {
+          "id": "c1-u07-l1-e9",
+          "type": "shadowing",
+          "french": "Un compte rendu",
+          "itemId": "un-compte-rendu",
+          "audio": "assets/audio/c1/u07/un_compte_rendu.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e10",
+          "type": "wordCard",
+          "itemId": "presider"
+        },
+        {
+          "id": "c1-u07-l1-e11",
+          "type": "wordCard",
+          "itemId": "faire-le-point"
+        },
+        {
+          "id": "c1-u07-l1-e12",
+          "type": "shadowing",
+          "french": "Faire le point",
+          "itemId": "faire-le-point",
+          "audio": "assets/audio/c1/u07/faire_le_point.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e13",
+          "type": "wordCard",
+          "itemId": "un-tour-de-table"
+        },
+        {
+          "id": "c1-u07-l1-e14",
+          "type": "wordCard",
+          "itemId": "reporter"
+        },
+        {
+          "id": "c1-u07-l1-e15",
+          "type": "shadowing",
+          "french": "Reporter",
+          "itemId": "reporter",
+          "audio": "assets/audio/c1/u07/reporter.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e16",
+          "type": "wordCard",
+          "itemId": "etre-excuse"
+        },
+        {
+          "id": "c1-u07-l1-e17",
+          "type": "wordCard",
+          "itemId": "le-temps-de-parole"
+        },
+        {
+          "id": "c1-u07-l1-e18",
+          "type": "shadowing",
+          "french": "Le temps de parole",
+          "itemId": "le-temps-de-parole",
+          "audio": "assets/audio/c1/u07/le_temps_de_parole.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e19",
+          "type": "wordCard",
+          "itemId": "lever-la-seance"
+        },
+        {
+          "id": "c1-u07-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "When is the meeting now?",
+          "french": "Trop de monde est malade : la réunion de mardi est reportée au lundi suivant.",
+          "answer": "The following Monday",
+          "options": [
+            "The following Monday",
+            "Tuesday",
+            "Cancelled"
+          ],
+          "itemId": "reporter",
+          "audio": "assets/audio/c1/u07/trop_de_monde_est_malade_la_reunion_de_mardi_est_reportee_au_lundi.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Convoquer": "To summon",
+            "L'ordre du jour": "The agenda",
+            "Un compte rendu": "Minutes",
+            "Présider": "To chair",
+            "Faire le point": "To take stock"
+          }
+        },
+        {
+          "id": "c1-u07-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "The chair says \"Chacun se présente en deux mots, en commençant par la gauche.\" What is it?",
+          "answer": "Un tour de table",
+          "options": [
+            "Un compte rendu",
+            "Un tour de table",
+            "Une convocation"
+          ],
+          "itemId": "un-tour-de-table"
+        },
+        {
+          "id": "c1-u07-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong?",
+          "french": "Monsieur Blin, vous aviez trois minutes, vous en êtes à douze. Respectez votre temps de parole !",
+          "answer": "He talks too long",
+          "options": [
+            "He's silent",
+            "He's late",
+            "He talks too long"
+          ],
+          "itemId": "le-temps-de-parole",
+          "audio": "assets/audio/c1/u07/monsieur_blin_vous_aviez_trois_minutes_vous_en_etes_a_douze_respectez.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "In the minutes: \"Excusés : Mme Roy, M. Petit.\" What do you know about them?",
+          "answer": "They couldn't come",
+          "options": [
+            "They arrived first",
+            "They couldn't come",
+            "They said sorry for a mistake"
+          ],
+          "itemId": "etre-excuse"
+        },
+        {
+          "id": "c1-u07-l1-e25",
+          "type": "match",
+          "prompt": "Put the meeting in order. Match.",
+          "pairs": {
+            "1": "la convocation",
+            "2": "le tour de table",
+            "3": "l'ordre du jour, point par point",
+            "4": "la séance est levée"
+          },
+          "itemId": "lever-la-seance"
+        },
+        {
+          "id": "c1-u07-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is the first item?",
+          "french": "Le premier point à l'ordre du jour, c'est la cantine. Le second, les vacances.",
+          "answer": "The canteen",
+          "options": [
+            "The day's date",
+            "The holidays",
+            "The canteen"
+          ],
+          "itemId": "lordre-du-jour",
+          "audio": "assets/audio/c1/u07/le_premier_point_a_lordre_du_jour_cest_la_cantine_le_second_les.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Présider",
+            "Un compte rendu",
+            "Convoquer",
+            "Reporter"
+          ],
+          "answer": "Un compte rendu",
+          "why": "The others are verbs.",
+          "itemId": "un-compte-rendu"
+        },
+        {
+          "id": "c1-u07-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Où en sommes-nous ? Qu'est-ce qui est fait, qu'est-ce qui reste à faire ?\" What does the boss want?",
+          "answer": "Faire le point",
+          "options": [
+            "Prendre un verre",
+            "Lever la séance",
+            "Faire le point"
+          ],
+          "itemId": "faire-le-point"
+        },
+        {
+          "id": "c1-u07-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Who is in charge today?",
+          "french": "Le maire est en voyage. C'est donc son adjointe qui préside le conseil ce soir.",
+          "answer": "The mayor's deputy",
+          "options": [
+            "Nobody",
+            "The mayor",
+            "The mayor's deputy"
+          ],
+          "itemId": "presider",
+          "audio": "assets/audio/c1/u07/le_maire_est_en_voyage_cest_donc_son_adjointe_qui_preside_le_conseil.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e30",
+          "type": "fillGap",
+          "prompt": "Faute de temps, ce point est ___ à la semaine prochaine.",
+          "answer": "reporté",
+          "options": [
+            "reporté",
+            "présidé",
+            "levé"
+          ],
+          "itemId": "reporter"
+        },
+        {
+          "id": "c1-u07-l1-e31",
+          "type": "buildSentence",
+          "english": "Who's writing the minutes of the meeting today?",
+          "tiles": [
+            "la",
+            "fait",
+            "compte",
+            "aujourd'hui",
+            "le",
+            "de",
+            "qui",
+            "rendu",
+            "réunion"
+          ],
+          "answer": "Qui fait le compte rendu de la réunion aujourd'hui ?",
+          "alsoCorrect": [
+            "Aujourd'hui, qui fait le compte rendu de la réunion ?"
+          ],
+          "itemId": "un-compte-rendu"
+        },
+        {
+          "id": "c1-u07-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "La séance est levé, merci à tous.",
+          "answer": "La séance est levée, merci à tous.",
+          "options": [
+            "levés",
+            "levée",
+            "lever"
+          ],
+          "why": "Séance is feminine: levée. It sounds the same.",
+          "itemId": "lever-la-seance"
+        },
+        {
+          "id": "c1-u07-l1-e33",
+          "type": "fillGap",
+          "prompt": "Ce n'est pas à l'___ du jour, on en parlera plus tard.",
+          "answer": "ordre",
+          "options": [
+            "point",
+            "heure",
+            "ordre"
+          ],
+          "itemId": "lordre-du-jour"
+        },
+        {
+          "id": "c1-u07-l1-e34",
+          "type": "translate",
+          "english": "Let's take stock. (use nous)",
+          "answer": "Faisons le point.",
+          "itemId": "faire-le-point"
+        },
+        {
+          "id": "c1-u07-l1-e35",
+          "type": "buildSentence",
+          "english": "She chairs the association with a lot of patience. (use présider)",
+          "tiles": [
+            "beaucoup",
+            "préside",
+            "patience",
+            "avec",
+            "elle",
+            "de",
+            "l'association"
+          ],
+          "answer": "Elle préside l'association avec beaucoup de patience.",
+          "itemId": "presider"
+        },
+        {
+          "id": "c1-u07-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils ont été convoqué par la police.",
+          "answer": "Ils ont été convoqués par la police.",
+          "options": [
+            "convoqués",
+            "convoquer",
+            "convoquent"
+          ],
+          "why": "Several people: convoqués. It sounds the same.",
+          "itemId": "convoquer"
+        },
+        {
+          "id": "c1-u07-l1-e37",
+          "type": "fillGap",
+          "prompt": "Chaque candidat a le même ___ de parole.",
+          "answer": "temps",
+          "options": [
+            "point",
+            "ordre",
+            "temps"
+          ],
+          "itemId": "le-temps-de-parole"
+        },
+        {
+          "id": "c1-u07-l1-e38",
+          "type": "buildSentence",
+          "english": "Let's start by going round the table, so that everybody can speak. (use nous)",
+          "tiles": [
+            "tout",
+            "pour",
+            "par",
+            "monde",
+            "le",
+            "parler",
+            "tour",
+            "table",
+            "que",
+            "un",
+            "commençons",
+            "de",
+            "puisse"
+          ],
+          "answer": "Commençons par un tour de table, pour que tout le monde puisse parler.",
+          "itemId": "un-tour-de-table"
+        },
+        {
+          "id": "c1-u07-l1-e39",
+          "type": "translate",
+          "english": "Madame Roy sends her apologies. (use excusée)",
+          "answer": "Madame Roy est excusée.",
+          "itemId": "etre-excuse"
+        },
+        {
+          "id": "c1-u07-l1-e40",
+          "type": "dictation",
+          "answer": "Le compte rendu sera envoyé demain.",
+          "itemId": "un-compte-rendu",
+          "audio": "assets/audio/c1/u07/le_compte_rendu_sera_envoye_demain.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Voici l'ordre du jour.",
+          "itemId": "lordre-du-jour",
+          "audio": "assets/audio/c1/u07/voici_lordre_du_jour.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e42",
+          "type": "sayIt",
+          "english": "The meeting is postponed to Thursday.",
+          "answer": "La réunion est reportée à jeudi.",
+          "alsoCorrect": [
+            "La réunion est reportée au jeudi."
+          ],
+          "itemId": "reporter"
+        },
+        {
+          "id": "c1-u07-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous propose de faire le point.",
+          "itemId": "faire-le-point",
+          "audio": "assets/audio/c1/u07/je_vous_propose_de_faire_le_point.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e44",
+          "type": "sayIt",
+          "english": "The meeting is closed! (use séance)",
+          "answer": "La séance est levée !",
+          "itemId": "lever-la-seance"
+        },
+        {
+          "id": "c1-u07-l1-e45",
+          "type": "sayIt",
+          "english": "Keep to your speaking time. (polite)",
+          "answer": "Respectez votre temps de parole.",
+          "itemId": "le-temps-de-parole"
+        },
+        {
+          "id": "c1-u07-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qui préside la réunion aujourd'hui ?",
+          "itemId": "presider",
+          "audio": "assets/audio/c1/u07/qui_preside_la_reunion_aujourdhui.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e47",
+          "type": "sayIt",
+          "english": "The director has summoned me.",
+          "answer": "Le directeur m'a convoqué.",
+          "alsoCorrect": [
+            "Le directeur m'a convoquée.",
+            "La directrice m'a convoqué.",
+            "La directrice m'a convoquée."
+          ],
+          "itemId": "convoquer"
+        },
+        {
+          "id": "c1-u07-l1-e48",
+          "type": "sayIt",
+          "english": "Open a meeting: greet people, say who's absent, give the agenda, and set the speaking time.",
+          "answer": "Bonjour à tous. … est excusé. L'ordre du jour : …",
+          "itemId": "etre-excuse"
+        },
+        {
+          "id": "c1-u07-l1-e49",
+          "type": "dictation",
+          "answer": "Commençons par un tour de table.",
+          "itemId": "un-tour-de-table",
+          "audio": "assets/audio/c1/u07/commencons_par_un_tour_de_table.mp3"
+        },
+        {
+          "id": "c1-u07-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"On va voir le film à la séance de vingt heures.\" What is \"la séance\"?",
+          "answer": "The showing",
+          "options": [
+            "The queue",
+            "The meeting",
+            "The showing"
+          ],
+          "itemId": "lever-la-seance"
+        },
+        {
+          "id": "c1-u07-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Excusé": "Sending apologies",
+            "L'ordre du jour": "The agenda",
+            "Un compte rendu": "Minutes",
+            "Présider": "To chair",
+            "Un tour de table": "Going round the table",
+            "Reporter": "To postpone",
+            "Le temps de parole": "Speaking time",
+            "Lever la séance": "To close the meeting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u07-l2",
+      "title": "Let's decide",
+      "topic": "Reaching a decision",
+      "outcome": "You can bring a group to a decision and handle disagreement.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "trancher",
+          "type": "word",
+          "french": "Trancher",
+          "english": "To settle / To decide",
+          "verb": "trancher",
+          "pronunciation": "trahn-SHAY",
+          "audio": "assets/audio/c1/u07/trancher.mp3",
+          "note": "Literally to slice: une tranche de pain.",
+          "exampleFrench": "C'est à vous de trancher.",
+          "exampleEnglish": "It's up to you to decide."
+        },
+        {
+          "id": "deleguer",
+          "type": "word",
+          "french": "Déléguer",
+          "english": "To delegate",
+          "verb": "déléguer",
+          "pronunciation": "day-lay-GAY",
+          "audio": "assets/audio/c1/u07/deleguer.mp3",
+          "note": "Un délégué represents the others: délégué de classe.",
+          "exampleFrench": "Il ne sait pas déléguer.",
+          "exampleEnglish": "He doesn't know how to delegate."
+        },
+        {
+          "id": "a-lunanimite",
+          "type": "phrase",
+          "french": "À l'unanimité",
+          "english": "Unanimously",
+          "pronunciation": "ah lew-na-nee-mee-TAY",
+          "audio": "assets/audio/c1/u07/a_lunanimite.mp3",
+          "note": "All in favour, not one against.",
+          "exampleFrench": "Le projet est adopté à l'unanimité.",
+          "exampleEnglish": "The project is adopted unanimously."
+        },
+        {
+          "id": "sabstenir",
+          "type": "word",
+          "french": "S'abstenir",
+          "english": "To abstain",
+          "verb": "s'abstenir",
+          "pronunciation": "sabs-tuh-NEER",
+          "audio": "assets/audio/c1/u07/sabstenir.mp3",
+          "note": "In a vote: neither yes nor no. L'abstention.",
+          "exampleFrench": "Trois personnes se sont abstenues.",
+          "exampleEnglish": "Three people abstained."
+        },
+        {
+          "id": "soumettre",
+          "type": "word",
+          "french": "Soumettre",
+          "english": "To submit",
+          "verb": "soumettre",
+          "pronunciation": "soo-MEHTR",
+          "audio": "assets/audio/c1/u07/soumettre.mp3",
+          "note": "An idea, a report, a question. Like mettre.",
+          "exampleFrench": "Je vous soumets une idée.",
+          "exampleEnglish": "I'm putting an idea to you."
+        },
+        {
+          "id": "un-desaccord",
+          "type": "word",
+          "french": "Un désaccord",
+          "english": "A disagreement",
+          "pronunciation": "uhn day-za-KOR",
+          "audio": "assets/audio/c1/u07/un_desaccord.mp3",
+          "note": "Être en désaccord avec: to disagree with.",
+          "exampleFrench": "Il y a un désaccord sur la date.",
+          "exampleEnglish": "There's a disagreement about the date."
+        },
+        {
+          "id": "parvenir-a",
+          "type": "phrase",
+          "french": "Parvenir à",
+          "english": "To manage to / To reach",
+          "verb": "parvenir",
+          "pronunciation": "par-vuh-NEER ah",
+          "audio": "assets/audio/c1/u07/parvenir_a.mp3",
+          "note": "A formal réussir à. Like venir.",
+          "exampleFrench": "Nous sommes parvenus à un accord.",
+          "exampleEnglish": "We have reached an agreement."
+        },
+        {
+          "id": "une-echeance",
+          "type": "word",
+          "french": "Une échéance",
+          "english": "A deadline",
+          "pronunciation": "ewn nay-shay-AHNSS",
+          "audio": "assets/audio/c1/u07/une_echeance.mp3",
+          "note": "Also the date a bill or a rent is due.",
+          "exampleFrench": "L'échéance est fixée au 15.",
+          "exampleEnglish": "The deadline is set for the 15th."
+        },
+        {
+          "id": "le-feu-vert",
+          "type": "phrase",
+          "french": "Donner le feu vert",
+          "english": "To give the go-ahead",
+          "verb": "donner",
+          "pronunciation": "do-nay luh fuh VEHR",
+          "audio": "assets/audio/c1/u07/donner_le_feu_vert.mp3",
+          "note": "Le feu vert: the green light.",
+          "exampleFrench": "Le directeur a donné son feu vert.",
+          "exampleEnglish": "The director has given the go-ahead."
+        },
+        {
+          "id": "une-voix",
+          "type": "word",
+          "french": "Une voix",
+          "english": "A vote / A voice",
+          "pronunciation": "ewn VWAH",
+          "audio": "assets/audio/c1/u07/une_voix.mp3",
+          "note": "À une voix près: by a single vote.",
+          "exampleFrench": "Elle a gagné de trois voix.",
+          "exampleEnglish": "She won by three votes."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u07-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Faire le point": "To take stock",
+            "Reporter": "To postpone",
+            "Présider": "To chair",
+            "Lever la séance": "To close the meeting",
+            "Le règlement": "The rules",
+            "Un délai": "A time limit"
+          }
+        },
+        {
+          "id": "c1-u07-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did they do first?",
+          "french": "On était quinze, personne ne se connaissait. Un tour de table a pris vingt minutes.",
+          "answer": "Introduced themselves",
+          "options": [
+            "Introduced themselves",
+            "Voted",
+            "Had lunch"
+          ],
+          "itemId": "un-tour-de-table",
+          "audio": "assets/audio/c1/u07/on_etait_quinze_personne_ne_se_connaissait_un_tour_de_table_a_pris.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "La réunion a été reporté.",
+          "answer": "La réunion a été reportée.",
+          "options": [
+            "reportés",
+            "reporter",
+            "reportée"
+          ],
+          "why": "Réunion is feminine: reportée. It sounds the same.",
+          "itemId": "reporter"
+        },
+        {
+          "id": "c1-u07-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"On discute depuis deux heures. Il faut trancher !\" What must they do?",
+          "answer": "Decide",
+          "options": [
+            "Eat",
+            "Decide",
+            "Start again"
+          ],
+          "itemId": "trancher"
+        },
+        {
+          "id": "c1-u07-l2-e5",
+          "type": "wordCard",
+          "itemId": "trancher"
+        },
+        {
+          "id": "c1-u07-l2-e6",
+          "type": "shadowing",
+          "french": "Trancher",
+          "itemId": "trancher",
+          "audio": "assets/audio/c1/u07/trancher.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e7",
+          "type": "wordCard",
+          "itemId": "deleguer"
+        },
+        {
+          "id": "c1-u07-l2-e8",
+          "type": "wordCard",
+          "itemId": "a-lunanimite"
+        },
+        {
+          "id": "c1-u07-l2-e9",
+          "type": "shadowing",
+          "french": "À l'unanimité",
+          "itemId": "a-lunanimite",
+          "audio": "assets/audio/c1/u07/a_lunanimite.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e10",
+          "type": "wordCard",
+          "itemId": "sabstenir"
+        },
+        {
+          "id": "c1-u07-l2-e11",
+          "type": "wordCard",
+          "itemId": "soumettre"
+        },
+        {
+          "id": "c1-u07-l2-e12",
+          "type": "shadowing",
+          "french": "Soumettre",
+          "itemId": "soumettre",
+          "audio": "assets/audio/c1/u07/soumettre.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e13",
+          "type": "wordCard",
+          "itemId": "un-desaccord"
+        },
+        {
+          "id": "c1-u07-l2-e14",
+          "type": "wordCard",
+          "itemId": "parvenir-a"
+        },
+        {
+          "id": "c1-u07-l2-e15",
+          "type": "shadowing",
+          "french": "Parvenir à",
+          "itemId": "parvenir-a",
+          "audio": "assets/audio/c1/u07/parvenir_a.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e16",
+          "type": "wordCard",
+          "itemId": "une-echeance"
+        },
+        {
+          "id": "c1-u07-l2-e17",
+          "type": "wordCard",
+          "itemId": "le-feu-vert"
+        },
+        {
+          "id": "c1-u07-l2-e18",
+          "type": "shadowing",
+          "french": "Donner le feu vert",
+          "itemId": "le-feu-vert",
+          "audio": "assets/audio/c1/u07/donner_le_feu_vert.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e19",
+          "type": "wordCard",
+          "itemId": "une-voix"
+        },
+        {
+          "id": "c1-u07-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What was the result of the vote?",
+          "french": "Vingt-deux pour, zéro contre, zéro abstention : le budget est voté à l'unanimité !",
+          "answer": "Everyone said yes",
+          "options": [
+            "Nobody voted",
+            "Everyone said yes",
+            "It was close"
+          ],
+          "itemId": "a-lunanimite",
+          "audio": "assets/audio/c1/u07/vingt_deux_pour_zero_contre_zero_abstention_le_budget_est_vote_a.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Trancher": "To settle",
+            "S'abstenir": "To abstain",
+            "Soumettre": "To submit",
+            "Une échéance": "A deadline",
+            "Donner le feu vert": "To give the go-ahead"
+          }
+        },
+        {
+          "id": "c1-u07-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Your boss answers every email herself, at midnight. What should she learn?",
+          "answer": "À déléguer",
+          "options": [
+            "À déléguer",
+            "À s'abstenir",
+            "À soumettre"
+          ],
+          "itemId": "deleguer"
+        },
+        {
+          "id": "c1-u07-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did they manage to do?",
+          "french": "Après trois nuits de discussions, les deux pays sont parvenus à signer la paix.",
+          "answer": "Sign a peace",
+          "options": [
+            "Start a war",
+            "Sign a peace",
+            "Go home"
+          ],
+          "itemId": "parvenir-a",
+          "audio": "assets/audio/c1/u07/apres_trois_nuits_de_discussions_les_deux_pays_sont_parvenus_a_signer.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Douze voix pour, onze voix contre.\" By how much was it won?",
+          "answer": "One vote",
+          "options": [
+            "One vote",
+            "Eleven votes",
+            "Twelve votes"
+          ],
+          "itemId": "une-voix"
+        },
+        {
+          "id": "c1-u07-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Donner": "son feu vert.",
+            "Soumettre": "un projet au vote.",
+            "Parvenir": "à un accord.",
+            "Respecter": "les échéances."
+          },
+          "itemId": "soumettre"
+        },
+        {
+          "id": "c1-u07-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What do they disagree about?",
+          "french": "Sur le fond, nous sommes d'accord. Notre seul désaccord, c'est le calendrier.",
+          "answer": "The dates",
+          "options": [
+            "Everything",
+            "The money",
+            "The dates"
+          ],
+          "itemId": "un-desaccord",
+          "audio": "assets/audio/c1/u07/sur_le_fond_nous_sommes_daccord_notre_seul_desaccord_cest_le.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "S'abstenir",
+            "Voter pour",
+            "Trancher",
+            "Voter contre"
+          ],
+          "answer": "S'abstenir",
+          "why": "The others take a side.",
+          "itemId": "sabstenir"
+        },
+        {
+          "id": "c1-u07-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Les travaux peuvent commencer, la mairie est d'accord.\" What did the town hall do?",
+          "answer": "Elle a donné son feu vert.",
+          "options": [
+            "Elle a levé la séance.",
+            "Elle a donné son feu vert.",
+            "Elle s'est abstenue."
+          ],
+          "itemId": "le-feu-vert"
+        },
+        {
+          "id": "c1-u07-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is everyone working late?",
+          "french": "L'échéance, c'est vendredi à midi, et il manque encore trois chapitres !",
+          "answer": "The deadline is close",
+          "options": [
+            "The boss is watching",
+            "They like it",
+            "The deadline is close"
+          ],
+          "itemId": "une-echeance",
+          "audio": "assets/audio/c1/u07/lecheance_cest_vendredi_a_midi_et_il_manque_encore_trois_chapitres.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e30",
+          "type": "fillGap",
+          "prompt": "Elle a été élue à une ___ près.",
+          "answer": "voix",
+          "options": [
+            "main",
+            "échéance",
+            "voix"
+          ],
+          "itemId": "une-voix"
+        },
+        {
+          "id": "c1-u07-l2-e31",
+          "type": "buildSentence",
+          "english": "I'm putting this proposal to you for the vote. (formal, use soumettre)",
+          "tiles": [
+            "pour",
+            "je",
+            "cette",
+            "le",
+            "vote",
+            "proposition",
+            "soumets",
+            "vous"
+          ],
+          "answer": "Je vous soumets cette proposition pour le vote.",
+          "itemId": "soumettre"
+        },
+        {
+          "id": "c1-u07-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Nous sommes parvenu à un compromis.",
+          "answer": "Nous sommes parvenus à un compromis.",
+          "options": [
+            "parvenir",
+            "parvenus",
+            "parvenue"
+          ],
+          "why": "With être and nous: parvenus. It sounds the same.",
+          "itemId": "parvenir-a"
+        },
+        {
+          "id": "c1-u07-l2-e33",
+          "type": "fillGap",
+          "prompt": "Un bon chef sait ___ certaines tâches.",
+          "answer": "déléguer",
+          "options": [
+            "déléguer",
+            "délégué",
+            "s'abstenir"
+          ],
+          "itemId": "deleguer"
+        },
+        {
+          "id": "c1-u07-l2-e34",
+          "type": "translate",
+          "english": "It's up to you to decide. (formal, use trancher)",
+          "answer": "C'est à vous de trancher.",
+          "itemId": "trancher"
+        },
+        {
+          "id": "c1-u07-l2-e35",
+          "type": "buildSentence",
+          "english": "The director has given the go-ahead for the new project.",
+          "tiles": [
+            "feu",
+            "le",
+            "projet",
+            "vert",
+            "donné",
+            "pour",
+            "le",
+            "directeur",
+            "son",
+            "a",
+            "nouveau"
+          ],
+          "answer": "Le directeur a donné son feu vert pour le nouveau projet.",
+          "itemId": "le-feu-vert"
+        },
+        {
+          "id": "c1-u07-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Dans le doute, je me suis abstenir.",
+          "answer": "Dans le doute, je me suis abstenu.",
+          "options": [
+            "abstention",
+            "abstenu",
+            "abstiens"
+          ],
+          "why": "After je me suis, use the past form: abstenu.",
+          "itemId": "sabstenir"
+        },
+        {
+          "id": "c1-u07-l2-e37",
+          "type": "fillGap",
+          "prompt": "La loi a été adoptée à l'___ : pas une voix contre.",
+          "answer": "unanimité",
+          "options": [
+            "échéance",
+            "accord",
+            "unanimité"
+          ],
+          "itemId": "a-lunanimite"
+        },
+        {
+          "id": "c1-u07-l2-e38",
+          "type": "buildSentence",
+          "english": "The deadline is close, and the disagreement remains total.",
+          "tiles": [
+            "reste",
+            "proche",
+            "le",
+            "l'échéance",
+            "et",
+            "total",
+            "est",
+            "désaccord"
+          ],
+          "answer": "L'échéance est proche, et le désaccord reste total.",
+          "alsoCorrect": [
+            "Le désaccord reste total, et l'échéance est proche."
+          ],
+          "itemId": "une-echeance"
+        },
+        {
+          "id": "c1-u07-l2-e39",
+          "type": "translate",
+          "english": "There's a disagreement about the date.",
+          "answer": "Il y a un désaccord sur la date.",
+          "alsoCorrect": [
+            "Il y a un désaccord au sujet de la date."
+          ],
+          "itemId": "un-desaccord"
+        },
+        {
+          "id": "c1-u07-l2-e40",
+          "type": "dictation",
+          "answer": "Le projet est adopté à l'unanimité.",
+          "itemId": "a-lunanimite",
+          "audio": "assets/audio/c1/u07/le_projet_est_adopte_a_lunanimite.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est à vous de trancher.",
+          "itemId": "trancher",
+          "audio": "assets/audio/c1/u07/cest_a_vous_de_trancher.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e42",
+          "type": "sayIt",
+          "english": "We have reached an agreement. (use parvenir)",
+          "answer": "Nous sommes parvenus à un accord.",
+          "alsoCorrect": [
+            "On est parvenus à un accord.",
+            "Nous sommes parvenues à un accord."
+          ],
+          "itemId": "parvenir-a"
+        },
+        {
+          "id": "c1-u07-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous soumets une idée.",
+          "itemId": "soumettre",
+          "audio": "assets/audio/c1/u07/je_vous_soumets_une_idee.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e44",
+          "type": "sayIt",
+          "english": "Three people abstained.",
+          "answer": "Trois personnes se sont abstenues.",
+          "itemId": "sabstenir"
+        },
+        {
+          "id": "c1-u07-l2-e45",
+          "type": "sayIt",
+          "english": "He doesn't know how to delegate.",
+          "answer": "Il ne sait pas déléguer.",
+          "itemId": "deleguer"
+        },
+        {
+          "id": "c1-u07-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous attendons votre feu vert.",
+          "itemId": "le-feu-vert",
+          "audio": "assets/audio/c1/u07/nous_attendons_votre_feu_vert.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e47",
+          "type": "sayIt",
+          "english": "She won by three votes.",
+          "answer": "Elle a gagné de trois voix.",
+          "alsoCorrect": [
+            "Elle a gagné par trois voix.",
+            "Elle a gagné avec trois voix d'avance."
+          ],
+          "itemId": "une-voix"
+        },
+        {
+          "id": "c1-u07-l2-e48",
+          "type": "sayIt",
+          "english": "Two colleagues can't agree on a date. Sum up the disagreement, propose something, and decide.",
+          "answer": "Il y a un désaccord sur… Je vous soumets… Tranchons : …",
+          "itemId": "une-echeance"
+        },
+        {
+          "id": "c1-u07-l2-e49",
+          "type": "dictation",
+          "answer": "Le désaccord porte sur deux points.",
+          "itemId": "un-desaccord",
+          "audio": "assets/audio/c1/u07/le_desaccord_porte_sur_deux_points.mp3"
+        },
+        {
+          "id": "c1-u07-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Une tranche de jambon, s'il vous plaît.\" What does the customer want?",
+          "answer": "A slice",
+          "options": [
+            "A slice",
+            "A whole ham",
+            "A decision"
+          ],
+          "itemId": "trancher"
+        },
+        {
+          "id": "c1-u07-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Trancher": "To settle",
+            "Déléguer": "To delegate",
+            "S'abstenir": "To abstain",
+            "Un désaccord": "A disagreement",
+            "Parvenir à": "To manage to, to reach",
+            "Une échéance": "A deadline",
+            "À l'unanimité": "Unanimously",
+            "Une voix": "A vote, a voice"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u07-l3",
+      "title": "At the microphone",
+      "topic": "Giving a speech",
+      "outcome": "You can give a short speech and recover from a slip.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-discours",
+          "type": "word",
+          "french": "Un discours",
+          "english": "A speech",
+          "pronunciation": "uhn dees-KOOR",
+          "audio": "assets/audio/c1/u07/un_discours.mp3",
+          "note": "Prononcer un discours: to give one. The s is silent.",
+          "exampleFrench": "Son discours a duré dix minutes.",
+          "exampleEnglish": "His speech lasted ten minutes."
+        },
+        {
+          "id": "permettez-moi-de",
+          "type": "phrase",
+          "french": "Permettez-moi de",
+          "english": "Allow me to",
+          "pronunciation": "pehr-meh-tay MWAH duh",
+          "audio": "assets/audio/c1/u07/permettez_moi_de.mp3",
+          "note": "Introduces a thank-you, a correction or a story.",
+          "exampleFrench": "Permettez-moi de me présenter.",
+          "exampleEnglish": "Allow me to introduce myself."
+        },
+        {
+          "id": "je-cede-la-parole",
+          "type": "phrase",
+          "french": "Je cède la parole à",
+          "english": "I hand over to",
+          "verb": "céder",
+          "pronunciation": "zhuh SEHD la pa-ROL ah",
+          "audio": "assets/audio/c1/u07/je_cede_la_parole_a.mp3",
+          "note": "From céder, to give way: cédez le passage.",
+          "exampleFrench": "Je cède la parole à Madame Diop.",
+          "exampleEnglish": "I hand over to Madame Diop."
+        },
+        {
+          "id": "une-anecdote",
+          "type": "word",
+          "french": "Une anecdote",
+          "english": "An anecdote",
+          "pronunciation": "ewn na-nek-DOT",
+          "audio": "assets/audio/c1/u07/une_anecdote.mp3",
+          "note": "A short true story, often funny. Watch the c!",
+          "exampleFrench": "Il a toujours une anecdote drôle.",
+          "exampleEnglish": "He always has a funny story."
+        },
+        {
+          "id": "improviser",
+          "type": "word",
+          "french": "Improviser",
+          "english": "To improvise",
+          "verb": "improviser",
+          "pronunciation": "an-pro-vee-ZAY",
+          "audio": "assets/audio/c1/u07/improviser.mp3",
+          "note": "Au pied levé: with no warning at all.",
+          "exampleFrench": "J'ai dû improviser.",
+          "exampleEnglish": "I had to improvise."
+        },
+        {
+          "id": "applaudir",
+          "type": "word",
+          "french": "Applaudir",
+          "english": "To applaud",
+          "verb": "applaudir",
+          "pronunciation": "a-ploh-DEER",
+          "audio": "assets/audio/c1/u07/applaudir.mp3",
+          "note": "Les applaudissements: applause. Applaudissez-les !",
+          "exampleFrench": "Le public a applaudi longtemps.",
+          "exampleEnglish": "The audience applauded for a long time."
+        },
+        {
+          "id": "une-diapositive",
+          "type": "word",
+          "french": "Une diapositive",
+          "english": "A slide",
+          "pronunciation": "ewn dya-poh-zee-TEEV",
+          "audio": "assets/audio/c1/u07/une_diapositive.mp3",
+          "note": "Everyone says une diapo.",
+          "exampleFrench": "Diapositive suivante, s'il vous plaît.",
+          "exampleEnglish": "Next slide, please."
+        },
+        {
+          "id": "faire-court",
+          "type": "phrase",
+          "french": "Faire court",
+          "english": "To keep it short",
+          "verb": "faire",
+          "pronunciation": "fehr KOOR",
+          "audio": "assets/audio/c1/u07/faire_court.mp3",
+          "note": "Je vais faire court: a promise rarely kept!",
+          "exampleFrench": "Je vais faire court.",
+          "exampleEnglish": "I'll keep it short."
+        },
+        {
+          "id": "tenir-a",
+          "type": "phrase",
+          "french": "Tenir à",
+          "english": "To be keen to / To insist on",
+          "verb": "tenir",
+          "pronunciation": "tuh-NEER ah",
+          "audio": "assets/audio/c1/u07/tenir_a.mp3",
+          "note": "Before a noun: to be attached to. Je tiens à toi.",
+          "exampleFrench": "Je tiens à vous remercier.",
+          "exampleEnglish": "I really want to thank you."
+        },
+        {
+          "id": "un-trou-de-memoire",
+          "type": "phrase",
+          "french": "Un trou de mémoire",
+          "english": "A memory lapse",
+          "pronunciation": "uhn troo duh may-MWAR",
+          "audio": "assets/audio/c1/u07/un_trou_de_memoire.mp3",
+          "note": "Un trou is a hole.",
+          "exampleFrench": "J'ai eu un trou de mémoire.",
+          "exampleEnglish": "My mind went blank."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u07-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Trancher": "To settle",
+            "Une échéance": "A deadline",
+            "À l'unanimité": "Unanimously",
+            "Un désaccord": "A disagreement",
+            "Le trac": "Stage fright",
+            "Le public": "The audience"
+          }
+        },
+        {
+          "id": "c1-u07-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Who decided in the end?",
+          "french": "Personne ne voulait choisir, alors c'est la directrice qui a tranché : ce sera Lyon.",
+          "answer": "The director",
+          "options": [
+            "Everybody",
+            "Nobody",
+            "The director"
+          ],
+          "itemId": "trancher",
+          "audio": "assets/audio/c1/u07/personne_ne_voulait_choisir_alors_cest_la_directrice_qui_a_tranche_ce.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e3",
+          "type": "fillGap",
+          "prompt": "Dix pour, huit contre : la proposition passe de deux ___.",
+          "answer": "voix",
+          "options": [
+            "voies",
+            "vues",
+            "voix"
+          ],
+          "itemId": "une-voix"
+        },
+        {
+          "id": "c1-u07-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Le président va prononcer un discours à vingt heures.\" What will he do?",
+          "answer": "Speak to the country",
+          "options": [
+            "Have dinner",
+            "Speak to the country",
+            "Sign a law"
+          ],
+          "itemId": "un-discours"
+        },
+        {
+          "id": "c1-u07-l3-e5",
+          "type": "wordCard",
+          "itemId": "un-discours"
+        },
+        {
+          "id": "c1-u07-l3-e6",
+          "type": "shadowing",
+          "french": "Un discours",
+          "itemId": "un-discours",
+          "audio": "assets/audio/c1/u07/un_discours.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e7",
+          "type": "wordCard",
+          "itemId": "permettez-moi-de"
+        },
+        {
+          "id": "c1-u07-l3-e8",
+          "type": "wordCard",
+          "itemId": "je-cede-la-parole"
+        },
+        {
+          "id": "c1-u07-l3-e9",
+          "type": "shadowing",
+          "french": "Je cède la parole à",
+          "itemId": "je-cede-la-parole",
+          "audio": "assets/audio/c1/u07/je_cede_la_parole_a.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e10",
+          "type": "wordCard",
+          "itemId": "une-anecdote"
+        },
+        {
+          "id": "c1-u07-l3-e11",
+          "type": "wordCard",
+          "itemId": "improviser"
+        },
+        {
+          "id": "c1-u07-l3-e12",
+          "type": "shadowing",
+          "french": "Improviser",
+          "itemId": "improviser",
+          "audio": "assets/audio/c1/u07/improviser.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e13",
+          "type": "wordCard",
+          "itemId": "applaudir"
+        },
+        {
+          "id": "c1-u07-l3-e14",
+          "type": "wordCard",
+          "itemId": "une-diapositive"
+        },
+        {
+          "id": "c1-u07-l3-e15",
+          "type": "shadowing",
+          "french": "Une diapositive",
+          "itemId": "une-diapositive",
+          "audio": "assets/audio/c1/u07/une_diapositive.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e16",
+          "type": "wordCard",
+          "itemId": "faire-court"
+        },
+        {
+          "id": "c1-u07-l3-e17",
+          "type": "wordCard",
+          "itemId": "tenir-a"
+        },
+        {
+          "id": "c1-u07-l3-e18",
+          "type": "shadowing",
+          "french": "Tenir à",
+          "itemId": "tenir-a",
+          "audio": "assets/audio/c1/u07/tenir_a.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-trou-de-memoire"
+        },
+        {
+          "id": "c1-u07-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did the actor do when the lights went out?",
+          "french": "Le courant a sauté en plein spectacle. L'acteur a improvisé dans le noir pendant dix minutes !",
+          "answer": "He made something up",
+          "options": [
+            "He sang the anthem",
+            "He went home",
+            "He made something up"
+          ],
+          "itemId": "improviser",
+          "audio": "assets/audio/c1/u07/le_courant_a_saute_en_plein_spectacle_lacteur_a_improvise_dans_le.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un discours": "A speech",
+            "Permettez-moi de": "Allow me to",
+            "Une anecdote": "A short, funny story",
+            "Un trou de mémoire": "A memory lapse",
+            "Applaudir": "To applaud"
+          }
+        },
+        {
+          "id": "c1-u07-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je sais que vous avez faim, alors je vais faire court.\" What does the speaker promise?",
+          "answer": "A short speech",
+          "options": [
+            "A long story",
+            "A short lunch",
+            "A short speech"
+          ],
+          "itemId": "faire-court"
+        },
+        {
+          "id": "c1-u07-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who speaks next?",
+          "french": "Merci de votre attention. Je cède maintenant la parole à notre trésorière, Madame Diop.",
+          "answer": "The treasurer",
+          "options": [
+            "The treasurer",
+            "Nobody",
+            "The mayor"
+          ],
+          "itemId": "je-cede-la-parole",
+          "audio": "assets/audio/c1/u07/merci_de_votre_attention_je_cede_maintenant_la_parole_a_notre.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "You're in the middle of your talk, and you can't remember a single word. What is it?",
+          "answer": "Un trou de mémoire",
+          "options": [
+            "Une anecdote",
+            "Une diapositive",
+            "Un trou de mémoire"
+          ],
+          "itemId": "un-trou-de-memoire"
+        },
+        {
+          "id": "c1-u07-l3-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Je tiens": "à vous remercier.",
+            "Permettez-moi": "d'ajouter un mot.",
+            "Je cède": "la parole à ma collègue.",
+            "Diapositive": "suivante !"
+          },
+          "itemId": "permettez-moi-de"
+        },
+        {
+          "id": "c1-u07-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with the slides?",
+          "french": "Vos diapositives sont trop chargées : trente lignes, en gris, sur fond gris !",
+          "answer": "Nobody can read them",
+          "options": [
+            "Nobody can read them",
+            "They're too colourful",
+            "There are too few"
+          ],
+          "itemId": "une-diapositive",
+          "audio": "assets/audio/c1/u07/vos_diapositives_sont_trop_chargees_trente_lignes_en_gris_sur_fond.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Huer",
+            "Siffler",
+            "Critiquer",
+            "Applaudir"
+          ],
+          "answer": "Applaudir",
+          "why": "The others show that people didn't like it.",
+          "itemId": "applaudir"
+        },
+        {
+          "id": "c1-u07-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je tiens à cette vieille montre : c'était celle de mon père.\" How does the person feel about the watch?",
+          "answer": "Attached to it",
+          "options": [
+            "Tired of it",
+            "Attached to it",
+            "Afraid of it"
+          ],
+          "itemId": "tenir-a"
+        },
+        {
+          "id": "c1-u07-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "How did she start her speech?",
+          "french": "Elle a commencé par une anecdote sur son premier jour, et tout le monde a ri.",
+          "answer": "With a story",
+          "options": [
+            "With a quotation",
+            "With a story",
+            "With figures"
+          ],
+          "itemId": "une-anecdote",
+          "audio": "assets/audio/c1/u07/elle_a_commence_par_une_anecdote_sur_son_premier_jour_et_tout_le.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e30",
+          "type": "fillGap",
+          "prompt": "J'ai eu un ___ de mémoire en plein milieu.",
+          "answer": "trou",
+          "options": [
+            "tour",
+            "tort",
+            "trou"
+          ],
+          "itemId": "un-trou-de-memoire"
+        },
+        {
+          "id": "c1-u07-l3-e31",
+          "type": "buildSentence",
+          "english": "I really want to thank all those who worked on this project. (use tenir)",
+          "tiles": [
+            "qui",
+            "tiens",
+            "ceux",
+            "ce",
+            "travaillé",
+            "je",
+            "sur",
+            "ont",
+            "remercier",
+            "projet",
+            "à",
+            "tous"
+          ],
+          "answer": "Je tiens à remercier tous ceux qui ont travaillé sur ce projet.",
+          "itemId": "tenir-a"
+        },
+        {
+          "id": "c1-u07-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Le public ont applaudi debout.",
+          "answer": "Le public a applaudi debout.",
+          "options": [
+            "a",
+            "avait",
+            "as"
+          ],
+          "why": "Le public is one group: il a applaudi.",
+          "itemId": "applaudir"
+        },
+        {
+          "id": "c1-u07-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je ___ la parole à Monsieur Diallo.",
+          "answer": "cède",
+          "options": [
+            "tiens",
+            "fais",
+            "cède"
+          ],
+          "itemId": "je-cede-la-parole"
+        },
+        {
+          "id": "c1-u07-l3-e34",
+          "type": "translate",
+          "english": "Allow me to introduce myself. (formal)",
+          "answer": "Permettez-moi de me présenter.",
+          "itemId": "permettez-moi-de"
+        },
+        {
+          "id": "c1-u07-l3-e35",
+          "type": "buildSentence",
+          "english": "He had lost his notes, so he had to improvise. (use alors)",
+          "tiles": [
+            "il",
+            "a",
+            "notes",
+            "perdu",
+            "improviser",
+            "dû",
+            "il",
+            "ses",
+            "avait",
+            "alors"
+          ],
+          "answer": "Il avait perdu ses notes, alors il a dû improviser.",
+          "itemId": "improviser"
+        },
+        {
+          "id": "c1-u07-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je vais faire courte, promis !",
+          "answer": "Je vais faire court, promis !",
+          "options": [
+            "cours",
+            "court",
+            "courts"
+          ],
+          "why": "In faire court, court never changes.",
+          "itemId": "faire-court"
+        },
+        {
+          "id": "c1-u07-l3-e37",
+          "type": "fillGap",
+          "prompt": "Une image et trois mots par ___, pas plus !",
+          "answer": "diapositive",
+          "options": [
+            "discours",
+            "diapositive",
+            "anecdote"
+          ],
+          "itemId": "une-diapositive"
+        },
+        {
+          "id": "c1-u07-l3-e38",
+          "type": "buildSentence",
+          "english": "The best speeches are the ones that make people laugh. (use ceux and rire)",
+          "tiles": [
+            "rire",
+            "discours",
+            "les",
+            "qui",
+            "font",
+            "ceux",
+            "sont",
+            "meilleurs"
+          ],
+          "answer": "Les meilleurs discours sont ceux qui font rire.",
+          "itemId": "un-discours"
+        },
+        {
+          "id": "c1-u07-l3-e39",
+          "type": "translate",
+          "english": "He always has a funny story. (use anecdote)",
+          "answer": "Il a toujours une anecdote drôle.",
+          "alsoCorrect": [
+            "Il a toujours une drôle d'anecdote."
+          ],
+          "itemId": "une-anecdote"
+        },
+        {
+          "id": "c1-u07-l3-e40",
+          "type": "dictation",
+          "answer": "Permettez-moi d'ajouter un mot.",
+          "itemId": "permettez-moi-de",
+          "audio": "assets/audio/c1/u07/permettez_moi_dajouter_un_mot.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vais faire court.",
+          "itemId": "faire-court",
+          "audio": "assets/audio/c1/u07/je_vais_faire_court.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e42",
+          "type": "sayIt",
+          "english": "I really want to thank you. (formal, use tenir)",
+          "answer": "Je tiens à vous remercier.",
+          "itemId": "tenir-a"
+        },
+        {
+          "id": "c1-u07-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je cède la parole à Madame Diop.",
+          "itemId": "je-cede-la-parole",
+          "audio": "assets/audio/c1/u07/je_cede_la_parole_a_madame_diop.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e44",
+          "type": "sayIt",
+          "english": "My mind went blank. (use trou)",
+          "answer": "J'ai eu un trou de mémoire.",
+          "itemId": "un-trou-de-memoire"
+        },
+        {
+          "id": "c1-u07-l3-e45",
+          "type": "sayIt",
+          "english": "Next slide, please. (polite)",
+          "answer": "Diapositive suivante, s'il vous plaît.",
+          "alsoCorrect": [
+            "La diapositive suivante, s'il vous plaît.",
+            "Diapo suivante, s'il vous plaît."
+          ],
+          "itemId": "une-diapositive"
+        },
+        {
+          "id": "c1-u07-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai dû improviser devant deux cents personnes.",
+          "itemId": "improviser",
+          "audio": "assets/audio/c1/u07/jai_du_improviser_devant_deux_cents_personnes.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e47",
+          "type": "sayIt",
+          "english": "The audience applauded for a long time.",
+          "answer": "Le public a applaudi longtemps.",
+          "alsoCorrect": [
+            "Le public a longtemps applaudi."
+          ],
+          "itemId": "applaudir"
+        },
+        {
+          "id": "c1-u07-l3-e48",
+          "type": "sayIt",
+          "english": "You're thanking the people who taught you French. One minute: open, tell a story, thank them, hand over.",
+          "answer": "Permettez-moi de… Une anecdote : … Je tiens à… Je cède la parole à…",
+          "itemId": "une-anecdote"
+        },
+        {
+          "id": "c1-u07-l3-e49",
+          "type": "dictation",
+          "answer": "Son discours a ému tout le monde.",
+          "itemId": "un-discours",
+          "audio": "assets/audio/c1/u07/son_discours_a_emu_tout_le_monde.mp3"
+        },
+        {
+          "id": "c1-u07-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Cédez le passage\", says a road sign. What must you do?",
+          "answer": "Give way",
+          "options": [
+            "Speed up",
+            "Speak",
+            "Give way"
+          ],
+          "itemId": "je-cede-la-parole"
+        },
+        {
+          "id": "c1-u07-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un discours": "A speech",
+            "Je cède la parole à": "I hand over to",
+            "Improviser": "To improvise",
+            "Applaudir": "To applaud",
+            "Une diapositive": "A slide",
+            "Faire court": "To keep it short",
+            "Tenir à": "To be keen to",
+            "Une anecdote": "A short, funny story"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u07-l4",
+      "title": "Raise your glass",
+      "topic": "Tributes and toasts",
+      "outcome": "You can thank somebody publicly, wish them well and propose a toast.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "rendre-hommage-a",
+          "type": "phrase",
+          "french": "Rendre hommage à",
+          "english": "To pay tribute to",
+          "verb": "rendre",
+          "pronunciation": "rahndr o-MAZH ah",
+          "audio": "assets/audio/c1/u07/rendre_hommage_a.mp3",
+          "note": "To someone living or dead. The h is silent.",
+          "exampleFrench": "Nous rendons hommage à Simone Veil.",
+          "exampleEnglish": "We are paying tribute to Simone Veil."
+        },
+        {
+          "id": "un-voeu",
+          "type": "word",
+          "french": "Un vœu",
+          "english": "A wish / A vow",
+          "pronunciation": "uhn VUH",
+          "audio": "assets/audio/c1/u07/un_voeu.mp3",
+          "note": "Faire un vœu: to make a wish. Meilleurs vœux !: on New Year cards.",
+          "exampleFrench": "Fais un vœu !",
+          "exampleEnglish": "Make a wish!"
+        },
+        {
+          "id": "lever-son-verre",
+          "type": "phrase",
+          "french": "Lever son verre",
+          "english": "To raise one's glass",
+          "verb": "lever",
+          "pronunciation": "luh-vay sohn VEHR",
+          "audio": "assets/audio/c1/u07/lever_son_verre.mp3",
+          "note": "Levons nos verres à… starts a toast.",
+          "exampleFrench": "Levons nos verres aux mariés !",
+          "exampleEnglish": "Let's raise our glasses to the newly-weds!"
+        },
+        {
+          "id": "trinquer",
+          "type": "word",
+          "french": "Trinquer",
+          "english": "To clink glasses",
+          "verb": "trinquer",
+          "pronunciation": "tran-KAY",
+          "audio": "assets/audio/c1/u07/trinquer.mp3",
+          "note": "Look the others in the eye, and say Santé ! or Tchin !",
+          "exampleFrench": "On trinque à ta réussite !",
+          "exampleEnglish": "Let's drink to your success!"
+        },
+        {
+          "id": "la-reconnaissance",
+          "type": "word",
+          "french": "La reconnaissance",
+          "english": "Gratitude / Recognition",
+          "pronunciation": "la ruh-ko-neh-SAHNSS",
+          "audio": "assets/audio/c1/u07/la_reconnaissance.mp3",
+          "note": "La reconnaissance faciale: facial recognition. Same word!",
+          "exampleFrench": "Je vous exprime toute ma reconnaissance.",
+          "exampleEnglish": "I express all my gratitude to you."
+        },
+        {
+          "id": "inaugurer",
+          "type": "word",
+          "french": "Inaugurer",
+          "english": "To open officially",
+          "verb": "inaugurer",
+          "pronunciation": "ee-noh-gew-RAY",
+          "audio": "assets/audio/c1/u07/inaugurer.mp3",
+          "note": "A school, a bridge, a statue: with a ribbon and scissors.",
+          "exampleFrench": "Le maire inaugure la piscine.",
+          "exampleEnglish": "The mayor is opening the swimming pool."
+        },
+        {
+          "id": "avoir-une-pensee-pour",
+          "type": "phrase",
+          "french": "Avoir une pensée pour",
+          "english": "To spare a thought for",
+          "pronunciation": "a-vwar ewn pahn-SAY poor",
+          "audio": "assets/audio/c1/u07/avoir_une_pensee_pour.mp3",
+          "note": "For those who are absent or gone.",
+          "exampleFrench": "J'ai une pensée pour mon père.",
+          "exampleEnglish": "My thoughts are with my father."
+        },
+        {
+          "id": "prendre-la-releve",
+          "type": "phrase",
+          "french": "Prendre la relève",
+          "english": "To take over (from somebody)",
+          "verb": "prendre",
+          "pronunciation": "prahndr la ruh-LEHV",
+          "audio": "assets/audio/c1/u07/prendre_la_releve.mp3",
+          "note": "La relève: the next generation, or the next shift.",
+          "exampleFrench": "Qui va prendre la relève ?",
+          "exampleEnglish": "Who's going to take over?"
+        },
+        {
+          "id": "un-pot-de-depart",
+          "type": "phrase",
+          "french": "Un pot de départ",
+          "english": "A leaving do",
+          "pronunciation": "uhn poh duh day-PAR",
+          "audio": "assets/audio/c1/u07/un_pot_de_depart.mp3",
+          "note": "Prendre un pot: to have a drink, familiarly.",
+          "exampleFrench": "Tu viens à mon pot de départ ?",
+          "exampleEnglish": "Are you coming to my leaving do?"
+        },
+        {
+          "id": "une-ceremonie",
+          "type": "word",
+          "french": "Une cérémonie",
+          "english": "A ceremony",
+          "pronunciation": "ewn say-ray-mo-NEE",
+          "audio": "assets/audio/c1/u07/une_ceremonie.mp3",
+          "note": "Sans cérémonie: without any fuss.",
+          "exampleFrench": "La cérémonie commence à onze heures.",
+          "exampleEnglish": "The ceremony starts at eleven."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u07-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Tenir à": "To be keen to",
+            "Faire court": "To keep it short",
+            "Improviser": "To improvise",
+            "Applaudir": "To applaud",
+            "Un collègue": "A colleague",
+            "Émouvoir": "To move, to touch"
+          }
+        },
+        {
+          "id": "c1-u07-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What happened to the speaker?",
+          "french": "Au milieu de sa phrase, plus rien ! Un trou de mémoire. Le public l'a applaudi quand même.",
+          "answer": "He forgot his words",
+          "options": [
+            "He forgot his words",
+            "He fell",
+            "He was booed"
+          ],
+          "itemId": "un-trou-de-memoire",
+          "audio": "assets/audio/c1/u07/au_milieu_de_sa_phrase_plus_rien_un_trou_de_memoire_le_public_la.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je vous cèdes la parole, Madame.",
+          "answer": "Je vous cède la parole, Madame.",
+          "options": [
+            "cèdent",
+            "céder",
+            "cède"
+          ],
+          "why": "With je, the ending is -e. It sounds the same.",
+          "itemId": "je-cede-la-parole"
+        },
+        {
+          "id": "c1-u07-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: people stand in silence before the statue of a young soldier. What are they doing?",
+          "answer": "Ils lui rendent hommage.",
+          "options": [
+            "Ils lui rendent hommage.",
+            "Ils font la fête.",
+            "Ils inaugurent un pont."
+          ],
+          "itemId": "rendre-hommage-a"
+        },
+        {
+          "id": "c1-u07-l4-e5",
+          "type": "wordCard",
+          "itemId": "rendre-hommage-a"
+        },
+        {
+          "id": "c1-u07-l4-e6",
+          "type": "shadowing",
+          "french": "Rendre hommage à",
+          "itemId": "rendre-hommage-a",
+          "audio": "assets/audio/c1/u07/rendre_hommage_a.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-voeu"
+        },
+        {
+          "id": "c1-u07-l4-e8",
+          "type": "wordCard",
+          "itemId": "lever-son-verre"
+        },
+        {
+          "id": "c1-u07-l4-e9",
+          "type": "shadowing",
+          "french": "Lever son verre",
+          "itemId": "lever-son-verre",
+          "audio": "assets/audio/c1/u07/lever_son_verre.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e10",
+          "type": "wordCard",
+          "itemId": "trinquer"
+        },
+        {
+          "id": "c1-u07-l4-e11",
+          "type": "wordCard",
+          "itemId": "la-reconnaissance"
+        },
+        {
+          "id": "c1-u07-l4-e12",
+          "type": "shadowing",
+          "french": "La reconnaissance",
+          "itemId": "la-reconnaissance",
+          "audio": "assets/audio/c1/u07/la_reconnaissance.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e13",
+          "type": "wordCard",
+          "itemId": "inaugurer"
+        },
+        {
+          "id": "c1-u07-l4-e14",
+          "type": "wordCard",
+          "itemId": "avoir-une-pensee-pour"
+        },
+        {
+          "id": "c1-u07-l4-e15",
+          "type": "shadowing",
+          "french": "Avoir une pensée pour",
+          "itemId": "avoir-une-pensee-pour",
+          "audio": "assets/audio/c1/u07/avoir_une_pensee_pour.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e16",
+          "type": "wordCard",
+          "itemId": "prendre-la-releve"
+        },
+        {
+          "id": "c1-u07-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-pot-de-depart"
+        },
+        {
+          "id": "c1-u07-l4-e18",
+          "type": "shadowing",
+          "french": "Un pot de départ",
+          "itemId": "un-pot-de-depart",
+          "audio": "assets/audio/c1/u07/un_pot_de_depart.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e19",
+          "type": "wordCard",
+          "itemId": "une-ceremonie"
+        },
+        {
+          "id": "c1-u07-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What will the mayor do on Saturday?",
+          "french": "Samedi, le maire inaugurera la nouvelle école, avec un ruban rouge et de grands ciseaux.",
+          "answer": "Open a school",
+          "options": [
+            "Open a school",
+            "Close a school",
+            "Buy a school"
+          ],
+          "itemId": "inaugurer",
+          "audio": "assets/audio/c1/u07/samedi_le_maire_inaugurera_la_nouvelle_ecole_avec_un_ruban_rouge_et.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Rendre hommage à": "To pay tribute to",
+            "Un vœu": "A wish",
+            "Trinquer": "To clink glasses",
+            "La reconnaissance": "Gratitude",
+            "Un pot de départ": "A leaving do"
+          }
+        },
+        {
+          "id": "c1-u07-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Everybody has a drink in hand. The bride's father stands up. What does he say?",
+          "answer": "Levons nos verres aux mariés !",
+          "options": [
+            "La séance est levée !",
+            "Levons nos verres aux mariés !",
+            "Je m'abstiens !"
+          ],
+          "itemId": "lever-son-verre"
+        },
+        {
+          "id": "c1-u07-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who will run the farm?",
+          "french": "Mes parents ont soixante-dix ans. C'est ma sœur qui va prendre la relève à la ferme.",
+          "answer": "Her sister",
+          "options": [
+            "Her sister",
+            "Her parents",
+            "A neighbour"
+          ],
+          "itemId": "prendre-la-releve",
+          "audio": "assets/audio/c1/u07/mes_parents_ont_soixante_dix_ans_cest_ma_soeur_qui_va_prendre_la.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You see a shooting star. What do you do?",
+          "answer": "Je fais un vœu.",
+          "options": [
+            "Je fais un pot.",
+            "Je fais un vœu.",
+            "Je fais court."
+          ],
+          "itemId": "un-voeu"
+        },
+        {
+          "id": "c1-u07-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Avoir une pensée": "pour les absents.",
+            "Rendre": "hommage à un héros.",
+            "Prendre": "la relève.",
+            "Exprimer": "sa reconnaissance."
+          },
+          "itemId": "la-reconnaissance"
+        },
+        {
+          "id": "c1-u07-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who does the winner think of?",
+          "french": "En recevant ce prix, j'ai une pensée pour ma grand-mère, qui m'a appris à lire.",
+          "answer": "Her grandmother",
+          "options": [
+            "Her grandmother",
+            "Her teacher",
+            "Her publisher"
+          ],
+          "itemId": "avoir-une-pensee-pour",
+          "audio": "assets/audio/c1/u07/en_recevant_ce_prix_jai_une_pensee_pour_ma_grand_mere_qui_ma_appris_a.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Inaugurer",
+            "Applaudir",
+            "Trinquer",
+            "Une cérémonie"
+          ],
+          "answer": "Une cérémonie",
+          "why": "The others are verbs.",
+          "itemId": "une-ceremonie"
+        },
+        {
+          "id": "c1-u07-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Tchin ! À la tienne !\" What are they doing?",
+          "answer": "Ils trinquent.",
+          "options": [
+            "Ils se disputent.",
+            "Ils trinquent.",
+            "Ils votent."
+          ],
+          "itemId": "trinquer"
+        },
+        {
+          "id": "c1-u07-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where is everybody at six o'clock?",
+          "french": "À dix-huit heures, tout le service était à la cafétéria pour le pot de départ de Martine.",
+          "answer": "At a leaving do",
+          "options": [
+            "In a meeting",
+            "At a leaving do",
+            "At home"
+          ],
+          "itemId": "un-pot-de-depart",
+          "audio": "assets/audio/c1/u07/a_dix_huit_heures_tout_le_service_etait_a_la_cafeteria_pour_le_pot_de.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e30",
+          "type": "fillGap",
+          "prompt": "Souffle tes bougies et fais un ___ !",
+          "answer": "vœu",
+          "options": [
+            "verre",
+            "pot",
+            "vœu"
+          ],
+          "itemId": "un-voeu"
+        },
+        {
+          "id": "c1-u07-l4-e31",
+          "type": "buildSentence",
+          "english": "We are paying tribute tonight to a remarkable woman.",
+          "tiles": [
+            "une",
+            "nous",
+            "rendons",
+            "hommage",
+            "ce",
+            "soir",
+            "à",
+            "remarquable",
+            "femme"
+          ],
+          "answer": "Nous rendons hommage ce soir à une femme remarquable.",
+          "alsoCorrect": [
+            "Ce soir, nous rendons hommage à une femme remarquable.",
+            "Nous rendons hommage à une femme remarquable, ce soir."
+          ],
+          "itemId": "rendre-hommage-a"
+        },
+        {
+          "id": "c1-u07-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Levons nos verre à Martine !",
+          "answer": "Levons nos verres à Martine !",
+          "options": [
+            "verres",
+            "vers",
+            "verts"
+          ],
+          "why": "Several glasses: nos verres. It sounds the same.",
+          "itemId": "lever-son-verre"
+        },
+        {
+          "id": "c1-u07-l4-e33",
+          "type": "fillGap",
+          "prompt": "Les jeunes sont là pour prendre la ___.",
+          "answer": "relève",
+          "options": [
+            "cérémonie",
+            "pensée",
+            "relève"
+          ],
+          "itemId": "prendre-la-releve"
+        },
+        {
+          "id": "c1-u07-l4-e34",
+          "type": "translate",
+          "english": "Let's drink to your success! (to a friend, use trinquer)",
+          "answer": "On trinque à ta réussite !",
+          "alsoCorrect": [
+            "Trinquons à ta réussite !"
+          ],
+          "itemId": "trinquer"
+        },
+        {
+          "id": "c1-u07-l4-e35",
+          "type": "buildSentence",
+          "english": "I would like to spare a thought for those who are no longer here.",
+          "tiles": [
+            "pour",
+            "une",
+            "ne",
+            "sont",
+            "je",
+            "avoir",
+            "là",
+            "plus",
+            "ceux",
+            "voudrais",
+            "qui",
+            "pensée"
+          ],
+          "answer": "Je voudrais avoir une pensée pour ceux qui ne sont plus là.",
+          "itemId": "avoir-une-pensee-pour"
+        },
+        {
+          "id": "c1-u07-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "La cérémonies a eu lieu sous la pluie.",
+          "answer": "La cérémonie a eu lieu sous la pluie.",
+          "options": [
+            "sérénité",
+            "cérémonie",
+            "cérémonial"
+          ],
+          "why": "One ceremony: la cérémonie. It sounds the same.",
+          "itemId": "une-ceremonie"
+        },
+        {
+          "id": "c1-u07-l4-e37",
+          "type": "fillGap",
+          "prompt": "Je tiens à vous exprimer ma profonde ___.",
+          "answer": "reconnaissance",
+          "options": [
+            "relève",
+            "cérémonie",
+            "reconnaissance"
+          ],
+          "itemId": "la-reconnaissance"
+        },
+        {
+          "id": "c1-u07-l4-e38",
+          "type": "buildSentence",
+          "english": "The minister opened the bridge officially, then it closed for a month.",
+          "tiles": [
+            "ministre",
+            "le",
+            "inauguré",
+            "pont",
+            "pendant",
+            "a",
+            "fermé",
+            "un",
+            "a",
+            "mois",
+            "il",
+            "le",
+            "puis"
+          ],
+          "answer": "Le ministre a inauguré le pont, puis il a fermé pendant un mois.",
+          "itemId": "inaugurer"
+        },
+        {
+          "id": "c1-u07-l4-e39",
+          "type": "translate",
+          "english": "Are you coming to my leaving do? (to a friend)",
+          "answer": "Tu viens à mon pot de départ ?",
+          "alsoCorrect": [
+            "Est-ce que tu viens à mon pot de départ ?",
+            "Viens-tu à mon pot de départ ?"
+          ],
+          "itemId": "un-pot-de-depart"
+        },
+        {
+          "id": "c1-u07-l4-e40",
+          "type": "dictation",
+          "answer": "Tous mes vœux de bonheur !",
+          "itemId": "un-voeu",
+          "audio": "assets/audio/c1/u07/tous_mes_voeux_de_bonheur.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Levons nos verres à Martine !",
+          "itemId": "lever-son-verre",
+          "audio": "assets/audio/c1/u07/levons_nos_verres_a_martine.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e42",
+          "type": "sayIt",
+          "english": "Make a wish! (to a friend)",
+          "answer": "Fais un vœu !",
+          "itemId": "un-voeu"
+        },
+        {
+          "id": "c1-u07-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai une pensée pour mon père.",
+          "itemId": "avoir-une-pensee-pour",
+          "audio": "assets/audio/c1/u07/jai_une_pensee_pour_mon_pere.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e44",
+          "type": "sayIt",
+          "english": "Who's going to take over? (use relève)",
+          "answer": "Qui va prendre la relève ?",
+          "itemId": "prendre-la-releve"
+        },
+        {
+          "id": "c1-u07-l4-e45",
+          "type": "sayIt",
+          "english": "The ceremony starts at eleven.",
+          "answer": "La cérémonie commence à onze heures.",
+          "itemId": "une-ceremonie"
+        },
+        {
+          "id": "c1-u07-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous rendons hommage à toutes les victimes.",
+          "itemId": "rendre-hommage-a",
+          "audio": "assets/audio/c1/u07/nous_rendons_hommage_a_toutes_les_victimes.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e47",
+          "type": "sayIt",
+          "english": "I express all my gratitude to you. (formal)",
+          "answer": "Je vous exprime toute ma reconnaissance.",
+          "itemId": "la-reconnaissance"
+        },
+        {
+          "id": "c1-u07-l4-e48",
+          "type": "sayIt",
+          "english": "Your best friend is getting married. Give the toast: a memory, a wish, and glasses up!",
+          "answer": "Permettez-moi de… Je vous souhaite… Levons nos verres…",
+          "itemId": "trinquer"
+        },
+        {
+          "id": "c1-u07-l4-e49",
+          "type": "dictation",
+          "answer": "Le maire a inauguré la piscine.",
+          "itemId": "inaugurer",
+          "audio": "assets/audio/c1/u07/le_maire_a_inaugure_la_piscine.mp3"
+        },
+        {
+          "id": "c1-u07-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Mon téléphone s'ouvre par reconnaissance faciale.\" What does the phone know?",
+          "answer": "My face",
+          "options": [
+            "My face",
+            "My password",
+            "My gratitude"
+          ],
+          "itemId": "la-reconnaissance"
+        },
+        {
+          "id": "c1-u07-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Rendre hommage à": "To pay tribute to",
+            "Lever son verre": "To raise one's glass",
+            "Trinquer": "To clink glasses",
+            "Inaugurer": "To open officially",
+            "Avoir une pensée pour": "To spare a thought for",
+            "Prendre la relève": "To take over",
+            "Un pot de départ": "A leaving do",
+            "Une cérémonie": "A ceremony"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u07-l5",
+      "title": "The leaving do",
+      "outcome": "You can run an event from the agenda to the last toast.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u07-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Convoquer": "To summon",
+            "L'ordre du jour": "The agenda",
+            "Un compte rendu": "Minutes",
+            "Présider": "To chair",
+            "Reporter": "To postpone",
+            "Un discours": "A speech",
+            "Une diapositive": "A slide",
+            "Une cérémonie": "A ceremony"
+          }
+        },
+        {
+          "id": "c1-u07-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the director announce at four o'clock?",
+          "french": "Faisons vite le point : il reste une heure avant le pot, et le gâteau n'est pas là !",
+          "answer": "The cake is missing",
+          "options": [
+            "Martine is ill",
+            "The party is cancelled",
+            "The cake is missing"
+          ],
+          "itemId": "faire-le-point",
+          "audio": "assets/audio/c1/u07/faisons_vite_le_point_il_reste_une_heure_avant_le_pot_et_le_gateau.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e3",
+          "type": "buildSentence",
+          "english": "We are closing the meeting early for Martine's leaving do. (use nous levons)",
+          "tiles": [
+            "martine",
+            "de",
+            "plus",
+            "pour",
+            "tôt",
+            "séance",
+            "de",
+            "nous",
+            "départ",
+            "levons",
+            "la",
+            "le",
+            "pot"
+          ],
+          "answer": "Nous levons la séance plus tôt pour le pot de départ de Martine.",
+          "alsoCorrect": [
+            "Pour le pot de départ de Martine, nous levons la séance plus tôt."
+          ],
+          "itemId": "lever-la-seance"
+        },
+        {
+          "id": "c1-u07-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "La surprise a été voté à l'unanimité.",
+          "answer": "La surprise a été votée à l'unanimité.",
+          "options": [
+            "votée",
+            "voter",
+            "votés"
+          ],
+          "why": "Surprise is feminine: votée. It sounds the same.",
+          "itemId": "a-lunanimite"
+        },
+        {
+          "id": "c1-u07-l5-e5",
+          "type": "fillGap",
+          "prompt": "Il a fallu ___ : un vélo ou un voyage ?",
+          "answer": "trancher",
+          "options": [
+            "trancher",
+            "applaudir",
+            "tranché"
+          ],
+          "itemId": "trancher"
+        },
+        {
+          "id": "c1-u07-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "The travel idea won 14 to 13. How close was it?",
+          "answer": "À une voix près",
+          "options": [
+            "À la rigueur",
+            "À l'unanimité",
+            "À une voix près"
+          ],
+          "itemId": "une-voix"
+        },
+        {
+          "id": "c1-u07-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Déléguer": "To delegate",
+            "S'abstenir": "To abstain",
+            "Soumettre": "To submit",
+            "Parvenir à": "To manage to",
+            "Improviser": "To improvise",
+            "Applaudir": "To applaud",
+            "Trinquer": "To clink glasses"
+          }
+        },
+        {
+          "id": "c1-u07-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why didn't Paul vote?",
+          "french": "Moi, je déteste les cadeaux, je me suis abstenu.",
+          "answer": "He dislikes presents",
+          "options": [
+            "He was asleep",
+            "He was away",
+            "He dislikes presents"
+          ],
+          "itemId": "sabstenir",
+          "audio": "assets/audio/c1/u07/moi_je_deteste_les_cadeaux_je_me_suis_abstenu.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e9",
+          "type": "fillGap",
+          "prompt": "Nous sommes enfin ___ à trouver un cadeau.",
+          "answer": "parvenus",
+          "options": [
+            "soumis",
+            "parvenus",
+            "tenus"
+          ],
+          "itemId": "parvenir-a"
+        },
+        {
+          "id": "c1-u07-l5-e10",
+          "type": "match",
+          "prompt": "Match the job to the person.",
+          "pairs": {
+            "Il préside": "le directeur",
+            "Il fait le compte rendu": "le secrétaire",
+            "Elle prend la relève": "la jeune collègue",
+            "Elle fait un discours": "Martine"
+          },
+          "itemId": "presider"
+        },
+        {
+          "id": "c1-u07-l5-e11",
+          "type": "buildSentence",
+          "english": "The director finally gave the go-ahead for the trip.",
+          "tiles": [
+            "directeur",
+            "son",
+            "enfin",
+            "le",
+            "pour",
+            "donné",
+            "feu",
+            "vert",
+            "le",
+            "a",
+            "voyage"
+          ],
+          "answer": "Le directeur a enfin donné son feu vert pour le voyage.",
+          "alsoCorrect": [
+            "Enfin, le directeur a donné son feu vert pour le voyage."
+          ],
+          "itemId": "le-feu-vert"
+        },
+        {
+          "id": "c1-u07-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "L'échéances est ce soir à dix-huit heures.",
+          "answer": "L'échéance est ce soir à dix-huit heures.",
+          "options": [
+            "L'échéant",
+            "L'échéance",
+            "L'échelle"
+          ],
+          "why": "One deadline: l'échéance. It sounds the same.",
+          "itemId": "une-echeance"
+        },
+        {
+          "id": "c1-u07-l5-e13",
+          "type": "translate",
+          "english": "There's a disagreement about the date.",
+          "answer": "Il y a un désaccord sur la date.",
+          "alsoCorrect": [
+            "Il y a un désaccord au sujet de la date."
+          ],
+          "itemId": "un-desaccord"
+        },
+        {
+          "id": "c1-u07-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What happens to Monsieur Vasseur?",
+          "french": "Chère Martine, je… Pardon. J'ai un trou de mémoire. Quelqu'un a vu mes notes ?",
+          "answer": "His mind goes blank",
+          "options": [
+            "His mind goes blank",
+            "He's crying",
+            "He's angry"
+          ],
+          "itemId": "un-trou-de-memoire",
+          "audio": "assets/audio/c1/u07/chere_martine_je_pardon_jai_un_trou_de_memoire_quelquun_a_vu_mes_notes.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "He hands you the microphone. What does he say?",
+          "answer": "Je vous cède la parole !",
+          "options": [
+            "Je vous délègue Martine !",
+            "Je vous cède la parole !",
+            "Je vous convoque !"
+          ],
+          "itemId": "je-cede-la-parole"
+        },
+        {
+          "id": "c1-u07-l5-e16",
+          "type": "fillGap",
+          "prompt": "___-moi de vous raconter une histoire.",
+          "answer": "Permettez",
+          "options": [
+            "Cédez",
+            "Tenez",
+            "Permettez"
+          ],
+          "itemId": "permettez-moi-de"
+        },
+        {
+          "id": "c1-u07-l5-e17",
+          "type": "buildSentence",
+          "english": "On her first day, Martine improvised a speech in Italian. (use avait improvisé)",
+          "tiles": [
+            "un",
+            "discours",
+            "le",
+            "martine",
+            "italien",
+            "avait",
+            "en",
+            "improvisé",
+            "premier",
+            "jour"
+          ],
+          "answer": "Le premier jour, Martine avait improvisé un discours en italien.",
+          "alsoCorrect": [
+            "Martine avait improvisé un discours en italien, le premier jour."
+          ],
+          "itemId": "improviser"
+        },
+        {
+          "id": "c1-u07-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Je vais faire": "court.",
+            "Je tiens": "à te remercier.",
+            "J'ai une pensée": "pour ton mari.",
+            "Levons": "nos verres !"
+          },
+          "itemId": "faire-court"
+        },
+        {
+          "id": "c1-u07-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Tout le monde ont applaudi l'anecdote.",
+          "answer": "Tout le monde a applaudi l'anecdote.",
+          "options": [
+            "as",
+            "a",
+            "avaient"
+          ],
+          "why": "Tout le monde takes il: a applaudi.",
+          "itemId": "applaudir"
+        },
+        {
+          "id": "c1-u07-l5-e20",
+          "type": "translate",
+          "english": "Next slide, please. (polite)",
+          "answer": "Diapositive suivante, s'il vous plaît.",
+          "alsoCorrect": [
+            "La diapositive suivante, s'il vous plaît.",
+            "Diapo suivante, s'il vous plaît."
+          ],
+          "itemId": "une-diapositive"
+        },
+        {
+          "id": "c1-u07-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What will Martine do now?",
+          "french": "Je vais inaugurer mon nouveau jardin, et surtout, je ne convoquerai plus personne !",
+          "answer": "Enjoy her garden",
+          "options": [
+            "Call meetings",
+            "Enjoy her garden",
+            "Open a school"
+          ],
+          "itemId": "inaugurer",
+          "audio": "assets/audio/c1/u07/je_vais_inaugurer_mon_nouveau_jardin_et_surtout_je_ne_convoquerai.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "L'ordre du jour": "la liste des sujets",
+            "Un vœu": "ce qu'on souhaite",
+            "La relève": "ceux qui viennent après"
+          },
+          "itemId": "lordre-du-jour"
+        },
+        {
+          "id": "c1-u07-l5-e23",
+          "type": "fillGap",
+          "prompt": "Nous rendons ___ à trente-deux ans de travail.",
+          "answer": "hommage",
+          "options": [
+            "compte",
+            "reconnaissance",
+            "hommage"
+          ],
+          "itemId": "rendre-hommage-a"
+        },
+        {
+          "id": "c1-u07-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Une séance",
+            "Une réunion",
+            "Une cérémonie",
+            "Une anecdote"
+          ],
+          "answer": "Une anecdote",
+          "why": "The others bring people together.",
+          "itemId": "une-anecdote"
+        },
+        {
+          "id": "c1-u07-l5-e25",
+          "type": "buildSentence",
+          "english": "Who will take over? Martine never knew how to delegate!",
+          "tiles": [
+            "déléguer",
+            "la",
+            "prendra",
+            "jamais",
+            "qui",
+            "relève",
+            "martine",
+            "n'a",
+            "su"
+          ],
+          "answer": "Qui prendra la relève ? Martine n'a jamais su déléguer !",
+          "itemId": "prendre-la-releve"
+        },
+        {
+          "id": "c1-u07-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Ton temps de parole est terminé !\" shouts Martine, laughing. What does she want?",
+          "answer": "To stop the compliments",
+          "options": [
+            "To go home",
+            "To speak longer",
+            "To stop the compliments"
+          ],
+          "itemId": "le-temps-de-parole"
+        },
+        {
+          "id": "c1-u07-l5-e27",
+          "type": "dictation",
+          "answer": "Le compte rendu de la fête sera court.",
+          "itemId": "un-compte-rendu",
+          "audio": "assets/audio/c1/u07/le_compte_rendu_de_la_fete_sera_court.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au nom de toute l'équipe, merci.",
+          "itemId": "la-reconnaissance",
+          "audio": "assets/audio/c1/u07/au_nom_de_toute_lequipe_merci.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e29",
+          "type": "sayIt",
+          "english": "I really want to thank you. (formal, use tenir)",
+          "answer": "Je tiens à vous remercier.",
+          "itemId": "tenir-a"
+        },
+        {
+          "id": "c1-u07-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai une pensée pour ceux qui n'ont pas pu venir.",
+          "itemId": "avoir-une-pensee-pour",
+          "audio": "assets/audio/c1/u07/jai_une_pensee_pour_ceux_qui_nont_pas_pu_venir.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e31",
+          "type": "sayIt",
+          "english": "Madame Roy sends her apologies. (use excusée)",
+          "answer": "Madame Roy est excusée.",
+          "itemId": "etre-excuse"
+        },
+        {
+          "id": "c1-u07-l5-e32",
+          "type": "sayIt",
+          "english": "Let's drink to your success! (to a friend, use trinquer)",
+          "answer": "On trinque à ta réussite !",
+          "alsoCorrect": [
+            "Trinquons à ta réussite !"
+          ],
+          "itemId": "trinquer"
+        },
+        {
+          "id": "c1-u07-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous soumets une dernière idée : chantons !",
+          "itemId": "soumettre",
+          "audio": "assets/audio/c1/u07/je_vous_soumets_une_derniere_idee_chantons.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e34",
+          "type": "sayIt",
+          "english": "Let's start by going round the table. (use nous)",
+          "answer": "Commençons par un tour de table.",
+          "itemId": "un-tour-de-table"
+        },
+        {
+          "id": "c1-u07-l5-e35",
+          "type": "sayIt",
+          "english": "Make a wish! (to a friend)",
+          "answer": "Fais un vœu !",
+          "itemId": "un-voeu"
+        },
+        {
+          "id": "c1-u07-l5-e36",
+          "type": "sayIt",
+          "english": "Your turn, microphone in hand: a word of welcome, one story, a thank-you, a wish and a toast.",
+          "answer": "Permettez-moi de… Une anecdote : … Levons nos verres à…",
+          "itemId": "lever-son-verre"
+        },
+        {
+          "id": "c1-u07-l5-e37",
+          "type": "dictation",
+          "answer": "Je vous exprime toute ma reconnaissance.",
+          "itemId": "la-reconnaissance",
+          "audio": "assets/audio/c1/u07/je_vous_exprime_toute_ma_reconnaissance.mp3"
+        },
+        {
+          "id": "c1-u07-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Martine wipes her eyes: \"Et le prochain qui me convoque, je le mords !\" What is she?",
+          "answer": "Moved, and joking",
+          "options": [
+            "Afraid",
+            "Moved, and joking",
+            "Furious"
+          ],
+          "itemId": "convoquer"
+        },
+        {
+          "id": "c1-u07-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Le temps de parole": "Speaking time",
+            "Un tour de table": "Going round the table",
+            "À l'unanimité": "Unanimously",
+            "Faire court": "To keep it short",
+            "Tenir à": "To be keen to",
+            "Une anecdote": "A short, funny story",
+            "La reconnaissance": "Gratitude",
+            "Un pot de départ": "A leaving do"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u07-rp",
+    "title": "The leaving do",
+    "setting": "A meeting room in Nantes, turned into a party. Your colleague Martine retires tonight after thirty-two years.",
+    "aiRole": "Monsieur Vasseur, the director, who has lost his speech and hands you the microphone",
+    "learnerGoal": "Improvise: greet everyone, tell one story about Martine, thank her, wish her well and raise a glass.",
+    "openingLine": "Mes chers amis… euh… j'avais un discours. Je ne le trouve plus. Je cède donc la parole à… vous ! Oui, vous !",
+    "targetPhrases": [
+      "Permettez-moi de…",
+      "Je tiens à remercier…",
+      "Une anecdote me revient…",
+      "Au nom de toute l'équipe, …",
+      "Levons nos verres à… !"
+    ],
+    "maxTurns": 8
+  }
+}

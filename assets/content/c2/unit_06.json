@@ -1,0 +1,3000 @@
+{
+  "id": "c2-u06",
+  "level": "C2",
+  "number": 6,
+  "title": "Writing in your own voice",
+  "summary": "Polish, prune, find the exact word and the right rhythm, until the page sounds like you, in French.",
+  "goals": [
+    "Rework a first draft until it shines",
+    "Replace faire, dire, chose and il y a with the exact word",
+    "Give your sentences rhythm",
+    "Hear when a tone is stiff, pompous or just right",
+    "Write a page nobody else could have written"
+  ],
+  "lessons": [
+    {
+      "id": "c2-u06-l1",
+      "title": "From draft to page",
+      "topic": "Rewriting",
+      "outcome": "You can turn a first draft into a finished page.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-premier-jet",
+          "type": "phrase",
+          "french": "Un premier jet",
+          "english": "A first draft",
+          "pronunciation": "uhn pruh-myay ZHEH",
+          "audio": "assets/audio/c2/u06/un_premier_jet.mp3",
+          "note": "From jeter: thrown onto the page.",
+          "exampleFrench": "Ce n'est qu'un premier jet.",
+          "exampleEnglish": "It's only a first draft."
+        },
+        {
+          "id": "la-page-blanche",
+          "type": "phrase",
+          "french": "La page blanche",
+          "english": "The blank page / Writer's block",
+          "pronunciation": "la pazh BLAHNSH",
+          "audio": "assets/audio/c2/u06/la_page_blanche.mp3",
+          "note": "L'angoisse de la page blanche: the fear every writer knows.",
+          "exampleFrench": "Il souffre du syndrome de la page blanche.",
+          "exampleEnglish": "He has writer's block."
+        },
+        {
+          "id": "satteler-a",
+          "type": "phrase",
+          "french": "S'atteler à",
+          "english": "To get down to",
+          "verb": "s'atteler",
+          "pronunciation": "sat-LAY ah",
+          "audio": "assets/audio/c2/u06/satteler_a.mp3",
+          "note": "From harnessing horses to a cart: real work begins.",
+          "exampleFrench": "Je m'attelle au dernier chapitre.",
+          "exampleEnglish": "I'm getting down to the last chapter."
+        },
+        {
+          "id": "peaufiner",
+          "type": "word",
+          "french": "Peaufiner",
+          "english": "To polish",
+          "verb": "peaufiner",
+          "pronunciation": "poh-fee-NAY",
+          "audio": "assets/audio/c2/u06/peaufiner.mp3",
+          "note": "From peau fine: rubbing with a soft chamois leather.",
+          "exampleFrench": "Je peaufine mon texte.",
+          "exampleEnglish": "I'm polishing my text."
+        },
+        {
+          "id": "elaguer",
+          "type": "word",
+          "french": "Élaguer",
+          "english": "To prune / To cut back",
+          "verb": "élaguer",
+          "pronunciation": "ay-la-GAY",
+          "audio": "assets/audio/c2/u06/elaguer.mp3",
+          "note": "For trees, and for sentences.",
+          "exampleFrench": "Il faut élaguer ce paragraphe.",
+          "exampleEnglish": "This paragraph needs pruning."
+        },
+        {
+          "id": "etoffer",
+          "type": "word",
+          "french": "Étoffer",
+          "english": "To flesh out",
+          "verb": "étoffer",
+          "pronunciation": "ay-to-FAY",
+          "audio": "assets/audio/c2/u06/etoffer.mp3",
+          "note": "From une étoffe, a fabric: give it more cloth.",
+          "exampleFrench": "Étoffez votre conclusion.",
+          "exampleEnglish": "Flesh out your conclusion."
+        },
+        {
+          "id": "retoucher",
+          "type": "word",
+          "french": "Retoucher",
+          "english": "To touch up / To alter",
+          "verb": "retoucher",
+          "pronunciation": "ruh-too-SHAY",
+          "audio": "assets/audio/c2/u06/retoucher.mp3",
+          "note": "A page, a photo, or trousers that are too long.",
+          "exampleFrench": "J'ai retouché la première phrase.",
+          "exampleEnglish": "I touched up the first sentence."
+        },
+        {
+          "id": "bacler",
+          "type": "word",
+          "french": "Bâcler",
+          "english": "To botch / To rush",
+          "verb": "bâcler",
+          "pronunciation": "bah-KLAY",
+          "audio": "assets/audio/c2/u06/bacler.mp3",
+          "note": "Done fast, done badly.",
+          "exampleFrench": "Ne bâcle pas la fin !",
+          "exampleEnglish": "Don't rush the ending!"
+        },
+        {
+          "id": "une-redite",
+          "type": "word",
+          "french": "Une redite",
+          "english": "A needless repetition",
+          "pronunciation": "ewn ruh-DEET",
+          "audio": "assets/audio/c2/u06/une_redite.mp3",
+          "note": "From redire. You've said it already!",
+          "exampleFrench": "Ce passage est une redite.",
+          "exampleEnglish": "This passage is a needless repetition."
+        },
+        {
+          "id": "la-relecture",
+          "type": "word",
+          "french": "La relecture",
+          "english": "Proofreading / Rereading",
+          "pronunciation": "la ruh-lehk-TEWR",
+          "audio": "assets/audio/c2/u06/la_relecture.mp3",
+          "note": "Aloud, if you can: the ear finds what the eye misses.",
+          "exampleFrench": "La relecture prend du temps.",
+          "exampleEnglish": "Proofreading takes time."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u06-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une devinette": "A riddle",
+            "Taquiner": "To tease",
+            "Un clin d'œil": "A nod to something",
+            "Faire un tabac": "To be a big hit",
+            "Une anaphore": "Repetition at the start",
+            "Un cliché": "A cliché"
+          }
+        },
+        {
+          "id": "c2-u06-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the chairwoman want?",
+          "french": "Nous parlons de vacances depuis vingt minutes. Revenons à nos moutons : le budget !",
+          "answer": "To return to the budget",
+          "options": [
+            "To buy sheep",
+            "To go on holiday",
+            "To return to the budget"
+          ],
+          "itemId": "revenons-a-nos-moutons",
+          "audio": "assets/audio/c2/u06/nous_parlons_de_vacances_depuis_vingt_minutes_revenons_a_nos_moutons.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Tes blagues tombe à plat.",
+          "answer": "Tes blagues tombent à plat.",
+          "options": [
+            "tombent",
+            "tomber",
+            "tombes"
+          ],
+          "why": "Several jokes: elles tombent. It sounds the same.",
+          "itemId": "tomber-a-plat"
+        },
+        {
+          "id": "c2-u06-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"C'est un premier jet, ne soyez pas trop sévère !\" What is she showing you?",
+          "answer": "Une première version",
+          "options": [
+            "Un livre imprimé",
+            "Une première version",
+            "Un avion"
+          ],
+          "itemId": "un-premier-jet"
+        },
+        {
+          "id": "c2-u06-l1-e5",
+          "type": "wordCard",
+          "itemId": "un-premier-jet"
+        },
+        {
+          "id": "c2-u06-l1-e6",
+          "type": "shadowing",
+          "french": "Un premier jet",
+          "itemId": "un-premier-jet",
+          "audio": "assets/audio/c2/u06/un_premier_jet.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e7",
+          "type": "wordCard",
+          "itemId": "la-page-blanche"
+        },
+        {
+          "id": "c2-u06-l1-e8",
+          "type": "wordCard",
+          "itemId": "satteler-a"
+        },
+        {
+          "id": "c2-u06-l1-e9",
+          "type": "shadowing",
+          "french": "S'atteler à",
+          "itemId": "satteler-a",
+          "audio": "assets/audio/c2/u06/satteler_a.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e10",
+          "type": "wordCard",
+          "itemId": "peaufiner"
+        },
+        {
+          "id": "c2-u06-l1-e11",
+          "type": "wordCard",
+          "itemId": "elaguer"
+        },
+        {
+          "id": "c2-u06-l1-e12",
+          "type": "shadowing",
+          "french": "Élaguer",
+          "itemId": "elaguer",
+          "audio": "assets/audio/c2/u06/elaguer.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e13",
+          "type": "wordCard",
+          "itemId": "etoffer"
+        },
+        {
+          "id": "c2-u06-l1-e14",
+          "type": "wordCard",
+          "itemId": "retoucher"
+        },
+        {
+          "id": "c2-u06-l1-e15",
+          "type": "shadowing",
+          "french": "Retoucher",
+          "itemId": "retoucher",
+          "audio": "assets/audio/c2/u06/retoucher.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e16",
+          "type": "wordCard",
+          "itemId": "bacler"
+        },
+        {
+          "id": "c2-u06-l1-e17",
+          "type": "wordCard",
+          "itemId": "une-redite"
+        },
+        {
+          "id": "c2-u06-l1-e18",
+          "type": "shadowing",
+          "french": "Une redite",
+          "itemId": "une-redite",
+          "audio": "assets/audio/c2/u06/une_redite.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e19",
+          "type": "wordCard",
+          "itemId": "la-relecture"
+        },
+        {
+          "id": "c2-u06-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What should the writer do with the text?",
+          "french": "Trop d'adjectifs, trop d'adverbes ! Élaguez, élaguez : la phrase respirera.",
+          "answer": "Cut it back",
+          "options": [
+            "Make it longer",
+            "Throw it away",
+            "Cut it back"
+          ],
+          "itemId": "elaguer",
+          "audio": "assets/audio/c2/u06/trop_dadjectifs_trop_dadverbes_elaguez_elaguez_la_phrase_respirera.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un premier jet": "A first draft",
+            "Peaufiner": "To polish",
+            "Élaguer": "To prune",
+            "Étoffer": "To flesh out",
+            "Bâcler": "To botch"
+          }
+        },
+        {
+          "id": "c2-u06-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You've been staring at the screen for three hours, and not one word has come. What is it?",
+          "answer": "L'angoisse de la page blanche",
+          "options": [
+            "Une redite",
+            "La relecture",
+            "L'angoisse de la page blanche"
+          ],
+          "itemId": "la-page-blanche"
+        },
+        {
+          "id": "c2-u06-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is the text long enough?",
+          "french": "L'idée est belle, mais dix lignes, c'est maigre. Il faut étoffer le personnage du père.",
+          "answer": "No, it needs more",
+          "options": [
+            "It's too long",
+            "No, it needs more",
+            "Yes, it's perfect"
+          ],
+          "itemId": "etoffer",
+          "audio": "assets/audio/c2/u06/lidee_est_belle_mais_dix_lignes_cest_maigre_il_faut_etoffer_le.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Comme je l'ai déjà dit plus haut, je le répète encore…\" What is this?",
+          "answer": "Une redite",
+          "options": [
+            "Une redite",
+            "Un premier jet",
+            "Une trouvaille"
+          ],
+          "itemId": "une-redite"
+        },
+        {
+          "id": "c2-u06-l1-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "S'atteler": "à la tâche.",
+            "Peaufiner": "les détails.",
+            "Retoucher": "une photo.",
+            "Bâcler": "ses devoirs."
+          },
+          "itemId": "retoucher"
+        },
+        {
+          "id": "c2-u06-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What do they say about the last chapter?",
+          "french": "On sent que l'auteur avait un train à prendre : le dernier chapitre est bâclé.",
+          "answer": "It was rushed",
+          "options": [
+            "It's missing",
+            "It's the best",
+            "It was rushed"
+          ],
+          "itemId": "bacler",
+          "audio": "assets/audio/c2/u06/on_sent_que_lauteur_avait_un_train_a_prendre_le_dernier_chapitre_est.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Gâcher",
+            "Peaufiner",
+            "Négliger",
+            "Bâcler"
+          ],
+          "answer": "Peaufiner",
+          "why": "The others are ways of doing it badly.",
+          "itemId": "peaufiner"
+        },
+        {
+          "id": "c2-u06-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai trouvé trois coquilles et une date fausse en page six.\" What has he just finished?",
+          "answer": "La relecture",
+          "options": [
+            "La relecture",
+            "Un premier jet",
+            "Le petit-déjeuner"
+          ],
+          "itemId": "la-relecture"
+        },
+        {
+          "id": "c2-u06-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "When did she start the real work?",
+          "french": "J'ai rangé mon bureau, taillé mes crayons, nourri le chat… Puis, vers midi, je me suis enfin attelée au texte.",
+          "answer": "Around noon",
+          "options": [
+            "Around noon",
+            "She didn't",
+            "At dawn"
+          ],
+          "itemId": "satteler-a",
+          "audio": "assets/audio/c2/u06/jai_range_mon_bureau_taille_mes_crayons_nourri_le_chat_puis_vers_midi.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e30",
+          "type": "fillGap",
+          "prompt": "Une semaine pour écrire, un mois pour ___.",
+          "answer": "peaufiner",
+          "options": [
+            "bâcler",
+            "peaufiner",
+            "rétorquer"
+          ],
+          "itemId": "peaufiner"
+        },
+        {
+          "id": "c2-u06-l1-e31",
+          "type": "buildSentence",
+          "english": "I'd rather prune than flesh out: my first drafts are always too long. (use je préfère, plutôt que d')",
+          "tiles": [
+            "longs",
+            "je",
+            "plutôt",
+            "préfère",
+            "toujours",
+            "mes",
+            "jets",
+            "élaguer",
+            "d'étoffer",
+            "que",
+            "sont",
+            "trop",
+            "premiers"
+          ],
+          "answer": "Je préfère élaguer plutôt que d'étoffer : mes premiers jets sont toujours trop longs.",
+          "itemId": "un-premier-jet"
+        },
+        {
+          "id": "c2-u06-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle élagues son roman.",
+          "answer": "Elle élague son roman.",
+          "options": [
+            "élaguent",
+            "élague",
+            "élaguer"
+          ],
+          "why": "She: elle élague. It sounds the same.",
+          "itemId": "elaguer"
+        },
+        {
+          "id": "c2-u06-l1-e33",
+          "type": "fillGap",
+          "prompt": "Coupe cette phrase : c'est une ___, tu l'as déjà dit.",
+          "answer": "redite",
+          "options": [
+            "coquille",
+            "relecture",
+            "redite"
+          ],
+          "itemId": "une-redite"
+        },
+        {
+          "id": "c2-u06-l1-e34",
+          "type": "translate",
+          "english": "Don't rush the ending! (to a friend)",
+          "answer": "Ne bâcle pas la fin !",
+          "itemId": "bacler"
+        },
+        {
+          "id": "c2-u06-l1-e35",
+          "type": "buildSentence",
+          "english": "Proofreading takes time, and an honest friend. (use demande)",
+          "tiles": [
+            "et",
+            "ami",
+            "demande",
+            "un",
+            "relecture",
+            "la",
+            "du",
+            "honnête",
+            "temps"
+          ],
+          "answer": "La relecture demande du temps et un ami honnête.",
+          "alsoCorrect": [
+            "La relecture demande un ami honnête et du temps."
+          ],
+          "itemId": "la-relecture"
+        },
+        {
+          "id": "c2-u06-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Vos conclusions sont peu étoffé.",
+          "answer": "Vos conclusions sont peu étoffées.",
+          "options": [
+            "étoffer",
+            "étoffées",
+            "étoffe"
+          ],
+          "why": "Conclusions: feminine, several: étoffées. It sounds the same.",
+          "itemId": "etoffer"
+        },
+        {
+          "id": "c2-u06-l1-e37",
+          "type": "fillGap",
+          "prompt": "Je m'___ enfin au dernier chapitre.",
+          "answer": "attelle",
+          "options": [
+            "attelle",
+            "élague",
+            "étoffe"
+          ],
+          "itemId": "satteler-a"
+        },
+        {
+          "id": "c2-u06-l1-e38",
+          "type": "buildSentence",
+          "english": "Facing the blank page, start in the middle. (to a friend, use commence)",
+          "tiles": [
+            "blanche",
+            "par",
+            "le",
+            "la",
+            "page",
+            "à",
+            "face",
+            "commence",
+            "milieu"
+          ],
+          "answer": "Face à la page blanche, commence par le milieu.",
+          "alsoCorrect": [
+            "Commence par le milieu, face à la page blanche."
+          ],
+          "itemId": "la-page-blanche"
+        },
+        {
+          "id": "c2-u06-l1-e39",
+          "type": "translate",
+          "english": "I touched up the first sentence.",
+          "answer": "J'ai retouché la première phrase.",
+          "itemId": "retoucher"
+        },
+        {
+          "id": "c2-u06-l1-e40",
+          "type": "dictation",
+          "answer": "Un premier jet se retouche toujours.",
+          "itemId": "retoucher",
+          "audio": "assets/audio/c2/u06/un_premier_jet_se_retouche_toujours.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce n'est qu'un premier jet.",
+          "itemId": "un-premier-jet",
+          "audio": "assets/audio/c2/u06/ce_nest_quun_premier_jet.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e42",
+          "type": "sayIt",
+          "english": "I'm polishing my text.",
+          "answer": "Je peaufine mon texte.",
+          "itemId": "peaufiner"
+        },
+        {
+          "id": "c2-u06-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il souffre du syndrome de la page blanche.",
+          "itemId": "la-page-blanche",
+          "audio": "assets/audio/c2/u06/il_souffre_du_syndrome_de_la_page_blanche.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e44",
+          "type": "sayIt",
+          "english": "This paragraph needs pruning. (use il faut)",
+          "answer": "Il faut élaguer ce paragraphe.",
+          "itemId": "elaguer"
+        },
+        {
+          "id": "c2-u06-l1-e45",
+          "type": "sayIt",
+          "english": "Flesh out your conclusion. (to a colleague, vous)",
+          "answer": "Étoffez votre conclusion.",
+          "itemId": "etoffer"
+        },
+        {
+          "id": "c2-u06-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce passage est une redite.",
+          "itemId": "une-redite",
+          "audio": "assets/audio/c2/u06/ce_passage_est_une_redite.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e47",
+          "type": "sayIt",
+          "english": "Proofreading takes time.",
+          "answer": "La relecture prend du temps.",
+          "itemId": "la-relecture"
+        },
+        {
+          "id": "c2-u06-l1-e48",
+          "type": "sayIt",
+          "english": "How do you write? The first draft, the cuts, the last look.",
+          "answer": "D'abord, … Ensuite, j'élague… Enfin, …",
+          "itemId": "satteler-a"
+        },
+        {
+          "id": "c2-u06-l1-e49",
+          "type": "dictation",
+          "answer": "Je m'attelle à la relecture.",
+          "itemId": "satteler-a",
+          "audio": "assets/audio/c2/u06/je_mattelle_a_la_relecture.mp3"
+        },
+        {
+          "id": "c2-u06-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "Two friends hand in their essays. One is \"bâclé\", the other is \"peaufiné\". Whose would you rather read?",
+          "answer": "The second",
+          "options": [
+            "The second",
+            "The first"
+          ],
+          "itemId": "bacler"
+        },
+        {
+          "id": "c2-u06-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "La page blanche": "The blank page",
+            "S'atteler à": "To get down to",
+            "Peaufiner": "To polish",
+            "Étoffer": "To flesh out",
+            "Retoucher": "To touch up",
+            "Bâcler": "To botch",
+            "Une redite": "A needless repetition",
+            "La relecture": "Proofreading"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u06-l2",
+      "title": "The exact word",
+      "topic": "Precise verbs",
+      "outcome": "You can replace a vague word with the exact one.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-mot-juste",
+          "type": "phrase",
+          "french": "Le mot juste",
+          "english": "The exact word",
+          "pronunciation": "luh moh ZHEWST",
+          "audio": "assets/audio/c2/u06/le_mot_juste.mp3",
+          "note": "Flaubert's obsession: he could spend days looking for one.",
+          "exampleFrench": "Il cherche le mot juste.",
+          "exampleEnglish": "He's looking for the exact word."
+        },
+        {
+          "id": "commettre",
+          "type": "word",
+          "french": "Commettre",
+          "english": "To commit / To make (a mistake)",
+          "verb": "commettre",
+          "pronunciation": "ko-MEHTR",
+          "audio": "assets/audio/c2/u06/commettre.mp3",
+          "note": "Better than faire, for une erreur, un crime, une injustice.",
+          "exampleFrench": "Il a commis une erreur.",
+          "exampleEnglish": "He made a mistake."
+        },
+        {
+          "id": "dresser-une-liste",
+          "type": "phrase",
+          "french": "Dresser une liste",
+          "english": "To draw up a list",
+          "verb": "dresser",
+          "pronunciation": "dreh-SAY ewn LEEST",
+          "audio": "assets/audio/c2/u06/dresser_une_liste.mp3",
+          "note": "Better than faire. Also un bilan, un portrait, la table.",
+          "exampleFrench": "J'ai dressé une liste.",
+          "exampleEnglish": "I've drawn up a list."
+        },
+        {
+          "id": "dissiper",
+          "type": "word",
+          "french": "Dissiper",
+          "english": "To clear up / To dispel",
+          "verb": "dissiper",
+          "pronunciation": "dee-see-PAY",
+          "audio": "assets/audio/c2/u06/dissiper.mp3",
+          "note": "A doubt, a fear, a misunderstanding, or fog.",
+          "exampleFrench": "Je veux dissiper vos doutes.",
+          "exampleEnglish": "I want to clear up your doubts."
+        },
+        {
+          "id": "retorquer",
+          "type": "word",
+          "french": "Rétorquer",
+          "english": "To retort",
+          "verb": "rétorquer",
+          "pronunciation": "ray-tor-KAY",
+          "audio": "assets/audio/c2/u06/retorquer.mp3",
+          "note": "Better than dire, when the answer bites.",
+          "exampleFrench": "« Et alors ? » rétorqua-t-elle.",
+          "exampleEnglish": "\"So what?\" she retorted."
+        },
+        {
+          "id": "marmonner",
+          "type": "word",
+          "french": "Marmonner",
+          "english": "To mumble",
+          "verb": "marmonner",
+          "pronunciation": "mar-mo-NAY",
+          "audio": "assets/audio/c2/u06/marmonner.mp3",
+          "note": "Better than dire, when nobody can hear.",
+          "exampleFrench": "Il marmonne dans sa barbe.",
+          "exampleEnglish": "He's mumbling into his beard."
+        },
+        {
+          "id": "regner",
+          "type": "word",
+          "french": "Régner",
+          "english": "To reign / To prevail",
+          "verb": "régner",
+          "pronunciation": "ray-NYAY",
+          "audio": "assets/audio/c2/u06/regner.mp3",
+          "note": "Better than il y a, for silence, order or fear.",
+          "exampleFrench": "Un grand silence règne ici.",
+          "exampleEnglish": "A great silence reigns here."
+        },
+        {
+          "id": "nouer",
+          "type": "word",
+          "french": "Nouer",
+          "english": "To tie / To form (a friendship)",
+          "verb": "nouer",
+          "pronunciation": "noo-AY",
+          "audio": "assets/audio/c2/u06/nouer.mp3",
+          "note": "From un nœud, a knot. Better than faire, for friendships and ties.",
+          "exampleFrench": "J'ai noué de belles amitiés.",
+          "exampleEnglish": "I've formed fine friendships."
+        },
+        {
+          "id": "abriter",
+          "type": "word",
+          "french": "Abriter",
+          "english": "To shelter / To house",
+          "verb": "abriter",
+          "pronunciation": "a-bree-TAY",
+          "audio": "assets/audio/c2/u06/abriter.mp3",
+          "note": "Better than il y a dans…: Ce palais abrite un musée.",
+          "exampleFrench": "La grange abrite des chouettes.",
+          "exampleEnglish": "The barn is home to owls."
+        },
+        {
+          "id": "regorger-de",
+          "type": "phrase",
+          "french": "Regorger de",
+          "english": "To be overflowing with",
+          "verb": "regorger",
+          "pronunciation": "ruh-gor-ZHAY duh",
+          "audio": "assets/audio/c2/u06/regorger_de.mp3",
+          "note": "Better than il y a beaucoup de.",
+          "exampleFrench": "Le marché regorge de fruits.",
+          "exampleEnglish": "The market is overflowing with fruit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u06-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Peaufiner": "To polish",
+            "Un premier jet": "A first draft",
+            "Bâcler": "To botch",
+            "Une redite": "A needless repetition",
+            "Absurde": "Absurd",
+            "Prescrire": "To prescribe"
+          }
+        },
+        {
+          "id": "c2-u06-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is she writing at the moment?",
+          "french": "Voilà un mois que la page blanche me nargue. Pas une ligne, pas un mot.",
+          "answer": "No, she's stuck",
+          "options": [
+            "Yes, every day",
+            "She has finished",
+            "No, she's stuck"
+          ],
+          "itemId": "la-page-blanche",
+          "audio": "assets/audio/c2/u06/voila_un_mois_que_la_page_blanche_me_nargue_pas_une_ligne_pas_un_mot.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e3",
+          "type": "fillGap",
+          "prompt": "Ce chapitre est trop long, il faut l'___.",
+          "answer": "élaguer",
+          "options": [
+            "étoffer",
+            "élaguer",
+            "atteler"
+          ],
+          "itemId": "elaguer"
+        },
+        {
+          "id": "c2-u06-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"maison\", \"demeure\", \"bicoque\", \"foyer\"… The writer hesitates, then smiles. What has she found?",
+          "answer": "Le mot juste",
+          "options": [
+            "Une erreur",
+            "Le mot juste",
+            "Ses clés"
+          ],
+          "itemId": "le-mot-juste"
+        },
+        {
+          "id": "c2-u06-l2-e5",
+          "type": "wordCard",
+          "itemId": "le-mot-juste"
+        },
+        {
+          "id": "c2-u06-l2-e6",
+          "type": "shadowing",
+          "french": "Le mot juste",
+          "itemId": "le-mot-juste",
+          "audio": "assets/audio/c2/u06/le_mot_juste.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e7",
+          "type": "wordCard",
+          "itemId": "commettre"
+        },
+        {
+          "id": "c2-u06-l2-e8",
+          "type": "wordCard",
+          "itemId": "dresser-une-liste"
+        },
+        {
+          "id": "c2-u06-l2-e9",
+          "type": "shadowing",
+          "french": "Dresser une liste",
+          "itemId": "dresser-une-liste",
+          "audio": "assets/audio/c2/u06/dresser_une_liste.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e10",
+          "type": "wordCard",
+          "itemId": "dissiper"
+        },
+        {
+          "id": "c2-u06-l2-e11",
+          "type": "wordCard",
+          "itemId": "retorquer"
+        },
+        {
+          "id": "c2-u06-l2-e12",
+          "type": "shadowing",
+          "french": "Rétorquer",
+          "itemId": "retorquer",
+          "audio": "assets/audio/c2/u06/retorquer.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e13",
+          "type": "wordCard",
+          "itemId": "marmonner"
+        },
+        {
+          "id": "c2-u06-l2-e14",
+          "type": "wordCard",
+          "itemId": "regner"
+        },
+        {
+          "id": "c2-u06-l2-e15",
+          "type": "shadowing",
+          "french": "Régner",
+          "itemId": "regner",
+          "audio": "assets/audio/c2/u06/regner.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e16",
+          "type": "wordCard",
+          "itemId": "nouer"
+        },
+        {
+          "id": "c2-u06-l2-e17",
+          "type": "wordCard",
+          "itemId": "abriter"
+        },
+        {
+          "id": "c2-u06-l2-e18",
+          "type": "shadowing",
+          "french": "Abriter",
+          "itemId": "abriter",
+          "audio": "assets/audio/c2/u06/abriter.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e19",
+          "type": "wordCard",
+          "itemId": "regorger-de"
+        },
+        {
+          "id": "c2-u06-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is in the old station?",
+          "french": "L'ancienne gare abrite aujourd'hui une bibliothèque et un petit café.",
+          "answer": "A library and a café",
+          "options": [
+            "A library and a café",
+            "Trains",
+            "Nothing"
+          ],
+          "itemId": "abriter",
+          "audio": "assets/audio/c2/u06/lancienne_gare_abrite_aujourdhui_une_bibliotheque_et_un_petit_cafe.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Commettre": "To make, for a mistake",
+            "Dissiper": "To clear up",
+            "Rétorquer": "To retort",
+            "Régner": "To reign",
+            "Le mot juste": "The exact word"
+          }
+        },
+        {
+          "id": "c2-u06-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Mmmouais… sais pas… p't-être\", says a teenager into his cereal. What is he doing?",
+          "answer": "Il marmonne",
+          "options": [
+            "Il règne",
+            "Il rétorque",
+            "Il marmonne"
+          ],
+          "itemId": "marmonner"
+        },
+        {
+          "id": "c2-u06-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the meeting do for the parents?",
+          "french": "La directrice a répondu à tout, calmement. Ses explications ont dissipé nos inquiétudes.",
+          "answer": "They're no longer worried",
+          "options": [
+            "They're more worried",
+            "They're no longer worried",
+            "They left early"
+          ],
+          "itemId": "dissiper",
+          "audio": "assets/audio/c2/u06/la_directrice_a_repondu_a_tout_calmement_ses_explications_ont_dissipe.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Dans le grenier, il y a beaucoup de trésors.\" Which verb would a writer choose?",
+          "answer": "Le grenier regorge de trésors.",
+          "options": [
+            "Le grenier regorge de trésors.",
+            "Le grenier dit des trésors.",
+            "Le grenier fait des trésors."
+          ],
+          "itemId": "regorger-de"
+        },
+        {
+          "id": "c2-u06-l2-e25",
+          "type": "match",
+          "prompt": "Match the weak phrase to the strong one.",
+          "pairs": {
+            "Faire une erreur": "commettre une erreur",
+            "Faire une liste": "dresser une liste",
+            "Se faire des amis": "nouer des amitiés",
+            "Il y a un silence": "un silence règne"
+          },
+          "itemId": "dresser-une-liste"
+        },
+        {
+          "id": "c2-u06-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "How did the boy answer?",
+          "french": "« Range ta chambre ! — Range d'abord la tienne ! » rétorqua le gamin.",
+          "answer": "He answered back",
+          "options": [
+            "He obeyed",
+            "He answered back",
+            "He cried"
+          ],
+          "itemId": "retorquer",
+          "audio": "assets/audio/c2/u06/range_ta_chambre_range_dabord_la_tienne_retorqua_le_gamin.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Marmonner",
+            "Hurler",
+            "Tonner",
+            "Crier"
+          ],
+          "answer": "Marmonner",
+          "why": "The others are loud.",
+          "itemId": "nouer"
+        },
+        {
+          "id": "c2-u06-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "In the dentist's waiting room, nobody speaks, nobody moves. What would a novelist write?",
+          "answer": "Un silence de mort régnait.",
+          "options": [
+            "Un silence de mort régnait.",
+            "Le silence faisait.",
+            "Il y avait du silence."
+          ],
+          "itemId": "regner"
+        },
+        {
+          "id": "c2-u06-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did the bank do?",
+          "french": "La banque a reconnu avoir commis une erreur : elle m'avait versé un million. Hélas, elle l'a repris.",
+          "answer": "It made a mistake",
+          "options": [
+            "It closed",
+            "It made a mistake",
+            "It gave a present"
+          ],
+          "itemId": "commettre",
+          "audio": "assets/audio/c2/u06/la_banque_a_reconnu_avoir_commis_une_erreur_elle_mavait_verse_un.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e30",
+          "type": "fillGap",
+          "prompt": "Une amitié se ___ souvent autour d'une table.",
+          "answer": "noue",
+          "options": [
+            "règne",
+            "noue",
+            "dresse"
+          ],
+          "itemId": "nouer"
+        },
+        {
+          "id": "c2-u06-l2-e31",
+          "type": "buildSentence",
+          "english": "This tiny museum houses the only portrait of the poet. (use minuscule)",
+          "tiles": [
+            "minuscule",
+            "musée",
+            "portrait",
+            "le",
+            "abrite",
+            "du",
+            "seul",
+            "ce",
+            "poète"
+          ],
+          "answer": "Ce minuscule musée abrite le seul portrait du poète.",
+          "alsoCorrect": [
+            "Ce musée minuscule abrite le seul portrait du poète."
+          ],
+          "itemId": "abriter"
+        },
+        {
+          "id": "c2-u06-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Nous avons commit une injustice.",
+          "answer": "Nous avons commis une injustice.",
+          "options": [
+            "commettre",
+            "commise",
+            "commis"
+          ],
+          "why": "After avoir: commis, with -s. It sounds the same.",
+          "itemId": "commettre"
+        },
+        {
+          "id": "c2-u06-l2-e33",
+          "type": "fillGap",
+          "prompt": "Le soleil a ___ la brume.",
+          "answer": "dissipé",
+          "options": [
+            "noué",
+            "dressé",
+            "dissipé"
+          ],
+          "itemId": "dissiper"
+        },
+        {
+          "id": "c2-u06-l2-e34",
+          "type": "translate",
+          "english": "I've drawn up a list.",
+          "answer": "J'ai dressé une liste.",
+          "itemId": "dresser-une-liste"
+        },
+        {
+          "id": "c2-u06-l2-e35",
+          "type": "buildSentence",
+          "english": "He mumbled an excuse, and nobody understood it. (use que)",
+          "tiles": [
+            "personne",
+            "que",
+            "il",
+            "une",
+            "comprise",
+            "excuse",
+            "n'a",
+            "marmonné",
+            "a"
+          ],
+          "answer": "Il a marmonné une excuse que personne n'a comprise.",
+          "itemId": "marmonner"
+        },
+        {
+          "id": "c2-u06-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "La région regorges de châteaux.",
+          "answer": "La région regorge de châteaux.",
+          "options": [
+            "regorge",
+            "regorger",
+            "regorgent"
+          ],
+          "why": "One region: elle regorge. It sounds the same.",
+          "itemId": "regorger-de"
+        },
+        {
+          "id": "c2-u06-l2-e37",
+          "type": "fillGap",
+          "prompt": "La peur ___ sur la ville depuis l'attaque.",
+          "answer": "règne",
+          "options": [
+            "règne",
+            "abrite",
+            "marmonne"
+          ],
+          "itemId": "regner"
+        },
+        {
+          "id": "c2-u06-l2-e38",
+          "type": "buildSentence",
+          "english": "The exact word is often the simplest one. (use le plus simple)",
+          "tiles": [
+            "le",
+            "mot",
+            "plus",
+            "juste",
+            "le",
+            "souvent",
+            "est",
+            "simple"
+          ],
+          "answer": "Le mot juste est souvent le plus simple.",
+          "itemId": "le-mot-juste"
+        },
+        {
+          "id": "c2-u06-l2-e39",
+          "type": "translate",
+          "english": "\"So what?\" she retorted. (use the passé simple)",
+          "answer": "« Et alors ? » rétorqua-t-elle.",
+          "itemId": "retorquer"
+        },
+        {
+          "id": "c2-u06-l2-e40",
+          "type": "dictation",
+          "answer": "Le silence règne, le doute se dissipe.",
+          "itemId": "dissiper",
+          "audio": "assets/audio/c2/u06/le_silence_regne_le_doute_se_dissipe.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il cherche le mot juste.",
+          "itemId": "le-mot-juste",
+          "audio": "assets/audio/c2/u06/il_cherche_le_mot_juste.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e42",
+          "type": "sayIt",
+          "english": "He made a mistake. (not with faire)",
+          "answer": "Il a commis une erreur.",
+          "itemId": "commettre"
+        },
+        {
+          "id": "c2-u06-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le marché regorge de fruits.",
+          "itemId": "regorger-de",
+          "audio": "assets/audio/c2/u06/le_marche_regorge_de_fruits.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e44",
+          "type": "sayIt",
+          "english": "I've formed fine friendships.",
+          "answer": "J'ai noué de belles amitiés.",
+          "itemId": "nouer"
+        },
+        {
+          "id": "c2-u06-l2-e45",
+          "type": "sayIt",
+          "english": "A great silence reigns here.",
+          "answer": "Un grand silence règne ici.",
+          "alsoCorrect": [
+            "Ici règne un grand silence."
+          ],
+          "itemId": "regner"
+        },
+        {
+          "id": "c2-u06-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il marmonne dans sa barbe.",
+          "itemId": "marmonner",
+          "audio": "assets/audio/c2/u06/il_marmonne_dans_sa_barbe.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e47",
+          "type": "sayIt",
+          "english": "I want to clear up your doubts. (to a client)",
+          "answer": "Je veux dissiper vos doutes.",
+          "itemId": "dissiper"
+        },
+        {
+          "id": "c2-u06-l2-e48",
+          "type": "sayIt",
+          "english": "Describe a place you love without il y a, faire or chose.",
+          "answer": "Le lieu abrite… Il regorge de… Un… règne…",
+          "itemId": "abriter"
+        },
+        {
+          "id": "c2-u06-l2-e49",
+          "type": "dictation",
+          "answer": "La grange abrite des chouettes.",
+          "itemId": "abriter",
+          "audio": "assets/audio/c2/u06/la_grange_abrite_des_chouettes.mp3"
+        },
+        {
+          "id": "c2-u06-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Dresser\" can go with a list, a table or a tent. What do you do with la table?",
+          "answer": "Lay it",
+          "options": [
+            "Break it",
+            "Lay it",
+            "Sell it"
+          ],
+          "itemId": "dresser-une-liste"
+        },
+        {
+          "id": "c2-u06-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le mot juste": "The exact word",
+            "Commettre": "To make, for a mistake",
+            "Dresser une liste": "To draw up a list",
+            "Rétorquer": "To retort",
+            "Marmonner": "To mumble",
+            "Régner": "To reign",
+            "Abriter": "To shelter, to house",
+            "Regorger de": "To be overflowing with"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u06-l3",
+      "title": "Read it aloud",
+      "topic": "Rhythm and tone",
+      "outcome": "You can hear what is wrong with a sentence, and fix it.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "la-cadence",
+          "type": "word",
+          "french": "La cadence",
+          "english": "Rhythm / Pace",
+          "pronunciation": "la ka-DAHNSS",
+          "audio": "assets/audio/c2/u06/la_cadence.mp3",
+          "note": "Long, long, short. The short one hits.",
+          "exampleFrench": "La cadence de cette phrase est parfaite.",
+          "exampleEnglish": "The rhythm of this sentence is perfect."
+        },
+        {
+          "id": "fluide",
+          "type": "word",
+          "french": "Fluide",
+          "english": "Flowing",
+          "pronunciation": "flew-EED",
+          "audio": "assets/audio/c2/u06/fluide.mp3",
+          "note": "You read, and forget that you're reading.",
+          "exampleFrench": "Son style est fluide.",
+          "exampleEnglish": "Her style flows."
+        },
+        {
+          "id": "saccade",
+          "type": "word",
+          "french": "Saccadé",
+          "english": "Jerky / Staccato",
+          "pronunciation": "sa-ka-DAY",
+          "audio": "assets/audio/c2/u06/saccade.mp3",
+          "note": "It can be a fault, or a choice, for fear or haste.",
+          "exampleFrench": "Le rythme est trop saccadé.",
+          "exampleEnglish": "The rhythm is too jerky."
+        },
+        {
+          "id": "une-incise",
+          "type": "word",
+          "french": "Une incise",
+          "english": "An inserted clause",
+          "pronunciation": "ewn nan-SEEZ",
+          "audio": "assets/audio/c2/u06/une_incise.mp3",
+          "note": "Two commas, a small aside, like this one. Also: dit-il.",
+          "exampleFrench": "L'incise ralentit la phrase.",
+          "exampleEnglish": "The inserted clause slows the sentence down."
+        },
+        {
+          "id": "une-phrase-nominale",
+          "type": "phrase",
+          "french": "Une phrase nominale",
+          "english": "A sentence without a verb",
+          "pronunciation": "ewn frahz no-mee-NAL",
+          "audio": "assets/audio/c2/u06/une_phrase_nominale.mp3",
+          "note": "Silence. Nuit noire. Personne.",
+          "exampleFrench": "Une phrase nominale frappe fort.",
+          "exampleEnglish": "A sentence without a verb hits hard."
+        },
+        {
+          "id": "une-tournure",
+          "type": "word",
+          "french": "Une tournure",
+          "english": "A turn of phrase",
+          "pronunciation": "ewn toor-NEWR",
+          "audio": "assets/audio/c2/u06/une_tournure.mp3",
+          "note": "From tourner. The way a sentence is made.",
+          "exampleFrench": "Quelle jolie tournure !",
+          "exampleEnglish": "What a pretty turn of phrase!"
+        },
+        {
+          "id": "epure",
+          "type": "word",
+          "french": "Épuré",
+          "english": "Pared-down",
+          "pronunciation": "ay-pew-RAY",
+          "audio": "assets/audio/c2/u06/epure.mp3",
+          "note": "Pure, with nothing left to take away. For a style, or a kitchen.",
+          "exampleFrench": "J'aime son écriture épurée.",
+          "exampleEnglish": "I like her pared-down writing."
+        },
+        {
+          "id": "ampoule",
+          "type": "word",
+          "french": "Ampoulé",
+          "english": "Pompous / Inflated",
+          "pronunciation": "ahn-poo-LAY",
+          "audio": "assets/audio/c2/u06/ampoule.mp3",
+          "note": "Une ampoule is a blister, or a light bulb. Swollen, in any case.",
+          "exampleFrench": "Ce discours est ampoulé.",
+          "exampleEnglish": "This speech is pompous."
+        },
+        {
+          "id": "guinde",
+          "type": "word",
+          "french": "Guindé",
+          "english": "Stiff",
+          "pronunciation": "gan-DAY",
+          "audio": "assets/audio/c2/u06/guinde.mp3",
+          "note": "For a tone, a person or a dinner where nobody dares move.",
+          "exampleFrench": "Le ton est un peu guindé.",
+          "exampleEnglish": "The tone is a bit stiff."
+        },
+        {
+          "id": "sobre",
+          "type": "word",
+          "french": "Sobre",
+          "english": "Sober / Restrained",
+          "pronunciation": "SOBR",
+          "audio": "assets/audio/c2/u06/sobre.mp3",
+          "note": "For a style, a suit, or a driver.",
+          "exampleFrench": "Une robe sobre et élégante.",
+          "exampleEnglish": "A restrained, elegant dress."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u06-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Marmonner": "To mumble",
+            "Nouer": "To form, for a friendship",
+            "Le mot juste": "The exact word",
+            "Étoffer": "To flesh out",
+            "Une boutade": "A quip",
+            "Un litige": "A legal dispute"
+          }
+        },
+        {
+          "id": "c2-u06-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the cellar full of?",
+          "french": "Descends voir la cave : elle regorge de vieux vinyles et de lettres jamais ouvertes.",
+          "answer": "Records and letters",
+          "options": [
+            "Records and letters",
+            "Wine",
+            "Water"
+          ],
+          "itemId": "regorger-de",
+          "audio": "assets/audio/c2/u06/descends_voir_la_cave_elle_regorge_de_vieux_vinyles_et_de_lettres.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Quel paix règne dans ce village !",
+          "answer": "Quelle paix règne dans ce village !",
+          "options": [
+            "Quels",
+            "Qu'elle",
+            "Quelle"
+          ],
+          "why": "Paix is feminine: quelle paix. It sounds the same.",
+          "itemId": "regner"
+        },
+        {
+          "id": "c2-u06-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Elle courut. Elle tomba. Se releva. Courut encore.\" What changes when the sentences are so short?",
+          "answer": "La cadence",
+          "options": [
+            "L'alphabet",
+            "La météo",
+            "La cadence"
+          ],
+          "itemId": "la-cadence"
+        },
+        {
+          "id": "c2-u06-l3-e5",
+          "type": "wordCard",
+          "itemId": "la-cadence"
+        },
+        {
+          "id": "c2-u06-l3-e6",
+          "type": "shadowing",
+          "french": "La cadence",
+          "itemId": "la-cadence",
+          "audio": "assets/audio/c2/u06/la_cadence.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e7",
+          "type": "wordCard",
+          "itemId": "fluide"
+        },
+        {
+          "id": "c2-u06-l3-e8",
+          "type": "wordCard",
+          "itemId": "saccade"
+        },
+        {
+          "id": "c2-u06-l3-e9",
+          "type": "shadowing",
+          "french": "Saccadé",
+          "itemId": "saccade",
+          "audio": "assets/audio/c2/u06/saccade.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e10",
+          "type": "wordCard",
+          "itemId": "une-incise"
+        },
+        {
+          "id": "c2-u06-l3-e11",
+          "type": "wordCard",
+          "itemId": "une-phrase-nominale"
+        },
+        {
+          "id": "c2-u06-l3-e12",
+          "type": "shadowing",
+          "french": "Une phrase nominale",
+          "itemId": "une-phrase-nominale",
+          "audio": "assets/audio/c2/u06/une_phrase_nominale.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e13",
+          "type": "wordCard",
+          "itemId": "une-tournure"
+        },
+        {
+          "id": "c2-u06-l3-e14",
+          "type": "wordCard",
+          "itemId": "epure"
+        },
+        {
+          "id": "c2-u06-l3-e15",
+          "type": "shadowing",
+          "french": "Épuré",
+          "itemId": "epure",
+          "audio": "assets/audio/c2/u06/epure.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e16",
+          "type": "wordCard",
+          "itemId": "ampoule"
+        },
+        {
+          "id": "c2-u06-l3-e17",
+          "type": "wordCard",
+          "itemId": "guinde"
+        },
+        {
+          "id": "c2-u06-l3-e18",
+          "type": "shadowing",
+          "french": "Guindé",
+          "itemId": "guinde",
+          "audio": "assets/audio/c2/u06/guinde.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e19",
+          "type": "wordCard",
+          "itemId": "sobre"
+        },
+        {
+          "id": "c2-u06-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the reader like about the book?",
+          "french": "On tourne les pages sans s'en rendre compte. C'est fluide, comme une rivière en été.",
+          "answer": "It flows",
+          "options": [
+            "It's short",
+            "It flows",
+            "It's cheap"
+          ],
+          "itemId": "fluide",
+          "audio": "assets/audio/c2/u06/on_tourne_les_pages_sans_sen_rendre_compte_cest_fluide_comme_une.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La cadence": "Rhythm",
+            "Une incise": "An inserted clause",
+            "Une tournure": "A turn of phrase",
+            "Épuré": "Pared-down",
+            "Ampoulé": "Pompous"
+          }
+        },
+        {
+          "id": "c2-u06-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Minuit. Une porte. Des pas dans l'escalier.\" What are these?",
+          "answer": "Des phrases nominales",
+          "options": [
+            "Des redites",
+            "Des phrases nominales",
+            "Des incises"
+          ],
+          "itemId": "une-phrase-nominale"
+        },
+        {
+          "id": "c2-u06-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "How was the dinner at the embassy?",
+          "french": "Tout le monde se tenait droit, personne ne riait. Une soirée guindée, à mourir d'ennui.",
+          "answer": "Stiff",
+          "options": [
+            "Stiff",
+            "Joyful",
+            "Noisy"
+          ],
+          "itemId": "guinde",
+          "audio": "assets/audio/c2/u06/tout_le_monde_se_tenait_droit_personne_ne_riait_une_soiree_guindee_a.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Ô sublime et majestueuse baguette, astre doré de mes matins !\" What is this style like?",
+          "answer": "Ampoulé",
+          "options": [
+            "Sobre",
+            "Saccadé",
+            "Ampoulé"
+          ],
+          "itemId": "ampoule"
+        },
+        {
+          "id": "c2-u06-l3-e25",
+          "type": "match",
+          "prompt": "Match the example to the word.",
+          "pairs": {
+            "Le chat, dit-on, a neuf vies": "une incise",
+            "Un mur blanc, une chaise": "un décor épuré",
+            "Il… il est… parti": "une voix saccadée"
+          },
+          "itemId": "epure"
+        },
+        {
+          "id": "c2-u06-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What advice did he get?",
+          "french": "Pour un entretien, choisissez un costume sobre : gris ou bleu. Gardez les ananas pour la plage !",
+          "answer": "Dress simply",
+          "options": [
+            "Wear red",
+            "Wear pineapples",
+            "Dress simply"
+          ],
+          "itemId": "sobre",
+          "audio": "assets/audio/c2/u06/pour_un_entretien_choisissez_un_costume_sobre_gris_ou_bleu_gardez_les.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Fluide",
+            "Saccadé",
+            "Haché",
+            "Lourd"
+          ],
+          "answer": "Fluide",
+          "why": "The others are hard to read.",
+          "itemId": "saccade"
+        },
+        {
+          "id": "c2-u06-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il pleut des souvenirs\", writes a pupil. The teacher underlines it, smiling. What does she say?",
+          "answer": "Quelle jolie tournure !",
+          "options": [
+            "Quelle jolie tournure !",
+            "Quelle cadence militaire !",
+            "C'est une redite."
+          ],
+          "itemId": "une-tournure"
+        },
+        {
+          "id": "c2-u06-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What do the two commas add?",
+          "french": "Ma sœur, qui ne sait pas nager, a sauté la première. L'incise change tout !",
+          "answer": "A detail that changes everything",
+          "options": [
+            "Nothing",
+            "A detail that changes everything",
+            "A mistake"
+          ],
+          "itemId": "une-incise",
+          "audio": "assets/audio/c2/u06/ma_soeur_qui_ne_sait_pas_nager_a_saute_la_premiere_lincise_change_tout.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e30",
+          "type": "fillGap",
+          "prompt": "Lis à voix haute : c'est ton oreille qui entend la ___.",
+          "answer": "cadence",
+          "options": [
+            "page",
+            "plume",
+            "cadence"
+          ],
+          "itemId": "la-cadence"
+        },
+        {
+          "id": "c2-u06-l3-e31",
+          "type": "buildSentence",
+          "english": "His style is pared-down: not one word too many.",
+          "tiles": [
+            "un",
+            "de",
+            "son",
+            "style",
+            "trop",
+            "mot",
+            "pas",
+            "épuré",
+            "est"
+          ],
+          "answer": "Son style est épuré : pas un mot de trop.",
+          "itemId": "epure"
+        },
+        {
+          "id": "c2-u06-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ces tournure sont vieillies.",
+          "answer": "Ces tournures sont vieillies.",
+          "options": [
+            "tournures",
+            "tourner",
+            "tourneurs"
+          ],
+          "why": "Several: ces tournures. It sounds the same.",
+          "itemId": "une-tournure"
+        },
+        {
+          "id": "c2-u06-l3-e33",
+          "type": "fillGap",
+          "prompt": "Détends ton texte, il est ___ : on dirait une lettre au roi !",
+          "answer": "guindé",
+          "options": [
+            "guindé",
+            "épuré",
+            "fluide"
+          ],
+          "itemId": "guinde"
+        },
+        {
+          "id": "c2-u06-l3-e34",
+          "type": "translate",
+          "english": "Her style flows. (use fluide)",
+          "answer": "Son style est fluide.",
+          "itemId": "fluide"
+        },
+        {
+          "id": "c2-u06-l3-e35",
+          "type": "buildSentence",
+          "english": "A sentence without a verb hits hard, if it stays rare. (use si elle reste)",
+          "tiles": [
+            "une",
+            "nominale",
+            "elle",
+            "frappe",
+            "fort",
+            "phrase",
+            "reste",
+            "si",
+            "rare"
+          ],
+          "answer": "Une phrase nominale frappe fort, si elle reste rare.",
+          "alsoCorrect": [
+            "Si elle reste rare, une phrase nominale frappe fort."
+          ],
+          "itemId": "une-phrase-nominale"
+        },
+        {
+          "id": "c2-u06-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Une respiration saccadés le trahit.",
+          "answer": "Une respiration saccadée le trahit.",
+          "options": [
+            "saccadé",
+            "saccadée",
+            "saccader"
+          ],
+          "why": "Respiration is feminine: saccadée. It sounds the same.",
+          "itemId": "saccade"
+        },
+        {
+          "id": "c2-u06-l3-e37",
+          "type": "fillGap",
+          "prompt": "Trop d'adjectifs, trop de majuscules : c'est ___ !",
+          "answer": "ampoulé",
+          "options": [
+            "fluide",
+            "sobre",
+            "ampoulé"
+          ],
+          "itemId": "ampoule"
+        },
+        {
+          "id": "c2-u06-l3-e38",
+          "type": "buildSentence",
+          "english": "The inserted clause, placed well, makes the reader smile. (use bien placée)",
+          "tiles": [
+            "bien",
+            "lecteur",
+            "placée",
+            "sourire",
+            "l'incise",
+            "le",
+            "fait"
+          ],
+          "answer": "L'incise, bien placée, fait sourire le lecteur.",
+          "alsoCorrect": [
+            "Bien placée, l'incise fait sourire le lecteur."
+          ],
+          "itemId": "une-incise"
+        },
+        {
+          "id": "c2-u06-l3-e39",
+          "type": "translate",
+          "english": "A restrained, elegant dress.",
+          "answer": "Une robe sobre et élégante.",
+          "alsoCorrect": [
+            "Une robe élégante et sobre."
+          ],
+          "itemId": "sobre"
+        },
+        {
+          "id": "c2-u06-l3-e40",
+          "type": "dictation",
+          "answer": "La cadence est saccadée, exprès.",
+          "itemId": "saccade",
+          "audio": "assets/audio/c2/u06/la_cadence_est_saccadee_expres.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'aime son écriture épurée.",
+          "itemId": "epure",
+          "audio": "assets/audio/c2/u06/jaime_son_ecriture_epuree.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e42",
+          "type": "sayIt",
+          "english": "The tone is a bit stiff.",
+          "answer": "Le ton est un peu guindé.",
+          "itemId": "guinde"
+        },
+        {
+          "id": "c2-u06-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le rythme est trop saccadé.",
+          "itemId": "saccade",
+          "audio": "assets/audio/c2/u06/le_rythme_est_trop_saccade.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e44",
+          "type": "sayIt",
+          "english": "What a pretty turn of phrase!",
+          "answer": "Quelle jolie tournure !",
+          "itemId": "une-tournure"
+        },
+        {
+          "id": "c2-u06-l3-e45",
+          "type": "sayIt",
+          "english": "This speech is pompous.",
+          "answer": "Ce discours est ampoulé.",
+          "itemId": "ampoule"
+        },
+        {
+          "id": "c2-u06-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'incise ralentit la phrase.",
+          "itemId": "une-incise",
+          "audio": "assets/audio/c2/u06/lincise_ralentit_la_phrase.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e47",
+          "type": "sayIt",
+          "english": "The rhythm of this sentence is perfect. (use cadence)",
+          "answer": "La cadence de cette phrase est parfaite.",
+          "itemId": "la-cadence"
+        },
+        {
+          "id": "c2-u06-l3-e48",
+          "type": "sayIt",
+          "english": "Tell a night walk in the city: one long sentence, then three without a verb.",
+          "answer": "Je marchais… Silence. Une lumière. …",
+          "itemId": "une-phrase-nominale"
+        },
+        {
+          "id": "c2-u06-l3-e49",
+          "type": "dictation",
+          "answer": "Un style sobre, une langue fluide.",
+          "itemId": "fluide",
+          "audio": "assets/audio/c2/u06/un_style_sobre_une_langue_fluide.mp3"
+        },
+        {
+          "id": "c2-u06-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ce soir, c'est moi qui conduis : je reste sobre.\" What does the speaker mean?",
+          "answer": "No alcohol",
+          "options": [
+            "No alcohol",
+            "Plain clothes",
+            "Few words"
+          ],
+          "itemId": "sobre"
+        },
+        {
+          "id": "c2-u06-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "La cadence": "Rhythm",
+            "Fluide": "Flowing",
+            "Saccadé": "Jerky",
+            "Une phrase nominale": "A sentence without a verb",
+            "Épuré": "Pared-down",
+            "Ampoulé": "Pompous",
+            "Guindé": "Stiff",
+            "Sobre": "Restrained"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u06-l4",
+      "title": "A voice of your own",
+      "topic": "Finding your voice",
+      "outcome": "You can write a page in French that sounds like you.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-belle-plume",
+          "type": "phrase",
+          "french": "Une belle plume",
+          "english": "A gift for writing / A fine writer",
+          "pronunciation": "ewn behl PLEWM",
+          "audio": "assets/audio/c2/u06/une_belle_plume.mp3",
+          "note": "Une plume: a feather, then a pen, then the person who holds it.",
+          "exampleFrench": "Cette journaliste a une belle plume.",
+          "exampleEnglish": "This journalist writes beautifully."
+        },
+        {
+          "id": "la-patte",
+          "type": "word",
+          "french": "La patte",
+          "english": "The touch / The hallmark",
+          "pronunciation": "la PAT",
+          "audio": "assets/audio/c2/u06/la_patte.mp3",
+          "note": "An animal's paw, and an artist's signature style. Not la pâte!",
+          "exampleFrench": "On reconnaît sa patte.",
+          "exampleEnglish": "You can recognise her touch."
+        },
+        {
+          "id": "saffranchir-de",
+          "type": "phrase",
+          "french": "S'affranchir de",
+          "english": "To break free from",
+          "verb": "s'affranchir",
+          "pronunciation": "sa-frahn-SHEER duh",
+          "audio": "assets/audio/c2/u06/saffranchir_de.mp3",
+          "note": "First, for a slave set free. Affranchir une lettre: to stamp it.",
+          "exampleFrench": "Elle s'est affranchie des règles.",
+          "exampleEnglish": "She has broken free from the rules."
+        },
+        {
+          "id": "puiser",
+          "type": "word",
+          "french": "Puiser",
+          "english": "To draw (from)",
+          "verb": "puiser",
+          "pronunciation": "pwee-ZAY",
+          "audio": "assets/audio/c2/u06/puiser.mp3",
+          "note": "Like water from un puits, a well.",
+          "exampleFrench": "Je puise dans mes souvenirs.",
+          "exampleEnglish": "I draw on my memories."
+        },
+        {
+          "id": "une-trouvaille",
+          "type": "word",
+          "french": "Une trouvaille",
+          "english": "A find / A happy discovery",
+          "pronunciation": "ewn troo-VAHY",
+          "audio": "assets/audio/c2/u06/une_trouvaille.mp3",
+          "note": "At a flea market, or in a sentence.",
+          "exampleFrench": "Ce titre est une trouvaille.",
+          "exampleEnglish": "This title is a real find."
+        },
+        {
+          "id": "la-justesse",
+          "type": "word",
+          "french": "La justesse",
+          "english": "Accuracy / Rightness",
+          "pronunciation": "la zhews-TEHSS",
+          "audio": "assets/audio/c2/u06/la_justesse.mp3",
+          "note": "Not la justice! De justesse: only just.",
+          "exampleFrench": "Elle décrit le deuil avec justesse.",
+          "exampleEnglish": "She describes grief with great truth."
+        },
+        {
+          "id": "faire-mouche",
+          "type": "phrase",
+          "french": "Faire mouche",
+          "english": "To hit the mark",
+          "verb": "faire",
+          "pronunciation": "fehr MOOSH",
+          "audio": "assets/audio/c2/u06/faire_mouche.mp3",
+          "note": "La mouche: the black dot in the middle of a target, small as a fly.",
+          "exampleFrench": "Ta remarque a fait mouche.",
+          "exampleEnglish": "Your remark hit the mark."
+        },
+        {
+          "id": "se-demarquer",
+          "type": "word",
+          "french": "Se démarquer",
+          "english": "To stand out",
+          "verb": "se démarquer",
+          "pronunciation": "suh day-mar-KAY",
+          "audio": "assets/audio/c2/u06/se_demarquer.mp3",
+          "note": "With de or par. In football: to lose your marker.",
+          "exampleFrench": "Il se démarque par son humour.",
+          "exampleEnglish": "He stands out by his humour."
+        },
+        {
+          "id": "un-recueil",
+          "type": "word",
+          "french": "Un recueil",
+          "english": "A collection (of texts)",
+          "pronunciation": "uhn ruh-KUH-y",
+          "audio": "assets/audio/c2/u06/un_recueil.mp3",
+          "note": "Poems, stories, recipes. Note the spelling: -ueil, as in accueil.",
+          "exampleFrench": "Son recueil paraît en mai.",
+          "exampleEnglish": "Her collection comes out in May."
+        },
+        {
+          "id": "un-editeur",
+          "type": "word",
+          "french": "Un éditeur",
+          "english": "A publisher",
+          "pronunciation": "uhn nay-dee-TUHR",
+          "audio": "assets/audio/c2/u06/un_editeur.mp3",
+          "note": "For a woman: une éditrice. He or she publishes; the film editor is un monteur.",
+          "exampleFrench": "Mon éditeur a dit oui !",
+          "exampleEnglish": "My publisher said yes!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u06-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Guindé": "Stiff",
+            "Fluide": "Flowing",
+            "Une tournure": "A turn of phrase",
+            "Dissiper": "To clear up",
+            "Un griot": "A keeper of memory",
+            "Persuader": "To persuade"
+          }
+        },
+        {
+          "id": "c2-u06-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the critic think of the style?",
+          "french": "Trois adjectifs par nom, des étoiles partout… Ce roman ampoulé m'a donné mal à la tête.",
+          "answer": "It's pompous",
+          "options": [
+            "It's pompous",
+            "It's funny",
+            "It's simple"
+          ],
+          "itemId": "ampoule",
+          "audio": "assets/audio/c2/u06/trois_adjectifs_par_nom_des_etoiles_partout_ce_roman_ampoule_ma_donne.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e3",
+          "type": "fillGap",
+          "prompt": "Pas un mot de trop : c'est ___.",
+          "answer": "épuré",
+          "options": [
+            "guindé",
+            "épuré",
+            "ampoulé"
+          ],
+          "itemId": "epure"
+        },
+        {
+          "id": "c2-u06-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Cette journaliste a une belle plume.\" What is she good at?",
+          "answer": "Écrire",
+          "options": [
+            "Peindre",
+            "Voler",
+            "Écrire"
+          ],
+          "itemId": "une-belle-plume"
+        },
+        {
+          "id": "c2-u06-l4-e5",
+          "type": "wordCard",
+          "itemId": "une-belle-plume"
+        },
+        {
+          "id": "c2-u06-l4-e6",
+          "type": "shadowing",
+          "french": "Une belle plume",
+          "itemId": "une-belle-plume",
+          "audio": "assets/audio/c2/u06/une_belle_plume.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e7",
+          "type": "wordCard",
+          "itemId": "la-patte"
+        },
+        {
+          "id": "c2-u06-l4-e8",
+          "type": "wordCard",
+          "itemId": "saffranchir-de"
+        },
+        {
+          "id": "c2-u06-l4-e9",
+          "type": "shadowing",
+          "french": "S'affranchir de",
+          "itemId": "saffranchir-de",
+          "audio": "assets/audio/c2/u06/saffranchir_de.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e10",
+          "type": "wordCard",
+          "itemId": "puiser"
+        },
+        {
+          "id": "c2-u06-l4-e11",
+          "type": "wordCard",
+          "itemId": "une-trouvaille"
+        },
+        {
+          "id": "c2-u06-l4-e12",
+          "type": "shadowing",
+          "french": "Une trouvaille",
+          "itemId": "une-trouvaille",
+          "audio": "assets/audio/c2/u06/une_trouvaille.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e13",
+          "type": "wordCard",
+          "itemId": "la-justesse"
+        },
+        {
+          "id": "c2-u06-l4-e14",
+          "type": "wordCard",
+          "itemId": "faire-mouche"
+        },
+        {
+          "id": "c2-u06-l4-e15",
+          "type": "shadowing",
+          "french": "Faire mouche",
+          "itemId": "faire-mouche",
+          "audio": "assets/audio/c2/u06/faire_mouche.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e16",
+          "type": "wordCard",
+          "itemId": "se-demarquer"
+        },
+        {
+          "id": "c2-u06-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-recueil"
+        },
+        {
+          "id": "c2-u06-l4-e18",
+          "type": "shadowing",
+          "french": "Un recueil",
+          "itemId": "un-recueil",
+          "audio": "assets/audio/c2/u06/un_recueil.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e19",
+          "type": "wordCard",
+          "itemId": "un-editeur"
+        },
+        {
+          "id": "c2-u06-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where does he find his stories?",
+          "french": "Je puise tout dans l'enfance : la cour, le puits, les colères de ma grand-mère.",
+          "answer": "In his childhood",
+          "options": [
+            "In newspapers",
+            "In his childhood",
+            "In dreams"
+          ],
+          "itemId": "puiser",
+          "audio": "assets/audio/c2/u06/je_puise_tout_dans_lenfance_la_cour_le_puits_les_coleres_de_ma_grand.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une belle plume": "A gift for writing",
+            "La patte": "The touch",
+            "Une trouvaille": "A find",
+            "Un recueil": "A collection",
+            "Un éditeur": "A publisher"
+          }
+        },
+        {
+          "id": "c2-u06-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You read one page, unsigned, and say at once: \"C'est elle !\" What have you recognised?",
+          "answer": "Sa patte",
+          "options": [
+            "Son éditeur",
+            "Sa patte",
+            "Son puits"
+          ],
+          "itemId": "la-patte"
+        },
+        {
+          "id": "c2-u06-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the actress do at forty?",
+          "french": "À quarante ans, elle s'est affranchie de son agent, de son mari et de ses talons.",
+          "answer": "She broke free",
+          "options": [
+            "She broke free",
+            "She got married",
+            "She retired"
+          ],
+          "itemId": "saffranchir-de",
+          "audio": "assets/audio/c2/u06/a_quarante_ans_elle_sest_affranchie_de_son_agent_de_son_mari_et_de.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Ta phrase sur la pluie, tout le monde m'en a parlé.\" What did your sentence do?",
+          "answer": "Elle a fait mouche.",
+          "options": [
+            "Elle a été bâclée.",
+            "Elle a fait mouche.",
+            "Elle a marmonné."
+          ],
+          "itemId": "faire-mouche"
+        },
+        {
+          "id": "c2-u06-l4-e25",
+          "type": "match",
+          "prompt": "Match the word to what you find.",
+          "pairs": {
+            "Un recueil": "vingt poèmes",
+            "Une trouvaille": "un vase rare à deux euros",
+            "Un éditeur": "celui qui publie",
+            "Un puits": "de l'eau, ou des souvenirs"
+          },
+          "itemId": "un-recueil"
+        },
+        {
+          "id": "c2-u06-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why do they praise the film?",
+          "french": "Rien n'est exagéré, rien n'est caché. Le film parle de la vieillesse avec une justesse rare.",
+          "answer": "It rings true",
+          "options": [
+            "It's short",
+            "It rings true",
+            "It's fast"
+          ],
+          "itemId": "la-justesse",
+          "audio": "assets/audio/c2/u06/rien_nest_exagere_rien_nest_cache_le_film_parle_de_la_vieillesse_avec.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Copier",
+            "Suivre",
+            "Se démarquer",
+            "Imiter"
+          ],
+          "answer": "Se démarquer",
+          "why": "The others do as everyone does.",
+          "itemId": "se-demarquer"
+        },
+        {
+          "id": "c2-u06-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Who decides whether your manuscript becomes a book?",
+          "answer": "Un éditeur",
+          "options": [
+            "Un procureur",
+            "Un monteur",
+            "Un éditeur"
+          ],
+          "itemId": "un-editeur"
+        },
+        {
+          "id": "c2-u06-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is she so happy?",
+          "french": "Au fond d'une malle, au marché aux puces, j'ai trouvé les lettres d'un marin. Quelle trouvaille !",
+          "answer": "She found something rare",
+          "options": [
+            "She found something rare",
+            "She met a sailor",
+            "She sold a boat"
+          ],
+          "itemId": "une-trouvaille",
+          "audio": "assets/audio/c2/u06/au_fond_dune_malle_au_marche_aux_puces_jai_trouve_les_lettres_dun.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e30",
+          "type": "fillGap",
+          "prompt": "Où ___-vous votre inspiration ?",
+          "answer": "puisez",
+          "options": [
+            "puisez",
+            "élaguez",
+            "peaufinez"
+          ],
+          "itemId": "puiser"
+        },
+        {
+          "id": "c2-u06-l4-e31",
+          "type": "buildSentence",
+          "english": "To stand out, stop imitating the writers you admire. (use arrêtez d'imiter, que)",
+          "tiles": [
+            "admirez",
+            "d'imiter",
+            "démarquer",
+            "arrêtez",
+            "pour",
+            "que",
+            "vous",
+            "les",
+            "vous",
+            "écrivains"
+          ],
+          "answer": "Pour vous démarquer, arrêtez d'imiter les écrivains que vous admirez.",
+          "alsoCorrect": [
+            "Arrêtez d'imiter les écrivains que vous admirez pour vous démarquer."
+          ],
+          "itemId": "se-demarquer"
+        },
+        {
+          "id": "c2-u06-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ils se sont affranchi de leurs maîtres.",
+          "answer": "Ils se sont affranchis de leurs maîtres.",
+          "options": [
+            "affranchit",
+            "affranchis",
+            "affranchir"
+          ],
+          "why": "Ils: affranchis, with -s. It sounds the same.",
+          "itemId": "saffranchir-de"
+        },
+        {
+          "id": "c2-u06-l4-e33",
+          "type": "fillGap",
+          "prompt": "Il a attrapé son train de ___ : les portes se fermaient !",
+          "answer": "justesse",
+          "options": [
+            "justesse",
+            "patte",
+            "cadence"
+          ],
+          "itemId": "la-justesse"
+        },
+        {
+          "id": "c2-u06-l4-e34",
+          "type": "translate",
+          "english": "Your remark hit the mark. (to a friend)",
+          "answer": "Ta remarque a fait mouche.",
+          "itemId": "faire-mouche"
+        },
+        {
+          "id": "c2-u06-l4-e35",
+          "type": "buildSentence",
+          "english": "You can recognise her touch from the very first line. (use on, dès)",
+          "tiles": [
+            "dès",
+            "première",
+            "on",
+            "sa",
+            "ligne",
+            "reconnaît",
+            "la",
+            "patte"
+          ],
+          "answer": "On reconnaît sa patte dès la première ligne.",
+          "alsoCorrect": [
+            "Dès la première ligne, on reconnaît sa patte."
+          ],
+          "itemId": "la-patte"
+        },
+        {
+          "id": "c2-u06-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Deux receuils sont parus.",
+          "answer": "Deux recueils sont parus.",
+          "options": [
+            "recueils",
+            "recueil",
+            "recule"
+          ],
+          "why": "The u comes before the e: recueils, as in accueil.",
+          "itemId": "un-recueil"
+        },
+        {
+          "id": "c2-u06-l4-e37",
+          "type": "fillGap",
+          "prompt": "Mon ___ veut changer la fin du roman.",
+          "answer": "éditeur",
+          "options": [
+            "recueil",
+            "puits",
+            "éditeur"
+          ],
+          "itemId": "un-editeur"
+        },
+        {
+          "id": "c2-u06-l4-e38",
+          "type": "buildSentence",
+          "english": "This title is a real find: three words, and we see the sea. (use on voit)",
+          "tiles": [
+            "trois",
+            "titre",
+            "est",
+            "la",
+            "on",
+            "trouvaille",
+            "ce",
+            "une",
+            "et",
+            "voit",
+            "mer",
+            "mots"
+          ],
+          "answer": "Ce titre est une trouvaille : trois mots, et on voit la mer.",
+          "itemId": "une-trouvaille"
+        },
+        {
+          "id": "c2-u06-l4-e39",
+          "type": "translate",
+          "english": "This journalist writes beautifully. (use plume)",
+          "answer": "Cette journaliste a une belle plume.",
+          "itemId": "une-belle-plume"
+        },
+        {
+          "id": "c2-u06-l4-e40",
+          "type": "dictation",
+          "answer": "Son éditeur aime sa patte.",
+          "itemId": "la-patte",
+          "audio": "assets/audio/c2/u06/son_editeur_aime_sa_patte.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle décrit le deuil avec justesse.",
+          "itemId": "la-justesse",
+          "audio": "assets/audio/c2/u06/elle_decrit_le_deuil_avec_justesse.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e42",
+          "type": "sayIt",
+          "english": "I draw on my memories.",
+          "answer": "Je puise dans mes souvenirs.",
+          "itemId": "puiser"
+        },
+        {
+          "id": "c2-u06-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle s'est affranchie des règles.",
+          "itemId": "saffranchir-de",
+          "audio": "assets/audio/c2/u06/elle_sest_affranchie_des_regles.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e44",
+          "type": "sayIt",
+          "english": "He stands out by his humour.",
+          "answer": "Il se démarque par son humour.",
+          "itemId": "se-demarquer"
+        },
+        {
+          "id": "c2-u06-l4-e45",
+          "type": "sayIt",
+          "english": "This title is a real find.",
+          "answer": "Ce titre est une trouvaille.",
+          "itemId": "une-trouvaille"
+        },
+        {
+          "id": "c2-u06-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon éditeur a dit oui !",
+          "itemId": "un-editeur",
+          "audio": "assets/audio/c2/u06/mon_editeur_a_dit_oui.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e47",
+          "type": "sayIt",
+          "english": "Her collection comes out in May. (use paraître)",
+          "answer": "Son recueil paraît en mai.",
+          "itemId": "un-recueil"
+        },
+        {
+          "id": "c2-u06-l4-e48",
+          "type": "sayIt",
+          "english": "What makes your voice yours? Where you draw from, which rule you break, one sentence you're proud of.",
+          "answer": "Je puise dans… Je m'affranchis de… Ma phrase préférée : …",
+          "itemId": "une-belle-plume"
+        },
+        {
+          "id": "c2-u06-l4-e49",
+          "type": "dictation",
+          "answer": "Une phrase simple peut faire mouche.",
+          "itemId": "faire-mouche",
+          "audio": "assets/audio/c2/u06/une_phrase_simple_peut_faire_mouche.mp3"
+        },
+        {
+          "id": "c2-u06-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il a gagné de justesse\", says the radio. How was the match?",
+          "answer": "Very close",
+          "options": [
+            "Easy",
+            "Unfair",
+            "Very close"
+          ],
+          "itemId": "la-justesse"
+        },
+        {
+          "id": "c2-u06-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une belle plume": "A gift for writing",
+            "La patte": "The touch",
+            "S'affranchir de": "To break free from",
+            "Puiser": "To draw from",
+            "Faire mouche": "To hit the mark",
+            "Se démarquer": "To stand out",
+            "Un recueil": "A collection",
+            "Un éditeur": "A publisher"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u06-l5",
+      "title": "The first book",
+      "outcome": "You can defend a page of your own, in French.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c2-u06-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un éditeur": "A publisher",
+            "Un recueil": "A collection",
+            "Un premier jet": "A first draft",
+            "Élaguer": "To prune",
+            "Le mot juste": "The exact word",
+            "Une tournure": "A turn of phrase",
+            "Sobre": "Restrained",
+            "Marmonner": "To mumble"
+          }
+        },
+        {
+          "id": "c2-u06-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Hélène like about your stories?",
+          "french": "Vos nouvelles ont une cadence bien à vous : on dirait quelqu'un qui marche, puis qui s'arrête pour regarder.",
+          "answer": "Their rhythm",
+          "options": [
+            "Their rhythm",
+            "Their titles",
+            "Their length"
+          ],
+          "itemId": "la-cadence",
+          "audio": "assets/audio/c2/u06/vos_nouvelles_ont_une_cadence_bien_a_vous_on_dirait_quelquun_qui.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e3",
+          "type": "buildSentence",
+          "english": "This first draft already has a touch of its own. (use une patte)",
+          "tiles": [
+            "une",
+            "déjà",
+            "premier",
+            "jet",
+            "patte",
+            "a",
+            "ce"
+          ],
+          "answer": "Ce premier jet a déjà une patte.",
+          "itemId": "un-premier-jet"
+        },
+        {
+          "id": "c2-u06-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les phrases nominale sont bien choisies.",
+          "answer": "Les phrases nominales sont bien choisies.",
+          "options": [
+            "nommée",
+            "nominal",
+            "nominales"
+          ],
+          "why": "Phrases: feminine, several: nominales. It sounds the same.",
+          "itemId": "une-phrase-nominale"
+        },
+        {
+          "id": "c2-u06-l5-e5",
+          "type": "fillGap",
+          "prompt": "Page douze, trois fois « chose » : cherchez le mot ___ !",
+          "answer": "juste",
+          "options": [
+            "fluide",
+            "juste",
+            "sobre"
+          ],
+          "itemId": "le-mot-juste"
+        },
+        {
+          "id": "c2-u06-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Hélène circles \"Il fit un crime.\" What does she write in the margin?",
+          "answer": "Commettre un crime",
+          "options": [
+            "Commettre un crime",
+            "Dresser un crime",
+            "Nouer un crime"
+          ],
+          "itemId": "commettre"
+        },
+        {
+          "id": "c2-u06-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Dissiper": "To clear up",
+            "Régner": "To reign",
+            "Abriter": "To shelter, to house",
+            "Puiser": "To draw from",
+            "Étoffer": "To flesh out",
+            "Peaufiner": "To polish",
+            "Rétorquer": "To retort"
+          }
+        },
+        {
+          "id": "c2-u06-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Which sentence does she want to cut?",
+          "french": "« Il faisait nuit, une nuit nocturne. » Ça, pardon, c'est une redite.",
+          "answer": "One that repeats itself",
+          "options": [
+            "The best one",
+            "One that repeats itself",
+            "The first one"
+          ],
+          "itemId": "une-redite",
+          "audio": "assets/audio/c2/u06/il_faisait_nuit_une_nuit_nocturne_ca_pardon_cest_une_redite.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e9",
+          "type": "fillGap",
+          "prompt": "« Nocturne », j'y tiens ! ___-je.",
+          "answer": "rétorquai",
+          "options": [
+            "puisai",
+            "nouai",
+            "rétorquai"
+          ],
+          "itemId": "retorquer"
+        },
+        {
+          "id": "c2-u06-l5-e10",
+          "type": "match",
+          "prompt": "Match the comment to the problem.",
+          "pairs": {
+            "C'est ampoulé": "trop de grands mots",
+            "C'est bâclé": "écrit trop vite",
+            "C'est guindé": "trop raide",
+            "C'est saccadé": "ça ne coule pas"
+          },
+          "itemId": "guinde"
+        },
+        {
+          "id": "c2-u06-l5-e11",
+          "type": "buildSentence",
+          "english": "The village houses twelve inhabitants and as many secrets. (use autant de)",
+          "tiles": [
+            "abrite",
+            "et",
+            "habitants",
+            "secrets",
+            "le",
+            "douze",
+            "de",
+            "village",
+            "autant"
+          ],
+          "answer": "Le village abrite douze habitants et autant de secrets.",
+          "itemId": "abriter"
+        },
+        {
+          "id": "c2-u06-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Votre dernière page sont trop maigre : étoffez-la.",
+          "answer": "Votre dernière page est trop maigre : étoffez-la.",
+          "options": [
+            "est",
+            "êtes",
+            "es"
+          ],
+          "why": "One page: elle est.",
+          "itemId": "etoffer"
+        },
+        {
+          "id": "c2-u06-l5-e13",
+          "type": "translate",
+          "english": "A great silence reigns here.",
+          "answer": "Un grand silence règne ici.",
+          "alsoCorrect": [
+            "Ici règne un grand silence."
+          ],
+          "itemId": "regner"
+        },
+        {
+          "id": "c2-u06-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Where do your ideas come from?",
+          "french": "Mon pays, ma langue, le français que j'ai appris en marchant : je puise dans les trois.",
+          "answer": "From three places",
+          "options": [
+            "From three places",
+            "From the cat",
+            "From one book"
+          ],
+          "itemId": "puiser",
+          "audio": "assets/audio/c2/u06/mon_pays_ma_langue_le_francais_que_jai_appris_en_marchant_je_puise.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Personne d'autre n'aurait écrit cette page\", says Hélène. What does she mean?",
+          "answer": "You stand out",
+          "options": [
+            "It's full of mistakes",
+            "You stand out",
+            "You copied it"
+          ],
+          "itemId": "se-demarquer"
+        },
+        {
+          "id": "c2-u06-l5-e16",
+          "type": "fillGap",
+          "prompt": "Retouchez la fin, mais ne la ___ pas, nous avons le temps.",
+          "answer": "bâclez",
+          "options": [
+            "peaufinez",
+            "bâclez",
+            "puisez"
+          ],
+          "itemId": "bacler"
+        },
+        {
+          "id": "c2-u06-l5-e17",
+          "type": "buildSentence",
+          "english": "I got down to proofreading with a red pencil and a lot of coffee. (a man speaking)",
+          "tiles": [
+            "crayon",
+            "avec",
+            "beaucoup",
+            "attelé",
+            "à",
+            "me",
+            "café",
+            "rouge",
+            "la",
+            "je",
+            "suis",
+            "un",
+            "relecture",
+            "de",
+            "et"
+          ],
+          "answer": "Je me suis attelé à la relecture avec un crayon rouge et beaucoup de café.",
+          "itemId": "satteler-a"
+        },
+        {
+          "id": "c2-u06-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Dresser": "une liste de titres.",
+            "Dissiper": "un malentendu.",
+            "Nouer": "une amitié.",
+            "Faire": "mouche."
+          },
+          "itemId": "dresser-une-liste"
+        },
+        {
+          "id": "c2-u06-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Cette incise ralentissent tout.",
+          "answer": "Cette incise ralentit tout.",
+          "options": [
+            "ralentis",
+            "ralentir",
+            "ralentit"
+          ],
+          "why": "One: l'incise ralentit.",
+          "itemId": "une-incise"
+        },
+        {
+          "id": "c2-u06-l5-e20",
+          "type": "translate",
+          "english": "I touched up the first sentence.",
+          "answer": "J'ai retouché la première phrase.",
+          "itemId": "retoucher"
+        },
+        {
+          "id": "c2-u06-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How did you find the title?",
+          "french": "Le chat s'est couché sur la page, et il n'est resté que deux mots visibles. Une trouvaille !",
+          "answer": "By luck",
+          "options": [
+            "In a dictionary",
+            "By luck",
+            "After a year"
+          ],
+          "itemId": "une-trouvaille",
+          "audio": "assets/audio/c2/u06/le_chat_sest_couche_sur_la_page_et_il_nest_reste_que_deux_mots.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to its opposite.",
+          "pairs": {
+            "Épuré": "chargé",
+            "Fluide": "saccadé",
+            "Se démarquer": "imiter",
+            "La page blanche": "l'inspiration"
+          },
+          "itemId": "epure"
+        },
+        {
+          "id": "c2-u06-l5-e23",
+          "type": "fillGap",
+          "prompt": "Votre langue s'est ___ de vos professeurs : enfin !",
+          "answer": "affranchie",
+          "options": [
+            "affranchie",
+            "nouée",
+            "dissipée"
+          ],
+          "itemId": "saffranchir-de"
+        },
+        {
+          "id": "c2-u06-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Ampoulé",
+            "Épuré",
+            "Sobre",
+            "Simple"
+          ],
+          "answer": "Ampoulé",
+          "why": "The others keep it plain.",
+          "itemId": "ampoule"
+        },
+        {
+          "id": "c2-u06-l5-e25",
+          "type": "buildSentence",
+          "english": "Friendships formed around a text last a long time. (use nouées autour de)",
+          "tiles": [
+            "nouées",
+            "texte",
+            "d'un",
+            "durent",
+            "longtemps",
+            "amitiés",
+            "autour",
+            "les"
+          ],
+          "answer": "Les amitiés nouées autour d'un texte durent longtemps.",
+          "itemId": "nouer"
+        },
+        {
+          "id": "c2-u06-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "The critic writes: \"une justesse qui serre le cœur\". What did she feel?",
+          "answer": "That it was true",
+          "options": [
+            "That it was late",
+            "That it was true",
+            "That it was unfair"
+          ],
+          "itemId": "la-justesse"
+        },
+        {
+          "id": "c2-u06-l5-e27",
+          "type": "dictation",
+          "answer": "Le style est fluide, jamais saccadé.",
+          "itemId": "saccade",
+          "audio": "assets/audio/c2/u06/le_style_est_fluide_jamais_saccade.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La relecture prend du temps.",
+          "itemId": "la-relecture",
+          "audio": "assets/audio/c2/u06/la_relecture_prend_du_temps.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e29",
+          "type": "sayIt",
+          "english": "This journalist writes beautifully. (use plume)",
+          "answer": "Cette journaliste a une belle plume.",
+          "itemId": "une-belle-plume"
+        },
+        {
+          "id": "c2-u06-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il souffre du syndrome de la page blanche.",
+          "itemId": "la-page-blanche",
+          "audio": "assets/audio/c2/u06/il_souffre_du_syndrome_de_la_page_blanche.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e31",
+          "type": "sayIt",
+          "english": "What a pretty turn of phrase!",
+          "answer": "Quelle jolie tournure !",
+          "itemId": "une-tournure"
+        },
+        {
+          "id": "c2-u06-l5-e32",
+          "type": "sayIt",
+          "english": "I'm polishing my text.",
+          "answer": "Je peaufine mon texte.",
+          "itemId": "peaufiner"
+        },
+        {
+          "id": "c2-u06-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il marmonne dans sa barbe.",
+          "itemId": "marmonner",
+          "audio": "assets/audio/c2/u06/il_marmonne_dans_sa_barbe.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e34",
+          "type": "sayIt",
+          "english": "The market is overflowing with fruit.",
+          "answer": "Le marché regorge de fruits.",
+          "itemId": "regorger-de"
+        },
+        {
+          "id": "c2-u06-l5-e35",
+          "type": "sayIt",
+          "english": "Your remark hit the mark. (to a friend)",
+          "answer": "Ta remarque a fait mouche.",
+          "itemId": "faire-mouche"
+        },
+        {
+          "id": "c2-u06-l5-e36",
+          "type": "sayIt",
+          "english": "Read Hélène the first lines of your book. Yours, in French, exactly as you'd say them.",
+          "answer": "Ce matin-là, la mer… Personne ne… Et moi, …",
+          "itemId": "la-patte"
+        },
+        {
+          "id": "c2-u06-l5-e37",
+          "type": "dictation",
+          "answer": "Je dissipe les doutes, j'élague, je signe.",
+          "itemId": "elaguer",
+          "audio": "assets/audio/c2/u06/je_dissipe_les_doutes_jelague_je_signe.mp3"
+        },
+        {
+          "id": "c2-u06-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "The box arrives. Your name is on the cover, in a restrained blue. You open the first copy and read aloud, and the accent is yours too. Which word did you once have to learn first?",
+          "answer": "Bonjour",
+          "options": [
+            "Une contrepèterie",
+            "Bonjour",
+            "Nonobstant"
+          ],
+          "itemId": "un-recueil"
+        },
+        {
+          "id": "c2-u06-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Fluide": "Flowing",
+            "Une incise": "An inserted clause",
+            "Se démarquer": "To stand out",
+            "Regorger de": "To be overflowing with",
+            "La justesse": "Accuracy",
+            "Un éditeur": "A publisher",
+            "Sobre": "Restrained",
+            "Une trouvaille": "A find"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c2-u06-rp",
+    "title": "The first book",
+    "setting": "A small publishing house in Arles, full of paper and cats. They want to publish your short stories.",
+    "aiRole": "Hélène, an editor with a red pencil, demanding and warm, who reads every sentence aloud",
+    "learnerGoal": "Defend one sentence you love, accept one cut, explain where you find your ideas, and choose the book's title together.",
+    "openingLine": "Asseyez-vous, poussez le chat. J'ai lu votre manuscrit deux fois. La seconde, sans crayon, et c'est bon signe. Mais parlons de la page douze…",
+    "targetPhrases": [
+      "Je préfère élaguer.",
+      "Le mot juste, ce serait…",
+      "Cette phrase sonne faux.",
+      "J'y tiens beaucoup.",
+      "Je puise dans mes souvenirs."
+    ],
+    "maxTurns": 8
+  }
+}

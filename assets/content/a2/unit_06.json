@@ -1,0 +1,2981 @@
+{
+  "id": "a2-u06",
+  "level": "A2",
+  "number": 6,
+  "title": "Weather",
+  "summary": "Talk about the weather and the seasons, and compare places.",
+  "goals": [
+    "Say what the weather is like",
+    "Talk about the four seasons",
+    "Compare two things: plus, moins, aussi",
+    "Say what is the best and the worst",
+    "Give your opinion about places"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u06-l1",
+      "title": "It's raining",
+      "topic": "The weather",
+      "outcome": "You can say what the weather is like.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-fait-beau",
+          "type": "phrase",
+          "french": "Il fait beau",
+          "english": "The weather is nice",
+          "verb": "faire",
+          "pronunciation": "eel feh BOH",
+          "audio": "assets/audio/a2/u06/il_fait_beau.mp3",
+          "note": "For the weather, French uses faire: il fait beau, il fait chaud, il fait froid.",
+          "exampleFrench": "Il fait beau, on sort ?",
+          "exampleEnglish": "The weather's nice, shall we go out?"
+        },
+        {
+          "id": "il-pleut",
+          "type": "word",
+          "french": "Il pleut",
+          "english": "It's raining",
+          "verb": "pleuvoir",
+          "pronunciation": "eel PLUH",
+          "audio": "assets/audio/a2/u06/il_pleut.mp3",
+          "note": "From pleuvoir. It only exists with il.",
+          "exampleFrench": "Il pleut depuis ce matin.",
+          "exampleEnglish": "It's been raining since this morning."
+        },
+        {
+          "id": "il-neige",
+          "type": "word",
+          "french": "Il neige",
+          "english": "It's snowing",
+          "verb": "neiger",
+          "pronunciation": "eel NEHZH",
+          "audio": "assets/audio/a2/u06/il_neige.mp3",
+          "note": "From neiger. It only exists with il.",
+          "exampleFrench": "Il neige à Montréal.",
+          "exampleEnglish": "It's snowing in Montreal."
+        },
+        {
+          "id": "le-soleil",
+          "type": "word",
+          "french": "Le soleil",
+          "english": "The sun",
+          "pronunciation": "luh so-LAY",
+          "audio": "assets/audio/a2/u06/le_soleil.mp3",
+          "note": "The end sounds like \"ay\" plus a small y: so-lay-y.",
+          "exampleFrench": "Il y a du soleil aujourd'hui.",
+          "exampleEnglish": "It's sunny today."
+        },
+        {
+          "id": "le-vent",
+          "type": "word",
+          "french": "Le vent",
+          "english": "The wind",
+          "pronunciation": "luh VAHN",
+          "audio": "assets/audio/a2/u06/le_vent.mp3",
+          "note": "The t is silent. Il y a du vent: it's windy.",
+          "exampleFrench": "Il y a beaucoup de vent.",
+          "exampleEnglish": "It's very windy."
+        },
+        {
+          "id": "un-nuage",
+          "type": "word",
+          "french": "Un nuage",
+          "english": "A cloud",
+          "pronunciation": "uhn new-AZH",
+          "audio": "assets/audio/a2/u06/un_nuage.mp3",
+          "note": "The weather report says nuageux, cloudy.",
+          "exampleFrench": "Il y a un gros nuage noir.",
+          "exampleEnglish": "There's a big black cloud."
+        },
+        {
+          "id": "un-orage",
+          "type": "word",
+          "french": "Un orage",
+          "english": "A storm",
+          "pronunciation": "uhn noh-RAZH",
+          "audio": "assets/audio/a2/u06/un_orage.mp3",
+          "note": "With thunder and rain.",
+          "exampleFrench": "J'ai peur des orages.",
+          "exampleEnglish": "I'm afraid of storms."
+        },
+        {
+          "id": "la-meteo",
+          "type": "word",
+          "french": "La météo",
+          "english": "The weather forecast",
+          "pronunciation": "la may-tay-OH",
+          "audio": "assets/audio/a2/u06/la_meteo.mp3",
+          "note": "Short for météorologie.",
+          "exampleFrench": "La météo est mauvaise pour demain.",
+          "exampleEnglish": "The forecast is bad for tomorrow."
+        },
+        {
+          "id": "un-degre",
+          "type": "word",
+          "french": "Un degré",
+          "english": "A degree",
+          "pronunciation": "uhn duh-GRAY",
+          "audio": "assets/audio/a2/u06/un_degre.mp3",
+          "note": "French-speaking countries count in Celsius.",
+          "exampleFrench": "Il fait trente degrés.",
+          "exampleEnglish": "It's thirty degrees."
+        },
+        {
+          "id": "quel-temps-fait-il",
+          "type": "phrase",
+          "french": "Quel temps fait-il ?",
+          "english": "What's the weather like?",
+          "verb": "faire",
+          "pronunciation": "kel tahn feh-TEEL",
+          "audio": "assets/audio/a2/u06/quel_temps_fait_il.mp3",
+          "note": "Le temps is both the weather and time. When speaking: Il fait quel temps ?",
+          "exampleFrench": "Quel temps fait-il à Dakar ?",
+          "exampleEnglish": "What's the weather like in Dakar?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u06-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un vol": "A flight",
+            "Rapide": "Fast",
+            "Propre": "Clean",
+            "Un étage": "A floor",
+            "J'ai raté": "I missed",
+            "Un plan": "A map"
+          }
+        },
+        {
+          "id": "a2-u06-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong?",
+          "french": "Excusez-moi, j'ai perdu mon billet.",
+          "answer": "She lost her ticket",
+          "options": [
+            "She lost her ticket",
+            "She missed her train",
+            "She lost her key"
+          ],
+          "itemId": "jai-perdu",
+          "audio": "assets/audio/a2/u06/excusez_moi_jai_perdu_mon_billet.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais réservez une table.",
+          "answer": "Je voudrais réserver une table.",
+          "options": [
+            "réservez",
+            "réserver",
+            "réservé"
+          ],
+          "why": "After je voudrais, the verb stays whole: réserver.",
+          "itemId": "je-voudrais-reserver"
+        },
+        {
+          "id": "a2-u06-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Zoé looks out of the window and says \"Oh non, il pleut !\" What does she see?",
+          "answer": "Rain",
+          "options": [
+            "A friend",
+            "The sun",
+            "Rain"
+          ],
+          "itemId": "il-pleut"
+        },
+        {
+          "id": "a2-u06-l1-e5",
+          "type": "wordCard",
+          "itemId": "il-fait-beau"
+        },
+        {
+          "id": "a2-u06-l1-e6",
+          "type": "shadowing",
+          "french": "Il fait beau",
+          "itemId": "il-fait-beau",
+          "audio": "assets/audio/a2/u06/il_fait_beau.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e7",
+          "type": "wordCard",
+          "itemId": "il-pleut"
+        },
+        {
+          "id": "a2-u06-l1-e8",
+          "type": "wordCard",
+          "itemId": "il-neige"
+        },
+        {
+          "id": "a2-u06-l1-e9",
+          "type": "shadowing",
+          "french": "Il neige",
+          "itemId": "il-neige",
+          "audio": "assets/audio/a2/u06/il_neige.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e10",
+          "type": "wordCard",
+          "itemId": "le-soleil"
+        },
+        {
+          "id": "a2-u06-l1-e11",
+          "type": "wordCard",
+          "itemId": "le-vent"
+        },
+        {
+          "id": "a2-u06-l1-e12",
+          "type": "wordCard",
+          "itemId": "un-nuage"
+        },
+        {
+          "id": "a2-u06-l1-e13",
+          "type": "shadowing",
+          "french": "Un nuage",
+          "itemId": "un-nuage",
+          "audio": "assets/audio/a2/u06/un_nuage.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e14",
+          "type": "wordCard",
+          "itemId": "un-orage"
+        },
+        {
+          "id": "a2-u06-l1-e15",
+          "type": "wordCard",
+          "itemId": "la-meteo"
+        },
+        {
+          "id": "a2-u06-l1-e16",
+          "type": "shadowing",
+          "french": "La météo",
+          "itemId": "la-meteo",
+          "audio": "assets/audio/a2/u06/la_meteo.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-degre"
+        },
+        {
+          "id": "a2-u06-l1-e18",
+          "type": "wordCard",
+          "itemId": "quel-temps-fait-il"
+        },
+        {
+          "id": "a2-u06-l1-e19",
+          "type": "shadowing",
+          "french": "Quel temps fait-il ?",
+          "itemId": "quel-temps-fait-il",
+          "audio": "assets/audio/a2/u06/quel_temps_fait_il.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the weather like?",
+          "french": "Il fait beau aujourd'hui.",
+          "answer": "Nice",
+          "options": [
+            "Rainy",
+            "Nice",
+            "Cold"
+          ],
+          "itemId": "il-fait-beau",
+          "audio": "assets/audio/a2/u06/il_fait_beau_aujourdhui.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le soleil": "The sun",
+            "Le vent": "The wind",
+            "Un nuage": "A cloud",
+            "Un orage": "A storm",
+            "Il neige": "It's snowing"
+          }
+        },
+        {
+          "id": "a2-u06-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You want to know about tomorrow's weather. What do you look at?",
+          "answer": "La météo",
+          "options": [
+            "La météo",
+            "Le plan",
+            "Le menu"
+          ],
+          "itemId": "la-meteo"
+        },
+        {
+          "id": "a2-u06-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "How hot is it?",
+          "french": "Il fait trente-cinq degrés !",
+          "answer": "35 degrees",
+          "options": [
+            "35 degrees",
+            "45 degrees",
+            "25 degrees"
+          ],
+          "itemId": "un-degre",
+          "audio": "assets/audio/a2/u06/il_fait_trente_cinq_degres.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Everything is white outside. What do you say?",
+          "answer": "Il neige !",
+          "options": [
+            "Il fait chaud !",
+            "Il neige !",
+            "Il y a du soleil !"
+          ],
+          "itemId": "il-neige"
+        },
+        {
+          "id": "a2-u06-l1-e25",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Quel temps fait-il ?": "Il pleut.",
+            "Il fait combien ?": "Vingt degrés.",
+            "Tu sors ?": "Oui, il fait beau !"
+          },
+          "itemId": "quel-temps-fait-il"
+        },
+        {
+          "id": "a2-u06-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is there a lot of?",
+          "french": "Il y a beaucoup de vent à la plage.",
+          "answer": "Wind",
+          "options": [
+            "Wind",
+            "Sun",
+            "People"
+          ],
+          "itemId": "le-vent",
+          "audio": "assets/audio/a2/u06/il_y_a_beaucoup_de_vent_a_la_plage.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un degré",
+            "La neige",
+            "La pluie",
+            "Le soleil"
+          ],
+          "answer": "Un degré",
+          "why": "The others come from the sky. Un degré is a number for heat.",
+          "itemId": "un-degre"
+        },
+        {
+          "id": "a2-u06-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "It's dark, it's raining hard, and there is a very loud noise in the sky. What is it?",
+          "answer": "Un orage",
+          "options": [
+            "Le soleil",
+            "Un orage",
+            "Un nuage"
+          ],
+          "itemId": "un-orage"
+        },
+        {
+          "id": "a2-u06-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say about the sky?",
+          "french": "Il n'y a pas de nuages.",
+          "answer": "There are no clouds",
+          "options": [
+            "There is no sun",
+            "There are a lot of clouds",
+            "There are no clouds"
+          ],
+          "itemId": "un-nuage",
+          "audio": "assets/audio/a2/u06/il_ny_a_pas_de_nuages.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e30",
+          "type": "fillGap",
+          "prompt": "Il ___ beau, on va à la plage ?",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "est",
+            "a"
+          ],
+          "itemId": "il-fait-beau"
+        },
+        {
+          "id": "a2-u06-l1-e31",
+          "type": "buildSentence",
+          "english": "It has been raining since this morning.",
+          "tiles": [
+            "depuis",
+            "ce",
+            "matin",
+            "pleut",
+            "il"
+          ],
+          "answer": "Il pleut depuis ce matin.",
+          "alsoCorrect": [
+            "Depuis ce matin, il pleut."
+          ],
+          "itemId": "il-pleut"
+        },
+        {
+          "id": "a2-u06-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Quel temps est-il à Paris ?",
+          "answer": "Quel temps fait-il à Paris ?",
+          "options": [
+            "fait-il",
+            "a-t-il",
+            "va-t-il"
+          ],
+          "why": "For the weather, use faire: quel temps fait-il ?",
+          "itemId": "quel-temps-fait-il"
+        },
+        {
+          "id": "a2-u06-l1-e33",
+          "type": "fillGap",
+          "prompt": "Il y a ___ soleil ce matin.",
+          "answer": "du",
+          "options": [
+            "des",
+            "de la",
+            "du"
+          ],
+          "itemId": "le-soleil"
+        },
+        {
+          "id": "a2-u06-l1-e34",
+          "type": "translate",
+          "english": "It's snowing.",
+          "answer": "Il neige.",
+          "itemId": "il-neige"
+        },
+        {
+          "id": "a2-u06-l1-e35",
+          "type": "buildSentence",
+          "english": "The forecast is good for the weekend.",
+          "tiles": [
+            "est",
+            "le",
+            "la",
+            "bonne",
+            "week-end",
+            "pour",
+            "météo"
+          ],
+          "answer": "La météo est bonne pour le week-end.",
+          "alsoCorrect": [
+            "Pour le week-end, la météo est bonne."
+          ],
+          "itemId": "la-meteo"
+        },
+        {
+          "id": "a2-u06-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il fait vingt degré ce soir.",
+          "answer": "Il fait vingt degrés ce soir.",
+          "options": [
+            "heures",
+            "degré",
+            "degrés"
+          ],
+          "why": "After a number bigger than one, add an s: degrés.",
+          "itemId": "un-degre"
+        },
+        {
+          "id": "a2-u06-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il y a trop de ___, je ne peux pas jouer au foot.",
+          "answer": "vent",
+          "options": [
+            "météo",
+            "vent",
+            "degré"
+          ],
+          "itemId": "le-vent"
+        },
+        {
+          "id": "a2-u06-l1-e38",
+          "type": "buildSentence",
+          "english": "There is a storm tonight.",
+          "tiles": [
+            "il",
+            "a",
+            "orage",
+            "un",
+            "y",
+            "ce",
+            "soir"
+          ],
+          "answer": "Il y a un orage ce soir.",
+          "alsoCorrect": [
+            "Ce soir, il y a un orage."
+          ],
+          "itemId": "un-orage"
+        },
+        {
+          "id": "a2-u06-l1-e39",
+          "type": "translate",
+          "english": "What's the weather like?",
+          "answer": "Quel temps fait-il ?",
+          "alsoCorrect": [
+            "Il fait quel temps ?",
+            "Quel temps il fait ?"
+          ],
+          "itemId": "quel-temps-fait-il"
+        },
+        {
+          "id": "a2-u06-l1-e40",
+          "type": "dictation",
+          "answer": "Il y a un nuage devant le soleil.",
+          "itemId": "un-nuage",
+          "audio": "assets/audio/a2/u06/il_y_a_un_nuage_devant_le_soleil.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quel temps fait-il chez toi ?",
+          "itemId": "quel-temps-fait-il",
+          "audio": "assets/audio/a2/u06/quel_temps_fait_il_chez_toi.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e42",
+          "type": "sayIt",
+          "english": "It's raining.",
+          "answer": "Il pleut.",
+          "itemId": "il-pleut"
+        },
+        {
+          "id": "a2-u06-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il fait beau, il y a du soleil.",
+          "itemId": "le-soleil",
+          "audio": "assets/audio/a2/u06/il_fait_beau_il_y_a_du_soleil.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e44",
+          "type": "sayIt",
+          "english": "The weather is nice.",
+          "answer": "Il fait beau.",
+          "alsoCorrect": [
+            "Il fait beau temps."
+          ],
+          "itemId": "il-fait-beau"
+        },
+        {
+          "id": "a2-u06-l1-e45",
+          "type": "sayIt",
+          "english": "It's windy.",
+          "answer": "Il y a du vent.",
+          "itemId": "le-vent"
+        },
+        {
+          "id": "a2-u06-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La météo est mauvaise pour demain.",
+          "itemId": "la-meteo",
+          "audio": "assets/audio/a2/u06/la_meteo_est_mauvaise_pour_demain.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e47",
+          "type": "sayIt",
+          "english": "There's a storm!",
+          "answer": "Il y a un orage !",
+          "alsoCorrect": [
+            "C'est un orage !"
+          ],
+          "itemId": "un-orage"
+        },
+        {
+          "id": "a2-u06-l1-e48",
+          "type": "sayIt",
+          "english": "Look outside: what's the weather like now?",
+          "answer": "Il fait… et il y a…",
+          "itemId": "il-fait-beau"
+        },
+        {
+          "id": "a2-u06-l1-e49",
+          "type": "dictation",
+          "answer": "Il neige et il fait zéro degré.",
+          "itemId": "il-neige",
+          "audio": "assets/audio/a2/u06/il_neige_et_il_fait_zero_degre.mp3"
+        },
+        {
+          "id": "a2-u06-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il pleut des cordes !\" It sounds strange, but what does it mean?",
+          "answer": "It's raining very hard",
+          "options": [
+            "It's raining a little",
+            "It has stopped raining",
+            "It's raining very hard"
+          ],
+          "itemId": "il-pleut"
+        },
+        {
+          "id": "a2-u06-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il fait beau": "The weather is nice",
+            "Il pleut": "It's raining",
+            "Il neige": "It's snowing",
+            "Le soleil": "The sun",
+            "Le vent": "The wind",
+            "Un orage": "A storm",
+            "La météo": "The weather forecast",
+            "Un degré": "A degree"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u06-l2",
+      "title": "Four seasons",
+      "topic": "The seasons",
+      "outcome": "You can talk about the seasons, and say what the weather was or will be.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-saison",
+          "type": "word",
+          "french": "Une saison",
+          "english": "A season",
+          "pronunciation": "ewn seh-ZOHN",
+          "audio": "assets/audio/a2/u06/une_saison.mp3",
+          "note": "Many countries have two: la saison sèche, dry, and la saison des pluies, rainy.",
+          "exampleFrench": "Quelle est ta saison préférée ?",
+          "exampleEnglish": "What's your favourite season?"
+        },
+        {
+          "id": "le-printemps",
+          "type": "word",
+          "french": "Le printemps",
+          "english": "Spring",
+          "pronunciation": "luh pran-TAHN",
+          "audio": "assets/audio/a2/u06/le_printemps.mp3",
+          "note": "In spring: au printemps. The p and the s are silent.",
+          "exampleFrench": "Au printemps, il fait doux.",
+          "exampleEnglish": "In spring, it's mild."
+        },
+        {
+          "id": "lete",
+          "type": "word",
+          "french": "L'été",
+          "english": "Summer",
+          "pronunciation": "lay-TAY",
+          "audio": "assets/audio/a2/u06/lete.mp3",
+          "note": "In summer: en été.",
+          "exampleFrench": "En été, nous allons à la mer.",
+          "exampleEnglish": "In summer, we go to the sea."
+        },
+        {
+          "id": "lautomne",
+          "type": "word",
+          "french": "L'automne",
+          "english": "Autumn",
+          "pronunciation": "loh-TON",
+          "audio": "assets/audio/a2/u06/lautomne.mp3",
+          "note": "In autumn: en automne. The m is silent.",
+          "exampleFrench": "En automne, il pleut souvent.",
+          "exampleEnglish": "In autumn, it often rains."
+        },
+        {
+          "id": "lhiver",
+          "type": "word",
+          "french": "L'hiver",
+          "english": "Winter",
+          "pronunciation": "lee-VEHR",
+          "audio": "assets/audio/a2/u06/lhiver.mp3",
+          "note": "In winter: en hiver. You do hear the last r.",
+          "exampleFrench": "En hiver, il fait très froid ici.",
+          "exampleEnglish": "In winter, it's very cold here."
+        },
+        {
+          "id": "la-pluie",
+          "type": "word",
+          "french": "La pluie",
+          "english": "Rain",
+          "pronunciation": "la PLWEE",
+          "audio": "assets/audio/a2/u06/la_pluie.mp3",
+          "note": "The thing itself. For \"it's raining\", say il pleut.",
+          "exampleFrench": "Je n'aime pas la pluie.",
+          "exampleEnglish": "I don't like the rain."
+        },
+        {
+          "id": "la-neige",
+          "type": "word",
+          "french": "La neige",
+          "english": "Snow",
+          "pronunciation": "la NEHZH",
+          "audio": "assets/audio/a2/u06/la_neige.mp3",
+          "note": "The thing itself. For \"it's snowing\", say il neige.",
+          "exampleFrench": "Les enfants jouent dans la neige.",
+          "exampleEnglish": "The children are playing in the snow."
+        },
+        {
+          "id": "un-parapluie",
+          "type": "word",
+          "french": "Un parapluie",
+          "english": "An umbrella",
+          "pronunciation": "uhn pa-ra-PLWEE",
+          "audio": "assets/audio/a2/u06/un_parapluie.mp3",
+          "note": "Para- is \"against\", so it is \"against the rain\".",
+          "exampleFrench": "Prends ton parapluie !",
+          "exampleEnglish": "Take your umbrella!"
+        },
+        {
+          "id": "il-va-pleuvoir",
+          "type": "phrase",
+          "french": "Il va pleuvoir",
+          "english": "It's going to rain",
+          "verb": "pleuvoir",
+          "pronunciation": "eel vah pluh-VWAR",
+          "audio": "assets/audio/a2/u06/il_va_pleuvoir.mp3",
+          "note": "Aller and the whole verb, as for all your plans.",
+          "exampleFrench": "Regarde ce nuage, il va pleuvoir.",
+          "exampleEnglish": "Look at that cloud, it's going to rain."
+        },
+        {
+          "id": "il-a-plu",
+          "type": "grammar",
+          "french": "Il a plu",
+          "english": "It rained",
+          "verb": "pleuvoir",
+          "pronunciation": "eel ah PLEW",
+          "audio": "assets/audio/a2/u06/il_a_plu.mp3",
+          "note": "The past of il pleut. Snow: il a neigé.",
+          "exampleFrench": "Il a plu toute la nuit.",
+          "exampleEnglish": "It rained all night."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u06-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il pleut": "It's raining",
+            "Il neige": "It's snowing",
+            "Le soleil": "The sun",
+            "Un nuage": "A cloud",
+            "Le vent": "The wind",
+            "Un orage": "A storm"
+          }
+        },
+        {
+          "id": "a2-u06-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the weather like?",
+          "french": "Il y a du soleil, mais il fait froid.",
+          "answer": "Sunny but cold",
+          "options": [
+            "Sunny but cold",
+            "Sunny and hot",
+            "Rainy and cold"
+          ],
+          "itemId": "le-soleil",
+          "audio": "assets/audio/a2/u06/il_y_a_du_soleil_mais_il_fait_froid.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e3",
+          "type": "fillGap",
+          "prompt": "Quel ___ fait-il à Montréal ?",
+          "answer": "temps",
+          "options": [
+            "temps",
+            "degré",
+            "jour"
+          ],
+          "itemId": "quel-temps-fait-il"
+        },
+        {
+          "id": "a2-u06-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Prends ton parapluie !\" says your mother. What is the weather like?",
+          "answer": "Rainy",
+          "options": [
+            "Windy",
+            "Rainy",
+            "Hot"
+          ],
+          "itemId": "un-parapluie"
+        },
+        {
+          "id": "a2-u06-l2-e5",
+          "type": "wordCard",
+          "itemId": "une-saison"
+        },
+        {
+          "id": "a2-u06-l2-e6",
+          "type": "shadowing",
+          "french": "Une saison",
+          "itemId": "une-saison",
+          "audio": "assets/audio/a2/u06/une_saison.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e7",
+          "type": "wordCard",
+          "itemId": "le-printemps"
+        },
+        {
+          "id": "a2-u06-l2-e8",
+          "type": "wordCard",
+          "itemId": "lete"
+        },
+        {
+          "id": "a2-u06-l2-e9",
+          "type": "shadowing",
+          "french": "L'été",
+          "itemId": "lete",
+          "audio": "assets/audio/a2/u06/lete.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e10",
+          "type": "wordCard",
+          "itemId": "lautomne"
+        },
+        {
+          "id": "a2-u06-l2-e11",
+          "type": "wordCard",
+          "itemId": "lhiver"
+        },
+        {
+          "id": "a2-u06-l2-e12",
+          "type": "wordCard",
+          "itemId": "la-pluie"
+        },
+        {
+          "id": "a2-u06-l2-e13",
+          "type": "shadowing",
+          "french": "La pluie",
+          "itemId": "la-pluie",
+          "audio": "assets/audio/a2/u06/la_pluie.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e14",
+          "type": "wordCard",
+          "itemId": "la-neige"
+        },
+        {
+          "id": "a2-u06-l2-e15",
+          "type": "wordCard",
+          "itemId": "un-parapluie"
+        },
+        {
+          "id": "a2-u06-l2-e16",
+          "type": "shadowing",
+          "french": "Un parapluie",
+          "itemId": "un-parapluie",
+          "audio": "assets/audio/a2/u06/un_parapluie.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e17",
+          "type": "wordCard",
+          "itemId": "il-va-pleuvoir"
+        },
+        {
+          "id": "a2-u06-l2-e18",
+          "type": "wordCard",
+          "itemId": "il-a-plu"
+        },
+        {
+          "id": "a2-u06-l2-e19",
+          "type": "shadowing",
+          "french": "Il a plu",
+          "itemId": "il-a-plu",
+          "audio": "assets/audio/a2/u06/il_a_plu.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which season does she like?",
+          "french": "J'adore l'hiver !",
+          "answer": "Winter",
+          "options": [
+            "Summer",
+            "Autumn",
+            "Winter"
+          ],
+          "itemId": "lhiver",
+          "audio": "assets/audio/a2/u06/jadore_lhiver.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e21",
+          "type": "match",
+          "prompt": "Match the season to the months.",
+          "pairs": {
+            "Le printemps": "mars, avril, mai",
+            "L'été": "juin, juillet, août",
+            "L'automne": "septembre, octobre, novembre",
+            "L'hiver": "décembre, janvier, février"
+          },
+          "itemId": "le-printemps"
+        },
+        {
+          "id": "a2-u06-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "The sky is very black. What do you say?",
+          "answer": "Il va pleuvoir.",
+          "options": [
+            "Il fait beau.",
+            "Il va pleuvoir.",
+            "Il a plu."
+          ],
+          "itemId": "il-va-pleuvoir"
+        },
+        {
+          "id": "a2-u06-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What was the weather like last night?",
+          "french": "Il a plu toute la nuit.",
+          "answer": "Rainy",
+          "options": [
+            "Rainy",
+            "Snowy",
+            "Windy"
+          ],
+          "itemId": "il-a-plu",
+          "audio": "assets/audio/a2/u06/il_a_plu_toute_la_nuit.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "It is August in France, and it is very hot. Which season is it?",
+          "answer": "L'été",
+          "options": [
+            "L'été",
+            "L'automne",
+            "Le printemps"
+          ],
+          "itemId": "lete"
+        },
+        {
+          "id": "a2-u06-l2-e25",
+          "type": "match",
+          "prompt": "Match the thing to the verb.",
+          "pairs": {
+            "La pluie": "il pleut",
+            "La neige": "il neige",
+            "Le soleil": "il fait beau"
+          },
+          "itemId": "la-pluie"
+        },
+        {
+          "id": "a2-u06-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What are the children playing in?",
+          "french": "Les enfants jouent dans la neige.",
+          "answer": "The snow",
+          "options": [
+            "The rain",
+            "The garden",
+            "The snow"
+          ],
+          "itemId": "la-neige",
+          "audio": "assets/audio/a2/u06/les_enfants_jouent_dans_la_neige.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Le printemps",
+            "Un parapluie",
+            "L'été",
+            "L'automne"
+          ],
+          "answer": "Un parapluie",
+          "why": "The others are seasons.",
+          "itemId": "lautomne"
+        },
+        {
+          "id": "a2-u06-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Quelle est ta saison préférée ?\" Which answer fits?",
+          "answer": "Le printemps",
+          "options": [
+            "Le lundi",
+            "Le soleil",
+            "Le printemps"
+          ],
+          "itemId": "une-saison"
+        },
+        {
+          "id": "a2-u06-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he need?",
+          "french": "Il va pleuvoir, tu as un parapluie ?",
+          "answer": "An umbrella",
+          "options": [
+            "A plan",
+            "A towel",
+            "An umbrella"
+          ],
+          "itemId": "un-parapluie",
+          "audio": "assets/audio/a2/u06/il_va_pleuvoir_tu_as_un_parapluie.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e30",
+          "type": "fillGap",
+          "prompt": "___ hiver, il fait très froid.",
+          "answer": "En",
+          "options": [
+            "En",
+            "Au",
+            "À"
+          ],
+          "itemId": "lhiver"
+        },
+        {
+          "id": "a2-u06-l2-e31",
+          "type": "buildSentence",
+          "english": "In spring, I walk to work.",
+          "tiles": [
+            "au",
+            "à",
+            "je",
+            "travail",
+            "au",
+            "pied",
+            "vais",
+            "printemps"
+          ],
+          "answer": "Au printemps, je vais au travail à pied.",
+          "alsoCorrect": [
+            "Je vais au travail à pied au printemps.",
+            "Je vais à pied au travail au printemps."
+          ],
+          "itemId": "le-printemps"
+        },
+        {
+          "id": "a2-u06-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il est plu hier soir.",
+          "answer": "Il a plu hier soir.",
+          "options": [
+            "va",
+            "a",
+            "ai"
+          ],
+          "why": "Pleuvoir uses avoir in the past: il a plu.",
+          "itemId": "il-a-plu"
+        },
+        {
+          "id": "a2-u06-l2-e33",
+          "type": "fillGap",
+          "prompt": "Il va ___ ce soir.",
+          "answer": "pleuvoir",
+          "options": [
+            "pleuvoir",
+            "plu",
+            "pleut"
+          ],
+          "itemId": "il-va-pleuvoir"
+        },
+        {
+          "id": "a2-u06-l2-e34",
+          "type": "translate",
+          "english": "I don't like the rain.",
+          "answer": "Je n'aime pas la pluie.",
+          "itemId": "la-pluie"
+        },
+        {
+          "id": "a2-u06-l2-e35",
+          "type": "buildSentence",
+          "english": "In summer, we go swimming in the sea.",
+          "tiles": [
+            "été",
+            "en",
+            "nager",
+            "nous",
+            "la",
+            "dans",
+            "mer",
+            "allons"
+          ],
+          "answer": "En été, nous allons nager dans la mer.",
+          "alsoCorrect": [
+            "Nous allons nager dans la mer en été."
+          ],
+          "itemId": "lete"
+        },
+        {
+          "id": "a2-u06-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Au automne, je reste à la maison.",
+          "answer": "En automne, je reste à la maison.",
+          "options": [
+            "À",
+            "En",
+            "Dans"
+          ],
+          "why": "Only spring takes au. The others take en.",
+          "itemId": "lautomne"
+        },
+        {
+          "id": "a2-u06-l2-e37",
+          "type": "fillGap",
+          "prompt": "J'ai oublié mon ___, et il pleut !",
+          "answer": "parapluie",
+          "options": [
+            "hiver",
+            "parapluie",
+            "soleil"
+          ],
+          "itemId": "un-parapluie"
+        },
+        {
+          "id": "a2-u06-l2-e38",
+          "type": "buildSentence",
+          "english": "There is snow in the garden.",
+          "tiles": [
+            "neige",
+            "y",
+            "jardin",
+            "a",
+            "le",
+            "de",
+            "dans",
+            "il",
+            "la"
+          ],
+          "answer": "Il y a de la neige dans le jardin.",
+          "alsoCorrect": [
+            "Dans le jardin, il y a de la neige."
+          ],
+          "itemId": "la-neige"
+        },
+        {
+          "id": "a2-u06-l2-e39",
+          "type": "translate",
+          "english": "Winter is a difficult season.",
+          "answer": "L'hiver est une saison difficile.",
+          "alsoCorrect": [
+            "L'hiver, c'est une saison difficile."
+          ],
+          "itemId": "une-saison"
+        },
+        {
+          "id": "a2-u06-l2-e40",
+          "type": "dictation",
+          "answer": "Il a plu tout l'été.",
+          "itemId": "il-a-plu",
+          "audio": "assets/audio/a2/u06/il_a_plu_tout_lete.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En hiver, il neige souvent.",
+          "itemId": "lhiver",
+          "audio": "assets/audio/a2/u06/en_hiver_il_neige_souvent.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e42",
+          "type": "sayIt",
+          "english": "It's going to rain.",
+          "answer": "Il va pleuvoir.",
+          "itemId": "il-va-pleuvoir"
+        },
+        {
+          "id": "a2-u06-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ma saison préférée, c'est le printemps.",
+          "itemId": "une-saison",
+          "audio": "assets/audio/a2/u06/ma_saison_preferee_cest_le_printemps.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e44",
+          "type": "sayIt",
+          "english": "It rained last night.",
+          "answer": "Il a plu hier soir.",
+          "alsoCorrect": [
+            "Hier soir, il a plu.",
+            "Il a plu cette nuit."
+          ],
+          "itemId": "il-a-plu"
+        },
+        {
+          "id": "a2-u06-l2-e45",
+          "type": "sayIt",
+          "english": "In summer, it's hot.",
+          "answer": "En été, il fait chaud.",
+          "alsoCorrect": [
+            "Il fait chaud en été."
+          ],
+          "itemId": "lete"
+        },
+        {
+          "id": "a2-u06-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Prends un parapluie, il pleut.",
+          "itemId": "un-parapluie",
+          "audio": "assets/audio/a2/u06/prends_un_parapluie_il_pleut.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e47",
+          "type": "sayIt",
+          "english": "I love snow.",
+          "answer": "J'adore la neige.",
+          "alsoCorrect": [
+            "J'aime beaucoup la neige."
+          ],
+          "itemId": "la-neige"
+        },
+        {
+          "id": "a2-u06-l2-e48",
+          "type": "sayIt",
+          "english": "Which season do you prefer, and why?",
+          "answer": "Je préfère… parce que…",
+          "itemId": "lautomne"
+        },
+        {
+          "id": "a2-u06-l2-e49",
+          "type": "dictation",
+          "answer": "La pluie, c'est bon pour le jardin.",
+          "itemId": "la-pluie",
+          "audio": "assets/audio/a2/u06/la_pluie_cest_bon_pour_le_jardin.mp3"
+        },
+        {
+          "id": "a2-u06-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Au printemps, il fait doux.\" It is not cold, and it is not hot. What is it?",
+          "answer": "Mild",
+          "options": [
+            "Wet",
+            "Dangerous",
+            "Mild"
+          ],
+          "itemId": "le-printemps"
+        },
+        {
+          "id": "a2-u06-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le printemps": "Spring",
+            "L'été": "Summer",
+            "L'automne": "Autumn",
+            "L'hiver": "Winter",
+            "La pluie": "Rain",
+            "La neige": "Snow",
+            "Un parapluie": "An umbrella",
+            "Il a plu": "It rained"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u06-l3",
+      "title": "Bigger than, cheaper than",
+      "topic": "Comparing",
+      "outcome": "You can compare two people, two things or two places.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "plus-que",
+          "type": "grammar",
+          "french": "Plus grand que",
+          "english": "Bigger than",
+          "pronunciation": "plew GRAHN kuh",
+          "audio": "assets/audio/a2/u06/plus_grand_que.mp3",
+          "note": "Plus… que works with almost every describing word. The s of plus is silent here.",
+          "exampleFrench": "Lagos est plus grand que Lyon.",
+          "exampleEnglish": "Lagos is bigger than Lyon."
+        },
+        {
+          "id": "moins-que",
+          "type": "grammar",
+          "french": "Moins cher que",
+          "english": "Cheaper than / Less expensive than",
+          "pronunciation": "mwan SHEHR kuh",
+          "audio": "assets/audio/a2/u06/moins_cher_que.mp3",
+          "note": "French often says \"less expensive\" where English says \"cheaper\".",
+          "exampleFrench": "Le bus est moins cher que le train.",
+          "exampleEnglish": "The bus is cheaper than the train."
+        },
+        {
+          "id": "aussi-que",
+          "type": "grammar",
+          "french": "Aussi rapide que",
+          "english": "As fast as",
+          "pronunciation": "oh-see ra-PEED kuh",
+          "audio": "assets/audio/a2/u06/aussi_rapide_que.mp3",
+          "note": "Aussi alone is \"too\". Before a describing word it means \"as\".",
+          "exampleFrench": "Le train est aussi rapide que l'avion.",
+          "exampleEnglish": "The train is as fast as the plane."
+        },
+        {
+          "id": "meilleur",
+          "type": "word",
+          "french": "Meilleur",
+          "english": "Better (for a thing)",
+          "pronunciation": "may-YUHR",
+          "audio": "assets/audio/a2/u06/meilleur.mp3",
+          "note": "Never plus bon. With a feminine word: meilleure.",
+          "exampleFrench": "Ce café est meilleur que le thé.",
+          "exampleEnglish": "This coffee is better than the tea."
+        },
+        {
+          "id": "mieux-que",
+          "type": "phrase",
+          "french": "Mieux que",
+          "english": "Better than (how you do it)",
+          "pronunciation": "MYUH kuh",
+          "audio": "assets/audio/a2/u06/mieux_que.mp3",
+          "note": "Bon becomes meilleur, bien becomes mieux. Mieux goes with a verb.",
+          "exampleFrench": "Elle chante mieux que moi.",
+          "exampleEnglish": "She sings better than me."
+        },
+        {
+          "id": "comme",
+          "type": "word",
+          "french": "Comme",
+          "english": "Like / As",
+          "pronunciation": "kom",
+          "audio": "assets/audio/a2/u06/comme.mp3",
+          "note": "For things that look alike. Comme ci, comme ça: so-so.",
+          "exampleFrench": "Il est grand comme son père.",
+          "exampleEnglish": "He's tall like his father."
+        },
+        {
+          "id": "pareil",
+          "type": "word",
+          "french": "Pareil",
+          "english": "The same",
+          "pronunciation": "pa-RAY",
+          "audio": "assets/audio/a2/u06/pareil.mp3",
+          "note": "C'est pareil is what people say all the time for \"it's the same\".",
+          "exampleFrench": "Ici ou là, c'est pareil.",
+          "exampleEnglish": "Here or there, it's the same."
+        },
+        {
+          "id": "different",
+          "type": "word",
+          "french": "Différent",
+          "english": "Different",
+          "pronunciation": "dee-fay-RAHN",
+          "audio": "assets/audio/a2/u06/different.mp3",
+          "note": "With a feminine word: différente, and you hear the t.",
+          "exampleFrench": "Ma ville est très différente.",
+          "exampleEnglish": "My town is very different."
+        },
+        {
+          "id": "plus-de",
+          "type": "grammar",
+          "french": "Plus de… que",
+          "english": "More… than",
+          "pronunciation": "plewss duh kuh",
+          "audio": "assets/audio/a2/u06/plus_de_que.mp3",
+          "note": "For how much or how many. Here many people do say the s: plewss.",
+          "exampleFrench": "Il y a plus de soleil que chez moi.",
+          "exampleEnglish": "There's more sun than where I live."
+        },
+        {
+          "id": "lent",
+          "type": "word",
+          "french": "Lent",
+          "english": "Slow",
+          "pronunciation": "lahn",
+          "audio": "assets/audio/a2/u06/lent.mp3",
+          "note": "The opposite of rapide. With a feminine word: lente. You know lentement.",
+          "exampleFrench": "Ce bus est très lent.",
+          "exampleEnglish": "This bus is very slow."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u06-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "L'été": "Summer",
+            "L'hiver": "Winter",
+            "Le printemps": "Spring",
+            "L'automne": "Autumn",
+            "La pluie": "Rain",
+            "Un parapluie": "An umbrella"
+          }
+        },
+        {
+          "id": "a2-u06-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is going to happen?",
+          "french": "Regarde, il va pleuvoir.",
+          "answer": "It's going to rain",
+          "options": [
+            "It's going to snow",
+            "It's going to rain",
+            "It's going to be hot"
+          ],
+          "itemId": "il-va-pleuvoir",
+          "audio": "assets/audio/a2/u06/regarde_il_va_pleuvoir.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "En printemps, il fait beau.",
+          "answer": "Au printemps, il fait beau.",
+          "options": [
+            "Aux",
+            "À",
+            "Au"
+          ],
+          "why": "Spring takes au: au printemps.",
+          "itemId": "le-printemps"
+        },
+        {
+          "id": "a2-u06-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Paris est plus grand que Lyon.\" Which town is bigger?",
+          "answer": "Paris",
+          "options": [
+            "Paris",
+            "Lyon"
+          ],
+          "itemId": "plus-que"
+        },
+        {
+          "id": "a2-u06-l3-e5",
+          "type": "wordCard",
+          "itemId": "plus-que"
+        },
+        {
+          "id": "a2-u06-l3-e6",
+          "type": "shadowing",
+          "french": "Plus grand que",
+          "itemId": "plus-que",
+          "audio": "assets/audio/a2/u06/plus_grand_que.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e7",
+          "type": "wordCard",
+          "itemId": "moins-que"
+        },
+        {
+          "id": "a2-u06-l3-e8",
+          "type": "wordCard",
+          "itemId": "aussi-que"
+        },
+        {
+          "id": "a2-u06-l3-e9",
+          "type": "shadowing",
+          "french": "Aussi rapide que",
+          "itemId": "aussi-que",
+          "audio": "assets/audio/a2/u06/aussi_rapide_que.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e10",
+          "type": "wordCard",
+          "itemId": "meilleur"
+        },
+        {
+          "id": "a2-u06-l3-e11",
+          "type": "wordCard",
+          "itemId": "mieux-que"
+        },
+        {
+          "id": "a2-u06-l3-e12",
+          "type": "shadowing",
+          "french": "Mieux que",
+          "itemId": "mieux-que",
+          "audio": "assets/audio/a2/u06/mieux_que.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e13",
+          "type": "wordCard",
+          "itemId": "comme"
+        },
+        {
+          "id": "a2-u06-l3-e14",
+          "type": "wordCard",
+          "itemId": "pareil"
+        },
+        {
+          "id": "a2-u06-l3-e15",
+          "type": "wordCard",
+          "itemId": "different"
+        },
+        {
+          "id": "a2-u06-l3-e16",
+          "type": "shadowing",
+          "french": "Différent",
+          "itemId": "different",
+          "audio": "assets/audio/a2/u06/different.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e17",
+          "type": "wordCard",
+          "itemId": "plus-de"
+        },
+        {
+          "id": "a2-u06-l3-e18",
+          "type": "wordCard",
+          "itemId": "lent"
+        },
+        {
+          "id": "a2-u06-l3-e19",
+          "type": "shadowing",
+          "french": "Lent",
+          "itemId": "lent",
+          "audio": "assets/audio/a2/u06/lent.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which one costs less?",
+          "french": "Le bus est moins cher que le train.",
+          "answer": "The bus",
+          "options": [
+            "The bus",
+            "The train"
+          ],
+          "itemId": "moins-que",
+          "audio": "assets/audio/a2/u06/le_bus_est_moins_cher_que_le_train.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Meilleur": "Better",
+            "Comme": "Like",
+            "Pareil": "The same",
+            "Plus grand que": "Bigger than",
+            "Lent": "Slow"
+          }
+        },
+        {
+          "id": "a2-u06-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Marc is 1.80 m, and his brother is 1.80 m. What do you say?",
+          "answer": "Il est aussi grand que son frère.",
+          "options": [
+            "Il est moins grand que son frère.",
+            "Il est aussi grand que son frère.",
+            "Il est plus grand que son frère."
+          ],
+          "itemId": "aussi-que"
+        },
+        {
+          "id": "a2-u06-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who sings better?",
+          "french": "Inès chante mieux que moi.",
+          "answer": "Inès",
+          "options": [
+            "Inès",
+            "The person speaking"
+          ],
+          "itemId": "mieux-que",
+          "audio": "assets/audio/a2/u06/ines_chante_mieux_que_moi.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Two shops sell the same bread at the same price. What do you say?",
+          "answer": "C'est pareil.",
+          "options": [
+            "C'est pareil.",
+            "C'est meilleur.",
+            "C'est différent."
+          ],
+          "itemId": "pareil"
+        },
+        {
+          "id": "a2-u06-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Plus": "moins",
+            "Lent": "rapide",
+            "Pareil": "différent",
+            "Meilleur": "moins bon"
+          },
+          "itemId": "lent"
+        },
+        {
+          "id": "a2-u06-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Where is there more sun?",
+          "french": "Il y a plus de soleil à Marseille qu'à Paris.",
+          "answer": "In Marseille",
+          "options": [
+            "In Paris",
+            "In Marseille"
+          ],
+          "itemId": "plus-de",
+          "audio": "assets/audio/a2/u06/il_y_a_plus_de_soleil_a_marseille_qua_paris.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Grand",
+            "Comme",
+            "Lent",
+            "Différent"
+          ],
+          "answer": "Comme",
+          "why": "The others describe a person or a thing.",
+          "itemId": "comme"
+        },
+        {
+          "id": "a2-u06-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Ce pain est meilleur.",
+          "options": [
+            "Ce pain est meilleur.",
+            "Ce pain est mieux bon.",
+            "Ce pain est plus bon."
+          ],
+          "itemId": "meilleur"
+        },
+        {
+          "id": "a2-u06-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he say about his new job?",
+          "french": "Mon nouveau travail est très différent.",
+          "answer": "It's very different",
+          "options": [
+            "It's very different",
+            "It's the same",
+            "It's very slow"
+          ],
+          "itemId": "different",
+          "audio": "assets/audio/a2/u06/mon_nouveau_travail_est_tres_different.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e30",
+          "type": "fillGap",
+          "prompt": "Le train est plus rapide ___ le bus.",
+          "answer": "que",
+          "options": [
+            "comme",
+            "de",
+            "que"
+          ],
+          "itemId": "plus-que"
+        },
+        {
+          "id": "a2-u06-l3-e31",
+          "type": "buildSentence",
+          "english": "My flat is cheaper than your flat. (to a friend)",
+          "tiles": [
+            "que",
+            "est",
+            "ton",
+            "appartement",
+            "appartement",
+            "cher",
+            "mon",
+            "moins"
+          ],
+          "answer": "Mon appartement est moins cher que ton appartement.",
+          "itemId": "moins-que"
+        },
+        {
+          "id": "a2-u06-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ce jus est mieux que ce café.",
+          "answer": "Ce jus est meilleur que ce café.",
+          "options": [
+            "meilleur",
+            "mieux",
+            "moins"
+          ],
+          "why": "For a thing, the better of bon is meilleur.",
+          "itemId": "meilleur"
+        },
+        {
+          "id": "a2-u06-l3-e33",
+          "type": "fillGap",
+          "prompt": "Elle parle français ___ que moi.",
+          "answer": "mieux",
+          "options": [
+            "bon",
+            "mieux",
+            "meilleur"
+          ],
+          "itemId": "mieux-que"
+        },
+        {
+          "id": "a2-u06-l3-e34",
+          "type": "translate",
+          "english": "He is as tall as his father.",
+          "answer": "Il est aussi grand que son père.",
+          "itemId": "aussi-que"
+        },
+        {
+          "id": "a2-u06-l3-e35",
+          "type": "buildSentence",
+          "english": "There are more people than yesterday.",
+          "tiles": [
+            "qu'hier",
+            "de",
+            "gens",
+            "a",
+            "il",
+            "y",
+            "plus"
+          ],
+          "answer": "Il y a plus de gens qu'hier.",
+          "itemId": "plus-de"
+        },
+        {
+          "id": "a2-u06-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les deux villes sont très différent.",
+          "answer": "Les deux villes sont très différentes.",
+          "options": [
+            "différents",
+            "différentes",
+            "différente"
+          ],
+          "why": "Two towns, and ville is feminine: différentes.",
+          "itemId": "different"
+        },
+        {
+          "id": "a2-u06-l3-e37",
+          "type": "fillGap",
+          "prompt": "Il est gentil ___ sa mère.",
+          "answer": "comme",
+          "options": [
+            "plus",
+            "que",
+            "comme"
+          ],
+          "itemId": "comme"
+        },
+        {
+          "id": "a2-u06-l3-e38",
+          "type": "buildSentence",
+          "english": "This train is slower than the bus.",
+          "tiles": [
+            "que",
+            "bus",
+            "train",
+            "le",
+            "plus",
+            "est",
+            "lent",
+            "ce"
+          ],
+          "answer": "Ce train est plus lent que le bus.",
+          "itemId": "lent"
+        },
+        {
+          "id": "a2-u06-l3-e39",
+          "type": "translate",
+          "english": "It's the same.",
+          "answer": "C'est pareil.",
+          "alsoCorrect": [
+            "C'est la même chose."
+          ],
+          "itemId": "pareil"
+        },
+        {
+          "id": "a2-u06-l3-e40",
+          "type": "dictation",
+          "answer": "Le café est meilleur ici.",
+          "itemId": "meilleur",
+          "audio": "assets/audio/a2/u06/le_cafe_est_meilleur_ici.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'avion est plus rapide que le train.",
+          "itemId": "plus-que",
+          "audio": "assets/audio/a2/u06/lavion_est_plus_rapide_que_le_train.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e42",
+          "type": "sayIt",
+          "english": "It's the same.",
+          "answer": "C'est pareil.",
+          "alsoCorrect": [
+            "C'est la même chose."
+          ],
+          "itemId": "pareil"
+        },
+        {
+          "id": "a2-u06-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il fait aussi chaud que chez moi.",
+          "itemId": "aussi-que",
+          "audio": "assets/audio/a2/u06/il_fait_aussi_chaud_que_chez_moi.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e44",
+          "type": "sayIt",
+          "english": "It's cheaper.",
+          "answer": "C'est moins cher.",
+          "itemId": "moins-que"
+        },
+        {
+          "id": "a2-u06-l3-e45",
+          "type": "sayIt",
+          "english": "She dances better than me.",
+          "answer": "Elle danse mieux que moi.",
+          "itemId": "mieux-que"
+        },
+        {
+          "id": "a2-u06-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je travaille plus lentement que toi, comme mon père.",
+          "itemId": "comme",
+          "audio": "assets/audio/a2/u06/je_travaille_plus_lentement_que_toi_comme_mon_pere.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e47",
+          "type": "sayIt",
+          "english": "It's very different.",
+          "answer": "C'est très différent.",
+          "itemId": "different"
+        },
+        {
+          "id": "a2-u06-l3-e48",
+          "type": "sayIt",
+          "english": "Compare two towns that you know. Say two things.",
+          "answer": "… est plus… que… et moins…",
+          "itemId": "plus-que"
+        },
+        {
+          "id": "a2-u06-l3-e49",
+          "type": "dictation",
+          "answer": "Il y a plus de vent ici.",
+          "itemId": "plus-de",
+          "audio": "assets/audio/a2/u06/il_y_a_plus_de_vent_ici.mp3"
+        },
+        {
+          "id": "a2-u06-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ce bus est trop lent, je préfère le vélo.\" Why?",
+          "answer": "The bus is slow",
+          "options": [
+            "The bus is slow",
+            "The bus is expensive",
+            "The bus is full"
+          ],
+          "itemId": "lent"
+        },
+        {
+          "id": "a2-u06-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Meilleur": "Better",
+            "Plus de… que": "More… than",
+            "Pareil": "The same",
+            "Différent": "Different",
+            "Lent": "Slow",
+            "Plus grand que": "Bigger than",
+            "Moins cher que": "Cheaper than",
+            "Aussi rapide que": "As fast as"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u06-l4",
+      "title": "The best in the world",
+      "topic": "The most and the best",
+      "outcome": "You can say what is the best, the worst and the most beautiful.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-plus-beau",
+          "type": "grammar",
+          "french": "Le plus beau",
+          "english": "The most beautiful",
+          "pronunciation": "luh plew BOH",
+          "audio": "assets/audio/a2/u06/le_plus_beau.mp3",
+          "note": "Le, la or les before plus: le plus beau, la plus belle, les plus beaux.",
+          "exampleFrench": "C'est le plus beau pays du monde.",
+          "exampleEnglish": "It's the most beautiful country in the world."
+        },
+        {
+          "id": "la-moins-chere",
+          "type": "grammar",
+          "french": "La moins chère",
+          "english": "The cheapest",
+          "pronunciation": "la mwan SHEHR",
+          "audio": "assets/audio/a2/u06/la_moins_chere.mp3",
+          "note": "\"The least expensive.\" Masculine: le moins cher. It sounds the same.",
+          "exampleFrench": "Je prends la chambre la moins chère.",
+          "exampleEnglish": "I'll take the cheapest room."
+        },
+        {
+          "id": "le-meilleur",
+          "type": "phrase",
+          "french": "Le meilleur",
+          "english": "The best",
+          "pronunciation": "luh may-YUHR",
+          "audio": "assets/audio/a2/u06/le_meilleur.mp3",
+          "note": "Never le plus bon. With a feminine word: la meilleure.",
+          "exampleFrench": "C'est le meilleur restaurant de la ville.",
+          "exampleEnglish": "It's the best restaurant in town."
+        },
+        {
+          "id": "le-pire",
+          "type": "phrase",
+          "french": "Le pire",
+          "english": "The worst",
+          "pronunciation": "luh PEER",
+          "audio": "assets/audio/a2/u06/le_pire.mp3",
+          "note": "You also hear le plus mauvais.",
+          "exampleFrench": "Le pire, c'est la pluie.",
+          "exampleEnglish": "The worst thing is the rain."
+        },
+        {
+          "id": "le-monde",
+          "type": "word",
+          "french": "Le monde",
+          "english": "The world",
+          "pronunciation": "luh MOHND",
+          "audio": "assets/audio/a2/u06/le_monde.mp3",
+          "note": "You know tout le monde, everybody: \"all the world\".",
+          "exampleFrench": "C'est la plus grande ville du monde.",
+          "exampleEnglish": "It's the biggest city in the world."
+        },
+        {
+          "id": "le-nord",
+          "type": "word",
+          "french": "Le nord",
+          "english": "The north",
+          "pronunciation": "luh NOR",
+          "audio": "assets/audio/a2/u06/le_nord.mp3",
+          "note": "The d is silent. For the other two: l'est, the east, and l'ouest, the west.",
+          "exampleFrench": "Il habite dans le nord du pays.",
+          "exampleEnglish": "He lives in the north of the country."
+        },
+        {
+          "id": "le-sud",
+          "type": "word",
+          "french": "Le sud",
+          "english": "The south",
+          "pronunciation": "luh SEWD",
+          "audio": "assets/audio/a2/u06/le_sud.mp3",
+          "note": "You do hear the d here.",
+          "exampleFrench": "Il fait plus chaud dans le sud.",
+          "exampleEnglish": "It's hotter in the south."
+        },
+        {
+          "id": "une-ile",
+          "type": "word",
+          "french": "Une île",
+          "english": "An island",
+          "pronunciation": "ewn EEL",
+          "audio": "assets/audio/a2/u06/une_ile.mp3",
+          "note": "The hat on the î stands for an old s: think of \"isle\".",
+          "exampleFrench": "Madagascar est une très grande île.",
+          "exampleEnglish": "Madagascar is a very big island."
+        },
+        {
+          "id": "un-arbre",
+          "type": "word",
+          "french": "Un arbre",
+          "english": "A tree",
+          "pronunciation": "uhn NAR-bruh",
+          "audio": "assets/audio/a2/u06/un_arbre.mp3",
+          "note": "Many trees together are une forêt.",
+          "exampleFrench": "Il y a un arbre devant la maison.",
+          "exampleEnglish": "There's a tree in front of the house."
+        },
+        {
+          "id": "la-nature",
+          "type": "word",
+          "french": "La nature",
+          "english": "Nature",
+          "pronunciation": "la na-TEWR",
+          "audio": "assets/audio/a2/u06/la_nature.mp3",
+          "note": "Always with la.",
+          "exampleFrench": "J'ai besoin de calme et de nature.",
+          "exampleEnglish": "I need calm and nature."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u06-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Plus grand que": "Bigger than",
+            "Meilleur": "Better",
+            "Pareil": "The same",
+            "Différent": "Different",
+            "Lent": "Slow",
+            "La neige": "Snow"
+          }
+        },
+        {
+          "id": "a2-u06-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Which one is better?",
+          "french": "Le thé est bon, mais le café est meilleur.",
+          "answer": "The coffee",
+          "options": [
+            "The tea",
+            "The coffee"
+          ],
+          "itemId": "meilleur",
+          "audio": "assets/audio/a2/u06/le_the_est_bon_mais_le_cafe_est_meilleur.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e3",
+          "type": "fillGap",
+          "prompt": "Mon frère est aussi grand ___ moi.",
+          "answer": "que",
+          "options": [
+            "comme",
+            "que",
+            "de"
+          ],
+          "itemId": "aussi-que"
+        },
+        {
+          "id": "a2-u06-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"C'est la plus belle plage du pays.\" What do people say about this beach?",
+          "answer": "It's the most beautiful",
+          "options": [
+            "It's the most beautiful",
+            "It's the furthest",
+            "It's the biggest"
+          ],
+          "itemId": "le-plus-beau"
+        },
+        {
+          "id": "a2-u06-l4-e5",
+          "type": "wordCard",
+          "itemId": "le-plus-beau"
+        },
+        {
+          "id": "a2-u06-l4-e6",
+          "type": "shadowing",
+          "french": "Le plus beau",
+          "itemId": "le-plus-beau",
+          "audio": "assets/audio/a2/u06/le_plus_beau.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e7",
+          "type": "wordCard",
+          "itemId": "la-moins-chere"
+        },
+        {
+          "id": "a2-u06-l4-e8",
+          "type": "wordCard",
+          "itemId": "le-meilleur"
+        },
+        {
+          "id": "a2-u06-l4-e9",
+          "type": "shadowing",
+          "french": "Le meilleur",
+          "itemId": "le-meilleur",
+          "audio": "assets/audio/a2/u06/le_meilleur.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e10",
+          "type": "wordCard",
+          "itemId": "le-pire"
+        },
+        {
+          "id": "a2-u06-l4-e11",
+          "type": "wordCard",
+          "itemId": "le-monde"
+        },
+        {
+          "id": "a2-u06-l4-e12",
+          "type": "shadowing",
+          "french": "Le monde",
+          "itemId": "le-monde",
+          "audio": "assets/audio/a2/u06/le_monde.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e13",
+          "type": "wordCard",
+          "itemId": "le-nord"
+        },
+        {
+          "id": "a2-u06-l4-e14",
+          "type": "wordCard",
+          "itemId": "le-sud"
+        },
+        {
+          "id": "a2-u06-l4-e15",
+          "type": "shadowing",
+          "french": "Le sud",
+          "itemId": "le-sud",
+          "audio": "assets/audio/a2/u06/le_sud.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e16",
+          "type": "wordCard",
+          "itemId": "une-ile"
+        },
+        {
+          "id": "a2-u06-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-arbre"
+        },
+        {
+          "id": "a2-u06-l4-e18",
+          "type": "wordCard",
+          "itemId": "la-nature"
+        },
+        {
+          "id": "a2-u06-l4-e19",
+          "type": "shadowing",
+          "french": "La nature",
+          "itemId": "la-nature",
+          "audio": "assets/audio/a2/u06/la_nature.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the worst thing for him?",
+          "french": "Le pire, c'est le bruit.",
+          "answer": "The noise",
+          "options": [
+            "The noise",
+            "The rain",
+            "The cold"
+          ],
+          "itemId": "le-pire",
+          "audio": "assets/audio/a2/u06/le_pire_cest_le_bruit.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le monde": "The world",
+            "Le plus beau": "The most beautiful",
+            "Le sud": "The south",
+            "Une île": "An island",
+            "Un arbre": "A tree"
+          }
+        },
+        {
+          "id": "a2-u06-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Three rooms: 40, 55 and 70 euros. You want the 40-euro one. What do you say?",
+          "answer": "La moins chère, s'il vous plaît.",
+          "options": [
+            "La plus belle, s'il vous plaît.",
+            "La moins chère, s'il vous plaît.",
+            "La plus chère, s'il vous plaît."
+          ],
+          "itemId": "la-moins-chere"
+        },
+        {
+          "id": "a2-u06-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where does she live?",
+          "french": "Ma sœur habite dans le sud.",
+          "answer": "In the south",
+          "options": [
+            "In the south",
+            "On an island",
+            "In the north"
+          ],
+          "itemId": "le-sud",
+          "audio": "assets/audio/a2/u06/ma_soeur_habite_dans_le_sud.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "There is water on every side. Where are you?",
+          "answer": "Sur une île",
+          "options": [
+            "Sur une île",
+            "Dans le nord",
+            "À la campagne"
+          ],
+          "itemId": "une-ile"
+        },
+        {
+          "id": "a2-u06-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Le meilleur": "le pire",
+            "Le nord": "le sud",
+            "Le plus grand": "le plus petit"
+          },
+          "itemId": "le-meilleur"
+        },
+        {
+          "id": "a2-u06-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the film?",
+          "french": "C'est le meilleur film de l'année.",
+          "answer": "It's the best",
+          "options": [
+            "It's the worst",
+            "It's the longest",
+            "It's the best"
+          ],
+          "itemId": "le-meilleur",
+          "audio": "assets/audio/a2/u06/cest_le_meilleur_film_de_lannee.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une île",
+            "Un arbre",
+            "La nature",
+            "La ville"
+          ],
+          "answer": "La ville",
+          "why": "The others are natural. People build a town.",
+          "itemId": "la-nature"
+        },
+        {
+          "id": "a2-u06-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"C'est la plus grande ville du monde.\" Is there a bigger one?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "le-monde"
+        },
+        {
+          "id": "a2-u06-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where is it colder?",
+          "french": "Il fait plus froid dans le nord.",
+          "answer": "In the north",
+          "options": [
+            "In the north",
+            "In the south"
+          ],
+          "itemId": "le-nord",
+          "audio": "assets/audio/a2/u06/il_fait_plus_froid_dans_le_nord.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e30",
+          "type": "fillGap",
+          "prompt": "C'est la ___ belle plage du pays.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "aussi",
+            "très"
+          ],
+          "itemId": "le-plus-beau"
+        },
+        {
+          "id": "a2-u06-l4-e31",
+          "type": "buildSentence",
+          "english": "It's the best restaurant in town.",
+          "tiles": [
+            "c'est",
+            "de",
+            "la",
+            "restaurant",
+            "le",
+            "meilleur",
+            "ville"
+          ],
+          "answer": "C'est le meilleur restaurant de la ville.",
+          "itemId": "le-meilleur"
+        },
+        {
+          "id": "a2-u06-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est la plus grand ville du Nigeria.",
+          "answer": "C'est la plus grande ville du Nigeria.",
+          "options": [
+            "grandes",
+            "grands",
+            "grande"
+          ],
+          "why": "Ville is feminine: la plus grande.",
+          "itemId": "le-monde"
+        },
+        {
+          "id": "a2-u06-l4-e33",
+          "type": "fillGap",
+          "prompt": "Je ne veux pas payer cent euros, je prends la valise la ___ chère.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "meilleure"
+          ],
+          "itemId": "la-moins-chere"
+        },
+        {
+          "id": "a2-u06-l4-e34",
+          "type": "translate",
+          "english": "The worst thing is the wind.",
+          "answer": "Le pire, c'est le vent.",
+          "itemId": "le-pire"
+        },
+        {
+          "id": "a2-u06-l4-e35",
+          "type": "buildSentence",
+          "english": "There is a big tree on the island.",
+          "tiles": [
+            "il",
+            "un",
+            "l'île",
+            "a",
+            "grand",
+            "y",
+            "arbre",
+            "sur"
+          ],
+          "answer": "Il y a un grand arbre sur l'île.",
+          "alsoCorrect": [
+            "Sur l'île, il y a un grand arbre."
+          ],
+          "itemId": "une-ile"
+        },
+        {
+          "id": "a2-u06-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "C'est la meilleur saison.",
+          "answer": "C'est la meilleure saison.",
+          "options": [
+            "meilleur",
+            "meilleurs",
+            "meilleure"
+          ],
+          "why": "Saison is feminine: la meilleure. It sounds the same.",
+          "itemId": "le-meilleur"
+        },
+        {
+          "id": "a2-u06-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il habite ___ le sud du pays.",
+          "answer": "dans",
+          "options": [
+            "à",
+            "sur",
+            "dans"
+          ],
+          "itemId": "le-sud"
+        },
+        {
+          "id": "a2-u06-l4-e38",
+          "type": "buildSentence",
+          "english": "In the north, winter is more difficult.",
+          "tiles": [
+            "est",
+            "le",
+            "nord",
+            "l'hiver",
+            "dans",
+            "plus",
+            "difficile"
+          ],
+          "answer": "Dans le nord, l'hiver est plus difficile.",
+          "alsoCorrect": [
+            "L'hiver est plus difficile dans le nord."
+          ],
+          "itemId": "le-nord"
+        },
+        {
+          "id": "a2-u06-l4-e39",
+          "type": "translate",
+          "english": "I love nature.",
+          "answer": "J'adore la nature.",
+          "alsoCorrect": [
+            "J'aime beaucoup la nature."
+          ],
+          "itemId": "la-nature"
+        },
+        {
+          "id": "a2-u06-l4-e40",
+          "type": "dictation",
+          "answer": "C'est le plus bel arbre du jardin.",
+          "itemId": "un-arbre",
+          "audio": "assets/audio/a2/u06/cest_le_plus_bel_arbre_du_jardin.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est le plus beau pays du monde.",
+          "itemId": "le-monde",
+          "audio": "assets/audio/a2/u06/cest_le_plus_beau_pays_du_monde.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e42",
+          "type": "sayIt",
+          "english": "The worst thing is the rain.",
+          "answer": "Le pire, c'est la pluie.",
+          "itemId": "le-pire"
+        },
+        {
+          "id": "a2-u06-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais la chambre la moins chère.",
+          "itemId": "la-moins-chere",
+          "audio": "assets/audio/a2/u06/je_voudrais_la_chambre_la_moins_chere.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e44",
+          "type": "sayIt",
+          "english": "It's the best!",
+          "answer": "C'est le meilleur !",
+          "alsoCorrect": [
+            "C'est la meilleure !"
+          ],
+          "itemId": "le-meilleur"
+        },
+        {
+          "id": "a2-u06-l4-e45",
+          "type": "sayIt",
+          "english": "I live in the south.",
+          "answer": "J'habite dans le sud.",
+          "itemId": "le-sud"
+        },
+        {
+          "id": "a2-u06-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a beaucoup d'arbres sur cette île.",
+          "itemId": "un-arbre",
+          "audio": "assets/audio/a2/u06/il_y_a_beaucoup_darbres_sur_cette_ile.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e47",
+          "type": "sayIt",
+          "english": "It's the most beautiful town.",
+          "answer": "C'est la plus belle ville.",
+          "itemId": "le-plus-beau"
+        },
+        {
+          "id": "a2-u06-l4-e48",
+          "type": "sayIt",
+          "english": "What is the best thing in your country, and the worst?",
+          "answer": "Le meilleur, c'est… Le pire, c'est…",
+          "itemId": "la-nature"
+        },
+        {
+          "id": "a2-u06-l4-e49",
+          "type": "dictation",
+          "answer": "Le nord est plus calme que le sud.",
+          "itemId": "le-nord",
+          "audio": "assets/audio/a2/u06/le_nord_est_plus_calme_que_le_sud.mp3"
+        },
+        {
+          "id": "a2-u06-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il y a du monde !\" says Paul at the market. What does he mean?",
+          "answer": "It's busy",
+          "options": [
+            "It's far",
+            "It's busy",
+            "It's cheap"
+          ],
+          "itemId": "le-monde"
+        },
+        {
+          "id": "a2-u06-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le plus beau": "The most beautiful",
+            "Le meilleur": "The best",
+            "Le pire": "The worst",
+            "Le monde": "The world",
+            "La moins chère": "The cheapest",
+            "Le sud": "The south",
+            "Une île": "An island",
+            "Un arbre": "A tree"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u06-l5",
+      "title": "Your town or mine?",
+      "outcome": "You can talk about the weather and compare two towns.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u06-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il fait beau": "The weather is nice",
+            "Il pleut": "It's raining",
+            "Il neige": "It's snowing",
+            "Le vent": "The wind",
+            "Un nuage": "A cloud",
+            "Un orage": "A storm",
+            "Un degré": "A degree"
+          }
+        },
+        {
+          "id": "a2-u06-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Zoé calls. What does she ask?",
+          "french": "Quel temps fait-il chez toi ?",
+          "answer": "What the weather is like",
+          "options": [
+            "What time it is",
+            "What the weather is like",
+            "What you are doing"
+          ],
+          "itemId": "quel-temps-fait-il",
+          "audio": "assets/audio/a2/u06/quel_temps_fait_il_chez_toi.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e3",
+          "type": "buildSentence",
+          "english": "The weather is nice and it's twenty-five degrees.",
+          "tiles": [
+            "fait",
+            "vingt-cinq",
+            "il",
+            "degrés",
+            "il",
+            "beau",
+            "et",
+            "fait"
+          ],
+          "answer": "Il fait beau et il fait vingt-cinq degrés.",
+          "alsoCorrect": [
+            "Il fait vingt-cinq degrés et il fait beau."
+          ],
+          "itemId": "un-degre"
+        },
+        {
+          "id": "a2-u06-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Ici, il est beau aujourd'hui.",
+          "answer": "Ici, il fait beau aujourd'hui.",
+          "options": [
+            "fait",
+            "a",
+            "est"
+          ],
+          "why": "For the weather, use faire: il fait beau.",
+          "itemId": "le-soleil"
+        },
+        {
+          "id": "a2-u06-l5-e5",
+          "type": "fillGap",
+          "prompt": "Ici, il ___ depuis trois jours, tout est blanc.",
+          "answer": "neige",
+          "options": [
+            "pleut",
+            "neige",
+            "fait"
+          ],
+          "itemId": "il-neige"
+        },
+        {
+          "id": "a2-u06-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She says \"La météo est mauvaise pour demain.\" What do you expect tomorrow?",
+          "answer": "Bad weather",
+          "options": [
+            "Bad weather",
+            "No news",
+            "Good weather"
+          ],
+          "itemId": "la-meteo"
+        },
+        {
+          "id": "a2-u06-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Le printemps": "Spring",
+            "L'été": "Summer",
+            "L'automne": "Autumn",
+            "L'hiver": "Winter",
+            "Une saison": "A season",
+            "La pluie": "Rain",
+            "La neige": "Snow"
+          }
+        },
+        {
+          "id": "a2-u06-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What happened last night?",
+          "french": "Il a plu et il y a eu un orage.",
+          "answer": "It rained",
+          "options": [
+            "It snowed",
+            "It rained",
+            "It was hot"
+          ],
+          "itemId": "il-a-plu",
+          "audio": "assets/audio/a2/u06/il_a_plu_et_il_y_a_eu_un_orage.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e9",
+          "type": "fillGap",
+          "prompt": "Prends ton ___, il va pleuvoir.",
+          "answer": "parapluie",
+          "options": [
+            "parapluie",
+            "plan",
+            "passeport"
+          ],
+          "itemId": "un-parapluie"
+        },
+        {
+          "id": "a2-u06-l5-e10",
+          "type": "match",
+          "prompt": "Match each season to what people do in Québec.",
+          "pairs": {
+            "L'hiver": "jouer dans la neige",
+            "L'été": "nager dans le lac",
+            "L'automne": "regarder les arbres"
+          },
+          "itemId": "lautomne"
+        },
+        {
+          "id": "a2-u06-l5-e11",
+          "type": "buildSentence",
+          "english": "In spring, it often rains here.",
+          "tiles": [
+            "printemps",
+            "pleut",
+            "ici",
+            "il",
+            "au",
+            "souvent"
+          ],
+          "answer": "Au printemps, il pleut souvent ici.",
+          "alsoCorrect": [
+            "Ici, il pleut souvent au printemps."
+          ],
+          "itemId": "le-printemps"
+        },
+        {
+          "id": "a2-u06-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Il va pleut ce soir.",
+          "answer": "Il va pleuvoir ce soir.",
+          "options": [
+            "plu",
+            "pleure",
+            "pleuvoir"
+          ],
+          "why": "After il va, the verb stays whole: pleuvoir.",
+          "itemId": "il-va-pleuvoir"
+        },
+        {
+          "id": "a2-u06-l5-e13",
+          "type": "translate",
+          "english": "In winter, I prefer the sun.",
+          "answer": "En hiver, je préfère le soleil.",
+          "alsoCorrect": [
+            "L'hiver, je préfère le soleil."
+          ],
+          "itemId": "lhiver"
+        },
+        {
+          "id": "a2-u06-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Which town is bigger?",
+          "french": "Ma ville est moins grande que ta ville.",
+          "answer": "Yours",
+          "options": [
+            "Mine",
+            "Yours"
+          ],
+          "itemId": "moins-que",
+          "audio": "assets/audio/a2/u06/ma_ville_est_moins_grande_que_ta_ville.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Notre pain est meilleur.",
+          "options": [
+            "Notre pain est plus bon.",
+            "Notre pain est meilleur.",
+            "Notre pain est le bon plus."
+          ],
+          "itemId": "meilleur"
+        },
+        {
+          "id": "a2-u06-l5-e16",
+          "type": "fillGap",
+          "prompt": "Il y a plus ___ ici.",
+          "answer": "d'arbres",
+          "options": [
+            "les arbres",
+            "des arbres",
+            "d'arbres"
+          ],
+          "itemId": "plus-de"
+        },
+        {
+          "id": "a2-u06-l5-e17",
+          "type": "buildSentence",
+          "english": "The bus is as slow as the train.",
+          "tiles": [
+            "lent",
+            "est",
+            "train",
+            "le",
+            "que",
+            "le",
+            "bus",
+            "aussi"
+          ],
+          "answer": "Le bus est aussi lent que le train.",
+          "itemId": "lent"
+        },
+        {
+          "id": "a2-u06-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Le nord": "le sud",
+            "Le meilleur": "le pire",
+            "Pareil": "différent",
+            "Plus": "moins"
+          },
+          "itemId": "pareil"
+        },
+        {
+          "id": "a2-u06-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Elle chante meilleur que moi.",
+          "answer": "Elle chante mieux que moi.",
+          "options": [
+            "bon",
+            "mieux",
+            "plus"
+          ],
+          "why": "With a verb, use mieux: chanter mieux.",
+          "itemId": "mieux-que"
+        },
+        {
+          "id": "a2-u06-l5-e20",
+          "type": "translate",
+          "english": "It's like my town.",
+          "answer": "C'est comme ma ville.",
+          "itemId": "comme"
+        },
+        {
+          "id": "a2-u06-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Zoé think of her town?",
+          "french": "C'est la plus belle ville du monde !",
+          "answer": "It's the most beautiful",
+          "options": [
+            "It's the biggest",
+            "It's the calmest",
+            "It's the most beautiful"
+          ],
+          "itemId": "le-plus-beau",
+          "audio": "assets/audio/a2/u06/cest_la_plus_belle_ville_du_monde.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e22",
+          "type": "match",
+          "prompt": "Match each thing to where you find it.",
+          "pairs": {
+            "Le lit": "la chambre",
+            "L'arbre": "le jardin",
+            "La plage": "l'île"
+          },
+          "itemId": "un-arbre"
+        },
+        {
+          "id": "a2-u06-l5-e23",
+          "type": "fillGap",
+          "prompt": "L'hôtel à cent euros est trop cher, je prends le ___ cher.",
+          "answer": "moins",
+          "options": [
+            "meilleur",
+            "moins",
+            "plus"
+          ],
+          "itemId": "la-moins-chere"
+        },
+        {
+          "id": "a2-u06-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Meilleur",
+            "La nature",
+            "Pareil",
+            "Différent"
+          ],
+          "answer": "La nature",
+          "why": "The others help you to compare.",
+          "itemId": "la-nature"
+        },
+        {
+          "id": "a2-u06-l5-e25",
+          "type": "buildSentence",
+          "english": "It's the best season of the year.",
+          "tiles": [
+            "meilleure",
+            "c'est",
+            "saison",
+            "l'année",
+            "la",
+            "de"
+          ],
+          "answer": "C'est la meilleure saison de l'année.",
+          "itemId": "une-saison"
+        },
+        {
+          "id": "a2-u06-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Il fait aussi froid que chez toi.\" Where is it colder?",
+          "answer": "It's the same",
+          "options": [
+            "At your place",
+            "At my place",
+            "It's the same"
+          ],
+          "itemId": "aussi-que"
+        },
+        {
+          "id": "a2-u06-l5-e27",
+          "type": "dictation",
+          "answer": "Il fait plus chaud dans le sud.",
+          "itemId": "le-sud",
+          "audio": "assets/audio/a2/u06/il_fait_plus_chaud_dans_le_sud.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il y a trop de vent ce matin.",
+          "itemId": "le-vent",
+          "audio": "assets/audio/a2/u06/il_y_a_trop_de_vent_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e29",
+          "type": "sayIt",
+          "english": "It's hotter than yesterday.",
+          "answer": "Il fait plus chaud qu'hier.",
+          "itemId": "plus-que"
+        },
+        {
+          "id": "a2-u06-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est le meilleur restaurant du monde !",
+          "itemId": "le-monde",
+          "audio": "assets/audio/a2/u06/cest_le_meilleur_restaurant_du_monde.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e31",
+          "type": "sayIt",
+          "english": "It's very different.",
+          "answer": "C'est très différent.",
+          "itemId": "different"
+        },
+        {
+          "id": "a2-u06-l5-e32",
+          "type": "sayIt",
+          "english": "The worst thing is the snow.",
+          "answer": "Le pire, c'est la neige.",
+          "itemId": "le-pire"
+        },
+        {
+          "id": "a2-u06-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En été, je vais sur une île.",
+          "itemId": "une-ile",
+          "audio": "assets/audio/a2/u06/en_ete_je_vais_sur_une_ile.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e34",
+          "type": "sayIt",
+          "english": "It's raining!",
+          "answer": "Il pleut !",
+          "itemId": "il-pleut"
+        },
+        {
+          "id": "a2-u06-l5-e35",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'été est très beau dans le nord.",
+          "itemId": "lete",
+          "audio": "assets/audio/a2/u06/lete_est_tres_beau_dans_le_nord.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e36",
+          "type": "sayIt",
+          "english": "Compare Zoé's town and yours: one thing that is better, one that is worse.",
+          "answer": "Chez moi, … est plus… Mais…",
+          "itemId": "le-meilleur"
+        },
+        {
+          "id": "a2-u06-l5-e37",
+          "type": "dictation",
+          "answer": "Il fait beau, mais il y a des nuages.",
+          "itemId": "un-nuage",
+          "audio": "assets/audio/a2/u06/il_fait_beau_mais_il_y_a_des_nuages.mp3"
+        },
+        {
+          "id": "a2-u06-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Zoé says \"Je n'aime pas les orages.\" What doesn't she like?",
+          "answer": "Storms",
+          "options": [
+            "Islands",
+            "Umbrellas",
+            "Storms"
+          ],
+          "itemId": "un-orage"
+        },
+        {
+          "id": "a2-u06-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Plus grand que": "Bigger than",
+            "Moins cher que": "Cheaper than",
+            "Meilleur": "Better",
+            "Le meilleur": "The best",
+            "Le pire": "The worst",
+            "Le monde": "The world",
+            "Lent": "Slow",
+            "Il fait beau": "The weather is nice"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u06-rp",
+    "title": "Your town or mine?",
+    "setting": "A video call on a Sunday. Zoé lives in Québec, where it is snowing hard. You compare the weather and your two towns.",
+    "aiRole": "Zoé, a proud friend who thinks her town is the best in the world",
+    "learnerGoal": "Say what the weather is like where you are, ask about hers, and compare the two towns: two things that are better, one that is worse.",
+    "openingLine": "Coucou ! Ici, il neige depuis trois jours ! Et chez toi, quel temps fait-il ?",
+    "targetPhrases": [
+      "Il fait beau",
+      "Il fait plus chaud que…",
+      "C'est moins cher",
+      "C'est la meilleure saison",
+      "Je ne suis pas d'accord"
+    ],
+    "maxTurns": 8
+  }
+}

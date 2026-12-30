@@ -1,0 +1,3053 @@
+{
+  "id": "b2-u03",
+  "level": "B2",
+  "number": 3,
+  "title": "Reported speech",
+  "summary": "Pass on what people said, tell secrets, and go one step further back in the past.",
+  "goals": [
+    "Say what had happened before: j'avais oublié, elle était partie",
+    "Report what someone said: il a dit qu'il viendrait",
+    "Use the right verb: avouer, nier, prétendre, reprocher",
+    "Move time words: la veille, le lendemain, ce jour-là",
+    "Tell a quarrel fairly, from both sides"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u03-l1",
+      "title": "I had already left",
+      "topic": "The past before the past",
+      "outcome": "You can say what had happened before something else.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "javais-oublie",
+          "type": "grammar",
+          "french": "J'avais oublié",
+          "english": "I had forgotten",
+          "verb": "oublier",
+          "pronunciation": "zha-veh zoo-blee-AY",
+          "audio": "assets/audio/b2/u03/javais_oublie.mp3",
+          "note": "The plus-que-parfait: avoir in the imparfait, then the past form. One step further back.",
+          "exampleFrench": "J'avais oublié mes clés.",
+          "exampleEnglish": "I had forgotten my keys."
+        },
+        {
+          "id": "elle-etait-partie",
+          "type": "grammar",
+          "french": "Elle était partie",
+          "english": "She had left",
+          "verb": "partir",
+          "pronunciation": "el ay-teh par-TEE",
+          "audio": "assets/audio/b2/u03/elle_etait_partie.mp3",
+          "note": "With the être verbs: j'étais parti, elle était partie, ils étaient partis.",
+          "exampleFrench": "Quand je suis arrivé, elle était partie.",
+          "exampleEnglish": "When I arrived, she had left."
+        },
+        {
+          "id": "il-setait-endormi",
+          "type": "grammar",
+          "french": "Il s'était endormi",
+          "english": "He had fallen asleep",
+          "verb": "s'endormir",
+          "pronunciation": "eel say-teh ahn-dor-MEE",
+          "audio": "assets/audio/b2/u03/il_setait_endormi.mp3",
+          "note": "S'endormir: to fall asleep. Reflexive verbs take être here too.",
+          "exampleFrench": "Il s'était endormi devant la télé.",
+          "exampleEnglish": "He had fallen asleep in front of the TV."
+        },
+        {
+          "id": "on-mavait-dit",
+          "type": "grammar",
+          "french": "On m'avait dit que…",
+          "english": "I had been told that…",
+          "verb": "dire",
+          "pronunciation": "ohn ma-veh DEE kuh",
+          "audio": "assets/audio/b2/u03/on_mavait_dit_que.mp3",
+          "note": "\"One had told me.\" French likes on here.",
+          "exampleFrench": "On m'avait dit que c'était gratuit.",
+          "exampleEnglish": "I had been told it was free."
+        },
+        {
+          "id": "je-navais-jamais-vu",
+          "type": "grammar",
+          "french": "Je n'avais jamais vu ça",
+          "english": "I had never seen that",
+          "verb": "voir",
+          "pronunciation": "zhuh na-veh zha-meh vew SAH",
+          "audio": "assets/audio/b2/u03/je_navais_jamais_vu_ca.mp3",
+          "note": "Jamais goes between the two parts.",
+          "exampleFrench": "Avant ce jour, je n'avais jamais vu la mer.",
+          "exampleEnglish": "Before that day, I had never seen the sea."
+        },
+        {
+          "id": "a-peine",
+          "type": "phrase",
+          "french": "À peine",
+          "english": "Hardly / Only just",
+          "pronunciation": "ah PEN",
+          "audio": "assets/audio/b2/u03/a_peine.mp3",
+          "note": "À peine arrivé, il est reparti: he had only just arrived when he left again.",
+          "exampleFrench": "Il était à peine midi.",
+          "exampleEnglish": "It was only just noon."
+        },
+        {
+          "id": "casser",
+          "type": "word",
+          "french": "Casser",
+          "english": "To break",
+          "verb": "casser",
+          "pronunciation": "ka-SAY",
+          "audio": "assets/audio/b2/u03/casser.mp3",
+          "note": "A glass, or your leg: se casser la jambe.",
+          "exampleFrench": "Qui a cassé le verre ?",
+          "exampleEnglish": "Who broke the glass?"
+        },
+        {
+          "id": "avertir",
+          "type": "word",
+          "french": "Avertir",
+          "english": "To warn",
+          "verb": "avertir",
+          "pronunciation": "a-vehr-TEER",
+          "audio": "assets/audio/b2/u03/avertir.mp3",
+          "note": "Like finir: j'avertis. A little stronger than prévenir.",
+          "exampleFrench": "Je l'avais averti.",
+          "exampleEnglish": "I had warned him."
+        },
+        {
+          "id": "sen-aller",
+          "type": "word",
+          "french": "S'en aller",
+          "english": "To go away",
+          "verb": "s'en aller",
+          "pronunciation": "sahn na-LAY",
+          "audio": "assets/audio/b2/u03/sen_aller.mp3",
+          "note": "Je m'en vais ! is \"I'm off!\"",
+          "exampleFrench": "Elle s'en est allée sans un mot.",
+          "exampleEnglish": "She went away without a word."
+        },
+        {
+          "id": "emmener",
+          "type": "word",
+          "french": "Emmener",
+          "english": "To take (someone somewhere)",
+          "verb": "emmener",
+          "pronunciation": "ahm-NAY",
+          "audio": "assets/audio/b2/u03/emmener.mp3",
+          "note": "People. For things: emporter.",
+          "exampleFrench": "Je l'avais emmenée au cinéma.",
+          "exampleEnglish": "I had taken her to the cinema."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u03-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Faute de": "For lack of",
+            "Tandis que": "While, whereas",
+            "Un préjugé": "A prejudice",
+            "La retraite": "Retirement",
+            "Évoluer": "To change over time",
+            "Bien que": "Although"
+          }
+        },
+        {
+          "id": "b2-u03-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the woman regret?",
+          "french": "On a fermé la bibliothèque, tandis que tout le quartier voulait la garder.",
+          "answer": "The library closed",
+          "options": [
+            "The library moved",
+            "The library is noisy",
+            "The library closed"
+          ],
+          "itemId": "tandis-que",
+          "audio": "assets/audio/b2/u03/on_a_ferme_la_bibliotheque_tandis_que_tout_le_quartier_voulait_la.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e3",
+          "type": "fillGap",
+          "prompt": "Ils ne partent pas en vacances, ___ de moyens.",
+          "answer": "faute",
+          "options": [
+            "faute",
+            "moins",
+            "bien"
+          ],
+          "itemId": "faute-de"
+        },
+        {
+          "id": "b2-u03-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Quand je suis arrivé à la gare, le train était parti.\" What came first?",
+          "answer": "The train left",
+          "options": [
+            "I arrived",
+            "The train left"
+          ],
+          "itemId": "elle-etait-partie"
+        },
+        {
+          "id": "b2-u03-l1-e5",
+          "type": "wordCard",
+          "itemId": "javais-oublie"
+        },
+        {
+          "id": "b2-u03-l1-e6",
+          "type": "shadowing",
+          "french": "J'avais oublié",
+          "itemId": "javais-oublie",
+          "audio": "assets/audio/b2/u03/javais_oublie.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e7",
+          "type": "wordCard",
+          "itemId": "elle-etait-partie"
+        },
+        {
+          "id": "b2-u03-l1-e8",
+          "type": "wordCard",
+          "itemId": "il-setait-endormi"
+        },
+        {
+          "id": "b2-u03-l1-e9",
+          "type": "shadowing",
+          "french": "Il s'était endormi",
+          "itemId": "il-setait-endormi",
+          "audio": "assets/audio/b2/u03/il_setait_endormi.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e10",
+          "type": "wordCard",
+          "itemId": "on-mavait-dit"
+        },
+        {
+          "id": "b2-u03-l1-e11",
+          "type": "wordCard",
+          "itemId": "je-navais-jamais-vu"
+        },
+        {
+          "id": "b2-u03-l1-e12",
+          "type": "shadowing",
+          "french": "Je n'avais jamais vu ça",
+          "itemId": "je-navais-jamais-vu",
+          "audio": "assets/audio/b2/u03/je_navais_jamais_vu_ca.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e13",
+          "type": "wordCard",
+          "itemId": "a-peine"
+        },
+        {
+          "id": "b2-u03-l1-e14",
+          "type": "wordCard",
+          "itemId": "casser"
+        },
+        {
+          "id": "b2-u03-l1-e15",
+          "type": "shadowing",
+          "french": "Casser",
+          "itemId": "casser",
+          "audio": "assets/audio/b2/u03/casser.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e16",
+          "type": "wordCard",
+          "itemId": "avertir"
+        },
+        {
+          "id": "b2-u03-l1-e17",
+          "type": "wordCard",
+          "itemId": "sen-aller"
+        },
+        {
+          "id": "b2-u03-l1-e18",
+          "type": "shadowing",
+          "french": "S'en aller",
+          "itemId": "sen-aller",
+          "audio": "assets/audio/b2/u03/sen_aller.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e19",
+          "type": "wordCard",
+          "itemId": "emmener"
+        },
+        {
+          "id": "b2-u03-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why was he outside?",
+          "french": "Je suis resté deux heures devant la porte. J'avais oublié mes clés à l'intérieur.",
+          "answer": "His keys were inside",
+          "options": [
+            "His keys were inside",
+            "He was waiting for a friend",
+            "The door was broken"
+          ],
+          "itemId": "javais-oublie",
+          "audio": "assets/audio/b2/u03/je_suis_reste_deux_heures_devant_la_porte_javais_oublie_mes_cles_a.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Elle était partie": "She had left",
+            "Il s'était endormi": "He had fallen asleep",
+            "Casser": "To break",
+            "Avertir": "To warn",
+            "À peine": "Hardly, only just"
+          }
+        },
+        {
+          "id": "b2-u03-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"À peine rentrée, elle est ressortie.\" How long did she stay?",
+          "answer": "A very short time",
+          "options": [
+            "Two days",
+            "A very short time",
+            "All evening"
+          ],
+          "itemId": "a-peine"
+        },
+        {
+          "id": "b2-u03-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Was it free in the end?",
+          "french": "On m'avait dit que l'entrée était gratuite, mais j'ai payé douze euros.",
+          "answer": "No",
+          "options": [
+            "Only for children",
+            "Yes",
+            "No"
+          ],
+          "itemId": "on-mavait-dit",
+          "audio": "assets/audio/b2/u03/on_mavait_dit_que_lentree_etait_gratuite_mais_jai_paye_douze_euros.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You warned your friend about the dog, and it bit them. What do you say?",
+          "answer": "Je t'avais averti !",
+          "options": [
+            "Je t'avais averti !",
+            "Je m'en vais !",
+            "Je t'avais emmené !"
+          ],
+          "itemId": "avertir"
+        },
+        {
+          "id": "b2-u03-l1-e25",
+          "type": "match",
+          "prompt": "Which came first? Match.",
+          "pairs": {
+            "J'ai mangé le gâteau qu'elle avait fait.": "She baked, then I ate.",
+            "Il dormait quand je suis entré.": "He was asleep as I came in.",
+            "Elle est partie quand il est arrivé.": "He came, then she left."
+          },
+          "itemId": "javais-oublie"
+        },
+        {
+          "id": "b2-u03-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What was new for Awa?",
+          "french": "Quand elle est arrivée à Montréal, Awa n'avait jamais vu la neige.",
+          "answer": "Snow",
+          "options": [
+            "The sea",
+            "Snow",
+            "A big city"
+          ],
+          "itemId": "je-navais-jamais-vu",
+          "audio": "assets/audio/b2/u03/quand_elle_est_arrivee_a_montreal_awa_navait_jamais_vu_la_neige.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Emmener",
+            "Avertir",
+            "Casser",
+            "À peine"
+          ],
+          "answer": "À peine",
+          "why": "The others are verbs.",
+          "itemId": "emmener"
+        },
+        {
+          "id": "b2-u03-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Bon, je m'en vais, il est tard.\" What is the person doing?",
+          "answer": "Leaving",
+          "options": [
+            "Leaving",
+            "Falling asleep",
+            "Arriving"
+          ],
+          "itemId": "sen-aller"
+        },
+        {
+          "id": "b2-u03-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where had he taken the children?",
+          "french": "Le dimanche d'avant, j'avais emmené les enfants au zoo.",
+          "answer": "To the zoo",
+          "options": [
+            "To the zoo",
+            "To the sea",
+            "To school"
+          ],
+          "itemId": "emmener",
+          "audio": "assets/audio/b2/u03/le_dimanche_davant_javais_emmene_les_enfants_au_zoo.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e30",
+          "type": "fillGap",
+          "prompt": "Quand le film a fini, papa s'___ endormi.",
+          "answer": "était",
+          "options": [
+            "étaient",
+            "avait",
+            "était"
+          ],
+          "itemId": "il-setait-endormi"
+        },
+        {
+          "id": "b2-u03-l1-e31",
+          "type": "buildSentence",
+          "english": "When we arrived, they had already left.",
+          "tiles": [
+            "déjà",
+            "ils",
+            "quand",
+            "étaient",
+            "partis",
+            "sommes",
+            "arrivés",
+            "nous"
+          ],
+          "answer": "Quand nous sommes arrivés, ils étaient déjà partis.",
+          "alsoCorrect": [
+            "Ils étaient déjà partis quand nous sommes arrivés."
+          ],
+          "itemId": "elle-etait-partie"
+        },
+        {
+          "id": "b2-u03-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ils avaient partis avant midi.",
+          "answer": "Ils étaient partis avant midi.",
+          "options": [
+            "étaient",
+            "seraient",
+            "ont"
+          ],
+          "why": "Partir takes être: ils étaient partis.",
+          "itemId": "elle-etait-partie"
+        },
+        {
+          "id": "b2-u03-l1-e33",
+          "type": "fillGap",
+          "prompt": "Je n'___ jamais mangé de poisson cru avant ce voyage.",
+          "answer": "avais",
+          "options": [
+            "avais",
+            "ai",
+            "étais"
+          ],
+          "itemId": "je-navais-jamais-vu"
+        },
+        {
+          "id": "b2-u03-l1-e34",
+          "type": "translate",
+          "english": "I had forgotten his name.",
+          "answer": "J'avais oublié son nom.",
+          "itemId": "javais-oublie"
+        },
+        {
+          "id": "b2-u03-l1-e35",
+          "type": "buildSentence",
+          "english": "I had been told that the shop closed at seven.",
+          "tiles": [
+            "heures",
+            "magasin",
+            "le",
+            "m'avait",
+            "on",
+            "sept",
+            "fermait",
+            "à",
+            "dit",
+            "que"
+          ],
+          "answer": "On m'avait dit que le magasin fermait à sept heures.",
+          "itemId": "on-mavait-dit"
+        },
+        {
+          "id": "b2-u03-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il avait casser deux assiettes.",
+          "answer": "Il avait cassé deux assiettes.",
+          "options": [
+            "cassez",
+            "cassait",
+            "cassé"
+          ],
+          "why": "After avait, use the past form: cassé.",
+          "itemId": "casser"
+        },
+        {
+          "id": "b2-u03-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il était ___ sept heures, et il faisait déjà chaud.",
+          "answer": "à peine",
+          "options": [
+            "averti",
+            "à peine",
+            "jamais"
+          ],
+          "itemId": "a-peine"
+        },
+        {
+          "id": "b2-u03-l1-e38",
+          "type": "buildSentence",
+          "english": "I had warned them, but nobody listened to me.",
+          "tiles": [
+            "avertis",
+            "avais",
+            "les",
+            "personne",
+            "écouté",
+            "je",
+            "ne",
+            "mais",
+            "m'a"
+          ],
+          "answer": "Je les avais avertis, mais personne ne m'a écouté.",
+          "itemId": "avertir"
+        },
+        {
+          "id": "b2-u03-l1-e39",
+          "type": "translate",
+          "english": "I had taken her to the cinema.",
+          "answer": "Je l'avais emmenée au cinéma.",
+          "itemId": "emmener"
+        },
+        {
+          "id": "b2-u03-l1-e40",
+          "type": "dictation",
+          "answer": "Elle s'en est allée sans rien dire.",
+          "itemId": "sen-aller",
+          "audio": "assets/audio/b2/u03/elle_sen_est_allee_sans_rien_dire.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il s'était endormi dans le train.",
+          "itemId": "il-setait-endormi",
+          "audio": "assets/audio/b2/u03/il_setait_endormi_dans_le_train.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e42",
+          "type": "sayIt",
+          "english": "I had never seen that.",
+          "answer": "Je n'avais jamais vu ça.",
+          "alsoCorrect": [
+            "J'avais jamais vu ça.",
+            "Je n'avais jamais vu cela."
+          ],
+          "itemId": "je-navais-jamais-vu"
+        },
+        {
+          "id": "b2-u03-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On m'avait dit que tu parlais français.",
+          "itemId": "on-mavait-dit",
+          "audio": "assets/audio/b2/u03/on_mavait_dit_que_tu_parlais_francais.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e44",
+          "type": "sayIt",
+          "english": "Right, I'm going. (use s'en aller)",
+          "answer": "Bon, je m'en vais.",
+          "alsoCorrect": [
+            "Allez, je m'en vais."
+          ],
+          "itemId": "sen-aller"
+        },
+        {
+          "id": "b2-u03-l1-e45",
+          "type": "sayIt",
+          "english": "Who broke the glass?",
+          "answer": "Qui a cassé le verre ?",
+          "alsoCorrect": [
+            "Qui est-ce qui a cassé le verre ?"
+          ],
+          "itemId": "casser"
+        },
+        {
+          "id": "b2-u03-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'étais à peine réveillé quand tu as appelé.",
+          "itemId": "a-peine",
+          "audio": "assets/audio/b2/u03/jetais_a_peine_reveille_quand_tu_as_appele.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e47",
+          "type": "sayIt",
+          "english": "I had warned you! (to a friend)",
+          "answer": "Je t'avais averti !",
+          "alsoCorrect": [
+            "Je t'avais avertie !",
+            "Je t'avais prévenu !",
+            "Je t'avais prévenue !"
+          ],
+          "itemId": "avertir"
+        },
+        {
+          "id": "b2-u03-l1-e48",
+          "type": "sayIt",
+          "english": "Tell about a day when you arrived too late. What had already happened?",
+          "answer": "Quand je suis arrivé…, … était déjà…",
+          "itemId": "elle-etait-partie"
+        },
+        {
+          "id": "b2-u03-l1-e49",
+          "type": "dictation",
+          "answer": "Tu avais oublié de fermer la fenêtre.",
+          "itemId": "javais-oublie",
+          "audio": "assets/audio/b2/u03/tu_avais_oublie_de_fermer_la_fenetre.mp3"
+        },
+        {
+          "id": "b2-u03-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il s'était cassé la jambe la semaine d'avant.\" What had he broken?",
+          "answer": "His leg",
+          "options": [
+            "His word",
+            "A chair",
+            "His leg"
+          ],
+          "itemId": "casser"
+        },
+        {
+          "id": "b2-u03-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'avais oublié": "I had forgotten",
+            "Elle était partie": "She had left",
+            "Il s'était endormi": "He had fallen asleep",
+            "On m'avait dit que…": "I had been told that…",
+            "Je n'avais jamais vu ça": "I had never seen that",
+            "S'en aller": "To go away",
+            "Emmener": "To take someone",
+            "Avertir": "To warn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u03-l2",
+      "title": "She said she would come",
+      "topic": "He said that…",
+      "outcome": "You can report words from the past, and move the verbs with them.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-a-dit-que",
+          "type": "grammar",
+          "french": "Il a dit qu'il était fatigué",
+          "english": "He said he was tired",
+          "verb": "dire",
+          "pronunciation": "eel ah DEE keel ay-teh fa-tee-GAY",
+          "audio": "assets/audio/b2/u03/il_a_dit_quil_etait_fatigue.mp3",
+          "note": "\"Je suis fatigué.\" When you report it later, the present becomes the imparfait.",
+          "exampleFrench": "Elle a dit qu'elle avait faim.",
+          "exampleEnglish": "She said she was hungry."
+        },
+        {
+          "id": "il-a-dit-quil-viendrait",
+          "type": "grammar",
+          "french": "Il a dit qu'il viendrait",
+          "english": "He said he would come",
+          "verb": "venir",
+          "pronunciation": "eel ah DEE keel vyan-DREH",
+          "audio": "assets/audio/b2/u03/il_a_dit_quil_viendrait.mp3",
+          "note": "\"Je viendrai.\" The future becomes the conditional.",
+          "exampleFrench": "Tu as dit que tu m'aiderais.",
+          "exampleEnglish": "You said you would help me."
+        },
+        {
+          "id": "il-a-dit-quil-avait",
+          "type": "grammar",
+          "french": "Il a dit qu'il avait payé",
+          "english": "He said he had paid",
+          "verb": "payer",
+          "pronunciation": "eel ah DEE keel a-veh peh-YAY",
+          "audio": "assets/audio/b2/u03/il_a_dit_quil_avait_paye.mp3",
+          "note": "\"J'ai payé.\" The passé composé becomes the plus-que-parfait.",
+          "exampleFrench": "Il a dit qu'il avait tout mangé.",
+          "exampleEnglish": "He said he had eaten everything."
+        },
+        {
+          "id": "il-ma-demande-si",
+          "type": "grammar",
+          "french": "Il m'a demandé si…",
+          "english": "He asked me if…",
+          "verb": "demander",
+          "pronunciation": "eel ma duh-mahn-DAY see",
+          "audio": "assets/audio/b2/u03/il_ma_demande_si.mp3",
+          "note": "The question becomes a sentence: no est-ce que, no question mark.",
+          "exampleFrench": "Il m'a demandé si j'étais libre.",
+          "exampleEnglish": "He asked me if I was free."
+        },
+        {
+          "id": "il-ma-dit-de",
+          "type": "grammar",
+          "french": "Il m'a dit de partir",
+          "english": "He told me to leave",
+          "verb": "dire",
+          "pronunciation": "eel ma dee duh par-TEER",
+          "audio": "assets/audio/b2/u03/il_ma_dit_de_partir.mp3",
+          "note": "\"Pars !\" An order becomes de and a whole verb. Not to: de ne pas partir.",
+          "exampleFrench": "Elle m'a dit de ne pas attendre.",
+          "exampleEnglish": "She told me not to wait."
+        },
+        {
+          "id": "la-veille",
+          "type": "phrase",
+          "french": "La veille",
+          "english": "The day before",
+          "pronunciation": "la VEY",
+          "audio": "assets/audio/b2/u03/la_veille.mp3",
+          "note": "\"Hier\", told later, becomes la veille.",
+          "exampleFrench": "La veille, il allait très bien.",
+          "exampleEnglish": "The day before, he was very well."
+        },
+        {
+          "id": "ce-jour-la",
+          "type": "phrase",
+          "french": "Ce jour-là",
+          "english": "That day",
+          "pronunciation": "suh zhoor LAH",
+          "audio": "assets/audio/b2/u03/ce_jour_la.mp3",
+          "note": "\"Aujourd'hui\", told later. In the same way: ce soir-là, à ce moment-là.",
+          "exampleFrench": "Ce jour-là, tout a changé.",
+          "exampleEnglish": "That day, everything changed."
+        },
+        {
+          "id": "le-jour-meme",
+          "type": "phrase",
+          "french": "Le jour même",
+          "english": "The very same day",
+          "pronunciation": "luh zhoor MEM",
+          "audio": "assets/audio/b2/u03/le_jour_meme.mp3",
+          "note": "Même after the noun makes it stronger: ici même, right here.",
+          "exampleFrench": "Ils ont répondu le jour même.",
+          "exampleEnglish": "They answered the very same day."
+        },
+        {
+          "id": "ajouter",
+          "type": "word",
+          "french": "Ajouter",
+          "english": "To add",
+          "verb": "ajouter",
+          "pronunciation": "a-zhoo-TAY",
+          "audio": "assets/audio/b2/u03/ajouter.mp3",
+          "note": "Salt in a soup, or one more thing in a story.",
+          "exampleFrench": "Il a ajouté qu'il était désolé.",
+          "exampleEnglish": "He added that he was sorry."
+        },
+        {
+          "id": "affirmer",
+          "type": "word",
+          "french": "Affirmer",
+          "english": "To state / To claim",
+          "verb": "affirmer",
+          "pronunciation": "a-feer-MAY",
+          "audio": "assets/audio/b2/u03/affirmer.mp3",
+          "note": "Stronger than dire: the person is sure, or wants to look sure.",
+          "exampleFrench": "Elle affirme qu'elle n'a rien vu.",
+          "exampleEnglish": "She states that she saw nothing."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u03-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'avais oublié": "I had forgotten",
+            "Elle était partie": "She had left",
+            "Casser": "To break",
+            "À peine": "Hardly, only just",
+            "Emmener": "To take someone",
+            "La solidarité": "Solidarity"
+          }
+        },
+        {
+          "id": "b2-u03-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How did he know about the party?",
+          "french": "Personne ne m'avait averti de la fête. Je l'ai appris par ma sœur.",
+          "answer": "From his sister",
+          "options": [
+            "From his sister",
+            "From an invitation",
+            "From the neighbours"
+          ],
+          "itemId": "avertir",
+          "audio": "assets/audio/b2/u03/personne_ne_mavait_averti_de_la_fete_je_lai_appris_par_ma_soeur.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je n'avais jamais voyager seul.",
+          "answer": "Je n'avais jamais voyagé seul.",
+          "options": [
+            "voyagé",
+            "voyagez",
+            "voyage"
+          ],
+          "why": "After avais, use the past form: voyagé. It sounds the same.",
+          "itemId": "je-navais-jamais-vu"
+        },
+        {
+          "id": "b2-u03-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Louise said \"Je viendrai demain.\" You tell a friend. What do you say?",
+          "answer": "Elle a dit qu'elle viendrait.",
+          "options": [
+            "Elle a dit qu'elle viendra hier.",
+            "Elle a dit qu'elle viendrait."
+          ],
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u03-l2-e5",
+          "type": "wordCard",
+          "itemId": "il-a-dit-que"
+        },
+        {
+          "id": "b2-u03-l2-e6",
+          "type": "shadowing",
+          "french": "Il a dit qu'il était fatigué",
+          "itemId": "il-a-dit-que",
+          "audio": "assets/audio/b2/u03/il_a_dit_quil_etait_fatigue.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e7",
+          "type": "wordCard",
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u03-l2-e8",
+          "type": "wordCard",
+          "itemId": "il-a-dit-quil-avait"
+        },
+        {
+          "id": "b2-u03-l2-e9",
+          "type": "shadowing",
+          "french": "Il a dit qu'il avait payé",
+          "itemId": "il-a-dit-quil-avait",
+          "audio": "assets/audio/b2/u03/il_a_dit_quil_avait_paye.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e10",
+          "type": "wordCard",
+          "itemId": "il-ma-demande-si"
+        },
+        {
+          "id": "b2-u03-l2-e11",
+          "type": "wordCard",
+          "itemId": "il-ma-dit-de"
+        },
+        {
+          "id": "b2-u03-l2-e12",
+          "type": "shadowing",
+          "french": "Il m'a dit de partir",
+          "itemId": "il-ma-dit-de",
+          "audio": "assets/audio/b2/u03/il_ma_dit_de_partir.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e13",
+          "type": "wordCard",
+          "itemId": "la-veille"
+        },
+        {
+          "id": "b2-u03-l2-e14",
+          "type": "wordCard",
+          "itemId": "ce-jour-la"
+        },
+        {
+          "id": "b2-u03-l2-e15",
+          "type": "shadowing",
+          "french": "Ce jour-là",
+          "itemId": "ce-jour-la",
+          "audio": "assets/audio/b2/u03/ce_jour_la.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e16",
+          "type": "wordCard",
+          "itemId": "le-jour-meme"
+        },
+        {
+          "id": "b2-u03-l2-e17",
+          "type": "wordCard",
+          "itemId": "ajouter"
+        },
+        {
+          "id": "b2-u03-l2-e18",
+          "type": "shadowing",
+          "french": "Ajouter",
+          "itemId": "ajouter",
+          "audio": "assets/audio/b2/u03/ajouter.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e19",
+          "type": "wordCard",
+          "itemId": "affirmer"
+        },
+        {
+          "id": "b2-u03-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did the neighbour ask?",
+          "french": "La voisine m'a demandé si je pouvais garder son chat pendant les vacances.",
+          "answer": "To look after the cat",
+          "options": [
+            "To find the cat",
+            "To look after the cat",
+            "To buy a cat"
+          ],
+          "itemId": "il-ma-demande-si",
+          "audio": "assets/audio/b2/u03/la_voisine_ma_demande_si_je_pouvais_garder_son_chat_pendant_les.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e21",
+          "type": "match",
+          "prompt": "Match what they said to the report.",
+          "pairs": {
+            "« Je suis malade. »": "Il a dit qu'il était malade.",
+            "« Je viendrai. »": "Il a dit qu'il viendrait.",
+            "« J'ai payé. »": "Il a dit qu'il avait payé.",
+            "« Pars ! »": "Il m'a dit de partir."
+          },
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u03-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Someone said \"J'ai fini.\" How do you report it?",
+          "answer": "Il a dit qu'il avait fini.",
+          "options": [
+            "Il a dit de finir.",
+            "Il a dit qu'il finirait.",
+            "Il a dit qu'il avait fini."
+          ],
+          "itemId": "il-a-dit-quil-avait"
+        },
+        {
+          "id": "b2-u03-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the doctor say?",
+          "french": "Le médecin m'a dit de boire beaucoup d'eau et de ne pas sortir.",
+          "answer": "Drink and stay in",
+          "options": [
+            "Go out more",
+            "Come back tomorrow",
+            "Drink and stay in"
+          ],
+          "itemId": "il-ma-dit-de",
+          "audio": "assets/audio/b2/u03/le_medecin_ma_dit_de_boire_beaucoup_deau_et_de_ne_pas_sortir.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "The story happens on a Sunday. When is \"la veille\"?",
+          "answer": "On Saturday",
+          "options": [
+            "On Saturday",
+            "On Monday",
+            "On Sunday"
+          ],
+          "itemId": "la-veille"
+        },
+        {
+          "id": "b2-u03-l2-e25",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le jour même": "The very same day",
+            "La veille": "The day before",
+            "Le lendemain": "The next day",
+            "Affirmer": "To state"
+          },
+          "itemId": "ce-jour-la"
+        },
+        {
+          "id": "b2-u03-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "When did they answer?",
+          "french": "J'ai envoyé ma candidature le lundi matin, et ils m'ont appelée le jour même !",
+          "answer": "That Monday",
+          "options": [
+            "On Tuesday",
+            "That Monday",
+            "A week later"
+          ],
+          "itemId": "le-jour-meme",
+          "audio": "assets/audio/b2/u03/jai_envoye_ma_candidature_le_lundi_matin_et_ils_mont_appelee_le_jour.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Avertir",
+            "Affirmer",
+            "Ajouter",
+            "La veille"
+          ],
+          "answer": "La veille",
+          "why": "The others are verbs.",
+          "itemId": "affirmer"
+        },
+        {
+          "id": "b2-u03-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il a dit qu'il avait faim.\" What were his words?",
+          "answer": "« J'ai faim. »",
+          "options": [
+            "« J'aurai faim. »",
+            "« Mange ! »",
+            "« J'ai faim. »"
+          ],
+          "itemId": "il-a-dit-que"
+        },
+        {
+          "id": "b2-u03-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did Karim add?",
+          "french": "Karim a dit qu'il était d'accord, puis il a ajouté qu'il voulait réfléchir.",
+          "answer": "He wanted to think",
+          "options": [
+            "He was leaving",
+            "He was angry",
+            "He wanted to think"
+          ],
+          "itemId": "ajouter",
+          "audio": "assets/audio/b2/u03/karim_a_dit_quil_etait_daccord_puis_il_a_ajoute_quil_voulait_reflechir.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e30",
+          "type": "fillGap",
+          "prompt": "Hier, elle a dit qu'elle ___ le soir même, mais on ne l'a pas vue.",
+          "answer": "viendrait",
+          "options": [
+            "viendrait",
+            "vient",
+            "viendra"
+          ],
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u03-l2-e31",
+          "type": "buildSentence",
+          "english": "He asked me if I had seen his keys.",
+          "tiles": [
+            "m'a",
+            "vu",
+            "clés",
+            "j'avais",
+            "demandé",
+            "si",
+            "ses",
+            "il"
+          ],
+          "answer": "Il m'a demandé si j'avais vu ses clés.",
+          "itemId": "il-ma-demande-si"
+        },
+        {
+          "id": "b2-u03-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il m'a demandé que j'étais libre.",
+          "answer": "Il m'a demandé si j'étais libre.",
+          "options": [
+            "si",
+            "quoi",
+            "de"
+          ],
+          "why": "A yes-or-no question becomes si.",
+          "itemId": "il-ma-demande-si"
+        },
+        {
+          "id": "b2-u03-l2-e33",
+          "type": "fillGap",
+          "prompt": "Elle m'a dit ___ ne pas crier.",
+          "answer": "de",
+          "options": [
+            "à",
+            "que",
+            "de"
+          ],
+          "itemId": "il-ma-dit-de"
+        },
+        {
+          "id": "b2-u03-l2-e34",
+          "type": "translate",
+          "english": "She said she was tired.",
+          "answer": "Elle a dit qu'elle était fatiguée.",
+          "itemId": "il-a-dit-que"
+        },
+        {
+          "id": "b2-u03-l2-e35",
+          "type": "buildSentence",
+          "english": "The day before, they had argued.",
+          "tiles": [
+            "disputés",
+            "s'étaient",
+            "ils",
+            "la",
+            "veille"
+          ],
+          "answer": "La veille, ils s'étaient disputés.",
+          "alsoCorrect": [
+            "Ils s'étaient disputés la veille."
+          ],
+          "itemId": "la-veille"
+        },
+        {
+          "id": "b2-u03-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il a dit qu'il aurait tout payé hier.",
+          "answer": "Il a dit qu'il avait tout payé hier.",
+          "options": [
+            "avait",
+            "était",
+            "aura"
+          ],
+          "why": "\"J'ai payé\" becomes il avait payé.",
+          "itemId": "il-a-dit-quil-avait"
+        },
+        {
+          "id": "b2-u03-l2-e37",
+          "type": "fillGap",
+          "prompt": "Le témoin ___ qu'il n'a rien entendu.",
+          "answer": "affirme",
+          "options": [
+            "affirment",
+            "affirme",
+            "ajouter"
+          ],
+          "itemId": "affirmer"
+        },
+        {
+          "id": "b2-u03-l2-e38",
+          "type": "buildSentence",
+          "english": "That day, I understood that he was right.",
+          "tiles": [
+            "compris",
+            "avait",
+            "qu'il",
+            "jour-là",
+            "j'ai",
+            "ce",
+            "raison"
+          ],
+          "answer": "Ce jour-là, j'ai compris qu'il avait raison.",
+          "alsoCorrect": [
+            "J'ai compris ce jour-là qu'il avait raison."
+          ],
+          "itemId": "ce-jour-la"
+        },
+        {
+          "id": "b2-u03-l2-e39",
+          "type": "translate",
+          "english": "He added that he was sorry.",
+          "answer": "Il a ajouté qu'il était désolé.",
+          "itemId": "ajouter"
+        },
+        {
+          "id": "b2-u03-l2-e40",
+          "type": "dictation",
+          "answer": "Ils ont tout réparé le jour même.",
+          "itemId": "le-jour-meme",
+          "audio": "assets/audio/b2/u03/ils_ont_tout_repare_le_jour_meme.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu m'avais dit que tu m'aiderais.",
+          "itemId": "il-a-dit-quil-viendrait",
+          "audio": "assets/audio/b2/u03/tu_mavais_dit_que_tu_maiderais.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e42",
+          "type": "sayIt",
+          "english": "She told me not to wait.",
+          "answer": "Elle m'a dit de ne pas attendre.",
+          "itemId": "il-ma-dit-de"
+        },
+        {
+          "id": "b2-u03-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a affirmé qu'il avait tout payé.",
+          "itemId": "il-a-dit-quil-avait",
+          "audio": "assets/audio/b2/u03/il_a_affirme_quil_avait_tout_paye.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e44",
+          "type": "sayIt",
+          "english": "He asked me if I was free.",
+          "answer": "Il m'a demandé si j'étais libre.",
+          "itemId": "il-ma-demande-si"
+        },
+        {
+          "id": "b2-u03-l2-e45",
+          "type": "sayIt",
+          "english": "That day, everything changed.",
+          "answer": "Ce jour-là, tout a changé.",
+          "alsoCorrect": [
+            "Tout a changé ce jour-là."
+          ],
+          "itemId": "ce-jour-la"
+        },
+        {
+          "id": "b2-u03-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La veille, elle avait dit qu'elle était contente.",
+          "itemId": "il-a-dit-que",
+          "audio": "assets/audio/b2/u03/la_veille_elle_avait_dit_quelle_etait_contente.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e47",
+          "type": "sayIt",
+          "english": "They answered the very same day.",
+          "answer": "Ils ont répondu le jour même.",
+          "alsoCorrect": [
+            "Elles ont répondu le jour même.",
+            "Le jour même, ils ont répondu."
+          ],
+          "itemId": "le-jour-meme"
+        },
+        {
+          "id": "b2-u03-l2-e48",
+          "type": "sayIt",
+          "english": "Someone promised you something. What did they say, and what happened?",
+          "answer": "Il m'avait dit que…, mais…",
+          "itemId": "ajouter"
+        },
+        {
+          "id": "b2-u03-l2-e49",
+          "type": "dictation",
+          "answer": "Elle affirme qu'elle était seule ce soir-là.",
+          "itemId": "affirmer",
+          "audio": "assets/audio/b2/u03/elle_affirme_quelle_etait_seule_ce_soir_la.mp3"
+        },
+        {
+          "id": "b2-u03-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"La veille de Noël\" is which day?",
+          "answer": "24 December",
+          "options": [
+            "26 December",
+            "24 December",
+            "25 December"
+          ],
+          "itemId": "la-veille"
+        },
+        {
+          "id": "b2-u03-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il a dit qu'il était fatigué": "He said he was tired",
+            "Il a dit qu'il viendrait": "He said he would come",
+            "Il a dit qu'il avait payé": "He said he had paid",
+            "Il m'a demandé si…": "He asked me if…",
+            "La veille": "The day before",
+            "Ce jour-là": "That day",
+            "Ajouter": "To add",
+            "Il m'a dit de partir": "He told me to leave"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u03-l3",
+      "title": "He denies everything",
+      "topic": "Verbs that judge",
+      "outcome": "You can choose a verb that shows what you think of someone's words.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "avouer",
+          "type": "word",
+          "french": "Avouer",
+          "english": "To confess / To admit",
+          "verb": "avouer",
+          "pronunciation": "a-voo-AY",
+          "audio": "assets/audio/b2/u03/avouer.mp3",
+          "note": "A fault or a secret. J'avoue ! among friends is \"true!\"",
+          "exampleFrench": "Il a tout avoué.",
+          "exampleEnglish": "He confessed everything."
+        },
+        {
+          "id": "nier",
+          "type": "word",
+          "french": "Nier",
+          "english": "To deny",
+          "verb": "nier",
+          "pronunciation": "nee-AY",
+          "audio": "assets/audio/b2/u03/nier.mp3",
+          "note": "Nier avoir fait: to deny doing something.",
+          "exampleFrench": "Elle nie tout.",
+          "exampleEnglish": "She denies everything."
+        },
+        {
+          "id": "pretendre",
+          "type": "word",
+          "french": "Prétendre",
+          "english": "To claim (doubtful)",
+          "verb": "prétendre",
+          "pronunciation": "pray-TAHN-druh",
+          "audio": "assets/audio/b2/u03/pretendre.mp3",
+          "note": "A false friend: \"to pretend\" is faire semblant.",
+          "exampleFrench": "Il prétend qu'il dormait.",
+          "exampleEnglish": "He claims he was asleep."
+        },
+        {
+          "id": "reprocher",
+          "type": "word",
+          "french": "Reprocher",
+          "english": "To blame (someone for something)",
+          "verb": "reprocher",
+          "pronunciation": "ruh-pro-SHAY",
+          "audio": "assets/audio/b2/u03/reprocher.mp3",
+          "note": "Reprocher quelque chose à quelqu'un.",
+          "exampleFrench": "Qu'est-ce que tu me reproches ?",
+          "exampleEnglish": "What do you blame me for?"
+        },
+        {
+          "id": "jurer",
+          "type": "word",
+          "french": "Jurer",
+          "english": "To swear",
+          "verb": "jurer",
+          "pronunciation": "zhew-RAY",
+          "audio": "assets/audio/b2/u03/jurer.mp3",
+          "note": "Je te le jure ! is \"I swear!\" Un juron is a swear word.",
+          "exampleFrench": "Je te jure que c'est vrai.",
+          "exampleEnglish": "I swear it's true."
+        },
+        {
+          "id": "faire-semblant",
+          "type": "phrase",
+          "french": "Faire semblant",
+          "english": "To pretend",
+          "verb": "faire",
+          "pronunciation": "fehr sahn-BLAHN",
+          "audio": "assets/audio/b2/u03/faire_semblant.mp3",
+          "note": "With de and a verb: il fait semblant de dormir.",
+          "exampleFrench": "Arrête de faire semblant !",
+          "exampleEnglish": "Stop pretending!"
+        },
+        {
+          "id": "un-secret",
+          "type": "word",
+          "french": "Un secret",
+          "english": "A secret",
+          "pronunciation": "uhn suh-KREH",
+          "audio": "assets/audio/b2/u03/un_secret.mp3",
+          "note": "Garder un secret: to keep one. Trahir un secret: to give it away.",
+          "exampleFrench": "Tu sais garder un secret ?",
+          "exampleEnglish": "Can you keep a secret?"
+        },
+        {
+          "id": "un-temoin",
+          "type": "word",
+          "french": "Un témoin",
+          "english": "A witness",
+          "pronunciation": "uhn tay-MWAN",
+          "audio": "assets/audio/b2/u03/un_temoin.mp3",
+          "note": "In court, and also the best man or maid of honour at a wedding.",
+          "exampleFrench": "Il n'y avait aucun témoin.",
+          "exampleEnglish": "There was no witness."
+        },
+        {
+          "id": "accuser",
+          "type": "word",
+          "french": "Accuser",
+          "english": "To accuse",
+          "verb": "accuser",
+          "pronunciation": "a-kew-ZAY",
+          "audio": "assets/audio/b2/u03/accuser.mp3",
+          "note": "With de: accuser quelqu'un de mentir.",
+          "exampleFrench": "On l'accuse d'avoir menti.",
+          "exampleEnglish": "He's accused of lying."
+        },
+        {
+          "id": "soupconner",
+          "type": "word",
+          "french": "Soupçonner",
+          "english": "To suspect",
+          "verb": "soupçonner",
+          "pronunciation": "soop-so-NAY",
+          "audio": "assets/audio/b2/u03/soupconner.mp3",
+          "note": "You have no proof yet. The noun is un soupçon.",
+          "exampleFrench": "Je le soupçonne depuis longtemps.",
+          "exampleEnglish": "I've suspected him for a long time."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u03-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il m'a demandé si…": "He asked me if…",
+            "La veille": "The day before",
+            "Ajouter": "To add",
+            "Affirmer": "To state",
+            "Le jour même": "The very same day",
+            "Il m'a dit de partir": "He told me to leave"
+          }
+        },
+        {
+          "id": "b2-u03-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the boss say?",
+          "french": "La patronne a dit qu'elle réfléchirait et qu'elle nous donnerait une réponse vendredi.",
+          "answer": "She'd answer on Friday",
+          "options": [
+            "She'd answer on Friday",
+            "She said no",
+            "She said yes"
+          ],
+          "itemId": "il-a-dit-quil-viendrait",
+          "audio": "assets/audio/b2/u03/la_patronne_a_dit_quelle_reflechirait_et_quelle_nous_donnerait_une.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il m'a demandé ___ j'habitais.",
+          "answer": "où",
+          "options": [
+            "que",
+            "si",
+            "où"
+          ],
+          "itemId": "il-ma-demande-si"
+        },
+        {
+          "id": "b2-u03-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il prétend qu'il est malade, mais je l'ai vu au stade.\" Does the speaker believe him?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "pretendre"
+        },
+        {
+          "id": "b2-u03-l3-e5",
+          "type": "wordCard",
+          "itemId": "avouer"
+        },
+        {
+          "id": "b2-u03-l3-e6",
+          "type": "shadowing",
+          "french": "Avouer",
+          "itemId": "avouer",
+          "audio": "assets/audio/b2/u03/avouer.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e7",
+          "type": "wordCard",
+          "itemId": "nier"
+        },
+        {
+          "id": "b2-u03-l3-e8",
+          "type": "wordCard",
+          "itemId": "pretendre"
+        },
+        {
+          "id": "b2-u03-l3-e9",
+          "type": "shadowing",
+          "french": "Prétendre",
+          "itemId": "pretendre",
+          "audio": "assets/audio/b2/u03/pretendre.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e10",
+          "type": "wordCard",
+          "itemId": "reprocher"
+        },
+        {
+          "id": "b2-u03-l3-e11",
+          "type": "wordCard",
+          "itemId": "jurer"
+        },
+        {
+          "id": "b2-u03-l3-e12",
+          "type": "shadowing",
+          "french": "Jurer",
+          "itemId": "jurer",
+          "audio": "assets/audio/b2/u03/jurer.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e13",
+          "type": "wordCard",
+          "itemId": "faire-semblant"
+        },
+        {
+          "id": "b2-u03-l3-e14",
+          "type": "wordCard",
+          "itemId": "un-secret"
+        },
+        {
+          "id": "b2-u03-l3-e15",
+          "type": "shadowing",
+          "french": "Un secret",
+          "itemId": "un-secret",
+          "audio": "assets/audio/b2/u03/un_secret.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e16",
+          "type": "wordCard",
+          "itemId": "un-temoin"
+        },
+        {
+          "id": "b2-u03-l3-e17",
+          "type": "wordCard",
+          "itemId": "accuser"
+        },
+        {
+          "id": "b2-u03-l3-e18",
+          "type": "shadowing",
+          "french": "Accuser",
+          "itemId": "accuser",
+          "audio": "assets/audio/b2/u03/accuser.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e19",
+          "type": "wordCard",
+          "itemId": "soupconner"
+        },
+        {
+          "id": "b2-u03-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did the boy finally do?",
+          "french": "Au bout d'une heure, le petit a avoué qu'il avait mangé tout le chocolat.",
+          "answer": "Told the truth",
+          "options": [
+            "Told the truth",
+            "Accused his sister",
+            "Ate more chocolate"
+          ],
+          "itemId": "avouer",
+          "audio": "assets/audio/b2/u03/au_bout_dune_heure_le_petit_a_avoue_quil_avait_mange_tout_le_chocolat.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Prétendre": "To claim",
+            "Nier": "To deny",
+            "Jurer": "To swear",
+            "Accuser": "To accuse",
+            "Soupçonner": "To suspect"
+          }
+        },
+        {
+          "id": "b2-u03-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "The police say he did it, and he says he didn't. What does he do?",
+          "answer": "Il nie.",
+          "options": [
+            "Il avoue.",
+            "Il accuse.",
+            "Il nie."
+          ],
+          "itemId": "nier"
+        },
+        {
+          "id": "b2-u03-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she blame him for?",
+          "french": "Elle me reproche de ne jamais l'écouter.",
+          "answer": "Not listening",
+          "options": [
+            "Being late",
+            "Not listening",
+            "Talking too much"
+          ],
+          "itemId": "reprocher",
+          "audio": "assets/audio/b2/u03/elle_me_reproche_de_ne_jamais_lecouter.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "The child's eyes are closed, but he's smiling. What is he doing?",
+          "answer": "Il fait semblant de dormir.",
+          "options": [
+            "Il jure de dormir.",
+            "Il avoue qu'il dort.",
+            "Il fait semblant de dormir."
+          ],
+          "itemId": "faire-semblant"
+        },
+        {
+          "id": "b2-u03-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Avouer": "nier",
+            "Accuser": "défendre",
+            "Garder un secret": "tout raconter",
+            "Faire semblant": "être sincère"
+          },
+          "itemId": "un-secret"
+        },
+        {
+          "id": "b2-u03-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who saw the accident?",
+          "french": "La police cherche des témoins. L'accident a eu lieu vers vingt-deux heures, rue des Lilas.",
+          "answer": "They don't know yet",
+          "options": [
+            "They don't know yet",
+            "The driver's wife",
+            "Two neighbours"
+          ],
+          "itemId": "un-temoin",
+          "audio": "assets/audio/b2/u03/la_police_cherche_des_temoins_laccident_a_eu_lieu_vers_vingt_deux.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Nier",
+            "Avouer",
+            "Jurer",
+            "Un secret"
+          ],
+          "answer": "Un secret",
+          "why": "The others are verbs.",
+          "itemId": "jurer"
+        },
+        {
+          "id": "b2-u03-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il me regarde bizarrement. Il a compris quelque chose.\" What does he do?",
+          "answer": "Il soupçonne.",
+          "options": [
+            "Il jure.",
+            "Il soupçonne.",
+            "Il nie."
+          ],
+          "itemId": "soupconner"
+        },
+        {
+          "id": "b2-u03-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is Samir accused of?",
+          "french": "On accuse Samir d'avoir pris l'argent, mais il n'était même pas là.",
+          "answer": "Taking money",
+          "options": [
+            "Taking money",
+            "Breaking a window",
+            "Lying"
+          ],
+          "itemId": "accuser",
+          "audio": "assets/audio/b2/u03/on_accuse_samir_davoir_pris_largent_mais_il_netait_meme_pas_la.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e30",
+          "type": "fillGap",
+          "prompt": "Il ___ avoir cassé le vase : « Ce n'est pas moi ! »",
+          "answer": "nie",
+          "options": [
+            "reproche",
+            "nie",
+            "avoue"
+          ],
+          "itemId": "nier"
+        },
+        {
+          "id": "b2-u03-l3-e31",
+          "type": "buildSentence",
+          "english": "She confessed that she had lied.",
+          "tiles": [
+            "menti",
+            "qu'elle",
+            "avait",
+            "elle",
+            "avoué",
+            "a"
+          ],
+          "answer": "Elle a avoué qu'elle avait menti.",
+          "itemId": "avouer"
+        },
+        {
+          "id": "b2-u03-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il fait semblant à dormir.",
+          "answer": "Il fait semblant de dormir.",
+          "options": [
+            "pour",
+            "que",
+            "de"
+          ],
+          "why": "The phrase is faire semblant de.",
+          "itemId": "faire-semblant"
+        },
+        {
+          "id": "b2-u03-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je te ___ que je n'ai rien dit à personne.",
+          "answer": "jure",
+          "options": [
+            "accuse",
+            "jures",
+            "jure"
+          ],
+          "itemId": "jurer"
+        },
+        {
+          "id": "b2-u03-l3-e34",
+          "type": "translate",
+          "english": "What do you blame me for? (to a friend)",
+          "answer": "Qu'est-ce que tu me reproches ?",
+          "alsoCorrect": [
+            "Tu me reproches quoi ?"
+          ],
+          "itemId": "reprocher"
+        },
+        {
+          "id": "b2-u03-l3-e35",
+          "type": "buildSentence",
+          "english": "He claims that he doesn't know this man.",
+          "tiles": [
+            "cet",
+            "pas",
+            "qu'il",
+            "ne",
+            "homme",
+            "il",
+            "prétend",
+            "connaît"
+          ],
+          "answer": "Il prétend qu'il ne connaît pas cet homme.",
+          "itemId": "pretendre"
+        },
+        {
+          "id": "b2-u03-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "On l'accuse d'avoir mentir.",
+          "answer": "On l'accuse d'avoir menti.",
+          "options": [
+            "menti",
+            "mentait",
+            "mentit"
+          ],
+          "why": "After avoir, use the past form: menti.",
+          "itemId": "accuser"
+        },
+        {
+          "id": "b2-u03-l3-e37",
+          "type": "fillGap",
+          "prompt": "Il n'y a aucun ___ : personne n'a rien vu.",
+          "answer": "témoin",
+          "options": [
+            "secret",
+            "témoin",
+            "soupçon"
+          ],
+          "itemId": "un-temoin"
+        },
+        {
+          "id": "b2-u03-l3-e38",
+          "type": "buildSentence",
+          "english": "I suspect my neighbour of reading my letters.",
+          "tiles": [
+            "lire",
+            "mes",
+            "voisin",
+            "lettres",
+            "soupçonne",
+            "je",
+            "de",
+            "mon"
+          ],
+          "answer": "Je soupçonne mon voisin de lire mes lettres.",
+          "itemId": "soupconner"
+        },
+        {
+          "id": "b2-u03-l3-e39",
+          "type": "translate",
+          "english": "Can you keep a secret? (to a friend)",
+          "answer": "Tu sais garder un secret ?",
+          "alsoCorrect": [
+            "Tu peux garder un secret ?",
+            "Est-ce que tu sais garder un secret ?"
+          ],
+          "itemId": "un-secret"
+        },
+        {
+          "id": "b2-u03-l3-e40",
+          "type": "dictation",
+          "answer": "Elle nie tout, mais personne ne la croit.",
+          "itemId": "nier",
+          "audio": "assets/audio/b2/u03/elle_nie_tout_mais_personne_ne_la_croit.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'avoue que j'avais un peu peur.",
+          "itemId": "avouer",
+          "audio": "assets/audio/b2/u03/javoue_que_javais_un_peu_peur.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e42",
+          "type": "sayIt",
+          "english": "I swear it's true. (to a friend)",
+          "answer": "Je te jure que c'est vrai.",
+          "alsoCorrect": [
+            "Je te le jure, c'est vrai."
+          ],
+          "itemId": "jurer"
+        },
+        {
+          "id": "b2-u03-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il prétend que c'était un accident.",
+          "itemId": "pretendre",
+          "audio": "assets/audio/b2/u03/il_pretend_que_cetait_un_accident.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e44",
+          "type": "sayIt",
+          "english": "Stop pretending! (to a friend)",
+          "answer": "Arrête de faire semblant !",
+          "itemId": "faire-semblant"
+        },
+        {
+          "id": "b2-u03-l3-e45",
+          "type": "sayIt",
+          "english": "She denies everything.",
+          "answer": "Elle nie tout.",
+          "itemId": "nier"
+        },
+        {
+          "id": "b2-u03-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le témoin accuse le voisin.",
+          "itemId": "accuser",
+          "audio": "assets/audio/b2/u03/le_temoin_accuse_le_voisin.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e47",
+          "type": "sayIt",
+          "english": "I suspect him. (use le)",
+          "answer": "Je le soupçonne.",
+          "itemId": "soupconner"
+        },
+        {
+          "id": "b2-u03-l3-e48",
+          "type": "sayIt",
+          "english": "Tell a small lie from your childhood. Who suspected you, and did you confess?",
+          "answer": "J'avais… On m'a accusé… J'ai fini par avouer…",
+          "itemId": "un-secret"
+        },
+        {
+          "id": "b2-u03-l3-e49",
+          "type": "dictation",
+          "answer": "On me reproche souvent d'être en retard.",
+          "itemId": "reprocher",
+          "audio": "assets/audio/b2/u03/on_me_reproche_souvent_detre_en_retard.mp3"
+        },
+        {
+          "id": "b2-u03-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il a été témoin à notre mariage.\" What was he?",
+          "answer": "The best man",
+          "options": [
+            "A guest who left early",
+            "The photographer",
+            "The best man"
+          ],
+          "itemId": "un-temoin"
+        },
+        {
+          "id": "b2-u03-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Avouer": "To confess",
+            "Nier": "To deny",
+            "Prétendre": "To claim",
+            "Jurer": "To swear",
+            "Faire semblant": "To pretend",
+            "Un témoin": "A witness",
+            "Reprocher": "To blame",
+            "Un secret": "A secret"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u03-l4",
+      "title": "Both sides of the story",
+      "topic": "Making peace",
+      "outcome": "You can tell a quarrel fairly and settle it.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-malentendu",
+          "type": "word",
+          "french": "Un malentendu",
+          "english": "A misunderstanding",
+          "pronunciation": "uhn mal-ahn-tahn-DEW",
+          "audio": "assets/audio/b2/u03/un_malentendu.mp3",
+          "note": "\"Badly heard\": mal + entendu.",
+          "exampleFrench": "C'était juste un malentendu.",
+          "exampleEnglish": "It was just a misunderstanding."
+        },
+        {
+          "id": "une-version",
+          "type": "word",
+          "french": "Une version",
+          "english": "A version",
+          "pronunciation": "ewn vehr-SYOHN",
+          "audio": "assets/audio/b2/u03/une_version.mp3",
+          "note": "Of a story, a film or an app.",
+          "exampleFrench": "Il y a deux versions des faits.",
+          "exampleEnglish": "There are two versions of the facts."
+        },
+        {
+          "id": "vexer",
+          "type": "word",
+          "french": "Vexer",
+          "english": "To hurt (someone's pride)",
+          "verb": "vexer",
+          "pronunciation": "vek-SAY",
+          "audio": "assets/audio/b2/u03/vexer.mp3",
+          "note": "Se vexer: to take offence. Il se vexe pour un rien.",
+          "exampleFrench": "Je l'ai vexé sans le vouloir.",
+          "exampleEnglish": "I hurt his pride without meaning to."
+        },
+        {
+          "id": "en-vouloir-a",
+          "type": "phrase",
+          "french": "En vouloir à",
+          "english": "To hold it against (someone)",
+          "verb": "en vouloir",
+          "pronunciation": "ahn voo-LWAR ah",
+          "audio": "assets/audio/b2/u03/en_vouloir_a.mp3",
+          "note": "Je t'en veux: I'm still angry with you. Ne m'en veux pas: don't hold it against me.",
+          "exampleFrench": "Tu m'en veux encore ?",
+          "exampleEnglish": "Are you still angry with me?"
+        },
+        {
+          "id": "se-reconcilier",
+          "type": "word",
+          "french": "Se réconcilier",
+          "english": "To make up",
+          "verb": "se réconcilier",
+          "pronunciation": "suh ray-kohn-see-LYAY",
+          "audio": "assets/audio/b2/u03/se_reconcilier.mp3",
+          "note": "After a quarrel. The opposite: se fâcher.",
+          "exampleFrench": "Ils se sont réconciliés hier.",
+          "exampleEnglish": "They made up yesterday."
+        },
+        {
+          "id": "faire-expres",
+          "type": "phrase",
+          "french": "Faire exprès",
+          "english": "To do it on purpose",
+          "verb": "faire",
+          "pronunciation": "fehr ek-SPREH",
+          "audio": "assets/audio/b2/u03/faire_expres.mp3",
+          "note": "The s is silent. Un train express has a loud one.",
+          "exampleFrench": "Je ne l'ai pas fait exprès !",
+          "exampleEnglish": "I didn't do it on purpose!"
+        },
+        {
+          "id": "insulter",
+          "type": "word",
+          "french": "Insulter",
+          "english": "To insult",
+          "verb": "insulter",
+          "pronunciation": "an-sewl-TAY",
+          "audio": "assets/audio/b2/u03/insulter.mp3",
+          "note": "The noun is une insulte.",
+          "exampleFrench": "Il m'a insulté devant tout le monde.",
+          "exampleEnglish": "He insulted me in front of everyone."
+        },
+        {
+          "id": "la-verite",
+          "type": "word",
+          "french": "La vérité",
+          "english": "The truth",
+          "pronunciation": "la vay-ree-TAY",
+          "audio": "assets/audio/b2/u03/la_verite.mp3",
+          "note": "En vérité: in truth. À vrai dire: to be honest.",
+          "exampleFrench": "Dis-moi la vérité.",
+          "exampleEnglish": "Tell me the truth."
+        },
+        {
+          "id": "avoir-tort-de",
+          "type": "phrase",
+          "french": "Avoir tort de",
+          "english": "To be wrong to",
+          "verb": "avoir",
+          "pronunciation": "a-vwar TOR duh",
+          "audio": "assets/audio/b2/u03/avoir_tort_de.mp3",
+          "note": "You know tu as tort. With a verb, add de.",
+          "exampleFrench": "J'ai eu tort de crier.",
+          "exampleEnglish": "I was wrong to shout."
+        },
+        {
+          "id": "tourner-la-page",
+          "type": "phrase",
+          "french": "Tourner la page",
+          "english": "To move on",
+          "verb": "tourner",
+          "pronunciation": "toor-nay la PAZH",
+          "audio": "assets/audio/b2/u03/tourner_la_page.mp3",
+          "note": "Like the page of a book: the past stays behind.",
+          "exampleFrench": "Il est temps de tourner la page.",
+          "exampleEnglish": "It's time to move on."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u03-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Avouer": "To confess",
+            "Nier": "To deny",
+            "Prétendre": "To claim",
+            "Reprocher": "To blame",
+            "Faire semblant": "To pretend",
+            "J'avais oublié": "I had forgotten"
+          }
+        },
+        {
+          "id": "b2-u03-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why does nobody trust him now?",
+          "french": "Il avait juré de garder le secret, et le jour même, il l'avait raconté à tout le bureau.",
+          "answer": "He gave away a secret",
+          "options": [
+            "He gave away a secret",
+            "He insulted someone",
+            "He lost his job"
+          ],
+          "itemId": "un-secret",
+          "audio": "assets/audio/b2/u03/il_avait_jure_de_garder_le_secret_et_le_jour_meme_il_lavait_raconte_a.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "On la soupçonne à mentir.",
+          "answer": "On la soupçonne de mentir.",
+          "options": [
+            "pour",
+            "de",
+            "que"
+          ],
+          "why": "The phrase is soupçonner de.",
+          "itemId": "soupconner"
+        },
+        {
+          "id": "b2-u03-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je pensais que tu parlais de mon frère !\" \"Mais non, je parlais du chien !\" What was it?",
+          "answer": "Un malentendu",
+          "options": [
+            "Une insulte",
+            "Un secret",
+            "Un malentendu"
+          ],
+          "itemId": "un-malentendu"
+        },
+        {
+          "id": "b2-u03-l4-e5",
+          "type": "wordCard",
+          "itemId": "un-malentendu"
+        },
+        {
+          "id": "b2-u03-l4-e6",
+          "type": "shadowing",
+          "french": "Un malentendu",
+          "itemId": "un-malentendu",
+          "audio": "assets/audio/b2/u03/un_malentendu.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e7",
+          "type": "wordCard",
+          "itemId": "une-version"
+        },
+        {
+          "id": "b2-u03-l4-e8",
+          "type": "wordCard",
+          "itemId": "vexer"
+        },
+        {
+          "id": "b2-u03-l4-e9",
+          "type": "shadowing",
+          "french": "Vexer",
+          "itemId": "vexer",
+          "audio": "assets/audio/b2/u03/vexer.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e10",
+          "type": "wordCard",
+          "itemId": "en-vouloir-a"
+        },
+        {
+          "id": "b2-u03-l4-e11",
+          "type": "wordCard",
+          "itemId": "se-reconcilier"
+        },
+        {
+          "id": "b2-u03-l4-e12",
+          "type": "shadowing",
+          "french": "Se réconcilier",
+          "itemId": "se-reconcilier",
+          "audio": "assets/audio/b2/u03/se_reconcilier.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e13",
+          "type": "wordCard",
+          "itemId": "faire-expres"
+        },
+        {
+          "id": "b2-u03-l4-e14",
+          "type": "wordCard",
+          "itemId": "insulter"
+        },
+        {
+          "id": "b2-u03-l4-e15",
+          "type": "shadowing",
+          "french": "Insulter",
+          "itemId": "insulter",
+          "audio": "assets/audio/b2/u03/insulter.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e16",
+          "type": "wordCard",
+          "itemId": "la-verite"
+        },
+        {
+          "id": "b2-u03-l4-e17",
+          "type": "wordCard",
+          "itemId": "avoir-tort-de"
+        },
+        {
+          "id": "b2-u03-l4-e18",
+          "type": "shadowing",
+          "french": "Avoir tort de",
+          "itemId": "avoir-tort-de",
+          "audio": "assets/audio/b2/u03/avoir_tort_de.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e19",
+          "type": "wordCard",
+          "itemId": "tourner-la-page"
+        },
+        {
+          "id": "b2-u03-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Are they still angry?",
+          "french": "On ne s'est pas parlé pendant un an, puis on s'est réconciliés à l'enterrement de papi.",
+          "answer": "No, they made up",
+          "options": [
+            "Yes, they still don't speak",
+            "Yes, since yesterday",
+            "No, they made up"
+          ],
+          "itemId": "se-reconcilier",
+          "audio": "assets/audio/b2/u03/on_ne_sest_pas_parle_pendant_un_an_puis_on_sest_reconcilies_a.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un malentendu": "A misunderstanding",
+            "Vexer": "To hurt someone's pride",
+            "Insulter": "To insult",
+            "La vérité": "The truth",
+            "Tourner la page": "To move on"
+          }
+        },
+        {
+          "id": "b2-u03-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You step on someone's foot in the bus. What do you say?",
+          "answer": "Pardon, je n'ai pas fait exprès !",
+          "options": [
+            "Pardon, je n'ai pas fait exprès !",
+            "Pardon, je vous en veux !",
+            "Pardon, vous avez tort !"
+          ],
+          "itemId": "faire-expres"
+        },
+        {
+          "id": "b2-u03-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he ask for?",
+          "french": "Ne m'en veux pas, j'étais fatigué et j'ai dit n'importe quoi.",
+          "answer": "Not to be angry with him",
+          "options": [
+            "Not to be angry with him",
+            "To sleep",
+            "To repeat"
+          ],
+          "itemId": "en-vouloir-a",
+          "audio": "assets/audio/b2/u03/ne_men_veux_pas_jetais_fatigue_et_jai_dit_nimporte_quoi.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Two drivers, one accident, and each one says it was the other. What do the police have?",
+          "answer": "Deux versions",
+          "options": [
+            "Deux vérités",
+            "Deux insultes",
+            "Deux versions"
+          ],
+          "itemId": "une-version"
+        },
+        {
+          "id": "b2-u03-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "J'ai eu tort": "de te crier dessus.",
+            "Il s'est vexé": "parce qu'on a ri.",
+            "Elle me l'a dit": "sans faire exprès."
+          },
+          "itemId": "avoir-tort-de"
+        },
+        {
+          "id": "b2-u03-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she want?",
+          "french": "Je ne veux pas d'excuses, je veux juste que tu me dises la vérité.",
+          "answer": "The truth",
+          "options": [
+            "Money",
+            "The truth",
+            "An apology"
+          ],
+          "itemId": "la-verite",
+          "audio": "assets/audio/b2/u03/je_ne_veux_pas_dexcuses_je_veux_juste_que_tu_me_dises_la_verite.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Se réconcilier",
+            "Vexer",
+            "Insulter",
+            "Une version"
+          ],
+          "answer": "Une version",
+          "why": "The others are verbs.",
+          "itemId": "insulter"
+        },
+        {
+          "id": "b2-u03-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Ce qui est fait est fait. Pensons à demain.\" What does the speaker want?",
+          "answer": "To move on",
+          "options": [
+            "To take revenge",
+            "To read a book",
+            "To move on"
+          ],
+          "itemId": "tourner-la-page"
+        },
+        {
+          "id": "b2-u03-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why did Louise leave the table?",
+          "french": "On s'est moqué de sa robe, et Louise s'est vexée.",
+          "answer": "Her pride was hurt",
+          "options": [
+            "She had finished",
+            "Her pride was hurt",
+            "She was ill"
+          ],
+          "itemId": "vexer",
+          "audio": "assets/audio/b2/u03/on_sest_moque_de_sa_robe_et_louise_sest_vexee.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e30",
+          "type": "fillGap",
+          "prompt": "Excuse-moi, j'ai eu ___ de ne pas te croire.",
+          "answer": "tort",
+          "options": [
+            "tort",
+            "raison",
+            "exprès"
+          ],
+          "itemId": "avoir-tort-de"
+        },
+        {
+          "id": "b2-u03-l4-e31",
+          "type": "buildSentence",
+          "english": "I didn't want to hurt you. It was a misunderstanding. (to a friend, use vexer)",
+          "tiles": [
+            "malentendu",
+            "pas",
+            "ne",
+            "un",
+            "te",
+            "c'était",
+            "vexer",
+            "voulais",
+            "je"
+          ],
+          "answer": "Je ne voulais pas te vexer. C'était un malentendu.",
+          "itemId": "un-malentendu"
+        },
+        {
+          "id": "b2-u03-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elles se sont réconcilier hier soir.",
+          "answer": "Elles se sont réconciliées hier soir.",
+          "options": [
+            "réconciliez",
+            "réconciliées",
+            "réconcilie"
+          ],
+          "why": "After se sont, use the past form: réconciliées. It sounds the same.",
+          "itemId": "se-reconcilier"
+        },
+        {
+          "id": "b2-u03-l4-e33",
+          "type": "fillGap",
+          "prompt": "Tu m'en ___ encore pour hier ?",
+          "answer": "veux",
+          "options": [
+            "fais",
+            "as",
+            "veux"
+          ],
+          "itemId": "en-vouloir-a"
+        },
+        {
+          "id": "b2-u03-l4-e34",
+          "type": "translate",
+          "english": "Tell me the truth. (to a friend)",
+          "answer": "Dis-moi la vérité.",
+          "itemId": "la-verite"
+        },
+        {
+          "id": "b2-u03-l4-e35",
+          "type": "buildSentence",
+          "english": "He insulted me, and then he said that he was joking.",
+          "tiles": [
+            "qu'il",
+            "il",
+            "il",
+            "plaisantait",
+            "m'a",
+            "dit",
+            "a",
+            "puis",
+            "insulté"
+          ],
+          "answer": "Il m'a insulté, puis il a dit qu'il plaisantait.",
+          "itemId": "insulter"
+        },
+        {
+          "id": "b2-u03-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je ne l'ai pas fait expresse.",
+          "answer": "Je ne l'ai pas fait exprès.",
+          "options": [
+            "exprès",
+            "expresso",
+            "express"
+          ],
+          "why": "Written exprès, and the last s is silent.",
+          "itemId": "faire-expres"
+        },
+        {
+          "id": "b2-u03-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il y a eu des erreurs des deux côtés. ___ la page !",
+          "answer": "Tournons",
+          "options": [
+            "Tournons",
+            "Tournez-vous",
+            "Tourner"
+          ],
+          "itemId": "tourner-la-page"
+        },
+        {
+          "id": "b2-u03-l4-e38",
+          "type": "buildSentence",
+          "english": "Your version of the story is very different from his. (to a friend)",
+          "tiles": [
+            "très",
+            "ta",
+            "est",
+            "sienne",
+            "l'histoire",
+            "la",
+            "version",
+            "de",
+            "différente",
+            "de"
+          ],
+          "answer": "Ta version de l'histoire est très différente de la sienne.",
+          "itemId": "une-version"
+        },
+        {
+          "id": "b2-u03-l4-e39",
+          "type": "translate",
+          "english": "I hurt his pride without meaning to. (use vexer)",
+          "answer": "Je l'ai vexé sans le vouloir.",
+          "alsoCorrect": [
+            "Je l'ai vexé sans faire exprès."
+          ],
+          "itemId": "vexer"
+        },
+        {
+          "id": "b2-u03-l4-e40",
+          "type": "dictation",
+          "answer": "Je lui en ai voulu pendant des années.",
+          "itemId": "en-vouloir-a",
+          "audio": "assets/audio/b2/u03/je_lui_en_ai_voulu_pendant_des_annees.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On ne saura jamais toute la vérité.",
+          "itemId": "la-verite",
+          "audio": "assets/audio/b2/u03/on_ne_saura_jamais_toute_la_verite.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e42",
+          "type": "sayIt",
+          "english": "I didn't do it on purpose!",
+          "answer": "Je ne l'ai pas fait exprès !",
+          "alsoCorrect": [
+            "Je l'ai pas fait exprès !",
+            "Je n'ai pas fait exprès !",
+            "J'ai pas fait exprès !"
+          ],
+          "itemId": "faire-expres"
+        },
+        {
+          "id": "b2-u03-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il se vexe pour un rien.",
+          "itemId": "vexer",
+          "audio": "assets/audio/b2/u03/il_se_vexe_pour_un_rien.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e44",
+          "type": "sayIt",
+          "english": "Are you still angry with me? (to a friend, use en vouloir)",
+          "answer": "Tu m'en veux encore ?",
+          "alsoCorrect": [
+            "Tu m'en veux toujours ?",
+            "Est-ce que tu m'en veux encore ?"
+          ],
+          "itemId": "en-vouloir-a"
+        },
+        {
+          "id": "b2-u03-l4-e45",
+          "type": "sayIt",
+          "english": "They made up yesterday.",
+          "answer": "Ils se sont réconciliés hier.",
+          "alsoCorrect": [
+            "Elles se sont réconciliées hier.",
+            "Hier, ils se sont réconciliés."
+          ],
+          "itemId": "se-reconcilier"
+        },
+        {
+          "id": "b2-u03-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai eu tort de l'insulter.",
+          "itemId": "insulter",
+          "audio": "assets/audio/b2/u03/jai_eu_tort_de_linsulter.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e47",
+          "type": "sayIt",
+          "english": "It's time to move on. (use la page)",
+          "answer": "Il est temps de tourner la page.",
+          "alsoCorrect": [
+            "C'est le moment de tourner la page.",
+            "Il faut tourner la page."
+          ],
+          "itemId": "tourner-la-page"
+        },
+        {
+          "id": "b2-u03-l4-e48",
+          "type": "sayIt",
+          "english": "Tell a quarrel from both sides: what each person said, and how it ended.",
+          "answer": "Selon elle, … Lui, il prétendait que… Finalement, …",
+          "itemId": "une-version"
+        },
+        {
+          "id": "b2-u03-l4-e49",
+          "type": "dictation",
+          "answer": "C'était un malentendu, j'ai eu tort de crier.",
+          "itemId": "un-malentendu",
+          "audio": "assets/audio/b2/u03/cetait_un_malentendu_jai_eu_tort_de_crier.mp3"
+        },
+        {
+          "id": "b2-u03-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tu as tort de t'inquiéter.\" What does the speaker mean?",
+          "answer": "There's no need to worry",
+          "options": [
+            "You should worry",
+            "There's no need to worry",
+            "You worry on purpose"
+          ],
+          "itemId": "avoir-tort-de"
+        },
+        {
+          "id": "b2-u03-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un malentendu": "A misunderstanding",
+            "Une version": "A version",
+            "En vouloir à": "To hold it against",
+            "Se réconcilier": "To make up",
+            "Faire exprès": "To do it on purpose",
+            "La vérité": "The truth",
+            "Avoir tort de": "To be wrong to",
+            "Tourner la page": "To move on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u03-l5",
+      "title": "Who broke the vase?",
+      "outcome": "You can report what everyone said and find out what really happened.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u03-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Casser": "To break",
+            "Avouer": "To confess",
+            "Nier": "To deny",
+            "Accuser": "To accuse",
+            "Un témoin": "A witness",
+            "La vérité": "The truth",
+            "La veille": "The day before",
+            "Une version": "A version"
+          }
+        },
+        {
+          "id": "b2-u03-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did Louise say, according to Samir?",
+          "french": "Louise m'a dit qu'elle était rentrée tard et qu'elle n'avait rien entendu.",
+          "answer": "She heard nothing",
+          "options": [
+            "She was away",
+            "She heard nothing",
+            "She broke the vase"
+          ],
+          "itemId": "il-a-dit-quil-avait",
+          "audio": "assets/audio/b2/u03/louise_ma_dit_quelle_etait_rentree_tard_et_quelle_navait_rien_entendu.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e3",
+          "type": "buildSentence",
+          "english": "Before leaving, I had asked everyone to be careful.",
+          "tiles": [
+            "attention",
+            "le",
+            "de",
+            "monde",
+            "à",
+            "demandé",
+            "partir",
+            "faire",
+            "j'avais",
+            "avant",
+            "tout",
+            "de"
+          ],
+          "answer": "Avant de partir, j'avais demandé à tout le monde de faire attention.",
+          "alsoCorrect": [
+            "J'avais demandé à tout le monde de faire attention avant de partir."
+          ],
+          "itemId": "javais-oublie"
+        },
+        {
+          "id": "b2-u03-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Karim m'a dit hier qu'il dormira.",
+          "answer": "Karim m'a dit hier qu'il dormait.",
+          "options": [
+            "dormait",
+            "dormez",
+            "dormir"
+          ],
+          "why": "\"Je dormais\" stays il dormait.",
+          "itemId": "il-a-dit-que"
+        },
+        {
+          "id": "b2-u03-l5-e5",
+          "type": "fillGap",
+          "prompt": "Il ___ qu'il dormait, mais sa lumière était allumée.",
+          "answer": "prétend",
+          "options": [
+            "prétend",
+            "avoue",
+            "reproche"
+          ],
+          "itemId": "pretendre"
+        },
+        {
+          "id": "b2-u03-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Je te jure que ce n'est pas moi\", said Karim. How does Samir report it?",
+          "answer": "Il m'a juré que ce n'était pas lui.",
+          "options": [
+            "Il m'a demandé si c'était moi.",
+            "Il m'a juré que ce n'est pas moi.",
+            "Il m'a juré que ce n'était pas lui."
+          ],
+          "itemId": "jurer"
+        },
+        {
+          "id": "b2-u03-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Prétendre": "To claim",
+            "Affirmer": "To state",
+            "Ajouter": "To add",
+            "Jurer": "To swear",
+            "Avertir": "To warn",
+            "Soupçonner": "To suspect",
+            "Insulter": "To insult",
+            "Emmener": "To take someone"
+          }
+        },
+        {
+          "id": "b2-u03-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What had the neighbour asked?",
+          "french": "La voisine était montée vers minuit. Elle nous avait demandé si on pouvait baisser la musique.",
+          "answer": "To turn the music down",
+          "options": [
+            "To dance with her",
+            "To turn the music down",
+            "To close the window"
+          ],
+          "itemId": "il-ma-demande-si",
+          "audio": "assets/audio/b2/u03/la_voisine_etait_montee_vers_minuit_elle_nous_avait_demande_si_on.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e9",
+          "type": "fillGap",
+          "prompt": "Ce soir-___, il y avait dix personnes dans l'appartement.",
+          "answer": "là",
+          "options": [
+            "même",
+            "ci",
+            "là"
+          ],
+          "itemId": "ce-jour-la"
+        },
+        {
+          "id": "b2-u03-l5-e10",
+          "type": "match",
+          "prompt": "Match what they said to the report.",
+          "pairs": {
+            "« Je paierai. »": "Elle a dit qu'elle paierait.",
+            "« Sors ! »": "Il m'a dit de sortir.",
+            "« Tu as vu ? »": "Il m'a demandé si j'avais vu.",
+            "« C'est faux. »": "Elle a dit que c'était faux."
+          },
+          "itemId": "il-ma-dit-de"
+        },
+        {
+          "id": "b2-u03-l5-e11",
+          "type": "buildSentence",
+          "english": "Louise had hardly gone to bed when she heard a noise.",
+          "tiles": [
+            "Louise",
+            "était",
+            "à",
+            "un",
+            "peine",
+            "elle",
+            "bruit",
+            "entendu",
+            "couchée",
+            "a",
+            "quand"
+          ],
+          "answer": "Louise était à peine couchée quand elle a entendu un bruit.",
+          "itemId": "a-peine"
+        },
+        {
+          "id": "b2-u03-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Quand le vase est tombé, Karim avait parti.",
+          "answer": "Quand le vase est tombé, Karim était parti.",
+          "options": [
+            "avais",
+            "serait",
+            "était"
+          ],
+          "why": "Partir takes être: il était parti.",
+          "itemId": "elle-etait-partie"
+        },
+        {
+          "id": "b2-u03-l5-e13",
+          "type": "translate",
+          "english": "He had fallen asleep on the sofa. (sofa: le canapé)",
+          "answer": "Il s'était endormi sur le canapé.",
+          "itemId": "il-setait-endormi"
+        },
+        {
+          "id": "b2-u03-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Samir finally admit?",
+          "french": "Bon, j'avoue : j'ai voulu montrer un pas de danse, et le vase est tombé.",
+          "answer": "He did it, dancing",
+          "options": [
+            "He did it, dancing",
+            "Karim did it",
+            "The cat did it"
+          ],
+          "itemId": "avouer",
+          "audio": "assets/audio/b2/u03/bon_javoue_jai_voulu_montrer_un_pas_de_danse_et_le_vase_est_tombe.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Tu avais dit que tu ferais attention\", you tell him. What had Samir said?",
+          "answer": "« Je ferai attention. »",
+          "options": [
+            "« Fais attention ! »",
+            "« Je ferai attention. »",
+            "« J'ai fait attention. »"
+          ],
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u03-l5-e16",
+          "type": "fillGap",
+          "prompt": "Je ne l'ai pas fait ___, je te promets !",
+          "answer": "exprès",
+          "options": [
+            "tort",
+            "exprès",
+            "semblant"
+          ],
+          "itemId": "faire-expres"
+        },
+        {
+          "id": "b2-u03-l5-e17",
+          "type": "buildSentence",
+          "english": "I'm not angry with you about the vase, but about the lie. (to a friend)",
+          "tiles": [
+            "le",
+            "le",
+            "vase",
+            "ne",
+            "pas",
+            "mais",
+            "pour",
+            "pour",
+            "t'en",
+            "veux",
+            "je",
+            "mensonge"
+          ],
+          "answer": "Je ne t'en veux pas pour le vase, mais pour le mensonge.",
+          "itemId": "en-vouloir-a"
+        },
+        {
+          "id": "b2-u03-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Se réconcilier": "se fâcher",
+            "Dire la vérité": "mentir",
+            "Accuser": "défendre",
+            "Tourner la page": "en vouloir à quelqu'un"
+          },
+          "itemId": "tourner-la-page"
+        },
+        {
+          "id": "b2-u03-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Tu as eu tort d'accusé Karim.",
+          "answer": "Tu as eu tort d'accuser Karim.",
+          "options": [
+            "d'accusez",
+            "d'accuse",
+            "d'accuser"
+          ],
+          "why": "After de, the verb stays whole. It sounds the same.",
+          "itemId": "avoir-tort-de"
+        },
+        {
+          "id": "b2-u03-l5-e20",
+          "type": "translate",
+          "english": "You should have told me the same day. (to a friend, use le jour même)",
+          "answer": "Tu aurais dû me le dire le jour même.",
+          "alsoCorrect": [
+            "Il fallait me le dire le jour même."
+          ],
+          "itemId": "le-jour-meme"
+        },
+        {
+          "id": "b2-u03-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Why didn't he say it sooner?",
+          "french": "Je faisais semblant de ne rien savoir, parce que j'avais peur que tu me mettes dehors.",
+          "answer": "He was afraid",
+          "options": [
+            "He was asleep",
+            "He had forgotten",
+            "He was afraid"
+          ],
+          "itemId": "faire-semblant",
+          "audio": "assets/audio/b2/u03/je_faisais_semblant_de_ne_rien_savoir_parce_que_javais_peur_que_tu_me.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un malentendu": "on s'est mal compris",
+            "Un témoin": "quelqu'un qui a vu",
+            "Un secret": "ce qu'on ne dit pas"
+          },
+          "itemId": "un-malentendu"
+        },
+        {
+          "id": "b2-u03-l5-e23",
+          "type": "fillGap",
+          "prompt": "On m'___ dit que ce vase était très ancien.",
+          "answer": "avait",
+          "options": [
+            "était",
+            "avait",
+            "serait"
+          ],
+          "itemId": "on-mavait-dit"
+        },
+        {
+          "id": "b2-u03-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Insulter",
+            "Reprocher",
+            "La veille",
+            "Vexer"
+          ],
+          "answer": "La veille",
+          "why": "The others are things people do in a quarrel.",
+          "itemId": "vexer"
+        },
+        {
+          "id": "b2-u03-l5-e25",
+          "type": "buildSentence",
+          "english": "What I blame you for is not telling the truth. (to a friend)",
+          "tiles": [
+            "ne",
+            "la",
+            "reproche",
+            "de",
+            "te",
+            "ce",
+            "c'est",
+            "je",
+            "pas",
+            "vérité",
+            "avoir",
+            "que",
+            "dit"
+          ],
+          "answer": "Ce que je te reproche, c'est de ne pas avoir dit la vérité.",
+          "itemId": "reprocher"
+        },
+        {
+          "id": "b2-u03-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Je m'en vais acheter de la colle\", says Samir. What is he going to do?",
+          "answer": "Go out and buy glue",
+          "options": [
+            "Go out and buy glue",
+            "Go to bed",
+            "Hide the pieces"
+          ],
+          "itemId": "sen-aller"
+        },
+        {
+          "id": "b2-u03-l5-e27",
+          "type": "dictation",
+          "answer": "Je n'avais jamais cassé un objet aussi cher.",
+          "itemId": "je-navais-jamais-vu",
+          "audio": "assets/audio/b2/u03/je_navais_jamais_casse_un_objet_aussi_cher.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a ajouté qu'il me rembourserait.",
+          "itemId": "ajouter",
+          "audio": "assets/audio/b2/u03/il_a_ajoute_quil_me_rembourserait.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e29",
+          "type": "sayIt",
+          "english": "He denies everything.",
+          "answer": "Il nie tout.",
+          "itemId": "nier"
+        },
+        {
+          "id": "b2-u03-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La veille, j'avais averti tout le monde.",
+          "itemId": "la-veille",
+          "audio": "assets/audio/b2/u03/la_veille_javais_averti_tout_le_monde.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e31",
+          "type": "sayIt",
+          "english": "I had suspected you. (to a friend)",
+          "answer": "Je t'avais soupçonné.",
+          "alsoCorrect": [
+            "Je t'avais soupçonnée."
+          ],
+          "itemId": "soupconner"
+        },
+        {
+          "id": "b2-u03-l5-e32",
+          "type": "sayIt",
+          "english": "We made up. (casual)",
+          "answer": "On s'est réconciliés.",
+          "alsoCorrect": [
+            "On s'est réconciliées."
+          ],
+          "itemId": "se-reconcilier"
+        },
+        {
+          "id": "b2-u03-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le témoin affirme qu'il n'a rien vu.",
+          "itemId": "affirmer",
+          "audio": "assets/audio/b2/u03/le_temoin_affirme_quil_na_rien_vu.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e34",
+          "type": "sayIt",
+          "english": "Everyone has their own version.",
+          "answer": "Chacun a sa version.",
+          "alsoCorrect": [
+            "Tout le monde a sa version.",
+            "Chacun a sa propre version."
+          ],
+          "itemId": "une-version"
+        },
+        {
+          "id": "b2-u03-l5-e35",
+          "type": "sayIt",
+          "english": "Can you keep a secret? (to a friend)",
+          "answer": "Tu sais garder un secret ?",
+          "alsoCorrect": [
+            "Tu peux garder un secret ?"
+          ],
+          "itemId": "un-secret"
+        },
+        {
+          "id": "b2-u03-l5-e36",
+          "type": "sayIt",
+          "english": "Call your aunt: tell her what happened, who said what, and what Samir promised.",
+          "answer": "Il s'est passé… Samir a dit que… Il a promis de…",
+          "itemId": "il-a-dit-quil-viendrait"
+        },
+        {
+          "id": "b2-u03-l5-e37",
+          "type": "dictation",
+          "answer": "Ce jour-là, j'avais emmené ma tante au marché.",
+          "itemId": "emmener",
+          "audio": "assets/audio/b2/u03/ce_jour_la_javais_emmene_ma_tante_au_marche.mp3"
+        },
+        {
+          "id": "b2-u03-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Your aunt laughs: \"Ce vase ? Je l'avais acheté deux euros au marché !\" How much was it worth?",
+          "answer": "Almost nothing",
+          "options": [
+            "A fortune",
+            "Almost nothing",
+            "Two hundred euros"
+          ],
+          "itemId": "casser"
+        },
+        {
+          "id": "b2-u03-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "J'avais oublié": "I had forgotten",
+            "Il a dit qu'il viendrait": "He said he would come",
+            "À peine": "Hardly, only just",
+            "Ce jour-là": "That day",
+            "En vouloir à": "To hold it against",
+            "Faire exprès": "To do it on purpose",
+            "Un témoin": "A witness",
+            "S'en aller": "To go away"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u03-rp",
+    "title": "Who broke the vase?",
+    "setting": "A shared flat, Sunday morning. Your aunt's old vase is in pieces, and three people were at home last night.",
+    "aiRole": "Samir, your flatmate, who was there and tells you what everyone said, a little too fast",
+    "learnerGoal": "Ask Samir what each person said and did, check the details, and tell him what you had asked them before you left.",
+    "openingLine": "Bon, avant que tu cries : Louise m'a dit qu'elle n'avait rien vu, et Karim jure qu'il dormait.",
+    "targetPhrases": [
+      "Elle a dit qu'elle…",
+      "Il prétend que…",
+      "J'avais demandé…",
+      "La veille, …",
+      "Tu m'avais promis…"
+    ],
+    "maxTurns": 8
+  }
+}
