@@ -71,7 +71,9 @@ class SpeakingDrill extends HookConsumerWidget {
         question: Text(switch (check) {
           (result: final result?, isChecking: _) => checkedLine(result),
           (result: _, isChecking: true) => 'Let me think about that…',
-          _ => 'Hear Pompon, then you. How close was it?',
+          _ =>
+            'Hear Pompon, then you. '
+                '${exercise.hint ?? 'How close was it?'}',
         }, style: AppText.button),
         // Never sad about a word: he only shows when it went well.
         reaction: check.result?.isClear ?? false
@@ -147,11 +149,14 @@ class SpeakingDrill extends HookConsumerWidget {
           PhraseToSay(
             label: drillLabel(exercise),
             sound: pompon,
-            help: phraseHelp(
-              french,
-              item,
-              showEnglish: ref.watch(showEnglishProvider),
-            ),
+            help: [
+              phraseHelp(
+                french,
+                item,
+                showEnglish: ref.watch(showEnglishProvider),
+              ),
+              ?exercise.hint,
+            ].where((line) => line.isNotEmpty).join('\n'),
             loudness: loudness,
           ),
           const SizedBox(height: AppSpace.lg),
