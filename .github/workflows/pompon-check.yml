@@ -23,7 +23,9 @@ jobs:
           flutter build apk --release --target-platform android-x64
           mv build/app/outputs/flutter-apk/app-release.apk app.apk
           flutter build apk --release --target-platform android-x64 -t tool/simulator/flutter_renderer.dart
-          mv build/app/outputs/flutter-apk/app-release.apk flutter.apk
+          mv build/app/outputs/flutter-apk/app-release.apk grid.apk
+          flutter build apk --debug --target-platform android-x64 -t tool/simulator/flutter_renderer.dart
+          mv build/app/outputs/flutter-apk/app-debug.apk grid-debug.apk
       - run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
             | sudo tee /etc/udev/rules.d/99-kvm4all.rules
