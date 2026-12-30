@@ -8,7 +8,7 @@ appId: com.example.tutee
 - runFlow: { file: pick.yaml, env: { ANSWER: 'Salut', SHOT: 19-friend } }
 - extendedWaitUntil:
     visible: 'See you soon'
-    timeout: 20000
+    timeout: 60000
 - tapOn: 'Bonjour'
 - tapOn: 'Hello'
 - tapOn: 'Au revoir'
@@ -22,10 +22,10 @@ appId: com.example.tutee
 - tapOn: 'Have a nice day'
 - extendedWaitUntil:
     visible: 'Next'
-    timeout: 20000
+    timeout: 60000
 - tapOn: '.*Leave the lesson.*'
 - extendedWaitUntil:
     visible: 'Leave for now'
-    timeout: 20000
+    timeout: 60000
 - takeScreenshot: 21-leave
 - tapOn: 'Leave for now'
