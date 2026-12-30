@@ -447,6 +447,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 5.6c: A1 Units 6 to 10 are written and open |
 | 2026-12-29 | Step 5.6d: A2 is written and open, except its practice exam |
 | 2026-12-29 | Step 5.6e: B1 is written and open, except its practice exam |
+| 2026-12-30 | The Road's title stays in place while the road scrolls, so it no longer opens under a phone's camera |
 | 2026-12-29 | Step 5.6f: B2 is written and open, except its practice exam |
 | 2026-12-29 | Step 5.6g: C1 is written and open, except its practice exam |
 | 2026-12-30 | Step 5.6h: C2 is written and open, except its practice exam |
