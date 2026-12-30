@@ -5,7 +5,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/widgets/pompon/pompon.dart';
-import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/pompon/tab_pompon.dart';
 import '../../domain/course/course_map.dart';
 import 'road_painter.dart';
 import 'road_shape.dart';
@@ -188,7 +188,7 @@ class RoadMap extends HookWidget {
       child: IgnorePointer(
         child: ExcludeSemantics(
           child: Center(
-            child: StandingPompon(
+            child: TabPompon(
               height: _pompon,
               reaction: happy ? PomponReaction.happy : PomponReaction.none,
             ),
