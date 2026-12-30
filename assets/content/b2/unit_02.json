@@ -1,0 +1,3006 @@
+{
+  "id": "b2-u02",
+  "level": "B2",
+  "number": 2,
+  "title": "Society",
+  "summary": "Talk about rights, housing, work and what people are fighting for.",
+  "goals": [
+    "Describe a problem in society and its causes",
+    "Talk about votes, protests and associations",
+    "Explain causes and consequences: faute de, d'autant plus que",
+    "Compare two situations: tandis que, contrairement à",
+    "Say what should change, and who should do it"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u02-l1",
+      "title": "Equal rights",
+      "topic": "Rights and equality",
+      "outcome": "You can talk about equality, rights and unfair treatment.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "legalite",
+          "type": "word",
+          "french": "L'égalité",
+          "english": "Equality",
+          "pronunciation": "lay-ga-lee-TAY",
+          "audio": "assets/audio/b2/u02/legalite.mp3",
+          "note": "One of the three words on every French town hall: liberté, égalité, fraternité.",
+          "exampleFrench": "L'égalité n'est pas encore là.",
+          "exampleEnglish": "Equality isn't here yet."
+        },
+        {
+          "id": "un-droit",
+          "type": "word",
+          "french": "Un droit",
+          "english": "A right",
+          "pronunciation": "uhn DRWAH",
+          "audio": "assets/audio/b2/u02/un_droit.mp3",
+          "note": "Le droit, in general, is also law as a subject.",
+          "exampleFrench": "Voter est un droit.",
+          "exampleEnglish": "Voting is a right."
+        },
+        {
+          "id": "la-liberte",
+          "type": "word",
+          "french": "La liberté",
+          "english": "Freedom",
+          "pronunciation": "la lee-behr-TAY",
+          "audio": "assets/audio/b2/u02/la_liberte.mp3",
+          "note": "From libre. La liberté d'expression: freedom of speech.",
+          "exampleFrench": "La liberté a un prix.",
+          "exampleEnglish": "Freedom has a price."
+        },
+        {
+          "id": "un-citoyen",
+          "type": "word",
+          "french": "Un citoyen",
+          "english": "A citizen",
+          "pronunciation": "uhn see-twa-YAN",
+          "audio": "assets/audio/b2/u02/un_citoyen.mp3",
+          "note": "A woman: une citoyenne.",
+          "exampleFrench": "Chaque citoyen peut voter.",
+          "exampleEnglish": "Every citizen can vote."
+        },
+        {
+          "id": "une-injustice",
+          "type": "word",
+          "french": "Une injustice",
+          "english": "An injustice",
+          "pronunciation": "ewn nan-zhewss-TEESS",
+          "audio": "assets/audio/b2/u02/une_injustice.mp3",
+          "note": "From juste. Une inégalité is a gap between people.",
+          "exampleFrench": "C'est une vraie injustice.",
+          "exampleEnglish": "It's a real injustice."
+        },
+        {
+          "id": "etre-victime-de",
+          "type": "phrase",
+          "french": "Être victime de",
+          "english": "To be a victim of",
+          "verb": "être",
+          "pronunciation": "eh-truh veek-TEEM duh",
+          "audio": "assets/audio/b2/u02/etre_victime_de.mp3",
+          "note": "Victime is always feminine, even for a man: une victime.",
+          "exampleFrench": "Il a été victime de racisme.",
+          "exampleEnglish": "He was a victim of racism."
+        },
+        {
+          "id": "la-discrimination",
+          "type": "word",
+          "french": "La discrimination",
+          "english": "Discrimination",
+          "pronunciation": "la dees-kree-mee-na-SYOHN",
+          "audio": "assets/audio/b2/u02/la_discrimination.mp3",
+          "note": "Because of age, sex, origin, a name on a CV…",
+          "exampleFrench": "La loi punit la discrimination.",
+          "exampleEnglish": "The law punishes discrimination."
+        },
+        {
+          "id": "lutter-contre",
+          "type": "phrase",
+          "french": "Lutter contre",
+          "english": "To fight against",
+          "verb": "lutter",
+          "pronunciation": "lew-TAY KOHNTR",
+          "audio": "assets/audio/b2/u02/lutter_contre.mp3",
+          "note": "Against an idea or a problem. For a cause: lutter pour.",
+          "exampleFrench": "Ils luttent contre la faim.",
+          "exampleEnglish": "They fight against hunger."
+        },
+        {
+          "id": "denoncer",
+          "type": "word",
+          "french": "Dénoncer",
+          "english": "To speak out against",
+          "verb": "dénoncer",
+          "pronunciation": "day-nohn-SAY",
+          "audio": "assets/audio/b2/u02/denoncer.mp3",
+          "note": "To say in public that something is wrong. Also to report a person.",
+          "exampleFrench": "Elle dénonce ces conditions de travail.",
+          "exampleEnglish": "She speaks out against these working conditions."
+        },
+        {
+          "id": "tandis-que",
+          "type": "phrase",
+          "french": "Tandis que",
+          "english": "While / Whereas",
+          "pronunciation": "tahn-DEE kuh",
+          "audio": "assets/audio/b2/u02/tandis_que.mp3",
+          "note": "To contrast two things, like alors que. More formal.",
+          "exampleFrench": "Il gagne plus, tandis qu'elle travaille plus.",
+          "exampleEnglish": "He earns more, while she works more."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u02-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "À condition que": "Provided that",
+            "Bien que": "Although",
+            "Admettre": "To admit",
+            "Interdire": "To ban",
+            "Un enjeu": "What is at stake",
+            "Au fond": "Deep down"
+          }
+        },
+        {
+          "id": "b2-u02-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker accept?",
+          "french": "Certes, la loi existe, mais elle n'est pas respectée. C'est là que nous ne sommes pas d'accord.",
+          "answer": "There is a law",
+          "options": [
+            "The law works",
+            "There is no law",
+            "There is a law"
+          ],
+          "itemId": "certes",
+          "audio": "assets/audio/b2/u02/certes_la_loi_existe_mais_elle_nest_pas_respectee_cest_la_que_nous_ne.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e3",
+          "type": "fillGap",
+          "prompt": "Je doute que la situation ___ changer sans nous.",
+          "answer": "puisse",
+          "options": [
+            "puisse",
+            "peut",
+            "pourra"
+          ],
+          "itemId": "que-je-puisse"
+        },
+        {
+          "id": "b2-u02-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at the same job, a woman earns less than a man. What is it?",
+          "answer": "Une injustice",
+          "options": [
+            "Une injustice",
+            "Une liberté",
+            "Un compromis"
+          ],
+          "itemId": "une-injustice"
+        },
+        {
+          "id": "b2-u02-l1-e5",
+          "type": "wordCard",
+          "itemId": "legalite"
+        },
+        {
+          "id": "b2-u02-l1-e6",
+          "type": "shadowing",
+          "french": "L'égalité",
+          "itemId": "legalite",
+          "audio": "assets/audio/b2/u02/legalite.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-droit"
+        },
+        {
+          "id": "b2-u02-l1-e8",
+          "type": "wordCard",
+          "itemId": "la-liberte"
+        },
+        {
+          "id": "b2-u02-l1-e9",
+          "type": "shadowing",
+          "french": "La liberté",
+          "itemId": "la-liberte",
+          "audio": "assets/audio/b2/u02/la_liberte.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-citoyen"
+        },
+        {
+          "id": "b2-u02-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-injustice"
+        },
+        {
+          "id": "b2-u02-l1-e12",
+          "type": "shadowing",
+          "french": "Une injustice",
+          "itemId": "une-injustice",
+          "audio": "assets/audio/b2/u02/une_injustice.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e13",
+          "type": "wordCard",
+          "itemId": "etre-victime-de"
+        },
+        {
+          "id": "b2-u02-l1-e14",
+          "type": "wordCard",
+          "itemId": "la-discrimination"
+        },
+        {
+          "id": "b2-u02-l1-e15",
+          "type": "shadowing",
+          "french": "La discrimination",
+          "itemId": "la-discrimination",
+          "audio": "assets/audio/b2/u02/la_discrimination.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e16",
+          "type": "wordCard",
+          "itemId": "lutter-contre"
+        },
+        {
+          "id": "b2-u02-l1-e17",
+          "type": "wordCard",
+          "itemId": "denoncer"
+        },
+        {
+          "id": "b2-u02-l1-e18",
+          "type": "shadowing",
+          "french": "Dénoncer",
+          "itemId": "denoncer",
+          "audio": "assets/audio/b2/u02/denoncer.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e19",
+          "type": "wordCard",
+          "itemId": "tandis-que"
+        },
+        {
+          "id": "b2-u02-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does this association do?",
+          "french": "Notre association lutte contre la solitude des personnes âgées.",
+          "answer": "Fights loneliness",
+          "options": [
+            "Builds houses",
+            "Teaches languages",
+            "Fights loneliness"
+          ],
+          "itemId": "lutter-contre",
+          "audio": "assets/audio/b2/u02/notre_association_lutte_contre_la_solitude_des_personnes_agees.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une injustice": "An injustice",
+            "La liberté": "Freedom",
+            "Un citoyen": "A citizen",
+            "Dénoncer": "To speak out against",
+            "Tandis que": "While, whereas"
+          }
+        },
+        {
+          "id": "b2-u02-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai le droit de savoir !\" What does the person claim?",
+          "answer": "A right",
+          "options": [
+            "A right",
+            "A law",
+            "A victim"
+          ],
+          "itemId": "un-droit"
+        },
+        {
+          "id": "b2-u02-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What happened to Karim?",
+          "french": "Karim a envoyé cent CV. Avec un autre nom, il a eu dix entretiens. Il a été victime de discrimination.",
+          "answer": "His name closed doors",
+          "options": [
+            "His CV was too short",
+            "He refused ten jobs",
+            "His name closed doors"
+          ],
+          "itemId": "etre-victime-de",
+          "audio": "assets/audio/b2/u02/karim_a_envoye_cent_cv_avec_un_autre_nom_il_a_eu_dix_entretiens_il_a.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Refusing someone a flat because of their skin colour: what is it?",
+          "answer": "De la discrimination",
+          "options": [
+            "De la discrimination",
+            "De l'égalité",
+            "De la liberté"
+          ],
+          "itemId": "la-discrimination"
+        },
+        {
+          "id": "b2-u02-l1-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "L'égalité": "l'inégalité",
+            "La liberté": "la prison",
+            "Dénoncer": "se taire",
+            "Lutter contre": "accepter"
+          },
+          "itemId": "legalite"
+        },
+        {
+          "id": "b2-u02-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the journalist do?",
+          "french": "Dans son article, elle dénonce les salaires des ouvriers, trop bas pour vivre.",
+          "answer": "Speaks out about low pay",
+          "options": [
+            "Speaks out about low pay",
+            "Asks for a pay rise",
+            "Looks for workers"
+          ],
+          "itemId": "denoncer",
+          "audio": "assets/audio/b2/u02/dans_son_article_elle_denonce_les_salaires_des_ouvriers_trop_bas_pour.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La justice",
+            "Un citoyen",
+            "La liberté",
+            "L'égalité"
+          ],
+          "answer": "Un citoyen",
+          "why": "The others are ideas, not people.",
+          "itemId": "un-citoyen"
+        },
+        {
+          "id": "b2-u02-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Les uns dorment dehors, tandis que les autres ont trois maisons.\" What does the sentence show?",
+          "answer": "A contrast",
+          "options": [
+            "A cause",
+            "A condition",
+            "A contrast"
+          ],
+          "itemId": "tandis-que"
+        },
+        {
+          "id": "b2-u02-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What was new for women in France in 1944?",
+          "french": "En France, les femmes ont le droit de voter depuis 1944.",
+          "answer": "The vote",
+          "options": [
+            "The right to work",
+            "Equal pay",
+            "The vote"
+          ],
+          "itemId": "un-droit",
+          "audio": "assets/audio/b2/u02/en_france_les_femmes_ont_le_droit_de_voter_depuis_1944.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e30",
+          "type": "fillGap",
+          "prompt": "Hommes et femmes doivent avoir les mêmes ___.",
+          "answer": "droits",
+          "options": [
+            "citoyens",
+            "droits",
+            "victimes"
+          ],
+          "itemId": "un-droit"
+        },
+        {
+          "id": "b2-u02-l1-e31",
+          "type": "buildSentence",
+          "english": "This law fights against discrimination at work.",
+          "tiles": [
+            "contre",
+            "la",
+            "discrimination",
+            "travail",
+            "au",
+            "lutte",
+            "loi",
+            "cette"
+          ],
+          "answer": "Cette loi lutte contre la discrimination au travail.",
+          "itemId": "lutter-contre"
+        },
+        {
+          "id": "b2-u02-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elles ont été victime d'un vol.",
+          "answer": "Elles ont été victimes d'un vol.",
+          "options": [
+            "victimer",
+            "victimaire",
+            "victimes"
+          ],
+          "why": "Several people: victimes, with an s. It sounds the same.",
+          "itemId": "etre-victime-de"
+        },
+        {
+          "id": "b2-u02-l1-e33",
+          "type": "fillGap",
+          "prompt": "On nous promet l'___, mais les salaires sont encore très différents.",
+          "answer": "égalité",
+          "options": [
+            "égalité",
+            "injustice",
+            "discrimination"
+          ],
+          "itemId": "legalite"
+        },
+        {
+          "id": "b2-u02-l1-e34",
+          "type": "translate",
+          "english": "Freedom has a price.",
+          "answer": "La liberté a un prix.",
+          "itemId": "la-liberte"
+        },
+        {
+          "id": "b2-u02-l1-e35",
+          "type": "buildSentence",
+          "english": "Every citizen has the right to be heard.",
+          "tiles": [
+            "entendu",
+            "chaque",
+            "droit",
+            "citoyen",
+            "d'être",
+            "le",
+            "a"
+          ],
+          "answer": "Chaque citoyen a le droit d'être entendu.",
+          "itemId": "un-citoyen"
+        },
+        {
+          "id": "b2-u02-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Nous dénoncons cette injustice.",
+          "answer": "Nous dénonçons cette injustice.",
+          "options": [
+            "dénonçons",
+            "dénoncer",
+            "dénonçez"
+          ],
+          "why": "Before -ons, the c needs its tail: dénonçons.",
+          "itemId": "denoncer"
+        },
+        {
+          "id": "b2-u02-l1-e37",
+          "type": "fillGap",
+          "prompt": "Elle a deux emplois, ___ que son frère n'en a aucun.",
+          "answer": "tandis",
+          "options": [
+            "bien",
+            "pour",
+            "tandis"
+          ],
+          "itemId": "tandis-que"
+        },
+        {
+          "id": "b2-u02-l1-e38",
+          "type": "buildSentence",
+          "english": "It's an injustice that we must speak out against.",
+          "tiles": [
+            "dénoncer",
+            "qu'il",
+            "c'est",
+            "injustice",
+            "faut",
+            "une"
+          ],
+          "answer": "C'est une injustice qu'il faut dénoncer.",
+          "itemId": "une-injustice"
+        },
+        {
+          "id": "b2-u02-l1-e39",
+          "type": "translate",
+          "english": "The law punishes discrimination.",
+          "answer": "La loi punit la discrimination.",
+          "itemId": "la-discrimination"
+        },
+        {
+          "id": "b2-u02-l1-e40",
+          "type": "dictation",
+          "answer": "Liberté et égalité ne vont pas toujours ensemble.",
+          "itemId": "legalite",
+          "audio": "assets/audio/b2/u02/liberte_et_egalite_ne_vont_pas_toujours_ensemble.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a été victime d'une grave injustice.",
+          "itemId": "etre-victime-de",
+          "audio": "assets/audio/b2/u02/il_a_ete_victime_dune_grave_injustice.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e42",
+          "type": "sayIt",
+          "english": "Voting is a right.",
+          "answer": "Voter est un droit.",
+          "alsoCorrect": [
+            "Voter, c'est un droit."
+          ],
+          "itemId": "un-droit"
+        },
+        {
+          "id": "b2-u02-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La liberté de chaque citoyen compte.",
+          "itemId": "la-liberte",
+          "audio": "assets/audio/b2/u02/la_liberte_de_chaque_citoyen_compte.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e44",
+          "type": "sayIt",
+          "english": "We fight against injustice. (use nous)",
+          "answer": "Nous luttons contre l'injustice.",
+          "alsoCorrect": [
+            "Nous luttons contre les injustices."
+          ],
+          "itemId": "lutter-contre"
+        },
+        {
+          "id": "b2-u02-l1-e45",
+          "type": "sayIt",
+          "english": "I'm speaking out against this discrimination.",
+          "answer": "Je dénonce cette discrimination.",
+          "itemId": "denoncer"
+        },
+        {
+          "id": "b2-u02-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle travaille, tandis que lui, il dort.",
+          "itemId": "tandis-que",
+          "audio": "assets/audio/b2/u02/elle_travaille_tandis_que_lui_il_dort.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e47",
+          "type": "sayIt",
+          "english": "Equality isn't here yet.",
+          "answer": "L'égalité n'est pas encore là.",
+          "itemId": "legalite"
+        },
+        {
+          "id": "b2-u02-l1-e48",
+          "type": "sayIt",
+          "english": "Tell about an injustice you have seen. Who was the victim, and what should be done?",
+          "answer": "J'ai vu… C'est une injustice, parce que…",
+          "itemId": "une-injustice"
+        },
+        {
+          "id": "b2-u02-l1-e49",
+          "type": "dictation",
+          "answer": "Aucun citoyen n'est au-dessus de la loi.",
+          "itemId": "un-citoyen",
+          "audio": "assets/audio/b2/u02/aucun_citoyen_nest_au_dessus_de_la_loi.mp3"
+        },
+        {
+          "id": "b2-u02-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"La discrimination à l'embauche\": where does it happen?",
+          "answer": "When people apply for a job",
+          "options": [
+            "When people apply for a job",
+            "At school",
+            "In shops"
+          ],
+          "itemId": "la-discrimination"
+        },
+        {
+          "id": "b2-u02-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "L'égalité": "Equality",
+            "Un droit": "A right",
+            "La liberté": "Freedom",
+            "Une injustice": "An injustice",
+            "Être victime de": "To be a victim of",
+            "Lutter contre": "To fight against",
+            "Dénoncer": "To speak out against",
+            "Tandis que": "While, whereas"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u02-l2",
+      "title": "To the ballot box",
+      "topic": "Voting and protest",
+      "outcome": "You can talk about elections, protests and getting involved.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "voter",
+          "type": "word",
+          "french": "Voter",
+          "english": "To vote",
+          "verb": "voter",
+          "pronunciation": "vo-TAY",
+          "audio": "assets/audio/b2/u02/voter.mp3",
+          "note": "Voter pour, voter contre. In France, from the age of eighteen.",
+          "exampleFrench": "Je vote depuis mes dix-huit ans.",
+          "exampleEnglish": "I've voted since I was eighteen."
+        },
+        {
+          "id": "une-election",
+          "type": "word",
+          "french": "Une élection",
+          "english": "An election",
+          "pronunciation": "ewn nay-lek-SYOHN",
+          "audio": "assets/audio/b2/u02/une_election.mp3",
+          "note": "Usually plural for a big vote: les élections.",
+          "exampleFrench": "Les élections sont en mai.",
+          "exampleEnglish": "The elections are in May."
+        },
+        {
+          "id": "elire",
+          "type": "word",
+          "french": "Élire",
+          "english": "To elect",
+          "verb": "élire",
+          "pronunciation": "ay-LEER",
+          "audio": "assets/audio/b2/u02/elire.mp3",
+          "note": "Like lire: j'élis, ils élisent, elle a été élue.",
+          "exampleFrench": "Ils ont élu une nouvelle maire.",
+          "exampleEnglish": "They elected a new mayor."
+        },
+        {
+          "id": "une-manifestation",
+          "type": "word",
+          "french": "Une manifestation",
+          "english": "A protest / A demonstration",
+          "pronunciation": "ewn ma-nee-fess-ta-SYOHN",
+          "audio": "assets/audio/b2/u02/une_manifestation.mp3",
+          "note": "Everyone says une manif.",
+          "exampleFrench": "Il y a une manifestation samedi.",
+          "exampleEnglish": "There's a protest on Saturday."
+        },
+        {
+          "id": "manifester",
+          "type": "word",
+          "french": "Manifester",
+          "english": "To protest / To demonstrate",
+          "verb": "manifester",
+          "pronunciation": "ma-nee-fess-TAY",
+          "audio": "assets/audio/b2/u02/manifester.mp3",
+          "note": "In the street, with signs and songs.",
+          "exampleFrench": "Les étudiants manifestent.",
+          "exampleEnglish": "The students are protesting."
+        },
+        {
+          "id": "une-association",
+          "type": "word",
+          "french": "Une association",
+          "english": "A charity / An association",
+          "pronunciation": "ewn na-so-sya-SYOHN",
+          "audio": "assets/audio/b2/u02/une_association.mp3",
+          "note": "For sport, neighbours or a cause. France has more than a million.",
+          "exampleFrench": "Elle a créé une association.",
+          "exampleEnglish": "She set up a charity."
+        },
+        {
+          "id": "un-benevole",
+          "type": "word",
+          "french": "Un bénévole",
+          "english": "A volunteer",
+          "pronunciation": "uhn bay-nay-VOL",
+          "audio": "assets/audio/b2/u02/un_benevole.mp3",
+          "note": "Works for free. The adjective is the same.",
+          "exampleFrench": "On cherche des bénévoles.",
+          "exampleEnglish": "We're looking for volunteers."
+        },
+        {
+          "id": "sengager",
+          "type": "word",
+          "french": "S'engager",
+          "english": "To get involved / To commit",
+          "verb": "s'engager",
+          "pronunciation": "sahn-ga-ZHAY",
+          "audio": "assets/audio/b2/u02/sengager.mp3",
+          "note": "For a cause, or in the army. S'engager à: to promise to.",
+          "exampleFrench": "Beaucoup de jeunes s'engagent.",
+          "exampleEnglish": "Many young people get involved."
+        },
+        {
+          "id": "une-petition",
+          "type": "word",
+          "french": "Une pétition",
+          "english": "A petition",
+          "pronunciation": "ewn pay-tee-SYOHN",
+          "audio": "assets/audio/b2/u02/une_petition.mp3",
+          "note": "Signer une pétition: to sign one.",
+          "exampleFrench": "Tu as signé la pétition ?",
+          "exampleEnglish": "Did you sign the petition?"
+        },
+        {
+          "id": "revendiquer",
+          "type": "word",
+          "french": "Revendiquer",
+          "english": "To demand / To claim (a right)",
+          "verb": "revendiquer",
+          "pronunciation": "ruh-vahn-dee-KAY",
+          "audio": "assets/audio/b2/u02/revendiquer.mp3",
+          "note": "What a group asks for, loud and clear.",
+          "exampleFrench": "Ils revendiquent de meilleurs salaires.",
+          "exampleEnglish": "They're demanding better pay."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u02-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "L'égalité": "Equality",
+            "Un droit": "A right",
+            "Dénoncer": "To speak out against",
+            "Tandis que": "While, whereas",
+            "Lutter contre": "To fight against",
+            "Sans que": "Without"
+          }
+        },
+        {
+          "id": "b2-u02-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the association speak out against?",
+          "french": "Nous dénonçons le prix des loyers, tandis que des immeubles entiers restent vides.",
+          "answer": "High rents and empty buildings",
+          "options": [
+            "New buildings",
+            "Noise",
+            "High rents and empty buildings"
+          ],
+          "itemId": "denoncer",
+          "audio": "assets/audio/b2/u02/nous_denoncons_le_prix_des_loyers_tandis_que_des_immeubles_entiers.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il est essentiel que tout le monde peut choisir.",
+          "answer": "Il est essentiel que tout le monde puisse choisir.",
+          "options": [
+            "pourra",
+            "pouvait",
+            "puisse"
+          ],
+          "why": "After il est essentiel que: qu'il puisse.",
+          "itemId": "que-je-puisse"
+        },
+        {
+          "id": "b2-u02-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Samedi, on descend dans la rue avec des pancartes !\" What are they going to do?",
+          "answer": "Manifester",
+          "options": [
+            "Voter",
+            "Manifester",
+            "Élire"
+          ],
+          "itemId": "manifester"
+        },
+        {
+          "id": "b2-u02-l2-e5",
+          "type": "wordCard",
+          "itemId": "voter"
+        },
+        {
+          "id": "b2-u02-l2-e6",
+          "type": "shadowing",
+          "french": "Voter",
+          "itemId": "voter",
+          "audio": "assets/audio/b2/u02/voter.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e7",
+          "type": "wordCard",
+          "itemId": "une-election"
+        },
+        {
+          "id": "b2-u02-l2-e8",
+          "type": "wordCard",
+          "itemId": "elire"
+        },
+        {
+          "id": "b2-u02-l2-e9",
+          "type": "shadowing",
+          "french": "Élire",
+          "itemId": "elire",
+          "audio": "assets/audio/b2/u02/elire.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e10",
+          "type": "wordCard",
+          "itemId": "une-manifestation"
+        },
+        {
+          "id": "b2-u02-l2-e11",
+          "type": "wordCard",
+          "itemId": "manifester"
+        },
+        {
+          "id": "b2-u02-l2-e12",
+          "type": "shadowing",
+          "french": "Manifester",
+          "itemId": "manifester",
+          "audio": "assets/audio/b2/u02/manifester.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e13",
+          "type": "wordCard",
+          "itemId": "une-association"
+        },
+        {
+          "id": "b2-u02-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-benevole"
+        },
+        {
+          "id": "b2-u02-l2-e15",
+          "type": "shadowing",
+          "french": "Un bénévole",
+          "itemId": "un-benevole",
+          "audio": "assets/audio/b2/u02/un_benevole.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e16",
+          "type": "wordCard",
+          "itemId": "sengager"
+        },
+        {
+          "id": "b2-u02-l2-e17",
+          "type": "wordCard",
+          "itemId": "une-petition"
+        },
+        {
+          "id": "b2-u02-l2-e18",
+          "type": "shadowing",
+          "french": "Une pétition",
+          "itemId": "une-petition",
+          "audio": "assets/audio/b2/u02/une_petition.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e19",
+          "type": "wordCard",
+          "itemId": "revendiquer"
+        },
+        {
+          "id": "b2-u02-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does Louise do on Sundays?",
+          "french": "Le dimanche, Louise est bénévole dans une association qui distribue des repas.",
+          "answer": "Gives out meals for free",
+          "options": [
+            "Works in a restaurant",
+            "Gives out meals for free",
+            "Eats with friends"
+          ],
+          "itemId": "un-benevole",
+          "audio": "assets/audio/b2/u02/le_dimanche_louise_est_benevole_dans_une_association_qui_distribue.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Manifester": "To protest",
+            "Élire": "To elect",
+            "S'engager": "To get involved",
+            "Voter": "To vote",
+            "Une pétition": "A petition"
+          }
+        },
+        {
+          "id": "b2-u02-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "You want to help people, for free, every week. What can you join?",
+          "answer": "Une association",
+          "options": [
+            "Une association",
+            "Une manifestation",
+            "Une élection"
+          ],
+          "itemId": "une-association"
+        },
+        {
+          "id": "b2-u02-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who won?",
+          "french": "Elle a été élue avec soixante pour cent des voix.",
+          "answer": "She did, with 60%",
+          "options": [
+            "Nobody",
+            "He did, with 60%",
+            "She did, with 60%"
+          ],
+          "itemId": "elire",
+          "audio": "assets/audio/b2/u02/elle_a_ete_elue_avec_soixante_pour_cent_des_voix.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Why is the town centre closed to cars this Saturday?",
+          "answer": "Il y a une manifestation.",
+          "options": [
+            "Il y a une pétition.",
+            "Il y a une association.",
+            "Il y a une manifestation."
+          ],
+          "itemId": "une-manifestation"
+        },
+        {
+          "id": "b2-u02-l2-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Signer": "une pétition",
+            "Créer": "une association",
+            "Élire": "un président",
+            "Revendiquer": "un droit"
+          },
+          "itemId": "une-petition"
+        },
+        {
+          "id": "b2-u02-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why didn't he vote?",
+          "french": "Je n'ai pas voté, j'avais complètement oublié la date des élections !",
+          "answer": "He forgot the date",
+          "options": [
+            "He forgot the date",
+            "He isn't eighteen",
+            "He was ill"
+          ],
+          "itemId": "voter",
+          "audio": "assets/audio/b2/u02/je_nai_pas_vote_javais_completement_oublie_la_date_des_elections.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Voter",
+            "S'engager",
+            "Manifester",
+            "Un bénévole"
+          ],
+          "answer": "Un bénévole",
+          "why": "The others are verbs.",
+          "itemId": "sengager"
+        },
+        {
+          "id": "b2-u02-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Les élections ont lieu tous les cinq ans.\" How often do people vote?",
+          "answer": "Every five years",
+          "options": [
+            "For five days",
+            "Every five years",
+            "Five times a year"
+          ],
+          "itemId": "une-election"
+        },
+        {
+          "id": "b2-u02-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What are the nurses asking for?",
+          "french": "Les infirmières revendiquent plus de personnel et de meilleurs horaires.",
+          "answer": "More staff and better hours",
+          "options": [
+            "A new hospital",
+            "More holidays",
+            "More staff and better hours"
+          ],
+          "itemId": "revendiquer",
+          "audio": "assets/audio/b2/u02/les_infirmieres_revendiquent_plus_de_personnel_et_de_meilleurs.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e30",
+          "type": "fillGap",
+          "prompt": "Les ___ auront lieu dimanche prochain.",
+          "answer": "élections",
+          "options": [
+            "bénévoles",
+            "élections",
+            "pétitions"
+          ],
+          "itemId": "une-election"
+        },
+        {
+          "id": "b2-u02-l2-e31",
+          "type": "buildSentence",
+          "english": "More and more young people get involved in associations.",
+          "tiles": [
+            "de",
+            "dans",
+            "s'engagent",
+            "plus",
+            "associations",
+            "jeunes",
+            "plus",
+            "des",
+            "en",
+            "de"
+          ],
+          "answer": "De plus en plus de jeunes s'engagent dans des associations.",
+          "itemId": "sengager"
+        },
+        {
+          "id": "b2-u02-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les Français élit leur président tous les cinq ans.",
+          "answer": "Les Français élisent leur président tous les cinq ans.",
+          "options": [
+            "élire",
+            "élisent",
+            "élis"
+          ],
+          "why": "Several people: ils élisent.",
+          "itemId": "elire"
+        },
+        {
+          "id": "b2-u02-l2-e33",
+          "type": "fillGap",
+          "prompt": "Mille personnes ont ___ devant la mairie.",
+          "answer": "manifesté",
+          "options": [
+            "élu",
+            "revendiqué",
+            "manifesté"
+          ],
+          "itemId": "manifester"
+        },
+        {
+          "id": "b2-u02-l2-e34",
+          "type": "translate",
+          "english": "I signed the petition.",
+          "answer": "J'ai signé la pétition.",
+          "itemId": "une-petition"
+        },
+        {
+          "id": "b2-u02-l2-e35",
+          "type": "buildSentence",
+          "english": "The workers demand the right to rest on Sundays.",
+          "tiles": [
+            "revendiquent",
+            "les",
+            "ouvriers",
+            "droit",
+            "reposer",
+            "se",
+            "dimanche",
+            "le",
+            "de",
+            "le"
+          ],
+          "answer": "Les ouvriers revendiquent le droit de se reposer le dimanche.",
+          "itemId": "revendiquer"
+        },
+        {
+          "id": "b2-u02-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle vote depuis qu'elle à dix-huit ans.",
+          "answer": "Elle vote depuis qu'elle a dix-huit ans.",
+          "options": [
+            "a",
+            "est",
+            "as"
+          ],
+          "why": "No accent on the verb avoir: elle a.",
+          "itemId": "voter"
+        },
+        {
+          "id": "b2-u02-l2-e37",
+          "type": "fillGap",
+          "prompt": "Nous cherchons des ___ pour servir les repas : ce n'est pas payé.",
+          "answer": "bénévoles",
+          "options": [
+            "bénévoles",
+            "employés",
+            "élections"
+          ],
+          "itemId": "un-benevole"
+        },
+        {
+          "id": "b2-u02-l2-e38",
+          "type": "buildSentence",
+          "english": "She set up an association to help the homeless.",
+          "tiles": [
+            "elle",
+            "les",
+            "une",
+            "aider",
+            "association",
+            "créé",
+            "a",
+            "sans-abri",
+            "pour"
+          ],
+          "answer": "Elle a créé une association pour aider les sans-abri.",
+          "itemId": "une-association"
+        },
+        {
+          "id": "b2-u02-l2-e39",
+          "type": "translate",
+          "english": "The protest starts at two o'clock. (p.m.)",
+          "answer": "La manifestation commence à quatorze heures.",
+          "alsoCorrect": [
+            "La manifestation commence à deux heures.",
+            "La manif commence à quatorze heures."
+          ],
+          "itemId": "une-manifestation"
+        },
+        {
+          "id": "b2-u02-l2-e40",
+          "type": "dictation",
+          "answer": "On élit le maire pour six ans.",
+          "itemId": "elire",
+          "audio": "assets/audio/b2/u02/on_elit_le_maire_pour_six_ans.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La manifestation s'est bien passée.",
+          "itemId": "une-manifestation",
+          "audio": "assets/audio/b2/u02/la_manifestation_sest_bien_passee.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e42",
+          "type": "sayIt",
+          "english": "I've voted since I was eighteen.",
+          "answer": "Je vote depuis mes dix-huit ans.",
+          "alsoCorrect": [
+            "Je vote depuis que j'ai dix-huit ans."
+          ],
+          "itemId": "voter"
+        },
+        {
+          "id": "b2-u02-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cette pétition a déjà mille signatures.",
+          "itemId": "une-petition",
+          "audio": "assets/audio/b2/u02/cette_petition_a_deja_mille_signatures.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e44",
+          "type": "sayIt",
+          "english": "We're looking for volunteers. (casual)",
+          "answer": "On cherche des bénévoles.",
+          "itemId": "un-benevole"
+        },
+        {
+          "id": "b2-u02-l2-e45",
+          "type": "sayIt",
+          "english": "She set up an association.",
+          "answer": "Elle a créé une association.",
+          "alsoCorrect": [
+            "Elle a fondé une association."
+          ],
+          "itemId": "une-association"
+        },
+        {
+          "id": "b2-u02-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils manifestent pour revendiquer leurs droits.",
+          "itemId": "revendiquer",
+          "audio": "assets/audio/b2/u02/ils_manifestent_pour_revendiquer_leurs_droits.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e47",
+          "type": "sayIt",
+          "english": "I'd like to get involved.",
+          "answer": "Je voudrais m'engager.",
+          "alsoCorrect": [
+            "J'aimerais m'engager."
+          ],
+          "itemId": "sengager"
+        },
+        {
+          "id": "b2-u02-l2-e48",
+          "type": "sayIt",
+          "english": "Would you vote, protest, sign or volunteer to change things? Explain your choice.",
+          "answer": "Je préfère… plutôt que de…",
+          "itemId": "manifester"
+        },
+        {
+          "id": "b2-u02-l2-e49",
+          "type": "dictation",
+          "answer": "Les élections approchent.",
+          "itemId": "une-election",
+          "audio": "assets/audio/b2/u02/les_elections_approchent.mp3"
+        },
+        {
+          "id": "b2-u02-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il s'est engagé à répondre avant lundi.\" What did he do?",
+          "answer": "Made a promise",
+          "options": [
+            "Joined the army",
+            "Forgot",
+            "Made a promise"
+          ],
+          "itemId": "sengager"
+        },
+        {
+          "id": "b2-u02-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Voter": "To vote",
+            "Une élection": "An election",
+            "Élire": "To elect",
+            "Manifester": "To protest",
+            "Une association": "A charity",
+            "Un bénévole": "A volunteer",
+            "Une pétition": "A petition",
+            "Une manifestation": "A protest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u02-l3",
+      "title": "A roof for everyone",
+      "topic": "Housing and poverty",
+      "outcome": "You can explain a social problem, its causes and its effects.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-logement",
+          "type": "word",
+          "french": "Le logement",
+          "english": "Housing",
+          "pronunciation": "luh lozh-MAHN",
+          "audio": "assets/audio/b2/u02/le_logement.mp3",
+          "note": "Un logement is any place to live in: a flat, a house, a room.",
+          "exampleFrench": "Le logement coûte trop cher.",
+          "exampleEnglish": "Housing costs too much."
+        },
+        {
+          "id": "un-loyer",
+          "type": "word",
+          "french": "Un loyer",
+          "english": "Rent",
+          "pronunciation": "uhn lwa-YAY",
+          "audio": "assets/audio/b2/u02/un_loyer.mp3",
+          "note": "Paid each month by un locataire, the tenant.",
+          "exampleFrench": "Le loyer a encore augmenté.",
+          "exampleEnglish": "The rent has gone up again."
+        },
+        {
+          "id": "la-pauvrete",
+          "type": "word",
+          "french": "La pauvreté",
+          "english": "Poverty",
+          "pronunciation": "la poh-vruh-TAY",
+          "audio": "assets/audio/b2/u02/la_pauvrete.mp3",
+          "note": "From pauvre. Its opposite is la richesse.",
+          "exampleFrench": "La pauvreté touche aussi des salariés.",
+          "exampleEnglish": "Poverty also affects people with jobs."
+        },
+        {
+          "id": "un-sans-abri",
+          "type": "word",
+          "french": "Un sans-abri",
+          "english": "A homeless person",
+          "pronunciation": "uhn sahn-za-BREE",
+          "audio": "assets/audio/b2/u02/un_sans_abri.mp3",
+          "note": "\"Without shelter\". Often un SDF, said letter by letter.",
+          "exampleFrench": "Des sans-abri dorment sous le pont.",
+          "exampleEnglish": "Homeless people sleep under the bridge."
+        },
+        {
+          "id": "avoir-les-moyens",
+          "type": "phrase",
+          "french": "Avoir les moyens de",
+          "english": "To be able to afford to",
+          "verb": "avoir",
+          "pronunciation": "a-vwar lay mwa-YAN duh",
+          "audio": "assets/audio/b2/u02/avoir_les_moyens_de.mp3",
+          "note": "Les moyens are the means, so the money.",
+          "exampleFrench": "Je n'ai pas les moyens de partir.",
+          "exampleEnglish": "I can't afford to go away."
+        },
+        {
+          "id": "faute-de",
+          "type": "phrase",
+          "french": "Faute de",
+          "english": "For lack of",
+          "pronunciation": "FOHT duh",
+          "audio": "assets/audio/b2/u02/faute_de.mp3",
+          "note": "Something is missing, and here is the result.",
+          "exampleFrench": "Faute de place, ils dorment par terre.",
+          "exampleEnglish": "For lack of space, they sleep on the floor."
+        },
+        {
+          "id": "dautant-plus-que",
+          "type": "phrase",
+          "french": "D'autant plus que",
+          "english": "All the more so because",
+          "pronunciation": "doh-tahn PLEWSS kuh",
+          "audio": "assets/audio/b2/u02/dautant_plus_que.mp3",
+          "note": "Adds a second reason, stronger than the first.",
+          "exampleFrench": "C'est dur, d'autant plus qu'il est seul.",
+          "exampleEnglish": "It's hard, all the more so because he's alone."
+        },
+        {
+          "id": "entrainer",
+          "type": "word",
+          "french": "Entraîner",
+          "english": "To lead to",
+          "verb": "entraîner",
+          "pronunciation": "ahn-treh-NAY",
+          "audio": "assets/audio/b2/u02/entrainer.mp3",
+          "note": "A cause and its effect. Also to train a team.",
+          "exampleFrench": "Le chômage entraîne la pauvreté.",
+          "exampleEnglish": "Unemployment leads to poverty."
+        },
+        {
+          "id": "une-aide",
+          "type": "word",
+          "french": "Une aide",
+          "english": "A benefit / Help",
+          "pronunciation": "ewn NED",
+          "audio": "assets/audio/b2/u02/une_aide.mp3",
+          "note": "Money from the State, or help in general.",
+          "exampleFrench": "Elle touche une aide pour son loyer.",
+          "exampleEnglish": "She gets a benefit for her rent."
+        },
+        {
+          "id": "une-consequence",
+          "type": "word",
+          "french": "Une conséquence",
+          "english": "A consequence",
+          "pronunciation": "ewn kohn-say-KAHNSS",
+          "audio": "assets/audio/b2/u02/une_consequence.mp3",
+          "note": "Avoir pour conséquence: to result in.",
+          "exampleFrench": "Les conséquences sont graves.",
+          "exampleEnglish": "The consequences are serious."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u02-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Élire": "To elect",
+            "Manifester": "To protest",
+            "Un bénévole": "A volunteer",
+            "Revendiquer": "To demand, to claim",
+            "La liberté": "Freedom",
+            "S'engager": "To get involved"
+          }
+        },
+        {
+          "id": "b2-u02-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "How did the petition go?",
+          "french": "Notre pétition a recueilli dix mille signatures, et la mairie nous a enfin répondu.",
+          "answer": "The town answered",
+          "options": [
+            "Nobody signed",
+            "The town answered",
+            "It was refused"
+          ],
+          "itemId": "une-petition",
+          "audio": "assets/audio/b2/u02/notre_petition_a_recueilli_dix_mille_signatures_et_la_mairie_nous_a.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e3",
+          "type": "fillGap",
+          "prompt": "Beaucoup de jeunes ne vont pas ___ : ils ne croient plus aux promesses.",
+          "answer": "voter",
+          "options": [
+            "élire",
+            "voter",
+            "votent"
+          ],
+          "itemId": "voter"
+        },
+        {
+          "id": "b2-u02-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Le loyer coûte la moitié de mon salaire.\" What is the person talking about?",
+          "answer": "The price of their home",
+          "options": [
+            "The price of the bus",
+            "The price of food",
+            "The price of their home"
+          ],
+          "itemId": "un-loyer"
+        },
+        {
+          "id": "b2-u02-l3-e5",
+          "type": "wordCard",
+          "itemId": "le-logement"
+        },
+        {
+          "id": "b2-u02-l3-e6",
+          "type": "shadowing",
+          "french": "Le logement",
+          "itemId": "le-logement",
+          "audio": "assets/audio/b2/u02/le_logement.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e7",
+          "type": "wordCard",
+          "itemId": "un-loyer"
+        },
+        {
+          "id": "b2-u02-l3-e8",
+          "type": "wordCard",
+          "itemId": "la-pauvrete"
+        },
+        {
+          "id": "b2-u02-l3-e9",
+          "type": "shadowing",
+          "french": "La pauvreté",
+          "itemId": "la-pauvrete",
+          "audio": "assets/audio/b2/u02/la_pauvrete.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e10",
+          "type": "wordCard",
+          "itemId": "un-sans-abri"
+        },
+        {
+          "id": "b2-u02-l3-e11",
+          "type": "wordCard",
+          "itemId": "avoir-les-moyens"
+        },
+        {
+          "id": "b2-u02-l3-e12",
+          "type": "shadowing",
+          "french": "Avoir les moyens de",
+          "itemId": "avoir-les-moyens",
+          "audio": "assets/audio/b2/u02/avoir_les_moyens_de.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e13",
+          "type": "wordCard",
+          "itemId": "faute-de"
+        },
+        {
+          "id": "b2-u02-l3-e14",
+          "type": "wordCard",
+          "itemId": "dautant-plus-que"
+        },
+        {
+          "id": "b2-u02-l3-e15",
+          "type": "shadowing",
+          "french": "D'autant plus que",
+          "itemId": "dautant-plus-que",
+          "audio": "assets/audio/b2/u02/dautant_plus_que.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e16",
+          "type": "wordCard",
+          "itemId": "entrainer"
+        },
+        {
+          "id": "b2-u02-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-aide"
+        },
+        {
+          "id": "b2-u02-l3-e18",
+          "type": "shadowing",
+          "french": "Une aide",
+          "itemId": "une-aide",
+          "audio": "assets/audio/b2/u02/une_aide.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e19",
+          "type": "wordCard",
+          "itemId": "une-consequence"
+        },
+        {
+          "id": "b2-u02-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why don't they move?",
+          "french": "On vit à cinq dans deux pièces. On voudrait déménager, mais on n'en a pas les moyens.",
+          "answer": "They don't have the money",
+          "options": [
+            "They don't have the money",
+            "They have no time",
+            "They like the flat"
+          ],
+          "itemId": "avoir-les-moyens",
+          "audio": "assets/audio/b2/u02/on_vit_a_cinq_dans_deux_pieces_on_voudrait_demenager_mais_on_nen_a.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un loyer": "Rent",
+            "La pauvreté": "Poverty",
+            "Entraîner": "To lead to",
+            "Faute de": "For lack of",
+            "Une aide": "A benefit, help"
+          }
+        },
+        {
+          "id": "b2-u02-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Faute de médecin, l'hôpital a fermé.\" Why did it close?",
+          "answer": "There was no doctor",
+          "options": [
+            "The doctor made a mistake",
+            "There was no doctor",
+            "There were too many doctors"
+          ],
+          "itemId": "faute-de"
+        },
+        {
+          "id": "b2-u02-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem in this town?",
+          "french": "Des milliers de gens cherchent un logement, tandis que beaucoup d'appartements restent vides.",
+          "answer": "People can't find a home",
+          "options": [
+            "All flats are taken",
+            "People can't find a home",
+            "Nobody wants to live there"
+          ],
+          "itemId": "le-logement",
+          "audio": "assets/audio/b2/u02/des_milliers_de_gens_cherchent_un_logement_tandis_que_beaucoup.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Which one is a cause, then its effect?",
+          "answer": "Le chômage entraîne la pauvreté.",
+          "options": [
+            "La pauvreté, d'autant plus que.",
+            "Faute de chômage.",
+            "Le chômage entraîne la pauvreté."
+          ],
+          "itemId": "entrainer"
+        },
+        {
+          "id": "b2-u02-l3-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Faute d'argent,": "ils ne se soignent pas.",
+            "Elle est inquiète,": "d'autant plus qu'elle a trois enfants.",
+            "La fermeture de l'usine": "a entraîné deux cents départs."
+          },
+          "itemId": "dautant-plus-que"
+        },
+        {
+          "id": "b2-u02-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who sleeps in the station?",
+          "french": "Quand il fait très froid, la gare reste ouverte la nuit pour les sans-abri.",
+          "answer": "Homeless people",
+          "options": [
+            "Station staff",
+            "Homeless people",
+            "Travellers"
+          ],
+          "itemId": "un-sans-abri",
+          "audio": "assets/audio/b2/u02/quand_il_fait_tres_froid_la_gare_reste_ouverte_la_nuit_pour_les_sans.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un appartement",
+            "Un loyer",
+            "Une conséquence",
+            "Un logement"
+          ],
+          "answer": "Une conséquence",
+          "why": "The others are about a home.",
+          "itemId": "une-consequence"
+        },
+        {
+          "id": "b2-u02-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "One person in seven can't pay their bills. What is this a sign of?",
+          "answer": "La pauvreté",
+          "options": [
+            "La pauvreté",
+            "L'égalité",
+            "La liberté"
+          ],
+          "itemId": "la-pauvrete"
+        },
+        {
+          "id": "b2-u02-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she receive?",
+          "french": "Depuis janvier, elle touche une aide de deux cents euros par mois.",
+          "answer": "Money each month",
+          "options": [
+            "A job",
+            "A flat",
+            "Money each month"
+          ],
+          "itemId": "une-aide",
+          "audio": "assets/audio/b2/u02/depuis_janvier_elle_touche_une_aide_de_deux_cents_euros_par_mois.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e30",
+          "type": "fillGap",
+          "prompt": "Le ___ est payé le premier du mois.",
+          "answer": "loyer",
+          "options": [
+            "moyen",
+            "loyer",
+            "logement"
+          ],
+          "itemId": "un-loyer"
+        },
+        {
+          "id": "b2-u02-l3-e31",
+          "type": "buildSentence",
+          "english": "I can't afford to buy a flat in this town.",
+          "tiles": [
+            "ville",
+            "dans",
+            "n'ai",
+            "d'acheter",
+            "un",
+            "les",
+            "pas",
+            "je",
+            "appartement",
+            "cette",
+            "moyens"
+          ],
+          "answer": "Je n'ai pas les moyens d'acheter un appartement dans cette ville.",
+          "itemId": "avoir-les-moyens"
+        },
+        {
+          "id": "b2-u02-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Faute que temps, nous n'avons pas fini.",
+          "answer": "Faute de temps, nous n'avons pas fini.",
+          "options": [
+            "à",
+            "pour",
+            "de"
+          ],
+          "why": "The phrase is faute de.",
+          "itemId": "faute-de"
+        },
+        {
+          "id": "b2-u02-l3-e33",
+          "type": "fillGap",
+          "prompt": "La hausse des prix ___ de nouvelles difficultés.",
+          "answer": "entraîne",
+          "options": [
+            "entraîner",
+            "entraîne",
+            "entraînent"
+          ],
+          "itemId": "entrainer"
+        },
+        {
+          "id": "b2-u02-l3-e34",
+          "type": "translate",
+          "english": "Poverty is increasing.",
+          "answer": "La pauvreté augmente.",
+          "itemId": "la-pauvrete"
+        },
+        {
+          "id": "b2-u02-l3-e35",
+          "type": "buildSentence",
+          "english": "It's serious, all the more so because winter is coming.",
+          "tiles": [
+            "arrive",
+            "que",
+            "plus",
+            "grave",
+            "d'autant",
+            "l'hiver",
+            "c'est"
+          ],
+          "answer": "C'est grave, d'autant plus que l'hiver arrive.",
+          "itemId": "dautant-plus-que"
+        },
+        {
+          "id": "b2-u02-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les conséquences sont grave.",
+          "answer": "Les conséquences sont graves.",
+          "options": [
+            "grève",
+            "gravent",
+            "graves"
+          ],
+          "why": "Conséquences is plural: graves. It sounds the same.",
+          "itemId": "une-consequence"
+        },
+        {
+          "id": "b2-u02-l3-e37",
+          "type": "fillGap",
+          "prompt": "Grâce à cette ___, ils peuvent payer le chauffage.",
+          "answer": "aide",
+          "options": [
+            "faute",
+            "aide",
+            "pauvreté"
+          ],
+          "itemId": "une-aide"
+        },
+        {
+          "id": "b2-u02-l3-e38",
+          "type": "buildSentence",
+          "english": "Volunteers bring soup to the homeless every evening.",
+          "tiles": [
+            "apportent",
+            "sans-abri",
+            "aux",
+            "de",
+            "des",
+            "soupe",
+            "soir",
+            "bénévoles",
+            "chaque",
+            "la"
+          ],
+          "answer": "Des bénévoles apportent de la soupe aux sans-abri chaque soir.",
+          "alsoCorrect": [
+            "Chaque soir, des bénévoles apportent de la soupe aux sans-abri."
+          ],
+          "itemId": "un-sans-abri"
+        },
+        {
+          "id": "b2-u02-l3-e39",
+          "type": "translate",
+          "english": "Housing costs too much.",
+          "answer": "Le logement coûte trop cher.",
+          "alsoCorrect": [
+            "Le logement est trop cher."
+          ],
+          "itemId": "le-logement"
+        },
+        {
+          "id": "b2-u02-l3-e40",
+          "type": "dictation",
+          "answer": "Le nombre de sans-abri a doublé en dix ans.",
+          "itemId": "un-sans-abri",
+          "audio": "assets/audio/b2/u02/le_nombre_de_sans_abri_a_double_en_dix_ans.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Faute de moyens, ils vivent chez leurs parents.",
+          "itemId": "faute-de",
+          "audio": "assets/audio/b2/u02/faute_de_moyens_ils_vivent_chez_leurs_parents.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e42",
+          "type": "sayIt",
+          "english": "I can't afford to go away.",
+          "answer": "Je n'ai pas les moyens de partir.",
+          "alsoCorrect": [
+            "J'ai pas les moyens de partir."
+          ],
+          "itemId": "avoir-les-moyens"
+        },
+        {
+          "id": "b2-u02-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cette décision aura des conséquences.",
+          "itemId": "une-consequence",
+          "audio": "assets/audio/b2/u02/cette_decision_aura_des_consequences.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e44",
+          "type": "sayIt",
+          "english": "Unemployment leads to poverty.",
+          "answer": "Le chômage entraîne la pauvreté.",
+          "itemId": "entrainer"
+        },
+        {
+          "id": "b2-u02-l3-e45",
+          "type": "sayIt",
+          "english": "The rent has gone up again.",
+          "answer": "Le loyer a encore augmenté.",
+          "itemId": "un-loyer"
+        },
+        {
+          "id": "b2-u02-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le logement est un droit, pas un luxe.",
+          "itemId": "le-logement",
+          "audio": "assets/audio/b2/u02/le_logement_est_un_droit_pas_un_luxe.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e47",
+          "type": "sayIt",
+          "english": "It's hard, all the more so because he's alone.",
+          "answer": "C'est dur, d'autant plus qu'il est seul.",
+          "alsoCorrect": [
+            "C'est difficile, d'autant plus qu'il est seul."
+          ],
+          "itemId": "dautant-plus-que"
+        },
+        {
+          "id": "b2-u02-l3-e48",
+          "type": "sayIt",
+          "english": "Why is it hard to find a home in your town? Give two causes and one consequence.",
+          "answer": "Faute de… Cela entraîne…",
+          "itemId": "la-pauvrete"
+        },
+        {
+          "id": "b2-u02-l3-e49",
+          "type": "dictation",
+          "answer": "Les sans-abri ont droit à une aide.",
+          "itemId": "une-aide",
+          "audio": "assets/audio/b2/u02/les_sans_abri_ont_droit_a_une_aide.mp3"
+        },
+        {
+          "id": "b2-u02-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Un travailleur pauvre\": who is it?",
+          "answer": "Someone with a job and too little money",
+          "options": [
+            "A lazy worker",
+            "Someone with no job",
+            "Someone with a job and too little money"
+          ],
+          "itemId": "la-pauvrete"
+        },
+        {
+          "id": "b2-u02-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Le logement": "Housing",
+            "Un loyer": "Rent",
+            "La pauvreté": "Poverty",
+            "Un sans-abri": "A homeless person",
+            "Avoir les moyens de": "To be able to afford to",
+            "Faute de": "For lack of",
+            "Entraîner": "To lead to",
+            "Une conséquence": "A consequence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u02-l4",
+      "title": "Living together",
+      "topic": "Changing attitudes",
+      "outcome": "You can describe how society changes and compare it with the past.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "les-mentalites",
+          "type": "word",
+          "french": "Les mentalités",
+          "english": "Attitudes / Mindsets",
+          "pronunciation": "lay mahn-ta-lee-TAY",
+          "audio": "assets/audio/b2/u02/les_mentalites.mp3",
+          "note": "How a whole society thinks. It changes slowly.",
+          "exampleFrench": "Les mentalités évoluent.",
+          "exampleEnglish": "Attitudes are changing."
+        },
+        {
+          "id": "evoluer",
+          "type": "word",
+          "french": "Évoluer",
+          "english": "To change over time / To evolve",
+          "verb": "évoluer",
+          "pronunciation": "ay-vo-LWAY",
+          "audio": "assets/audio/b2/u02/evoluer.mp3",
+          "note": "Slow change, often for the better.",
+          "exampleFrench": "La famille a beaucoup évolué.",
+          "exampleEnglish": "The family has changed a lot."
+        },
+        {
+          "id": "un-immigre",
+          "type": "word",
+          "french": "Un immigré",
+          "english": "An immigrant",
+          "pronunciation": "uhn nee-mee-GRAY",
+          "audio": "assets/audio/b2/u02/un_immigre.mp3",
+          "note": "From the country you arrive in. Un émigré has left his own.",
+          "exampleFrench": "Ses parents sont des immigrés portugais.",
+          "exampleEnglish": "Their parents are Portuguese immigrants."
+        },
+        {
+          "id": "sintegrer",
+          "type": "word",
+          "french": "S'intégrer",
+          "english": "To fit in / To integrate",
+          "verb": "s'intégrer",
+          "pronunciation": "san-tay-GRAY",
+          "audio": "assets/audio/b2/u02/sintegrer.mp3",
+          "note": "In a class, a team or a country.",
+          "exampleFrench": "Il s'est vite intégré.",
+          "exampleEnglish": "He fitted in quickly."
+        },
+        {
+          "id": "un-prejuge",
+          "type": "word",
+          "french": "Un préjugé",
+          "english": "A prejudice",
+          "pronunciation": "uhn pray-zhew-ZHAY",
+          "audio": "assets/audio/b2/u02/un_prejuge.mp3",
+          "note": "You judge before you know: pré + juger.",
+          "exampleFrench": "Elle n'a pas de préjugés.",
+          "exampleEnglish": "She has no prejudices."
+        },
+        {
+          "id": "contrairement-a",
+          "type": "phrase",
+          "french": "Contrairement à",
+          "english": "Unlike / Contrary to",
+          "pronunciation": "kohn-trehr-MAHN ah",
+          "audio": "assets/audio/b2/u02/contrairement_a.mp3",
+          "note": "Contrairement à ce qu'on croit: contrary to what people think.",
+          "exampleFrench": "Contrairement à lui, je vote.",
+          "exampleEnglish": "Unlike him, I vote."
+        },
+        {
+          "id": "la-solidarite",
+          "type": "word",
+          "french": "La solidarité",
+          "english": "Solidarity",
+          "pronunciation": "la so-lee-da-ree-TAY",
+          "audio": "assets/audio/b2/u02/la_solidarite.mp3",
+          "note": "People helping each other, near or far.",
+          "exampleFrench": "La solidarité entre voisins, ça existe.",
+          "exampleEnglish": "Solidarity between neighbours does exist."
+        },
+        {
+          "id": "la-retraite",
+          "type": "word",
+          "french": "La retraite",
+          "english": "Retirement / A pension",
+          "pronunciation": "la ruh-TRET",
+          "audio": "assets/audio/b2/u02/la_retraite.mp3",
+          "note": "Prendre sa retraite: to retire. Ma retraite: also the money.",
+          "exampleFrench": "Il a pris sa retraite à soixante ans.",
+          "exampleEnglish": "He retired at sixty."
+        },
+        {
+          "id": "une-generation",
+          "type": "word",
+          "french": "Une génération",
+          "english": "A generation",
+          "pronunciation": "ewn zhay-nay-ra-SYOHN",
+          "audio": "assets/audio/b2/u02/une_generation.mp3",
+          "note": "Ma génération: people of my age.",
+          "exampleFrench": "C'est une question de génération.",
+          "exampleEnglish": "It's a question of generation."
+        },
+        {
+          "id": "vieillir",
+          "type": "word",
+          "french": "Vieillir",
+          "english": "To get older",
+          "verb": "vieillir",
+          "pronunciation": "vyeh-YEER",
+          "audio": "assets/audio/b2/u02/vieillir.mp3",
+          "note": "From vieux. The opposite is rajeunir.",
+          "exampleFrench": "La population vieillit.",
+          "exampleEnglish": "The population is getting older."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u02-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un loyer": "Rent",
+            "Faute de": "For lack of",
+            "Entraîner": "To lead to",
+            "Une aide": "A benefit, help",
+            "Un citoyen": "A citizen",
+            "La pauvreté": "Poverty"
+          }
+        },
+        {
+          "id": "b2-u02-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is the situation worse for Amina?",
+          "french": "Trouver un logement est difficile, d'autant plus qu'elle n'a pas de contrat fixe.",
+          "answer": "No stable contract",
+          "options": [
+            "No stable contract",
+            "No car",
+            "No friends"
+          ],
+          "itemId": "dautant-plus-que",
+          "audio": "assets/audio/b2/u02/trouver_un_logement_est_difficile_dautant_plus_quelle_na_pas_de.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Faute à preuves, il est libre.",
+          "answer": "Faute de preuves, il est libre.",
+          "options": [
+            "en",
+            "de",
+            "pour"
+          ],
+          "why": "The phrase is faute de.",
+          "itemId": "faute-de"
+        },
+        {
+          "id": "b2-u02-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il faut du temps pour changer les mentalités.\" What is slow to change?",
+          "answer": "The way people think",
+          "options": [
+            "The law",
+            "The way people think",
+            "The weather"
+          ],
+          "itemId": "les-mentalites"
+        },
+        {
+          "id": "b2-u02-l4-e5",
+          "type": "wordCard",
+          "itemId": "les-mentalites"
+        },
+        {
+          "id": "b2-u02-l4-e6",
+          "type": "shadowing",
+          "french": "Les mentalités",
+          "itemId": "les-mentalites",
+          "audio": "assets/audio/b2/u02/les_mentalites.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e7",
+          "type": "wordCard",
+          "itemId": "evoluer"
+        },
+        {
+          "id": "b2-u02-l4-e8",
+          "type": "wordCard",
+          "itemId": "un-immigre"
+        },
+        {
+          "id": "b2-u02-l4-e9",
+          "type": "shadowing",
+          "french": "Un immigré",
+          "itemId": "un-immigre",
+          "audio": "assets/audio/b2/u02/un_immigre.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e10",
+          "type": "wordCard",
+          "itemId": "sintegrer"
+        },
+        {
+          "id": "b2-u02-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-prejuge"
+        },
+        {
+          "id": "b2-u02-l4-e12",
+          "type": "shadowing",
+          "french": "Un préjugé",
+          "itemId": "un-prejuge",
+          "audio": "assets/audio/b2/u02/un_prejuge.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e13",
+          "type": "wordCard",
+          "itemId": "contrairement-a"
+        },
+        {
+          "id": "b2-u02-l4-e14",
+          "type": "wordCard",
+          "itemId": "la-solidarite"
+        },
+        {
+          "id": "b2-u02-l4-e15",
+          "type": "shadowing",
+          "french": "La solidarité",
+          "itemId": "la-solidarite",
+          "audio": "assets/audio/b2/u02/la_solidarite.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e16",
+          "type": "wordCard",
+          "itemId": "la-retraite"
+        },
+        {
+          "id": "b2-u02-l4-e17",
+          "type": "wordCard",
+          "itemId": "une-generation"
+        },
+        {
+          "id": "b2-u02-l4-e18",
+          "type": "shadowing",
+          "french": "Une génération",
+          "itemId": "une-generation",
+          "audio": "assets/audio/b2/u02/une_generation.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e19",
+          "type": "wordCard",
+          "itemId": "vieillir"
+        },
+        {
+          "id": "b2-u02-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What has changed?",
+          "french": "Dans les années soixante, peu de pères changeaient les bébés. Les choses ont bien évolué.",
+          "answer": "Fathers' role at home",
+          "options": [
+            "Fathers' role at home",
+            "The price of babies' clothes",
+            "The number of children"
+          ],
+          "itemId": "evoluer",
+          "audio": "assets/audio/b2/u02/dans_les_annees_soixante_peu_de_peres_changeaient_les_bebes_les.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Les mentalités": "Attitudes",
+            "Un préjugé": "A prejudice",
+            "S'intégrer": "To fit in",
+            "Vieillir": "To get older",
+            "Contrairement à": "Unlike"
+          }
+        },
+        {
+          "id": "b2-u02-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Les gens du Nord sont froids\", says someone who has never been there. What is it?",
+          "answer": "Un préjugé",
+          "options": [
+            "Une retraite",
+            "Une génération",
+            "Un préjugé"
+          ],
+          "itemId": "un-prejuge"
+        },
+        {
+          "id": "b2-u02-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where do her grandparents come from?",
+          "french": "Mes grands-parents sont des immigrés italiens. Ils sont arrivés ici en 1950.",
+          "answer": "Italy",
+          "options": [
+            "France",
+            "Portugal",
+            "Italy"
+          ],
+          "itemId": "un-immigre",
+          "audio": "assets/audio/b2/u02/mes_grands_parents_sont_des_immigres_italiens_ils_sont_arrives_ici_en.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "After the floods, thousands of people sent food and blankets. What did they show?",
+          "answer": "De la solidarité",
+          "options": [
+            "Des préjugés",
+            "De la solidarité",
+            "De la discrimination"
+          ],
+          "itemId": "la-solidarite"
+        },
+        {
+          "id": "b2-u02-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Évoluer": "rester pareil",
+            "Vieillir": "rajeunir",
+            "S'intégrer": "rester à part",
+            "Un préjugé": "une opinion juste"
+          },
+          "itemId": "sintegrer"
+        },
+        {
+          "id": "b2-u02-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is the old man looking forward to?",
+          "french": "Encore six mois de travail, et je prends ma retraite. Je vais enfin avoir le temps de pêcher !",
+          "answer": "Stopping work",
+          "options": [
+            "A new job",
+            "Stopping work",
+            "His birthday"
+          ],
+          "itemId": "la-retraite",
+          "audio": "assets/audio/b2/u02/encore_six_mois_de_travail_et_je_prends_ma_retraite_je_vais_enfin.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Vieillir",
+            "S'intégrer",
+            "Une génération",
+            "Évoluer"
+          ],
+          "answer": "Une génération",
+          "why": "The others are verbs.",
+          "itemId": "une-generation"
+        },
+        {
+          "id": "b2-u02-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il y a de plus en plus de personnes de plus de soixante-cinq ans.\" What is the country doing?",
+          "answer": "Il vieillit.",
+          "options": [
+            "Il rajeunit.",
+            "Il vieillit.",
+            "Il s'intègre."
+          ],
+          "itemId": "vieillir"
+        },
+        {
+          "id": "b2-u02-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he say about young people?",
+          "french": "Contrairement à ce qu'on entend partout, les jeunes s'intéressent à la politique.",
+          "answer": "They care about politics",
+          "options": [
+            "They care about politics",
+            "They don't vote",
+            "They don't care about politics"
+          ],
+          "itemId": "contrairement-a",
+          "audio": "assets/audio/b2/u02/contrairement_a_ce_quon_entend_partout_les_jeunes_sinteressent_a_la.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e30",
+          "type": "fillGap",
+          "prompt": "Contrairement ___ mon père, je n'aime pas le football.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "que"
+          ],
+          "itemId": "contrairement-a"
+        },
+        {
+          "id": "b2-u02-l4-e31",
+          "type": "buildSentence",
+          "english": "Attitudes have evolved from one generation to the next.",
+          "tiles": [
+            "mentalités",
+            "ont",
+            "l'autre",
+            "d'une",
+            "évolué",
+            "à",
+            "les",
+            "génération"
+          ],
+          "answer": "Les mentalités ont évolué d'une génération à l'autre.",
+          "itemId": "evoluer"
+        },
+        {
+          "id": "b2-u02-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle s'est bien intégré dans son équipe.",
+          "answer": "Elle s'est bien intégrée dans son équipe.",
+          "options": [
+            "intégrés",
+            "intégrer",
+            "intégrée"
+          ],
+          "why": "Elle: intégrée, with an extra e. It sounds the same.",
+          "itemId": "sintegrer"
+        },
+        {
+          "id": "b2-u02-l4-e33",
+          "type": "fillGap",
+          "prompt": "Ma grand-mère a pris sa ___ en 1995.",
+          "answer": "retraite",
+          "options": [
+            "retraite",
+            "solidarité",
+            "génération"
+          ],
+          "itemId": "la-retraite"
+        },
+        {
+          "id": "b2-u02-l4-e34",
+          "type": "translate",
+          "english": "She has no prejudices.",
+          "answer": "Elle n'a pas de préjugés.",
+          "alsoCorrect": [
+            "Elle n'a aucun préjugé."
+          ],
+          "itemId": "un-prejuge"
+        },
+        {
+          "id": "b2-u02-l4-e35",
+          "type": "buildSentence",
+          "english": "Solidarity between generations is more important than ever.",
+          "tiles": [
+            "importante",
+            "que",
+            "entre",
+            "jamais",
+            "plus",
+            "solidarité",
+            "les",
+            "est",
+            "générations",
+            "la"
+          ],
+          "answer": "La solidarité entre les générations est plus importante que jamais.",
+          "itemId": "la-solidarite"
+        },
+        {
+          "id": "b2-u02-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "La population vieilli rapidement.",
+          "answer": "La population vieillit rapidement.",
+          "options": [
+            "vieillir",
+            "vieillit",
+            "vieillis"
+          ],
+          "why": "Like finir: elle vieillit. It sounds the same.",
+          "itemId": "vieillir"
+        },
+        {
+          "id": "b2-u02-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il faut changer les ___, pas seulement la loi.",
+          "answer": "mentalités",
+          "options": [
+            "mentalités",
+            "immigrés",
+            "retraites"
+          ],
+          "itemId": "les-mentalites"
+        },
+        {
+          "id": "b2-u02-l4-e38",
+          "type": "buildSentence",
+          "english": "This town has always welcomed immigrants.",
+          "tiles": [
+            "ville",
+            "toujours",
+            "immigrés",
+            "des",
+            "accueilli",
+            "cette",
+            "a"
+          ],
+          "answer": "Cette ville a toujours accueilli des immigrés.",
+          "itemId": "un-immigre"
+        },
+        {
+          "id": "b2-u02-l4-e39",
+          "type": "translate",
+          "english": "It's a question of generation.",
+          "answer": "C'est une question de génération.",
+          "itemId": "une-generation"
+        },
+        {
+          "id": "b2-u02-l4-e40",
+          "type": "dictation",
+          "answer": "On ne voit pas ses propres préjugés.",
+          "itemId": "un-prejuge",
+          "audio": "assets/audio/b2/u02/on_ne_voit_pas_ses_propres_prejuges.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les mentalités évoluent plus vite qu'avant.",
+          "itemId": "les-mentalites",
+          "audio": "assets/audio/b2/u02/les_mentalites_evoluent_plus_vite_quavant.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e42",
+          "type": "sayIt",
+          "english": "He retired at sixty.",
+          "answer": "Il a pris sa retraite à soixante ans.",
+          "itemId": "la-retraite"
+        },
+        {
+          "id": "b2-u02-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La solidarité, ça commence dans l'escalier.",
+          "itemId": "la-solidarite",
+          "audio": "assets/audio/b2/u02/la_solidarite_ca_commence_dans_lescalier.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e44",
+          "type": "sayIt",
+          "english": "He fitted in quickly.",
+          "answer": "Il s'est vite intégré.",
+          "alsoCorrect": [
+            "Il s'est intégré rapidement.",
+            "Il s'est intégré vite."
+          ],
+          "itemId": "sintegrer"
+        },
+        {
+          "id": "b2-u02-l4-e45",
+          "type": "sayIt",
+          "english": "Unlike him, I vote.",
+          "answer": "Contrairement à lui, je vote.",
+          "alsoCorrect": [
+            "Contrairement à lui, moi, je vote."
+          ],
+          "itemId": "contrairement-a"
+        },
+        {
+          "id": "b2-u02-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Chaque génération critique la suivante.",
+          "itemId": "une-generation",
+          "audio": "assets/audio/b2/u02/chaque_generation_critique_la_suivante.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e47",
+          "type": "sayIt",
+          "english": "The population is getting older.",
+          "answer": "La population vieillit.",
+          "alsoCorrect": [
+            "La population est en train de vieillir."
+          ],
+          "itemId": "vieillir"
+        },
+        {
+          "id": "b2-u02-l4-e48",
+          "type": "sayIt",
+          "english": "What has changed in your country between your grandparents' generation and yours?",
+          "answer": "Contrairement à mes grands-parents… Les mentalités ont…",
+          "itemId": "evoluer"
+        },
+        {
+          "id": "b2-u02-l4-e49",
+          "type": "dictation",
+          "answer": "Mes parents sont des immigrés.",
+          "itemId": "un-immigre",
+          "audio": "assets/audio/b2/u02/mes_parents_sont_des_immigres.mp3"
+        },
+        {
+          "id": "b2-u02-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Vieillir, c'est ennuyeux, mais c'est le seul moyen de vivre longtemps.\" What tone is this?",
+          "answer": "Humour",
+          "options": [
+            "Fear",
+            "Humour",
+            "Anger"
+          ],
+          "itemId": "vieillir"
+        },
+        {
+          "id": "b2-u02-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Les mentalités": "Attitudes",
+            "Évoluer": "To change over time",
+            "S'intégrer": "To fit in",
+            "Un préjugé": "A prejudice",
+            "Contrairement à": "Unlike",
+            "La solidarité": "Solidarity",
+            "La retraite": "Retirement",
+            "Une génération": "A generation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u02-l5",
+      "title": "The petition",
+      "outcome": "You can explain a cause, answer doubts and win someone over.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u02-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "L'égalité": "Equality",
+            "Un droit": "A right",
+            "La liberté": "Freedom",
+            "Un citoyen": "A citizen",
+            "Une injustice": "An injustice",
+            "Le logement": "Housing",
+            "Une aide": "A benefit, help",
+            "La retraite": "Retirement"
+          }
+        },
+        {
+          "id": "b2-u02-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame Ferrand think of petitions?",
+          "french": "Une pétition, ça ne change rien. J'en ai signé vingt dans ma vie, pour rien !",
+          "answer": "They're useless",
+          "options": [
+            "They're illegal",
+            "They work",
+            "They're useless"
+          ],
+          "itemId": "une-petition",
+          "audio": "assets/audio/b2/u02/une_petition_ca_ne_change_rien_jen_ai_signe_vingt_dans_ma_vie_pour.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e3",
+          "type": "buildSentence",
+          "english": "For lack of money, the town wants to close the library.",
+          "tiles": [
+            "fermer",
+            "la",
+            "ville",
+            "la",
+            "faute",
+            "d'argent",
+            "bibliothèque",
+            "veut"
+          ],
+          "answer": "Faute d'argent, la ville veut fermer la bibliothèque.",
+          "alsoCorrect": [
+            "La ville veut fermer la bibliothèque, faute d'argent."
+          ],
+          "itemId": "faute-de"
+        },
+        {
+          "id": "b2-u02-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les habitants manifeste devant la mairie.",
+          "answer": "Les habitants manifestent devant la mairie.",
+          "options": [
+            "manifestent",
+            "manifesté",
+            "manifestes"
+          ],
+          "why": "Several people: ils manifestent. It sounds the same.",
+          "itemId": "manifester"
+        },
+        {
+          "id": "b2-u02-l5-e5",
+          "type": "fillGap",
+          "prompt": "Contrairement ___ ce qu'on dit, les jeunes lisent.",
+          "answer": "à",
+          "options": [
+            "à",
+            "par",
+            "de"
+          ],
+          "itemId": "contrairement-a"
+        },
+        {
+          "id": "b2-u02-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She says \"Je n'ai pas les moyens d'acheter des livres.\" How does that help you?",
+          "answer": "She needs a free library",
+          "options": [
+            "She hates books",
+            "She needs a free library",
+            "She'll buy one"
+          ],
+          "itemId": "avoir-les-moyens"
+        },
+        {
+          "id": "b2-u02-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Voter": "To vote",
+            "Élire": "To elect",
+            "Manifester": "To protest",
+            "Lutter contre": "To fight against",
+            "Dénoncer": "To speak out against",
+            "Revendiquer": "To demand, to claim",
+            "Évoluer": "To change over time"
+          }
+        },
+        {
+          "id": "b2-u02-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Who uses the library most?",
+          "french": "Ce sont surtout les étudiants sans logement calme, et les retraités du quartier.",
+          "answer": "Students and retired people",
+          "options": [
+            "Students and retired people",
+            "Business people",
+            "Tourists"
+          ],
+          "itemId": "le-logement",
+          "audio": "assets/audio/b2/u02/ce_sont_surtout_les_etudiants_sans_logement_calme_et_les_retraites_du.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e9",
+          "type": "fillGap",
+          "prompt": "C'est triste, d'autant plus ___ c'est la seule du quartier.",
+          "answer": "que",
+          "options": [
+            "à",
+            "que",
+            "de"
+          ],
+          "itemId": "dautant-plus-que"
+        },
+        {
+          "id": "b2-u02-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Faute de place,": "on refuse du monde.",
+            "Les uns lisent,": "tandis que les autres travaillent.",
+            "La fermeture": "entraînera des problèmes."
+          },
+          "itemId": "tandis-que"
+        },
+        {
+          "id": "b2-u02-l5-e11",
+          "type": "buildSentence",
+          "english": "Volunteers are ready to open it on Sundays.",
+          "tiles": [
+            "à",
+            "dimanche",
+            "bénévoles",
+            "prêts",
+            "des",
+            "le",
+            "sont",
+            "l'ouvrir"
+          ],
+          "answer": "Des bénévoles sont prêts à l'ouvrir le dimanche.",
+          "alsoCorrect": [
+            "Le dimanche, des bénévoles sont prêts à l'ouvrir."
+          ],
+          "itemId": "un-benevole"
+        },
+        {
+          "id": "b2-u02-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Nous luttons contre cet fermeture.",
+          "answer": "Nous luttons contre cette fermeture.",
+          "options": [
+            "ces",
+            "cette",
+            "ce"
+          ],
+          "why": "Fermeture is feminine: cette.",
+          "itemId": "lutter-contre"
+        },
+        {
+          "id": "b2-u02-l5-e13",
+          "type": "translate",
+          "english": "It's a right, not a luxury.",
+          "answer": "C'est un droit, pas un luxe.",
+          "itemId": "un-droit"
+        },
+        {
+          "id": "b2-u02-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does she remember?",
+          "french": "Quand mes parents, des immigrés, sont arrivés, c'est ici qu'ils ont appris à lire le français.",
+          "answer": "Her parents learnt to read here",
+          "options": [
+            "Her parents learnt to read here",
+            "She was born here",
+            "Her parents built it"
+          ],
+          "itemId": "un-immigre",
+          "audio": "assets/audio/b2/u02/quand_mes_parents_des_immigres_sont_arrives_cest_ici_quils_ont_appris.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Les conséquences seront lourdes\", you say. What do you mean?",
+          "answer": "The effects will be serious",
+          "options": [
+            "It will be quick",
+            "The books are heavy",
+            "The effects will be serious"
+          ],
+          "itemId": "une-consequence"
+        },
+        {
+          "id": "b2-u02-l5-e16",
+          "type": "fillGap",
+          "prompt": "Fermer un lieu gratuit, c'est créer une ___ de plus.",
+          "answer": "injustice",
+          "options": [
+            "aide",
+            "liberté",
+            "injustice"
+          ],
+          "itemId": "une-injustice"
+        },
+        {
+          "id": "b2-u02-l5-e17",
+          "type": "buildSentence",
+          "english": "This place helps newcomers to fit in.",
+          "tiles": [
+            "aide",
+            "lieu",
+            "s'intégrer",
+            "à",
+            "nouveaux",
+            "ce",
+            "les"
+          ],
+          "answer": "Ce lieu aide les nouveaux à s'intégrer.",
+          "itemId": "sintegrer"
+        },
+        {
+          "id": "b2-u02-l5-e18",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un loyer": "ce qu'on paie chaque mois",
+            "Un préjugé": "une idée toute faite",
+            "Un sans-abri": "une personne sans logement"
+          },
+          "itemId": "un-prejuge"
+        },
+        {
+          "id": "b2-u02-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Le chômage et la pauvreté entraîne la violence.",
+          "answer": "Le chômage et la pauvreté entraînent la violence.",
+          "options": [
+            "entraînent",
+            "entraînes",
+            "entraîné"
+          ],
+          "why": "Two causes: ils entraînent. It sounds the same.",
+          "itemId": "entrainer"
+        },
+        {
+          "id": "b2-u02-l5-e20",
+          "type": "translate",
+          "english": "We elected this mayor to change things. (use nous)",
+          "answer": "Nous avons élu ce maire pour changer les choses.",
+          "alsoCorrect": [
+            "Nous avons élu cette maire pour changer les choses."
+          ],
+          "itemId": "elire"
+        },
+        {
+          "id": "b2-u02-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is Madame Ferrand's last doubt?",
+          "french": "D'accord, mais s'engager, ça prend du temps, et moi, je n'en ai pas.",
+          "answer": "She has no time",
+          "options": [
+            "She has no pen",
+            "She has no time",
+            "She doesn't live here"
+          ],
+          "itemId": "sengager",
+          "audio": "assets/audio/b2/u02/daccord_mais_sengager_ca_prend_du_temps_et_moi_je_nen_ai_pas.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e22",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "La liberté": "d'expression",
+            "Les élections": "du mois de mai",
+            "Prendre": "sa retraite",
+            "Changer": "les mentalités"
+          },
+          "itemId": "une-election"
+        },
+        {
+          "id": "b2-u02-l5-e23",
+          "type": "fillGap",
+          "prompt": "Il suffit d'une signature : chaque ___ compte.",
+          "answer": "citoyen",
+          "options": [
+            "loyer",
+            "citoyen",
+            "préjugé"
+          ],
+          "itemId": "un-citoyen"
+        },
+        {
+          "id": "b2-u02-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "La solidarité",
+            "Un loyer",
+            "Une aide",
+            "Une retraite"
+          ],
+          "answer": "La solidarité",
+          "why": "The others are sums of money.",
+          "itemId": "la-solidarite"
+        },
+        {
+          "id": "b2-u02-l5-e25",
+          "type": "buildSentence",
+          "english": "Different generations meet here every day.",
+          "tiles": [
+            "différentes",
+            "ici",
+            "les",
+            "tous",
+            "se",
+            "générations",
+            "rencontrent",
+            "jours"
+          ],
+          "answer": "Différentes générations se rencontrent ici tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, différentes générations se rencontrent ici."
+          ],
+          "itemId": "une-generation"
+        },
+        {
+          "id": "b2-u02-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai été victime de vos arguments\", she laughs, pen in hand. What is she going to do?",
+          "answer": "Sign",
+          "options": [
+            "Sign",
+            "Leave",
+            "Call the police"
+          ],
+          "itemId": "etre-victime-de"
+        },
+        {
+          "id": "b2-u02-l5-e27",
+          "type": "dictation",
+          "answer": "La discrimination et la pauvreté vont souvent ensemble.",
+          "itemId": "la-pauvrete",
+          "audio": "assets/audio/b2/u02/la_discrimination_et_la_pauvrete_vont_souvent_ensemble.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Notre association existe depuis vingt ans.",
+          "itemId": "une-association",
+          "audio": "assets/audio/b2/u02/notre_association_existe_depuis_vingt_ans.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e29",
+          "type": "sayIt",
+          "english": "The rent has gone up again.",
+          "answer": "Le loyer a encore augmenté.",
+          "itemId": "un-loyer"
+        },
+        {
+          "id": "b2-u02-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les mentalités n'évoluent pas toutes seules.",
+          "itemId": "les-mentalites",
+          "audio": "assets/audio/b2/u02/les_mentalites_nevoluent_pas_toutes_seules.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e31",
+          "type": "sayIt",
+          "english": "It's an injustice, and I'm speaking out against it. (use je la)",
+          "answer": "C'est une injustice, et je la dénonce.",
+          "itemId": "denoncer"
+        },
+        {
+          "id": "b2-u02-l5-e32",
+          "type": "sayIt",
+          "english": "I've always voted.",
+          "answer": "J'ai toujours voté.",
+          "itemId": "voter"
+        },
+        {
+          "id": "b2-u02-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La liberté et l'égalité ne sont pas des mots vides.",
+          "itemId": "la-liberte",
+          "audio": "assets/audio/b2/u02/la_liberte_et_legalite_ne_sont_pas_des_mots_vides.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e34",
+          "type": "sayIt",
+          "english": "There's a protest on Saturday.",
+          "answer": "Il y a une manifestation samedi.",
+          "alsoCorrect": [
+            "Samedi, il y a une manifestation.",
+            "Il y a une manif samedi."
+          ],
+          "itemId": "une-manifestation"
+        },
+        {
+          "id": "b2-u02-l5-e35",
+          "type": "sayIt",
+          "english": "The population is getting older.",
+          "answer": "La population vieillit.",
+          "itemId": "vieillir"
+        },
+        {
+          "id": "b2-u02-l5-e36",
+          "type": "sayIt",
+          "english": "Madame Ferrand has thirty seconds. Convince her to sign.",
+          "answer": "Contrairement à ce qu'on croit… Faute de… D'autant plus que…",
+          "itemId": "revendiquer"
+        },
+        {
+          "id": "b2-u02-l5-e37",
+          "type": "dictation",
+          "answer": "L'égalité, ça se défend tous les jours.",
+          "itemId": "legalite",
+          "audio": "assets/audio/b2/u02/legalite_ca_se_defend_tous_les_jours.mp3"
+        },
+        {
+          "id": "b2-u02-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "She signs and says \"Et la discrimination, vous avez une pétition aussi ?\" What does she show?",
+          "answer": "She wants to do more",
+          "options": [
+            "She's lost",
+            "She's angry with you",
+            "She wants to do more"
+          ],
+          "itemId": "la-discrimination"
+        },
+        {
+          "id": "b2-u02-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Faute de": "For lack of",
+            "Tandis que": "While, whereas",
+            "D'autant plus que": "All the more so because",
+            "Contrairement à": "Unlike",
+            "Une aide": "A benefit, help",
+            "Un sans-abri": "A homeless person",
+            "S'engager": "To get involved",
+            "La solidarité": "Solidarity"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u02-rp",
+    "title": "The petition",
+    "setting": "A Saturday market. You are collecting signatures to keep the local library open.",
+    "aiRole": "Madame Ferrand, a shopper in a hurry, who thinks petitions never change anything",
+    "learnerGoal": "Stop her politely, explain why the library matters and to whom, answer her doubts, and get her signature.",
+    "openingLine": "Une pétition ? Encore ? Vous savez, ça ne sert à rien. Ils font toujours ce qu'ils veulent.",
+    "targetPhrases": [
+      "Faute de…",
+      "D'autant plus que…",
+      "On se bat pour…",
+      "Contrairement à ce qu'on dit, …",
+      "Il suffit de signer ici."
+    ],
+    "maxTurns": 8
+  }
+}

@@ -1,0 +1,2982 @@
+{
+  "id": "a2-u05",
+  "level": "A2",
+  "number": 5,
+  "title": "Travel & bookings",
+  "summary": "Book a ticket and a room, and sort things out when they go wrong.",
+  "goals": [
+    "Buy a train ticket, one way or return",
+    "Book a hotel room and check in",
+    "Ask politely if something is possible",
+    "Say that something is broken, lost or late",
+    "Ask for information at a station or an airport"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u05-l1",
+      "title": "A return ticket, please",
+      "topic": "At the station",
+      "outcome": "You can buy a train ticket and find your train.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-billet",
+          "type": "word",
+          "french": "Un billet",
+          "english": "A ticket",
+          "pronunciation": "uhn bee-YAY",
+          "audio": "assets/audio/a2/u05/un_billet.mp3",
+          "note": "For a train, a plane or a concert. For the bus or the metro: un ticket.",
+          "exampleFrench": "Un billet pour Lyon, s'il vous plaît.",
+          "exampleEnglish": "A ticket to Lyon, please."
+        },
+        {
+          "id": "un-aller-simple",
+          "type": "phrase",
+          "french": "Un aller simple",
+          "english": "A one-way ticket",
+          "pronunciation": "uhn na-lay SAN-pluh",
+          "audio": "assets/audio/a2/u05/un_aller_simple.mp3",
+          "note": "Simple here means \"single\".",
+          "exampleFrench": "Un aller simple pour Nice.",
+          "exampleEnglish": "A one-way ticket to Nice."
+        },
+        {
+          "id": "un-aller-retour",
+          "type": "phrase",
+          "french": "Un aller-retour",
+          "english": "A return ticket",
+          "pronunciation": "uhn na-lay ruh-TOOR",
+          "audio": "assets/audio/a2/u05/un_aller_retour.mp3",
+          "note": "There and back. Retour is the way back.",
+          "exampleFrench": "Je voudrais un aller-retour pour Paris.",
+          "exampleEnglish": "I'd like a return ticket to Paris."
+        },
+        {
+          "id": "je-voudrais-reserver",
+          "type": "phrase",
+          "french": "Je voudrais réserver",
+          "english": "I'd like to book",
+          "verb": "réserver",
+          "pronunciation": "zhuh voo-dray ray-zehr-VAY",
+          "audio": "assets/audio/a2/u05/je_voudrais_reserver.mp3",
+          "note": "Je voudrais can go before a verb too, not only before a thing.",
+          "exampleFrench": "Je voudrais réserver deux places.",
+          "exampleEnglish": "I'd like to book two seats."
+        },
+        {
+          "id": "une-place",
+          "type": "word",
+          "french": "Une place",
+          "english": "A seat",
+          "pronunciation": "ewn PLASS",
+          "audio": "assets/audio/a2/u05/une_place.mp3",
+          "note": "In a town, une place is a square.",
+          "exampleFrench": "Il y a une place à côté de toi ?",
+          "exampleEnglish": "Is there a seat next to you?"
+        },
+        {
+          "id": "le-quai",
+          "type": "word",
+          "french": "Le quai",
+          "english": "The platform",
+          "pronunciation": "luh KAY",
+          "audio": "assets/audio/a2/u05/le_quai.mp3",
+          "note": "It sounds like \"kay\". The signs also say voie, the track.",
+          "exampleFrench": "Le train est au quai numéro trois.",
+          "exampleEnglish": "The train is at platform three."
+        },
+        {
+          "id": "direct",
+          "type": "word",
+          "french": "Direct",
+          "english": "Direct / Non-stop",
+          "pronunciation": "dee-REKT",
+          "audio": "assets/audio/a2/u05/direct.mp3",
+          "note": "You hear the c and the t.",
+          "exampleFrench": "C'est un train direct ?",
+          "exampleEnglish": "Is it a direct train?"
+        },
+        {
+          "id": "je-dois-changer",
+          "type": "phrase",
+          "french": "Je dois changer",
+          "english": "I have to change",
+          "verb": "changer",
+          "pronunciation": "zhuh dwah shahn-ZHAY",
+          "audio": "assets/audio/a2/u05/je_dois_changer.mp3",
+          "note": "To change trains is changer de train, with de and no le.",
+          "exampleFrench": "Je dois changer de train à Lyon.",
+          "exampleEnglish": "I have to change trains in Lyon."
+        },
+        {
+          "id": "ca-dure",
+          "type": "phrase",
+          "french": "Ça dure…",
+          "english": "It lasts… / It takes…",
+          "verb": "durer",
+          "pronunciation": "sah DEWR",
+          "audio": "assets/audio/a2/u05/ca_dure.mp3",
+          "note": "For a trip, a film or a lesson. From durer.",
+          "exampleFrench": "Le voyage dure deux heures.",
+          "exampleEnglish": "The trip takes two hours."
+        },
+        {
+          "id": "le-numero",
+          "type": "word",
+          "french": "Le numéro",
+          "english": "The number",
+          "pronunciation": "luh new-may-ROH",
+          "audio": "assets/audio/a2/u05/le_numero.mp3",
+          "note": "For a seat, a platform or a phone. To count, use un nombre.",
+          "exampleFrench": "C'est la place numéro douze.",
+          "exampleEnglish": "It's seat number twelve."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u05-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai besoin de…": "I need…",
+            "Un rendez-vous": "An appointment",
+            "Le train": "The train",
+            "En retard": "Late",
+            "Ça va mieux": "I'm feeling better",
+            "Vite": "Quickly"
+          }
+        },
+        {
+          "id": "a2-u05-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she need?",
+          "french": "J'ai besoin de me reposer.",
+          "answer": "Rest",
+          "options": [
+            "Some water",
+            "Rest",
+            "A doctor"
+          ],
+          "itemId": "jai-besoin-de",
+          "audio": "assets/audio/a2/u05/jai_besoin_de_me_reposer.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e3",
+          "type": "fillGap",
+          "prompt": "Elle est allée ___ urgences.",
+          "answer": "aux",
+          "options": [
+            "au",
+            "aux",
+            "à la"
+          ],
+          "itemId": "les-urgences"
+        },
+        {
+          "id": "a2-u05-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you go to Lyon on Friday and come back on Sunday. What do you buy?",
+          "answer": "Un aller-retour",
+          "options": [
+            "Un aller-retour",
+            "Un aller simple"
+          ],
+          "itemId": "un-aller-retour"
+        },
+        {
+          "id": "a2-u05-l1-e5",
+          "type": "wordCard",
+          "itemId": "un-billet"
+        },
+        {
+          "id": "a2-u05-l1-e6",
+          "type": "shadowing",
+          "french": "Un billet",
+          "itemId": "un-billet",
+          "audio": "assets/audio/a2/u05/un_billet.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-aller-simple"
+        },
+        {
+          "id": "a2-u05-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-aller-retour"
+        },
+        {
+          "id": "a2-u05-l1-e9",
+          "type": "shadowing",
+          "french": "Un aller-retour",
+          "itemId": "un-aller-retour",
+          "audio": "assets/audio/a2/u05/un_aller_retour.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e10",
+          "type": "wordCard",
+          "itemId": "je-voudrais-reserver"
+        },
+        {
+          "id": "a2-u05-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-place"
+        },
+        {
+          "id": "a2-u05-l1-e12",
+          "type": "shadowing",
+          "french": "Une place",
+          "itemId": "une-place",
+          "audio": "assets/audio/a2/u05/une_place.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e13",
+          "type": "wordCard",
+          "itemId": "le-quai"
+        },
+        {
+          "id": "a2-u05-l1-e14",
+          "type": "wordCard",
+          "itemId": "direct"
+        },
+        {
+          "id": "a2-u05-l1-e15",
+          "type": "wordCard",
+          "itemId": "je-dois-changer"
+        },
+        {
+          "id": "a2-u05-l1-e16",
+          "type": "shadowing",
+          "french": "Je dois changer",
+          "itemId": "je-dois-changer",
+          "audio": "assets/audio/a2/u05/je_dois_changer.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e17",
+          "type": "wordCard",
+          "itemId": "ca-dure"
+        },
+        {
+          "id": "a2-u05-l1-e18",
+          "type": "wordCard",
+          "itemId": "le-numero"
+        },
+        {
+          "id": "a2-u05-l1-e19",
+          "type": "shadowing",
+          "french": "Le numéro",
+          "itemId": "le-numero",
+          "audio": "assets/audio/a2/u05/le_numero.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he want?",
+          "french": "Un aller simple pour Marseille, s'il vous plaît.",
+          "answer": "A one-way ticket",
+          "options": [
+            "A return ticket",
+            "Two tickets",
+            "A one-way ticket"
+          ],
+          "itemId": "un-aller-simple",
+          "audio": "assets/audio/a2/u05/un_aller_simple_pour_marseille_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un billet": "A ticket",
+            "Une place": "A seat",
+            "Le quai": "The platform",
+            "Un aller-retour": "A return ticket",
+            "Le numéro": "The number"
+          }
+        },
+        {
+          "id": "a2-u05-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You don't want to change trains. What do you ask?",
+          "answer": "C'est un train direct ?",
+          "options": [
+            "C'est un train cher ?",
+            "C'est un train direct ?",
+            "C'est un train de nuit ?"
+          ],
+          "itemId": "direct"
+        },
+        {
+          "id": "a2-u05-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where is the train?",
+          "french": "Le train pour Paris est au quai numéro cinq.",
+          "answer": "Platform five",
+          "options": [
+            "Platform seven",
+            "Platform two",
+            "Platform five"
+          ],
+          "itemId": "le-quai",
+          "audio": "assets/audio/a2/u05/le_train_pour_paris_est_au_quai_numero_cinq.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je dois changer à Lyon.\" What happens in Lyon?",
+          "answer": "You take another train",
+          "options": [
+            "You sleep there",
+            "You take another train",
+            "You arrive"
+          ],
+          "itemId": "je-dois-changer"
+        },
+        {
+          "id": "a2-u05-l1-e25",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Ça dure combien de temps ?": "Trois heures.",
+            "C'est quel quai ?": "Le numéro deux.",
+            "Il est direct ?": "Non, vous devez changer."
+          },
+          "itemId": "ca-dure"
+        },
+        {
+          "id": "a2-u05-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she want to do?",
+          "french": "Bonjour, je voudrais réserver deux billets.",
+          "answer": "Book two tickets",
+          "options": [
+            "Look for two tickets",
+            "Change two tickets",
+            "Book two tickets"
+          ],
+          "itemId": "je-voudrais-reserver",
+          "audio": "assets/audio/a2/u05/bonjour_je_voudrais_reserver_deux_billets.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un billet",
+            "Direct",
+            "Un aller simple",
+            "Un aller-retour"
+          ],
+          "answer": "Direct",
+          "why": "The others are things you buy.",
+          "itemId": "un-billet"
+        },
+        {
+          "id": "a2-u05-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'y a plus de place.\" What do you know?",
+          "answer": "The train is full",
+          "options": [
+            "The train is empty",
+            "The train is late",
+            "The train is full"
+          ],
+          "itemId": "une-place"
+        },
+        {
+          "id": "a2-u05-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "How long is the film?",
+          "french": "Le film dure deux heures.",
+          "answer": "Two hours",
+          "options": [
+            "Two hours",
+            "Twelve hours",
+            "Ten hours"
+          ],
+          "itemId": "ca-dure",
+          "audio": "assets/audio/a2/u05/le_film_dure_deux_heures.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e30",
+          "type": "fillGap",
+          "prompt": "Un ___ pour Dakar, s'il vous plaît. Je ne rentre pas.",
+          "answer": "aller simple",
+          "options": [
+            "aller simple",
+            "aller-retour",
+            "quai"
+          ],
+          "itemId": "un-aller-simple"
+        },
+        {
+          "id": "a2-u05-l1-e31",
+          "type": "buildSentence",
+          "english": "I'd like to book a return ticket.",
+          "tiles": [
+            "je",
+            "un",
+            "voudrais",
+            "aller-retour",
+            "réserver"
+          ],
+          "answer": "Je voudrais réserver un aller-retour.",
+          "itemId": "je-voudrais-reserver"
+        },
+        {
+          "id": "a2-u05-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je dois changer du train à Lyon.",
+          "answer": "Je dois changer de train à Lyon.",
+          "options": [
+            "des",
+            "le",
+            "de"
+          ],
+          "why": "To change trains is changer de train: only de.",
+          "itemId": "je-dois-changer"
+        },
+        {
+          "id": "a2-u05-l1-e33",
+          "type": "fillGap",
+          "prompt": "Le voyage ___ trois heures.",
+          "answer": "dure",
+          "options": [
+            "arrive",
+            "dure",
+            "part"
+          ],
+          "itemId": "ca-dure"
+        },
+        {
+          "id": "a2-u05-l1-e34",
+          "type": "translate",
+          "english": "A ticket to Paris, please.",
+          "answer": "Un billet pour Paris, s'il vous plaît.",
+          "alsoCorrect": [
+            "Un aller simple pour Paris, s'il vous plaît.",
+            "Un billet pour Paris, s'il te plaît."
+          ],
+          "itemId": "un-billet"
+        },
+        {
+          "id": "a2-u05-l1-e35",
+          "type": "buildSentence",
+          "english": "The train leaves from platform number four.",
+          "tiles": [
+            "du",
+            "quatre",
+            "quai",
+            "part",
+            "le",
+            "train",
+            "numéro"
+          ],
+          "answer": "Le train part du quai numéro quatre.",
+          "itemId": "le-quai"
+        },
+        {
+          "id": "a2-u05-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais réserve une place.",
+          "answer": "Je voudrais réserver une place.",
+          "options": [
+            "réserver",
+            "réservé",
+            "réservez"
+          ],
+          "why": "After je voudrais, the verb stays whole: réserver.",
+          "itemId": "une-place"
+        },
+        {
+          "id": "a2-u05-l1-e37",
+          "type": "fillGap",
+          "prompt": "C'est la place ___ vingt-deux.",
+          "answer": "numéro",
+          "options": [
+            "numéro",
+            "quai",
+            "combien"
+          ],
+          "itemId": "le-numero"
+        },
+        {
+          "id": "a2-u05-l1-e38",
+          "type": "buildSentence",
+          "english": "Is there a direct train for Marseille?",
+          "tiles": [
+            "train",
+            "est-ce",
+            "y",
+            "qu'il",
+            "Marseille",
+            "pour",
+            "direct",
+            "a",
+            "un"
+          ],
+          "answer": "Est-ce qu'il y a un train direct pour Marseille ?",
+          "itemId": "direct"
+        },
+        {
+          "id": "a2-u05-l1-e39",
+          "type": "translate",
+          "english": "A return ticket, please.",
+          "answer": "Un aller-retour, s'il vous plaît.",
+          "itemId": "un-aller-retour"
+        },
+        {
+          "id": "a2-u05-l1-e40",
+          "type": "dictation",
+          "answer": "C'est un train direct ?",
+          "itemId": "direct",
+          "audio": "assets/audio/a2/u05/cest_un_train_direct.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais un aller-retour pour Lyon.",
+          "itemId": "un-aller-retour",
+          "audio": "assets/audio/a2/u05/je_voudrais_un_aller_retour_pour_lyon.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e42",
+          "type": "sayIt",
+          "english": "I'd like to book.",
+          "answer": "Je voudrais réserver.",
+          "itemId": "je-voudrais-reserver"
+        },
+        {
+          "id": "a2-u05-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je dois changer de train à Lyon.",
+          "itemId": "je-dois-changer",
+          "audio": "assets/audio/a2/u05/je_dois_changer_de_train_a_lyon.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e44",
+          "type": "sayIt",
+          "english": "A one-way ticket, please.",
+          "answer": "Un aller simple, s'il vous plaît.",
+          "itemId": "un-aller-simple"
+        },
+        {
+          "id": "a2-u05-l1-e45",
+          "type": "sayIt",
+          "english": "What platform is it?",
+          "answer": "C'est quel quai ?",
+          "alsoCorrect": [
+            "C'est à quel quai ?",
+            "Quel quai ?"
+          ],
+          "itemId": "le-quai"
+        },
+        {
+          "id": "a2-u05-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est la place numéro sept.",
+          "itemId": "le-numero",
+          "audio": "assets/audio/a2/u05/cest_la_place_numero_sept.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e47",
+          "type": "sayIt",
+          "english": "Is there a seat?",
+          "answer": "Il y a une place ?",
+          "alsoCorrect": [
+            "Est-ce qu'il y a une place ?"
+          ],
+          "itemId": "une-place"
+        },
+        {
+          "id": "a2-u05-l1-e48",
+          "type": "sayIt",
+          "english": "Buy a ticket: say where you are going, and when.",
+          "answer": "Je voudrais un billet pour… …",
+          "itemId": "un-billet"
+        },
+        {
+          "id": "a2-u05-l1-e49",
+          "type": "dictation",
+          "answer": "Le voyage dure longtemps.",
+          "itemId": "ca-dure",
+          "audio": "assets/audio/a2/u05/le_voyage_dure_longtemps.mp3"
+        },
+        {
+          "id": "a2-u05-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Votre numéro de téléphone ?\" What do you give?",
+          "answer": "Your phone number",
+          "options": [
+            "Your seat number",
+            "Your ticket",
+            "Your phone number"
+          ],
+          "itemId": "le-numero"
+        },
+        {
+          "id": "a2-u05-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un billet": "A ticket",
+            "Un aller simple": "A one-way ticket",
+            "Un aller-retour": "A return ticket",
+            "Une place": "A seat",
+            "Le quai": "The platform",
+            "Je dois changer": "I have to change",
+            "Direct": "Non-stop",
+            "Je voudrais réserver": "I'd like to book"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u05-l2",
+      "title": "A room for two nights",
+      "topic": "At the hotel",
+      "outcome": "You can book a room and check in.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-reservation",
+          "type": "word",
+          "french": "Une réservation",
+          "english": "A booking",
+          "pronunciation": "ewn ray-zehr-va-SYOHN",
+          "audio": "assets/audio/a2/u05/une_reservation.mp3",
+          "note": "The verb is réserver.",
+          "exampleFrench": "J'ai une réservation pour ce soir.",
+          "exampleEnglish": "I have a booking for tonight."
+        },
+        {
+          "id": "au-nom-de",
+          "type": "phrase",
+          "french": "Au nom de…",
+          "english": "In the name of…",
+          "pronunciation": "oh NOHN duh",
+          "audio": "assets/audio/a2/u05/au_nom_de.mp3",
+          "note": "Le nom is your family name. Le prénom is your first name.",
+          "exampleFrench": "C'est au nom de Koné.",
+          "exampleEnglish": "It's in the name of Koné."
+        },
+        {
+          "id": "complet",
+          "type": "word",
+          "french": "Complet",
+          "english": "Full / Fully booked",
+          "pronunciation": "kohn-PLAY",
+          "audio": "assets/audio/a2/u05/complet.mp3",
+          "note": "For a hotel, a train or a concert. With a feminine word: complète.",
+          "exampleFrench": "Désolé, l'hôtel est complet.",
+          "exampleEnglish": "Sorry, the hotel is full."
+        },
+        {
+          "id": "une-chambre-double",
+          "type": "phrase",
+          "french": "Une chambre double",
+          "english": "A double room",
+          "pronunciation": "ewn shahn-bruh DOO-bluh",
+          "audio": "assets/audio/a2/u05/une_chambre_double.mp3",
+          "note": "For one person: une chambre simple.",
+          "exampleFrench": "Une chambre double pour deux nuits, s'il vous plaît.",
+          "exampleEnglish": "A double room for two nights, please."
+        },
+        {
+          "id": "compris",
+          "type": "word",
+          "french": "Compris",
+          "english": "Included",
+          "pronunciation": "kohn-PREE",
+          "audio": "assets/audio/a2/u05/compris.mp3",
+          "note": "You also know it as \"understood\": j'ai compris.",
+          "exampleFrench": "Le petit-déjeuner est compris ?",
+          "exampleEnglish": "Is breakfast included?"
+        },
+        {
+          "id": "lascenseur",
+          "type": "word",
+          "french": "L'ascenseur",
+          "english": "The lift",
+          "pronunciation": "la-sahn-SUHR",
+          "audio": "assets/audio/a2/u05/lascenseur.mp3",
+          "note": "If there isn't one, you take l'escalier, the stairs.",
+          "exampleFrench": "L'ascenseur est à droite.",
+          "exampleEnglish": "The lift is on the right."
+        },
+        {
+          "id": "un-etage",
+          "type": "word",
+          "french": "Un étage",
+          "english": "A floor",
+          "pronunciation": "uhn nay-TAZH",
+          "audio": "assets/audio/a2/u05/un_etage.mp3",
+          "note": "In France, le premier étage is one floor up. For the others, add -ième: deuxième, troisième.",
+          "exampleFrench": "Votre chambre est au deuxième étage.",
+          "exampleEnglish": "Your room is on the second floor."
+        },
+        {
+          "id": "est-ce-quil-est-possible",
+          "type": "phrase",
+          "french": "Est-ce qu'il est possible de… ?",
+          "english": "Is it possible to…?",
+          "pronunciation": "ess-keel ay poh-SEE-bluh duh",
+          "audio": "assets/audio/a2/u05/est_ce_quil_est_possible_de.mp3",
+          "note": "A polite way to ask for almost anything. A whole verb follows.",
+          "exampleFrench": "Est-ce qu'il est possible de payer par carte ?",
+          "exampleEnglish": "Is it possible to pay by card?"
+        },
+        {
+          "id": "une-serviette",
+          "type": "word",
+          "french": "Une serviette",
+          "english": "A towel",
+          "pronunciation": "ewn sehr-VYET",
+          "audio": "assets/audio/a2/u05/une_serviette.mp3",
+          "note": "At the table, the same word means a napkin.",
+          "exampleFrench": "Il n'y a pas de serviette dans la salle de bains.",
+          "exampleEnglish": "There's no towel in the bathroom."
+        },
+        {
+          "id": "une-nuit",
+          "type": "word",
+          "french": "Une nuit",
+          "english": "A night",
+          "pronunciation": "ewn NWEE",
+          "audio": "assets/audio/a2/u05/une_nuit.mp3",
+          "note": "You know it from bonne nuit and minuit.",
+          "exampleFrench": "Je reste trois nuits.",
+          "exampleEnglish": "I'm staying three nights."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u05-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un billet": "A ticket",
+            "Le quai": "The platform",
+            "Une place": "A seat",
+            "Je dois changer": "I have to change",
+            "Un aller-retour": "A return ticket",
+            "Ça dure…": "It takes…"
+          }
+        },
+        {
+          "id": "a2-u05-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How many seats does she want?",
+          "french": "Je voudrais réserver trois places.",
+          "answer": "Three",
+          "options": [
+            "Thirteen",
+            "Two",
+            "Three"
+          ],
+          "itemId": "une-place",
+          "audio": "assets/audio/a2/u05/je_voudrais_reserver_trois_places.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Le film dures deux heures.",
+          "answer": "Le film dure deux heures.",
+          "options": [
+            "durer",
+            "dure",
+            "durez"
+          ],
+          "why": "With one thing, the verb ends in -e: il dure.",
+          "itemId": "ca-dure"
+        },
+        {
+          "id": "a2-u05-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at the front desk, they say \"Désolé, l'hôtel est complet.\" What does it mean?",
+          "answer": "There are no rooms",
+          "options": [
+            "The hotel is closed",
+            "The hotel is expensive",
+            "There are no rooms"
+          ],
+          "itemId": "complet"
+        },
+        {
+          "id": "a2-u05-l2-e5",
+          "type": "wordCard",
+          "itemId": "une-reservation"
+        },
+        {
+          "id": "a2-u05-l2-e6",
+          "type": "shadowing",
+          "french": "Une réservation",
+          "itemId": "une-reservation",
+          "audio": "assets/audio/a2/u05/une_reservation.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e7",
+          "type": "wordCard",
+          "itemId": "au-nom-de"
+        },
+        {
+          "id": "a2-u05-l2-e8",
+          "type": "wordCard",
+          "itemId": "complet"
+        },
+        {
+          "id": "a2-u05-l2-e9",
+          "type": "shadowing",
+          "french": "Complet",
+          "itemId": "complet",
+          "audio": "assets/audio/a2/u05/complet.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e10",
+          "type": "wordCard",
+          "itemId": "une-chambre-double"
+        },
+        {
+          "id": "a2-u05-l2-e11",
+          "type": "wordCard",
+          "itemId": "compris"
+        },
+        {
+          "id": "a2-u05-l2-e12",
+          "type": "shadowing",
+          "french": "Compris",
+          "itemId": "compris",
+          "audio": "assets/audio/a2/u05/compris.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e13",
+          "type": "wordCard",
+          "itemId": "lascenseur"
+        },
+        {
+          "id": "a2-u05-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-etage"
+        },
+        {
+          "id": "a2-u05-l2-e15",
+          "type": "wordCard",
+          "itemId": "est-ce-quil-est-possible"
+        },
+        {
+          "id": "a2-u05-l2-e16",
+          "type": "shadowing",
+          "french": "Est-ce qu'il est possible de… ?",
+          "itemId": "est-ce-quil-est-possible",
+          "audio": "assets/audio/a2/u05/est_ce_quil_est_possible_de.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e17",
+          "type": "wordCard",
+          "itemId": "une-serviette"
+        },
+        {
+          "id": "a2-u05-l2-e18",
+          "type": "wordCard",
+          "itemId": "une-nuit"
+        },
+        {
+          "id": "a2-u05-l2-e19",
+          "type": "shadowing",
+          "french": "Une nuit",
+          "itemId": "une-nuit",
+          "audio": "assets/audio/a2/u05/une_nuit.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What name does she give?",
+          "french": "J'ai une réservation au nom de Diop.",
+          "answer": "Diop",
+          "options": [
+            "Sarr",
+            "Diop",
+            "Koné"
+          ],
+          "itemId": "au-nom-de",
+          "audio": "assets/audio/a2/u05/jai_une_reservation_au_nom_de_diop.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une réservation": "A booking",
+            "L'ascenseur": "The lift",
+            "Un étage": "A floor",
+            "Une serviette": "A towel",
+            "Une nuit": "A night"
+          }
+        },
+        {
+          "id": "a2-u05-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Two people need one room. What do they ask for?",
+          "answer": "Une chambre double",
+          "options": [
+            "Une chambre simple",
+            "Une chambre double",
+            "Une salle de bains"
+          ],
+          "itemId": "une-chambre-double"
+        },
+        {
+          "id": "a2-u05-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Do you pay for breakfast?",
+          "french": "Le petit-déjeuner est compris.",
+          "answer": "No, it's in the price",
+          "options": [
+            "No, it's in the price",
+            "Yes, it costs extra"
+          ],
+          "itemId": "compris",
+          "audio": "assets/audio/a2/u05/le_petit_dejeuner_est_compris.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "You have a big suitcase, and your room is on the fifth floor. What do you take?",
+          "answer": "L'ascenseur",
+          "options": [
+            "La réservation",
+            "L'ascenseur",
+            "La serviette"
+          ],
+          "itemId": "lascenseur"
+        },
+        {
+          "id": "a2-u05-l2-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Payer": "par carte",
+            "Rester": "deux nuits",
+            "Réserver": "une chambre"
+          },
+          "itemId": "une-nuit"
+        },
+        {
+          "id": "a2-u05-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Where is the room?",
+          "french": "C'est au troisième étage.",
+          "answer": "On the third floor",
+          "options": [
+            "On the third floor",
+            "On the thirteenth floor",
+            "On the first floor"
+          ],
+          "itemId": "un-etage",
+          "audio": "assets/audio/a2/u05/cest_au_troisieme_etage.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Compris",
+            "Direct",
+            "Une serviette",
+            "Complet"
+          ],
+          "answer": "Une serviette",
+          "why": "The others describe something.",
+          "itemId": "une-serviette"
+        },
+        {
+          "id": "a2-u05-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "You want to pay by card, and you ask politely.",
+          "answer": "Est-ce qu'il est possible de payer par carte ?",
+          "options": [
+            "Je ne paie jamais par carte.",
+            "Est-ce qu'il est possible de payer par carte ?",
+            "Par carte, c'est trop cher."
+          ],
+          "itemId": "est-ce-quil-est-possible"
+        },
+        {
+          "id": "a2-u05-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Can they have a room?",
+          "french": "Désolé, nous sommes complets.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "complet",
+          "audio": "assets/audio/a2/u05/desole_nous_sommes_complets.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e30",
+          "type": "fillGap",
+          "prompt": "J'ai une réservation ___ nom de Sarr.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à la",
+            "en"
+          ],
+          "itemId": "au-nom-de"
+        },
+        {
+          "id": "a2-u05-l2-e31",
+          "type": "buildSentence",
+          "english": "I'd like a double room for two nights.",
+          "tiles": [
+            "chambre",
+            "double",
+            "nuits",
+            "deux",
+            "voudrais",
+            "pour",
+            "je",
+            "une"
+          ],
+          "answer": "Je voudrais une chambre double pour deux nuits.",
+          "itemId": "une-chambre-double"
+        },
+        {
+          "id": "a2-u05-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "L'hôtel est complète ce soir.",
+          "answer": "L'hôtel est complet ce soir.",
+          "options": [
+            "complets",
+            "complètes",
+            "complet"
+          ],
+          "why": "Hôtel is masculine: complet.",
+          "itemId": "complet"
+        },
+        {
+          "id": "a2-u05-l2-e33",
+          "type": "fillGap",
+          "prompt": "Est-ce qu'il est possible ___ réserver une table ?",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "itemId": "est-ce-quil-est-possible"
+        },
+        {
+          "id": "a2-u05-l2-e34",
+          "type": "translate",
+          "english": "Is breakfast included?",
+          "answer": "Le petit-déjeuner est compris ?",
+          "alsoCorrect": [
+            "Est-ce que le petit-déjeuner est compris ?"
+          ],
+          "itemId": "compris"
+        },
+        {
+          "id": "a2-u05-l2-e35",
+          "type": "buildSentence",
+          "english": "The lift is behind you, on the left.",
+          "tiles": [
+            "est",
+            "l'ascenseur",
+            "gauche",
+            "derrière",
+            "à",
+            "vous"
+          ],
+          "answer": "L'ascenseur est derrière vous, à gauche.",
+          "itemId": "lascenseur"
+        },
+        {
+          "id": "a2-u05-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je reste trois nuit.",
+          "answer": "Je reste trois nuits.",
+          "options": [
+            "nuits",
+            "soir",
+            "nuit"
+          ],
+          "why": "After a number bigger than one, add an s: nuits.",
+          "itemId": "une-nuit"
+        },
+        {
+          "id": "a2-u05-l2-e37",
+          "type": "fillGap",
+          "prompt": "Votre chambre est au quatrième ___.",
+          "answer": "étage",
+          "options": [
+            "ascenseur",
+            "quai",
+            "étage"
+          ],
+          "itemId": "un-etage"
+        },
+        {
+          "id": "a2-u05-l2-e38",
+          "type": "buildSentence",
+          "english": "There is no towel in my room.",
+          "tiles": [
+            "ma",
+            "il",
+            "dans",
+            "chambre",
+            "de",
+            "n'y",
+            "pas",
+            "a",
+            "serviette"
+          ],
+          "answer": "Il n'y a pas de serviette dans ma chambre.",
+          "alsoCorrect": [
+            "Dans ma chambre, il n'y a pas de serviette."
+          ],
+          "itemId": "une-serviette"
+        },
+        {
+          "id": "a2-u05-l2-e39",
+          "type": "translate",
+          "english": "I have a booking.",
+          "answer": "J'ai une réservation.",
+          "alsoCorrect": [
+            "J'ai fait une réservation."
+          ],
+          "itemId": "une-reservation"
+        },
+        {
+          "id": "a2-u05-l2-e40",
+          "type": "dictation",
+          "answer": "Votre réservation est au nom de Koné ?",
+          "itemId": "au-nom-de",
+          "audio": "assets/audio/a2/u05/votre_reservation_est_au_nom_de_kone.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai une réservation pour deux nuits.",
+          "itemId": "une-reservation",
+          "audio": "assets/audio/a2/u05/jai_une_reservation_pour_deux_nuits.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e42",
+          "type": "sayIt",
+          "english": "Is there a lift?",
+          "answer": "Est-ce qu'il y a un ascenseur ?",
+          "alsoCorrect": [
+            "Il y a un ascenseur ?"
+          ],
+          "itemId": "lascenseur"
+        },
+        {
+          "id": "a2-u05-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le petit-déjeuner est compris ?",
+          "itemId": "compris",
+          "audio": "assets/audio/a2/u05/le_petit_dejeuner_est_compris_2.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e44",
+          "type": "sayIt",
+          "english": "A double room, please.",
+          "answer": "Une chambre double, s'il vous plaît.",
+          "itemId": "une-chambre-double"
+        },
+        {
+          "id": "a2-u05-l2-e45",
+          "type": "sayIt",
+          "english": "I'm staying one night.",
+          "answer": "Je reste une nuit.",
+          "itemId": "une-nuit"
+        },
+        {
+          "id": "a2-u05-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Est-ce qu'il est possible de payer demain ?",
+          "itemId": "est-ce-quil-est-possible",
+          "audio": "assets/audio/a2/u05/est_ce_quil_est_possible_de_payer_demain.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e47",
+          "type": "sayIt",
+          "english": "Can I have a towel?",
+          "answer": "Je peux avoir une serviette ?",
+          "alsoCorrect": [
+            "Est-ce que je peux avoir une serviette ?"
+          ],
+          "itemId": "une-serviette"
+        },
+        {
+          "id": "a2-u05-l2-e48",
+          "type": "sayIt",
+          "english": "You arrive at the hotel. Give your name and say how long you are staying.",
+          "answer": "J'ai une réservation au nom de… Je reste…",
+          "itemId": "au-nom-de"
+        },
+        {
+          "id": "a2-u05-l2-e49",
+          "type": "dictation",
+          "answer": "Le restaurant est au premier étage.",
+          "itemId": "un-etage",
+          "audio": "assets/audio/a2/u05/le_restaurant_est_au_premier_etage.mp3"
+        },
+        {
+          "id": "a2-u05-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "You are at a restaurant door. The sign says \"Complet\". What do you do?",
+          "answer": "Look for another restaurant",
+          "options": [
+            "Look for another restaurant",
+            "Go in and sit down",
+            "Come in and pay"
+          ],
+          "itemId": "complet"
+        },
+        {
+          "id": "a2-u05-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une réservation": "A booking",
+            "Complet": "Full",
+            "Compris": "Included",
+            "Une chambre double": "A double room",
+            "L'ascenseur": "The lift",
+            "Un étage": "A floor",
+            "Une serviette": "A towel",
+            "Est-ce qu'il est possible de… ?": "Is it possible to…?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u05-l3",
+      "title": "It doesn't work",
+      "topic": "When things go wrong",
+      "outcome": "You can say what the problem is and ask for help.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jattends",
+          "type": "grammar",
+          "french": "J'attends",
+          "english": "I'm waiting",
+          "verb": "attendre",
+          "pronunciation": "zha-TAHN",
+          "audio": "assets/audio/a2/u05/jattends.mp3",
+          "note": "From attendre. \"Wait for\" needs no extra word: j'attends le bus.",
+          "exampleFrench": "J'attends le train depuis une heure.",
+          "exampleEnglish": "I've been waiting for the train for an hour."
+        },
+        {
+          "id": "vous-attendez",
+          "type": "grammar",
+          "french": "Vous attendez",
+          "english": "You wait / You're waiting",
+          "verb": "attendre",
+          "pronunciation": "voo za-tahn-DAY",
+          "audio": "assets/audio/a2/u05/vous_attendez.mp3",
+          "note": "As an order: Attendez ! Wait!",
+          "exampleFrench": "Vous attendez quelqu'un ?",
+          "exampleEnglish": "Are you waiting for someone?"
+        },
+        {
+          "id": "jai-perdu",
+          "type": "grammar",
+          "french": "J'ai perdu",
+          "english": "I lost / I've lost",
+          "verb": "perdre",
+          "pronunciation": "zhay pehr-DEW",
+          "audio": "assets/audio/a2/u05/jai_perdu.mp3",
+          "note": "From perdre. You know je suis perdu, I'm lost.",
+          "exampleFrench": "J'ai perdu mon billet.",
+          "exampleEnglish": "I've lost my ticket."
+        },
+        {
+          "id": "jai-rate",
+          "type": "grammar",
+          "french": "J'ai raté",
+          "english": "I missed",
+          "verb": "rater",
+          "pronunciation": "zhay ra-TAY",
+          "audio": "assets/audio/a2/u05/jai_rate.mp3",
+          "note": "For a train, a plane, a bus. J'ai manqué means the same.",
+          "exampleFrench": "J'ai raté mon avion !",
+          "exampleEnglish": "I missed my plane!"
+        },
+        {
+          "id": "annule",
+          "type": "word",
+          "french": "Annulé",
+          "english": "Cancelled",
+          "pronunciation": "a-new-LAY",
+          "audio": "assets/audio/a2/u05/annule.mp3",
+          "note": "From annuler. With a feminine word, add an e: annulée.",
+          "exampleFrench": "Le train de midi est annulé.",
+          "exampleEnglish": "The noon train is cancelled."
+        },
+        {
+          "id": "ca-ne-marche-pas",
+          "type": "phrase",
+          "french": "Ça ne marche pas",
+          "english": "It doesn't work",
+          "verb": "marcher",
+          "pronunciation": "sah nuh marsh PAH",
+          "audio": "assets/audio/a2/u05/ca_ne_marche_pas.mp3",
+          "note": "Marcher is to walk, but also to work, for a machine.",
+          "exampleFrench": "La télé ne marche pas.",
+          "exampleEnglish": "The TV doesn't work."
+        },
+        {
+          "id": "un-probleme",
+          "type": "word",
+          "french": "Un problème",
+          "english": "A problem",
+          "pronunciation": "uhn proh-BLEM",
+          "audio": "assets/audio/a2/u05/un_probleme.mp3",
+          "note": "Masculine. Pas de problème ! is \"No problem!\"",
+          "exampleFrench": "Il y a un problème avec ma chambre.",
+          "exampleEnglish": "There's a problem with my room."
+        },
+        {
+          "id": "propre",
+          "type": "word",
+          "french": "Propre",
+          "english": "Clean",
+          "pronunciation": "PRO-pruh",
+          "audio": "assets/audio/a2/u05/propre.mp3",
+          "note": "The same for a masculine and a feminine word.",
+          "exampleFrench": "La chambre est très propre.",
+          "exampleEnglish": "The room is very clean."
+        },
+        {
+          "id": "sale",
+          "type": "word",
+          "french": "Sale",
+          "english": "Dirty",
+          "pronunciation": "sal",
+          "audio": "assets/audio/a2/u05/sale.mp3",
+          "note": "The opposite of propre. The salt is le sel, a different word.",
+          "exampleFrench": "Les serviettes sont sales.",
+          "exampleEnglish": "The towels are dirty."
+        },
+        {
+          "id": "changer-de-chambre",
+          "type": "phrase",
+          "french": "Changer de chambre",
+          "english": "To change rooms",
+          "verb": "changer",
+          "pronunciation": "shahn-zhay duh SHAHN-bruh",
+          "audio": "assets/audio/a2/u05/changer_de_chambre.mp3",
+          "note": "Changer de, without le or la: changer de train, de place, d'avis.",
+          "exampleFrench": "Je voudrais changer de chambre.",
+          "exampleEnglish": "I'd like to change rooms."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u05-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une réservation": "A booking",
+            "Complet": "Full",
+            "Compris": "Included",
+            "Un étage": "A floor",
+            "Une serviette": "A towel",
+            "Le numéro": "The number"
+          }
+        },
+        {
+          "id": "a2-u05-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is there a room?",
+          "french": "Désolé, l'hôtel est complet ce soir.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "complet",
+          "audio": "assets/audio/a2/u05/desole_lhotel_est_complet_ce_soir.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e3",
+          "type": "fillGap",
+          "prompt": "Je reste deux ___ à l'hôtel.",
+          "answer": "nuits",
+          "options": [
+            "fois",
+            "étages",
+            "nuits"
+          ],
+          "itemId": "une-nuit"
+        },
+        {
+          "id": "a2-u05-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you press the button for the lift, and nothing happens. What do you say?",
+          "answer": "Ça ne marche pas.",
+          "options": [
+            "Ça ne marche pas.",
+            "Il est complet.",
+            "C'est délicieux."
+          ],
+          "itemId": "ca-ne-marche-pas"
+        },
+        {
+          "id": "a2-u05-l3-e5",
+          "type": "wordCard",
+          "itemId": "jattends"
+        },
+        {
+          "id": "a2-u05-l3-e6",
+          "type": "shadowing",
+          "french": "J'attends",
+          "itemId": "jattends",
+          "audio": "assets/audio/a2/u05/jattends.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e7",
+          "type": "wordCard",
+          "itemId": "vous-attendez"
+        },
+        {
+          "id": "a2-u05-l3-e8",
+          "type": "wordCard",
+          "itemId": "jai-perdu"
+        },
+        {
+          "id": "a2-u05-l3-e9",
+          "type": "shadowing",
+          "french": "J'ai perdu",
+          "itemId": "jai-perdu",
+          "audio": "assets/audio/a2/u05/jai_perdu.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e10",
+          "type": "wordCard",
+          "itemId": "jai-rate"
+        },
+        {
+          "id": "a2-u05-l3-e11",
+          "type": "wordCard",
+          "itemId": "annule"
+        },
+        {
+          "id": "a2-u05-l3-e12",
+          "type": "shadowing",
+          "french": "Annulé",
+          "itemId": "annule",
+          "audio": "assets/audio/a2/u05/annule.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e13",
+          "type": "wordCard",
+          "itemId": "ca-ne-marche-pas"
+        },
+        {
+          "id": "a2-u05-l3-e14",
+          "type": "wordCard",
+          "itemId": "un-probleme"
+        },
+        {
+          "id": "a2-u05-l3-e15",
+          "type": "shadowing",
+          "french": "Un problème",
+          "itemId": "un-probleme",
+          "audio": "assets/audio/a2/u05/un_probleme.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e16",
+          "type": "wordCard",
+          "itemId": "propre"
+        },
+        {
+          "id": "a2-u05-l3-e17",
+          "type": "wordCard",
+          "itemId": "sale"
+        },
+        {
+          "id": "a2-u05-l3-e18",
+          "type": "wordCard",
+          "itemId": "changer-de-chambre"
+        },
+        {
+          "id": "a2-u05-l3-e19",
+          "type": "shadowing",
+          "french": "Changer de chambre",
+          "itemId": "changer-de-chambre",
+          "audio": "assets/audio/a2/u05/changer_de_chambre.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is he doing?",
+          "french": "J'attends le bus.",
+          "answer": "Waiting for the bus",
+          "options": [
+            "Looking for the bus",
+            "Taking the bus",
+            "Waiting for the bus"
+          ],
+          "itemId": "jattends",
+          "audio": "assets/audio/a2/u05/jattends_le_bus.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'ai perdu": "I lost",
+            "J'ai raté": "I missed",
+            "Annulé": "Cancelled",
+            "Sale": "Dirty",
+            "Ça ne marche pas": "It doesn't work"
+          }
+        },
+        {
+          "id": "a2-u05-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "The train left at 9:00. You arrived at 9:05. What do you say?",
+          "answer": "J'ai raté mon train.",
+          "options": [
+            "J'ai raté mon train.",
+            "J'ai perdu mon train.",
+            "J'attends mon train."
+          ],
+          "itemId": "jai-rate"
+        },
+        {
+          "id": "a2-u05-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What happened to the concert?",
+          "french": "Le concert de ce soir est annulé.",
+          "answer": "It's cancelled",
+          "options": [
+            "It's cancelled",
+            "It's full",
+            "It has started"
+          ],
+          "itemId": "annule",
+          "audio": "assets/audio/a2/u05/le_concert_de_ce_soir_est_annule.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "There is a lot of noise in room 12. What do you want?",
+          "answer": "Changer de chambre",
+          "options": [
+            "Changer de train",
+            "Changer de chambre",
+            "Changer de travail"
+          ],
+          "itemId": "changer-de-chambre"
+        },
+        {
+          "id": "a2-u05-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Propre": "sale",
+            "Il marche": "il ne marche pas",
+            "J'ai perdu": "j'ai trouvé"
+          },
+          "itemId": "sale"
+        },
+        {
+          "id": "a2-u05-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is the question?",
+          "french": "Vous attendez quelqu'un ?",
+          "answer": "If you are waiting for someone",
+          "options": [
+            "If you are waiting for someone",
+            "If you know someone",
+            "If you have lost someone"
+          ],
+          "itemId": "vous-attendez",
+          "audio": "assets/audio/a2/u05/vous_attendez_quelquun.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Propre",
+            "Un problème",
+            "Sale",
+            "Annulé"
+          ],
+          "answer": "Un problème",
+          "why": "The others describe something.",
+          "itemId": "un-probleme"
+        },
+        {
+          "id": "a2-u05-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Pas de problème !\" What does the person mean?",
+          "answer": "It's fine",
+          "options": [
+            "They don't know",
+            "It's fine",
+            "There is a problem"
+          ],
+          "itemId": "un-probleme"
+        },
+        {
+          "id": "a2-u05-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she say about the room?",
+          "french": "La chambre n'est pas très propre.",
+          "answer": "It's not very clean",
+          "options": [
+            "It's not very big",
+            "It's not very quiet",
+            "It's not very clean"
+          ],
+          "itemId": "propre",
+          "audio": "assets/audio/a2/u05/la_chambre_nest_pas_tres_propre.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e30",
+          "type": "fillGap",
+          "prompt": "J'___ le train depuis vingt minutes.",
+          "answer": "attends",
+          "options": [
+            "attends",
+            "attendez",
+            "attend"
+          ],
+          "itemId": "jattends"
+        },
+        {
+          "id": "a2-u05-l3-e31",
+          "type": "buildSentence",
+          "english": "Sorry, I've lost my ticket.",
+          "tiles": [
+            "billet",
+            "mon",
+            "j'ai",
+            "perdu",
+            "désolé"
+          ],
+          "answer": "Désolé, j'ai perdu mon billet.",
+          "itemId": "jai-perdu"
+        },
+        {
+          "id": "a2-u05-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Vous attends quelqu'un ?",
+          "answer": "Vous attendez quelqu'un ?",
+          "options": [
+            "attendre",
+            "attendent",
+            "attendez"
+          ],
+          "why": "With vous, the verb ends in -ez.",
+          "itemId": "vous-attendez"
+        },
+        {
+          "id": "a2-u05-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je voudrais changer ___ chambre.",
+          "answer": "de",
+          "options": [
+            "de",
+            "la",
+            "ma"
+          ],
+          "itemId": "changer-de-chambre"
+        },
+        {
+          "id": "a2-u05-l3-e34",
+          "type": "translate",
+          "english": "I missed my train.",
+          "answer": "J'ai raté mon train.",
+          "alsoCorrect": [
+            "J'ai manqué mon train."
+          ],
+          "itemId": "jai-rate"
+        },
+        {
+          "id": "a2-u05-l3-e35",
+          "type": "buildSentence",
+          "english": "The lift doesn't work.",
+          "tiles": [
+            "ne",
+            "l'ascenseur",
+            "pas",
+            "marche"
+          ],
+          "answer": "L'ascenseur ne marche pas.",
+          "itemId": "ca-ne-marche-pas"
+        },
+        {
+          "id": "a2-u05-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les serviettes sont sale.",
+          "answer": "Les serviettes sont sales.",
+          "options": [
+            "salés",
+            "sel",
+            "sales"
+          ],
+          "why": "Several towels, so add an s: sales.",
+          "itemId": "sale"
+        },
+        {
+          "id": "a2-u05-l3-e37",
+          "type": "fillGap",
+          "prompt": "Le train est ___ : il ne part pas.",
+          "answer": "annulé",
+          "options": [
+            "annulé",
+            "propre",
+            "annulée"
+          ],
+          "itemId": "annule"
+        },
+        {
+          "id": "a2-u05-l3-e38",
+          "type": "buildSentence",
+          "english": "There is a problem with my booking.",
+          "tiles": [
+            "a",
+            "avec",
+            "réservation",
+            "un",
+            "il",
+            "problème",
+            "ma",
+            "y"
+          ],
+          "answer": "Il y a un problème avec ma réservation.",
+          "itemId": "un-probleme"
+        },
+        {
+          "id": "a2-u05-l3-e39",
+          "type": "translate",
+          "english": "The room is clean.",
+          "answer": "La chambre est propre.",
+          "itemId": "propre"
+        },
+        {
+          "id": "a2-u05-l3-e40",
+          "type": "dictation",
+          "answer": "Attendez, j'ai perdu ma clé !",
+          "itemId": "vous-attendez",
+          "audio": "assets/audio/a2/u05/attendez_jai_perdu_ma_cle.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Excusez-moi, la télé ne marche pas.",
+          "itemId": "ca-ne-marche-pas",
+          "audio": "assets/audio/a2/u05/excusez_moi_la_tele_ne_marche_pas.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e42",
+          "type": "sayIt",
+          "english": "I'm waiting for a friend.",
+          "answer": "J'attends un ami.",
+          "alsoCorrect": [
+            "J'attends une amie."
+          ],
+          "itemId": "jattends"
+        },
+        {
+          "id": "a2-u05-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai raté le bus de huit heures.",
+          "itemId": "jai-rate",
+          "audio": "assets/audio/a2/u05/jai_rate_le_bus_de_huit_heures.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e44",
+          "type": "sayIt",
+          "english": "I've lost my phone.",
+          "answer": "J'ai perdu mon téléphone.",
+          "itemId": "jai-perdu"
+        },
+        {
+          "id": "a2-u05-l3-e45",
+          "type": "sayIt",
+          "english": "I'd like to change rooms.",
+          "answer": "Je voudrais changer de chambre.",
+          "itemId": "changer-de-chambre"
+        },
+        {
+          "id": "a2-u05-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le train de midi est annulé.",
+          "itemId": "annule",
+          "audio": "assets/audio/a2/u05/le_train_de_midi_est_annule.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e47",
+          "type": "sayIt",
+          "english": "There's a problem.",
+          "answer": "Il y a un problème.",
+          "alsoCorrect": [
+            "J'ai un problème."
+          ],
+          "itemId": "un-probleme"
+        },
+        {
+          "id": "a2-u05-l3-e48",
+          "type": "sayIt",
+          "english": "Your hotel room is bad. Say two things that are wrong.",
+          "answer": "La… ne marche pas et la… est…",
+          "itemId": "sale"
+        },
+        {
+          "id": "a2-u05-l3-e49",
+          "type": "dictation",
+          "answer": "La salle de bains est propre.",
+          "itemId": "propre",
+          "audio": "assets/audio/a2/u05/la_salle_de_bains_est_propre.mp3"
+        },
+        {
+          "id": "a2-u05-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai perdu une heure.\" What does the person mean?",
+          "answer": "An hour was wasted",
+          "options": [
+            "They are an hour early",
+            "An hour was wasted",
+            "An hour is left"
+          ],
+          "itemId": "jai-perdu"
+        },
+        {
+          "id": "a2-u05-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'attends": "I'm waiting",
+            "J'ai perdu": "I've lost",
+            "J'ai raté": "I missed",
+            "Annulé": "Cancelled",
+            "Ça ne marche pas": "It doesn't work",
+            "Vous attendez": "You're waiting",
+            "Sale": "Dirty",
+            "Changer de chambre": "To change rooms"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u05-l4",
+      "title": "Excuse me, could you…?",
+      "topic": "At the airport",
+      "outcome": "You can ask for information politely, and find your flight.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "excusez-moi",
+          "type": "phrase",
+          "french": "Excusez-moi",
+          "english": "Excuse me",
+          "pronunciation": "eks-kew-zay MWAH",
+          "audio": "assets/audio/a2/u05/excusez_moi.mp3",
+          "note": "To start a question to someone you don't know. To a friend: excuse-moi.",
+          "exampleFrench": "Excusez-moi, où est la gare ?",
+          "exampleEnglish": "Excuse me, where is the station?"
+        },
+        {
+          "id": "pourriez-vous",
+          "type": "phrase",
+          "french": "Pourriez-vous… ?",
+          "english": "Could you…?",
+          "verb": "pouvoir",
+          "pronunciation": "poo-ryay VOO",
+          "audio": "assets/audio/a2/u05/pourriez_vous.mp3",
+          "note": "Politer than vous pouvez. A whole verb follows.",
+          "exampleFrench": "Pourriez-vous répéter, s'il vous plaît ?",
+          "exampleEnglish": "Could you repeat that, please?"
+        },
+        {
+          "id": "un-renseignement",
+          "type": "word",
+          "french": "Un renseignement",
+          "english": "A piece of information",
+          "pronunciation": "uhn rahn-sen-yuh-MAHN",
+          "audio": "assets/audio/a2/u05/un_renseignement.mp3",
+          "note": "At a station, the desk is called Renseignements.",
+          "exampleFrench": "Je voudrais un renseignement.",
+          "exampleEnglish": "I'd like some information."
+        },
+        {
+          "id": "un-passeport",
+          "type": "word",
+          "french": "Un passeport",
+          "english": "A passport",
+          "pronunciation": "uhn pass-POR",
+          "audio": "assets/audio/a2/u05/un_passeport.mp3",
+          "note": "The t is silent.",
+          "exampleFrench": "Votre passeport, s'il vous plaît.",
+          "exampleEnglish": "Your passport, please."
+        },
+        {
+          "id": "les-bagages",
+          "type": "word",
+          "french": "Les bagages",
+          "english": "Luggage",
+          "pronunciation": "lay ba-GAZH",
+          "audio": "assets/audio/a2/u05/les_bagages.mp3",
+          "note": "Usually plural. One bag is un bagage.",
+          "exampleFrench": "Où sont mes bagages ?",
+          "exampleEnglish": "Where is my luggage?"
+        },
+        {
+          "id": "un-vol",
+          "type": "word",
+          "french": "Un vol",
+          "english": "A flight",
+          "pronunciation": "uhn VOL",
+          "audio": "assets/audio/a2/u05/un_vol.mp3",
+          "note": "Careful: un vol is also a theft.",
+          "exampleFrench": "Le vol pour Accra part à midi.",
+          "exampleEnglish": "The flight to Accra leaves at noon."
+        },
+        {
+          "id": "le-depart",
+          "type": "word",
+          "french": "Le départ",
+          "english": "The departure",
+          "pronunciation": "luh day-PAR",
+          "audio": "assets/audio/a2/u05/le_depart.mp3",
+          "note": "From partir. The t is silent.",
+          "exampleFrench": "Le départ est à neuf heures.",
+          "exampleEnglish": "The departure is at nine."
+        },
+        {
+          "id": "larrivee",
+          "type": "word",
+          "french": "L'arrivée",
+          "english": "The arrival",
+          "pronunciation": "la-ree-VAY",
+          "audio": "assets/audio/a2/u05/larrivee.mp3",
+          "note": "From arriver. Feminine: une arrivée.",
+          "exampleFrench": "L'arrivée est à quelle heure ?",
+          "exampleEnglish": "What time is the arrival?"
+        },
+        {
+          "id": "un-plan",
+          "type": "word",
+          "french": "Un plan",
+          "english": "A map (of a town)",
+          "pronunciation": "uhn PLAHN",
+          "audio": "assets/audio/a2/u05/un_plan.mp3",
+          "note": "For a country, say une carte.",
+          "exampleFrench": "Vous avez un plan de la ville ?",
+          "exampleEnglish": "Do you have a map of the town?"
+        },
+        {
+          "id": "rapide",
+          "type": "word",
+          "french": "Rapide",
+          "english": "Fast",
+          "pronunciation": "ra-PEED",
+          "audio": "assets/audio/a2/u05/rapide.mp3",
+          "note": "For a thing or a person. For how you do something, use vite.",
+          "exampleFrench": "Le train est plus rapide.",
+          "exampleEnglish": "The train is faster."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u05-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'attends": "I'm waiting",
+            "J'ai perdu": "I've lost",
+            "J'ai raté": "I missed",
+            "Annulé": "Cancelled",
+            "Propre": "Clean",
+            "Un problème": "A problem"
+          }
+        },
+        {
+          "id": "a2-u05-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong?",
+          "french": "Le wifi ne marche pas dans ma chambre.",
+          "answer": "The wifi doesn't work",
+          "options": [
+            "The wifi doesn't work",
+            "The wifi is expensive",
+            "There is no key"
+          ],
+          "itemId": "ca-ne-marche-pas",
+          "audio": "assets/audio/a2/u05/le_wifi_ne_marche_pas_dans_ma_chambre.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais changer la chambre, il y a du bruit.",
+          "answer": "Je voudrais changer de chambre, il y a du bruit.",
+          "options": [
+            "ma",
+            "de",
+            "une"
+          ],
+          "why": "To move to another room: changer de chambre.",
+          "itemId": "changer-de-chambre"
+        },
+        {
+          "id": "a2-u05-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at the airport, someone says \"Votre passeport, s'il vous plaît.\" What do you show?",
+          "answer": "Your passport",
+          "options": [
+            "Your passport",
+            "Your ticket",
+            "Your suitcase"
+          ],
+          "itemId": "un-passeport"
+        },
+        {
+          "id": "a2-u05-l4-e5",
+          "type": "wordCard",
+          "itemId": "excusez-moi"
+        },
+        {
+          "id": "a2-u05-l4-e6",
+          "type": "shadowing",
+          "french": "Excusez-moi",
+          "itemId": "excusez-moi",
+          "audio": "assets/audio/a2/u05/excusez_moi.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e7",
+          "type": "wordCard",
+          "itemId": "pourriez-vous"
+        },
+        {
+          "id": "a2-u05-l4-e8",
+          "type": "wordCard",
+          "itemId": "un-renseignement"
+        },
+        {
+          "id": "a2-u05-l4-e9",
+          "type": "shadowing",
+          "french": "Un renseignement",
+          "itemId": "un-renseignement",
+          "audio": "assets/audio/a2/u05/un_renseignement.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e10",
+          "type": "wordCard",
+          "itemId": "un-passeport"
+        },
+        {
+          "id": "a2-u05-l4-e11",
+          "type": "wordCard",
+          "itemId": "les-bagages"
+        },
+        {
+          "id": "a2-u05-l4-e12",
+          "type": "wordCard",
+          "itemId": "un-vol"
+        },
+        {
+          "id": "a2-u05-l4-e13",
+          "type": "shadowing",
+          "french": "Un vol",
+          "itemId": "un-vol",
+          "audio": "assets/audio/a2/u05/un_vol.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e14",
+          "type": "wordCard",
+          "itemId": "le-depart"
+        },
+        {
+          "id": "a2-u05-l4-e15",
+          "type": "wordCard",
+          "itemId": "larrivee"
+        },
+        {
+          "id": "a2-u05-l4-e16",
+          "type": "shadowing",
+          "french": "L'arrivée",
+          "itemId": "larrivee",
+          "audio": "assets/audio/a2/u05/larrivee.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e17",
+          "type": "wordCard",
+          "itemId": "un-plan"
+        },
+        {
+          "id": "a2-u05-l4-e18",
+          "type": "wordCard",
+          "itemId": "rapide"
+        },
+        {
+          "id": "a2-u05-l4-e19",
+          "type": "shadowing",
+          "french": "Rapide",
+          "itemId": "rapide",
+          "audio": "assets/audio/a2/u05/rapide.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she want?",
+          "french": "Excusez-moi, je voudrais un renseignement.",
+          "answer": "Information",
+          "options": [
+            "Information",
+            "A room",
+            "A ticket"
+          ],
+          "itemId": "un-renseignement",
+          "audio": "assets/audio/a2/u05/excusez_moi_je_voudrais_un_renseignement.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un passeport": "A passport",
+            "Les bagages": "Luggage",
+            "Un vol": "A flight",
+            "Un plan": "A map",
+            "Rapide": "Fast"
+          }
+        },
+        {
+          "id": "a2-u05-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You want to ask a stranger something in the street. How do you start?",
+          "answer": "Excusez-moi…",
+          "options": [
+            "À bientôt…",
+            "Excusez-moi…",
+            "Bon appétit…"
+          ],
+          "itemId": "excusez-moi"
+        },
+        {
+          "id": "a2-u05-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the traveller ask?",
+          "french": "Pourriez-vous m'aider avec mes bagages ?",
+          "answer": "For help with the luggage",
+          "options": [
+            "For a taxi",
+            "For help with the luggage",
+            "For a map"
+          ],
+          "itemId": "pourriez-vous",
+          "audio": "assets/audio/a2/u05/pourriez_vous_maider_avec_mes_bagages.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You are lost in a new town. What do you need?",
+          "answer": "Un plan",
+          "options": [
+            "Un passeport",
+            "Un vol",
+            "Un plan"
+          ],
+          "itemId": "un-plan"
+        },
+        {
+          "id": "a2-u05-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Le départ": "l'arrivée",
+            "Propre": "sale",
+            "Monter": "descendre"
+          },
+          "itemId": "le-depart"
+        },
+        {
+          "id": "a2-u05-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "When does the plane land?",
+          "french": "L'arrivée est à vingt heures.",
+          "answer": "At eight in the evening",
+          "options": [
+            "At noon",
+            "At eight in the evening",
+            "At eight in the morning"
+          ],
+          "itemId": "larrivee",
+          "audio": "assets/audio/a2/u05/larrivee_est_a_vingt_heures.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Le vol",
+            "Le départ",
+            "L'arrivée",
+            "Rapide"
+          ],
+          "answer": "Rapide",
+          "why": "The others are things on the airport screen.",
+          "itemId": "un-vol"
+        },
+        {
+          "id": "a2-u05-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Which one is the most polite?",
+          "answer": "Pourriez-vous m'aider ?",
+          "options": [
+            "Vous m'aidez ?",
+            "Aidez-moi !",
+            "Pourriez-vous m'aider ?"
+          ],
+          "itemId": "pourriez-vous"
+        },
+        {
+          "id": "a2-u05-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Which one does he take?",
+          "french": "Le bus est rapide, je prends le bus.",
+          "answer": "The bus, because it's fast",
+          "options": [
+            "The train, because it's fast",
+            "The bus, because it's fast",
+            "The bus, because it's cheap"
+          ],
+          "itemId": "rapide",
+          "audio": "assets/audio/a2/u05/le_bus_est_rapide_je_prends_le_bus.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e30",
+          "type": "fillGap",
+          "prompt": "___-moi, où est le quai numéro six ?",
+          "answer": "Excusez",
+          "options": [
+            "Excusez",
+            "Pourriez",
+            "Prenez"
+          ],
+          "itemId": "excusez-moi"
+        },
+        {
+          "id": "a2-u05-l4-e31",
+          "type": "buildSentence",
+          "english": "Could you repeat that, please?",
+          "tiles": [
+            "répéter",
+            "vous",
+            "s'il",
+            "plaît",
+            "pourriez-vous"
+          ],
+          "answer": "Pourriez-vous répéter, s'il vous plaît ?",
+          "itemId": "pourriez-vous"
+        },
+        {
+          "id": "a2-u05-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mes bagages est dans la voiture.",
+          "answer": "Mes bagages sont dans la voiture.",
+          "options": [
+            "ont",
+            "sont",
+            "êtes"
+          ],
+          "why": "Bagages is plural: ils sont.",
+          "itemId": "les-bagages"
+        },
+        {
+          "id": "a2-u05-l4-e33",
+          "type": "fillGap",
+          "prompt": "Le ___ pour Montréal est en retard.",
+          "answer": "vol",
+          "options": [
+            "passeport",
+            "vol",
+            "plan"
+          ],
+          "itemId": "un-vol"
+        },
+        {
+          "id": "a2-u05-l4-e34",
+          "type": "translate",
+          "english": "I'd like some information.",
+          "answer": "Je voudrais un renseignement.",
+          "alsoCorrect": [
+            "Je voudrais des renseignements."
+          ],
+          "itemId": "un-renseignement"
+        },
+        {
+          "id": "a2-u05-l4-e35",
+          "type": "buildSentence",
+          "english": "Do you have a map of the town, please?",
+          "tiles": [
+            "la",
+            "s'il",
+            "avez",
+            "vous",
+            "de",
+            "ville",
+            "vous",
+            "un",
+            "plan",
+            "plaît"
+          ],
+          "answer": "Vous avez un plan de la ville, s'il vous plaît ?",
+          "alsoCorrect": [
+            "S'il vous plaît, vous avez un plan de la ville ?"
+          ],
+          "itemId": "un-plan"
+        },
+        {
+          "id": "a2-u05-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "L'arrivée est à midi, et la départ est à dix heures.",
+          "answer": "L'arrivée est à midi, et le départ est à dix heures.",
+          "options": [
+            "le",
+            "les",
+            "un"
+          ],
+          "why": "Départ is masculine: le départ.",
+          "itemId": "le-depart"
+        },
+        {
+          "id": "a2-u05-l4-e37",
+          "type": "fillGap",
+          "prompt": "J'ai oublié mon ___ : je ne peux pas prendre l'avion.",
+          "answer": "passeport",
+          "options": [
+            "étage",
+            "passeport",
+            "départ"
+          ],
+          "itemId": "un-passeport"
+        },
+        {
+          "id": "a2-u05-l4-e38",
+          "type": "buildSentence",
+          "english": "The plane is fast, but it's expensive.",
+          "tiles": [
+            "c'est",
+            "l'avion",
+            "cher",
+            "rapide",
+            "est",
+            "mais"
+          ],
+          "answer": "L'avion est rapide, mais c'est cher.",
+          "itemId": "rapide"
+        },
+        {
+          "id": "a2-u05-l4-e39",
+          "type": "translate",
+          "english": "What time is the arrival?",
+          "answer": "L'arrivée est à quelle heure ?",
+          "alsoCorrect": [
+            "À quelle heure est l'arrivée ?",
+            "L'arrivée, c'est à quelle heure ?"
+          ],
+          "itemId": "larrivee"
+        },
+        {
+          "id": "a2-u05-l4-e40",
+          "type": "dictation",
+          "answer": "Excusez-moi, où sont les bagages ?",
+          "itemId": "les-bagages",
+          "audio": "assets/audio/a2/u05/excusez_moi_ou_sont_les_bagages.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Excusez-moi, je cherche mon vol.",
+          "itemId": "excusez-moi",
+          "audio": "assets/audio/a2/u05/excusez_moi_je_cherche_mon_vol.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e42",
+          "type": "sayIt",
+          "english": "Could you help me?",
+          "answer": "Pourriez-vous m'aider ?",
+          "alsoCorrect": [
+            "Est-ce que vous pourriez m'aider ?",
+            "Vous pourriez m'aider ?"
+          ],
+          "itemId": "pourriez-vous"
+        },
+        {
+          "id": "a2-u05-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Votre passeport et votre billet, s'il vous plaît.",
+          "itemId": "un-passeport",
+          "audio": "assets/audio/a2/u05/votre_passeport_et_votre_billet_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e44",
+          "type": "sayIt",
+          "english": "Where is my luggage?",
+          "answer": "Où sont mes bagages ?",
+          "alsoCorrect": [
+            "Ils sont où, mes bagages ?"
+          ],
+          "itemId": "les-bagages"
+        },
+        {
+          "id": "a2-u05-l4-e45",
+          "type": "sayIt",
+          "english": "The flight is cancelled.",
+          "answer": "Le vol est annulé.",
+          "itemId": "un-vol"
+        },
+        {
+          "id": "a2-u05-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le départ est à cinq heures du matin.",
+          "itemId": "le-depart",
+          "audio": "assets/audio/a2/u05/le_depart_est_a_cinq_heures_du_matin.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e47",
+          "type": "sayIt",
+          "english": "Do you have a map?",
+          "answer": "Vous avez un plan ?",
+          "alsoCorrect": [
+            "Est-ce que vous avez un plan ?",
+            "Tu as un plan ?"
+          ],
+          "itemId": "un-plan"
+        },
+        {
+          "id": "a2-u05-l4-e48",
+          "type": "sayIt",
+          "english": "Ask politely for one piece of information at the airport.",
+          "answer": "Excusez-moi, pourriez-vous… ?",
+          "itemId": "un-renseignement"
+        },
+        {
+          "id": "a2-u05-l4-e49",
+          "type": "dictation",
+          "answer": "L'arrivée du vol est à minuit.",
+          "itemId": "larrivee",
+          "audio": "assets/audio/a2/u05/larrivee_du_vol_est_a_minuit.mp3"
+        },
+        {
+          "id": "a2-u05-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'est plus rapide à pied.\" What is the advice?",
+          "answer": "Walk",
+          "options": [
+            "Take the bus",
+            "Walk",
+            "Run"
+          ],
+          "itemId": "rapide"
+        },
+        {
+          "id": "a2-u05-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Excusez-moi": "Excuse me",
+            "Pourriez-vous… ?": "Could you…?",
+            "Un renseignement": "A piece of information",
+            "Un passeport": "A passport",
+            "Un vol": "A flight",
+            "Le départ": "The departure",
+            "L'arrivée": "The arrival",
+            "Les bagages": "Luggage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u05-l5",
+      "title": "The room isn't right",
+      "outcome": "You can check in, complain politely and sort out a trip.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u05-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une réservation": "A booking",
+            "Une nuit": "A night",
+            "Un étage": "A floor",
+            "L'ascenseur": "The lift",
+            "Une serviette": "A towel",
+            "Propre": "Clean",
+            "Sale": "Dirty",
+            "Compris": "Included"
+          }
+        },
+        {
+          "id": "a2-u05-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "You are at the front desk. What does the man ask?",
+          "french": "Vous avez une réservation ?",
+          "answer": "If you have a booking",
+          "options": [
+            "If you have luggage",
+            "If you have a passport",
+            "If you have a booking"
+          ],
+          "itemId": "une-reservation",
+          "audio": "assets/audio/a2/u05/vous_avez_une_reservation.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e3",
+          "type": "fillGap",
+          "prompt": "Oui, c'est au ___ de Koné.",
+          "answer": "nom",
+          "options": [
+            "départ",
+            "numéro",
+            "nom"
+          ],
+          "itemId": "au-nom-de"
+        },
+        {
+          "id": "a2-u05-l5-e4",
+          "type": "buildSentence",
+          "english": "There is a problem: the lift doesn't work.",
+          "tiles": [
+            "un",
+            "marche",
+            "l'ascenseur",
+            "y",
+            "problème",
+            "a",
+            "il",
+            "ne",
+            "pas"
+          ],
+          "answer": "Il y a un problème : l'ascenseur ne marche pas.",
+          "itemId": "ca-ne-marche-pas"
+        },
+        {
+          "id": "a2-u05-l5-e5",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais une chambre doubles.",
+          "answer": "Je voudrais une chambre double.",
+          "options": [
+            "doublée",
+            "double",
+            "doublé"
+          ],
+          "why": "One room, so no s: double.",
+          "itemId": "une-chambre-double"
+        },
+        {
+          "id": "a2-u05-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "He says \"L'hôtel est complet.\" Can you change rooms?",
+          "answer": "Probably not",
+          "options": [
+            "Yes, easily",
+            "Probably not"
+          ],
+          "itemId": "complet"
+        },
+        {
+          "id": "a2-u05-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Un billet": "A ticket",
+            "Un aller simple": "A one-way ticket",
+            "Un aller-retour": "A return ticket",
+            "Une place": "A seat",
+            "Le quai": "The platform",
+            "Le numéro": "The number",
+            "Direct": "Non-stop"
+          }
+        },
+        {
+          "id": "a2-u05-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does she want to do?",
+          "french": "Je voudrais réserver une place pour demain.",
+          "answer": "Book a seat",
+          "options": [
+            "Book a seat",
+            "Change seats",
+            "Pay for a seat"
+          ],
+          "itemId": "je-voudrais-reserver",
+          "audio": "assets/audio/a2/u05/je_voudrais_reserver_une_place_pour_demain.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e9",
+          "type": "fillGap",
+          "prompt": "C'est un train ___ : vous ne changez pas.",
+          "answer": "direct",
+          "options": [
+            "complet",
+            "annulé",
+            "direct"
+          ],
+          "itemId": "direct"
+        },
+        {
+          "id": "a2-u05-l5-e10",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Un aller simple ?": "Non, un aller-retour.",
+            "C'est quel quai ?": "Le numéro huit.",
+            "Ça dure longtemps ?": "Non, une heure."
+          },
+          "itemId": "ca-dure"
+        },
+        {
+          "id": "a2-u05-l5-e11",
+          "type": "buildSentence",
+          "english": "I have to change trains in Paris.",
+          "tiles": [
+            "train",
+            "de",
+            "Paris",
+            "dois",
+            "à",
+            "changer",
+            "je"
+          ],
+          "answer": "Je dois changer de train à Paris.",
+          "alsoCorrect": [
+            "À Paris, je dois changer de train."
+          ],
+          "itemId": "je-dois-changer"
+        },
+        {
+          "id": "a2-u05-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "J'attend le train depuis midi.",
+          "answer": "J'attends le train depuis midi.",
+          "options": [
+            "J'attendez",
+            "J'attendre",
+            "J'attends"
+          ],
+          "why": "With j', the verb ends in -s. You don't hear it.",
+          "itemId": "jattends"
+        },
+        {
+          "id": "a2-u05-l5-e13",
+          "type": "translate",
+          "english": "I missed my train.",
+          "answer": "J'ai raté mon train.",
+          "alsoCorrect": [
+            "J'ai manqué mon train."
+          ],
+          "itemId": "jai-rate"
+        },
+        {
+          "id": "a2-u05-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What has he lost?",
+          "french": "J'ai perdu mon passeport.",
+          "answer": "His passport",
+          "options": [
+            "His passport",
+            "His ticket",
+            "His suitcase"
+          ],
+          "itemId": "un-passeport",
+          "audio": "assets/audio/a2/u05/jai_perdu_mon_passeport.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Pourriez-vous m'aider ?\" Who do you say it to?",
+          "answer": "Someone you don't know",
+          "options": [
+            "Your little sister",
+            "Someone you don't know"
+          ],
+          "itemId": "pourriez-vous"
+        },
+        {
+          "id": "a2-u05-l5-e16",
+          "type": "fillGap",
+          "prompt": "Est-ce qu'il est ___ de changer de chambre ?",
+          "answer": "possible",
+          "options": [
+            "compris",
+            "complet",
+            "possible"
+          ],
+          "itemId": "est-ce-quil-est-possible"
+        },
+        {
+          "id": "a2-u05-l5-e17",
+          "type": "buildSentence",
+          "english": "Excuse me, where is my luggage?",
+          "tiles": [
+            "mes",
+            "sont",
+            "excusez-moi",
+            "bagages",
+            "où"
+          ],
+          "answer": "Excusez-moi, où sont mes bagages ?",
+          "alsoCorrect": [
+            "Où sont mes bagages, excusez-moi ?"
+          ],
+          "itemId": "les-bagages"
+        },
+        {
+          "id": "a2-u05-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Le départ": "l'arrivée",
+            "Propre": "sale",
+            "Un aller simple": "un aller-retour",
+            "J'ai perdu": "j'ai trouvé"
+          },
+          "itemId": "larrivee"
+        },
+        {
+          "id": "a2-u05-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Les serviette ne sont pas propres.",
+          "answer": "Les serviettes ne sont pas propres.",
+          "options": [
+            "serviettes",
+            "service",
+            "serviette"
+          ],
+          "why": "Les means several: serviettes.",
+          "itemId": "une-serviette"
+        },
+        {
+          "id": "a2-u05-l5-e20",
+          "type": "translate",
+          "english": "I'd like some information.",
+          "answer": "Je voudrais un renseignement.",
+          "alsoCorrect": [
+            "Je voudrais des renseignements."
+          ],
+          "itemId": "un-renseignement"
+        },
+        {
+          "id": "a2-u05-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is the news about the flight?",
+          "french": "Le vol pour Dakar est annulé.",
+          "answer": "It's cancelled",
+          "options": [
+            "It's late",
+            "It's full",
+            "It's cancelled"
+          ],
+          "itemId": "annule",
+          "audio": "assets/audio/a2/u05/le_vol_pour_dakar_est_annule.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e22",
+          "type": "match",
+          "prompt": "Match each thing to its place.",
+          "pairs": {
+            "Un train": "le quai",
+            "Un vol": "l'aéroport",
+            "Une chambre": "l'hôtel",
+            "Un médicament": "la pharmacie"
+          },
+          "itemId": "un-vol"
+        },
+        {
+          "id": "a2-u05-l5-e23",
+          "type": "fillGap",
+          "prompt": "Vous ___ quelqu'un, Madame ?",
+          "answer": "attendez",
+          "options": [
+            "attendez",
+            "attends",
+            "attend"
+          ],
+          "itemId": "vous-attendez"
+        },
+        {
+          "id": "a2-u05-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Complet",
+            "Sale",
+            "Un plan",
+            "Rapide"
+          ],
+          "answer": "Un plan",
+          "why": "The others describe something.",
+          "itemId": "un-plan"
+        },
+        {
+          "id": "a2-u05-l5-e25",
+          "type": "buildSentence",
+          "english": "The room on the first floor is clean.",
+          "tiles": [
+            "la",
+            "propre",
+            "est",
+            "premier",
+            "au",
+            "étage",
+            "chambre"
+          ],
+          "answer": "La chambre au premier étage est propre.",
+          "itemId": "propre"
+        },
+        {
+          "id": "a2-u05-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Le train est rapide.\" What do you know about it?",
+          "answer": "It's fast",
+          "options": [
+            "It's cheap",
+            "It's late",
+            "It's fast"
+          ],
+          "itemId": "rapide"
+        },
+        {
+          "id": "a2-u05-l5-e27",
+          "type": "dictation",
+          "answer": "Le petit-déjeuner est compris ?",
+          "itemId": "compris",
+          "audio": "assets/audio/a2/u05/le_petit_dejeuner_est_compris_2.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonsoir, j'ai une réservation au nom de Diop.",
+          "itemId": "au-nom-de",
+          "audio": "assets/audio/a2/u05/bonsoir_jai_une_reservation_au_nom_de_diop.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e29",
+          "type": "sayIt",
+          "english": "I've lost my key.",
+          "answer": "J'ai perdu ma clé.",
+          "itemId": "jai-perdu"
+        },
+        {
+          "id": "a2-u05-l5-e30",
+          "type": "sayIt",
+          "english": "I'd like to change rooms, please.",
+          "answer": "Je voudrais changer de chambre, s'il vous plaît.",
+          "itemId": "changer-de-chambre"
+        },
+        {
+          "id": "a2-u05-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'ascenseur est à côté de la porte.",
+          "itemId": "lascenseur",
+          "audio": "assets/audio/a2/u05/lascenseur_est_a_cote_de_la_porte.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e32",
+          "type": "sayIt",
+          "english": "What floor is it on?",
+          "answer": "C'est à quel étage ?",
+          "alsoCorrect": [
+            "C'est quel étage ?"
+          ],
+          "itemId": "un-etage"
+        },
+        {
+          "id": "a2-u05-l5-e33",
+          "type": "sayIt",
+          "english": "I'm staying two nights.",
+          "answer": "Je reste deux nuits.",
+          "itemId": "une-nuit"
+        },
+        {
+          "id": "a2-u05-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le départ est à midi, quai numéro deux.",
+          "itemId": "le-depart",
+          "audio": "assets/audio/a2/u05/le_depart_est_a_midi_quai_numero_deux.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e35",
+          "type": "sayIt",
+          "english": "There's a problem with the room.",
+          "answer": "Il y a un problème avec la chambre.",
+          "itemId": "un-probleme"
+        },
+        {
+          "id": "a2-u05-l5-e36",
+          "type": "sayIt",
+          "english": "Tell the receptionist what is wrong, and ask politely for another room.",
+          "answer": "Excusez-moi, il y a un problème…",
+          "itemId": "excusez-moi"
+        },
+        {
+          "id": "a2-u05-l5-e37",
+          "type": "dictation",
+          "answer": "La chambre est sale et le bruit est trop fort.",
+          "itemId": "sale",
+          "audio": "assets/audio/a2/u05/la_chambre_est_sale_et_le_bruit_est_trop_fort.mp3"
+        },
+        {
+          "id": "a2-u05-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"Le dîner n'est pas compris.\" What does it mean?",
+          "answer": "You pay extra for dinner",
+          "options": [
+            "You pay extra for dinner",
+            "Dinner is free",
+            "There is no dinner"
+          ],
+          "itemId": "compris"
+        },
+        {
+          "id": "a2-u05-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "J'attends": "I'm waiting",
+            "J'ai raté": "I missed",
+            "Annulé": "Cancelled",
+            "Excusez-moi": "Excuse me",
+            "Un vol": "A flight",
+            "Un plan": "A map",
+            "Rapide": "Fast",
+            "Changer de chambre": "To change rooms"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u05-rp",
+    "title": "The room isn't right",
+    "setting": "The front desk of a small hotel in Marseille, at ten in the evening. You booked a room weeks ago, and there is a problem.",
+    "aiRole": "Monsieur Lucas, a polite but tired receptionist",
+    "learnerGoal": "Give your name and your booking, say what is wrong with the room, and ask politely if it is possible to change.",
+    "openingLine": "Bonsoir, bienvenue à l'hôtel de la Mer. Vous avez une réservation ?",
+    "targetPhrases": [
+      "J'ai une réservation au nom de…",
+      "Ça ne marche pas",
+      "Est-ce qu'il est possible de changer de chambre ?",
+      "C'est à quel étage ?",
+      "Le petit-déjeuner est compris ?"
+    ],
+    "maxTurns": 8
+  }
+}

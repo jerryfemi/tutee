@@ -1,0 +1,3039 @@
+{
+  "id": "c1-u06",
+  "level": "C1",
+  "number": 6,
+  "title": "Native speed",
+  "summary": "Keep up with real speech: radio, podcasts, half-swallowed words and the little words that fill the gaps.",
+  "goals": [
+    "Understand the swallowed sounds of fast speech: chais pas, t'as, y a",
+    "Recognise filler words: du coup, genre, en gros",
+    "Follow the radio: news, guests, live reports",
+    "Talk about podcasts and what you listen to",
+    "Ask someone to repeat or slow down, without shame"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u06-l1",
+      "title": "Half-swallowed",
+      "topic": "The sounds of fast speech",
+      "outcome": "You can recognise everyday phrases when half the sounds are gone.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "chais-pas",
+          "type": "phrase",
+          "french": "Chais pas",
+          "english": "Dunno",
+          "pronunciation": "sheh PAH",
+          "audio": "assets/audio/c1/u06/chais_pas.mp3",
+          "note": "Je ne sais pas, at full speed. For the ear: don't write it in a letter!",
+          "exampleFrench": "Chais pas, demande à Léo.",
+          "exampleEnglish": "Dunno, ask Léo."
+        },
+        {
+          "id": "tas-vu",
+          "type": "phrase",
+          "french": "T'as vu ?",
+          "english": "Did you see? / You see?",
+          "pronunciation": "tah VEW",
+          "audio": "assets/audio/c1/u06/tas_vu.mp3",
+          "note": "Tu as becomes t'as, tu es becomes t'es.",
+          "exampleFrench": "T'as vu l'heure ?",
+          "exampleEnglish": "Have you seen the time?"
+        },
+        {
+          "id": "y-a-qua",
+          "type": "phrase",
+          "french": "Y a qu'à",
+          "english": "You just have to… / Let's just…",
+          "pronunciation": "yah KAH",
+          "audio": "assets/audio/c1/u06/y_a_qua.mp3",
+          "note": "Il n'y a qu'à, squeezed. Easy to say, as critics know!",
+          "exampleFrench": "Y a qu'à demander.",
+          "exampleEnglish": "You just have to ask."
+        },
+        {
+          "id": "fallait-pas",
+          "type": "phrase",
+          "french": "Fallait pas !",
+          "english": "You shouldn't have!",
+          "pronunciation": "fa-leh PAH",
+          "audio": "assets/audio/c1/u06/fallait_pas.mp3",
+          "note": "Il ne fallait pas. Said when you're given a present.",
+          "exampleFrench": "Des fleurs ? Oh, fallait pas !",
+          "exampleEnglish": "Flowers? Oh, you shouldn't have!"
+        },
+        {
+          "id": "tinquiete-pas-pour-ca",
+          "type": "phrase",
+          "french": "T'inquiète pas pour ça",
+          "english": "Don't worry about that",
+          "pronunciation": "tan-kyet PAH poor SAH",
+          "audio": "assets/audio/c1/u06/tinquiete_pas_pour_ca.mp3",
+          "note": "Six words that sound like one.",
+          "exampleFrench": "T'inquiète pas pour ça, c'est réglé.",
+          "exampleEnglish": "Don't worry about that, it's sorted."
+        },
+        {
+          "id": "peut-etre-vite",
+          "type": "phrase",
+          "french": "P't-être",
+          "english": "Maybe",
+          "pronunciation": "TEHTR",
+          "audio": "assets/audio/c1/u06/pt_etre.mp3",
+          "note": "Peut-être, with one sound gone. Often just \"p'têt\".",
+          "exampleFrench": "P't-être qu'il dort.",
+          "exampleEnglish": "Maybe he's asleep."
+        },
+        {
+          "id": "saisir",
+          "type": "word",
+          "french": "Saisir",
+          "english": "To catch / To grasp",
+          "verb": "saisir",
+          "pronunciation": "seh-ZEER",
+          "audio": "assets/audio/c1/u06/saisir.mp3",
+          "note": "A word, a rope, a chance. Also to seize goods.",
+          "exampleFrench": "Je n'ai pas saisi votre nom.",
+          "exampleEnglish": "I didn't catch your name."
+        },
+        {
+          "id": "le-debit",
+          "type": "word",
+          "french": "Le débit",
+          "english": "Pace of speech / Flow",
+          "pronunciation": "luh day-BEE",
+          "audio": "assets/audio/c1/u06/le_debit.mp3",
+          "note": "Also the flow of a river, or of the Internet: le haut débit.",
+          "exampleFrench": "Il a un débit très rapide.",
+          "exampleEnglish": "He speaks very fast."
+        },
+        {
+          "id": "articuler",
+          "type": "word",
+          "french": "Articuler",
+          "english": "To speak clearly",
+          "verb": "articuler",
+          "pronunciation": "ar-tee-kew-LAY",
+          "audio": "assets/audio/c1/u06/articuler.mp3",
+          "note": "To move your lips and say every sound.",
+          "exampleFrench": "Articule, je ne comprends rien !",
+          "exampleEnglish": "Speak clearly, I can't understand a thing!"
+        },
+        {
+          "id": "avaler",
+          "type": "word",
+          "french": "Avaler",
+          "english": "To swallow",
+          "verb": "avaler",
+          "pronunciation": "a-va-LAY",
+          "audio": "assets/audio/c1/u06/avaler.mp3",
+          "note": "Food, a pill or your words.",
+          "exampleFrench": "Il avale la moitié des mots.",
+          "exampleEnglish": "He swallows half his words."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u06-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Voire": "Or even",
+            "Quasiment": "Virtually",
+            "Soi-disant": "Supposedly",
+            "D'où": "Hence",
+            "T'inquiète !": "Don't worry!",
+            "Avoir la flemme": "Can't be bothered"
+          }
+        },
+        {
+          "id": "c1-u06-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker think?",
+          "french": "C'est cher, voire très cher, pour un simple sandwich.",
+          "answer": "The price is too high",
+          "options": [
+            "The price is fair",
+            "The sandwich is good",
+            "The price is too high"
+          ],
+          "itemId": "voire",
+          "audio": "assets/audio/c1/u06/cest_cher_voire_tres_cher_pour_un_simple_sandwich.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e3",
+          "type": "fillGap",
+          "prompt": "C'est risqué, j'en ___.",
+          "answer": "conviens",
+          "options": [
+            "suppose",
+            "conviens",
+            "convient"
+          ],
+          "itemId": "en-convenir"
+        },
+        {
+          "id": "c1-u06-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you ask the way, and a man answers \"Chais pas, chuis pas d'ici.\" What does he say first?",
+          "answer": "I don't know",
+          "options": [
+            "I'm late",
+            "It's here",
+            "I don't know"
+          ],
+          "itemId": "chais-pas"
+        },
+        {
+          "id": "c1-u06-l1-e5",
+          "type": "wordCard",
+          "itemId": "chais-pas"
+        },
+        {
+          "id": "c1-u06-l1-e6",
+          "type": "shadowing",
+          "french": "Chais pas",
+          "itemId": "chais-pas",
+          "audio": "assets/audio/c1/u06/chais_pas.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e7",
+          "type": "wordCard",
+          "itemId": "tas-vu"
+        },
+        {
+          "id": "c1-u06-l1-e8",
+          "type": "wordCard",
+          "itemId": "y-a-qua"
+        },
+        {
+          "id": "c1-u06-l1-e9",
+          "type": "shadowing",
+          "french": "Y a qu'à",
+          "itemId": "y-a-qua",
+          "audio": "assets/audio/c1/u06/y_a_qua.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e10",
+          "type": "wordCard",
+          "itemId": "fallait-pas"
+        },
+        {
+          "id": "c1-u06-l1-e11",
+          "type": "wordCard",
+          "itemId": "tinquiete-pas-pour-ca"
+        },
+        {
+          "id": "c1-u06-l1-e12",
+          "type": "shadowing",
+          "french": "T'inquiète pas pour ça",
+          "itemId": "tinquiete-pas-pour-ca",
+          "audio": "assets/audio/c1/u06/tinquiete_pas_pour_ca.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e13",
+          "type": "wordCard",
+          "itemId": "peut-etre-vite"
+        },
+        {
+          "id": "c1-u06-l1-e14",
+          "type": "wordCard",
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u06-l1-e15",
+          "type": "shadowing",
+          "french": "Saisir",
+          "itemId": "saisir",
+          "audio": "assets/audio/c1/u06/saisir.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e16",
+          "type": "wordCard",
+          "itemId": "le-debit"
+        },
+        {
+          "id": "c1-u06-l1-e17",
+          "type": "wordCard",
+          "itemId": "articuler"
+        },
+        {
+          "id": "c1-u06-l1-e18",
+          "type": "shadowing",
+          "french": "Articuler",
+          "itemId": "articuler",
+          "audio": "assets/audio/c1/u06/articuler.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e19",
+          "type": "wordCard",
+          "itemId": "avaler"
+        },
+        {
+          "id": "c1-u06-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Does the speaker know where Léo is?",
+          "french": "Il est où, Léo ? – Chais pas, p't-être à la cave.",
+          "answer": "No, only a guess",
+          "options": [
+            "Yes, for certain",
+            "He won't say",
+            "No, only a guess"
+          ],
+          "itemId": "peut-etre-vite",
+          "audio": "assets/audio/c1/u06/il_est_ou_leo_chais_pas_pt_etre_a_la_cave.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Chais pas": "Dunno",
+            "Fallait pas !": "You shouldn't have!",
+            "Saisir": "To catch, to grasp",
+            "Articuler": "To speak clearly",
+            "Avaler": "To swallow"
+          }
+        },
+        {
+          "id": "c1-u06-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You give your neighbour a box of chocolates. What does she say?",
+          "answer": "Oh, fallait pas !",
+          "options": [
+            "Oh, fallait pas !",
+            "T'as vu ?",
+            "Y a qu'à !"
+          ],
+          "itemId": "fallait-pas"
+        },
+        {
+          "id": "c1-u06-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker suggest?",
+          "french": "Y a plus de pain ? Ben, y a qu'à manger des pâtes !",
+          "answer": "Eating pasta",
+          "options": [
+            "Buying bread",
+            "Going out",
+            "Eating pasta"
+          ],
+          "itemId": "y-a-qua",
+          "audio": "assets/audio/c1/u06/y_a_plus_de_pain_ben_y_a_qua_manger_des_pates.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Tu as vu l'heure ?\" How will you really hear it?",
+          "answer": "T'as vu l'heure ?",
+          "options": [
+            "T'as vu l'heure ?",
+            "T'es vu l'heure ?",
+            "Tu a vu l'heure ?"
+          ],
+          "itemId": "tas-vu"
+        },
+        {
+          "id": "c1-u06-l1-e25",
+          "type": "match",
+          "prompt": "Match the fast version to the full one.",
+          "pairs": {
+            "Chais pas": "je ne sais pas",
+            "T'as vu ?": "tu as vu ?",
+            "Y a qu'à": "il n'y a qu'à",
+            "P't-être": "peut-être"
+          },
+          "itemId": "tas-vu"
+        },
+        {
+          "id": "c1-u06-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem?",
+          "french": "Allô ? Ça coupe ! J'ai pas saisi la fin de ta phrase.",
+          "answer": "They missed the end",
+          "options": [
+            "They're angry",
+            "They're lost",
+            "They missed the end"
+          ],
+          "itemId": "saisir",
+          "audio": "assets/audio/c1/u06/allo_ca_coupe_jai_pas_saisi_la_fin_de_ta_phrase.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Parler lentement",
+            "Répéter",
+            "Articuler",
+            "Avaler"
+          ],
+          "answer": "Avaler",
+          "why": "The others help you to be understood.",
+          "itemId": "avaler"
+        },
+        {
+          "id": "c1-u06-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai oublié d'apporter le dessert !\" \"T'inquiète pas pour ça !\" Is your friend annoyed?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "tinquiete-pas-pour-ca"
+        },
+        {
+          "id": "c1-u06-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is this host hard to follow?",
+          "french": "J'adore cette émission, mais l'animateur a un débit, on dirait une mitraillette !",
+          "answer": "He talks too fast",
+          "options": [
+            "He whispers",
+            "He speaks English",
+            "He talks too fast"
+          ],
+          "itemId": "le-debit",
+          "audio": "assets/audio/c1/u06/jadore_cette_emission_mais_lanimateur_a_un_debit_on_dirait_une.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e30",
+          "type": "fillGap",
+          "prompt": "Je n'ai pas bien ___ la question, vous pouvez répéter ?",
+          "answer": "saisi",
+          "options": [
+            "saisi",
+            "avalé",
+            "articulé"
+          ],
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u06-l1-e31",
+          "type": "buildSentence",
+          "english": "Speak clearly, the microphone is too far away. (to a friend)",
+          "tiles": [
+            "est",
+            "trop",
+            "micro",
+            "loin",
+            "le",
+            "articule"
+          ],
+          "answer": "Articule, le micro est trop loin.",
+          "itemId": "articuler"
+        },
+        {
+          "id": "c1-u06-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il avales ses mots, je ne comprends rien.",
+          "answer": "Il avale ses mots, je ne comprends rien.",
+          "options": [
+            "avalent",
+            "avaler",
+            "avale"
+          ],
+          "why": "With il, the ending is -e. It sounds the same.",
+          "itemId": "avaler"
+        },
+        {
+          "id": "c1-u06-l1-e33",
+          "type": "fillGap",
+          "prompt": "Pas de taxi ? Y a ___ marcher !",
+          "answer": "qu'à",
+          "options": [
+            "pas",
+            "quoi",
+            "qu'à"
+          ],
+          "itemId": "y-a-qua"
+        },
+        {
+          "id": "c1-u06-l1-e34",
+          "type": "translate",
+          "english": "Have you seen the time? (to a friend, fast)",
+          "answer": "T'as vu l'heure ?",
+          "alsoCorrect": [
+            "Tu as vu l'heure ?"
+          ],
+          "itemId": "tas-vu"
+        },
+        {
+          "id": "c1-u06-l1-e35",
+          "type": "buildSentence",
+          "english": "He has such a fast pace that I lose the thread. (use débit)",
+          "tiles": [
+            "rapide",
+            "que",
+            "a",
+            "si",
+            "perds",
+            "débit",
+            "fil",
+            "un",
+            "le",
+            "il",
+            "je"
+          ],
+          "answer": "Il a un débit si rapide que je perds le fil.",
+          "itemId": "le-debit"
+        },
+        {
+          "id": "c1-u06-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je n'ai pas saisie votre nom.",
+          "answer": "Je n'ai pas saisi votre nom.",
+          "options": [
+            "saisi",
+            "saisir",
+            "saisit"
+          ],
+          "why": "After ai, the past form: saisi. It sounds the same.",
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u06-l1-e37",
+          "type": "fillGap",
+          "prompt": "Un cadeau, pour moi ? Oh, il ne ___ pas !",
+          "answer": "fallait",
+          "options": [
+            "fallait",
+            "faut",
+            "faudra"
+          ],
+          "itemId": "fallait-pas"
+        },
+        {
+          "id": "c1-u06-l1-e38",
+          "type": "buildSentence",
+          "english": "Don't worry about that, we'll find another solution. (fast, use on)",
+          "tiles": [
+            "on",
+            "pour",
+            "ça",
+            "autre",
+            "pas",
+            "trouvera",
+            "t'inquiète",
+            "solution",
+            "une"
+          ],
+          "answer": "T'inquiète pas pour ça, on trouvera une autre solution.",
+          "itemId": "tinquiete-pas-pour-ca"
+        },
+        {
+          "id": "c1-u06-l1-e39",
+          "type": "translate",
+          "english": "Maybe he's asleep. (fast)",
+          "answer": "P't-être qu'il dort.",
+          "alsoCorrect": [
+            "Peut-être qu'il dort.",
+            "Il dort peut-être."
+          ],
+          "itemId": "peut-etre-vite"
+        },
+        {
+          "id": "c1-u06-l1-e40",
+          "type": "dictation",
+          "answer": "Je sais pas, demande à Léo.",
+          "itemId": "chais-pas",
+          "audio": "assets/audio/c1/u06/je_sais_pas_demande_a_leo.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Chais pas, demande à Léo.",
+          "itemId": "chais-pas",
+          "audio": "assets/audio/c1/u06/chais_pas_demande_a_leo.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e42",
+          "type": "sayIt",
+          "english": "I didn't catch your name. (polite)",
+          "answer": "Je n'ai pas saisi votre nom.",
+          "alsoCorrect": [
+            "J'ai pas saisi votre nom."
+          ],
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u06-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "T'as vu ce qu'il a fait ?",
+          "itemId": "tas-vu",
+          "audio": "assets/audio/c1/u06/tas_vu_ce_quil_a_fait.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e44",
+          "type": "sayIt",
+          "english": "You just have to ask. (fast)",
+          "answer": "Y a qu'à demander.",
+          "alsoCorrect": [
+            "Il n'y a qu'à demander."
+          ],
+          "itemId": "y-a-qua"
+        },
+        {
+          "id": "c1-u06-l1-e45",
+          "type": "sayIt",
+          "english": "He swallows half his words.",
+          "answer": "Il avale la moitié des mots.",
+          "alsoCorrect": [
+            "Il avale la moitié de ses mots."
+          ],
+          "itemId": "avaler"
+        },
+        {
+          "id": "c1-u06-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "T'inquiète pas pour ça, c'est réglé.",
+          "itemId": "tinquiete-pas-pour-ca",
+          "audio": "assets/audio/c1/u06/tinquiete_pas_pour_ca_cest_regle.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e47",
+          "type": "sayIt",
+          "english": "Flowers? Oh, you shouldn't have!",
+          "answer": "Des fleurs ? Oh, fallait pas !",
+          "alsoCorrect": [
+            "Des fleurs ? Oh, il ne fallait pas !",
+            "Des fleurs ? Oh, il fallait pas !"
+          ],
+          "itemId": "fallait-pas"
+        },
+        {
+          "id": "c1-u06-l1-e48",
+          "type": "sayIt",
+          "english": "Say these fast, as a French friend would: I don't know. Did you see? You just have to call.",
+          "answer": "Chais pas. T'as vu ? Y a qu'à appeler.",
+          "itemId": "peut-etre-vite"
+        },
+        {
+          "id": "c1-u06-l1-e49",
+          "type": "dictation",
+          "answer": "Articulez, s'il vous plaît, votre débit est trop rapide.",
+          "itemId": "articuler",
+          "audio": "assets/audio/c1/u06/articulez_sil_vous_plait_votre_debit_est_trop_rapide.mp3"
+        },
+        {
+          "id": "c1-u06-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"On a le haut débit à la maison.\" What is fast?",
+          "answer": "The Internet",
+          "options": [
+            "The river",
+            "The conversation",
+            "The Internet"
+          ],
+          "itemId": "le-debit"
+        },
+        {
+          "id": "c1-u06-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Chais pas": "Dunno",
+            "T'as vu ?": "Did you see?",
+            "Y a qu'à": "You just have to",
+            "Fallait pas !": "You shouldn't have!",
+            "P't-être": "Maybe",
+            "Le débit": "Pace of speech",
+            "Articuler": "To speak clearly",
+            "Avaler": "To swallow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u06-l2",
+      "title": "Little words",
+      "topic": "Fillers and hesitation",
+      "outcome": "You can follow, and use lightly, the little words that fill French speech.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "du-coup",
+          "type": "phrase",
+          "french": "Du coup",
+          "english": "So / As a result",
+          "pronunciation": "dew KOO",
+          "audio": "assets/audio/c1/u06/du_coup.mp3",
+          "note": "France's favourite two words. Some people say it in every sentence!",
+          "exampleFrench": "Il pleut, du coup on reste.",
+          "exampleEnglish": "It's raining, so we're staying in."
+        },
+        {
+          "id": "en-gros",
+          "type": "phrase",
+          "french": "En gros",
+          "english": "Roughly / Basically",
+          "pronunciation": "ahn GROH",
+          "audio": "assets/audio/c1/u06/en_gros.mp3",
+          "note": "To give the main idea. In a shop: wholesale.",
+          "exampleFrench": "En gros, c'est non.",
+          "exampleEnglish": "Basically, it's a no."
+        },
+        {
+          "id": "genre",
+          "type": "word",
+          "french": "Genre",
+          "english": "Like / Sort of",
+          "pronunciation": "ZHAHNR",
+          "audio": "assets/audio/c1/u06/genre.mp3",
+          "note": "Un genre is a kind. As a filler, it's young and very familiar.",
+          "exampleFrench": "Il est arrivé, genre, à midi.",
+          "exampleEnglish": "He arrived at, like, noon."
+        },
+        {
+          "id": "carrement",
+          "type": "word",
+          "french": "Carrément",
+          "english": "Totally / Downright",
+          "pronunciation": "ka-ray-MAHN",
+          "audio": "assets/audio/c1/u06/carrement.mp3",
+          "note": "From carré, square. Alone, it's a strong yes.",
+          "exampleFrench": "Il a carrément tout refusé.",
+          "exampleEnglish": "He downright refused everything."
+        },
+        {
+          "id": "tu-vois",
+          "type": "phrase",
+          "french": "Tu vois",
+          "english": "You see / You know",
+          "pronunciation": "tew VWAH",
+          "audio": "assets/audio/c1/u06/tu_vois.mp3",
+          "note": "Checks that the other person is following.",
+          "exampleFrench": "C'est différent, tu vois.",
+          "exampleEnglish": "It's different, you see."
+        },
+        {
+          "id": "enfin-bref",
+          "type": "phrase",
+          "french": "Enfin bref",
+          "english": "Anyway",
+          "pronunciation": "ahn-fan BREF",
+          "audio": "assets/audio/c1/u06/enfin_bref.mp3",
+          "note": "To close a long story.",
+          "exampleFrench": "Enfin bref, on est rentrés à pied.",
+          "exampleEnglish": "Anyway, we walked home."
+        },
+        {
+          "id": "figure-toi",
+          "type": "phrase",
+          "french": "Figure-toi que",
+          "english": "Would you believe that",
+          "pronunciation": "fee-gewr TWAH kuh",
+          "audio": "assets/audio/c1/u06/figure_toi_que.mp3",
+          "note": "Announces a surprise. With vous: figurez-vous que.",
+          "exampleFrench": "Figure-toi qu'il est marié !",
+          "exampleEnglish": "Would you believe he's married!"
+        },
+        {
+          "id": "tiens",
+          "type": "word",
+          "french": "Tiens !",
+          "english": "Oh! / Look!",
+          "pronunciation": "TYAN",
+          "audio": "assets/audio/c1/u06/tiens.mp3",
+          "note": "From tenir. Surprise, or something you hand over.",
+          "exampleFrench": "Tiens, il neige !",
+          "exampleEnglish": "Oh look, it's snowing!"
+        },
+        {
+          "id": "mine-de-rien",
+          "type": "phrase",
+          "french": "Mine de rien",
+          "english": "Without seeming to / All the same",
+          "pronunciation": "meen duh RYAN",
+          "audio": "assets/audio/c1/u06/mine_de_rien.mp3",
+          "note": "More than it seems.",
+          "exampleFrench": "Mine de rien, il est tard.",
+          "exampleEnglish": "It's got late without our noticing."
+        },
+        {
+          "id": "un-tic-de-langage",
+          "type": "word",
+          "french": "Un tic de langage",
+          "english": "A verbal tic",
+          "pronunciation": "uhn teek duh lahn-GAZH",
+          "audio": "assets/audio/c1/u06/un_tic_de_langage.mp3",
+          "note": "A word you repeat without hearing it. Everyone has one!",
+          "exampleFrench": "« Du coup » est un tic de langage.",
+          "exampleEnglish": "\"Du coup\" is a verbal tic."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u06-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Chais pas": "Dunno",
+            "Saisir": "To catch, to grasp",
+            "Avaler": "To swallow",
+            "Articuler": "To speak clearly",
+            "Bref": "In short",
+            "Une nuance": "A subtle difference"
+          }
+        },
+        {
+          "id": "c1-u06-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What should they do, says the speaker?",
+          "french": "On sait pas quoi offrir à Mamie ? Y a qu'à lui demander !",
+          "answer": "Ask her",
+          "options": [
+            "Ask her",
+            "Buy flowers",
+            "Forget it"
+          ],
+          "itemId": "y-a-qua",
+          "audio": "assets/audio/c1/u06/on_sait_pas_quoi_offrir_a_mamie_y_a_qua_lui_demander.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je n'ai pas saisis la blague.",
+          "answer": "Je n'ai pas saisi la blague.",
+          "options": [
+            "saisit",
+            "saisir",
+            "saisi"
+          ],
+          "why": "After ai, the past form: saisi. It sounds the same.",
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u06-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Le bus est passé sous mon nez, du coup, j'ai couru.\" What does \"du coup\" show?",
+          "answer": "The result",
+          "options": [
+            "The time",
+            "The result",
+            "The reason"
+          ],
+          "itemId": "du-coup"
+        },
+        {
+          "id": "c1-u06-l2-e5",
+          "type": "wordCard",
+          "itemId": "du-coup"
+        },
+        {
+          "id": "c1-u06-l2-e6",
+          "type": "shadowing",
+          "french": "Du coup",
+          "itemId": "du-coup",
+          "audio": "assets/audio/c1/u06/du_coup.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e7",
+          "type": "wordCard",
+          "itemId": "en-gros"
+        },
+        {
+          "id": "c1-u06-l2-e8",
+          "type": "wordCard",
+          "itemId": "genre"
+        },
+        {
+          "id": "c1-u06-l2-e9",
+          "type": "shadowing",
+          "french": "Genre",
+          "itemId": "genre",
+          "audio": "assets/audio/c1/u06/genre.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e10",
+          "type": "wordCard",
+          "itemId": "carrement"
+        },
+        {
+          "id": "c1-u06-l2-e11",
+          "type": "wordCard",
+          "itemId": "tu-vois"
+        },
+        {
+          "id": "c1-u06-l2-e12",
+          "type": "shadowing",
+          "french": "Tu vois",
+          "itemId": "tu-vois",
+          "audio": "assets/audio/c1/u06/tu_vois.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e13",
+          "type": "wordCard",
+          "itemId": "enfin-bref"
+        },
+        {
+          "id": "c1-u06-l2-e14",
+          "type": "wordCard",
+          "itemId": "figure-toi"
+        },
+        {
+          "id": "c1-u06-l2-e15",
+          "type": "shadowing",
+          "french": "Figure-toi que",
+          "itemId": "figure-toi",
+          "audio": "assets/audio/c1/u06/figure_toi_que.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e16",
+          "type": "wordCard",
+          "itemId": "tiens"
+        },
+        {
+          "id": "c1-u06-l2-e17",
+          "type": "wordCard",
+          "itemId": "mine-de-rien"
+        },
+        {
+          "id": "c1-u06-l2-e18",
+          "type": "shadowing",
+          "french": "Mine de rien",
+          "itemId": "mine-de-rien",
+          "audio": "assets/audio/c1/u06/mine_de_rien.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-tic-de-langage"
+        },
+        {
+          "id": "c1-u06-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did he do with the invitation?",
+          "french": "Je l'ai invité, il a carrément éclaté de rire et il est parti.",
+          "answer": "He laughed out loud",
+          "options": [
+            "He said yes",
+            "He laughed out loud",
+            "He said thank you"
+          ],
+          "itemId": "carrement",
+          "audio": "assets/audio/c1/u06/je_lai_invite_il_a_carrement_eclate_de_rire_et_il_est_parti.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Du coup": "So, as a result",
+            "En gros": "Roughly",
+            "Figure-toi que": "Would you believe that",
+            "Enfin bref": "Anyway",
+            "Un tic de langage": "A verbal tic"
+          }
+        },
+        {
+          "id": "c1-u06-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Your aunt has been telling a story for ten minutes, and gets lost. How does she end it?",
+          "answer": "Enfin bref, tout va bien.",
+          "options": [
+            "Figure-toi que tout va bien.",
+            "Mine de rien, tout va bien.",
+            "Enfin bref, tout va bien."
+          ],
+          "itemId": "enfin-bref"
+        },
+        {
+          "id": "c1-u06-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the surprise?",
+          "french": "Figure-toi que mon prof de piano a joué avec Aznavour quand il avait vingt ans !",
+          "answer": "He played with a star",
+          "options": [
+            "He's twenty",
+            "He played with a star",
+            "He can't play"
+          ],
+          "itemId": "figure-toi",
+          "audio": "assets/audio/c1/u06/figure_toi_que_mon_prof_de_piano_a_joue_avec_aznavour_quand_il_avait.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Tu viens à mon concert ?\" \"Carrément !\" What is the answer?",
+          "answer": "Yes, with pleasure",
+          "options": [
+            "Maybe",
+            "No",
+            "Yes, with pleasure"
+          ],
+          "itemId": "carrement"
+        },
+        {
+          "id": "c1-u06-l2-e25",
+          "type": "match",
+          "prompt": "Match the filler to its job.",
+          "pairs": {
+            "Du coup": "donne la suite",
+            "En gros": "résume",
+            "Tu vois": "vérifie qu'on suit",
+            "Tiens !": "montre la surprise"
+          },
+          "itemId": "tu-vois"
+        },
+        {
+          "id": "c1-u06-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the mother complain about?",
+          "french": "Il dit « genre » à chaque phrase ! « J'étais, genre, fatigué, et genre, j'ai dormi. » Ça me rend folle !",
+          "answer": "One word he repeats",
+          "options": [
+            "His sleep",
+            "One word he repeats",
+            "His clothes"
+          ],
+          "itemId": "genre",
+          "audio": "assets/audio/c1/u06/il_dit_genre_a_chaque_phrase_jetais_genre_fatigue_et_genre_jai_dormi.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Genre",
+            "En gros",
+            "Du coup",
+            "Un tic de langage"
+          ],
+          "answer": "Un tic de langage",
+          "why": "The others are fillers themselves.",
+          "itemId": "un-tic-de-langage"
+        },
+        {
+          "id": "c1-u06-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "You open the curtains, and everything is white. What do you say?",
+          "answer": "Tiens, il a neigé !",
+          "options": [
+            "Enfin bref, il a neigé !",
+            "Tiens, il a neigé !",
+            "Du coup, il a neigé !"
+          ],
+          "itemId": "tiens"
+        },
+        {
+          "id": "c1-u06-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does she notice?",
+          "french": "Mine de rien, ça fait trois heures qu'on parle, et le café est froid !",
+          "answer": "Time has flown",
+          "options": [
+            "Time has flown",
+            "The coffee is good",
+            "He talks too fast"
+          ],
+          "itemId": "mine-de-rien",
+          "audio": "assets/audio/c1/u06/mine_de_rien_ca_fait_trois_heures_quon_parle_et_le_cafe_est_froid.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e30",
+          "type": "fillGap",
+          "prompt": "J'ai raté mon train, du ___ je suis venu en voiture.",
+          "answer": "coup",
+          "options": [
+            "genre",
+            "coup",
+            "gros"
+          ],
+          "itemId": "du-coup"
+        },
+        {
+          "id": "c1-u06-l2-e31",
+          "type": "buildSentence",
+          "english": "Basically, he wants us to do his work. (use que nous fassions)",
+          "tiles": [
+            "son",
+            "fassions",
+            "nous",
+            "veut",
+            "que",
+            "gros",
+            "en",
+            "il",
+            "travail"
+          ],
+          "answer": "En gros, il veut que nous fassions son travail.",
+          "alsoCorrect": [
+            "Il veut, en gros, que nous fassions son travail."
+          ],
+          "itemId": "en-gros"
+        },
+        {
+          "id": "c1-u06-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Figurez-toi que j'ai gagné !",
+          "answer": "Figure-toi que j'ai gagné !",
+          "options": [
+            "Figures-toi",
+            "Figurer-toi",
+            "Figure-toi"
+          ],
+          "why": "To a friend: figure-toi. To others: figurez-vous.",
+          "itemId": "figure-toi"
+        },
+        {
+          "id": "c1-u06-l2-e33",
+          "type": "fillGap",
+          "prompt": "Mine de ___, tu as fait de gros progrès.",
+          "answer": "rien",
+          "options": [
+            "quoi",
+            "rien",
+            "tout"
+          ],
+          "itemId": "mine-de-rien"
+        },
+        {
+          "id": "c1-u06-l2-e34",
+          "type": "translate",
+          "english": "It's different, you see. (to a friend)",
+          "answer": "C'est différent, tu vois.",
+          "alsoCorrect": [
+            "Tu vois, c'est différent."
+          ],
+          "itemId": "tu-vois"
+        },
+        {
+          "id": "c1-u06-l2-e35",
+          "type": "buildSentence",
+          "english": "He downright forgot his own birthday.",
+          "tiles": [
+            "carrément",
+            "propre",
+            "oublié",
+            "a",
+            "il",
+            "son",
+            "anniversaire"
+          ],
+          "answer": "Il a carrément oublié son propre anniversaire.",
+          "itemId": "carrement"
+        },
+        {
+          "id": "c1-u06-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Du coups, on a annulé.",
+          "answer": "Du coup, on a annulé.",
+          "options": [
+            "coût",
+            "cou",
+            "coup"
+          ],
+          "why": "Du coup, singular: no s. It sounds the same.",
+          "itemId": "du-coup"
+        },
+        {
+          "id": "c1-u06-l2-e37",
+          "type": "fillGap",
+          "prompt": "___ bref, tout est bien qui finit bien.",
+          "answer": "Enfin",
+          "options": [
+            "Genre",
+            "Enfin",
+            "Tiens"
+          ],
+          "itemId": "enfin-bref"
+        },
+        {
+          "id": "c1-u06-l2-e38",
+          "type": "buildSentence",
+          "english": "Everybody has a verbal tic without knowing it.",
+          "tiles": [
+            "langage",
+            "le",
+            "sans",
+            "un",
+            "savoir",
+            "le",
+            "de",
+            "a",
+            "monde",
+            "tic",
+            "tout"
+          ],
+          "answer": "Tout le monde a un tic de langage sans le savoir.",
+          "alsoCorrect": [
+            "Sans le savoir, tout le monde a un tic de langage."
+          ],
+          "itemId": "un-tic-de-langage"
+        },
+        {
+          "id": "c1-u06-l2-e39",
+          "type": "translate",
+          "english": "Oh look, it's snowing!",
+          "answer": "Tiens, il neige !",
+          "itemId": "tiens"
+        },
+        {
+          "id": "c1-u06-l2-e40",
+          "type": "dictation",
+          "answer": "Il a dit, genre, trois mots.",
+          "itemId": "genre",
+          "audio": "assets/audio/c1/u06/il_a_dit_genre_trois_mots.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Du coup, on fait quoi ?",
+          "itemId": "du-coup",
+          "audio": "assets/audio/c1/u06/du_coup_on_fait_quoi.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e42",
+          "type": "sayIt",
+          "english": "Basically, it's a no.",
+          "answer": "En gros, c'est non.",
+          "itemId": "en-gros"
+        },
+        {
+          "id": "c1-u06-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Figure-toi qu'il est marié !",
+          "itemId": "figure-toi",
+          "audio": "assets/audio/c1/u06/figure_toi_quil_est_marie.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e44",
+          "type": "sayIt",
+          "english": "Anyway, we walked home. (use on)",
+          "answer": "Enfin bref, on est rentrés à pied.",
+          "itemId": "enfin-bref"
+        },
+        {
+          "id": "c1-u06-l2-e45",
+          "type": "sayIt",
+          "english": "It's got late without our noticing. (use mine)",
+          "answer": "Mine de rien, il est tard.",
+          "itemId": "mine-de-rien"
+        },
+        {
+          "id": "c1-u06-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est carrément génial !",
+          "itemId": "carrement",
+          "audio": "assets/audio/c1/u06/cest_carrement_genial.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e47",
+          "type": "sayIt",
+          "english": "\"Du coup\" is a verbal tic.",
+          "answer": "« Du coup » est un tic de langage.",
+          "alsoCorrect": [
+            "« Du coup », c'est un tic de langage."
+          ],
+          "itemId": "un-tic-de-langage"
+        },
+        {
+          "id": "c1-u06-l2-e48",
+          "type": "sayIt",
+          "english": "Tell a friend about your morning, with at least four of these little words. Don't overdo it!",
+          "answer": "Figure-toi que… Du coup, … Enfin bref, …",
+          "itemId": "tu-vois"
+        },
+        {
+          "id": "c1-u06-l2-e49",
+          "type": "dictation",
+          "answer": "Tiens, tu es déjà là, toi ?",
+          "itemId": "tiens",
+          "audio": "assets/audio/c1/u06/tiens_tu_es_deja_la_toi.mp3"
+        },
+        {
+          "id": "c1-u06-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ils vendent en gros.\" How does this shop sell?",
+          "answer": "In large quantities",
+          "options": [
+            "Roughly",
+            "In large quantities",
+            "Large clothes only"
+          ],
+          "itemId": "en-gros"
+        },
+        {
+          "id": "c1-u06-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Du coup": "So, as a result",
+            "Genre": "Like, sort of",
+            "Carrément": "Totally, downright",
+            "Tu vois": "You see",
+            "Enfin bref": "Anyway",
+            "Figure-toi que": "Would you believe that",
+            "Tiens !": "Oh! Look!",
+            "Mine de rien": "Without seeming to"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u06-l3",
+      "title": "On air",
+      "topic": "The radio",
+      "outcome": "You can follow a radio news bulletin and a live report.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-auditeur",
+          "type": "word",
+          "french": "Un auditeur",
+          "english": "A listener",
+          "pronunciation": "uhn noh-dee-TUHR",
+          "audio": "assets/audio/c1/u06/un_auditeur.mp3",
+          "note": "For a woman: une auditrice. For TV: un téléspectateur.",
+          "exampleFrench": "Un auditeur nous appelle de Brest.",
+          "exampleEnglish": "A listener is calling us from Brest."
+        },
+        {
+          "id": "un-animateur",
+          "type": "word",
+          "french": "Un animateur",
+          "english": "A host / A presenter",
+          "pronunciation": "uhn na-nee-ma-TUHR",
+          "audio": "assets/audio/c1/u06/un_animateur.mp3",
+          "note": "Une animatrice for a woman. Also a youth leader at a holiday camp.",
+          "exampleFrench": "Notre animatrice est très drôle.",
+          "exampleEnglish": "Our host is very funny."
+        },
+        {
+          "id": "une-chronique",
+          "type": "word",
+          "french": "Une chronique",
+          "english": "A regular feature / A column",
+          "pronunciation": "ewn kro-NEEK",
+          "audio": "assets/audio/c1/u06/une_chronique.mp3",
+          "note": "On the radio or in the paper. As an adjective: une maladie chronique.",
+          "exampleFrench": "Sa chronique dure trois minutes.",
+          "exampleEnglish": "Her feature lasts three minutes."
+        },
+        {
+          "id": "un-reportage",
+          "type": "word",
+          "french": "Un reportage",
+          "english": "A report",
+          "pronunciation": "uhn ruh-por-TAZH",
+          "audio": "assets/audio/c1/u06/un_reportage.mp3",
+          "note": "Made on the spot, by a journalist who went there.",
+          "exampleFrench": "J'ai écouté un reportage sur la pêche.",
+          "exampleEnglish": "I listened to a report on fishing."
+        },
+        {
+          "id": "diffuser",
+          "type": "word",
+          "french": "Diffuser",
+          "english": "To broadcast",
+          "verb": "diffuser",
+          "pronunciation": "dee-few-ZAY",
+          "audio": "assets/audio/c1/u06/diffuser.mp3",
+          "note": "La diffusion. Une rediffusion: a repeat.",
+          "exampleFrench": "L'émission est diffusée le lundi.",
+          "exampleEnglish": "The programme is broadcast on Mondays."
+        },
+        {
+          "id": "les-gros-titres",
+          "type": "phrase",
+          "french": "Les gros titres",
+          "english": "The headlines",
+          "pronunciation": "lay groh TEETR",
+          "audio": "assets/audio/c1/u06/les_gros_titres.mp3",
+          "note": "Read at the start of the news. Faire les gros titres: to hit the headlines.",
+          "exampleFrench": "Voici les gros titres.",
+          "exampleEnglish": "Here are the headlines."
+        },
+        {
+          "id": "a-lantenne",
+          "type": "phrase",
+          "french": "À l'antenne",
+          "english": "On air",
+          "pronunciation": "ah lahn-TEN",
+          "audio": "assets/audio/c1/u06/a_lantenne.mp3",
+          "note": "Une antenne is an aerial. Rendre l'antenne: to hand back to the studio.",
+          "exampleFrench": "Vous êtes à l'antenne !",
+          "exampleEnglish": "You're on air!"
+        },
+        {
+          "id": "en-duplex",
+          "type": "phrase",
+          "french": "En duplex",
+          "english": "Live from another place",
+          "pronunciation": "ahn dew-PLEKS",
+          "audio": "assets/audio/c1/u06/en_duplex.mp3",
+          "note": "Two places at once: the studio, and a reporter somewhere else.",
+          "exampleFrench": "Elle est en duplex de Dakar.",
+          "exampleEnglish": "She's joining us live from Dakar."
+        },
+        {
+          "id": "un-envoye-special",
+          "type": "phrase",
+          "french": "Un envoyé spécial",
+          "english": "A special correspondent",
+          "pronunciation": "uhn nahn-vwa-yay spay-SYAL",
+          "audio": "assets/audio/c1/u06/un_envoye_special.mp3",
+          "note": "For a woman: une envoyée spéciale.",
+          "exampleFrench": "Notre envoyé spécial est sur place.",
+          "exampleEnglish": "Our special correspondent is there."
+        },
+        {
+          "id": "sans-transition",
+          "type": "phrase",
+          "french": "Sans transition",
+          "english": "And now for something else",
+          "pronunciation": "sahn trahn-zee-SYOHN",
+          "audio": "assets/audio/c1/u06/sans_transition.mp3",
+          "note": "The famous line of newsreaders, who then change subject completely.",
+          "exampleFrench": "Et, sans transition, la météo !",
+          "exampleEnglish": "And now, the weather!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u06-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Du coup": "So, as a result",
+            "En gros": "Roughly",
+            "Mine de rien": "Without seeming to",
+            "Figure-toi que": "Would you believe that",
+            "En direct": "Live",
+            "Une émission": "A programme"
+          }
+        },
+        {
+          "id": "c1-u06-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is his verbal tic?",
+          "french": "Tu sais combien de fois tu as dit « en gros » depuis ce matin ? Quarante fois !",
+          "answer": "En gros",
+          "options": [
+            "En gros",
+            "Du coup",
+            "Tu vois"
+          ],
+          "itemId": "un-tic-de-langage",
+          "audio": "assets/audio/c1/u06/tu_sais_combien_de_fois_tu_as_dit_en_gros_depuis_ce_matin_quarante.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il a ___ quitté la table sans un mot.",
+          "answer": "carrément",
+          "options": [
+            "carrément",
+            "genre",
+            "en gros"
+          ],
+          "itemId": "carrement"
+        },
+        {
+          "id": "c1-u06-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Un auditeur nous appelle de Marseille. Bonjour, Paul !\" Who is Paul?",
+          "answer": "Someone listening to the show",
+          "options": [
+            "The host",
+            "A singer",
+            "Someone listening to the show"
+          ],
+          "itemId": "un-auditeur"
+        },
+        {
+          "id": "c1-u06-l3-e5",
+          "type": "wordCard",
+          "itemId": "un-auditeur"
+        },
+        {
+          "id": "c1-u06-l3-e6",
+          "type": "shadowing",
+          "french": "Un auditeur",
+          "itemId": "un-auditeur",
+          "audio": "assets/audio/c1/u06/un_auditeur.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e7",
+          "type": "wordCard",
+          "itemId": "un-animateur"
+        },
+        {
+          "id": "c1-u06-l3-e8",
+          "type": "wordCard",
+          "itemId": "une-chronique"
+        },
+        {
+          "id": "c1-u06-l3-e9",
+          "type": "shadowing",
+          "french": "Une chronique",
+          "itemId": "une-chronique",
+          "audio": "assets/audio/c1/u06/une_chronique.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e10",
+          "type": "wordCard",
+          "itemId": "un-reportage"
+        },
+        {
+          "id": "c1-u06-l3-e11",
+          "type": "wordCard",
+          "itemId": "diffuser"
+        },
+        {
+          "id": "c1-u06-l3-e12",
+          "type": "shadowing",
+          "french": "Diffuser",
+          "itemId": "diffuser",
+          "audio": "assets/audio/c1/u06/diffuser.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e13",
+          "type": "wordCard",
+          "itemId": "les-gros-titres"
+        },
+        {
+          "id": "c1-u06-l3-e14",
+          "type": "wordCard",
+          "itemId": "a-lantenne"
+        },
+        {
+          "id": "c1-u06-l3-e15",
+          "type": "shadowing",
+          "french": "À l'antenne",
+          "itemId": "a-lantenne",
+          "audio": "assets/audio/c1/u06/a_lantenne.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e16",
+          "type": "wordCard",
+          "itemId": "en-duplex"
+        },
+        {
+          "id": "c1-u06-l3-e17",
+          "type": "wordCard",
+          "itemId": "un-envoye-special"
+        },
+        {
+          "id": "c1-u06-l3-e18",
+          "type": "shadowing",
+          "french": "Un envoyé spécial",
+          "itemId": "un-envoye-special",
+          "audio": "assets/audio/c1/u06/un_envoye_special.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e19",
+          "type": "wordCard",
+          "itemId": "sans-transition"
+        },
+        {
+          "id": "c1-u06-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where is the reporter?",
+          "french": "Et nous retrouvons Sophie Lambert, en duplex de Montréal, où il fait encore nuit.",
+          "answer": "In Montreal",
+          "options": [
+            "At home",
+            "In the studio",
+            "In Montreal"
+          ],
+          "itemId": "en-duplex",
+          "audio": "assets/audio/c1/u06/et_nous_retrouvons_sophie_lambert_en_duplex_de_montreal_ou_il_fait.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un auditeur": "A listener",
+            "Un animateur": "A host",
+            "Diffuser": "To broadcast",
+            "Les gros titres": "The headlines",
+            "À l'antenne": "On air"
+          }
+        },
+        {
+          "id": "c1-u06-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "A journalist spends a week on a fishing boat, and tells its story on the radio. What did she make?",
+          "answer": "Un reportage",
+          "options": [
+            "Une transition",
+            "Un reportage",
+            "Une antenne"
+          ],
+          "itemId": "un-reportage"
+        },
+        {
+          "id": "c1-u06-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "When is the programme on?",
+          "french": "Ce documentaire sera diffusé dimanche soir, et il restera en ligne pendant un mois.",
+          "answer": "On Sunday evening",
+          "options": [
+            "Tonight",
+            "On Sunday evening",
+            "Next month"
+          ],
+          "itemId": "diffuser",
+          "audio": "assets/audio/c1/u06/ce_documentaire_sera_diffuse_dimanche_soir_et_il_restera_en_ligne.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "After a report on the war, the newsreader says \"Et, sans transition, le football !\" What is she doing?",
+          "answer": "Changing subject completely",
+          "options": [
+            "Changing subject completely",
+            "Going live",
+            "Ending the programme"
+          ],
+          "itemId": "sans-transition"
+        },
+        {
+          "id": "c1-u06-l3-e25",
+          "type": "match",
+          "prompt": "Match the person to the job.",
+          "pairs": {
+            "Un auditeur": "il écoute",
+            "Un animateur": "il présente l'émission",
+            "Un envoyé spécial": "il raconte sur place",
+            "Un invité": "il répond aux questions"
+          },
+          "itemId": "un-envoye-special"
+        },
+        {
+          "id": "c1-u06-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does Guillaume do on the show?",
+          "french": "Tous les matins à huit heures vingt, retrouvez la chronique de Guillaume : trois minutes sur les mots.",
+          "answer": "A short daily feature",
+          "options": [
+            "A short daily feature",
+            "The news",
+            "The weather"
+          ],
+          "itemId": "une-chronique",
+          "audio": "assets/audio/c1/u06/tous_les_matins_a_huit_heures_vingt_retrouvez_la_chronique_de.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une chronique",
+            "Un animateur",
+            "Un reportage",
+            "Une émission"
+          ],
+          "answer": "Un animateur",
+          "why": "The others are things you listen to.",
+          "itemId": "un-animateur"
+        },
+        {
+          "id": "c1-u06-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "The red light is on, and the host puts a finger to his lips. Why?",
+          "answer": "On est à l'antenne.",
+          "options": [
+            "On est en vacances.",
+            "On est en grève.",
+            "On est à l'antenne."
+          ],
+          "itemId": "a-lantenne"
+        },
+        {
+          "id": "c1-u06-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What made the headlines?",
+          "french": "La victoire des Bleues fait les gros titres de tous les journaux ce matin.",
+          "answer": "A women's team",
+          "options": [
+            "A women's team",
+            "A storm",
+            "An election"
+          ],
+          "itemId": "les-gros-titres",
+          "audio": "assets/audio/c1/u06/la_victoire_des_bleues_fait_les_gros_titres_de_tous_les_journaux_ce.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e30",
+          "type": "fillGap",
+          "prompt": "Nos ___ peuvent poser leurs questions au 01 45 20 10 10.",
+          "answer": "auditeurs",
+          "options": [
+            "antennes",
+            "auditeurs",
+            "chroniques"
+          ],
+          "itemId": "un-auditeur"
+        },
+        {
+          "id": "c1-u06-l3-e31",
+          "type": "buildSentence",
+          "english": "The host cut the guest off after ten seconds. (use couper la parole)",
+          "tiles": [
+            "après",
+            "dix",
+            "la",
+            "a",
+            "parole",
+            "l'invité",
+            "secondes",
+            "l'animateur",
+            "coupé",
+            "à"
+          ],
+          "answer": "L'animateur a coupé la parole à l'invité après dix secondes.",
+          "alsoCorrect": [
+            "Après dix secondes, l'animateur a coupé la parole à l'invité."
+          ],
+          "itemId": "un-animateur"
+        },
+        {
+          "id": "c1-u06-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "L'émission est diffusé en direct.",
+          "answer": "L'émission est diffusée en direct.",
+          "options": [
+            "diffusés",
+            "diffuser",
+            "diffusée"
+          ],
+          "why": "Émission is feminine: diffusée. It sounds the same.",
+          "itemId": "diffuser"
+        },
+        {
+          "id": "c1-u06-l3-e33",
+          "type": "fillGap",
+          "prompt": "Notre envoyé ___ est arrivé hier à Beyrouth.",
+          "answer": "spécial",
+          "options": [
+            "spécial",
+            "chronique",
+            "direct"
+          ],
+          "itemId": "un-envoye-special"
+        },
+        {
+          "id": "c1-u06-l3-e34",
+          "type": "translate",
+          "english": "Here are the headlines.",
+          "answer": "Voici les gros titres.",
+          "alsoCorrect": [
+            "Voilà les gros titres."
+          ],
+          "itemId": "les-gros-titres"
+        },
+        {
+          "id": "c1-u06-l3-e35",
+          "type": "buildSentence",
+          "english": "I listened to a gripping report on the last lighthouse keepers.",
+          "tiles": [
+            "de",
+            "les",
+            "écouté",
+            "reportage",
+            "j'ai",
+            "un",
+            "phare",
+            "derniers",
+            "passionnant",
+            "sur",
+            "gardiens"
+          ],
+          "answer": "J'ai écouté un reportage passionnant sur les derniers gardiens de phare.",
+          "itemId": "un-reportage"
+        },
+        {
+          "id": "c1-u06-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Sa chroniques passe à sept heures.",
+          "answer": "Sa chronique passe à sept heures.",
+          "options": [
+            "chronique",
+            "chroniqueur",
+            "chronologie"
+          ],
+          "why": "One feature: sa chronique. It sounds the same.",
+          "itemId": "une-chronique"
+        },
+        {
+          "id": "c1-u06-l3-e37",
+          "type": "fillGap",
+          "prompt": "Attention, vous êtes à l'___ dans cinq secondes !",
+          "answer": "antenne",
+          "options": [
+            "émission",
+            "épisode",
+            "antenne"
+          ],
+          "itemId": "a-lantenne"
+        },
+        {
+          "id": "c1-u06-l3-e38",
+          "type": "buildSentence",
+          "english": "We go live to Dakar, where our journalist is waiting for us. (use nous sommes)",
+          "tiles": [
+            "notre",
+            "de",
+            "nous",
+            "Dakar",
+            "sommes",
+            "où",
+            "nous",
+            "en",
+            "attend",
+            "duplex",
+            "journaliste"
+          ],
+          "answer": "Nous sommes en duplex de Dakar, où notre journaliste nous attend.",
+          "itemId": "en-duplex"
+        },
+        {
+          "id": "c1-u06-l3-e39",
+          "type": "translate",
+          "english": "And now, the weather! (the newsreader's phrase)",
+          "answer": "Et, sans transition, la météo !",
+          "alsoCorrect": [
+            "Sans transition, la météo !"
+          ],
+          "itemId": "sans-transition"
+        },
+        {
+          "id": "c1-u06-l3-e40",
+          "type": "dictation",
+          "answer": "Les auditeurs adorent cette chronique.",
+          "itemId": "un-auditeur",
+          "audio": "assets/audio/c1/u06/les_auditeurs_adorent_cette_chronique.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous êtes à l'antenne !",
+          "itemId": "a-lantenne",
+          "audio": "assets/audio/c1/u06/vous_etes_a_lantenne.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e42",
+          "type": "sayIt",
+          "english": "Our special correspondent is there. (use sur place)",
+          "answer": "Notre envoyé spécial est sur place.",
+          "alsoCorrect": [
+            "Notre envoyée spéciale est sur place."
+          ],
+          "itemId": "un-envoye-special"
+        },
+        {
+          "id": "c1-u06-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Voici les gros titres de ce jeudi.",
+          "itemId": "les-gros-titres",
+          "audio": "assets/audio/c1/u06/voici_les_gros_titres_de_ce_jeudi.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e44",
+          "type": "sayIt",
+          "english": "She's joining us live from Dakar. (use duplex)",
+          "answer": "Elle est en duplex de Dakar.",
+          "alsoCorrect": [
+            "Elle est en duplex depuis Dakar."
+          ],
+          "itemId": "en-duplex"
+        },
+        {
+          "id": "c1-u06-l3-e45",
+          "type": "sayIt",
+          "english": "The programme is broadcast on Mondays.",
+          "answer": "L'émission est diffusée le lundi.",
+          "alsoCorrect": [
+            "L'émission est diffusée tous les lundis."
+          ],
+          "itemId": "diffuser"
+        },
+        {
+          "id": "c1-u06-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Et, sans transition, la météo !",
+          "itemId": "sans-transition",
+          "audio": "assets/audio/c1/u06/et_sans_transition_la_meteo.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e47",
+          "type": "sayIt",
+          "english": "The host is very funny. (a woman)",
+          "answer": "L'animatrice est très drôle.",
+          "itemId": "un-animateur"
+        },
+        {
+          "id": "c1-u06-l3-e48",
+          "type": "sayIt",
+          "english": "Present your own news bulletin: two headlines, one live link, and the weather.",
+          "answer": "Voici les gros titres… En duplex de… Sans transition, …",
+          "itemId": "un-reportage"
+        },
+        {
+          "id": "c1-u06-l3-e49",
+          "type": "dictation",
+          "answer": "Sa chronique est rediffusée à midi.",
+          "itemId": "une-chronique",
+          "audio": "assets/audio/c1/u06/sa_chronique_est_rediffusee_a_midi.mp3"
+        },
+        {
+          "id": "c1-u06-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je rends l'antenne.\" What is the reporter doing?",
+          "answer": "Handing back to the studio",
+          "options": [
+            "Handing back to the studio",
+            "Resigning",
+            "Returning an aerial"
+          ],
+          "itemId": "a-lantenne"
+        },
+        {
+          "id": "c1-u06-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un auditeur": "A listener",
+            "Une chronique": "A regular feature",
+            "Un reportage": "A report",
+            "Les gros titres": "The headlines",
+            "À l'antenne": "On air",
+            "En duplex": "Live from another place",
+            "Un envoyé spécial": "A special correspondent",
+            "Sans transition": "And now for something else"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u06-l4",
+      "title": "In your ears",
+      "topic": "Podcasts and listening habits",
+      "outcome": "You can talk about podcasts and how you train your ear.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-episode",
+          "type": "word",
+          "french": "Un épisode",
+          "english": "An episode",
+          "pronunciation": "uhn nay-pee-ZOD",
+          "audio": "assets/audio/c1/u06/un_episode.mp3",
+          "note": "Of a podcast or a series. In Quebec, a podcast is un balado.",
+          "exampleFrench": "Le dernier épisode est génial.",
+          "exampleEnglish": "The latest episode is brilliant."
+        },
+        {
+          "id": "sabonner-a",
+          "type": "phrase",
+          "french": "S'abonner à",
+          "english": "To subscribe to",
+          "verb": "s'abonner",
+          "pronunciation": "sa-bo-NAY ah",
+          "audio": "assets/audio/c1/u06/sabonner_a.mp3",
+          "note": "A podcast, a newspaper, a gym. Un abonné: a subscriber.",
+          "exampleFrench": "Je me suis abonné à trois podcasts.",
+          "exampleEnglish": "I've subscribed to three podcasts."
+        },
+        {
+          "id": "zapper",
+          "type": "word",
+          "french": "Zapper",
+          "english": "To skip / To channel-hop",
+          "verb": "zapper",
+          "pronunciation": "za-PAY",
+          "audio": "assets/audio/c1/u06/zapper.mp3",
+          "note": "Familiarly also to forget: j'ai zappé ton anniversaire !",
+          "exampleFrench": "Je zappe toujours la pub.",
+          "exampleEnglish": "I always skip the ads."
+        },
+        {
+          "id": "la-pub",
+          "type": "word",
+          "french": "La pub",
+          "english": "Ads / An advert",
+          "pronunciation": "la PEWB",
+          "audio": "assets/audio/c1/u06/la_pub.mp3",
+          "note": "Short for la publicité.",
+          "exampleFrench": "Il y a trop de pub.",
+          "exampleEnglish": "There are too many ads."
+        },
+        {
+          "id": "tendre-loreille",
+          "type": "phrase",
+          "french": "Tendre l'oreille",
+          "english": "To listen hard / To prick up one's ears",
+          "verb": "tendre",
+          "pronunciation": "tahndr lo-RAY",
+          "audio": "assets/audio/c1/u06/tendre_loreille.mp3",
+          "note": "For something quiet, or suddenly interesting.",
+          "exampleFrench": "J'ai tendu l'oreille.",
+          "exampleEnglish": "I pricked up my ears."
+        },
+        {
+          "id": "le-bruit-de-fond",
+          "type": "phrase",
+          "french": "Le bruit de fond",
+          "english": "Background noise",
+          "pronunciation": "luh brwee duh FOHN",
+          "audio": "assets/audio/c1/u06/le_bruit_de_fond.mp3",
+          "note": "Un fond sonore is nicer: soft music behind the voices.",
+          "exampleFrench": "Il y a trop de bruit de fond.",
+          "exampleEnglish": "There's too much background noise."
+        },
+        {
+          "id": "accro",
+          "type": "word",
+          "french": "Accro",
+          "english": "Hooked / Addicted",
+          "pronunciation": "a-KROH",
+          "audio": "assets/audio/c1/u06/accro.mp3",
+          "note": "Short for accroché. Accro à, followed by the thing.",
+          "exampleFrench": "Je suis accro à ce podcast.",
+          "exampleEnglish": "I'm hooked on this podcast."
+        },
+        {
+          "id": "ralentir",
+          "type": "word",
+          "french": "Ralentir",
+          "english": "To slow down",
+          "verb": "ralentir",
+          "pronunciation": "ra-lahn-TEER",
+          "audio": "assets/audio/c1/u06/ralentir.mp3",
+          "note": "On the road, in speech or in an app: at 0.8 speed.",
+          "exampleFrench": "Ralentis un peu, s'il te plaît.",
+          "exampleEnglish": "Slow down a bit, please."
+        },
+        {
+          "id": "decrocher",
+          "type": "word",
+          "french": "Décrocher",
+          "english": "To lose the thread / To pick up (the phone)",
+          "verb": "décrocher",
+          "pronunciation": "day-kro-SHAY",
+          "audio": "assets/audio/c1/u06/decrocher.mp3",
+          "note": "Décrocher un contrat: to land a contract. A busy verb!",
+          "exampleFrench": "J'ai décroché au bout de cinq minutes.",
+          "exampleEnglish": "I lost the thread after five minutes."
+        },
+        {
+          "id": "captivant",
+          "type": "word",
+          "french": "Captivant",
+          "english": "Captivating",
+          "pronunciation": "kap-tee-VAHN",
+          "audio": "assets/audio/c1/u06/captivant.mp3",
+          "note": "It holds you prisoner: un captif is a prisoner.",
+          "exampleFrench": "C'est un récit captivant.",
+          "exampleEnglish": "It's a captivating story."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u06-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un auditeur": "A listener",
+            "Diffuser": "To broadcast",
+            "Les gros titres": "The headlines",
+            "Une chronique": "A regular feature",
+            "Le débit": "Pace of speech",
+            "Passionnant": "Gripping"
+          }
+        },
+        {
+          "id": "c1-u06-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Who is speaking to us from Kyiv?",
+          "french": "Notre envoyée spéciale est à Kyiv depuis trois semaines. Bonjour, Claire.",
+          "answer": "A reporter",
+          "options": [
+            "A listener",
+            "A reporter",
+            "A tourist"
+          ],
+          "itemId": "un-envoye-special",
+          "audio": "assets/audio/c1/u06/notre_envoyee_speciale_est_a_kyiv_depuis_trois_semaines_bonjour_claire.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Voici les gros titre de ce soir.",
+          "answer": "Voici les gros titres de ce soir.",
+          "options": [
+            "titres",
+            "titrer",
+            "tiers"
+          ],
+          "why": "Always several: les gros titres. It sounds the same.",
+          "itemId": "les-gros-titres"
+        },
+        {
+          "id": "c1-u06-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Au bout de dix minutes de chiffres, j'ai décroché.\" What happened to the listener?",
+          "answer": "They stopped following",
+          "options": [
+            "They stopped following",
+            "They won",
+            "They answered the phone"
+          ],
+          "itemId": "decrocher"
+        },
+        {
+          "id": "c1-u06-l4-e5",
+          "type": "wordCard",
+          "itemId": "un-episode"
+        },
+        {
+          "id": "c1-u06-l4-e6",
+          "type": "shadowing",
+          "french": "Un épisode",
+          "itemId": "un-episode",
+          "audio": "assets/audio/c1/u06/un_episode.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e7",
+          "type": "wordCard",
+          "itemId": "sabonner-a"
+        },
+        {
+          "id": "c1-u06-l4-e8",
+          "type": "wordCard",
+          "itemId": "zapper"
+        },
+        {
+          "id": "c1-u06-l4-e9",
+          "type": "shadowing",
+          "french": "Zapper",
+          "itemId": "zapper",
+          "audio": "assets/audio/c1/u06/zapper.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e10",
+          "type": "wordCard",
+          "itemId": "la-pub"
+        },
+        {
+          "id": "c1-u06-l4-e11",
+          "type": "wordCard",
+          "itemId": "tendre-loreille"
+        },
+        {
+          "id": "c1-u06-l4-e12",
+          "type": "shadowing",
+          "french": "Tendre l'oreille",
+          "itemId": "tendre-loreille",
+          "audio": "assets/audio/c1/u06/tendre_loreille.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e13",
+          "type": "wordCard",
+          "itemId": "le-bruit-de-fond"
+        },
+        {
+          "id": "c1-u06-l4-e14",
+          "type": "wordCard",
+          "itemId": "accro"
+        },
+        {
+          "id": "c1-u06-l4-e15",
+          "type": "shadowing",
+          "french": "Accro",
+          "itemId": "accro",
+          "audio": "assets/audio/c1/u06/accro.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e16",
+          "type": "wordCard",
+          "itemId": "ralentir"
+        },
+        {
+          "id": "c1-u06-l4-e17",
+          "type": "wordCard",
+          "itemId": "decrocher"
+        },
+        {
+          "id": "c1-u06-l4-e18",
+          "type": "shadowing",
+          "french": "Décrocher",
+          "itemId": "decrocher",
+          "audio": "assets/audio/c1/u06/decrocher.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e19",
+          "type": "wordCard",
+          "itemId": "captivant"
+        },
+        {
+          "id": "c1-u06-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he do on the way to work?",
+          "french": "Dans le métro, j'écoute un épisode à l'aller et un autre au retour.",
+          "answer": "Listens to two episodes",
+          "options": [
+            "Reads a book",
+            "Listens to two episodes",
+            "Sleeps"
+          ],
+          "itemId": "un-episode",
+          "audio": "assets/audio/c1/u06/dans_le_metro_jecoute_un_episode_a_laller_et_un_autre_au_retour.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "S'abonner à": "To subscribe to",
+            "Zapper": "To skip",
+            "Décrocher": "To lose the thread",
+            "Ralentir": "To slow down",
+            "Accro": "Hooked"
+          }
+        },
+        {
+          "id": "c1-u06-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "In a café, the next table whispers your name. What do you do?",
+          "answer": "Je tends l'oreille.",
+          "options": [
+            "Je tends l'oreille.",
+            "Je zappe.",
+            "Je m'abonne."
+          ],
+          "itemId": "tendre-loreille"
+        },
+        {
+          "id": "c1-u06-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why is this recording hard to hear?",
+          "french": "L'interview a été faite dans une gare. Avec tout ce bruit de fond, on comprend un mot sur deux !",
+          "answer": "The noise behind",
+          "options": [
+            "The speed",
+            "The accent",
+            "The noise behind"
+          ],
+          "itemId": "le-bruit-de-fond",
+          "audio": "assets/audio/c1/u06/linterview_a_ete_faite_dans_une_gare_avec_tout_ce_bruit_de_fond_on.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai écouté douze épisodes en deux jours.\" What is the person?",
+          "answer": "Accro",
+          "options": [
+            "Fauché",
+            "Accro",
+            "Têtu"
+          ],
+          "itemId": "accro"
+        },
+        {
+          "id": "c1-u06-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "S'abonner": "se désabonner",
+            "Ralentir": "accélérer",
+            "Captivant": "ennuyeux",
+            "Décrocher": "suivre jusqu'au bout"
+          },
+          "itemId": "captivant"
+        },
+        {
+          "id": "c1-u06-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What annoys her?",
+          "french": "Toutes les cinq minutes, ils arrêtent l'histoire pour vendre du dentifrice. Trop de pub !",
+          "answer": "The ads",
+          "options": [
+            "The story",
+            "The ads",
+            "The voice"
+          ],
+          "itemId": "la-pub",
+          "audio": "assets/audio/c1/u06/toutes_les_cinq_minutes_ils_arretent_lhistoire_pour_vendre_du.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Zapper",
+            "S'abonner",
+            "Écouter",
+            "Suivre"
+          ],
+          "answer": "Zapper",
+          "why": "The others show interest.",
+          "itemId": "zapper"
+        },
+        {
+          "id": "c1-u06-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "The recording is too fast for you. What can the app do?",
+          "answer": "Ralentir",
+          "options": [
+            "Diffuser",
+            "S'abonner",
+            "Ralentir"
+          ],
+          "itemId": "ralentir"
+        },
+        {
+          "id": "c1-u06-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is free, and what isn't?",
+          "french": "Le podcast est gratuit, mais si vous vous abonnez, vous aurez les épisodes une semaine plus tôt.",
+          "answer": "Early episodes cost money",
+          "options": [
+            "Nothing is free",
+            "Everything is free",
+            "Early episodes cost money"
+          ],
+          "itemId": "sabonner-a",
+          "audio": "assets/audio/c1/u06/le_podcast_est_gratuit_mais_si_vous_vous_abonnez_vous_aurez_les.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e30",
+          "type": "fillGap",
+          "prompt": "Désolé, j'ai complètement ___ ton anniversaire !",
+          "answer": "zappé",
+          "options": [
+            "zappé",
+            "abonné",
+            "ralenti"
+          ],
+          "itemId": "zapper"
+        },
+        {
+          "id": "c1-u06-l4-e31",
+          "type": "buildSentence",
+          "english": "I subscribed to a podcast about the history of words. (use je me suis abonné)",
+          "tiles": [
+            "je",
+            "un",
+            "à",
+            "abonné",
+            "sur",
+            "podcast",
+            "des",
+            "mots",
+            "suis",
+            "me",
+            "l'histoire"
+          ],
+          "answer": "Je me suis abonné à un podcast sur l'histoire des mots.",
+          "itemId": "sabonner-a"
+        },
+        {
+          "id": "c1-u06-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est une histoire captivant.",
+          "answer": "C'est une histoire captivante.",
+          "options": [
+            "captivants",
+            "captivité",
+            "captivante"
+          ],
+          "why": "Histoire is feminine: captivante, and you hear the t.",
+          "itemId": "captivant"
+        },
+        {
+          "id": "c1-u06-l4-e33",
+          "type": "fillGap",
+          "prompt": "Mon fils est ___ aux jeux vidéo.",
+          "answer": "accro",
+          "options": [
+            "zappé",
+            "captivant",
+            "accro"
+          ],
+          "itemId": "accro"
+        },
+        {
+          "id": "c1-u06-l4-e34",
+          "type": "translate",
+          "english": "Slow down a bit, please. (to a friend)",
+          "answer": "Ralentis un peu, s'il te plaît.",
+          "alsoCorrect": [
+            "S'il te plaît, ralentis un peu."
+          ],
+          "itemId": "ralentir"
+        },
+        {
+          "id": "c1-u06-l4-e35",
+          "type": "buildSentence",
+          "english": "When I heard my name, I pricked up my ears.",
+          "tiles": [
+            "j'ai",
+            "entendu",
+            "nom",
+            "quand",
+            "l'oreille",
+            "tendu",
+            "j'ai",
+            "mon"
+          ],
+          "answer": "Quand j'ai entendu mon nom, j'ai tendu l'oreille.",
+          "alsoCorrect": [
+            "J'ai tendu l'oreille quand j'ai entendu mon nom."
+          ],
+          "itemId": "tendre-loreille"
+        },
+        {
+          "id": "c1-u06-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il y a trop de publicités, je zappes.",
+          "answer": "Il y a trop de publicités, je zappe.",
+          "options": [
+            "zappent",
+            "zappe",
+            "zapper"
+          ],
+          "why": "With je, the ending is -e. It sounds the same.",
+          "itemId": "zapper"
+        },
+        {
+          "id": "c1-u06-l4-e37",
+          "type": "fillGap",
+          "prompt": "Le dernier ___ dure quarante minutes.",
+          "answer": "épisode",
+          "options": [
+            "abonné",
+            "épisode",
+            "débit"
+          ],
+          "itemId": "un-episode"
+        },
+        {
+          "id": "c1-u06-l4-e38",
+          "type": "buildSentence",
+          "english": "The restaurant was nice, but the background noise was unbearable. (use agréable)",
+          "tiles": [
+            "agréable",
+            "le",
+            "le",
+            "de",
+            "restaurant",
+            "insupportable",
+            "était",
+            "mais",
+            "fond",
+            "bruit",
+            "était"
+          ],
+          "answer": "Le restaurant était agréable, mais le bruit de fond était insupportable.",
+          "itemId": "le-bruit-de-fond"
+        },
+        {
+          "id": "c1-u06-l4-e39",
+          "type": "translate",
+          "english": "There are too many ads. (use pub)",
+          "answer": "Il y a trop de pub.",
+          "alsoCorrect": [
+            "Il y a trop de pubs."
+          ],
+          "itemId": "la-pub"
+        },
+        {
+          "id": "c1-u06-l4-e40",
+          "type": "dictation",
+          "answer": "J'ai décroché après deux phrases.",
+          "itemId": "decrocher",
+          "audio": "assets/audio/c1/u06/jai_decroche_apres_deux_phrases.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis accro à ce podcast.",
+          "itemId": "accro",
+          "audio": "assets/audio/c1/u06/je_suis_accro_a_ce_podcast.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e42",
+          "type": "sayIt",
+          "english": "I always skip the ads. (use pub)",
+          "answer": "Je zappe toujours la pub.",
+          "alsoCorrect": [
+            "Je zappe toujours les pubs."
+          ],
+          "itemId": "la-pub"
+        },
+        {
+          "id": "c1-u06-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est un récit captivant.",
+          "itemId": "captivant",
+          "audio": "assets/audio/c1/u06/cest_un_recit_captivant.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e44",
+          "type": "sayIt",
+          "english": "The latest episode is brilliant.",
+          "answer": "Le dernier épisode est génial.",
+          "itemId": "un-episode"
+        },
+        {
+          "id": "c1-u06-l4-e45",
+          "type": "sayIt",
+          "english": "I lost the thread after five minutes. (use décrocher)",
+          "answer": "J'ai décroché au bout de cinq minutes.",
+          "alsoCorrect": [
+            "J'ai décroché après cinq minutes.",
+            "Au bout de cinq minutes, j'ai décroché."
+          ],
+          "itemId": "decrocher"
+        },
+        {
+          "id": "c1-u06-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous pouvez ralentir, s'il vous plaît ?",
+          "itemId": "ralentir",
+          "audio": "assets/audio/c1/u06/vous_pouvez_ralentir_sil_vous_plait.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e47",
+          "type": "sayIt",
+          "english": "There's too much background noise.",
+          "answer": "Il y a trop de bruit de fond.",
+          "itemId": "le-bruit-de-fond"
+        },
+        {
+          "id": "c1-u06-l4-e48",
+          "type": "sayIt",
+          "english": "Recommend a podcast or a programme: what it's about, why it's captivating, and how you listen to it.",
+          "answer": "Je me suis abonné à… C'est captivant parce que…",
+          "itemId": "sabonner-a"
+        },
+        {
+          "id": "c1-u06-l4-e49",
+          "type": "dictation",
+          "answer": "Tends l'oreille, on parle de toi.",
+          "itemId": "tendre-loreille",
+          "audio": "assets/audio/c1/u06/tends_loreille_on_parle_de_toi.mp3"
+        },
+        {
+          "id": "c1-u06-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Allô ? Enfin, tu décroches !\" What did you just do?",
+          "answer": "Pick up the phone",
+          "options": [
+            "Pick up the phone",
+            "Hang up",
+            "Lose the thread"
+          ],
+          "itemId": "decrocher"
+        },
+        {
+          "id": "c1-u06-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un épisode": "An episode",
+            "S'abonner à": "To subscribe to",
+            "Zapper": "To skip",
+            "La pub": "Ads",
+            "Tendre l'oreille": "To listen hard",
+            "Le bruit de fond": "Background noise",
+            "Ralentir": "To slow down",
+            "Captivant": "Captivating"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u06-l5",
+      "title": "Live on the radio",
+      "outcome": "You can hold your own in a fast, live conversation.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u06-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un animateur": "A host",
+            "Un auditeur": "A listener",
+            "Une chronique": "A regular feature",
+            "Un reportage": "A report",
+            "Un épisode": "An episode",
+            "La pub": "Ads",
+            "Le bruit de fond": "Background noise",
+            "Un tic de langage": "A verbal tic"
+          }
+        },
+        {
+          "id": "c1-u06-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Nico say first?",
+          "french": "Et on est à l'antenne ! Vous êtes sur Radio Garonne, il est huit heures quarante !",
+          "answer": "They're on air",
+          "options": [
+            "They're closing",
+            "They're on air",
+            "It's time for ads"
+          ],
+          "itemId": "a-lantenne",
+          "audio": "assets/audio/c1/u06/et_on_est_a_lantenne_vous_etes_sur_radio_garonne_il_est_huit_heures.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e3",
+          "type": "buildSentence",
+          "english": "I didn't catch your question, can you speak clearly? (polite, use articuler)",
+          "tiles": [
+            "pas",
+            "n'ai",
+            "saisi",
+            "question",
+            "je",
+            "articuler",
+            "pouvez-vous",
+            "votre"
+          ],
+          "answer": "Je n'ai pas saisi votre question, pouvez-vous articuler ?",
+          "itemId": "saisir"
+        },
+        {
+          "id": "c1-u06-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Nico avalent la moitié des mots.",
+          "answer": "Nico avale la moitié des mots.",
+          "options": [
+            "avale",
+            "avales",
+            "avaler"
+          ],
+          "why": "One host: il avale. It sounds the same.",
+          "itemId": "avaler"
+        },
+        {
+          "id": "c1-u06-l5-e5",
+          "type": "fillGap",
+          "prompt": "Figure-___ que notre invité a fait trois cents kilomètres ce matin !",
+          "answer": "toi",
+          "options": [
+            "moi",
+            "vous",
+            "toi"
+          ],
+          "itemId": "figure-toi"
+        },
+        {
+          "id": "c1-u06-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Nico says \"Chais pas, vous êtes, genre, écrivain ?\" What is he asking?",
+          "answer": "If you write",
+          "options": [
+            "If you write",
+            "If you know",
+            "If you're a general"
+          ],
+          "itemId": "genre"
+        },
+        {
+          "id": "c1-u06-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Chais pas": "Dunno",
+            "T'as vu ?": "Did you see?",
+            "Y a qu'à": "You just have to",
+            "Du coup": "So, as a result",
+            "Enfin bref": "Anyway",
+            "Tiens !": "Oh! Look!",
+            "P't-être": "Maybe"
+          }
+        },
+        {
+          "id": "c1-u06-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does he say about your podcast?",
+          "french": "Votre podcast, c'est captivant. J'ai écouté l'épisode sur les phares, j'ai carrément raté mon arrêt !",
+          "answer": "He missed his stop",
+          "options": [
+            "He missed his stop",
+            "He slept",
+            "He switched it off"
+          ],
+          "itemId": "captivant",
+          "audio": "assets/audio/c1/u06/votre_podcast_cest_captivant_jai_ecoute_lepisode_sur_les_phares_jai.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e9",
+          "type": "fillGap",
+          "prompt": "En ___, votre podcast raconte la vie des gardiens de phare ?",
+          "answer": "gros",
+          "options": [
+            "coup",
+            "genre",
+            "gros"
+          ],
+          "itemId": "en-gros"
+        },
+        {
+          "id": "c1-u06-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Mine de rien,": "ça fait dix ans.",
+            "Du coup,": "j'ai tout quitté.",
+            "Y a qu'à": "essayer.",
+            "Tiens,": "un appel de Brest !"
+          },
+          "itemId": "mine-de-rien"
+        },
+        {
+          "id": "c1-u06-l5-e11",
+          "type": "buildSentence",
+          "english": "Would you believe that a listener sent me his grandfather's diary! (use figurez-vous)",
+          "tiles": [
+            "de",
+            "m'a",
+            "figurez-vous",
+            "le",
+            "auditeur",
+            "grand-père",
+            "son",
+            "journal",
+            "envoyé",
+            "qu'un"
+          ],
+          "answer": "Figurez-vous qu'un auditeur m'a envoyé le journal de son grand-père !",
+          "itemId": "un-auditeur"
+        },
+        {
+          "id": "c1-u06-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Les épisodes sont diffusé le mardi.",
+          "answer": "Les épisodes sont diffusés le mardi.",
+          "options": [
+            "diffuser",
+            "diffuse",
+            "diffusés"
+          ],
+          "why": "Several episodes: diffusés. It sounds the same.",
+          "itemId": "diffuser"
+        },
+        {
+          "id": "c1-u06-l5-e13",
+          "type": "translate",
+          "english": "It's different, you see. (to a friend)",
+          "answer": "C'est différent, tu vois.",
+          "alsoCorrect": [
+            "Tu vois, c'est différent."
+          ],
+          "itemId": "tu-vois"
+        },
+        {
+          "id": "c1-u06-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What happens in the middle?",
+          "french": "On se retrouve juste après la pub, et sans transition, on parlera fromage !",
+          "answer": "A break for ads",
+          "options": [
+            "A song",
+            "A break for ads",
+            "The news"
+          ],
+          "itemId": "sans-transition",
+          "audio": "assets/audio/c1/u06/on_se_retrouve_juste_apres_la_pub_et_sans_transition_on_parlera.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "Off air, Nico says \"Désolé, je parle trop vite, c'est mon défaut.\" What is he talking about?",
+          "answer": "Son débit",
+          "options": [
+            "Sa chronique",
+            "Son antenne",
+            "Son débit"
+          ],
+          "itemId": "le-debit"
+        },
+        {
+          "id": "c1-u06-l5-e16",
+          "type": "fillGap",
+          "prompt": "Vous êtes ___ au café, il paraît ? Dix tasses par jour !",
+          "answer": "accro",
+          "options": [
+            "captivant",
+            "accro",
+            "zappé"
+          ],
+          "itemId": "accro"
+        },
+        {
+          "id": "c1-u06-l5-e17",
+          "type": "buildSentence",
+          "english": "Slow down a bit, our listeners are losing the thread. (polite, use décrocher)",
+          "tiles": [
+            "auditeurs",
+            "décrochent",
+            "un",
+            "nos",
+            "ralentissez",
+            "peu"
+          ],
+          "answer": "Ralentissez un peu, nos auditeurs décrochent.",
+          "itemId": "decrocher"
+        },
+        {
+          "id": "c1-u06-l5-e18",
+          "type": "match",
+          "prompt": "Match the fast version to the full one.",
+          "pairs": {
+            "T'as vu": "tu as vu",
+            "Fallait pas": "il ne fallait pas",
+            "Chais pas": "je ne sais pas",
+            "Y a": "il y a"
+          },
+          "itemId": "fallait-pas"
+        },
+        {
+          "id": "c1-u06-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il a carrèment oublié mon nom.",
+          "answer": "Il a carrément oublié mon nom.",
+          "options": [
+            "carrément",
+            "clairement",
+            "carrelage"
+          ],
+          "why": "With é, like carré: carrément.",
+          "itemId": "carrement"
+        },
+        {
+          "id": "c1-u06-l5-e20",
+          "type": "translate",
+          "english": "Oh look, a listener!",
+          "answer": "Tiens, un auditeur !",
+          "alsoCorrect": [
+            "Tiens, une auditrice !"
+          ],
+          "itemId": "tiens"
+        },
+        {
+          "id": "c1-u06-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Where is Leïla?",
+          "french": "Leïla, notre envoyée spéciale, est en duplex du marché. Leïla, il y a du monde ?",
+          "answer": "At the market",
+          "options": [
+            "At the market",
+            "In the studio",
+            "On holiday"
+          ],
+          "itemId": "en-duplex",
+          "audio": "assets/audio/c1/u06/leila_notre_envoyee_speciale_est_en_duplex_du_marche_leila_il_y_a_du.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Les gros titres": "le début du journal",
+            "La pub": "ce qu'on zappe",
+            "Un reportage": "une histoire racontée sur place"
+          },
+          "itemId": "les-gros-titres"
+        },
+        {
+          "id": "c1-u06-l5-e23",
+          "type": "fillGap",
+          "prompt": "Il faut ___ l'oreille, le son est mauvais.",
+          "answer": "tendre",
+          "options": [
+            "saisir",
+            "avaler",
+            "tendre"
+          ],
+          "itemId": "tendre-loreille"
+        },
+        {
+          "id": "c1-u06-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Ralentir",
+            "Partir",
+            "Zapper",
+            "Décrocher"
+          ],
+          "answer": "Ralentir",
+          "why": "The others stop listening.",
+          "itemId": "ralentir"
+        },
+        {
+          "id": "c1-u06-l5-e25",
+          "type": "buildSentence",
+          "english": "Subscribe to our podcast, it's free! (polite)",
+          "tiles": [
+            "c'est",
+            "podcast",
+            "gratuit",
+            "notre",
+            "à",
+            "abonnez-vous"
+          ],
+          "answer": "Abonnez-vous à notre podcast, c'est gratuit !",
+          "itemId": "sabonner-a"
+        },
+        {
+          "id": "c1-u06-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"T'inquiète pas pour ça\", says Nico when you knock over the water. What does he mean?",
+          "answer": "It doesn't matter",
+          "options": [
+            "You must clean it",
+            "You're off air",
+            "It doesn't matter"
+          ],
+          "itemId": "tinquiete-pas-pour-ca"
+        },
+        {
+          "id": "c1-u06-l5-e27",
+          "type": "dictation",
+          "answer": "Notre envoyé spécial n'a pas zappé la question.",
+          "itemId": "un-envoye-special",
+          "audio": "assets/audio/c1/u06/notre_envoye_special_na_pas_zappe_la_question.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Chais pas, ça dépend des jours.",
+          "itemId": "chais-pas",
+          "audio": "assets/audio/c1/u06/chais_pas_ca_depend_des_jours.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e29",
+          "type": "sayIt",
+          "english": "You just have to ask. (fast)",
+          "answer": "Y a qu'à demander.",
+          "alsoCorrect": [
+            "Il n'y a qu'à demander."
+          ],
+          "itemId": "y-a-qua"
+        },
+        {
+          "id": "c1-u06-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Du coup, je vous laisse la parole.",
+          "itemId": "du-coup",
+          "audio": "assets/audio/c1/u06/du_coup_je_vous_laisse_la_parole.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e31",
+          "type": "sayIt",
+          "english": "Maybe he's asleep. (fast)",
+          "answer": "P't-être qu'il dort.",
+          "alsoCorrect": [
+            "Peut-être qu'il dort.",
+            "Il dort peut-être."
+          ],
+          "itemId": "peut-etre-vite"
+        },
+        {
+          "id": "c1-u06-l5-e32",
+          "type": "sayIt",
+          "english": "Have you seen the time? (to a friend, fast)",
+          "answer": "T'as vu l'heure ?",
+          "alsoCorrect": [
+            "Tu as vu l'heure ?"
+          ],
+          "itemId": "tas-vu"
+        },
+        {
+          "id": "c1-u06-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Du coup », c'est mon tic de langage.",
+          "itemId": "un-tic-de-langage",
+          "audio": "assets/audio/c1/u06/du_coup_cest_mon_tic_de_langage.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e34",
+          "type": "sayIt",
+          "english": "There's too much background noise.",
+          "answer": "Il y a trop de bruit de fond.",
+          "itemId": "le-bruit-de-fond"
+        },
+        {
+          "id": "c1-u06-l5-e35",
+          "type": "sayIt",
+          "english": "Anyway, that was a wonderful morning. (use c'était)",
+          "answer": "Enfin bref, c'était une matinée merveilleuse.",
+          "alsoCorrect": [
+            "Enfin bref, c'était une merveilleuse matinée."
+          ],
+          "itemId": "enfin-bref"
+        },
+        {
+          "id": "c1-u06-l5-e36",
+          "type": "sayIt",
+          "english": "Say goodbye to the listeners: thank Nico, sum up your podcast, and end with a surprise.",
+          "answer": "Merci, Nico… En gros, … Figurez-vous que…",
+          "itemId": "un-episode"
+        },
+        {
+          "id": "c1-u06-l5-e37",
+          "type": "dictation",
+          "answer": "L'animateur a zappé ma chronique.",
+          "itemId": "zapper",
+          "audio": "assets/audio/c1/u06/lanimateur_a_zappe_ma_chronique.mp3"
+        },
+        {
+          "id": "c1-u06-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "The red light goes out. Nico laughs: \"Mine de rien, vous m'avez suivi pendant vingt minutes. Même ma mère n'y arrive pas !\" What is he praising?",
+          "answer": "Your French ear",
+          "options": [
+            "Your patience with his mother",
+            "Your French ear",
+            "Your voice"
+          ],
+          "itemId": "un-animateur"
+        },
+        {
+          "id": "c1-u06-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Saisir": "To catch, to grasp",
+            "Articuler": "To speak clearly",
+            "Le débit": "Pace of speech",
+            "Une chronique": "A regular feature",
+            "Un reportage": "A report",
+            "À l'antenne": "On air",
+            "Zapper": "To skip",
+            "Carrément": "Totally, downright"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u06-rp",
+    "title": "Live on the radio",
+    "setting": "A local radio station in Toulouse, 8:40 in the morning. You're the guest of the breakfast show.",
+    "aiRole": "Nico, the host, who talks at top speed, swallows half his words and jumps from one topic to another",
+    "learnerGoal": "Answer Nico's fast questions, ask him to repeat one, tell listeners about your podcast, and say goodbye properly.",
+    "openingLine": "Et on est de retour en direct ! Du coup, avec moi ce matin, un invité, genre, exceptionnel ! Alors, dites-nous tout, vous faites quoi, en gros ?",
+    "targetPhrases": [
+      "Du coup, …",
+      "En gros, …",
+      "Vous pouvez répéter ?",
+      "J'ai pas bien saisi.",
+      "À l'antenne"
+    ],
+    "maxTurns": 8
+  }
+}

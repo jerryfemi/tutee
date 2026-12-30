@@ -1,0 +1,3019 @@
+{
+  "id": "b1-u04",
+  "level": "B1",
+  "number": 4,
+  "title": "Feelings",
+  "summary": "Say how you feel and what you want from others, with a first look at the subjunctive.",
+  "goals": [
+    "Name feelings: proud, worried, jealous, disappointed",
+    "Say what must happen: il faut que tu viennes",
+    "Say what you want someone to do",
+    "Say what makes you happy or afraid",
+    "Comfort someone"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u04-l1",
+      "title": "Proud, jealous, disappointed",
+      "topic": "Feelings",
+      "outcome": "You can name many feelings and say what causes them.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "fier",
+          "type": "word",
+          "french": "Fier",
+          "english": "Proud",
+          "pronunciation": "fyehr",
+          "audio": "assets/audio/b1/u04/fier.mp3",
+          "note": "You hear the r, so fier and fière sound the same. Proud of: fier de.",
+          "exampleFrench": "Je suis fier de toi !",
+          "exampleEnglish": "I'm proud of you!"
+        },
+        {
+          "id": "inquiet",
+          "type": "word",
+          "french": "Inquiet",
+          "english": "Worried",
+          "pronunciation": "an-KYEH",
+          "audio": "assets/audio/b1/u04/inquiet.mp3",
+          "note": "With a feminine word: inquiète, and you hear the t. The verb is s'inquiéter.",
+          "exampleFrench": "Ma mère est toujours inquiète.",
+          "exampleEnglish": "My mother is always worried."
+        },
+        {
+          "id": "decu",
+          "type": "word",
+          "french": "Déçu",
+          "english": "Disappointed",
+          "pronunciation": "day-SEW",
+          "audio": "assets/audio/b1/u04/decu.mp3",
+          "note": "Not \"deceived\"! With a feminine word: déçue.",
+          "exampleFrench": "J'ai été très déçu par ce film.",
+          "exampleEnglish": "I was very disappointed by this film."
+        },
+        {
+          "id": "jaloux",
+          "type": "word",
+          "french": "Jaloux",
+          "english": "Jealous",
+          "pronunciation": "zha-LOO",
+          "audio": "assets/audio/b1/u04/jaloux.mp3",
+          "note": "With a feminine word: jalouse. Jealous of: jaloux de.",
+          "exampleFrench": "Il est jaloux de son frère.",
+          "exampleEnglish": "He's jealous of his brother."
+        },
+        {
+          "id": "en-colere",
+          "type": "phrase",
+          "french": "En colère",
+          "english": "Angry",
+          "pronunciation": "ahn ko-LEHR",
+          "audio": "assets/audio/b1/u04/en_colere.mp3",
+          "note": "La colère is anger. To get angry: se mettre en colère.",
+          "exampleFrench": "Pourquoi tu es en colère ?",
+          "exampleEnglish": "Why are you angry?"
+        },
+        {
+          "id": "surpris",
+          "type": "word",
+          "french": "Surpris",
+          "english": "Surprised",
+          "pronunciation": "sewr-PREE",
+          "audio": "assets/audio/b1/u04/surpris.mp3",
+          "note": "With a feminine word: surprise, like the noun.",
+          "exampleFrench": "J'étais surpris de le voir.",
+          "exampleEnglish": "I was surprised to see him."
+        },
+        {
+          "id": "soulage",
+          "type": "word",
+          "french": "Soulagé",
+          "english": "Relieved",
+          "pronunciation": "soo-la-ZHAY",
+          "audio": "assets/audio/b1/u04/soulage.mp3",
+          "note": "When a worry goes away.",
+          "exampleFrench": "Ouf ! Je suis soulagé.",
+          "exampleEnglish": "Phew! I'm relieved."
+        },
+        {
+          "id": "gene",
+          "type": "word",
+          "french": "Gêné",
+          "english": "Embarrassed / Uncomfortable",
+          "pronunciation": "zheh-NAY",
+          "audio": "assets/audio/b1/u04/gene.mp3",
+          "note": "Not \"embarrassé\" for this, usually. Ça me gêne: it bothers me.",
+          "exampleFrench": "J'étais gêné, je ne savais pas quoi dire.",
+          "exampleEnglish": "I was embarrassed, I didn't know what to say."
+        },
+        {
+          "id": "un-sentiment",
+          "type": "word",
+          "french": "Un sentiment",
+          "english": "A feeling",
+          "pronunciation": "uhn sahn-tee-MAHN",
+          "audio": "assets/audio/b1/u04/un_sentiment.mp3",
+          "note": "For what is in your heart. For what you touch, une sensation.",
+          "exampleFrench": "C'est difficile de parler de ses sentiments.",
+          "exampleEnglish": "It's hard to talk about your feelings."
+        },
+        {
+          "id": "ca-me-rend",
+          "type": "phrase",
+          "french": "Ça me rend triste",
+          "english": "It makes me sad",
+          "verb": "rendre",
+          "pronunciation": "sah muh rahn TREEST",
+          "audio": "assets/audio/b1/u04/ca_me_rend_triste.mp3",
+          "note": "Rendre and a describing word: ça me rend heureux, ça le rend fou.",
+          "exampleFrench": "Cette chanson me rend triste.",
+          "exampleEnglish": "This song makes me sad."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u04-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Vérifier": "To check",
+            "Mentir": "To lie",
+            "Je te crois": "I believe you",
+            "Il paraît que…": "Apparently…",
+            "Partager": "To share",
+            "Une source": "A source"
+          }
+        },
+        {
+          "id": "b1-u04-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Paul want to know?",
+          "french": "Paul demande si tu es toujours en vacances.",
+          "answer": "If you're still on holiday",
+          "options": [
+            "When your holiday starts",
+            "Where you are on holiday",
+            "If you're still on holiday"
+          ],
+          "itemId": "elle-demande-si",
+          "audio": "assets/audio/b1/u04/paul_demande_si_tu_es_toujours_en_vacances.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e3",
+          "type": "fillGap",
+          "prompt": "Je ne sais pas ___ que je vais faire.",
+          "answer": "ce",
+          "options": [
+            "quoi",
+            "ce",
+            "si"
+          ],
+          "itemId": "ce-que"
+        },
+        {
+          "id": "b1-u04-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: your daughter got nineteen out of twenty. \"Je suis très fier de toi !\" What do you feel?",
+          "answer": "Pride",
+          "options": [
+            "Anger",
+            "Pride",
+            "Fear"
+          ],
+          "itemId": "fier"
+        },
+        {
+          "id": "b1-u04-l1-e5",
+          "type": "wordCard",
+          "itemId": "fier"
+        },
+        {
+          "id": "b1-u04-l1-e6",
+          "type": "shadowing",
+          "french": "Fier",
+          "itemId": "fier",
+          "audio": "assets/audio/b1/u04/fier.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e7",
+          "type": "wordCard",
+          "itemId": "inquiet"
+        },
+        {
+          "id": "b1-u04-l1-e8",
+          "type": "wordCard",
+          "itemId": "decu"
+        },
+        {
+          "id": "b1-u04-l1-e9",
+          "type": "shadowing",
+          "french": "Déçu",
+          "itemId": "decu",
+          "audio": "assets/audio/b1/u04/decu.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e10",
+          "type": "wordCard",
+          "itemId": "jaloux"
+        },
+        {
+          "id": "b1-u04-l1-e11",
+          "type": "wordCard",
+          "itemId": "en-colere"
+        },
+        {
+          "id": "b1-u04-l1-e12",
+          "type": "shadowing",
+          "french": "En colère",
+          "itemId": "en-colere",
+          "audio": "assets/audio/b1/u04/en_colere.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e13",
+          "type": "wordCard",
+          "itemId": "surpris"
+        },
+        {
+          "id": "b1-u04-l1-e14",
+          "type": "wordCard",
+          "itemId": "soulage"
+        },
+        {
+          "id": "b1-u04-l1-e15",
+          "type": "shadowing",
+          "french": "Soulagé",
+          "itemId": "soulage",
+          "audio": "assets/audio/b1/u04/soulage.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e16",
+          "type": "wordCard",
+          "itemId": "gene"
+        },
+        {
+          "id": "b1-u04-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-sentiment"
+        },
+        {
+          "id": "b1-u04-l1-e18",
+          "type": "shadowing",
+          "french": "Un sentiment",
+          "itemId": "un-sentiment",
+          "audio": "assets/audio/b1/u04/un_sentiment.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e19",
+          "type": "wordCard",
+          "itemId": "ca-me-rend"
+        },
+        {
+          "id": "b1-u04-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "How does she feel?",
+          "french": "J'attendais un message de lui, et rien… Je suis vraiment déçue.",
+          "answer": "Disappointed",
+          "options": [
+            "Angry",
+            "Relieved",
+            "Disappointed"
+          ],
+          "itemId": "decu",
+          "audio": "assets/audio/b1/u04/jattendais_un_message_de_lui_et_rien_je_suis_vraiment_decue.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Fier": "Proud",
+            "Inquiet": "Worried",
+            "Jaloux": "Jealous",
+            "En colère": "Angry",
+            "Soulagé": "Relieved"
+          }
+        },
+        {
+          "id": "b1-u04-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You called the teacher \"Maman\" in front of the whole class. How do you feel?",
+          "answer": "Gêné",
+          "options": [
+            "Jaloux",
+            "Fier",
+            "Gêné"
+          ],
+          "itemId": "gene"
+        },
+        {
+          "id": "b1-u04-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why is the mother worried?",
+          "french": "Il est minuit et mon fils ne répond pas au téléphone. Je suis très inquiète.",
+          "answer": "Her son isn't answering",
+          "options": [
+            "Her son is ill",
+            "Her son isn't answering",
+            "Her phone is broken"
+          ],
+          "itemId": "inquiet",
+          "audio": "assets/audio/b1/u04/il_est_minuit_et_mon_fils_ne_repond_pas_au_telephone_je_suis_tres.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Your brother has a new car, and you want the same one. What are you?",
+          "answer": "Jaloux",
+          "options": [
+            "Jaloux",
+            "Soulagé",
+            "Surpris"
+          ],
+          "itemId": "jaloux"
+        },
+        {
+          "id": "b1-u04-l1-e25",
+          "type": "match",
+          "prompt": "Match what happens to the feeling.",
+          "pairs": {
+            "On a retrouvé mon chat !": "Je suis soulagé.",
+            "Il a cassé mon téléphone !": "Je suis en colère.",
+            "Quoi, une fête pour moi ?": "Je suis surpris."
+          },
+          "itemId": "soulage"
+        },
+        {
+          "id": "b1-u04-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does this music do to him?",
+          "french": "Cette musique me rend heureux, je l'écoute tous les matins.",
+          "answer": "It makes him happy",
+          "options": [
+            "It makes him sad",
+            "It makes him sleepy",
+            "It makes him happy"
+          ],
+          "itemId": "ca-me-rend",
+          "audio": "assets/audio/b1/u04/cette_musique_me_rend_heureux_je_lecoute_tous_les_matins.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Déçu",
+            "Surpris",
+            "Gêné",
+            "Un sentiment"
+          ],
+          "answer": "Un sentiment",
+          "why": "The others describe how a person feels.",
+          "itemId": "un-sentiment"
+        },
+        {
+          "id": "b1-u04-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Elle s'est mise en colère.\" What happened?",
+          "answer": "She got angry",
+          "options": [
+            "She got lost",
+            "She got angry",
+            "She got married"
+          ],
+          "itemId": "en-colere"
+        },
+        {
+          "id": "b1-u04-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What surprised her?",
+          "french": "J'étais surprise de voir mon professeur au marché !",
+          "answer": "Seeing her teacher",
+          "options": [
+            "Seeing her sister",
+            "Seeing her teacher",
+            "Seeing the prices"
+          ],
+          "itemId": "surpris",
+          "audio": "assets/audio/b1/u04/jetais_surprise_de_voir_mon_professeur_au_marche.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e30",
+          "type": "fillGap",
+          "prompt": "Je suis fier ___ mon fils : il a réussi son examen.",
+          "answer": "de",
+          "options": [
+            "pour",
+            "à",
+            "de"
+          ],
+          "itemId": "fier"
+        },
+        {
+          "id": "b1-u04-l1-e31",
+          "type": "buildSentence",
+          "english": "My sister is jealous of my new job.",
+          "tiles": [
+            "nouveau",
+            "est",
+            "jalouse",
+            "travail",
+            "mon",
+            "sœur",
+            "ma",
+            "de"
+          ],
+          "answer": "Ma sœur est jalouse de mon nouveau travail.",
+          "itemId": "jaloux"
+        },
+        {
+          "id": "b1-u04-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère est très inquiet.",
+          "answer": "Ma mère est très inquiète.",
+          "options": [
+            "inquiète",
+            "inquiets",
+            "inquiètes"
+          ],
+          "why": "For a woman: inquiète, and you hear the t.",
+          "itemId": "inquiet"
+        },
+        {
+          "id": "b1-u04-l1-e33",
+          "type": "fillGap",
+          "prompt": "Les longs dimanches me ___ triste.",
+          "answer": "rendent",
+          "options": [
+            "donnent",
+            "rendent",
+            "font"
+          ],
+          "itemId": "ca-me-rend"
+        },
+        {
+          "id": "b1-u04-l1-e34",
+          "type": "translate",
+          "english": "Why are you angry? (to a friend)",
+          "answer": "Pourquoi tu es en colère ?",
+          "alsoCorrect": [
+            "Pourquoi est-ce que tu es en colère ?",
+            "Pourquoi es-tu en colère ?",
+            "Tu es en colère pourquoi ?"
+          ],
+          "itemId": "en-colere"
+        },
+        {
+          "id": "b1-u04-l1-e35",
+          "type": "buildSentence",
+          "english": "I was surprised to see her here.",
+          "tiles": [
+            "j'étais",
+            "ici",
+            "surpris",
+            "voir",
+            "la",
+            "de"
+          ],
+          "answer": "J'étais surpris de la voir ici.",
+          "itemId": "surpris"
+        },
+        {
+          "id": "b1-u04-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle est déçu par le concert.",
+          "answer": "Elle est déçue par le concert.",
+          "options": [
+            "décide",
+            "déçue",
+            "déçus"
+          ],
+          "why": "A woman, so add an e: déçue.",
+          "itemId": "decu"
+        },
+        {
+          "id": "b1-u04-l1-e37",
+          "type": "fillGap",
+          "prompt": "Tu vas bien ? Ouf, je suis ___ !",
+          "answer": "soulagé",
+          "options": [
+            "soulagé",
+            "déçu",
+            "jaloux"
+          ],
+          "itemId": "soulage"
+        },
+        {
+          "id": "b1-u04-l1-e38",
+          "type": "buildSentence",
+          "english": "He doesn't talk about his feelings.",
+          "tiles": [
+            "sentiments",
+            "parle",
+            "ses",
+            "de",
+            "ne",
+            "pas",
+            "il"
+          ],
+          "answer": "Il ne parle pas de ses sentiments.",
+          "itemId": "un-sentiment"
+        },
+        {
+          "id": "b1-u04-l1-e39",
+          "type": "translate",
+          "english": "I was embarrassed.",
+          "answer": "J'étais gêné.",
+          "alsoCorrect": [
+            "J'étais gênée."
+          ],
+          "itemId": "gene"
+        },
+        {
+          "id": "b1-u04-l1-e40",
+          "type": "dictation",
+          "answer": "Je suis déçu, mais pas en colère.",
+          "itemId": "decu",
+          "audio": "assets/audio/b1/u04/je_suis_decu_mais_pas_en_colere.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis vraiment fier de toi.",
+          "itemId": "fier",
+          "audio": "assets/audio/b1/u04/je_suis_vraiment_fier_de_toi.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e42",
+          "type": "sayIt",
+          "english": "I'm worried.",
+          "answer": "Je suis inquiet.",
+          "alsoCorrect": [
+            "Je suis inquiète."
+          ],
+          "itemId": "inquiet"
+        },
+        {
+          "id": "b1-u04-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est jaloux, et ça le rend triste.",
+          "itemId": "jaloux",
+          "audio": "assets/audio/b1/u04/il_est_jaloux_et_ca_le_rend_triste.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e44",
+          "type": "sayIt",
+          "english": "I'm relieved!",
+          "answer": "Je suis soulagé !",
+          "alsoCorrect": [
+            "Je suis soulagée !"
+          ],
+          "itemId": "soulage"
+        },
+        {
+          "id": "b1-u04-l1-e45",
+          "type": "sayIt",
+          "english": "It makes me happy.",
+          "answer": "Ça me rend heureux.",
+          "alsoCorrect": [
+            "Ça me rend heureuse."
+          ],
+          "itemId": "ca-me-rend"
+        },
+        {
+          "id": "b1-u04-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est difficile de cacher ses sentiments.",
+          "itemId": "un-sentiment",
+          "audio": "assets/audio/b1/u04/cest_difficile_de_cacher_ses_sentiments.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e47",
+          "type": "sayIt",
+          "english": "I'm angry with him. (use contre)",
+          "answer": "Je suis en colère contre lui.",
+          "itemId": "en-colere"
+        },
+        {
+          "id": "b1-u04-l1-e48",
+          "type": "sayIt",
+          "english": "When did you last feel proud, and when were you embarrassed?",
+          "answer": "J'étais fier quand… J'étais gêné quand…",
+          "alsoCorrect": [
+            "J'étais fière quand… J'étais gênée quand…"
+          ],
+          "itemId": "gene"
+        },
+        {
+          "id": "b1-u04-l1-e49",
+          "type": "dictation",
+          "answer": "Je suis surpris et un peu gêné.",
+          "itemId": "surpris",
+          "audio": "assets/audio/b1/u04/je_suis_surpris_et_un_peu_gene.mp3"
+        },
+        {
+          "id": "b1-u04-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ça me gêne de demander.\" What does the person find hard?",
+          "answer": "Asking",
+          "options": [
+            "Asking",
+            "Listening",
+            "Leaving"
+          ],
+          "itemId": "gene"
+        },
+        {
+          "id": "b1-u04-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Ça me rend triste": "It makes me sad",
+            "Inquiet": "Worried",
+            "Déçu": "Disappointed",
+            "Jaloux": "Jealous",
+            "En colère": "Angry",
+            "Surpris": "Surprised",
+            "Soulagé": "Relieved",
+            "Un sentiment": "A feeling"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-l2",
+      "title": "You must come",
+      "topic": "Il faut que…",
+      "outcome": "You can say what someone must do, with a new form of the verb.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-faut-que-tu-viennes",
+          "type": "grammar",
+          "french": "Il faut que tu viennes",
+          "english": "You must come / You have to come",
+          "verb": "venir",
+          "pronunciation": "eel foh kuh tew VYEN",
+          "audio": "assets/audio/b1/u04/il_faut_que_tu_viennes.mp3",
+          "note": "Il faut venir is for everyone. To name the person, use que and a special form: the subjunctive.",
+          "exampleFrench": "Il faut que tu viennes me voir.",
+          "exampleEnglish": "You must come and see me."
+        },
+        {
+          "id": "que-tu-sois",
+          "type": "grammar",
+          "french": "Que tu sois",
+          "english": "That you be / That you are",
+          "verb": "être",
+          "pronunciation": "kuh tew SWAH",
+          "audio": "assets/audio/b1/u04/que_tu_sois.mp3",
+          "note": "Être in the subjunctive: que je sois, que tu sois, qu'il soit. All three sound the same.",
+          "exampleFrench": "Il faut que tu sois à l'heure.",
+          "exampleEnglish": "You must be on time."
+        },
+        {
+          "id": "que-jaie",
+          "type": "grammar",
+          "french": "Que j'aie",
+          "english": "That I have",
+          "verb": "avoir",
+          "pronunciation": "kuh ZHAY",
+          "audio": "assets/audio/b1/u04/que_jaie.mp3",
+          "note": "Avoir in the subjunctive: que j'aie, que tu aies, qu'il ait.",
+          "exampleFrench": "Il faut que j'aie mon passeport.",
+          "exampleEnglish": "I must have my passport."
+        },
+        {
+          "id": "que-jaille",
+          "type": "grammar",
+          "french": "Que j'aille",
+          "english": "That I go",
+          "verb": "aller",
+          "pronunciation": "kuh ZHY",
+          "audio": "assets/audio/b1/u04/que_jaille.mp3",
+          "note": "Aller in the subjunctive. It sounds like \"zhy\", to rhyme with \"sky\".",
+          "exampleFrench": "Il faut que j'aille chez le médecin.",
+          "exampleEnglish": "I must go to the doctor's."
+        },
+        {
+          "id": "que-tu-fasses",
+          "type": "grammar",
+          "french": "Que tu fasses",
+          "english": "That you do",
+          "verb": "faire",
+          "pronunciation": "kuh tew FASS",
+          "audio": "assets/audio/b1/u04/que_tu_fasses.mp3",
+          "note": "Faire in the subjunctive: que je fasse, que tu fasses, qu'il fasse.",
+          "exampleFrench": "Il faut que tu fasses attention.",
+          "exampleEnglish": "You must be careful."
+        },
+        {
+          "id": "que-je-parte",
+          "type": "grammar",
+          "french": "Que je parte",
+          "english": "That I leave",
+          "verb": "partir",
+          "pronunciation": "kuh zhuh PART",
+          "audio": "assets/audio/b1/u04/que_je_parte.mp3",
+          "note": "For most verbs: take ils partent, drop -nt. Now you hear the t.",
+          "exampleFrench": "Il faut que je parte.",
+          "exampleEnglish": "I have to go."
+        },
+        {
+          "id": "quon-parle",
+          "type": "grammar",
+          "french": "Qu'on parle",
+          "english": "That we talk",
+          "verb": "parler",
+          "pronunciation": "kohn PARL",
+          "audio": "assets/audio/b1/u04/quon_parle.mp3",
+          "note": "For -er verbs, je, tu, il and on look like the present. No surprise there.",
+          "exampleFrench": "Il faut qu'on parle.",
+          "exampleEnglish": "We need to talk."
+        },
+        {
+          "id": "que-vous-preniez",
+          "type": "grammar",
+          "french": "Que vous preniez",
+          "english": "That you take",
+          "verb": "prendre",
+          "pronunciation": "kuh voo pruh-NYAY",
+          "audio": "assets/audio/b1/u04/que_vous_preniez.mp3",
+          "note": "With nous and vous, the endings are -ions and -iez, as in the imparfait.",
+          "exampleFrench": "Il faut que vous preniez ce médicament.",
+          "exampleEnglish": "You must take this medicine."
+        },
+        {
+          "id": "absolument",
+          "type": "word",
+          "french": "Absolument",
+          "english": "Absolutely / Definitely",
+          "pronunciation": "ab-so-lew-MAHN",
+          "audio": "assets/audio/b1/u04/absolument.mp3",
+          "note": "It makes il faut stronger.",
+          "exampleFrench": "Il faut absolument que tu voies ce film !",
+          "exampleEnglish": "You absolutely must see this film!"
+        },
+        {
+          "id": "il-vaut-mieux",
+          "type": "phrase",
+          "french": "Il vaut mieux que…",
+          "english": "It's better if… / It would be best to…",
+          "verb": "valoir",
+          "pronunciation": "eel voh MYUH kuh",
+          "audio": "assets/audio/b1/u04/il_vaut_mieux_que.mp3",
+          "note": "Like il faut que, but softer. It takes the subjunctive too.",
+          "exampleFrench": "Il vaut mieux que tu restes ici.",
+          "exampleEnglish": "It's better if you stay here."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u04-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Fier": "Proud",
+            "Inquiet": "Worried",
+            "Déçu": "Disappointed",
+            "En colère": "Angry",
+            "Soulagé": "Relieved",
+            "Un sentiment": "A feeling"
+          }
+        },
+        {
+          "id": "b1-u04-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How does he feel about his friend?",
+          "french": "Il a menti à tout le monde. Je suis en colère, et surtout très déçu.",
+          "answer": "Angry and disappointed",
+          "options": [
+            "Proud and happy",
+            "Angry and disappointed",
+            "Worried and jealous"
+          ],
+          "itemId": "decu",
+          "audio": "assets/audio/b1/u04/il_a_menti_a_tout_le_monde_je_suis_en_colere_et_surtout_tres_decu.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Cette nouvelle me rends triste.",
+          "answer": "Cette nouvelle me rend triste.",
+          "options": [
+            "rendre",
+            "rendez",
+            "rend"
+          ],
+          "why": "One piece of news does it: elle rend.",
+          "itemId": "ca-me-rend"
+        },
+        {
+          "id": "b1-u04-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il faut que je parte, mon train est dans dix minutes.\" What does the person need to do?",
+          "answer": "Leave now",
+          "options": [
+            "Buy a ticket",
+            "Leave now",
+            "Wait"
+          ],
+          "itemId": "que-je-parte"
+        },
+        {
+          "id": "b1-u04-l2-e5",
+          "type": "wordCard",
+          "itemId": "il-faut-que-tu-viennes"
+        },
+        {
+          "id": "b1-u04-l2-e6",
+          "type": "shadowing",
+          "french": "Il faut que tu viennes",
+          "itemId": "il-faut-que-tu-viennes",
+          "audio": "assets/audio/b1/u04/il_faut_que_tu_viennes.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e7",
+          "type": "wordCard",
+          "itemId": "que-tu-sois"
+        },
+        {
+          "id": "b1-u04-l2-e8",
+          "type": "shadowing",
+          "french": "Que tu sois",
+          "itemId": "que-tu-sois",
+          "audio": "assets/audio/b1/u04/que_tu_sois.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e9",
+          "type": "wordCard",
+          "itemId": "que-jaie"
+        },
+        {
+          "id": "b1-u04-l2-e10",
+          "type": "wordCard",
+          "itemId": "que-jaille"
+        },
+        {
+          "id": "b1-u04-l2-e11",
+          "type": "shadowing",
+          "french": "Que j'aille",
+          "itemId": "que-jaille",
+          "audio": "assets/audio/b1/u04/que_jaille.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e12",
+          "type": "wordCard",
+          "itemId": "que-tu-fasses"
+        },
+        {
+          "id": "b1-u04-l2-e13",
+          "type": "wordCard",
+          "itemId": "que-je-parte"
+        },
+        {
+          "id": "b1-u04-l2-e14",
+          "type": "shadowing",
+          "french": "Que je parte",
+          "itemId": "que-je-parte",
+          "audio": "assets/audio/b1/u04/que_je_parte.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e15",
+          "type": "wordCard",
+          "itemId": "quon-parle"
+        },
+        {
+          "id": "b1-u04-l2-e16",
+          "type": "wordCard",
+          "itemId": "que-vous-preniez"
+        },
+        {
+          "id": "b1-u04-l2-e17",
+          "type": "shadowing",
+          "french": "Que vous preniez",
+          "itemId": "que-vous-preniez",
+          "audio": "assets/audio/b1/u04/que_vous_preniez.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e18",
+          "type": "wordCard",
+          "itemId": "absolument"
+        },
+        {
+          "id": "b1-u04-l2-e19",
+          "type": "wordCard",
+          "itemId": "il-vaut-mieux"
+        },
+        {
+          "id": "b1-u04-l2-e20",
+          "type": "shadowing",
+          "french": "Il vaut mieux que…",
+          "itemId": "il-vaut-mieux",
+          "audio": "assets/audio/b1/u04/il_vaut_mieux_que.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e21",
+          "type": "listenAndChoose",
+          "prompt": "What must he have with him?",
+          "french": "Il faut que j'aie mon passeport et mon billet.",
+          "answer": "Passport and ticket",
+          "options": [
+            "Money and a ticket",
+            "Passport and ticket",
+            "A passport and a photo"
+          ],
+          "itemId": "que-jaie",
+          "audio": "assets/audio/b1/u04/il_faut_que_jaie_mon_passeport_et_mon_billet.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e22",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Il faut que je": "sois à l'heure",
+            "Il faut que vous": "preniez le bus",
+            "Il faut qu'on": "parle",
+            "Il faut que tu": "viennes"
+          },
+          "itemId": "il-faut-que-tu-viennes"
+        },
+        {
+          "id": "b1-u04-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "\"Il faut manger.\" or \"Il faut que tu manges.\" Which one speaks to one person, you?",
+          "answer": "Il faut que tu manges.",
+          "options": [
+            "Il faut que tu manges.",
+            "Il faut manger."
+          ],
+          "itemId": "quon-parle"
+        },
+        {
+          "id": "b1-u04-l2-e24",
+          "type": "listenAndChoose",
+          "prompt": "Where does she need to go?",
+          "french": "Il faut que j'aille à la banque avant midi.",
+          "answer": "The bank",
+          "options": [
+            "The market",
+            "The station",
+            "The bank"
+          ],
+          "itemId": "que-jaille",
+          "audio": "assets/audio/b1/u04/il_faut_que_jaille_a_la_banque_avant_midi.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e25",
+          "type": "multipleChoice",
+          "prompt": "Your friend drives too fast. What do you say?",
+          "answer": "Il faut que tu fasses attention !",
+          "options": [
+            "Il faut que tu sois en retard !",
+            "Il faut que tu partes vite !",
+            "Il faut que tu fasses attention !"
+          ],
+          "itemId": "que-tu-fasses"
+        },
+        {
+          "id": "b1-u04-l2-e26",
+          "type": "match",
+          "prompt": "Match the verb to its new form.",
+          "pairs": {
+            "Être": "que je sois",
+            "Avoir": "que j'aie",
+            "Aller": "que j'aille",
+            "Faire": "que je fasse",
+            "Partir": "que je parte"
+          },
+          "itemId": "que-tu-sois"
+        },
+        {
+          "id": "b1-u04-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "What is the advice?",
+          "french": "Il pleut beaucoup. Il vaut mieux que tu restes dormir ici.",
+          "answer": "Stay the night",
+          "options": [
+            "Take a taxi",
+            "Stay the night",
+            "Leave quickly"
+          ],
+          "itemId": "il-vaut-mieux",
+          "audio": "assets/audio/b1/u04/il_pleut_beaucoup_il_vaut_mieux_que_tu_restes_dormir_ici.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Que j'aille",
+            "Que je parte",
+            "Absolument",
+            "Que tu fasses"
+          ],
+          "answer": "Absolument",
+          "why": "The others are verbs after il faut.",
+          "itemId": "absolument"
+        },
+        {
+          "id": "b1-u04-l2-e29",
+          "type": "multipleChoice",
+          "prompt": "\"Il faut qu'on parle\", says your partner with a serious face. What do they want?",
+          "answer": "A serious talk",
+          "options": [
+            "A present",
+            "A walk",
+            "A serious talk"
+          ],
+          "itemId": "quon-parle"
+        },
+        {
+          "id": "b1-u04-l2-e30",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor say?",
+          "french": "Il faut que vous preniez ce médicament pendant une semaine.",
+          "answer": "Take it for a week",
+          "options": [
+            "Take it for a week",
+            "Stop taking it",
+            "Take it once"
+          ],
+          "itemId": "que-vous-preniez",
+          "audio": "assets/audio/b1/u04/il_faut_que_vous_preniez_ce_medicament_pendant_une_semaine.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e31",
+          "type": "fillGap",
+          "prompt": "Il faut que tu ___ là à huit heures.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "seras"
+          ],
+          "itemId": "que-tu-sois"
+        },
+        {
+          "id": "b1-u04-l2-e32",
+          "type": "buildSentence",
+          "english": "I have to go to the doctor's tomorrow.",
+          "tiles": [
+            "il",
+            "médecin",
+            "j'aille",
+            "le",
+            "faut",
+            "que",
+            "demain",
+            "chez"
+          ],
+          "answer": "Il faut que j'aille chez le médecin demain.",
+          "alsoCorrect": [
+            "Demain, il faut que j'aille chez le médecin."
+          ],
+          "itemId": "que-jaille"
+        },
+        {
+          "id": "b1-u04-l2-e33",
+          "type": "fixTheMistake",
+          "wrong": "Il faut que tu fais tes devoirs.",
+          "answer": "Il faut que tu fasses tes devoirs.",
+          "options": [
+            "faire",
+            "feras",
+            "fasses"
+          ],
+          "why": "After il faut que: que tu fasses.",
+          "itemId": "que-tu-fasses"
+        },
+        {
+          "id": "b1-u04-l2-e34",
+          "type": "fillGap",
+          "prompt": "Il faut que je ___ : il est tard.",
+          "answer": "parte",
+          "options": [
+            "parte",
+            "pars",
+            "partir"
+          ],
+          "itemId": "que-je-parte"
+        },
+        {
+          "id": "b1-u04-l2-e35",
+          "type": "translate",
+          "english": "We need to talk. (casual)",
+          "answer": "Il faut qu'on parle.",
+          "alsoCorrect": [
+            "On doit parler."
+          ],
+          "itemId": "quon-parle"
+        },
+        {
+          "id": "b1-u04-l2-e36",
+          "type": "buildSentence",
+          "english": "You absolutely must see this film! (to a friend)",
+          "tiles": [
+            "faut",
+            "voies",
+            "ce",
+            "il",
+            "tu",
+            "absolument",
+            "que",
+            "film"
+          ],
+          "answer": "Il faut absolument que tu voies ce film !",
+          "itemId": "absolument"
+        },
+        {
+          "id": "b1-u04-l2-e37",
+          "type": "fixTheMistake",
+          "wrong": "Il faut que j'ai de la patience.",
+          "answer": "Il faut que j'aie de la patience.",
+          "options": [
+            "j'aille",
+            "j'aie",
+            "j'avais"
+          ],
+          "why": "Avoir in the subjunctive: que j'aie, with an e.",
+          "itemId": "que-jaie"
+        },
+        {
+          "id": "b1-u04-l2-e38",
+          "type": "fillGap",
+          "prompt": "Il faut que vous ___ le métro.",
+          "answer": "preniez",
+          "options": [
+            "preniez",
+            "prendre",
+            "prenez"
+          ],
+          "itemId": "que-vous-preniez"
+        },
+        {
+          "id": "b1-u04-l2-e39",
+          "type": "buildSentence",
+          "english": "It's better if you wait here. (to a friend)",
+          "tiles": [
+            "attendes",
+            "vaut",
+            "que",
+            "il",
+            "tu",
+            "mieux",
+            "ici"
+          ],
+          "answer": "Il vaut mieux que tu attendes ici.",
+          "itemId": "il-vaut-mieux"
+        },
+        {
+          "id": "b1-u04-l2-e40",
+          "type": "translate",
+          "english": "You have to come! (to a friend)",
+          "answer": "Il faut que tu viennes !",
+          "alsoCorrect": [
+            "Tu dois venir !"
+          ],
+          "itemId": "il-faut-que-tu-viennes"
+        },
+        {
+          "id": "b1-u04-l2-e41",
+          "type": "dictation",
+          "answer": "Il vaut mieux que je parte.",
+          "itemId": "il-vaut-mieux",
+          "audio": "assets/audio/b1/u04/il_vaut_mieux_que_je_parte.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il faut que j'aille travailler.",
+          "itemId": "que-jaille",
+          "audio": "assets/audio/b1/u04/il_faut_que_jaille_travailler.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e43",
+          "type": "sayIt",
+          "english": "I have to leave. (use il faut que)",
+          "answer": "Il faut que je parte.",
+          "alsoCorrect": [
+            "Il faut que j'y aille."
+          ],
+          "itemId": "que-je-parte"
+        },
+        {
+          "id": "b1-u04-l2-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il faut que tu sois patient avec lui.",
+          "itemId": "que-tu-sois",
+          "audio": "assets/audio/b1/u04/il_faut_que_tu_sois_patient_avec_lui.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e45",
+          "type": "sayIt",
+          "english": "You must be careful. (to a friend, use fasses)",
+          "answer": "Il faut que tu fasses attention.",
+          "itemId": "que-tu-fasses"
+        },
+        {
+          "id": "b1-u04-l2-e46",
+          "type": "sayIt",
+          "english": "You must come on Saturday. (to a friend)",
+          "answer": "Il faut que tu viennes samedi.",
+          "alsoCorrect": [
+            "Samedi, il faut que tu viennes."
+          ],
+          "itemId": "il-faut-que-tu-viennes"
+        },
+        {
+          "id": "b1-u04-l2-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il faut que j'aie plus de temps.",
+          "itemId": "que-jaie",
+          "audio": "assets/audio/b1/u04/il_faut_que_jaie_plus_de_temps.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e48",
+          "type": "sayIt",
+          "english": "Absolutely!",
+          "answer": "Absolument !",
+          "itemId": "absolument"
+        },
+        {
+          "id": "b1-u04-l2-e49",
+          "type": "sayIt",
+          "english": "Your friend is moving to your town. Say three things they must do or see.",
+          "answer": "Il faut que tu… Il faut absolument que tu…",
+          "itemId": "absolument"
+        },
+        {
+          "id": "b1-u04-l2-e50",
+          "type": "dictation",
+          "answer": "Il faut que vous preniez à gauche.",
+          "itemId": "que-vous-preniez",
+          "audio": "assets/audio/b1/u04/il_faut_que_vous_preniez_a_gauche.mp3"
+        },
+        {
+          "id": "b1-u04-l2-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Il faut que j'y aille !\" says a friend at the end of a call. What does it mean?",
+          "answer": "I have to go",
+          "options": [
+            "I have to eat",
+            "I have to go",
+            "I have to think"
+          ],
+          "itemId": "que-jaille"
+        },
+        {
+          "id": "b1-u04-l2-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut que tu viennes": "You must come",
+            "Que tu sois": "That you are",
+            "Que j'aie": "That I have",
+            "Qu'on parle": "That we talk",
+            "Que tu fasses": "That you do",
+            "Que je parte": "That I leave",
+            "Absolument": "Absolutely",
+            "Il vaut mieux que…": "It's better if…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-l3",
+      "title": "I'm happy that…",
+      "topic": "What I want and feel about it",
+      "outcome": "You can say what you want from others, and how their actions make you feel.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-veux-que",
+          "type": "grammar",
+          "french": "Je veux que tu restes",
+          "english": "I want you to stay",
+          "verb": "vouloir",
+          "pronunciation": "zhuh vuh kuh tew REST",
+          "audio": "assets/audio/b1/u04/je_veux_que_tu_restes.mp3",
+          "note": "English says \"I want you to\". French always says \"I want that you\". The subjunctive follows.",
+          "exampleFrench": "Je veux que tu restes avec moi.",
+          "exampleEnglish": "I want you to stay with me."
+        },
+        {
+          "id": "jaimerais-que",
+          "type": "phrase",
+          "french": "J'aimerais que…",
+          "english": "I would like… (someone to do)",
+          "verb": "aimer",
+          "pronunciation": "zhem-REH kuh",
+          "audio": "assets/audio/b1/u04/jaimerais_que.mp3",
+          "note": "Much softer than je veux que.",
+          "exampleFrench": "J'aimerais que tu m'écoutes.",
+          "exampleEnglish": "I'd like you to listen to me."
+        },
+        {
+          "id": "je-suis-content-que",
+          "type": "phrase",
+          "french": "Je suis content que…",
+          "english": "I'm happy that…",
+          "verb": "être",
+          "pronunciation": "zhuh swee kohn-TAHN kuh",
+          "audio": "assets/audio/b1/u04/je_suis_content_que.mp3",
+          "note": "A feeling about someone else, then que, takes the subjunctive.",
+          "exampleFrench": "Je suis content que tu sois là.",
+          "exampleEnglish": "I'm happy that you're here."
+        },
+        {
+          "id": "jai-peur-que",
+          "type": "phrase",
+          "french": "J'ai peur que…",
+          "english": "I'm afraid that…",
+          "verb": "avoir",
+          "pronunciation": "zhay PUHR kuh",
+          "audio": "assets/audio/b1/u04/jai_peur_que.mp3",
+          "note": "For a fear about something that may happen.",
+          "exampleFrench": "J'ai peur qu'il soit malade.",
+          "exampleEnglish": "I'm afraid that he's ill."
+        },
+        {
+          "id": "cest-dommage-que",
+          "type": "phrase",
+          "french": "C'est dommage que…",
+          "english": "It's a pity that…",
+          "pronunciation": "say doh-MAZH kuh",
+          "audio": "assets/audio/b1/u04/cest_dommage_que.mp3",
+          "note": "You know dommage ! on its own.",
+          "exampleFrench": "C'est dommage qu'il ne vienne pas.",
+          "exampleEnglish": "It's a pity he isn't coming."
+        },
+        {
+          "id": "ca-metonne-que",
+          "type": "phrase",
+          "french": "Ça m'étonne que…",
+          "english": "I'm surprised that…",
+          "verb": "étonner",
+          "pronunciation": "sah may-TON kuh",
+          "audio": "assets/audio/b1/u04/ca_metonne_que.mp3",
+          "note": "Ça m'étonne ! alone: \"That surprises me!\"",
+          "exampleFrench": "Ça m'étonne qu'elle dise ça.",
+          "exampleEnglish": "I'm surprised that she says that."
+        },
+        {
+          "id": "pour-que",
+          "type": "phrase",
+          "french": "Pour que",
+          "english": "So that",
+          "pronunciation": "poor KUH",
+          "audio": "assets/audio/b1/u04/pour_que.mp3",
+          "note": "Pour and a verb if it's the same person. Pour que if the person changes.",
+          "exampleFrench": "Je parle fort pour que tu m'entendes.",
+          "exampleEnglish": "I'm speaking loudly so that you can hear me."
+        },
+        {
+          "id": "avant-que",
+          "type": "phrase",
+          "french": "Avant que",
+          "english": "Before (someone does)",
+          "pronunciation": "ah-vahn KUH",
+          "audio": "assets/audio/b1/u04/avant_que.mp3",
+          "note": "Avant de for the same person, avant que if the person changes.",
+          "exampleFrench": "Rentrons avant qu'il pleuve.",
+          "exampleEnglish": "Let's go home before it rains."
+        },
+        {
+          "id": "pourvu-que",
+          "type": "phrase",
+          "french": "Pourvu que…",
+          "english": "Let's hope that…",
+          "pronunciation": "poor-VEW kuh",
+          "audio": "assets/audio/b1/u04/pourvu_que.mp3",
+          "note": "A wish said with your fingers crossed.",
+          "exampleFrench": "Pourvu qu'il fasse beau demain !",
+          "exampleEnglish": "Let's hope the weather's nice tomorrow!"
+        },
+        {
+          "id": "supporter",
+          "type": "word",
+          "french": "Supporter",
+          "english": "To put up with / To stand",
+          "verb": "supporter",
+          "pronunciation": "sew-por-TAY",
+          "audio": "assets/audio/b1/u04/supporter.mp3",
+          "note": "Not \"to support\"! Je ne supporte pas: I can't stand.",
+          "exampleFrench": "Je ne supporte pas qu'on me mente.",
+          "exampleEnglish": "I can't stand being lied to."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u04-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut que tu viennes": "You must come",
+            "Que tu sois": "That you are",
+            "Que je parte": "That I leave",
+            "Absolument": "Absolutely",
+            "Que j'aille": "That I go",
+            "Jaloux": "Jealous"
+          }
+        },
+        {
+          "id": "b1-u04-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What must the listener do?",
+          "french": "Il faut que tu dises la vérité à tes parents.",
+          "answer": "Tell the truth",
+          "options": [
+            "Tell the truth",
+            "Go home",
+            "Call the police"
+          ],
+          "itemId": "il-faut-que-tu-viennes",
+          "audio": "assets/audio/b1/u04/il_faut_que_tu_dises_la_verite_a_tes_parents.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il vaut mieux que tu ___ avant la nuit.",
+          "answer": "partes",
+          "options": [
+            "pars",
+            "partes",
+            "partir"
+          ],
+          "itemId": "il-vaut-mieux"
+        },
+        {
+          "id": "b1-u04-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je suis contente que tu sois là.\" How does she feel?",
+          "answer": "Happy to see you",
+          "options": [
+            "Happy to see you",
+            "Sad to leave you",
+            "Angry with you"
+          ],
+          "itemId": "je-suis-content-que"
+        },
+        {
+          "id": "b1-u04-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-veux-que"
+        },
+        {
+          "id": "b1-u04-l3-e6",
+          "type": "shadowing",
+          "french": "Je veux que tu restes",
+          "itemId": "je-veux-que",
+          "audio": "assets/audio/b1/u04/je_veux_que_tu_restes.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e7",
+          "type": "wordCard",
+          "itemId": "jaimerais-que"
+        },
+        {
+          "id": "b1-u04-l3-e8",
+          "type": "wordCard",
+          "itemId": "je-suis-content-que"
+        },
+        {
+          "id": "b1-u04-l3-e9",
+          "type": "shadowing",
+          "french": "Je suis content que…",
+          "itemId": "je-suis-content-que",
+          "audio": "assets/audio/b1/u04/je_suis_content_que.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e10",
+          "type": "wordCard",
+          "itemId": "jai-peur-que"
+        },
+        {
+          "id": "b1-u04-l3-e11",
+          "type": "wordCard",
+          "itemId": "cest-dommage-que"
+        },
+        {
+          "id": "b1-u04-l3-e12",
+          "type": "shadowing",
+          "french": "C'est dommage que…",
+          "itemId": "cest-dommage-que",
+          "audio": "assets/audio/b1/u04/cest_dommage_que.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e13",
+          "type": "wordCard",
+          "itemId": "ca-metonne-que"
+        },
+        {
+          "id": "b1-u04-l3-e14",
+          "type": "wordCard",
+          "itemId": "pour-que"
+        },
+        {
+          "id": "b1-u04-l3-e15",
+          "type": "shadowing",
+          "french": "Pour que",
+          "itemId": "pour-que",
+          "audio": "assets/audio/b1/u04/pour_que.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e16",
+          "type": "wordCard",
+          "itemId": "avant-que"
+        },
+        {
+          "id": "b1-u04-l3-e17",
+          "type": "wordCard",
+          "itemId": "pourvu-que"
+        },
+        {
+          "id": "b1-u04-l3-e18",
+          "type": "shadowing",
+          "french": "Pourvu que…",
+          "itemId": "pourvu-que",
+          "audio": "assets/audio/b1/u04/pourvu_que.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e19",
+          "type": "wordCard",
+          "itemId": "supporter"
+        },
+        {
+          "id": "b1-u04-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he want?",
+          "french": "Je veux que tu me dises ce qui s'est passé.",
+          "answer": "The truth about what happened",
+          "options": [
+            "The truth about what happened",
+            "An apology",
+            "A new plan"
+          ],
+          "itemId": "je-veux-que",
+          "audio": "assets/audio/b1/u04/je_veux_que_tu_me_dises_ce_qui_sest_passe.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Pour que": "So that",
+            "Avant que": "Before",
+            "Je suis content que…": "I'm happy that…",
+            "J'ai peur que…": "I'm afraid that…",
+            "Pourvu que…": "Let's hope that…"
+          }
+        },
+        {
+          "id": "b1-u04-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one is the softest?",
+          "answer": "J'aimerais que tu m'aides.",
+          "options": [
+            "Aide-moi !",
+            "J'aimerais que tu m'aides.",
+            "Je veux que tu m'aides."
+          ],
+          "itemId": "jaimerais-que"
+        },
+        {
+          "id": "b1-u04-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is she calm about the exam?",
+          "french": "Pourvu que je réussisse, j'ai travaillé tout l'été !",
+          "answer": "No, she's hoping hard",
+          "options": [
+            "No, she's hoping hard",
+            "Yes, she knows she passed"
+          ],
+          "itemId": "pourvu-que",
+          "audio": "assets/audio/b1/u04/pourvu_que_je_reussisse_jai_travaille_tout_lete.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne supporte pas le bruit.\" What does this person think of noise?",
+          "answer": "They hate it",
+          "options": [
+            "They support it",
+            "They hate it",
+            "They don't hear it"
+          ],
+          "itemId": "supporter"
+        },
+        {
+          "id": "b1-u04-l3-e25",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Je t'explique encore": "pour que tu comprennes.",
+            "Rentre à la maison": "avant qu'il fasse nuit.",
+            "Je suis content": "que tu viennes."
+          },
+          "itemId": "avant-que"
+        },
+        {
+          "id": "b1-u04-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What surprises him?",
+          "french": "Ça m'étonne que le magasin soit fermé, on est mardi.",
+          "answer": "The shop is closed",
+          "options": [
+            "The shop is open",
+            "The shop is closed",
+            "The shop is far"
+          ],
+          "itemId": "ca-metonne-que",
+          "audio": "assets/audio/b1/u04/ca_metonne_que_le_magasin_soit_ferme_on_est_mardi.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Supporter",
+            "Avant que",
+            "Pourvu que",
+            "Pour que"
+          ],
+          "answer": "Supporter",
+          "why": "The others link to a whole sentence.",
+          "itemId": "pour-que"
+        },
+        {
+          "id": "b1-u04-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai peur qu'il soit en retard.\" Is he late already?",
+          "answer": "Nobody knows yet",
+          "options": [
+            "Nobody knows yet",
+            "Yes, he is"
+          ],
+          "itemId": "jai-peur-que"
+        },
+        {
+          "id": "b1-u04-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is a pity?",
+          "french": "C'est dommage que tu ne puisses pas venir à la mer avec nous.",
+          "answer": "That you can't come",
+          "options": [
+            "That it's raining",
+            "That the sea is far",
+            "That you can't come"
+          ],
+          "itemId": "cest-dommage-que",
+          "audio": "assets/audio/b1/u04/cest_dommage_que_tu_ne_puisses_pas_venir_a_la_mer_avec_nous.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e30",
+          "type": "fillGap",
+          "prompt": "Je veux que tu ___ heureux.",
+          "answer": "sois",
+          "options": [
+            "être",
+            "es",
+            "sois"
+          ],
+          "itemId": "je-veux-que"
+        },
+        {
+          "id": "b1-u04-l3-e31",
+          "type": "buildSentence",
+          "english": "I'm happy that you're here. (to a friend)",
+          "tiles": [
+            "que",
+            "sois",
+            "content",
+            "là",
+            "tu",
+            "suis",
+            "je"
+          ],
+          "answer": "Je suis content que tu sois là.",
+          "itemId": "je-suis-content-que"
+        },
+        {
+          "id": "b1-u04-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est dommage qu'il est malade.",
+          "answer": "C'est dommage qu'il soit malade.",
+          "options": [
+            "soit",
+            "sois",
+            "être"
+          ],
+          "why": "A feeling and que: use the subjunctive, il soit.",
+          "itemId": "cest-dommage-que"
+        },
+        {
+          "id": "b1-u04-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je te donne un plan ___ tu trouves la maison.",
+          "answer": "pour que",
+          "options": [
+            "pour que",
+            "avant que",
+            "pourvu que"
+          ],
+          "itemId": "pour-que"
+        },
+        {
+          "id": "b1-u04-l3-e34",
+          "type": "translate",
+          "english": "I'd like you to stay. (to a friend, use j'aimerais)",
+          "answer": "J'aimerais que tu restes.",
+          "itemId": "jaimerais-que"
+        },
+        {
+          "id": "b1-u04-l3-e35",
+          "type": "buildSentence",
+          "english": "Let's hope the train is on time!",
+          "tiles": [
+            "l'heure",
+            "à",
+            "que",
+            "pourvu",
+            "train",
+            "soit",
+            "le"
+          ],
+          "answer": "Pourvu que le train soit à l'heure !",
+          "itemId": "pourvu-que"
+        },
+        {
+          "id": "b1-u04-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'ai peur qu'elle a froid.",
+          "answer": "J'ai peur qu'elle ait froid.",
+          "options": [
+            "avait",
+            "ait",
+            "est"
+          ],
+          "why": "Afraid that: use the subjunctive, elle ait.",
+          "itemId": "jai-peur-que"
+        },
+        {
+          "id": "b1-u04-l3-e37",
+          "type": "fillGap",
+          "prompt": "Range ta chambre ___ ta mère arrive !",
+          "answer": "avant que",
+          "options": [
+            "avant que",
+            "dommage que",
+            "pour que"
+          ],
+          "itemId": "avant-que"
+        },
+        {
+          "id": "b1-u04-l3-e38",
+          "type": "buildSentence",
+          "english": "It surprises me that he knows that.",
+          "tiles": [
+            "sache",
+            "ça",
+            "m'étonne",
+            "qu'il",
+            "ça"
+          ],
+          "answer": "Ça m'étonne qu'il sache ça.",
+          "itemId": "ca-metonne-que"
+        },
+        {
+          "id": "b1-u04-l3-e39",
+          "type": "translate",
+          "english": "I can't stand this noise.",
+          "answer": "Je ne supporte pas ce bruit.",
+          "alsoCorrect": [
+            "Je supporte pas ce bruit."
+          ],
+          "itemId": "supporter"
+        },
+        {
+          "id": "b1-u04-l3-e40",
+          "type": "dictation",
+          "answer": "Je suis content que tu ailles mieux.",
+          "itemId": "je-suis-content-que",
+          "audio": "assets/audio/b1/u04/je_suis_content_que_tu_ailles_mieux.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai peur qu'il soit trop tard.",
+          "itemId": "jai-peur-que",
+          "audio": "assets/audio/b1/u04/jai_peur_quil_soit_trop_tard.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e42",
+          "type": "sayIt",
+          "english": "I want you to come. (to a friend)",
+          "answer": "Je veux que tu viennes.",
+          "itemId": "je-veux-que"
+        },
+        {
+          "id": "b1-u04-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est dommage que tu partes demain.",
+          "itemId": "cest-dommage-que",
+          "audio": "assets/audio/b1/u04/cest_dommage_que_tu_partes_demain.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e44",
+          "type": "sayIt",
+          "english": "I'm happy that you're coming. (to a friend)",
+          "answer": "Je suis content que tu viennes.",
+          "alsoCorrect": [
+            "Je suis contente que tu viennes."
+          ],
+          "itemId": "je-suis-content-que"
+        },
+        {
+          "id": "b1-u04-l3-e45",
+          "type": "sayIt",
+          "english": "Let's hope the weather is nice!",
+          "answer": "Pourvu qu'il fasse beau !",
+          "itemId": "pourvu-que"
+        },
+        {
+          "id": "b1-u04-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je répète pour que tout le monde comprenne.",
+          "itemId": "pour-que",
+          "audio": "assets/audio/b1/u04/je_repete_pour_que_tout_le_monde_comprenne.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e47",
+          "type": "sayIt",
+          "english": "I'd like you to listen to me. (to a friend)",
+          "answer": "J'aimerais que tu m'écoutes.",
+          "itemId": "jaimerais-que"
+        },
+        {
+          "id": "b1-u04-l3-e48",
+          "type": "sayIt",
+          "english": "What do you want the people you love to do, or not to do? Say two things.",
+          "answer": "J'aimerais que… Je ne veux pas que…",
+          "itemId": "supporter"
+        },
+        {
+          "id": "b1-u04-l3-e49",
+          "type": "dictation",
+          "answer": "Rentre avant qu'il fasse nuit.",
+          "itemId": "avant-que",
+          "audio": "assets/audio/b1/u04/rentre_avant_quil_fasse_nuit.mp3"
+        },
+        {
+          "id": "b1-u04-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ça m'étonnerait !\" A friend says it when you ask \"Paul paie ce soir ?\" What does it mean?",
+          "answer": "I doubt it",
+          "options": [
+            "I doubt it",
+            "Of course",
+            "I hope so"
+          ],
+          "itemId": "ca-metonne-que"
+        },
+        {
+          "id": "b1-u04-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je veux que…": "I want (someone to)",
+            "J'aimerais que…": "I would like (someone to)",
+            "J'ai peur que…": "I'm afraid that…",
+            "C'est dommage que…": "It's a pity that…",
+            "Pour que": "So that",
+            "Avant que": "Before",
+            "Pourvu que…": "Let's hope that…",
+            "Ça m'étonne que…": "I'm surprised that…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-l4",
+      "title": "I'm here for you",
+      "topic": "Comforting someone",
+      "outcome": "You can ask what is wrong, listen and comfort a friend.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "quest-ce-quil-y-a",
+          "type": "phrase",
+          "french": "Qu'est-ce qu'il y a ?",
+          "english": "What's the matter?",
+          "pronunciation": "kess keel YAH",
+          "audio": "assets/audio/b1/u04/quest_ce_quil_y_a.mp3",
+          "note": "Also: Qu'est-ce qui ne va pas ?",
+          "exampleFrench": "Tu pleures ? Qu'est-ce qu'il y a ?",
+          "exampleEnglish": "You're crying? What's the matter?"
+        },
+        {
+          "id": "ne-tinquiete-pas",
+          "type": "phrase",
+          "french": "Ne t'inquiète pas",
+          "english": "Don't worry",
+          "verb": "s'inquiéter",
+          "pronunciation": "nuh tan-kyet PAH",
+          "audio": "assets/audio/b1/u04/ne_tinquiete_pas.mp3",
+          "note": "When speaking: t'inquiète ! To someone you call vous: ne vous inquiétez pas.",
+          "exampleFrench": "Ne t'inquiète pas, tout va bien.",
+          "exampleEnglish": "Don't worry, everything's fine."
+        },
+        {
+          "id": "je-suis-la-pour-toi",
+          "type": "phrase",
+          "french": "Je suis là pour toi",
+          "english": "I'm here for you",
+          "verb": "être",
+          "pronunciation": "zhuh swee lah poor TWAH",
+          "audio": "assets/audio/b1/u04/je_suis_la_pour_toi.mp3",
+          "note": "Simple, and it says a lot.",
+          "exampleFrench": "Appelle-moi, je suis là pour toi.",
+          "exampleEnglish": "Call me, I'm here for you."
+        },
+        {
+          "id": "tu-me-manques",
+          "type": "phrase",
+          "french": "Tu me manques",
+          "english": "I miss you",
+          "verb": "manquer",
+          "pronunciation": "tew muh MAHNK",
+          "audio": "assets/audio/b1/u04/tu_me_manques.mp3",
+          "note": "Upside down in French: \"you are missing to me\". Never je te manque for this!",
+          "exampleFrench": "Tu me manques beaucoup.",
+          "exampleEnglish": "I miss you a lot."
+        },
+        {
+          "id": "ca-va-aller",
+          "type": "phrase",
+          "french": "Ça va aller",
+          "english": "It'll be all right",
+          "pronunciation": "sah vah a-LAY",
+          "audio": "assets/audio/b1/u04/ca_va_aller.mp3",
+          "note": "What you say with a hand on someone's shoulder.",
+          "exampleFrench": "Respire, ça va aller.",
+          "exampleEnglish": "Breathe, it'll be all right."
+        },
+        {
+          "id": "pas-ta-faute",
+          "type": "phrase",
+          "french": "Ce n'est pas ta faute",
+          "english": "It's not your fault",
+          "pronunciation": "suh nay pah tah FOHT",
+          "audio": "assets/audio/b1/u04/ce_nest_pas_ta_faute.mp3",
+          "note": "Une faute is also a mistake in a dictation.",
+          "exampleFrench": "Arrête de pleurer, ce n'est pas ta faute.",
+          "exampleEnglish": "Stop crying, it's not your fault."
+        },
+        {
+          "id": "se-disputer",
+          "type": "word",
+          "french": "Se disputer",
+          "english": "To argue / To have a row",
+          "verb": "se disputer",
+          "pronunciation": "suh deess-pew-TAY",
+          "audio": "assets/audio/b1/u04/se_disputer.mp3",
+          "note": "With someone: se disputer avec.",
+          "exampleFrench": "Ils se sont disputés hier soir.",
+          "exampleEnglish": "They had a row last night."
+        },
+        {
+          "id": "pardonner",
+          "type": "word",
+          "french": "Pardonner",
+          "english": "To forgive",
+          "verb": "pardonner",
+          "pronunciation": "par-doh-NAY",
+          "audio": "assets/audio/b1/u04/pardonner.mp3",
+          "note": "Pardonner à someone: je lui ai pardonné.",
+          "exampleFrench": "Il faut que tu lui pardonnes.",
+          "exampleEnglish": "You must forgive him."
+        },
+        {
+          "id": "la-confiance",
+          "type": "word",
+          "french": "La confiance",
+          "english": "Trust",
+          "pronunciation": "la kohn-FYAHNSS",
+          "audio": "assets/audio/b1/u04/la_confiance.mp3",
+          "note": "To trust someone: faire confiance à. Fais-moi confiance: trust me.",
+          "exampleFrench": "J'ai confiance en toi.",
+          "exampleEnglish": "I trust you."
+        },
+        {
+          "id": "craquer",
+          "type": "word",
+          "french": "Craquer",
+          "english": "To crack / To break down",
+          "verb": "craquer",
+          "pronunciation": "kra-KAY",
+          "audio": "assets/audio/b1/u04/craquer.mp3",
+          "note": "After too much stress. For a cake you can't resist, too: j'ai craqué !",
+          "exampleFrench": "Je travaille trop, je vais craquer.",
+          "exampleEnglish": "I'm working too much, I'm going to crack."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u04-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai peur que…": "I'm afraid that…",
+            "Pour que": "So that",
+            "Pourvu que…": "Let's hope that…",
+            "Que tu fasses": "That you do",
+            "Inquiet": "Worried",
+            "Gêné": "Embarrassed"
+          }
+        },
+        {
+          "id": "b1-u04-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she fear?",
+          "french": "J'ai peur qu'il ne me pardonne jamais.",
+          "answer": "He won't forgive her",
+          "options": [
+            "He won't understand the exam",
+            "He won't forgive her",
+            "He won't come"
+          ],
+          "itemId": "jai-peur-que",
+          "audio": "assets/audio/b1/u04/jai_peur_quil_ne_me_pardonne_jamais.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je veux que tu ___ la vérité.",
+          "answer": "dises",
+          "options": [
+            "dire",
+            "dis",
+            "dises"
+          ],
+          "itemId": "je-veux-que"
+        },
+        {
+          "id": "b1-u04-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Amina is far away. She writes \"Tu me manques.\" What does she mean?",
+          "answer": "She misses you",
+          "options": [
+            "She has missed her train",
+            "She misses you",
+            "You missed her call"
+          ],
+          "itemId": "tu-me-manques"
+        },
+        {
+          "id": "b1-u04-l4-e5",
+          "type": "wordCard",
+          "itemId": "quest-ce-quil-y-a"
+        },
+        {
+          "id": "b1-u04-l4-e6",
+          "type": "shadowing",
+          "french": "Qu'est-ce qu'il y a ?",
+          "itemId": "quest-ce-quil-y-a",
+          "audio": "assets/audio/b1/u04/quest_ce_quil_y_a.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e7",
+          "type": "wordCard",
+          "itemId": "ne-tinquiete-pas"
+        },
+        {
+          "id": "b1-u04-l4-e8",
+          "type": "shadowing",
+          "french": "Ne t'inquiète pas",
+          "itemId": "ne-tinquiete-pas",
+          "audio": "assets/audio/b1/u04/ne_tinquiete_pas.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e9",
+          "type": "wordCard",
+          "itemId": "je-suis-la-pour-toi"
+        },
+        {
+          "id": "b1-u04-l4-e10",
+          "type": "wordCard",
+          "itemId": "tu-me-manques"
+        },
+        {
+          "id": "b1-u04-l4-e11",
+          "type": "shadowing",
+          "french": "Tu me manques",
+          "itemId": "tu-me-manques",
+          "audio": "assets/audio/b1/u04/tu_me_manques.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e12",
+          "type": "wordCard",
+          "itemId": "ca-va-aller"
+        },
+        {
+          "id": "b1-u04-l4-e13",
+          "type": "wordCard",
+          "itemId": "pas-ta-faute"
+        },
+        {
+          "id": "b1-u04-l4-e14",
+          "type": "shadowing",
+          "french": "Ce n'est pas ta faute",
+          "itemId": "pas-ta-faute",
+          "audio": "assets/audio/b1/u04/ce_nest_pas_ta_faute.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e15",
+          "type": "wordCard",
+          "itemId": "se-disputer"
+        },
+        {
+          "id": "b1-u04-l4-e16",
+          "type": "wordCard",
+          "itemId": "pardonner"
+        },
+        {
+          "id": "b1-u04-l4-e17",
+          "type": "shadowing",
+          "french": "Pardonner",
+          "itemId": "pardonner",
+          "audio": "assets/audio/b1/u04/pardonner.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e18",
+          "type": "wordCard",
+          "itemId": "la-confiance"
+        },
+        {
+          "id": "b1-u04-l4-e19",
+          "type": "wordCard",
+          "itemId": "craquer"
+        },
+        {
+          "id": "b1-u04-l4-e20",
+          "type": "shadowing",
+          "french": "Craquer",
+          "itemId": "craquer",
+          "audio": "assets/audio/b1/u04/craquer.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does the friend say?",
+          "french": "Ne t'inquiète pas, ce n'est pas grave.",
+          "answer": "Not to worry",
+          "options": [
+            "Not to worry",
+            "To hurry",
+            "To say sorry"
+          ],
+          "itemId": "ne-tinquiete-pas",
+          "audio": "assets/audio/b1/u04/ne_tinquiete_pas_ce_nest_pas_grave.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Se disputer": "To argue",
+            "Pardonner": "To forgive",
+            "La confiance": "Trust",
+            "Ça va aller": "It'll be all right",
+            "Tu me manques": "I miss you"
+          }
+        },
+        {
+          "id": "b1-u04-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "Your friend comes in with red eyes. What do you ask?",
+          "answer": "Qu'est-ce qu'il y a ?",
+          "options": [
+            "Et alors ?",
+            "Qu'est-ce qu'il y a ?",
+            "Ça coûte combien ?"
+          ],
+          "itemId": "quest-ce-quil-y-a"
+        },
+        {
+          "id": "b1-u04-l4-e24",
+          "type": "listenAndChoose",
+          "prompt": "What happened between the sisters?",
+          "french": "Mes sœurs se sont disputées, elles ne se parlent plus.",
+          "answer": "They had a row",
+          "options": [
+            "They moved in together",
+            "They had a row",
+            "They made up"
+          ],
+          "itemId": "se-disputer",
+          "audio": "assets/audio/b1/u04/mes_soeurs_se_sont_disputees_elles_ne_se_parlent_plus.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e25",
+          "type": "multipleChoice",
+          "prompt": "\"Fais-moi confiance !\" What does the person want?",
+          "answer": "You to trust them",
+          "options": [
+            "You to trust them",
+            "You to help them",
+            "You to forgive them"
+          ],
+          "itemId": "la-confiance"
+        },
+        {
+          "id": "b1-u04-l4-e26",
+          "type": "match",
+          "prompt": "Match the problem to the kind answer.",
+          "pairs": {
+            "J'ai tout raté !": "Ce n'est pas ta faute.",
+            "Je suis si seule…": "Je suis là pour toi.",
+            "J'ai peur de l'examen.": "Ça va aller, tu es prête."
+          },
+          "itemId": "je-suis-la-pour-toi"
+        },
+        {
+          "id": "b1-u04-l4-e27",
+          "type": "listenAndChoose",
+          "prompt": "What will happen if she goes on like this?",
+          "french": "Je dors quatre heures par nuit. Si je continue, je vais craquer.",
+          "answer": "She'll break down",
+          "options": [
+            "She'll be rich",
+            "She'll get up earlier",
+            "She'll break down"
+          ],
+          "itemId": "craquer",
+          "audio": "assets/audio/b1/u04/je_dors_quatre_heures_par_nuit_si_je_continue_je_vais_craquer.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Écouter",
+            "Se disputer",
+            "Pardonner",
+            "Aider"
+          ],
+          "answer": "Se disputer",
+          "why": "The others are kind things to do.",
+          "itemId": "pardonner"
+        },
+        {
+          "id": "b1-u04-l4-e29",
+          "type": "multipleChoice",
+          "prompt": "The vase fell because of the cat, and your little brother is crying. What do you tell him?",
+          "answer": "Ce n'est pas ta faute.",
+          "options": [
+            "Ce n'est pas ta faute.",
+            "Tu me manques.",
+            "Dépêche-toi."
+          ],
+          "itemId": "pas-ta-faute"
+        },
+        {
+          "id": "b1-u04-l4-e30",
+          "type": "listenAndChoose",
+          "prompt": "What does he say before the interview?",
+          "french": "Respire. Tu as bien travaillé, ça va aller.",
+          "answer": "It'll be all right",
+          "options": [
+            "It'll be all right",
+            "It'll be long",
+            "It's too late"
+          ],
+          "itemId": "ca-va-aller",
+          "audio": "assets/audio/b1/u04/respire_tu_as_bien_travaille_ca_va_aller.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e31",
+          "type": "fillGap",
+          "prompt": "Tu ___ manques, reviens vite !",
+          "answer": "me",
+          "options": [
+            "moi",
+            "me",
+            "te"
+          ],
+          "itemId": "tu-me-manques"
+        },
+        {
+          "id": "b1-u04-l4-e32",
+          "type": "buildSentence",
+          "english": "Don't worry, I'm here for you. (to a friend)",
+          "tiles": [
+            "là",
+            "je",
+            "t'inquiète",
+            "ne",
+            "pas",
+            "pour",
+            "suis",
+            "toi"
+          ],
+          "answer": "Ne t'inquiète pas, je suis là pour toi.",
+          "alsoCorrect": [
+            "Je suis là pour toi, ne t'inquiète pas."
+          ],
+          "itemId": "ne-tinquiete-pas"
+        },
+        {
+          "id": "b1-u04-l4-e33",
+          "type": "fixTheMistake",
+          "wrong": "Ils se ont disputés hier.",
+          "answer": "Ils se sont disputés hier.",
+          "options": [
+            "sont",
+            "ont",
+            "est"
+          ],
+          "why": "With se, use être: ils se sont disputés.",
+          "itemId": "se-disputer"
+        },
+        {
+          "id": "b1-u04-l4-e34",
+          "type": "fillGap",
+          "prompt": "Il a menti. Je n'ai plus ___ en lui.",
+          "answer": "confiance",
+          "options": [
+            "peur",
+            "faute",
+            "confiance"
+          ],
+          "itemId": "la-confiance"
+        },
+        {
+          "id": "b1-u04-l4-e35",
+          "type": "translate",
+          "english": "What's the matter?",
+          "answer": "Qu'est-ce qu'il y a ?",
+          "alsoCorrect": [
+            "Qu'est-ce qui ne va pas ?"
+          ],
+          "itemId": "quest-ce-quil-y-a"
+        },
+        {
+          "id": "b1-u04-l4-e36",
+          "type": "buildSentence",
+          "english": "It isn't your fault, it was an accident. (to a friend)",
+          "tiles": [
+            "ce",
+            "faute",
+            "n'est",
+            "accident",
+            "pas",
+            "un",
+            "ta",
+            "c'était"
+          ],
+          "answer": "Ce n'est pas ta faute, c'était un accident.",
+          "alsoCorrect": [
+            "C'était un accident, ce n'est pas ta faute."
+          ],
+          "itemId": "pas-ta-faute"
+        },
+        {
+          "id": "b1-u04-l4-e37",
+          "type": "fixTheMistake",
+          "wrong": "Je lui ai pardonner hier.",
+          "answer": "Je lui ai pardonné hier.",
+          "options": [
+            "pardonne",
+            "pardonnez",
+            "pardonné"
+          ],
+          "why": "After avoir, use the past form: pardonné. It sounds the same.",
+          "itemId": "pardonner"
+        },
+        {
+          "id": "b1-u04-l4-e38",
+          "type": "fillGap",
+          "prompt": "Pleure un peu, puis on parle. Ça va ___.",
+          "answer": "aller",
+          "options": [
+            "être",
+            "aller",
+            "allé"
+          ],
+          "itemId": "ca-va-aller"
+        },
+        {
+          "id": "b1-u04-l4-e39",
+          "type": "buildSentence",
+          "english": "I was so tired that I broke down.",
+          "tiles": [
+            "que",
+            "j'étais",
+            "j'ai",
+            "si",
+            "craqué",
+            "fatigué"
+          ],
+          "answer": "J'étais si fatigué que j'ai craqué.",
+          "itemId": "craquer"
+        },
+        {
+          "id": "b1-u04-l4-e40",
+          "type": "translate",
+          "english": "I miss you. (to a friend)",
+          "answer": "Tu me manques.",
+          "itemId": "tu-me-manques"
+        },
+        {
+          "id": "b1-u04-l4-e41",
+          "type": "dictation",
+          "answer": "Je suis là pour toi, tu le sais.",
+          "itemId": "je-suis-la-pour-toi",
+          "audio": "assets/audio/b1/u04/je_suis_la_pour_toi_tu_le_sais.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qu'est-ce qu'il y a ? Tu as l'air triste.",
+          "itemId": "quest-ce-quil-y-a",
+          "audio": "assets/audio/b1/u04/quest_ce_quil_y_a_tu_as_lair_triste.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e43",
+          "type": "sayIt",
+          "english": "Don't worry! (to a friend)",
+          "answer": "Ne t'inquiète pas !",
+          "alsoCorrect": [
+            "T'inquiète !",
+            "T'inquiète pas !"
+          ],
+          "itemId": "ne-tinquiete-pas"
+        },
+        {
+          "id": "b1-u04-l4-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On s'est disputés, mais je lui ai pardonné.",
+          "itemId": "pardonner",
+          "audio": "assets/audio/b1/u04/on_sest_disputes_mais_je_lui_ai_pardonne.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e45",
+          "type": "sayIt",
+          "english": "It'll be all right.",
+          "answer": "Ça va aller.",
+          "itemId": "ca-va-aller"
+        },
+        {
+          "id": "b1-u04-l4-e46",
+          "type": "sayIt",
+          "english": "I'm here for you. (to a friend)",
+          "answer": "Je suis là pour toi.",
+          "itemId": "je-suis-la-pour-toi"
+        },
+        {
+          "id": "b1-u04-l4-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai confiance en elle.",
+          "itemId": "la-confiance",
+          "audio": "assets/audio/b1/u04/jai_confiance_en_elle.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e48",
+          "type": "sayIt",
+          "english": "It's not your fault. (to a friend)",
+          "answer": "Ce n'est pas ta faute.",
+          "alsoCorrect": [
+            "C'est pas ta faute."
+          ],
+          "itemId": "pas-ta-faute"
+        },
+        {
+          "id": "b1-u04-l4-e49",
+          "type": "sayIt",
+          "english": "A friend had a row with their brother. Comfort them, and give one piece of advice.",
+          "answer": "Ne t'inquiète pas… Il faut que tu…",
+          "itemId": "se-disputer"
+        },
+        {
+          "id": "b1-u04-l4-e50",
+          "type": "dictation",
+          "answer": "J'ai craqué, j'ai tout dit.",
+          "itemId": "craquer",
+          "audio": "assets/audio/b1/u04/jai_craque_jai_tout_dit.mp3"
+        },
+        {
+          "id": "b1-u04-l4-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Mon pays me manque.\" What does this person feel?",
+          "answer": "They miss their country",
+          "options": [
+            "They miss their country",
+            "They missed a flight",
+            "Their country misses a player"
+          ],
+          "itemId": "tu-me-manques"
+        },
+        {
+          "id": "b1-u04-l4-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Qu'est-ce qu'il y a ?": "What's the matter?",
+            "Ne t'inquiète pas": "Don't worry",
+            "Tu me manques": "I miss you",
+            "Ce n'est pas ta faute": "It's not your fault",
+            "Se disputer": "To argue",
+            "Pardonner": "To forgive",
+            "La confiance": "Trust",
+            "Craquer": "To break down"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-l5",
+      "title": "A hard week",
+      "outcome": "You can talk about feelings, and be there for a friend.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u04-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Fier": "Proud",
+            "Inquiet": "Worried",
+            "Déçu": "Disappointed",
+            "Jaloux": "Jealous",
+            "En colère": "Angry",
+            "Surpris": "Surprised",
+            "Soulagé": "Relieved",
+            "Gêné": "Embarrassed"
+          }
+        },
+        {
+          "id": "b1-u04-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Amina is quiet. What do you ask?",
+          "french": "Tu ne parles pas beaucoup ce soir. Qu'est-ce qu'il y a ?",
+          "answer": "What's the matter",
+          "options": [
+            "What time it is",
+            "What's the matter",
+            "What's for dinner"
+          ],
+          "itemId": "quest-ce-quil-y-a",
+          "audio": "assets/audio/b1/u04/tu_ne_parles_pas_beaucoup_ce_soir_quest_ce_quil_y_a.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e3",
+          "type": "buildSentence",
+          "english": "I'm worried because you never call me. (said by a man)",
+          "tiles": [
+            "je",
+            "parce",
+            "que",
+            "jamais",
+            "suis",
+            "tu",
+            "inquiet",
+            "ne",
+            "m'appelles"
+          ],
+          "answer": "Je suis inquiet parce que tu ne m'appelles jamais.",
+          "itemId": "inquiet"
+        },
+        {
+          "id": "b1-u04-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Elle est en colère et très déçu.",
+          "answer": "Elle est en colère et très déçue.",
+          "options": [
+            "déçues",
+            "déçue",
+            "déçus"
+          ],
+          "why": "A woman, so add an e: déçue.",
+          "itemId": "decu"
+        },
+        {
+          "id": "b1-u04-l5-e5",
+          "type": "fillGap",
+          "prompt": "Ça me rend ___ de te voir comme ça.",
+          "answer": "triste",
+          "options": [
+            "tristesse",
+            "surprise",
+            "triste"
+          ],
+          "itemId": "ca-me-rend"
+        },
+        {
+          "id": "b1-u04-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Amina says \"Je me suis disputée avec ma sœur.\" What happened?",
+          "answer": "A row",
+          "options": [
+            "A party",
+            "A row",
+            "A trip"
+          ],
+          "itemId": "se-disputer"
+        },
+        {
+          "id": "b1-u04-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut que tu viennes": "You must come",
+            "Que tu sois": "That you are",
+            "Que j'aille": "That I go",
+            "Que tu fasses": "That you do",
+            "Que je parte": "That I leave",
+            "Que vous preniez": "That you take",
+            "Que j'aie": "That I have"
+          }
+        },
+        {
+          "id": "b1-u04-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Why was the sister angry?",
+          "french": "Elle est jalouse que j'aie un nouvel appartement.",
+          "answer": "She's jealous",
+          "options": [
+            "She's embarrassed",
+            "She's worried",
+            "She's jealous"
+          ],
+          "itemId": "jaloux",
+          "audio": "assets/audio/b1/u04/elle_est_jalouse_que_jaie_un_nouvel_appartement.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e9",
+          "type": "fillGap",
+          "prompt": "Il faut absolument qu'on ___ ce soir.",
+          "answer": "parle",
+          "options": [
+            "parlons",
+            "parler",
+            "parle"
+          ],
+          "itemId": "quon-parle"
+        },
+        {
+          "id": "b1-u04-l5-e10",
+          "type": "match",
+          "prompt": "Match the verb to its form after que.",
+          "pairs": {
+            "Être": "qu'elle soit",
+            "Avoir": "qu'elle ait",
+            "Aller": "qu'elle aille",
+            "Faire": "qu'elle fasse"
+          },
+          "itemId": "que-jaie"
+        },
+        {
+          "id": "b1-u04-l5-e11",
+          "type": "buildSentence",
+          "english": "You must be patient with your sister. (to a friend)",
+          "tiles": [
+            "sœur",
+            "que",
+            "sois",
+            "faut",
+            "ta",
+            "il",
+            "tu",
+            "patiente",
+            "avec"
+          ],
+          "answer": "Il faut que tu sois patiente avec ta sœur.",
+          "itemId": "que-tu-sois"
+        },
+        {
+          "id": "b1-u04-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Il faut que tu vas la voir.",
+          "answer": "Il faut que tu ailles la voir.",
+          "options": [
+            "aller",
+            "ailles",
+            "iras"
+          ],
+          "why": "After il faut que: que tu ailles.",
+          "itemId": "que-jaille"
+        },
+        {
+          "id": "b1-u04-l5-e13",
+          "type": "translate",
+          "english": "It's better if I leave.",
+          "answer": "Il vaut mieux que je parte.",
+          "itemId": "il-vaut-mieux"
+        },
+        {
+          "id": "b1-u04-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Amina hope?",
+          "french": "Pourvu qu'elle me pardonne !",
+          "answer": "That her sister forgives her",
+          "options": [
+            "That her sister forgives her",
+            "That her sister leaves",
+            "That her sister calls the boss"
+          ],
+          "itemId": "pourvu-que",
+          "audio": "assets/audio/b1/u04/pourvu_quelle_me_pardonne.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai peur qu'elle ne veuille plus me parler.\" What is Amina afraid of?",
+          "answer": "Her sister won't talk to her",
+          "options": [
+            "Her sister is ill",
+            "Her sister is alone",
+            "Her sister won't talk to her"
+          ],
+          "itemId": "jai-peur-que"
+        },
+        {
+          "id": "b1-u04-l5-e16",
+          "type": "fillGap",
+          "prompt": "Appelle-la avant ___ soit trop tard.",
+          "answer": "qu'il",
+          "options": [
+            "que",
+            "de",
+            "qu'il"
+          ],
+          "itemId": "avant-que"
+        },
+        {
+          "id": "b1-u04-l5-e17",
+          "type": "buildSentence",
+          "english": "I'm surprised that she's so angry.",
+          "tiles": [
+            "soit",
+            "m'étonne",
+            "si",
+            "ça",
+            "qu'elle",
+            "en",
+            "colère"
+          ],
+          "answer": "Ça m'étonne qu'elle soit si en colère.",
+          "itemId": "ca-metonne-que"
+        },
+        {
+          "id": "b1-u04-l5-e18",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Je t'écoute": "pour que tu te sentes mieux.",
+            "C'est dommage": "que vous ne vous parliez plus.",
+            "J'aimerais": "que tu souries un peu."
+          },
+          "itemId": "pour-que"
+        },
+        {
+          "id": "b1-u04-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Je veux que tu es heureuse.",
+          "answer": "Je veux que tu sois heureuse.",
+          "options": [
+            "soit",
+            "sois",
+            "seras"
+          ],
+          "why": "After je veux que: que tu sois.",
+          "itemId": "je-veux-que"
+        },
+        {
+          "id": "b1-u04-l5-e20",
+          "type": "translate",
+          "english": "I can't stand lies. (les mensonges)",
+          "answer": "Je ne supporte pas les mensonges.",
+          "alsoCorrect": [
+            "Je supporte pas les mensonges."
+          ],
+          "itemId": "supporter"
+        },
+        {
+          "id": "b1-u04-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Amina's sister write?",
+          "french": "Tu me manques. Je suis désolée.",
+          "answer": "She misses her",
+          "options": [
+            "She misses her",
+            "She missed her bus",
+            "She forgot"
+          ],
+          "itemId": "tu-me-manques",
+          "audio": "assets/audio/b1/u04/tu_me_manques_je_suis_desolee.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Se disputer": "faire la paix",
+            "Inquiet": "calme",
+            "Fier": "gêné",
+            "Déçu": "content"
+          },
+          "itemId": "gene"
+        },
+        {
+          "id": "b1-u04-l5-e23",
+          "type": "fillGap",
+          "prompt": "Ouf, elle a appelé ! Je suis ___.",
+          "answer": "soulagée",
+          "options": [
+            "déçue",
+            "soulagée",
+            "jalouse"
+          ],
+          "itemId": "soulage"
+        },
+        {
+          "id": "b1-u04-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "La confiance",
+            "La peur",
+            "La colère",
+            "La jalousie"
+          ],
+          "answer": "La confiance",
+          "why": "The others are hard feelings.",
+          "itemId": "en-colere"
+        },
+        {
+          "id": "b1-u04-l5-e25",
+          "type": "buildSentence",
+          "english": "You have to do the first step. (to a friend)",
+          "tiles": [
+            "il",
+            "que",
+            "le",
+            "premier",
+            "pas",
+            "tu",
+            "fasses",
+            "faut"
+          ],
+          "answer": "Il faut que tu fasses le premier pas.",
+          "itemId": "que-tu-fasses"
+        },
+        {
+          "id": "b1-u04-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai confiance en toi.\" What does Amina say?",
+          "answer": "I trust you",
+          "options": [
+            "I miss you",
+            "I forgive you",
+            "I trust you"
+          ],
+          "itemId": "la-confiance"
+        },
+        {
+          "id": "b1-u04-l5-e27",
+          "type": "dictation",
+          "answer": "Tu vas craquer si tu ne dors pas.",
+          "itemId": "craquer",
+          "audio": "assets/audio/b1/u04/tu_vas_craquer_si_tu_ne_dors_pas.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est dommage que tu sois triste.",
+          "itemId": "cest-dommage-que",
+          "audio": "assets/audio/b1/u04/cest_dommage_que_tu_sois_triste.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e29",
+          "type": "sayIt",
+          "english": "Don't worry! (to a friend)",
+          "answer": "Ne t'inquiète pas !",
+          "alsoCorrect": [
+            "T'inquiète !",
+            "T'inquiète pas !"
+          ],
+          "itemId": "ne-tinquiete-pas"
+        },
+        {
+          "id": "b1-u04-l5-e30",
+          "type": "sayIt",
+          "english": "I'm proud of you. (to a friend)",
+          "answer": "Je suis fier de toi.",
+          "alsoCorrect": [
+            "Je suis fière de toi."
+          ],
+          "itemId": "fier"
+        },
+        {
+          "id": "b1-u04-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis contente que tu m'écoutes.",
+          "itemId": "je-suis-content-que",
+          "audio": "assets/audio/b1/u04/je_suis_contente_que_tu_mecoutes.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e32",
+          "type": "sayIt",
+          "english": "I'm here for you. (to a friend)",
+          "answer": "Je suis là pour toi.",
+          "itemId": "je-suis-la-pour-toi"
+        },
+        {
+          "id": "b1-u04-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il faut que vous preniez le temps de parler.",
+          "itemId": "que-vous-preniez",
+          "audio": "assets/audio/b1/u04/il_faut_que_vous_preniez_le_temps_de_parler.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e34",
+          "type": "sayIt",
+          "english": "It'll be all right.",
+          "answer": "Ça va aller.",
+          "itemId": "ca-va-aller"
+        },
+        {
+          "id": "b1-u04-l5-e35",
+          "type": "sayIt",
+          "english": "It's not your fault. (to a friend)",
+          "answer": "Ce n'est pas ta faute.",
+          "alsoCorrect": [
+            "C'est pas ta faute."
+          ],
+          "itemId": "pas-ta-faute"
+        },
+        {
+          "id": "b1-u04-l5-e36",
+          "type": "sayIt",
+          "english": "Comfort Amina, and tell her what she must do.",
+          "answer": "Ne t'inquiète pas… Il faut que tu…",
+          "itemId": "il-faut-que-tu-viennes"
+        },
+        {
+          "id": "b1-u04-l5-e37",
+          "type": "dictation",
+          "answer": "J'aimerais que tu lui pardonnes.",
+          "itemId": "pardonner",
+          "audio": "assets/audio/b1/u04/jaimerais_que_tu_lui_pardonnes.mp3"
+        },
+        {
+          "id": "b1-u04-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Amina smiles. \"Parler de mes sentiments, ça fait du bien.\" What helped her?",
+          "answer": "Talking",
+          "options": [
+            "Sleeping",
+            "Talking",
+            "Eating"
+          ],
+          "itemId": "un-sentiment"
+        },
+        {
+          "id": "b1-u04-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Que je parte": "That I leave",
+            "Absolument": "Absolutely",
+            "Pour que": "So that",
+            "Avant que": "Before",
+            "J'aimerais que…": "I would like (someone to)",
+            "Surpris": "Surprised",
+            "Pardonner": "To forgive",
+            "Un sentiment": "A feeling"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u04-rp",
+    "title": "A hard week",
+    "setting": "A quiet evening on a balcony. Your best friend hasn't smiled all week, and you finally ask why.",
+    "aiRole": "Amina, a close friend who says \"ça va\" when nothing is all right",
+    "learnerGoal": "Ask Amina how she really feels, say what you are worried about, comfort her, and tell her what she should do.",
+    "openingLine": "Mais oui, ça va… Enfin, non. Je ne sais pas. C'est compliqué.",
+    "targetPhrases": [
+      "Qu'est-ce qu'il y a ?",
+      "J'ai peur que tu sois…",
+      "Il faut que tu…",
+      "Je suis là pour toi",
+      "Ne t'inquiète pas"
+    ],
+    "maxTurns": 8
+  }
+}

@@ -1,0 +1,2957 @@
+{
+  "id": "a1-u05",
+  "level": "A1",
+  "number": 5,
+  "title": "Time & dates",
+  "summary": "Count to a hundred, tell the time, name the days, and say what you are going to do.",
+  "goals": [
+    "Count from 20 to 100",
+    "Ask for the time and tell it",
+    "Name the days and the months",
+    "Use all six forms of aller (to go)",
+    "Say what you are going to do, with je vais + verb"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u05-l1",
+      "title": "Twenty to a hundred",
+      "topic": "Numbers",
+      "outcome": "You can count to a hundred in French.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "vingt-et-un",
+          "type": "word",
+          "french": "Vingt et un",
+          "english": "Twenty-one",
+          "pronunciation": "van tay UHN",
+          "audio": "assets/audio/a1/u05/vingt_et_un.mp3",
+          "note": "Only 21, 31, 41, 51, 61 and 71 have et in them. You hear the t of vingt here.",
+          "exampleFrench": "J'ai vingt et un ans.",
+          "exampleEnglish": "I'm twenty-one."
+        },
+        {
+          "id": "vingt-deux",
+          "type": "word",
+          "french": "Vingt-deux",
+          "english": "Twenty-two",
+          "pronunciation": "vant DUH",
+          "audio": "assets/audio/a1/u05/vingt_deux.mp3",
+          "note": "From here it is easy: vingt-trois, vingt-quatre… Every ten works the same way up to 69.",
+          "exampleFrench": "Vingt-deux, vingt-trois.",
+          "exampleEnglish": "Twenty-two, twenty-three."
+        },
+        {
+          "id": "trente",
+          "type": "word",
+          "french": "Trente",
+          "english": "Thirty",
+          "pronunciation": "trahnt",
+          "audio": "assets/audio/a1/u05/trente.mp3",
+          "note": "It has trois hidden in it, like thirty and three.",
+          "exampleFrench": "Trente et un, trente-deux.",
+          "exampleEnglish": "Thirty-one, thirty-two."
+        },
+        {
+          "id": "quarante",
+          "type": "word",
+          "french": "Quarante",
+          "english": "Forty",
+          "pronunciation": "ka-RAHNT",
+          "audio": "assets/audio/a1/u05/quarante.mp3",
+          "note": "Quatre, then quarante. Both start with a k sound.",
+          "exampleFrench": "Mon frère a quarante ans.",
+          "exampleEnglish": "My brother is forty."
+        },
+        {
+          "id": "cinquante",
+          "type": "word",
+          "french": "Cinquante",
+          "english": "Fifty",
+          "pronunciation": "san-KAHNT",
+          "audio": "assets/audio/a1/u05/cinquante.mp3",
+          "note": "Cinq, then cinquante. Two nasal sounds in one word.",
+          "exampleFrench": "Ma mère a cinquante ans.",
+          "exampleEnglish": "My mother is fifty."
+        },
+        {
+          "id": "soixante",
+          "type": "word",
+          "french": "Soixante",
+          "english": "Sixty",
+          "pronunciation": "swah-SAHNT",
+          "audio": "assets/audio/a1/u05/soixante.mp3",
+          "note": "The x sounds like ss.",
+          "exampleFrench": "Mon père a soixante ans.",
+          "exampleEnglish": "My father is sixty."
+        },
+        {
+          "id": "soixante-dix",
+          "type": "word",
+          "french": "Soixante-dix",
+          "english": "Seventy",
+          "pronunciation": "swah-sahnt DEESS",
+          "audio": "assets/audio/a1/u05/soixante_dix.mp3",
+          "note": "Sixty-ten. Then sixty-eleven: soixante et onze, soixante-douze… In Belgium and Switzerland, people say septante.",
+          "exampleFrench": "Il a soixante-dix ans.",
+          "exampleEnglish": "He is seventy."
+        },
+        {
+          "id": "quatre-vingts",
+          "type": "word",
+          "french": "Quatre-vingts",
+          "english": "Eighty",
+          "pronunciation": "kat-ruh VAN",
+          "audio": "assets/audio/a1/u05/quatre_vingts.mp3",
+          "note": "Four twenties. The s goes away when a number follows: quatre-vingt-deux.",
+          "exampleFrench": "Quatre-vingts livres.",
+          "exampleEnglish": "Eighty books."
+        },
+        {
+          "id": "quatre-vingt-dix",
+          "type": "word",
+          "french": "Quatre-vingt-dix",
+          "english": "Ninety",
+          "pronunciation": "kat-ruh van DEESS",
+          "audio": "assets/audio/a1/u05/quatre_vingt_dix.mp3",
+          "note": "Four twenties and ten. Then quatre-vingt-onze, 91, up to quatre-vingt-dix-neuf, 99.",
+          "exampleFrench": "Elle a quatre-vingt-dix ans.",
+          "exampleEnglish": "She is ninety."
+        },
+        {
+          "id": "cent",
+          "type": "word",
+          "french": "Cent",
+          "english": "A hundred",
+          "pronunciation": "sahn",
+          "audio": "assets/audio/a1/u05/cent.mp3",
+          "note": "The t is silent. It needs no un: cent is already \"one hundred\".",
+          "exampleFrench": "Quatre-vingt-dix-neuf, cent !",
+          "exampleEnglish": "Ninety-nine, a hundred!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u05-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Dix": "10",
+            "Onze": "11",
+            "Douze": "12",
+            "Treize": "13",
+            "Quatorze": "14",
+            "Quinze": "15",
+            "Seize": "16",
+            "Vingt": "20"
+          }
+        },
+        {
+          "id": "a1-u05-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "How old is he?",
+          "french": "Mon fils a dix-sept ans.",
+          "answer": "17",
+          "options": [
+            "7",
+            "17",
+            "16",
+            "19"
+          ],
+          "itemId": "dix-sept-a-dix-neuf",
+          "audio": "assets/audio/a1/u05/mon_fils_a_dix_sept_ans.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e3",
+          "type": "fillGap",
+          "prompt": "Mon père ___ la photo.",
+          "answer": "regarde",
+          "options": [
+            "regarde",
+            "regardez",
+            "regardes"
+          ],
+          "itemId": "il-regarde"
+        },
+        {
+          "id": "a1-u05-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: vingt is 20. What is vingt-deux?",
+          "answer": "22",
+          "options": [
+            "22",
+            "12",
+            "42"
+          ],
+          "itemId": "vingt-deux"
+        },
+        {
+          "id": "a1-u05-l1-e5",
+          "type": "wordCard",
+          "itemId": "vingt-et-un"
+        },
+        {
+          "id": "a1-u05-l1-e6",
+          "type": "wordCard",
+          "itemId": "vingt-deux"
+        },
+        {
+          "id": "a1-u05-l1-e7",
+          "type": "shadowing",
+          "french": "Vingt-deux",
+          "itemId": "vingt-deux",
+          "audio": "assets/audio/a1/u05/vingt_deux.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e8",
+          "type": "wordCard",
+          "itemId": "trente"
+        },
+        {
+          "id": "a1-u05-l1-e9",
+          "type": "wordCard",
+          "itemId": "quarante"
+        },
+        {
+          "id": "a1-u05-l1-e10",
+          "type": "wordCard",
+          "itemId": "cinquante"
+        },
+        {
+          "id": "a1-u05-l1-e11",
+          "type": "shadowing",
+          "french": "Cinquante",
+          "itemId": "cinquante",
+          "audio": "assets/audio/a1/u05/cinquante.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e12",
+          "type": "wordCard",
+          "itemId": "soixante"
+        },
+        {
+          "id": "a1-u05-l1-e13",
+          "type": "wordCard",
+          "itemId": "soixante-dix"
+        },
+        {
+          "id": "a1-u05-l1-e14",
+          "type": "shadowing",
+          "french": "Soixante-dix",
+          "itemId": "soixante-dix",
+          "audio": "assets/audio/a1/u05/soixante_dix.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e15",
+          "type": "wordCard",
+          "itemId": "quatre-vingts"
+        },
+        {
+          "id": "a1-u05-l1-e16",
+          "type": "wordCard",
+          "itemId": "quatre-vingt-dix"
+        },
+        {
+          "id": "a1-u05-l1-e17",
+          "type": "wordCard",
+          "itemId": "cent"
+        },
+        {
+          "id": "a1-u05-l1-e18",
+          "type": "shadowing",
+          "french": "Cent",
+          "itemId": "cent",
+          "audio": "assets/audio/a1/u05/cent.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Trente",
+          "answer": "30",
+          "options": [
+            "13",
+            "30",
+            "40"
+          ],
+          "itemId": "trente",
+          "audio": "assets/audio/a1/u05/trente.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e20",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Trente": "30",
+            "Quarante": "40",
+            "Cinquante": "50",
+            "Soixante": "60",
+            "Cent": "100"
+          }
+        },
+        {
+          "id": "a1-u05-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "\"Soixante-dix\" says sixty-ten. Which number is it?",
+          "answer": "70",
+          "options": [
+            "70",
+            "60",
+            "16"
+          ],
+          "itemId": "soixante-dix"
+        },
+        {
+          "id": "a1-u05-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Quatre-vingts",
+          "answer": "80",
+          "options": [
+            "24",
+            "80",
+            "90"
+          ],
+          "itemId": "quatre-vingts",
+          "audio": "assets/audio/a1/u05/quatre_vingts.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is 21?",
+          "answer": "Vingt et un",
+          "options": [
+            "Vingt-une",
+            "Vingt un",
+            "Vingt et un"
+          ],
+          "itemId": "vingt-et-un"
+        },
+        {
+          "id": "a1-u05-l1-e24",
+          "type": "listenAndChoose",
+          "prompt": "Which number did you hear?",
+          "french": "Quarante",
+          "answer": "40",
+          "options": [
+            "50",
+            "40",
+            "14"
+          ],
+          "itemId": "quarante",
+          "audio": "assets/audio/a1/u05/quarante.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e25",
+          "type": "match",
+          "prompt": "Match each word to its number.",
+          "pairs": {
+            "Vingt et un": "21",
+            "Vingt-deux": "22",
+            "Soixante-dix": "70",
+            "Quatre-vingts": "80",
+            "Quatre-vingt-dix": "90"
+          }
+        },
+        {
+          "id": "a1-u05-l1-e26",
+          "type": "multipleChoice",
+          "prompt": "Which number is quatre-vingt-dix?",
+          "answer": "90",
+          "options": [
+            "24",
+            "80",
+            "90"
+          ],
+          "itemId": "quatre-vingt-dix"
+        },
+        {
+          "id": "a1-u05-l1-e27",
+          "type": "listenAndChoose",
+          "prompt": "How old is she?",
+          "french": "Elle a cinquante ans.",
+          "answer": "50",
+          "options": [
+            "50",
+            "15",
+            "60"
+          ],
+          "itemId": "cinquante",
+          "audio": "assets/audio/a1/u05/elle_a_cinquante_ans.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Vingt",
+            "Cent",
+            "Trente",
+            "Quarante"
+          ],
+          "answer": "Cent",
+          "why": "The others are smaller than 50.",
+          "itemId": "cent"
+        },
+        {
+          "id": "a1-u05-l1-e29",
+          "type": "fillGap",
+          "prompt": "Dix, vingt, trente, ___",
+          "answer": "quarante",
+          "options": [
+            "quarante",
+            "quatre",
+            "quatorze"
+          ],
+          "itemId": "quarante"
+        },
+        {
+          "id": "a1-u05-l1-e30",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère a cinquante an.",
+          "answer": "Ma mère a cinquante ans.",
+          "options": [
+            "âge",
+            "a",
+            "ans"
+          ],
+          "why": "After any number bigger than one, it is ans, with an s.",
+          "itemId": "cinquante"
+        },
+        {
+          "id": "a1-u05-l1-e31",
+          "type": "fillGap",
+          "prompt": "Cinquante-neuf, ___",
+          "answer": "soixante",
+          "options": [
+            "soixante",
+            "soixante-dix",
+            "cent"
+          ],
+          "itemId": "soixante"
+        },
+        {
+          "id": "a1-u05-l1-e32",
+          "type": "buildSentence",
+          "english": "Count: twenty-one, twenty-two, twenty-three.",
+          "tiles": [
+            "vingt",
+            "vingt-trois",
+            "vingt-deux",
+            "et",
+            "un"
+          ],
+          "answer": "Vingt et un, vingt-deux, vingt-trois",
+          "itemId": "vingt-et-un"
+        },
+        {
+          "id": "a1-u05-l1-e33",
+          "type": "fillGap",
+          "prompt": "Trente, trente et un, ___",
+          "answer": "trente-deux",
+          "options": [
+            "vingt-deux",
+            "trente-deux",
+            "quarante-deux"
+          ],
+          "itemId": "trente"
+        },
+        {
+          "id": "a1-u05-l1-e34",
+          "type": "translate",
+          "english": "Eighty (in words)",
+          "answer": "Quatre-vingts",
+          "alsoCorrect": [
+            "Huitante",
+            "Octante"
+          ],
+          "itemId": "quatre-vingts"
+        },
+        {
+          "id": "a1-u05-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "Elle est soixante ans.",
+          "answer": "Elle a soixante ans.",
+          "options": [
+            "a",
+            "ont",
+            "as"
+          ],
+          "why": "In French you have your age, so use avoir: elle a.",
+          "itemId": "soixante"
+        },
+        {
+          "id": "a1-u05-l1-e36",
+          "type": "buildSentence",
+          "english": "My father is seventy.",
+          "tiles": [
+            "mon",
+            "père",
+            "soixante-dix",
+            "a",
+            "ans"
+          ],
+          "answer": "Mon père a soixante-dix ans.",
+          "itemId": "soixante-dix"
+        },
+        {
+          "id": "a1-u05-l1-e37",
+          "type": "fillGap",
+          "prompt": "Quatre-vingt-dix-huit, quatre-vingt-dix-neuf, ___",
+          "answer": "cent",
+          "itemId": "cent"
+        },
+        {
+          "id": "a1-u05-l1-e38",
+          "type": "translate",
+          "english": "Twenty-two (in words)",
+          "answer": "Vingt-deux",
+          "itemId": "vingt-deux"
+        },
+        {
+          "id": "a1-u05-l1-e39",
+          "type": "buildSentence",
+          "english": "She is ninety, and she is very nice.",
+          "tiles": [
+            "quatre-vingt-dix",
+            "est",
+            "a",
+            "ans",
+            "sympa",
+            "elle",
+            "très",
+            "elle",
+            "et"
+          ],
+          "answer": "Elle a quatre-vingt-dix ans et elle est très sympa.",
+          "itemId": "quatre-vingt-dix"
+        },
+        {
+          "id": "a1-u05-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vingt et un, vingt-deux, vingt-trois",
+          "itemId": "vingt-et-un",
+          "audio": "assets/audio/a1/u05/vingt_et_un_vingt_deux_vingt_trois.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e41",
+          "type": "sayIt",
+          "english": "Count in tens from ten to sixty.",
+          "answer": "Dix, vingt, trente, quarante, cinquante, soixante",
+          "itemId": "soixante"
+        },
+        {
+          "id": "a1-u05-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Soixante-dix, quatre-vingts, quatre-vingt-dix, cent",
+          "itemId": "quatre-vingts",
+          "audio": "assets/audio/a1/u05/soixante_dix_quatre_vingts_quatre_vingt_dix_cent.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e43",
+          "type": "sayIt",
+          "english": "My sister is thirty.",
+          "answer": "Ma sœur a trente ans.",
+          "itemId": "trente"
+        },
+        {
+          "id": "a1-u05-l1-e44",
+          "type": "sayIt",
+          "english": "He is forty-two.",
+          "answer": "Il a quarante-deux ans.",
+          "itemId": "quarante"
+        },
+        {
+          "id": "a1-u05-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a soixante-dix ans.",
+          "itemId": "soixante-dix",
+          "audio": "assets/audio/a1/u05/il_a_soixante_dix_ans.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e46",
+          "type": "sayIt",
+          "english": "I'm… (say your age)",
+          "answer": "J'ai… ans",
+          "itemId": "vingt-deux"
+        },
+        {
+          "id": "a1-u05-l1-e47",
+          "type": "sayIt",
+          "english": "A hundred books",
+          "answer": "Cent livres",
+          "itemId": "cent"
+        },
+        {
+          "id": "a1-u05-l1-e48",
+          "type": "dictation",
+          "answer": "Cinquante et un",
+          "itemId": "cinquante",
+          "audio": "assets/audio/a1/u05/cinquante_et_un.mp3"
+        },
+        {
+          "id": "a1-u05-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "Your grandmother says \"J'ai quatre-vingt-deux ans.\" How old is she?",
+          "answer": "82",
+          "options": [
+            "82",
+            "42",
+            "92"
+          ],
+          "itemId": "quatre-vingts"
+        },
+        {
+          "id": "a1-u05-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Trente": "30",
+            "Quarante": "40",
+            "Cinquante": "50",
+            "Soixante": "60",
+            "Soixante-dix": "70",
+            "Quatre-vingts": "80",
+            "Quatre-vingt-dix": "90",
+            "Cent": "100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-l2",
+      "title": "What time is it?",
+      "topic": "Telling the time",
+      "outcome": "You can ask for the time and tell it.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "quelle-heure",
+          "type": "phrase",
+          "french": "Il est quelle heure ?",
+          "english": "What time is it?",
+          "verb": "être",
+          "pronunciation": "eel eh kel UHR",
+          "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3",
+          "note": "Word for word: it is what hour? The careful version is Quelle heure est-il ?",
+          "exampleFrench": "Désolé, il est quelle heure ?",
+          "exampleEnglish": "Sorry, what time is it?"
+        },
+        {
+          "id": "il-est-trois-heures",
+          "type": "phrase",
+          "french": "Il est trois heures",
+          "english": "It's three o'clock",
+          "verb": "être",
+          "pronunciation": "eel eh trwah ZUHR",
+          "audio": "assets/audio/a1/u05/il_est_trois_heures.mp3",
+          "note": "Always say heures, even when English leaves out \"o'clock\". One o'clock is une heure, with no s.",
+          "exampleFrench": "Il est trois heures à Lagos.",
+          "exampleEnglish": "It's three o'clock in Lagos."
+        },
+        {
+          "id": "et-demie",
+          "type": "phrase",
+          "french": "Et demie",
+          "english": "Half past",
+          "pronunciation": "ay duh-MEE",
+          "audio": "assets/audio/a1/u05/et_demie.mp3",
+          "note": "It goes after the hour: deux heures et demie is half past two.",
+          "exampleFrench": "Il est deux heures et demie.",
+          "exampleEnglish": "It's half past two."
+        },
+        {
+          "id": "et-quart",
+          "type": "phrase",
+          "french": "Et quart",
+          "english": "Quarter past",
+          "pronunciation": "ay KAR",
+          "audio": "assets/audio/a1/u05/et_quart.mp3",
+          "note": "Quart is a quarter. The t is silent.",
+          "exampleFrench": "Il est six heures et quart.",
+          "exampleEnglish": "It's quarter past six."
+        },
+        {
+          "id": "moins-le-quart",
+          "type": "phrase",
+          "french": "Moins le quart",
+          "english": "Quarter to",
+          "pronunciation": "mwan luh KAR",
+          "audio": "assets/audio/a1/u05/moins_le_quart.mp3",
+          "note": "Moins is \"minus\". Say the next hour first: huit heures moins le quart is 7:45.",
+          "exampleFrench": "Il est huit heures moins le quart.",
+          "exampleEnglish": "It's quarter to eight."
+        },
+        {
+          "id": "midi",
+          "type": "word",
+          "french": "Midi",
+          "english": "Noon / Midday",
+          "pronunciation": "mee-DEE",
+          "audio": "assets/audio/a1/u05/midi.mp3",
+          "note": "Used all the time, instead of \"twelve o'clock\". No heures after it.",
+          "exampleFrench": "Il est midi.",
+          "exampleEnglish": "It's noon."
+        },
+        {
+          "id": "minuit",
+          "type": "word",
+          "french": "Minuit",
+          "english": "Midnight",
+          "pronunciation": "mee-NWEE",
+          "audio": "assets/audio/a1/u05/minuit.mp3",
+          "note": "You can see nuit in it, as in bonne nuit.",
+          "exampleFrench": "Il est minuit. Bonne nuit !",
+          "exampleEnglish": "It's midnight. Good night!"
+        },
+        {
+          "id": "du-matin",
+          "type": "phrase",
+          "french": "Du matin",
+          "english": "In the morning / a.m.",
+          "pronunciation": "dew ma-TAN",
+          "audio": "assets/audio/a1/u05/du_matin.mp3",
+          "note": "Say it after the time, to be clear: cinq heures du matin. Timetables count to 24 instead: 17 h is five in the afternoon.",
+          "exampleFrench": "Il est cinq heures du matin.",
+          "exampleEnglish": "It's five in the morning."
+        },
+        {
+          "id": "du-soir",
+          "type": "phrase",
+          "french": "Du soir",
+          "english": "In the evening / p.m.",
+          "pronunciation": "dew SWAHR",
+          "audio": "assets/audio/a1/u05/du_soir.mp3",
+          "note": "From about six o'clock. You know soir from bonsoir.",
+          "exampleFrench": "Il est huit heures du soir.",
+          "exampleEnglish": "It's eight in the evening."
+        },
+        {
+          "id": "a-quelle-heure",
+          "type": "phrase",
+          "french": "À quelle heure ?",
+          "english": "At what time?",
+          "pronunciation": "ah kel UHR",
+          "audio": "assets/audio/a1/u05/a_quelle_heure.mp3",
+          "note": "The answer starts with à too: à neuf heures.",
+          "exampleFrench": "Tu travailles à quelle heure ?",
+          "exampleEnglish": "What time do you work?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u05-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Vingt et un": "21",
+            "Trente": "30",
+            "Quarante": "40",
+            "Cinquante": "50",
+            "Soixante-dix": "70",
+            "Quatre-vingts": "80",
+            "Cent": "100"
+          }
+        },
+        {
+          "id": "a1-u05-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "How old is she?",
+          "french": "Elle a soixante ans.",
+          "answer": "60",
+          "options": [
+            "50",
+            "60",
+            "70"
+          ],
+          "itemId": "soixante",
+          "audio": "assets/audio/a1/u05/elle_a_soixante_ans.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je cherches ma sœur.",
+          "answer": "Je cherche ma sœur.",
+          "options": [
+            "cherche",
+            "cherchez",
+            "chercher"
+          ],
+          "why": "With je, the verb ends in -e: je cherche.",
+          "itemId": "je-cherche"
+        },
+        {
+          "id": "a1-u05-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a man in the street asks \"Il est quelle heure ?\" What does he need?",
+          "answer": "The time",
+          "options": [
+            "Your age",
+            "The way",
+            "The time"
+          ],
+          "itemId": "quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e5",
+          "type": "wordCard",
+          "itemId": "quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e6",
+          "type": "shadowing",
+          "french": "Il est quelle heure ?",
+          "itemId": "quelle-heure",
+          "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e7",
+          "type": "wordCard",
+          "itemId": "il-est-trois-heures"
+        },
+        {
+          "id": "a1-u05-l2-e8",
+          "type": "shadowing",
+          "french": "Il est trois heures",
+          "itemId": "il-est-trois-heures",
+          "audio": "assets/audio/a1/u05/il_est_trois_heures.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e9",
+          "type": "wordCard",
+          "itemId": "et-demie"
+        },
+        {
+          "id": "a1-u05-l2-e10",
+          "type": "wordCard",
+          "itemId": "et-quart"
+        },
+        {
+          "id": "a1-u05-l2-e11",
+          "type": "wordCard",
+          "itemId": "moins-le-quart"
+        },
+        {
+          "id": "a1-u05-l2-e12",
+          "type": "shadowing",
+          "french": "Moins le quart",
+          "itemId": "moins-le-quart",
+          "audio": "assets/audio/a1/u05/moins_le_quart.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e13",
+          "type": "wordCard",
+          "itemId": "midi"
+        },
+        {
+          "id": "a1-u05-l2-e14",
+          "type": "wordCard",
+          "itemId": "minuit"
+        },
+        {
+          "id": "a1-u05-l2-e15",
+          "type": "wordCard",
+          "itemId": "du-matin"
+        },
+        {
+          "id": "a1-u05-l2-e16",
+          "type": "shadowing",
+          "french": "Du matin",
+          "itemId": "du-matin",
+          "audio": "assets/audio/a1/u05/du_matin.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e17",
+          "type": "wordCard",
+          "itemId": "du-soir"
+        },
+        {
+          "id": "a1-u05-l2-e18",
+          "type": "wordCard",
+          "itemId": "a-quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What time is it?",
+          "french": "Il est trois heures",
+          "answer": "3:00",
+          "options": [
+            "13:00",
+            "2:00",
+            "3:00"
+          ],
+          "itemId": "il-est-trois-heures",
+          "audio": "assets/audio/a1/u05/il_est_trois_heures.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e20",
+          "type": "match",
+          "prompt": "Match each time to the clock.",
+          "pairs": {
+            "Midi": "12:00",
+            "Minuit": "0:00",
+            "Une heure et quart": "1:15",
+            "Deux heures et demie": "2:30",
+            "Trois heures moins le quart": "2:45"
+          }
+        },
+        {
+          "id": "a1-u05-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "It is 7:30. What do you say?",
+          "answer": "Il est sept heures et demie.",
+          "options": [
+            "Il est sept heures et quart.",
+            "Il est sept heures et demie.",
+            "Il est huit heures et demie."
+          ],
+          "itemId": "et-demie"
+        },
+        {
+          "id": "a1-u05-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "What time is it?",
+          "french": "Il est quatre heures et quart.",
+          "answer": "4:15",
+          "options": [
+            "4:30",
+            "3:45",
+            "4:15"
+          ],
+          "itemId": "et-quart",
+          "audio": "assets/audio/a1/u05/il_est_quatre_heures_et_quart.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "\"Il est dix heures moins le quart.\" What does the clock show?",
+          "answer": "9:45",
+          "options": [
+            "10:15",
+            "9:45",
+            "10:45"
+          ],
+          "itemId": "moins-le-quart"
+        },
+        {
+          "id": "a1-u05-l2-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "À quelle heure ?",
+          "answer": "At what time?",
+          "options": [
+            "At what time?",
+            "How old are you?",
+            "What time is it?"
+          ],
+          "itemId": "a-quelle-heure",
+          "audio": "assets/audio/a1/u05/a_quelle_heure.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e25",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Du matin": "In the morning",
+            "Du soir": "In the evening",
+            "Midi": "Noon",
+            "Minuit": "Midnight",
+            "Il est quelle heure ?": "What time is it?"
+          }
+        },
+        {
+          "id": "a1-u05-l2-e26",
+          "type": "multipleChoice",
+          "prompt": "Everyone is asleep and it is dark. The clock shows 12:00. What time is it?",
+          "answer": "Minuit",
+          "options": [
+            "Une heure",
+            "Midi",
+            "Minuit"
+          ],
+          "itemId": "minuit"
+        },
+        {
+          "id": "a1-u05-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "Is it morning or evening?",
+          "french": "Il est six heures du soir.",
+          "answer": "Evening",
+          "options": [
+            "Evening",
+            "Morning"
+          ],
+          "itemId": "du-soir",
+          "audio": "assets/audio/a1/u05/il_est_six_heures_du_soir.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Trente",
+            "Cinquante",
+            "Midi",
+            "Soixante"
+          ],
+          "answer": "Midi",
+          "why": "The others are numbers. Midi is a time of day.",
+          "itemId": "midi"
+        },
+        {
+          "id": "a1-u05-l2-e29",
+          "type": "fillGap",
+          "prompt": "Il est ___ heure ?",
+          "answer": "quelle",
+          "options": [
+            "quelle",
+            "quel",
+            "comment"
+          ],
+          "itemId": "quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e30",
+          "type": "buildSentence",
+          "english": "It's half past eight.",
+          "tiles": [
+            "il",
+            "et",
+            "demie",
+            "est",
+            "heures",
+            "huit"
+          ],
+          "answer": "Il est huit heures et demie.",
+          "itemId": "et-demie"
+        },
+        {
+          "id": "a1-u05-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Il est trois heure.",
+          "answer": "Il est trois heures.",
+          "options": [
+            "heur",
+            "ans",
+            "heures"
+          ],
+          "why": "With any number bigger than one, heures takes an s.",
+          "itemId": "il-est-trois-heures"
+        },
+        {
+          "id": "a1-u05-l2-e32",
+          "type": "fillGap",
+          "prompt": "Il est cinq heures moins ___ quart. (4:45)",
+          "answer": "le",
+          "options": [
+            "et",
+            "la",
+            "le"
+          ],
+          "itemId": "moins-le-quart"
+        },
+        {
+          "id": "a1-u05-l2-e33",
+          "type": "translate",
+          "english": "It's midnight.",
+          "answer": "Il est minuit.",
+          "itemId": "minuit"
+        },
+        {
+          "id": "a1-u05-l2-e34",
+          "type": "buildSentence",
+          "english": "It's six in the morning.",
+          "tiles": [
+            "heures",
+            "il",
+            "du",
+            "matin",
+            "est",
+            "six"
+          ],
+          "answer": "Il est six heures du matin.",
+          "itemId": "du-matin"
+        },
+        {
+          "id": "a1-u05-l2-e35",
+          "type": "fillGap",
+          "prompt": "Il est deux heures ___ quart. (2:15)",
+          "answer": "et",
+          "options": [
+            "moins",
+            "et",
+            "le"
+          ],
+          "itemId": "et-quart"
+        },
+        {
+          "id": "a1-u05-l2-e36",
+          "type": "translate",
+          "english": "It's noon.",
+          "answer": "Il est midi.",
+          "alsoCorrect": [
+            "Il est douze heures."
+          ],
+          "itemId": "midi"
+        },
+        {
+          "id": "a1-u05-l2-e37",
+          "type": "fixTheMistake",
+          "wrong": "Le foot, c'est à quel heure ?",
+          "answer": "Le foot, c'est à quelle heure ?",
+          "options": [
+            "comment",
+            "où",
+            "quelle"
+          ],
+          "why": "Heure is feminine, so it is quelle heure.",
+          "itemId": "a-quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e38",
+          "type": "buildSentence",
+          "english": "What time do you work, Paul? (to a friend)",
+          "tiles": [
+            "heure",
+            "Paul",
+            "à",
+            "travailles",
+            "tu",
+            "quelle"
+          ],
+          "answer": "Tu travailles à quelle heure, Paul ?",
+          "alsoCorrect": [
+            "Paul, tu travailles à quelle heure ?"
+          ],
+          "itemId": "a-quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e39",
+          "type": "dictation",
+          "answer": "Il est neuf heures du soir.",
+          "itemId": "du-soir",
+          "audio": "assets/audio/a1/u05/il_est_neuf_heures_du_soir.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est quelle heure ?",
+          "itemId": "quelle-heure",
+          "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e41",
+          "type": "sayIt",
+          "english": "It's three o'clock.",
+          "answer": "Il est trois heures.",
+          "itemId": "il-est-trois-heures"
+        },
+        {
+          "id": "a1-u05-l2-e42",
+          "type": "sayIt",
+          "english": "It's half past ten.",
+          "answer": "Il est dix heures et demie.",
+          "alsoCorrect": [
+            "Il est dix heures trente."
+          ],
+          "itemId": "et-demie"
+        },
+        {
+          "id": "a1-u05-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est huit heures moins le quart.",
+          "itemId": "moins-le-quart",
+          "audio": "assets/audio/a1/u05/il_est_huit_heures_moins_le_quart.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e44",
+          "type": "sayIt",
+          "english": "It's quarter past one.",
+          "answer": "Il est une heure et quart.",
+          "alsoCorrect": [
+            "Il est une heure quinze."
+          ],
+          "itemId": "et-quart"
+        },
+        {
+          "id": "a1-u05-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À quelle heure ?",
+          "itemId": "a-quelle-heure",
+          "audio": "assets/audio/a1/u05/a_quelle_heure.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e46",
+          "type": "sayIt",
+          "english": "It's seven in the morning.",
+          "answer": "Il est sept heures du matin.",
+          "itemId": "du-matin"
+        },
+        {
+          "id": "a1-u05-l2-e47",
+          "type": "sayIt",
+          "english": "It's… (look at a clock and say the time)",
+          "answer": "Il est…",
+          "itemId": "quelle-heure"
+        },
+        {
+          "id": "a1-u05-l2-e48",
+          "type": "dictation",
+          "answer": "Il est midi et quart.",
+          "itemId": "midi",
+          "audio": "assets/audio/a1/u05/il_est_midi_et_quart.mp3"
+        },
+        {
+          "id": "a1-u05-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "Which one is 9:00 p.m.?",
+          "answer": "Neuf heures du soir",
+          "options": [
+            "Neuf heures du soir",
+            "Neuf heures du matin",
+            "Neuf heures moins le quart"
+          ],
+          "itemId": "du-soir"
+        },
+        {
+          "id": "a1-u05-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Midi": "Noon",
+            "Minuit": "Midnight",
+            "Et demie": "Half past",
+            "Et quart": "Quarter past",
+            "Moins le quart": "Quarter to",
+            "À quelle heure ?": "At what time?",
+            "Il est quelle heure ?": "What time is it?",
+            "Du matin": "In the morning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-l3",
+      "title": "Days and months",
+      "topic": "Days and months",
+      "outcome": "You can say which day, which month and your birthday.",
+      "phaseSizes": [4, 15, 10, 12, 8, 3],
+      "items": [
+        {
+          "id": "aujourdhui",
+          "type": "word",
+          "french": "Aujourd'hui",
+          "english": "Today",
+          "pronunciation": "oh-zhoor-DWEE",
+          "audio": "assets/audio/a1/u05/aujourdhui.mp3",
+          "note": "One word, with an apostrophe inside. You can hear jour, day, in the middle.",
+          "exampleFrench": "Aujourd'hui, je travaille.",
+          "exampleEnglish": "Today I'm working."
+        },
+        {
+          "id": "demain",
+          "type": "word",
+          "french": "Demain",
+          "english": "Tomorrow",
+          "pronunciation": "duh-MAN",
+          "audio": "assets/audio/a1/u05/demain.mp3",
+          "note": "À demain means \"see you tomorrow\".",
+          "exampleFrench": "À demain, Awa !",
+          "exampleEnglish": "See you tomorrow, Awa!"
+        },
+        {
+          "id": "lundi-mardi-mercredi",
+          "type": "word",
+          "french": "Lundi, mardi, mercredi",
+          "english": "Monday, Tuesday, Wednesday",
+          "pronunciation": "luhn-DEE, mar-DEE, mehr-kruh-DEE",
+          "audio": "assets/audio/a1/u05/lundi_mardi_mercredi.mp3",
+          "note": "Days have no capital letter in a sentence. \"On Monday\" is just lundi, without a word for \"on\".",
+          "exampleFrench": "Lundi, je travaille.",
+          "exampleEnglish": "On Monday, I'm working."
+        },
+        {
+          "id": "jeudi-vendredi",
+          "type": "word",
+          "french": "Jeudi, vendredi",
+          "english": "Thursday, Friday",
+          "pronunciation": "zhuh-DEE, vahn-druh-DEE",
+          "audio": "assets/audio/a1/u05/jeudi_vendredi.mp3",
+          "note": "Five of the seven days end in -di, and dimanche starts with it.",
+          "exampleFrench": "Je travaille jeudi et vendredi.",
+          "exampleEnglish": "I'm working on Thursday and Friday."
+        },
+        {
+          "id": "samedi-dimanche",
+          "type": "word",
+          "french": "Samedi, dimanche",
+          "english": "Saturday, Sunday",
+          "pronunciation": "sam-DEE, dee-MAHNSH",
+          "audio": "assets/audio/a1/u05/samedi_dimanche.mp3",
+          "note": "The middle e of samedi is silent. The two together are le week-end.",
+          "exampleFrench": "J'adore le week-end : samedi, dimanche !",
+          "exampleEnglish": "I love the weekend: Saturday, Sunday!"
+        },
+        {
+          "id": "janvier-a-juin",
+          "type": "word",
+          "french": "Janvier, février, mars, avril, mai, juin",
+          "english": "January to June",
+          "pronunciation": "zhahn-VYAY, fay-vree-AY, marss, a-VREEL, meh, ZHWAN",
+          "audio": "assets/audio/a1/u05/janvier_fevrier_mars_avril_mai_juin.mp3",
+          "note": "Months have no capital letter either. \"In May\" is en mai.",
+          "exampleFrench": "Ma fille a un an en mars.",
+          "exampleEnglish": "My daughter is one in March."
+        },
+        {
+          "id": "juillet-a-decembre",
+          "type": "word",
+          "french": "Juillet, août, septembre, octobre, novembre, décembre",
+          "english": "July to December",
+          "pronunciation": "zhwee-YEH, oot, sep-TAHNBR, ok-TOBR, noh-VAHNBR, day-SAHNBR",
+          "audio": "assets/audio/a1/u05/juillet_aout_septembre_octobre_novembre_decembre.mp3",
+          "note": "Août sounds like \"oot\" or \"oo\". Both are fine.",
+          "exampleFrench": "Il arrive en août.",
+          "exampleEnglish": "He is arriving in August."
+        },
+        {
+          "id": "prochain",
+          "type": "word",
+          "french": "Prochain",
+          "english": "Next, coming",
+          "pronunciation": "proh-SHAN",
+          "audio": "assets/audio/a1/u05/prochain.mp3",
+          "note": "It goes after the day: lundi prochain. With a feminine word, prochaine: la semaine prochaine is next week.",
+          "exampleFrench": "À lundi prochain !",
+          "exampleEnglish": "See you next Monday!"
+        },
+        {
+          "id": "dernier",
+          "type": "word",
+          "french": "Dernier",
+          "english": "Last",
+          "pronunciation": "dehr-NYAY",
+          "audio": "assets/audio/a1/u05/dernier.mp3",
+          "note": "Lundi dernier is last Monday. With a feminine word, dernière: la semaine dernière.",
+          "exampleFrench": "Lundi dernier, à Paris.",
+          "exampleEnglish": "Last Monday, in Paris."
+        },
+        {
+          "id": "mon-anniversaire",
+          "type": "phrase",
+          "french": "Mon anniversaire",
+          "english": "My birthday",
+          "pronunciation": "moh nah-nee-vehr-SEHR",
+          "audio": "assets/audio/a1/u05/mon_anniversaire.mp3",
+          "note": "For a date, say le and the number: le dix mai. Only the first is different: le premier mai.",
+          "exampleFrench": "Mon anniversaire, c'est le dix mai.",
+          "exampleEnglish": "My birthday is on the tenth of May."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u05-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Midi": "Noon",
+            "Minuit": "Midnight",
+            "Et demie": "Half past",
+            "Et quart": "Quarter past",
+            "Il est quelle heure ?": "What time is it?",
+            "Du soir": "In the evening"
+          }
+        },
+        {
+          "id": "a1-u05-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What time is it?",
+          "french": "Il est onze heures et demie.",
+          "answer": "11:30",
+          "options": [
+            "11:15",
+            "11:30",
+            "10:30"
+          ],
+          "itemId": "et-demie",
+          "audio": "assets/audio/a1/u05/il_est_onze_heures_et_demie.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e3",
+          "type": "fillGap",
+          "prompt": "Elle a quatre-vingt-___ ans. (90)",
+          "answer": "dix",
+          "options": [
+            "deux",
+            "onze",
+            "dix"
+          ],
+          "itemId": "quatre-vingt-dix"
+        },
+        {
+          "id": "a1-u05-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: your colleague leaves work on Monday and says \"À demain !\" When does she expect to see you?",
+          "answer": "On Tuesday",
+          "options": [
+            "Next Monday",
+            "On Friday",
+            "On Tuesday"
+          ],
+          "itemId": "demain"
+        },
+        {
+          "id": "a1-u05-l3-e5",
+          "type": "wordCard",
+          "itemId": "aujourdhui"
+        },
+        {
+          "id": "a1-u05-l3-e6",
+          "type": "shadowing",
+          "french": "Aujourd'hui",
+          "itemId": "aujourdhui",
+          "audio": "assets/audio/a1/u05/aujourdhui.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e7",
+          "type": "wordCard",
+          "itemId": "demain"
+        },
+        {
+          "id": "a1-u05-l3-e8",
+          "type": "wordCard",
+          "itemId": "lundi-mardi-mercredi"
+        },
+        {
+          "id": "a1-u05-l3-e9",
+          "type": "shadowing",
+          "french": "Lundi, mardi, mercredi",
+          "itemId": "lundi-mardi-mercredi",
+          "audio": "assets/audio/a1/u05/lundi_mardi_mercredi.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e10",
+          "type": "wordCard",
+          "itemId": "jeudi-vendredi"
+        },
+        {
+          "id": "a1-u05-l3-e11",
+          "type": "wordCard",
+          "itemId": "samedi-dimanche"
+        },
+        {
+          "id": "a1-u05-l3-e12",
+          "type": "wordCard",
+          "itemId": "janvier-a-juin"
+        },
+        {
+          "id": "a1-u05-l3-e13",
+          "type": "shadowing",
+          "french": "Janvier, février, mars, avril, mai, juin",
+          "itemId": "janvier-a-juin",
+          "audio": "assets/audio/a1/u05/janvier_fevrier_mars_avril_mai_juin.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e14",
+          "type": "wordCard",
+          "itemId": "juillet-a-decembre"
+        },
+        {
+          "id": "a1-u05-l3-e15",
+          "type": "wordCard",
+          "itemId": "prochain"
+        },
+        {
+          "id": "a1-u05-l3-e16",
+          "type": "wordCard",
+          "itemId": "dernier"
+        },
+        {
+          "id": "a1-u05-l3-e17",
+          "type": "shadowing",
+          "french": "Dernier",
+          "itemId": "dernier",
+          "audio": "assets/audio/a1/u05/dernier.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e18",
+          "type": "wordCard",
+          "itemId": "mon-anniversaire"
+        },
+        {
+          "id": "a1-u05-l3-e19",
+          "type": "shadowing",
+          "french": "Mon anniversaire",
+          "itemId": "mon-anniversaire",
+          "audio": "assets/audio/a1/u05/mon_anniversaire.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which day did you hear?",
+          "french": "Mardi",
+          "answer": "Tuesday",
+          "options": [
+            "Tuesday",
+            "Monday",
+            "Wednesday"
+          ],
+          "itemId": "lundi-mardi-mercredi",
+          "audio": "assets/audio/a1/u05/mardi.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e21",
+          "type": "match",
+          "prompt": "Match each day to its English.",
+          "pairs": {
+            "Lundi": "Monday",
+            "Mercredi": "Wednesday",
+            "Jeudi": "Thursday",
+            "Samedi": "Saturday",
+            "Dimanche": "Sunday"
+          },
+          "itemId": "jeudi-vendredi"
+        },
+        {
+          "id": "a1-u05-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Which two days are the weekend?",
+          "answer": "Samedi et dimanche",
+          "options": [
+            "Dimanche et lundi",
+            "Vendredi et samedi",
+            "Samedi et dimanche"
+          ],
+          "itemId": "samedi-dimanche"
+        },
+        {
+          "id": "a1-u05-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "When is it?",
+          "french": "C'est en juin.",
+          "answer": "In June",
+          "options": [
+            "In June",
+            "In January",
+            "In July"
+          ],
+          "itemId": "janvier-a-juin",
+          "audio": "assets/audio/a1/u05/cest_en_juin.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e24",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Aujourd'hui": "Today",
+            "Demain": "Tomorrow",
+            "Prochain": "Next, coming",
+            "Dernier": "Last",
+            "Mon anniversaire": "My birthday"
+          }
+        },
+        {
+          "id": "a1-u05-l3-e25",
+          "type": "multipleChoice",
+          "prompt": "Which month comes after août?",
+          "answer": "Septembre",
+          "options": [
+            "Juillet",
+            "Septembre",
+            "Octobre"
+          ],
+          "itemId": "juillet-a-decembre"
+        },
+        {
+          "id": "a1-u05-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "When does the person work?",
+          "french": "Je travaille vendredi.",
+          "answer": "On Friday",
+          "options": [
+            "On Friday",
+            "On Sunday",
+            "On Thursday"
+          ],
+          "itemId": "jeudi-vendredi",
+          "audio": "assets/audio/a1/u05/je_travaille_vendredi.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Octobre",
+            "Demain",
+            "Janvier",
+            "Avril"
+          ],
+          "answer": "Demain",
+          "why": "The others are months. Demain means \"tomorrow\".",
+          "itemId": "juillet-a-decembre"
+        },
+        {
+          "id": "a1-u05-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "It's Wednesday. Someone says \"lundi dernier\". Which day do they mean?",
+          "answer": "The Monday that has gone",
+          "options": [
+            "The Monday to come",
+            "The Monday that has gone",
+            "Every Monday"
+          ],
+          "itemId": "dernier"
+        },
+        {
+          "id": "a1-u05-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say?",
+          "french": "Mon anniversaire, c'est le premier mai.",
+          "answer": "My birthday is on May 1st",
+          "options": [
+            "My birthday is on May 1st",
+            "My birthday is today",
+            "My birthday is on March 1st"
+          ],
+          "itemId": "mon-anniversaire",
+          "audio": "assets/audio/a1/u05/mon_anniversaire_cest_le_premier_mai.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e30",
+          "type": "fillGap",
+          "prompt": "Lundi, mardi, ___, jeudi",
+          "answer": "mercredi",
+          "options": [
+            "dimanche",
+            "vendredi",
+            "mercredi"
+          ],
+          "itemId": "lundi-mardi-mercredi"
+        },
+        {
+          "id": "a1-u05-l3-e31",
+          "type": "buildSentence",
+          "english": "Today, I'm working with Paul.",
+          "tiles": [
+            "avec",
+            "aujourd'hui",
+            "Paul",
+            "travaille",
+            "je"
+          ],
+          "answer": "Aujourd'hui, je travaille avec Paul.",
+          "alsoCorrect": [
+            "Je travaille avec Paul aujourd'hui."
+          ],
+          "itemId": "aujourdhui"
+        },
+        {
+          "id": "a1-u05-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il arrive la semaine prochain.",
+          "answer": "Il arrive la semaine prochaine.",
+          "options": [
+            "prochains",
+            "dernier",
+            "prochaine"
+          ],
+          "why": "Semaine is feminine, so it is prochaine.",
+          "itemId": "prochain"
+        },
+        {
+          "id": "a1-u05-l3-e33",
+          "type": "fillGap",
+          "prompt": "Jeudi, ___, samedi",
+          "answer": "vendredi",
+          "itemId": "jeudi-vendredi"
+        },
+        {
+          "id": "a1-u05-l3-e34",
+          "type": "translate",
+          "english": "See you tomorrow!",
+          "answer": "À demain !",
+          "itemId": "demain"
+        },
+        {
+          "id": "a1-u05-l3-e35",
+          "type": "buildSentence",
+          "english": "My birthday is on the tenth of March.",
+          "tiles": [
+            "mars",
+            "mon",
+            "dix",
+            "anniversaire",
+            "le",
+            "c'est"
+          ],
+          "answer": "Mon anniversaire, c'est le dix mars.",
+          "alsoCorrect": [
+            "C'est le dix mars, mon anniversaire."
+          ],
+          "itemId": "mon-anniversaire"
+        },
+        {
+          "id": "a1-u05-l3-e36",
+          "type": "fillGap",
+          "prompt": "Octobre, novembre, ___",
+          "answer": "décembre",
+          "options": [
+            "décembre",
+            "septembre",
+            "février"
+          ],
+          "itemId": "juillet-a-decembre"
+        },
+        {
+          "id": "a1-u05-l3-e37",
+          "type": "translate",
+          "english": "See you next Monday!",
+          "answer": "À lundi prochain !",
+          "itemId": "prochain"
+        },
+        {
+          "id": "a1-u05-l3-e38",
+          "type": "fillGap",
+          "prompt": "Janvier, ___, mars, avril",
+          "answer": "février",
+          "options": [
+            "février",
+            "mai",
+            "juin"
+          ],
+          "itemId": "janvier-a-juin"
+        },
+        {
+          "id": "a1-u05-l3-e39",
+          "type": "translate",
+          "english": "Last Tuesday",
+          "answer": "Mardi dernier",
+          "itemId": "dernier"
+        },
+        {
+          "id": "a1-u05-l3-e40",
+          "type": "fixTheMistake",
+          "wrong": "Mon anniversaire, c'est en dix juin.",
+          "answer": "Mon anniversaire, c'est le dix juin.",
+          "options": [
+            "à",
+            "la",
+            "le"
+          ],
+          "why": "For a date, French says le and the number: le dix juin.",
+          "itemId": "mon-anniversaire"
+        },
+        {
+          "id": "a1-u05-l3-e41",
+          "type": "dictation",
+          "answer": "Je travaille samedi et dimanche.",
+          "itemId": "samedi-dimanche",
+          "audio": "assets/audio/a1/u05/je_travaille_samedi_et_dimanche.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Lundi, mardi, mercredi",
+          "itemId": "lundi-mardi-mercredi",
+          "audio": "assets/audio/a1/u05/lundi_mardi_mercredi.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e43",
+          "type": "sayIt",
+          "english": "Thursday, Friday, Saturday, Sunday",
+          "answer": "Jeudi, vendredi, samedi, dimanche",
+          "itemId": "jeudi-vendredi"
+        },
+        {
+          "id": "a1-u05-l3-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Janvier, février, mars, avril, mai, juin",
+          "itemId": "janvier-a-juin",
+          "audio": "assets/audio/a1/u05/janvier_fevrier_mars_avril_mai_juin.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e45",
+          "type": "sayIt",
+          "english": "Today I'm tired.",
+          "answer": "Aujourd'hui, je suis fatigué.",
+          "alsoCorrect": [
+            "Aujourd'hui, je suis fatiguée.",
+            "Je suis fatigué aujourd'hui.",
+            "Je suis fatiguée aujourd'hui."
+          ],
+          "itemId": "aujourdhui"
+        },
+        {
+          "id": "a1-u05-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Juillet, août, septembre, octobre, novembre, décembre",
+          "itemId": "juillet-a-decembre",
+          "audio": "assets/audio/a1/u05/juillet_aout_septembre_octobre_novembre_decembre.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e47",
+          "type": "sayIt",
+          "english": "Last Monday",
+          "answer": "Lundi dernier",
+          "itemId": "dernier"
+        },
+        {
+          "id": "a1-u05-l3-e48",
+          "type": "sayIt",
+          "english": "See you next Saturday!",
+          "answer": "À samedi prochain !",
+          "itemId": "samedi-dimanche"
+        },
+        {
+          "id": "a1-u05-l3-e49",
+          "type": "sayIt",
+          "english": "My birthday is on… (say your own date)",
+          "answer": "Mon anniversaire, c'est le…",
+          "itemId": "mon-anniversaire"
+        },
+        {
+          "id": "a1-u05-l3-e50",
+          "type": "dictation",
+          "answer": "Aujourd'hui, c'est mardi.",
+          "itemId": "aujourdhui",
+          "audio": "assets/audio/a1/u05/aujourdhui_cest_mardi.mp3"
+        },
+        {
+          "id": "a1-u05-l3-e51",
+          "type": "multipleChoice",
+          "prompt": "Someone says \"la semaine prochaine\". When is it?",
+          "answer": "Next week",
+          "options": [
+            "This week",
+            "Last week",
+            "Next week"
+          ],
+          "itemId": "prochain"
+        },
+        {
+          "id": "a1-u05-l3-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Aujourd'hui": "Today",
+            "Demain": "Tomorrow",
+            "Dimanche": "Sunday",
+            "Jeudi": "Thursday",
+            "Juillet": "July",
+            "Mars": "March",
+            "Prochain": "Next, coming",
+            "Dernier": "Last"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-l4",
+      "title": "I'm going to…",
+      "topic": "Plans",
+      "outcome": "You can say where you are going and what you are going to do.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-vais",
+          "type": "grammar",
+          "french": "Je vais",
+          "english": "I'm going / I go",
+          "verb": "aller",
+          "pronunciation": "zhuh VEH",
+          "audio": "assets/audio/a1/u05/je_vais.mp3",
+          "note": "The verb is aller. It has its own forms, so learn them one by one. You know it from ça va.",
+          "exampleFrench": "Je vais à Paris.",
+          "exampleEnglish": "I'm going to Paris."
+        },
+        {
+          "id": "tu-vas",
+          "type": "grammar",
+          "french": "Tu vas",
+          "english": "You're going (to a friend)",
+          "verb": "aller",
+          "pronunciation": "tew VAH",
+          "audio": "assets/audio/a1/u05/tu_vas.mp3",
+          "note": "The s is silent.",
+          "exampleFrench": "Tu vas où ?",
+          "exampleEnglish": "Where are you going?"
+        },
+        {
+          "id": "il-va",
+          "type": "grammar",
+          "french": "Il va",
+          "english": "He's going",
+          "verb": "aller",
+          "pronunciation": "eel VAH",
+          "audio": "assets/audio/a1/u05/il_va.mp3",
+          "note": "It sounds like vas in tu vas. À + le makes au: il va au cinéma.",
+          "exampleFrench": "Il va au cinéma.",
+          "exampleEnglish": "He's going to the cinema."
+        },
+        {
+          "id": "nous-allons",
+          "type": "grammar",
+          "french": "Nous allons",
+          "english": "We're going",
+          "verb": "aller",
+          "pronunciation": "noo za-LOHN",
+          "audio": "assets/audio/a1/u05/nous_allons.mp3",
+          "note": "The s of nous sounds like a z and joins the next word.",
+          "exampleFrench": "Nous allons à Dakar.",
+          "exampleEnglish": "We're going to Dakar."
+        },
+        {
+          "id": "vous-allez",
+          "type": "grammar",
+          "french": "Vous allez",
+          "english": "You're going (polite, or several people)",
+          "verb": "aller",
+          "pronunciation": "voo za-LAY",
+          "audio": "assets/audio/a1/u05/vous_allez.mp3",
+          "note": "You know it from Comment allez-vous ?",
+          "exampleFrench": "Vous allez où ?",
+          "exampleEnglish": "Where are you going?"
+        },
+        {
+          "id": "ils-vont",
+          "type": "grammar",
+          "french": "Ils vont",
+          "english": "They're going",
+          "verb": "aller",
+          "pronunciation": "eel VOHN",
+          "audio": "assets/audio/a1/u05/ils_vont.mp3",
+          "note": "One vowel through the nose, with no t at the end.",
+          "exampleFrench": "Ils vont à Montréal.",
+          "exampleEnglish": "They're going to Montréal."
+        },
+        {
+          "id": "je-vais-travailler",
+          "type": "grammar",
+          "french": "Je vais travailler",
+          "english": "I'm going to work",
+          "verb": "aller",
+          "pronunciation": "zhuh veh tra-va-YAY",
+          "audio": "assets/audio/a1/u05/je_vais_travailler.mp3",
+          "note": "To talk about plans, put a verb after aller. That second verb keeps its dictionary form: travailler, regarder, aimer.",
+          "exampleFrench": "Demain, je vais travailler.",
+          "exampleEnglish": "Tomorrow I'm going to work."
+        },
+        {
+          "id": "quand",
+          "type": "word",
+          "french": "Quand ?",
+          "english": "When?",
+          "pronunciation": "kahn",
+          "audio": "assets/audio/a1/u05/quand.mp3",
+          "note": "The d is silent. Between friends it can go last: Tu vas à Paris quand ?",
+          "exampleFrench": "Tu vas à Paris quand ?",
+          "exampleEnglish": "When are you going to Paris?"
+        },
+        {
+          "id": "ca-commence",
+          "type": "phrase",
+          "french": "Ça commence à…",
+          "english": "It starts at…",
+          "verb": "commencer",
+          "pronunciation": "sah koh-MAHNSS ah",
+          "audio": "assets/audio/a1/u05/ca_commence_a.mp3",
+          "note": "The verb is commencer. Say the time after it.",
+          "exampleFrench": "Ça commence à midi.",
+          "exampleEnglish": "It starts at noon."
+        },
+        {
+          "id": "jarrive",
+          "type": "phrase",
+          "french": "J'arrive",
+          "english": "I'm coming / I'm arriving",
+          "verb": "arriver",
+          "pronunciation": "zha-REEV",
+          "audio": "assets/audio/a1/u05/jarrive.mp3",
+          "note": "The verb is arriver. Shout it when someone calls you: J'arrive ! It means you're on your way.",
+          "exampleFrench": "J'arrive à six heures.",
+          "exampleEnglish": "I arrive at six."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u05-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Aujourd'hui": "Today",
+            "Demain": "Tomorrow",
+            "Lundi": "Monday",
+            "Vendredi": "Friday",
+            "Août": "August",
+            "Dernier": "Last"
+          }
+        },
+        {
+          "id": "a1-u05-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "When is the birthday?",
+          "french": "Mon anniversaire, c'est le deux juillet.",
+          "answer": "July 2nd",
+          "options": [
+            "June 2nd",
+            "July 2nd",
+            "July 12th"
+          ],
+          "itemId": "mon-anniversaire",
+          "audio": "assets/audio/a1/u05/mon_anniversaire_cest_le_deux_juillet.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e3",
+          "type": "fillGap",
+          "prompt": "Il est six heures ___ soir.",
+          "answer": "du",
+          "options": [
+            "de",
+            "du",
+            "le"
+          ],
+          "itemId": "du-soir"
+        },
+        {
+          "id": "a1-u05-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo says \"Je vais à Lyon demain.\" What is he telling you?",
+          "answer": "He's going to Lyon tomorrow",
+          "options": [
+            "He lives in Lyon",
+            "He was in Lyon yesterday",
+            "He's going to Lyon tomorrow"
+          ],
+          "itemId": "je-vais"
+        },
+        {
+          "id": "a1-u05-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-vais"
+        },
+        {
+          "id": "a1-u05-l4-e6",
+          "type": "shadowing",
+          "french": "Je vais",
+          "itemId": "je-vais",
+          "audio": "assets/audio/a1/u05/je_vais.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e7",
+          "type": "wordCard",
+          "itemId": "tu-vas"
+        },
+        {
+          "id": "a1-u05-l4-e8",
+          "type": "wordCard",
+          "itemId": "il-va"
+        },
+        {
+          "id": "a1-u05-l4-e9",
+          "type": "wordCard",
+          "itemId": "nous-allons"
+        },
+        {
+          "id": "a1-u05-l4-e10",
+          "type": "shadowing",
+          "french": "Nous allons",
+          "itemId": "nous-allons",
+          "audio": "assets/audio/a1/u05/nous_allons.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e11",
+          "type": "wordCard",
+          "itemId": "vous-allez"
+        },
+        {
+          "id": "a1-u05-l4-e12",
+          "type": "wordCard",
+          "itemId": "ils-vont"
+        },
+        {
+          "id": "a1-u05-l4-e13",
+          "type": "wordCard",
+          "itemId": "je-vais-travailler"
+        },
+        {
+          "id": "a1-u05-l4-e14",
+          "type": "shadowing",
+          "french": "Je vais travailler",
+          "itemId": "je-vais-travailler",
+          "audio": "assets/audio/a1/u05/je_vais_travailler.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e15",
+          "type": "wordCard",
+          "itemId": "quand"
+        },
+        {
+          "id": "a1-u05-l4-e16",
+          "type": "wordCard",
+          "itemId": "ca-commence"
+        },
+        {
+          "id": "a1-u05-l4-e17",
+          "type": "wordCard",
+          "itemId": "jarrive"
+        },
+        {
+          "id": "a1-u05-l4-e18",
+          "type": "shadowing",
+          "french": "J'arrive",
+          "itemId": "jarrive",
+          "audio": "assets/audio/a1/u05/jarrive.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Tu vas où ?",
+          "answer": "Where are you going?",
+          "options": [
+            "How are you?",
+            "Where are you going?",
+            "Where are you from?"
+          ],
+          "itemId": "tu-vas",
+          "audio": "assets/audio/a1/u05/tu_vas_ou.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je vais": "I'm going",
+            "Nous allons": "We're going",
+            "Il va": "He's going",
+            "Ils vont": "They're going",
+            "J'arrive": "I'm coming"
+          }
+        },
+        {
+          "id": "a1-u05-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "Someone knocks and calls your name. What do you shout?",
+          "answer": "J'arrive !",
+          "options": [
+            "J'arrive !",
+            "Je vais !",
+            "J'habite !"
+          ],
+          "itemId": "jarrive"
+        },
+        {
+          "id": "a1-u05-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Ils vont",
+          "answer": "Ils vont",
+          "options": [
+            "Ils vont",
+            "Ils ont",
+            "Ils sont"
+          ],
+          "itemId": "ils-vont",
+          "audio": "assets/audio/a1/u05/ils_vont.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "Ada says \"Demain, je vais travailler.\" When does she work?",
+          "answer": "Tomorrow",
+          "options": [
+            "Yesterday",
+            "Tomorrow",
+            "Now"
+          ],
+          "itemId": "je-vais-travailler"
+        },
+        {
+          "id": "a1-u05-l4-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of aller.",
+          "pairs": {
+            "Je": "vais",
+            "Il": "va",
+            "Nous": "allons",
+            "Vous": "allez",
+            "Elles": "vont"
+          },
+          "itemId": "vous-allez"
+        },
+        {
+          "id": "a1-u05-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "When does it start?",
+          "french": "Ça commence à huit heures.",
+          "answer": "At eight",
+          "options": [
+            "At eight",
+            "At six",
+            "At ten"
+          ],
+          "itemId": "ca-commence",
+          "audio": "assets/audio/a1/u05/ca_commence_a_huit_heures.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Il va",
+            "Je vais",
+            "Quand ?",
+            "Tu vas"
+          ],
+          "answer": "Quand ?",
+          "why": "The others are forms of aller. Quand asks when.",
+          "itemId": "quand"
+        },
+        {
+          "id": "a1-u05-l4-e27",
+          "type": "listenAndChoose",
+          "prompt": "Where is he going?",
+          "french": "Il va au cinéma.",
+          "answer": "To the cinema",
+          "options": [
+            "To Canada",
+            "To the cinema",
+            "To work"
+          ],
+          "itemId": "il-va",
+          "audio": "assets/audio/a1/u05/il_va_au_cinema.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Which one asks about time?",
+          "answer": "Tu vas à Dakar quand ?",
+          "options": [
+            "Tu vas à Dakar quand ?",
+            "Tu vas où ?",
+            "Tu vas à Dakar avec qui ?"
+          ],
+          "itemId": "quand"
+        },
+        {
+          "id": "a1-u05-l4-e29",
+          "type": "fillGap",
+          "prompt": "Tu ___ où ?",
+          "answer": "vas",
+          "options": [
+            "vas",
+            "vais",
+            "va"
+          ],
+          "itemId": "tu-vas"
+        },
+        {
+          "id": "a1-u05-l4-e30",
+          "type": "buildSentence",
+          "english": "We are going to Paris on Monday.",
+          "tiles": [
+            "allons",
+            "nous",
+            "à",
+            "lundi",
+            "Paris"
+          ],
+          "answer": "Nous allons à Paris lundi.",
+          "alsoCorrect": [
+            "Lundi, nous allons à Paris."
+          ],
+          "itemId": "nous-allons"
+        },
+        {
+          "id": "a1-u05-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "Ils va à Lagos.",
+          "answer": "Ils vont à Lagos.",
+          "options": [
+            "vas",
+            "ont",
+            "vont"
+          ],
+          "why": "Ils is several people, so the form is vont.",
+          "itemId": "ils-vont"
+        },
+        {
+          "id": "a1-u05-l4-e32",
+          "type": "fillGap",
+          "prompt": "Demain, je vais ___.",
+          "answer": "travailler",
+          "options": [
+            "travaillez",
+            "travailler",
+            "travaille"
+          ],
+          "itemId": "je-vais-travailler"
+        },
+        {
+          "id": "a1-u05-l4-e33",
+          "type": "translate",
+          "english": "Where are you going? (polite)",
+          "answer": "Vous allez où ?",
+          "alsoCorrect": [
+            "Où allez-vous ?",
+            "Où est-ce que vous allez ?",
+            "Où vous allez ?"
+          ],
+          "itemId": "vous-allez"
+        },
+        {
+          "id": "a1-u05-l4-e34",
+          "type": "buildSentence",
+          "english": "I'm going to watch football on Sunday.",
+          "tiles": [
+            "foot",
+            "dimanche",
+            "je",
+            "regarder",
+            "vais",
+            "le"
+          ],
+          "answer": "Je vais regarder le foot dimanche.",
+          "alsoCorrect": [
+            "Dimanche, je vais regarder le foot."
+          ],
+          "itemId": "je-vais-travailler"
+        },
+        {
+          "id": "a1-u05-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "Je vais parle avec Awa.",
+          "answer": "Je vais parler avec Awa.",
+          "options": [
+            "parlez",
+            "parles",
+            "parler"
+          ],
+          "why": "After aller, the second verb keeps its dictionary form: parler.",
+          "itemId": "je-vais"
+        },
+        {
+          "id": "a1-u05-l4-e36",
+          "type": "fillGap",
+          "prompt": "Le film ___ à neuf heures.",
+          "answer": "commence",
+          "options": [
+            "commencer",
+            "commence",
+            "commences"
+          ],
+          "itemId": "ca-commence"
+        },
+        {
+          "id": "a1-u05-l4-e37",
+          "type": "buildSentence",
+          "english": "When are you going to Abidjan? (to a friend)",
+          "tiles": [
+            "vas",
+            "à",
+            "quand",
+            "tu",
+            "Abidjan"
+          ],
+          "answer": "Tu vas à Abidjan quand ?",
+          "alsoCorrect": [
+            "Quand tu vas à Abidjan ?"
+          ],
+          "itemId": "quand"
+        },
+        {
+          "id": "a1-u05-l4-e38",
+          "type": "translate",
+          "english": "I'm coming!",
+          "answer": "J'arrive !",
+          "itemId": "jarrive"
+        },
+        {
+          "id": "a1-u05-l4-e39",
+          "type": "dictation",
+          "answer": "Il va au cinéma demain.",
+          "itemId": "il-va",
+          "audio": "assets/audio/a1/u05/il_va_au_cinema_demain.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu vas où ?",
+          "itemId": "tu-vas",
+          "audio": "assets/audio/a1/u05/tu_vas_ou.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e41",
+          "type": "sayIt",
+          "english": "I'm going to Dakar.",
+          "answer": "Je vais à Dakar.",
+          "itemId": "je-vais"
+        },
+        {
+          "id": "a1-u05-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous allons au cinéma.",
+          "itemId": "nous-allons",
+          "audio": "assets/audio/a1/u05/nous_allons_au_cinema.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e43",
+          "type": "sayIt",
+          "english": "It starts at noon.",
+          "answer": "Ça commence à midi.",
+          "alsoCorrect": [
+            "Ça commence à douze heures."
+          ],
+          "itemId": "ca-commence"
+        },
+        {
+          "id": "a1-u05-l4-e44",
+          "type": "sayIt",
+          "english": "They're going to Montréal.",
+          "answer": "Ils vont à Montréal.",
+          "alsoCorrect": [
+            "Elles vont à Montréal."
+          ],
+          "itemId": "ils-vont"
+        },
+        {
+          "id": "a1-u05-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Demain, je vais travailler.",
+          "itemId": "je-vais-travailler",
+          "audio": "assets/audio/a1/u05/demain_je_vais_travailler.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e46",
+          "type": "sayIt",
+          "english": "When are you going to Paris? (to a friend)",
+          "answer": "Tu vas à Paris quand ?",
+          "alsoCorrect": [
+            "Quand est-ce que tu vas à Paris ?",
+            "Quand vas-tu à Paris ?",
+            "Quand tu vas à Paris ?"
+          ],
+          "itemId": "quand"
+        },
+        {
+          "id": "a1-u05-l4-e47",
+          "type": "sayIt",
+          "english": "Tomorrow, I'm going to… (say one real plan)",
+          "answer": "Demain, je vais…",
+          "itemId": "je-vais-travailler"
+        },
+        {
+          "id": "a1-u05-l4-e48",
+          "type": "dictation",
+          "answer": "Vous allez où ?",
+          "itemId": "vous-allez",
+          "audio": "assets/audio/a1/u05/vous_allez_ou.mp3"
+        },
+        {
+          "id": "a1-u05-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "Paul says \"J'arrive à dix heures.\" What happens at ten?",
+          "answer": "He gets there",
+          "options": [
+            "He gets there",
+            "He leaves",
+            "He starts work"
+          ],
+          "itemId": "jarrive"
+        },
+        {
+          "id": "a1-u05-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je vais": "I'm going",
+            "Tu vas": "You're going",
+            "Il va": "He's going",
+            "Nous allons": "We're going",
+            "Vous allez": "You're going (polite, or several)",
+            "Quand ?": "When?",
+            "Ça commence à…": "It starts at…",
+            "J'arrive": "I'm coming"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-l5",
+      "title": "Finding a day with Awa",
+      "outcome": "You can agree on a day and a time with a friend.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u05-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Vingt et un": "21",
+            "Trente": "30",
+            "Quarante": "40",
+            "Cinquante": "50",
+            "Soixante": "60",
+            "Soixante-dix": "70",
+            "Quatre-vingt-dix": "90",
+            "Cent": "100"
+          }
+        },
+        {
+          "id": "a1-u05-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Awa reads you a number. Which one is it?",
+          "french": "Quatre-vingt-quatre",
+          "answer": "84",
+          "options": [
+            "24",
+            "94",
+            "84"
+          ],
+          "itemId": "quatre-vingts",
+          "audio": "assets/audio/a1/u05/quatre_vingt_quatre.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e3",
+          "type": "multipleChoice",
+          "prompt": "Which one is 71?",
+          "answer": "Soixante et onze",
+          "options": [
+            "Soixante-dix et un",
+            "Soixante et un",
+            "Soixante et onze"
+          ],
+          "itemId": "soixante-dix"
+        },
+        {
+          "id": "a1-u05-l5-e4",
+          "type": "fillGap",
+          "prompt": "Quarante-neuf, ___, cinquante et un",
+          "answer": "cinquante",
+          "itemId": "cinquante"
+        },
+        {
+          "id": "a1-u05-l5-e5",
+          "type": "buildSentence",
+          "english": "He is twenty-two.",
+          "tiles": [
+            "ans",
+            "a",
+            "il",
+            "vingt-deux"
+          ],
+          "answer": "Il a vingt-deux ans.",
+          "itemId": "vingt-deux"
+        },
+        {
+          "id": "a1-u05-l5-e6",
+          "type": "fixTheMistake",
+          "wrong": "Mon frère est trente ans.",
+          "answer": "Mon frère a trente ans.",
+          "options": [
+            "a",
+            "as",
+            "va"
+          ],
+          "why": "In French you have your age, so use avoir: il a.",
+          "itemId": "trente"
+        },
+        {
+          "id": "a1-u05-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Midi": "Noon",
+            "Minuit": "Midnight",
+            "Et demie": "Half past",
+            "Et quart": "Quarter past",
+            "Moins le quart": "Quarter to",
+            "Du matin": "In the morning",
+            "Du soir": "In the evening"
+          }
+        },
+        {
+          "id": "a1-u05-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa ask?",
+          "french": "Il est quelle heure ?",
+          "answer": "What time it is",
+          "options": [
+            "Which day it is",
+            "What time it is",
+            "When the film starts"
+          ],
+          "itemId": "quelle-heure",
+          "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e9",
+          "type": "multipleChoice",
+          "prompt": "The clock shows 6:45. What do you say?",
+          "answer": "Il est sept heures moins le quart.",
+          "options": [
+            "Il est sept heures moins le quart.",
+            "Il est sept heures et quart.",
+            "Il est six heures et quart."
+          ],
+          "itemId": "moins-le-quart"
+        },
+        {
+          "id": "a1-u05-l5-e10",
+          "type": "fillGap",
+          "prompt": "Il est trois heures ___ demie.",
+          "answer": "et",
+          "options": [
+            "moins",
+            "le",
+            "et"
+          ],
+          "itemId": "et-demie"
+        },
+        {
+          "id": "a1-u05-l5-e11",
+          "type": "buildSentence",
+          "english": "It's three o'clock in Lagos.",
+          "tiles": [
+            "à",
+            "trois",
+            "il",
+            "Lagos",
+            "est",
+            "heures"
+          ],
+          "answer": "Il est trois heures à Lagos.",
+          "alsoCorrect": [
+            "À Lagos, il est trois heures."
+          ],
+          "itemId": "il-est-trois-heures"
+        },
+        {
+          "id": "a1-u05-l5-e12",
+          "type": "multipleChoice",
+          "prompt": "Awa calls you at midnight. What does she say?",
+          "answer": "Désolée, il est minuit !",
+          "options": [
+            "Désolée, il est minuit !",
+            "Bonjour, il est dix heures !",
+            "Bon appétit, il est midi !"
+          ],
+          "itemId": "minuit"
+        },
+        {
+          "id": "a1-u05-l5-e13",
+          "type": "translate",
+          "english": "It's noon.",
+          "answer": "Il est midi.",
+          "alsoCorrect": [
+            "Il est douze heures."
+          ],
+          "itemId": "midi"
+        },
+        {
+          "id": "a1-u05-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Which day does Awa work?",
+          "french": "Je travaille jeudi.",
+          "answer": "Thursday",
+          "options": [
+            "Tuesday",
+            "Saturday",
+            "Thursday"
+          ],
+          "itemId": "jeudi-vendredi",
+          "audio": "assets/audio/a1/u05/je_travaille_jeudi.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e15",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Aujourd'hui": "Today",
+            "Demain": "Tomorrow",
+            "Mercredi": "Wednesday",
+            "Dimanche": "Sunday",
+            "Février": "February"
+          },
+          "itemId": "samedi-dimanche"
+        },
+        {
+          "id": "a1-u05-l5-e16",
+          "type": "fillGap",
+          "prompt": "Avril, ___, juin",
+          "answer": "mai",
+          "options": [
+            "août",
+            "mai",
+            "mars"
+          ],
+          "itemId": "janvier-a-juin"
+        },
+        {
+          "id": "a1-u05-l5-e17",
+          "type": "oddOneOut",
+          "options": [
+            "Mardi",
+            "Août",
+            "Samedi",
+            "Lundi"
+          ],
+          "answer": "Août",
+          "why": "The others are days. Août is a month.",
+          "itemId": "juillet-a-decembre"
+        },
+        {
+          "id": "a1-u05-l5-e18",
+          "type": "buildSentence",
+          "english": "My birthday is next Tuesday.",
+          "tiles": [
+            "mardi",
+            "prochain",
+            "mon",
+            "c'est",
+            "anniversaire"
+          ],
+          "answer": "Mon anniversaire, c'est mardi prochain.",
+          "alsoCorrect": [
+            "C'est mardi prochain, mon anniversaire."
+          ],
+          "itemId": "mon-anniversaire"
+        },
+        {
+          "id": "a1-u05-l5-e19",
+          "type": "multipleChoice",
+          "prompt": "\"Lundi dernier, à Dakar…\" Is Awa talking about the past or the future?",
+          "answer": "The past",
+          "options": [
+            "The past",
+            "The future"
+          ],
+          "itemId": "dernier"
+        },
+        {
+          "id": "a1-u05-l5-e20",
+          "type": "dictation",
+          "answer": "À lundi prochain !",
+          "itemId": "prochain",
+          "audio": "assets/audio/a1/u05/a_lundi_prochain.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa want to know?",
+          "french": "Tu vas au cinéma quand ?",
+          "answer": "When you are going to the cinema",
+          "options": [
+            "When you are going to the cinema",
+            "Where the cinema is",
+            "Who you are going with"
+          ],
+          "itemId": "quand",
+          "audio": "assets/audio/a1/u05/tu_vas_au_cinema_quand.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e22",
+          "type": "fillGap",
+          "prompt": "Nous ___ au cinéma samedi.",
+          "answer": "allons",
+          "options": [
+            "vont",
+            "allez",
+            "allons"
+          ],
+          "itemId": "nous-allons"
+        },
+        {
+          "id": "a1-u05-l5-e23",
+          "type": "fixTheMistake",
+          "wrong": "Elle vas à Paris demain.",
+          "answer": "Elle va à Paris demain.",
+          "options": [
+            "va",
+            "vais",
+            "vont"
+          ],
+          "why": "With elle, the form is va, without an s.",
+          "itemId": "il-va"
+        },
+        {
+          "id": "a1-u05-l5-e24",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "À quelle heure ?": "À huit heures.",
+            "Tu vas où ?": "Au cinéma.",
+            "Quand ?": "Samedi.",
+            "Tu as quel âge ?": "Trente ans."
+          },
+          "itemId": "a-quelle-heure"
+        },
+        {
+          "id": "a1-u05-l5-e25",
+          "type": "buildSentence",
+          "english": "My parents are going to watch football.",
+          "tiles": [
+            "foot",
+            "le",
+            "parents",
+            "regarder",
+            "vont",
+            "mes"
+          ],
+          "answer": "Mes parents vont regarder le foot.",
+          "itemId": "ils-vont"
+        },
+        {
+          "id": "a1-u05-l5-e26",
+          "type": "fillGap",
+          "prompt": "Vous ___ à Montréal en août ?",
+          "answer": "allez",
+          "options": [
+            "allez",
+            "va",
+            "allons"
+          ],
+          "itemId": "vous-allez"
+        },
+        {
+          "id": "a1-u05-l5-e27",
+          "type": "translate",
+          "english": "I'm going to work tomorrow.",
+          "answer": "Je vais travailler demain.",
+          "alsoCorrect": [
+            "Demain, je vais travailler."
+          ],
+          "itemId": "je-vais-travailler"
+        },
+        {
+          "id": "a1-u05-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est quelle heure ?",
+          "itemId": "quelle-heure",
+          "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e29",
+          "type": "sayIt",
+          "english": "What time does it start?",
+          "answer": "Ça commence à quelle heure ?",
+          "alsoCorrect": [
+            "À quelle heure ça commence ?",
+            "À quelle heure est-ce que ça commence ?"
+          ],
+          "itemId": "ca-commence"
+        },
+        {
+          "id": "a1-u05-l5-e30",
+          "type": "sayIt",
+          "english": "It's half past seven.",
+          "answer": "Il est sept heures et demie.",
+          "alsoCorrect": [
+            "Il est sept heures trente."
+          ],
+          "itemId": "et-demie"
+        },
+        {
+          "id": "a1-u05-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Samedi, je vais au cinéma avec Awa.",
+          "itemId": "je-vais",
+          "audio": "assets/audio/a1/u05/samedi_je_vais_au_cinema_avec_awa.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e32",
+          "type": "sayIt",
+          "english": "Where are you going? (to a friend)",
+          "answer": "Tu vas où ?",
+          "alsoCorrect": [
+            "Où vas-tu ?",
+            "Où est-ce que tu vas ?",
+            "Où tu vas ?"
+          ],
+          "itemId": "tu-vas"
+        },
+        {
+          "id": "a1-u05-l5-e33",
+          "type": "sayIt",
+          "english": "On Monday I'm working, but on Tuesday I'm going to the cinema.",
+          "answer": "Lundi, je travaille, mais mardi, je vais au cinéma.",
+          "itemId": "lundi-mardi-mercredi"
+        },
+        {
+          "id": "a1-u05-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'arrive à six heures et quart.",
+          "itemId": "et-quart",
+          "audio": "assets/audio/a1/u05/jarrive_a_six_heures_et_quart.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e35",
+          "type": "sayIt",
+          "english": "I'm coming!",
+          "answer": "J'arrive !",
+          "itemId": "jarrive"
+        },
+        {
+          "id": "a1-u05-l5-e36",
+          "type": "sayIt",
+          "english": "On Saturday, I'm going to… (say your real plan)",
+          "answer": "Samedi, je vais…",
+          "itemId": "samedi-dimanche"
+        },
+        {
+          "id": "a1-u05-l5-e37",
+          "type": "dictation",
+          "answer": "Ça commence à neuf heures du soir.",
+          "itemId": "du-soir",
+          "audio": "assets/audio/a1/u05/ca_commence_a_neuf_heures_du_soir.mp3"
+        },
+        {
+          "id": "a1-u05-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Awa says \"À demain !\" When do you see her?",
+          "answer": "Tomorrow",
+          "options": [
+            "Next week",
+            "Tomorrow",
+            "Today"
+          ],
+          "itemId": "demain"
+        },
+        {
+          "id": "a1-u05-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Aujourd'hui": "Today",
+            "Je vais": "I'm going",
+            "Nous allons": "We're going",
+            "Quand ?": "When?",
+            "À quelle heure ?": "At what time?",
+            "Cent": "100",
+            "Prochain": "Next, coming",
+            "J'arrive": "I'm coming"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u05-rp",
+    "title": "Finding a day",
+    "setting": "A phone call with your friend Awa in Dakar. You want to go to the cinema together this week.",
+    "aiRole": "Awa, a cheerful friend with a full week",
+    "learnerGoal": "Greet Awa, find a day and a time that suits you both, say what time the film starts, and say goodbye.",
+    "openingLine": "Salut ! Ça va ? On va au cinéma quand ?",
+    "targetPhrases": [
+      "Samedi, ça va ?",
+      "À quelle heure ?",
+      "À sept heures et demie",
+      "Le film commence à…",
+      "Je vais travailler",
+      "À samedi !"
+    ],
+    "maxTurns": 8
+  }
+}

@@ -1,0 +1,3043 @@
+{
+  "id": "b2-u10",
+  "level": "B2",
+  "number": 10,
+  "title": "Essays and talks",
+  "summary": "Build an essay or a talk: open it, order your ideas, answer objections, and end well.",
+  "goals": [
+    "Introduce a subject and announce a plan",
+    "Order and link ideas: dans un premier temps, d'une part, or",
+    "Illustrate, compare and qualify",
+    "Conclude and open a wider question",
+    "Speak in front of people and take questions"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u10-l1",
+      "title": "Setting the scene",
+      "topic": "The introduction",
+      "outcome": "You can introduce a subject and announce your plan.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "aborder",
+          "type": "word",
+          "french": "Aborder",
+          "english": "To deal with / To raise (a subject)",
+          "verb": "aborder",
+          "pronunciation": "a-bor-DAY",
+          "audio": "assets/audio/b2/u10/aborder.mp3",
+          "note": "From le bord, the edge of a ship. Also: aborder quelqu'un, to go up to somebody.",
+          "exampleFrench": "Nous allons aborder trois points.",
+          "exampleEnglish": "We're going to deal with three points."
+        },
+        {
+          "id": "un-sujet",
+          "type": "word",
+          "french": "Un sujet",
+          "english": "A subject / A topic",
+          "pronunciation": "uhn sew-ZHEH",
+          "audio": "assets/audio/b2/u10/un_sujet.mp3",
+          "note": "What you talk about. At school, maths is une matière.",
+          "exampleFrench": "C'est un sujet délicat.",
+          "exampleEnglish": "It's a delicate subject."
+        },
+        {
+          "id": "une-problematique",
+          "type": "word",
+          "french": "Une problématique",
+          "english": "A central question",
+          "pronunciation": "ewn pro-blay-ma-TEEK",
+          "audio": "assets/audio/b2/u10/une_problematique.mp3",
+          "note": "The heart of every French essay: the question that your plan answers.",
+          "exampleFrench": "Votre problématique n'est pas claire.",
+          "exampleEnglish": "Your central question isn't clear."
+        },
+        {
+          "id": "dans-un-premier-temps",
+          "type": "phrase",
+          "french": "Dans un premier temps",
+          "english": "First / To begin with",
+          "pronunciation": "dahn zuhn pruh-myay TAHN",
+          "audio": "assets/audio/b2/u10/dans_un_premier_temps.mp3",
+          "note": "Then: dans un deuxième temps, enfin.",
+          "exampleFrench": "Dans un premier temps, voyons les faits.",
+          "exampleEnglish": "To begin with, let's look at the facts."
+        },
+        {
+          "id": "se-demander",
+          "type": "word",
+          "french": "Se demander",
+          "english": "To wonder",
+          "verb": "se demander",
+          "pronunciation": "suh duh-mahn-DAY",
+          "audio": "assets/audio/b2/u10/se_demander.mp3",
+          "note": "To ask yourself. With si: je me demande si…",
+          "exampleFrench": "On peut se demander pourquoi.",
+          "exampleEnglish": "One may wonder why."
+        },
+        {
+          "id": "de-nos-jours",
+          "type": "phrase",
+          "french": "De nos jours",
+          "english": "Nowadays",
+          "pronunciation": "duh noh ZHOOR",
+          "audio": "assets/audio/b2/u10/de_nos_jours.mp3",
+          "note": "A classic opening. Some teachers find it worn out.",
+          "exampleFrench": "De nos jours, tout va vite.",
+          "exampleEnglish": "Nowadays, everything goes fast."
+        },
+        {
+          "id": "un-constat",
+          "type": "word",
+          "french": "Un constat",
+          "english": "An observation / A finding",
+          "pronunciation": "uhn kohn-STAH",
+          "audio": "assets/audio/b2/u10/un_constat.mp3",
+          "note": "From constater. The s and the final t: only the s is heard.",
+          "exampleFrench": "Partons d'un constat simple.",
+          "exampleEnglish": "Let's start from a simple observation."
+        },
+        {
+          "id": "une-partie",
+          "type": "word",
+          "french": "Une partie",
+          "english": "A part",
+          "pronunciation": "ewn par-TEE",
+          "audio": "assets/audio/b2/u10/une_partie.mp3",
+          "note": "Of an essay, a day or a cake. Une partie de cartes is a game.",
+          "exampleFrench": "Mon exposé a deux parties.",
+          "exampleEnglish": "My talk has two parts."
+        },
+        {
+          "id": "un-expose",
+          "type": "word",
+          "french": "Un exposé",
+          "english": "A talk / A presentation",
+          "pronunciation": "uhn nek-spo-ZAY",
+          "audio": "assets/audio/b2/u10/un_expose.mp3",
+          "note": "At school or at university. At work, une présentation.",
+          "exampleFrench": "Je fais un exposé sur l'eau.",
+          "exampleEnglish": "I'm giving a talk on water."
+        },
+        {
+          "id": "definir",
+          "type": "word",
+          "french": "Définir",
+          "english": "To define",
+          "verb": "définir",
+          "pronunciation": "day-fee-NEER",
+          "audio": "assets/audio/b2/u10/definir.mp3",
+          "note": "Like finir. Start by defining your words.",
+          "exampleFrench": "Il faut d'abord définir ce mot.",
+          "exampleEnglish": "This word must first be defined."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u10-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'aurais dû": "I should have",
+            "Avec le recul": "Looking back",
+            "Une leçon": "A lesson",
+            "Rater une occasion": "To miss an opportunity",
+            "Ayant lu le livre": "Having read the book",
+            "Toutefois": "However"
+          }
+        },
+        {
+          "id": "b2-u10-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What should the speaker have done?",
+          "french": "J'aurais dû préparer mes réponses. Ils m'ont posé trois questions, et je n'ai rien su dire.",
+          "answer": "Prepared the answers",
+          "options": [
+            "Spoken louder",
+            "Prepared the answers",
+            "Asked questions"
+          ],
+          "itemId": "jaurais-du",
+          "audio": "assets/audio/b2/u10/jaurais_du_preparer_mes_reponses_ils_mont_pose_trois_questions_et_je.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e3",
+          "type": "fillGap",
+          "prompt": "Si j'avais mieux dormi, j'___ mieux parlé.",
+          "answer": "aurais",
+          "options": [
+            "avais",
+            "aurais",
+            "aurai"
+          ],
+          "itemId": "si-javais-su"
+        },
+        {
+          "id": "b2-u10-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Aujourd'hui, je vais aborder la question du climat.\" What is the speaker going to do?",
+          "answer": "Talk about the climate",
+          "options": [
+            "Avoid the climate",
+            "Go out",
+            "Talk about the climate"
+          ],
+          "itemId": "aborder"
+        },
+        {
+          "id": "b2-u10-l1-e5",
+          "type": "wordCard",
+          "itemId": "aborder"
+        },
+        {
+          "id": "b2-u10-l1-e6",
+          "type": "shadowing",
+          "french": "Aborder",
+          "itemId": "aborder",
+          "audio": "assets/audio/b2/u10/aborder.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-sujet"
+        },
+        {
+          "id": "b2-u10-l1-e8",
+          "type": "wordCard",
+          "itemId": "une-problematique"
+        },
+        {
+          "id": "b2-u10-l1-e9",
+          "type": "shadowing",
+          "french": "Une problématique",
+          "itemId": "une-problematique",
+          "audio": "assets/audio/b2/u10/une_problematique.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e10",
+          "type": "wordCard",
+          "itemId": "dans-un-premier-temps"
+        },
+        {
+          "id": "b2-u10-l1-e11",
+          "type": "wordCard",
+          "itemId": "se-demander"
+        },
+        {
+          "id": "b2-u10-l1-e12",
+          "type": "shadowing",
+          "french": "Se demander",
+          "itemId": "se-demander",
+          "audio": "assets/audio/b2/u10/se_demander.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e13",
+          "type": "wordCard",
+          "itemId": "de-nos-jours"
+        },
+        {
+          "id": "b2-u10-l1-e14",
+          "type": "wordCard",
+          "itemId": "un-constat"
+        },
+        {
+          "id": "b2-u10-l1-e15",
+          "type": "shadowing",
+          "french": "Un constat",
+          "itemId": "un-constat",
+          "audio": "assets/audio/b2/u10/un_constat.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e16",
+          "type": "wordCard",
+          "itemId": "une-partie"
+        },
+        {
+          "id": "b2-u10-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-expose"
+        },
+        {
+          "id": "b2-u10-l1-e18",
+          "type": "shadowing",
+          "french": "Un exposé",
+          "itemId": "un-expose",
+          "audio": "assets/audio/b2/u10/un_expose.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e19",
+          "type": "wordCard",
+          "itemId": "definir"
+        },
+        {
+          "id": "b2-u10-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "How will the talk go?",
+          "french": "Dans un premier temps, nous verrons les causes. Dans un deuxième temps, nous chercherons des solutions.",
+          "answer": "Causes, then solutions",
+          "options": [
+            "Only the causes",
+            "Solutions, then causes",
+            "Causes, then solutions"
+          ],
+          "itemId": "dans-un-premier-temps",
+          "audio": "assets/audio/b2/u10/dans_un_premier_temps_nous_verrons_les_causes_dans_un_deuxieme_temps.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Aborder": "To deal with",
+            "Se demander": "To wonder",
+            "De nos jours": "Nowadays",
+            "Un constat": "An observation",
+            "Définir": "To define"
+          }
+        },
+        {
+          "id": "b2-u10-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Le bonheur se mesure-t-il ?\" What is it, in an essay on happiness?",
+          "answer": "Une problématique",
+          "options": [
+            "Une conclusion",
+            "Une problématique",
+            "Une partie de cartes"
+          ],
+          "itemId": "une-problematique"
+        },
+        {
+          "id": "b2-u10-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he have to do for Friday?",
+          "french": "Pour vendredi, je dois faire un exposé de dix minutes sur les abeilles, devant toute la classe !",
+          "answer": "Speak to the class",
+          "options": [
+            "Speak to the class",
+            "Keep bees",
+            "Write a letter"
+          ],
+          "itemId": "un-expose",
+          "audio": "assets/audio/b2/u10/pour_vendredi_je_dois_faire_un_expose_de_dix_minutes_sur_les_abeilles.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Qu'est-ce que la liberté ? Mettons-nous d'accord sur le mot.\" What is the speaker doing?",
+          "answer": "Il définit un mot.",
+          "options": [
+            "Il conclut.",
+            "Il définit un mot.",
+            "Il raconte une histoire."
+          ],
+          "itemId": "definir"
+        },
+        {
+          "id": "b2-u10-l1-e25",
+          "type": "match",
+          "prompt": "Put the introduction in order. Match.",
+          "pairs": {
+            "D'abord": "un constat",
+            "Ensuite": "la problématique",
+            "Enfin": "l'annonce du plan"
+          },
+          "itemId": "un-constat"
+        },
+        {
+          "id": "b2-u10-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she wonder?",
+          "french": "Je me demande si les gens lisent encore le journal le matin.",
+          "answer": "If people still read papers",
+          "options": [
+            "If the paper is late",
+            "If people still read papers",
+            "If it's morning"
+          ],
+          "itemId": "se-demander",
+          "audio": "assets/audio/b2/u10/je_me_demande_si_les_gens_lisent_encore_le_journal_le_matin.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un exposé",
+            "Aborder",
+            "Définir",
+            "Se demander"
+          ],
+          "answer": "Un exposé",
+          "why": "The others are verbs.",
+          "itemId": "un-expose"
+        },
+        {
+          "id": "b2-u10-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Première partie : les avantages. Deuxième partie : les limites.\" How many parts are there?",
+          "answer": "Two",
+          "options": [
+            "Two",
+            "One",
+            "Three"
+          ],
+          "itemId": "une-partie"
+        },
+        {
+          "id": "b2-u10-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why does he lower his voice?",
+          "french": "La mort est un sujet dont on parle peu dans ma famille.",
+          "answer": "It's a delicate subject",
+          "options": [
+            "It's a secret plan",
+            "He's ill",
+            "It's a delicate subject"
+          ],
+          "itemId": "un-sujet",
+          "audio": "assets/audio/b2/u10/la_mort_est_un_sujet_dont_on_parle_peu_dans_ma_famille.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e30",
+          "type": "fillGap",
+          "prompt": "C'est un ___ dont on parle beaucoup en ce moment.",
+          "answer": "sujet",
+          "options": [
+            "sujet",
+            "constat",
+            "temps"
+          ],
+          "itemId": "un-sujet"
+        },
+        {
+          "id": "b2-u10-l1-e31",
+          "type": "buildSentence",
+          "english": "Nowadays, one may wonder if books are still useful.",
+          "tiles": [
+            "si",
+            "se",
+            "livres",
+            "nos",
+            "demander",
+            "encore",
+            "utiles",
+            "jours",
+            "sont",
+            "les",
+            "peut",
+            "on",
+            "de"
+          ],
+          "answer": "De nos jours, on peut se demander si les livres sont encore utiles.",
+          "alsoCorrect": [
+            "On peut se demander si les livres sont encore utiles de nos jours."
+          ],
+          "itemId": "de-nos-jours"
+        },
+        {
+          "id": "b2-u10-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Nous allons abordons deux questions.",
+          "answer": "Nous allons aborder deux questions.",
+          "options": [
+            "abordez",
+            "aborder",
+            "abordé"
+          ],
+          "why": "After allons, the verb stays whole: aborder.",
+          "itemId": "aborder"
+        },
+        {
+          "id": "b2-u10-l1-e33",
+          "type": "fillGap",
+          "prompt": "Partons d'un ___ : la moitié des salariés sont fatigués.",
+          "answer": "constat",
+          "options": [
+            "sujet",
+            "constat",
+            "exposé"
+          ],
+          "itemId": "un-constat"
+        },
+        {
+          "id": "b2-u10-l1-e34",
+          "type": "translate",
+          "english": "My talk has two parts.",
+          "answer": "Mon exposé a deux parties.",
+          "alsoCorrect": [
+            "Mon exposé comporte deux parties.",
+            "Mon exposé est en deux parties."
+          ],
+          "itemId": "une-partie"
+        },
+        {
+          "id": "b2-u10-l1-e35",
+          "type": "buildSentence",
+          "english": "To begin with, I am going to define what I mean by \"work\".",
+          "tiles": [
+            "un",
+            "premier",
+            "vais",
+            "»",
+            "j'entends",
+            "définir",
+            "ce",
+            "je",
+            "par",
+            "temps",
+            "que",
+            "«",
+            "dans",
+            "travail"
+          ],
+          "answer": "Dans un premier temps, je vais définir ce que j'entends par « travail ».",
+          "itemId": "definir"
+        },
+        {
+          "id": "b2-u10-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "On peut se demandé si c'est utile.",
+          "answer": "On peut se demander si c'est utile.",
+          "options": [
+            "demandez",
+            "demande",
+            "demander"
+          ],
+          "why": "After peut, the verb stays whole. It sounds the same.",
+          "itemId": "se-demander"
+        },
+        {
+          "id": "b2-u10-l1-e37",
+          "type": "fillGap",
+          "prompt": "Votre ___ doit être une vraie question.",
+          "answer": "problématique",
+          "options": [
+            "problématique",
+            "exposé",
+            "partie"
+          ],
+          "itemId": "une-problematique"
+        },
+        {
+          "id": "b2-u10-l1-e38",
+          "type": "buildSentence",
+          "english": "I'm giving a talk on the history of coffee.",
+          "tiles": [
+            "café",
+            "l'histoire",
+            "fais",
+            "sur",
+            "exposé",
+            "du",
+            "un",
+            "je"
+          ],
+          "answer": "Je fais un exposé sur l'histoire du café.",
+          "itemId": "un-expose"
+        },
+        {
+          "id": "b2-u10-l1-e39",
+          "type": "translate",
+          "english": "To begin with, let's look at the facts.",
+          "answer": "Dans un premier temps, voyons les faits.",
+          "alsoCorrect": [
+            "Dans un premier temps, regardons les faits."
+          ],
+          "itemId": "dans-un-premier-temps"
+        },
+        {
+          "id": "b2-u10-l1-e40",
+          "type": "dictation",
+          "answer": "De nos jours, le sujet divise.",
+          "itemId": "de-nos-jours",
+          "audio": "assets/audio/b2/u10/de_nos_jours_le_sujet_divise.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais aborder un sujet délicat.",
+          "itemId": "un-sujet",
+          "audio": "assets/audio/b2/u10/je_voudrais_aborder_un_sujet_delicat.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e42",
+          "type": "sayIt",
+          "english": "One may wonder why.",
+          "answer": "On peut se demander pourquoi.",
+          "itemId": "se-demander"
+        },
+        {
+          "id": "b2-u10-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La deuxième partie est plus courte que la première.",
+          "itemId": "une-partie",
+          "audio": "assets/audio/b2/u10/la_deuxieme_partie_est_plus_courte_que_la_premiere.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e44",
+          "type": "sayIt",
+          "english": "Let's start from a simple observation.",
+          "answer": "Partons d'un constat simple.",
+          "alsoCorrect": [
+            "Partons d'un simple constat."
+          ],
+          "itemId": "un-constat"
+        },
+        {
+          "id": "b2-u10-l1-e45",
+          "type": "sayIt",
+          "english": "We're going to deal with three points. (use nous)",
+          "answer": "Nous allons aborder trois points.",
+          "itemId": "aborder"
+        },
+        {
+          "id": "b2-u10-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Une bonne problématique tient en une phrase.",
+          "itemId": "une-problematique",
+          "audio": "assets/audio/b2/u10/une_bonne_problematique_tient_en_une_phrase.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e47",
+          "type": "sayIt",
+          "english": "Nowadays, everything goes fast.",
+          "answer": "De nos jours, tout va vite.",
+          "alsoCorrect": [
+            "Tout va vite de nos jours."
+          ],
+          "itemId": "de-nos-jours"
+        },
+        {
+          "id": "b2-u10-l1-e48",
+          "type": "sayIt",
+          "english": "Introduce a talk on a subject you love: an observation, a question, and a plan.",
+          "answer": "Partons d'un constat… On peut se demander si… Dans un premier temps, …",
+          "itemId": "un-expose"
+        },
+        {
+          "id": "b2-u10-l1-e49",
+          "type": "dictation",
+          "answer": "Il faut d'abord définir le sujet.",
+          "itemId": "definir",
+          "audio": "assets/audio/b2/u10/il_faut_dabord_definir_le_sujet.mp3"
+        },
+        {
+          "id": "b2-u10-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il m'a abordé dans la rue pour me demander l'heure.\" What did the stranger do?",
+          "answer": "Came up and spoke",
+          "options": [
+            "Came up and spoke",
+            "Ran away",
+            "Sold a watch"
+          ],
+          "itemId": "aborder"
+        },
+        {
+          "id": "b2-u10-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un sujet": "A subject",
+            "Une problématique": "A central question",
+            "Dans un premier temps": "First, to begin with",
+            "Se demander": "To wonder",
+            "Un constat": "An observation",
+            "Une partie": "A part",
+            "Un exposé": "A talk",
+            "Définir": "To define"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l2",
+      "title": "One hand, other hand",
+      "topic": "Ordering ideas",
+      "outcome": "You can link ideas logically and answer objections.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "dune-part",
+          "type": "phrase",
+          "french": "D'une part…, d'autre part…",
+          "english": "On the one hand…, on the other hand…",
+          "pronunciation": "dewn PAR doh-truh PAR",
+          "audio": "assets/audio/b2/u10/dune_part_dautre_part.mp3",
+          "note": "More formal than d'un côté, de l'autre.",
+          "exampleFrench": "D'une part, c'est utile ; d'autre part, c'est juste.",
+          "exampleEnglish": "On the one hand, it's useful; on the other, it's fair."
+        },
+        {
+          "id": "or",
+          "type": "word",
+          "french": "Or",
+          "english": "Yet / But as it happens",
+          "pronunciation": "OR",
+          "audio": "assets/audio/b2/u10/or.mp3",
+          "note": "Nothing to do with gold! It brings in a fact that changes things.",
+          "exampleFrench": "Il devait venir. Or, il était malade.",
+          "exampleEnglish": "He was meant to come. As it happens, he was ill."
+        },
+        {
+          "id": "ainsi",
+          "type": "word",
+          "french": "Ainsi",
+          "english": "Thus / In this way",
+          "pronunciation": "an-SEE",
+          "audio": "assets/audio/b2/u10/ainsi.mp3",
+          "note": "A result, or an example. Ainsi que, which you know, is \"as well as\".",
+          "exampleFrench": "Ainsi, tout le monde y gagne.",
+          "exampleEnglish": "In this way, everyone wins."
+        },
+        {
+          "id": "de-plus",
+          "type": "phrase",
+          "french": "De plus",
+          "english": "Moreover",
+          "pronunciation": "duh PLEWSS",
+          "audio": "assets/audio/b2/u10/de_plus.mp3",
+          "note": "Say the s. In speech: en plus.",
+          "exampleFrench": "C'est loin. De plus, c'est cher.",
+          "exampleEnglish": "It's far. Moreover, it's expensive."
+        },
+        {
+          "id": "en-revanche",
+          "type": "phrase",
+          "french": "En revanche",
+          "english": "By contrast / On the other hand",
+          "pronunciation": "ahn ruh-VAHNSH",
+          "audio": "assets/audio/b2/u10/en_revanche.mp3",
+          "note": "The careful par contre.",
+          "exampleFrench": "Il parle peu. En revanche, il écoute.",
+          "exampleEnglish": "He doesn't say much. On the other hand, he listens."
+        },
+        {
+          "id": "non-seulement",
+          "type": "phrase",
+          "french": "Non seulement…, mais aussi…",
+          "english": "Not only…, but also…",
+          "pronunciation": "nohn suhl-MAHN meh oh-SEE",
+          "audio": "assets/audio/b2/u10/non_seulement_mais_aussi.mp3",
+          "note": "Two points, and the second is the stronger.",
+          "exampleFrench": "Non seulement il chante, mais il danse aussi.",
+          "exampleEnglish": "Not only does he sing, but he dances too."
+        },
+        {
+          "id": "par-consequent",
+          "type": "phrase",
+          "french": "Par conséquent",
+          "english": "Consequently",
+          "pronunciation": "par kohn-say-KAHN",
+          "audio": "assets/audio/b2/u10/par_consequent.mp3",
+          "note": "The formal donc.",
+          "exampleFrench": "Il est absent. Par conséquent, on annule.",
+          "exampleEnglish": "He's absent. Consequently, we're cancelling."
+        },
+        {
+          "id": "soit-soit",
+          "type": "phrase",
+          "french": "Soit…, soit…",
+          "english": "Either…, or…",
+          "pronunciation": "SWAH SWAH",
+          "audio": "assets/audio/b2/u10/soit_soit.mp3",
+          "note": "Also ou bien…, ou bien…",
+          "exampleFrench": "Soit tu viens, soit tu restes.",
+          "exampleEnglish": "Either you come, or you stay."
+        },
+        {
+          "id": "une-objection",
+          "type": "word",
+          "french": "Une objection",
+          "english": "An objection",
+          "pronunciation": "ewn nob-zhek-SYOHN",
+          "audio": "assets/audio/b2/u10/une_objection.mp3",
+          "note": "Think of it before your listeners do.",
+          "exampleFrench": "Je m'attends à une objection.",
+          "exampleEnglish": "I'm expecting an objection."
+        },
+        {
+          "id": "distinguer",
+          "type": "word",
+          "french": "Distinguer",
+          "english": "To distinguish",
+          "verb": "distinguer",
+          "pronunciation": "dees-tan-GAY",
+          "audio": "assets/audio/b2/u10/distinguer.mp3",
+          "note": "Je distingue deux cas. Un homme distingué is an elegant one.",
+          "exampleFrench": "Il faut distinguer deux cas.",
+          "exampleEnglish": "Two cases must be distinguished."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u10-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Aborder": "To deal with",
+            "Se demander": "To wonder",
+            "Un constat": "An observation",
+            "Définir": "To define",
+            "Une problématique": "A central question",
+            "Assumer": "To take responsibility for"
+          }
+        },
+        {
+          "id": "b2-u10-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will the second part be about?",
+          "french": "Ma première partie portera sur les écoles, et la seconde sur les familles.",
+          "answer": "Families",
+          "options": [
+            "Schools",
+            "Money",
+            "Families"
+          ],
+          "itemId": "une-partie",
+          "audio": "assets/audio/b2/u10/ma_premiere_partie_portera_sur_les_ecoles_et_la_seconde_sur_les.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Dans un premier temp, voyons les chiffres.",
+          "answer": "Dans un premier temps, voyons les chiffres.",
+          "options": [
+            "tant",
+            "tente",
+            "temps"
+          ],
+          "why": "Temps always ends in -ps. It sounds the same.",
+          "itemId": "dans-un-premier-temps"
+        },
+        {
+          "id": "b2-u10-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il devait parler à neuf heures. Or, à neuf heures, il dormait.\" What does \"or\" introduce?",
+          "answer": "A fact that spoils the plan",
+          "options": [
+            "A fact that spoils the plan",
+            "A second choice",
+            "A piece of gold"
+          ],
+          "itemId": "or"
+        },
+        {
+          "id": "b2-u10-l2-e5",
+          "type": "wordCard",
+          "itemId": "dune-part"
+        },
+        {
+          "id": "b2-u10-l2-e6",
+          "type": "shadowing",
+          "french": "D'une part…, d'autre part…",
+          "itemId": "dune-part",
+          "audio": "assets/audio/b2/u10/dune_part_dautre_part.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e7",
+          "type": "wordCard",
+          "itemId": "or"
+        },
+        {
+          "id": "b2-u10-l2-e8",
+          "type": "wordCard",
+          "itemId": "ainsi"
+        },
+        {
+          "id": "b2-u10-l2-e9",
+          "type": "shadowing",
+          "french": "Ainsi",
+          "itemId": "ainsi",
+          "audio": "assets/audio/b2/u10/ainsi.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e10",
+          "type": "wordCard",
+          "itemId": "de-plus"
+        },
+        {
+          "id": "b2-u10-l2-e11",
+          "type": "wordCard",
+          "itemId": "en-revanche"
+        },
+        {
+          "id": "b2-u10-l2-e12",
+          "type": "shadowing",
+          "french": "En revanche",
+          "itemId": "en-revanche",
+          "audio": "assets/audio/b2/u10/en_revanche.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e13",
+          "type": "wordCard",
+          "itemId": "non-seulement"
+        },
+        {
+          "id": "b2-u10-l2-e14",
+          "type": "wordCard",
+          "itemId": "par-consequent"
+        },
+        {
+          "id": "b2-u10-l2-e15",
+          "type": "shadowing",
+          "french": "Par conséquent",
+          "itemId": "par-consequent",
+          "audio": "assets/audio/b2/u10/par_consequent.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e16",
+          "type": "wordCard",
+          "itemId": "soit-soit"
+        },
+        {
+          "id": "b2-u10-l2-e17",
+          "type": "wordCard",
+          "itemId": "une-objection"
+        },
+        {
+          "id": "b2-u10-l2-e18",
+          "type": "shadowing",
+          "french": "Une objection",
+          "itemId": "une-objection",
+          "audio": "assets/audio/b2/u10/une_objection.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e19",
+          "type": "wordCard",
+          "itemId": "distinguer"
+        },
+        {
+          "id": "b2-u10-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she like about the job?",
+          "french": "Non seulement le travail est intéressant, mais l'équipe est aussi très drôle.",
+          "answer": "The work and the team",
+          "options": [
+            "The work and the team",
+            "Only the pay",
+            "Only the work"
+          ],
+          "itemId": "non-seulement",
+          "audio": "assets/audio/b2/u10/non_seulement_le_travail_est_interessant_mais_lequipe_est_aussi_tres.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Or": "Yet, as it happens",
+            "De plus": "Moreover",
+            "Par conséquent": "Consequently",
+            "En revanche": "By contrast",
+            "Distinguer": "To distinguish"
+          }
+        },
+        {
+          "id": "b2-u10-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Soit on part maintenant, soit on dort ici.\" How many choices are there?",
+          "answer": "Two",
+          "options": [
+            "One",
+            "Three",
+            "Two"
+          ],
+          "itemId": "soit-soit"
+        },
+        {
+          "id": "b2-u10-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does he expect from the jury?",
+          "french": "Je m'attends à une objection sur le coût, alors j'ai préparé tous les chiffres.",
+          "answer": "A question about money",
+          "options": [
+            "Applause",
+            "A question about money",
+            "A long silence"
+          ],
+          "itemId": "une-objection",
+          "audio": "assets/audio/b2/u10/je_mattends_a_une_objection_sur_le_cout_alors_jai_prepare_tous_les.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"D'une part, l'air est meilleur…\" What must come later?",
+          "answer": "D'autre part",
+          "options": [
+            "D'autre part",
+            "Par conséquent",
+            "Or"
+          ],
+          "itemId": "dune-part"
+        },
+        {
+          "id": "b2-u10-l2-e25",
+          "type": "match",
+          "prompt": "Everyday or formal? Match the pairs.",
+          "pairs": {
+            "Donc": "par conséquent",
+            "Par contre": "en revanche",
+            "En plus": "de plus",
+            "Comme ça": "ainsi"
+          },
+          "itemId": "ainsi"
+        },
+        {
+          "id": "b2-u10-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor explain?",
+          "french": "Il faut distinguer la fatigue normale et la vraie maladie. La première passe en dormant.",
+          "answer": "Two kinds of tiredness",
+          "options": [
+            "Two kinds of tiredness",
+            "Two hospitals",
+            "Two patients"
+          ],
+          "itemId": "distinguer",
+          "audio": "assets/audio/b2/u10/il_faut_distinguer_la_fatigue_normale_et_la_vraie_maladie_la_premiere.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "De plus",
+            "Ainsi",
+            "Une objection",
+            "Or"
+          ],
+          "answer": "Une objection",
+          "why": "The others link ideas.",
+          "itemId": "de-plus"
+        },
+        {
+          "id": "b2-u10-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "He's bad at maths and excellent at drawing. Which link fits?",
+          "answer": "Il est nul en maths ; en revanche, il dessine très bien.",
+          "options": [
+            "Il est nul en maths ; par conséquent, il dessine très bien.",
+            "Il est nul en maths ; soit il dessine très bien.",
+            "Il est nul en maths ; en revanche, il dessine très bien."
+          ],
+          "itemId": "en-revanche"
+        },
+        {
+          "id": "b2-u10-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is the shop closed?",
+          "french": "La patronne attend un bébé. Par conséquent, le magasin restera fermé jusqu'en septembre.",
+          "answer": "She's having a baby",
+          "options": [
+            "She's having a baby",
+            "She sold it",
+            "She's on holiday"
+          ],
+          "itemId": "par-consequent",
+          "audio": "assets/audio/b2/u10/la_patronne_attend_un_bebe_par_consequent_le_magasin_restera_ferme.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e30",
+          "type": "fillGap",
+          "prompt": "___ seulement c'est beau, mais c'est utile.",
+          "answer": "Non",
+          "options": [
+            "Ne",
+            "Pas",
+            "Non"
+          ],
+          "itemId": "non-seulement"
+        },
+        {
+          "id": "b2-u10-l2-e31",
+          "type": "buildSentence",
+          "english": "On the one hand, it saves time; on the other hand, it costs less.",
+          "tiles": [
+            "ça",
+            "temps",
+            "cher",
+            "gagner",
+            "du",
+            "coûte",
+            "d'autre",
+            "part",
+            "d'une",
+            "part",
+            "moins",
+            "ça",
+            "fait"
+          ],
+          "answer": "D'une part, ça fait gagner du temps ; d'autre part, ça coûte moins cher.",
+          "alsoCorrect": [
+            "D'une part, ça coûte moins cher ; d'autre part, ça fait gagner du temps."
+          ],
+          "itemId": "dune-part"
+        },
+        {
+          "id": "b2-u10-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il faut distingué deux périodes.",
+          "answer": "Il faut distinguer deux périodes.",
+          "options": [
+            "distingue",
+            "distinguez",
+            "distinguer"
+          ],
+          "why": "After il faut, the verb stays whole. It sounds the same.",
+          "itemId": "distinguer"
+        },
+        {
+          "id": "b2-u10-l2-e33",
+          "type": "fillGap",
+          "prompt": "Tout le monde pense que c'est facile. ___, c'est tout le contraire.",
+          "answer": "Or",
+          "options": [
+            "Or",
+            "De plus",
+            "Ainsi"
+          ],
+          "itemId": "or"
+        },
+        {
+          "id": "b2-u10-l2-e34",
+          "type": "translate",
+          "english": "Either you come, or you stay. (to a friend)",
+          "answer": "Soit tu viens, soit tu restes.",
+          "alsoCorrect": [
+            "Ou tu viens, ou tu restes.",
+            "Ou bien tu viens, ou bien tu restes."
+          ],
+          "itemId": "soit-soit"
+        },
+        {
+          "id": "b2-u10-l2-e35",
+          "type": "buildSentence",
+          "english": "We have less money; consequently, we must choose. (use nous)",
+          "tiles": [
+            "nous",
+            "moins",
+            "nous",
+            "conséquent",
+            "avons",
+            "par",
+            "d'argent",
+            "devons",
+            "choisir"
+          ],
+          "answer": "Nous avons moins d'argent ; par conséquent, nous devons choisir.",
+          "itemId": "par-consequent"
+        },
+        {
+          "id": "b2-u10-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "D'une part, c'est simple ; d'autre par, c'est gratuit.",
+          "answer": "D'une part, c'est simple ; d'autre part, c'est gratuit.",
+          "options": [
+            "part",
+            "pars",
+            "peur"
+          ],
+          "why": "Written part, with a silent t.",
+          "itemId": "dune-part"
+        },
+        {
+          "id": "b2-u10-l2-e37",
+          "type": "fillGap",
+          "prompt": "Chacun donne un peu. ___, personne n'est oublié.",
+          "answer": "Ainsi",
+          "options": [
+            "Soit",
+            "Or",
+            "Ainsi"
+          ],
+          "itemId": "ainsi"
+        },
+        {
+          "id": "b2-u10-l2-e38",
+          "type": "buildSentence",
+          "english": "I understand your objection, but I don't share it. (polite)",
+          "tiles": [
+            "partage",
+            "pas",
+            "objection",
+            "mais",
+            "ne",
+            "je",
+            "votre",
+            "comprends",
+            "la",
+            "je"
+          ],
+          "answer": "Je comprends votre objection, mais je ne la partage pas.",
+          "itemId": "une-objection"
+        },
+        {
+          "id": "b2-u10-l2-e39",
+          "type": "translate",
+          "english": "It's far. Moreover, it's expensive.",
+          "answer": "C'est loin. De plus, c'est cher.",
+          "alsoCorrect": [
+            "C'est loin. En plus, c'est cher."
+          ],
+          "itemId": "de-plus"
+        },
+        {
+          "id": "b2-u10-l2-e40",
+          "type": "dictation",
+          "answer": "Elle ne chante pas ; en revanche, elle danse.",
+          "itemId": "en-revanche",
+          "audio": "assets/audio/b2/u10/elle_ne_chante_pas_en_revanche_elle_danse.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Or, personne n'avait posé la question.",
+          "itemId": "or",
+          "audio": "assets/audio/b2/u10/or_personne_navait_pose_la_question.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e42",
+          "type": "sayIt",
+          "english": "I'm expecting an objection.",
+          "answer": "Je m'attends à une objection.",
+          "itemId": "une-objection"
+        },
+        {
+          "id": "b2-u10-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ainsi, chacun peut choisir ses horaires.",
+          "itemId": "ainsi",
+          "audio": "assets/audio/b2/u10/ainsi_chacun_peut_choisir_ses_horaires.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e44",
+          "type": "sayIt",
+          "english": "Two cases must be distinguished. (use il faut)",
+          "answer": "Il faut distinguer deux cas.",
+          "itemId": "distinguer"
+        },
+        {
+          "id": "b2-u10-l2-e45",
+          "type": "sayIt",
+          "english": "Not only does he sing, but he dances too.",
+          "answer": "Non seulement il chante, mais il danse aussi.",
+          "alsoCorrect": [
+            "Non seulement il chante, mais aussi il danse."
+          ],
+          "itemId": "non-seulement"
+        },
+        {
+          "id": "b2-u10-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "De plus, cette mesure ne coûte rien.",
+          "itemId": "de-plus",
+          "audio": "assets/audio/b2/u10/de_plus_cette_mesure_ne_coute_rien.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e47",
+          "type": "sayIt",
+          "english": "He doesn't say much. On the other hand, he listens.",
+          "answer": "Il parle peu. En revanche, il écoute.",
+          "alsoCorrect": [
+            "Il ne parle pas beaucoup. En revanche, il écoute."
+          ],
+          "itemId": "en-revanche"
+        },
+        {
+          "id": "b2-u10-l2-e48",
+          "type": "sayIt",
+          "english": "Town or country? Give one argument for each side, an objection, and your answer.",
+          "answer": "D'une part… D'autre part… On pourrait dire que… Or, …",
+          "itemId": "soit-soit"
+        },
+        {
+          "id": "b2-u10-l2-e49",
+          "type": "dictation",
+          "answer": "Il pleut ; par conséquent, on reste ici.",
+          "itemId": "par-consequent",
+          "audio": "assets/audio/b2/u10/il_pleut_par_consequent_on_reste_ici.mp3"
+        },
+        {
+          "id": "b2-u10-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Mon mari est distingué.\" What is he?",
+          "answer": "Elegant",
+          "options": [
+            "Different every day",
+            "Elegant",
+            "Far away"
+          ],
+          "itemId": "distinguer"
+        },
+        {
+          "id": "b2-u10-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "D'une part…, d'autre part…": "On the one hand…, on the other…",
+            "Or": "Yet, as it happens",
+            "Ainsi": "Thus, in this way",
+            "Non seulement…, mais aussi…": "Not only…, but also…",
+            "Par conséquent": "Consequently",
+            "Soit…, soit…": "Either…, or…",
+            "Une objection": "An objection",
+            "De plus": "Moreover"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l3",
+      "title": "For example",
+      "topic": "Illustrating",
+      "outcome": "You can support an idea with examples, figures and quotations.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "illustrer",
+          "type": "word",
+          "french": "Illustrer",
+          "english": "To illustrate",
+          "verb": "illustrer",
+          "pronunciation": "ee-lews-TRAY",
+          "audio": "assets/audio/b2/u10/illustrer.mp3",
+          "note": "With an example or with pictures.",
+          "exampleFrench": "Cet exemple illustre mon idée.",
+          "exampleEnglish": "This example illustrates my idea."
+        },
+        {
+          "id": "prenons-lexemple",
+          "type": "phrase",
+          "french": "Prenons l'exemple de",
+          "english": "Let's take the example of",
+          "verb": "prendre",
+          "pronunciation": "pruh-nohn leg-ZAHN-pluh duh",
+          "audio": "assets/audio/b2/u10/prenons_lexemple_de.mp3",
+          "note": "One good example beats three weak ones.",
+          "exampleFrench": "Prenons l'exemple de la Belgique.",
+          "exampleEnglish": "Let's take the example of Belgium."
+        },
+        {
+          "id": "une-citation",
+          "type": "word",
+          "french": "Une citation",
+          "english": "A quotation",
+          "pronunciation": "ewn see-ta-SYOHN",
+          "audio": "assets/audio/b2/u10/une_citation.mp3",
+          "note": "The verb is citer: comme disait ma grand-mère…",
+          "exampleFrench": "J'ai choisi une citation de Camus.",
+          "exampleEnglish": "I chose a quotation from Camus."
+        },
+        {
+          "id": "demontrer",
+          "type": "word",
+          "french": "Démontrer",
+          "english": "To demonstrate / To show clearly",
+          "verb": "démontrer",
+          "pronunciation": "day-mohn-TRAY",
+          "audio": "assets/audio/b2/u10/demontrer.mp3",
+          "note": "Stronger than montrer. Not manifester, in the street!",
+          "exampleFrench": "Cela démontre que c'est possible.",
+          "exampleEnglish": "This shows clearly that it's possible."
+        },
+        {
+          "id": "notamment",
+          "type": "word",
+          "french": "Notamment",
+          "english": "In particular / Notably",
+          "pronunciation": "no-ta-MAHN",
+          "audio": "assets/audio/b2/u10/notamment.mp3",
+          "note": "Before one or two examples from a longer list.",
+          "exampleFrench": "Il aime les fruits, notamment les mangues.",
+          "exampleEnglish": "He likes fruit, mangoes in particular."
+        },
+        {
+          "id": "un-aspect",
+          "type": "word",
+          "french": "Un aspect",
+          "english": "An aspect",
+          "pronunciation": "uhn nas-PEH",
+          "audio": "assets/audio/b2/u10/un_aspect.mp3",
+          "note": "The c and the t are silent.",
+          "exampleFrench": "C'est un aspect important du problème.",
+          "exampleEnglish": "It's an important aspect of the problem."
+        },
+        {
+          "id": "quant-a",
+          "type": "phrase",
+          "french": "Quant à",
+          "english": "As for",
+          "pronunciation": "kahn-TAH",
+          "audio": "assets/audio/b2/u10/quant_a.mp3",
+          "note": "With a t, unlike quand. Quant à moi: as for me.",
+          "exampleFrench": "Quant à moi, je reste.",
+          "exampleEnglish": "As for me, I'm staying."
+        },
+        {
+          "id": "il-sagit-de",
+          "type": "word",
+          "french": "Il s'agit de",
+          "english": "It's about / It's a matter of",
+          "verb": "s'agir",
+          "pronunciation": "eel sa-ZHEE duh",
+          "audio": "assets/audio/b2/u10/il_sagit_de.mp3",
+          "note": "Always il, never anything else in front.",
+          "exampleFrench": "Il s'agit d'un problème de temps.",
+          "exampleEnglish": "It's a matter of time."
+        },
+        {
+          "id": "une-tendance",
+          "type": "word",
+          "french": "Une tendance",
+          "english": "A trend / A tendency",
+          "pronunciation": "ewn tahn-DAHNSS",
+          "audio": "assets/audio/b2/u10/une_tendance.mp3",
+          "note": "Avoir tendance à: to tend to.",
+          "exampleFrench": "La tendance est à la hausse.",
+          "exampleEnglish": "The trend is upwards."
+        },
+        {
+          "id": "frequent",
+          "type": "word",
+          "french": "Fréquent",
+          "english": "Common / Frequent",
+          "pronunciation": "fray-KAHN",
+          "audio": "assets/audio/b2/u10/frequent.mp3",
+          "note": "The adverb: fréquemment. The opposite: rare.",
+          "exampleFrench": "C'est une erreur fréquente.",
+          "exampleEnglish": "It's a common mistake."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u10-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Or": "Yet, as it happens",
+            "Ainsi": "Thus, in this way",
+            "Par conséquent": "Consequently",
+            "En revanche": "By contrast",
+            "Une objection": "An objection",
+            "Un exposé": "A talk"
+          }
+        },
+        {
+          "id": "b2-u10-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What are the two choices?",
+          "french": "Soit nous réduisons le temps de travail, soit nous augmentons les salaires. On ne peut pas faire les deux.",
+          "answer": "Less work or more pay",
+          "options": [
+            "Less pay or more work",
+            "Less work or more pay",
+            "Both at once"
+          ],
+          "itemId": "soit-soit",
+          "audio": "assets/audio/b2/u10/soit_nous_reduisons_le_temps_de_travail_soit_nous_augmentons_les.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e3",
+          "type": "fillGap",
+          "prompt": "Non ___ c'est dangereux, mais c'est interdit.",
+          "answer": "seulement",
+          "options": [
+            "jamais",
+            "plus",
+            "seulement"
+          ],
+          "itemId": "non-seulement"
+        },
+        {
+          "id": "b2-u10-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Prenons l'exemple de l'Islande, où l'on a essayé.\" What is Iceland here?",
+          "answer": "An example",
+          "options": [
+            "An objection",
+            "A holiday",
+            "An example"
+          ],
+          "itemId": "prenons-lexemple"
+        },
+        {
+          "id": "b2-u10-l3-e5",
+          "type": "wordCard",
+          "itemId": "illustrer"
+        },
+        {
+          "id": "b2-u10-l3-e6",
+          "type": "shadowing",
+          "french": "Illustrer",
+          "itemId": "illustrer",
+          "audio": "assets/audio/b2/u10/illustrer.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e7",
+          "type": "wordCard",
+          "itemId": "prenons-lexemple"
+        },
+        {
+          "id": "b2-u10-l3-e8",
+          "type": "wordCard",
+          "itemId": "une-citation"
+        },
+        {
+          "id": "b2-u10-l3-e9",
+          "type": "shadowing",
+          "french": "Une citation",
+          "itemId": "une-citation",
+          "audio": "assets/audio/b2/u10/une_citation.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e10",
+          "type": "wordCard",
+          "itemId": "demontrer"
+        },
+        {
+          "id": "b2-u10-l3-e11",
+          "type": "wordCard",
+          "itemId": "notamment"
+        },
+        {
+          "id": "b2-u10-l3-e12",
+          "type": "shadowing",
+          "french": "Notamment",
+          "itemId": "notamment",
+          "audio": "assets/audio/b2/u10/notamment.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e13",
+          "type": "wordCard",
+          "itemId": "un-aspect"
+        },
+        {
+          "id": "b2-u10-l3-e14",
+          "type": "wordCard",
+          "itemId": "quant-a"
+        },
+        {
+          "id": "b2-u10-l3-e15",
+          "type": "shadowing",
+          "french": "Quant à",
+          "itemId": "quant-a",
+          "audio": "assets/audio/b2/u10/quant_a.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e16",
+          "type": "wordCard",
+          "itemId": "il-sagit-de"
+        },
+        {
+          "id": "b2-u10-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-tendance"
+        },
+        {
+          "id": "b2-u10-l3-e18",
+          "type": "shadowing",
+          "french": "Une tendance",
+          "itemId": "une-tendance",
+          "audio": "assets/audio/b2/u10/une_tendance.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e19",
+          "type": "wordCard",
+          "itemId": "frequent"
+        },
+        {
+          "id": "b2-u10-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which fruit does she talk about?",
+          "french": "Beaucoup de fruits viennent de loin, notamment les bananes et les ananas.",
+          "answer": "Bananas and pineapples",
+          "options": [
+            "Bananas and pineapples",
+            "Apples and pears",
+            "All fruit equally"
+          ],
+          "itemId": "notamment",
+          "audio": "assets/audio/b2/u10/beaucoup_de_fruits_viennent_de_loin_notamment_les_bananes_et_les.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Prenons l'exemple de": "Let's take the example of",
+            "Démontrer": "To show clearly",
+            "Quant à": "As for",
+            "Une tendance": "A trend",
+            "Fréquent": "Common, frequent"
+          }
+        },
+        {
+          "id": "b2-u10-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "« Je pense, donc je suis. » What is it, in an essay?",
+          "answer": "Une citation",
+          "options": [
+            "Une tendance",
+            "Une citation",
+            "Une objection"
+          ],
+          "itemId": "une-citation"
+        },
+        {
+          "id": "b2-u10-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the question about?",
+          "french": "Il ne s'agit pas d'argent, il s'agit de respect.",
+          "answer": "Respect",
+          "options": [
+            "Money",
+            "Time",
+            "Respect"
+          ],
+          "itemId": "il-sagit-de",
+          "audio": "assets/audio/b2/u10/il_ne_sagit_pas_dargent_il_sagit_de_respect.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "A story about one village helps everyone understand your idea. What does it do?",
+          "answer": "Elle illustre votre idée.",
+          "options": [
+            "Elle illustre votre idée.",
+            "Elle contredit votre idée.",
+            "Elle abandonne votre idée."
+          ],
+          "itemId": "illustrer"
+        },
+        {
+          "id": "b2-u10-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Fréquent": "rare",
+            "Une tendance générale": "un cas unique",
+            "Démontrer": "dire sans preuve",
+            "Notamment": "sans exemple"
+          },
+          "itemId": "frequent"
+        },
+        {
+          "id": "b2-u10-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What do people do more and more?",
+          "french": "La tendance est claire : les jeunes achètent moins de voitures et louent davantage.",
+          "answer": "Rent instead of buying",
+          "options": [
+            "Buy more cars",
+            "Stop travelling",
+            "Rent instead of buying"
+          ],
+          "itemId": "une-tendance",
+          "audio": "assets/audio/b2/u10/la_tendance_est_claire_les_jeunes_achetent_moins_de_voitures_et.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Illustrer",
+            "Un aspect",
+            "Démontrer",
+            "Définir"
+          ],
+          "answer": "Un aspect",
+          "why": "The others are verbs.",
+          "itemId": "un-aspect"
+        },
+        {
+          "id": "b2-u10-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Quant à Louise, elle n'a rien dit.\" Who are we talking about now?",
+          "answer": "Louise",
+          "options": [
+            "Everybody",
+            "Louise",
+            "Someone else"
+          ],
+          "itemId": "quant-a"
+        },
+        {
+          "id": "b2-u10-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the experiment show?",
+          "french": "L'expérience de 2015 démontre que les salariés reposés font moins d'erreurs.",
+          "answer": "Rested people make fewer mistakes",
+          "options": [
+            "Nothing clear",
+            "Tired people work faster",
+            "Rested people make fewer mistakes"
+          ],
+          "itemId": "demontrer",
+          "audio": "assets/audio/b2/u10/lexperience_de_2015_demontre_que_les_salaries_reposes_font_moins.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e30",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ mon propos par un exemple.",
+          "answer": "illustrer",
+          "options": [
+            "illustré",
+            "illustrer",
+            "distinguer"
+          ],
+          "itemId": "illustrer"
+        },
+        {
+          "id": "b2-u10-l3-e31",
+          "type": "buildSentence",
+          "english": "Let's take the example of a nurse who works at night.",
+          "tiles": [
+            "la",
+            "qui",
+            "nuit",
+            "l'exemple",
+            "infirmière",
+            "d'une",
+            "travaille",
+            "prenons"
+          ],
+          "answer": "Prenons l'exemple d'une infirmière qui travaille la nuit.",
+          "itemId": "prenons-lexemple"
+        },
+        {
+          "id": "b2-u10-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Quand à moi, je ne suis pas d'accord.",
+          "answer": "Quant à moi, je ne suis pas d'accord.",
+          "options": [
+            "Qu'en",
+            "Quant",
+            "Camp"
+          ],
+          "why": "As for: quant à, with a t.",
+          "itemId": "quant-a"
+        },
+        {
+          "id": "b2-u10-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il ___ d'un problème que tout le monde connaît.",
+          "answer": "s'agit",
+          "options": [
+            "s'agit",
+            "s'illustre",
+            "se passe"
+          ],
+          "itemId": "il-sagit-de"
+        },
+        {
+          "id": "b2-u10-l3-e34",
+          "type": "translate",
+          "english": "It's a common mistake.",
+          "answer": "C'est une erreur fréquente.",
+          "itemId": "frequent"
+        },
+        {
+          "id": "b2-u10-l3-e35",
+          "type": "buildSentence",
+          "english": "This study clearly shows that sleep is an essential aspect of health. (use démontrer)",
+          "tiles": [
+            "démontre",
+            "est",
+            "étude",
+            "aspect",
+            "de",
+            "un",
+            "santé",
+            "le",
+            "essentiel",
+            "que",
+            "la",
+            "sommeil",
+            "cette"
+          ],
+          "answer": "Cette étude démontre que le sommeil est un aspect essentiel de la santé.",
+          "itemId": "un-aspect"
+        },
+        {
+          "id": "b2-u10-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ces chiffres démontre le contraire.",
+          "answer": "Ces chiffres démontrent le contraire.",
+          "options": [
+            "démontres",
+            "démontrer",
+            "démontrent"
+          ],
+          "why": "Several figures: ils démontrent. It sounds the same.",
+          "itemId": "demontrer"
+        },
+        {
+          "id": "b2-u10-l3-e37",
+          "type": "fillGap",
+          "prompt": "Les prix augmentent, ___ ceux de l'énergie.",
+          "answer": "notamment",
+          "options": [
+            "notamment",
+            "quant",
+            "ainsi"
+          ],
+          "itemId": "notamment"
+        },
+        {
+          "id": "b2-u10-l3-e38",
+          "type": "buildSentence",
+          "english": "I would like to finish with a quotation from my grandmother.",
+          "tiles": [
+            "ma",
+            "de",
+            "grand-mère",
+            "voudrais",
+            "une",
+            "par",
+            "terminer",
+            "citation",
+            "je"
+          ],
+          "answer": "Je voudrais terminer par une citation de ma grand-mère.",
+          "itemId": "une-citation"
+        },
+        {
+          "id": "b2-u10-l3-e39",
+          "type": "translate",
+          "english": "The trend is upwards. (use hausse)",
+          "answer": "La tendance est à la hausse.",
+          "itemId": "une-tendance"
+        },
+        {
+          "id": "b2-u10-l3-e40",
+          "type": "dictation",
+          "answer": "Ce problème est fréquent, notamment en ville.",
+          "itemId": "frequent",
+          "audio": "assets/audio/b2/u10/ce_probleme_est_frequent_notamment_en_ville.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il s'agit d'une tendance récente.",
+          "itemId": "une-tendance",
+          "audio": "assets/audio/b2/u10/il_sagit_dune_tendance_recente.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e42",
+          "type": "sayIt",
+          "english": "As for me, I'm staying.",
+          "answer": "Quant à moi, je reste.",
+          "itemId": "quant-a"
+        },
+        {
+          "id": "b2-u10-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cette citation illustre bien le problème.",
+          "itemId": "illustrer",
+          "audio": "assets/audio/b2/u10/cette_citation_illustre_bien_le_probleme.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e44",
+          "type": "sayIt",
+          "english": "It's an important aspect of the problem.",
+          "answer": "C'est un aspect important du problème.",
+          "itemId": "un-aspect"
+        },
+        {
+          "id": "b2-u10-l3-e45",
+          "type": "sayIt",
+          "english": "Let's take the example of Belgium.",
+          "answer": "Prenons l'exemple de la Belgique.",
+          "itemId": "prenons-lexemple"
+        },
+        {
+          "id": "b2-u10-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cela démontre que tout est possible.",
+          "itemId": "demontrer",
+          "audio": "assets/audio/b2/u10/cela_demontre_que_tout_est_possible.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e47",
+          "type": "sayIt",
+          "english": "It's a matter of time. (use il s'agit)",
+          "answer": "Il s'agit d'un problème de temps.",
+          "alsoCorrect": [
+            "Il s'agit d'une question de temps."
+          ],
+          "itemId": "il-sagit-de"
+        },
+        {
+          "id": "b2-u10-l3-e48",
+          "type": "sayIt",
+          "english": "Choose a proverb or a quotation you like. Explain it, and illustrate it with an example.",
+          "answer": "Cette citation signifie que… Prenons l'exemple de…",
+          "itemId": "une-citation"
+        },
+        {
+          "id": "b2-u10-l3-e49",
+          "type": "dictation",
+          "answer": "Elle parle quatre langues, notamment le japonais.",
+          "itemId": "notamment",
+          "audio": "assets/audio/b2/u10/elle_parle_quatre_langues_notamment_le_japonais.mp3"
+        },
+        {
+          "id": "b2-u10-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai tendance à arriver en avance.\" How often is the person early?",
+          "answer": "Usually",
+          "options": [
+            "Usually",
+            "Never",
+            "Once"
+          ],
+          "itemId": "une-tendance"
+        },
+        {
+          "id": "b2-u10-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Illustrer": "To illustrate",
+            "Une citation": "A quotation",
+            "Démontrer": "To show clearly",
+            "Un aspect": "An aspect",
+            "Quant à": "As for",
+            "Il s'agit de": "It's a matter of",
+            "Une tendance": "A trend",
+            "Fréquent": "Common, frequent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l4",
+      "title": "In conclusion",
+      "topic": "Ending and answering",
+      "outcome": "You can conclude, open a wider question and answer the jury.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-conclusion",
+          "type": "phrase",
+          "french": "En conclusion",
+          "english": "In conclusion",
+          "pronunciation": "ahn kohn-klew-ZYOHN",
+          "audio": "assets/audio/b2/u10/en_conclusion.mp3",
+          "note": "Or pour conclure. Don't bring in a new idea here.",
+          "exampleFrench": "En conclusion, il faut essayer.",
+          "exampleEnglish": "In conclusion, we must try."
+        },
+        {
+          "id": "conclure",
+          "type": "word",
+          "french": "Conclure",
+          "english": "To conclude",
+          "verb": "conclure",
+          "pronunciation": "kohn-KLEWR",
+          "audio": "assets/audio/b2/u10/conclure.mp3",
+          "note": "Je conclus, il conclut, j'ai conclu.",
+          "exampleFrench": "Je conclurai par une question.",
+          "exampleEnglish": "I'll conclude with a question."
+        },
+        {
+          "id": "en-somme",
+          "type": "phrase",
+          "french": "En somme",
+          "english": "In short / All in all",
+          "pronunciation": "ahn SOM",
+          "audio": "assets/audio/b2/u10/en_somme.mp3",
+          "note": "A little more careful than bref.",
+          "exampleFrench": "En somme, tout reste à faire.",
+          "exampleEnglish": "In short, everything remains to be done."
+        },
+        {
+          "id": "resumer",
+          "type": "word",
+          "french": "Résumer",
+          "english": "To sum up",
+          "verb": "résumer",
+          "pronunciation": "ray-zew-MAY",
+          "audio": "assets/audio/b2/u10/resumer.mp3",
+          "note": "A false friend: \"to resume\" is reprendre.",
+          "exampleFrench": "Pour résumer, c'est oui.",
+          "exampleEnglish": "To sum up, it's a yes."
+        },
+        {
+          "id": "approfondir",
+          "type": "word",
+          "french": "Approfondir",
+          "english": "To go deeper into",
+          "verb": "approfondir",
+          "pronunciation": "a-pro-fohn-DEER",
+          "audio": "assets/audio/b2/u10/approfondir.mp3",
+          "note": "From profond, deep. Like finir.",
+          "exampleFrench": "Il faudrait approfondir ce point.",
+          "exampleEnglish": "This point should be looked at more deeply."
+        },
+        {
+          "id": "prendre-la-parole",
+          "type": "phrase",
+          "french": "Prendre la parole",
+          "english": "To speak (in public)",
+          "verb": "prendre",
+          "pronunciation": "prahndr la pa-ROL",
+          "audio": "assets/audio/b2/u10/prendre_la_parole.mp3",
+          "note": "Donner la parole à quelqu'un: to give someone the floor.",
+          "exampleFrench": "J'ai peur de prendre la parole.",
+          "exampleEnglish": "I'm afraid of speaking in public."
+        },
+        {
+          "id": "reformuler",
+          "type": "word",
+          "french": "Reformuler",
+          "english": "To rephrase",
+          "verb": "reformuler",
+          "pronunciation": "ruh-for-mew-LAY",
+          "audio": "assets/audio/b2/u10/reformuler.mp3",
+          "note": "Gives you time to think, too!",
+          "exampleFrench": "Pourriez-vous reformuler la question ?",
+          "exampleEnglish": "Could you rephrase the question?"
+        },
+        {
+          "id": "pertinent",
+          "type": "word",
+          "french": "Pertinent",
+          "english": "Relevant",
+          "pronunciation": "pehr-tee-NAHN",
+          "audio": "assets/audio/b2/u10/pertinent.mp3",
+          "note": "For a question or a remark that hits the point.",
+          "exampleFrench": "Votre remarque est très pertinente.",
+          "exampleEnglish": "Your remark is very relevant."
+        },
+        {
+          "id": "le-trac",
+          "type": "word",
+          "french": "Le trac",
+          "english": "Stage fright / Nerves",
+          "pronunciation": "luh TRAK",
+          "audio": "assets/audio/b2/u10/le_trac.mp3",
+          "note": "Avoir le trac: before a talk, a show or an exam.",
+          "exampleFrench": "J'ai le trac avant chaque exposé.",
+          "exampleEnglish": "I get nervous before every talk."
+        },
+        {
+          "id": "partager-un-avis",
+          "type": "phrase",
+          "french": "Partager un avis",
+          "english": "To share an opinion",
+          "verb": "partager",
+          "pronunciation": "par-ta-zhay uhn na-VEE",
+          "audio": "assets/audio/b2/u10/partager_un_avis.mp3",
+          "note": "Je ne partage pas cet avis is a very polite \"no\".",
+          "exampleFrench": "Je ne partage pas votre avis.",
+          "exampleEnglish": "I don't share your opinion."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u10-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Illustrer": "To illustrate",
+            "Notamment": "In particular",
+            "Une tendance": "A trend",
+            "Quant à": "As for",
+            "Démontrer": "To show clearly",
+            "Autrement dit": "In other words"
+          }
+        },
+        {
+          "id": "b2-u10-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the speaker's subject?",
+          "french": "Il s'agit moins de travailler moins que de travailler mieux.",
+          "answer": "Working better",
+          "options": [
+            "Working more",
+            "Working better",
+            "Not working"
+          ],
+          "itemId": "il-sagit-de",
+          "audio": "assets/audio/b2/u10/il_sagit_moins_de_travailler_moins_que_de_travailler_mieux.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Prenez l'exemple du Japon, que nous connaissont bien.",
+          "answer": "Prenez l'exemple du Japon, que nous connaissons bien.",
+          "options": [
+            "connaissons",
+            "connaissez",
+            "connaissent"
+          ],
+          "why": "With nous, the ending is -ons.",
+          "itemId": "prenons-lexemple"
+        },
+        {
+          "id": "b2-u10-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: before going on stage, her hands are shaking. What does she have?",
+          "answer": "Le trac",
+          "options": [
+            "Le trac",
+            "Un avis",
+            "La parole"
+          ],
+          "itemId": "le-trac"
+        },
+        {
+          "id": "b2-u10-l4-e5",
+          "type": "wordCard",
+          "itemId": "en-conclusion"
+        },
+        {
+          "id": "b2-u10-l4-e6",
+          "type": "shadowing",
+          "french": "En conclusion",
+          "itemId": "en-conclusion",
+          "audio": "assets/audio/b2/u10/en_conclusion.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e7",
+          "type": "wordCard",
+          "itemId": "conclure"
+        },
+        {
+          "id": "b2-u10-l4-e8",
+          "type": "wordCard",
+          "itemId": "en-somme"
+        },
+        {
+          "id": "b2-u10-l4-e9",
+          "type": "shadowing",
+          "french": "En somme",
+          "itemId": "en-somme",
+          "audio": "assets/audio/b2/u10/en_somme.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e10",
+          "type": "wordCard",
+          "itemId": "resumer"
+        },
+        {
+          "id": "b2-u10-l4-e11",
+          "type": "wordCard",
+          "itemId": "approfondir"
+        },
+        {
+          "id": "b2-u10-l4-e12",
+          "type": "shadowing",
+          "french": "Approfondir",
+          "itemId": "approfondir",
+          "audio": "assets/audio/b2/u10/approfondir.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e13",
+          "type": "wordCard",
+          "itemId": "prendre-la-parole"
+        },
+        {
+          "id": "b2-u10-l4-e14",
+          "type": "wordCard",
+          "itemId": "reformuler"
+        },
+        {
+          "id": "b2-u10-l4-e15",
+          "type": "shadowing",
+          "french": "Reformuler",
+          "itemId": "reformuler",
+          "audio": "assets/audio/b2/u10/reformuler.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e16",
+          "type": "wordCard",
+          "itemId": "pertinent"
+        },
+        {
+          "id": "b2-u10-l4-e17",
+          "type": "wordCard",
+          "itemId": "le-trac"
+        },
+        {
+          "id": "b2-u10-l4-e18",
+          "type": "shadowing",
+          "french": "Le trac",
+          "itemId": "le-trac",
+          "audio": "assets/audio/b2/u10/le_trac.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e19",
+          "type": "wordCard",
+          "itemId": "partager-un-avis"
+        },
+        {
+          "id": "b2-u10-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker end with?",
+          "french": "Je conclurai par une question : et si le vrai luxe, c'était le temps ?",
+          "answer": "A question",
+          "options": [
+            "A joke",
+            "A figure",
+            "A question"
+          ],
+          "itemId": "conclure",
+          "audio": "assets/audio/b2/u10/je_conclurai_par_une_question_et_si_le_vrai_luxe_cetait_le_temps.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le trac": "Stage fright",
+            "Résumer": "To sum up",
+            "Approfondir": "To go deeper into",
+            "Reformuler": "To rephrase",
+            "Pertinent": "Relevant"
+          }
+        },
+        {
+          "id": "b2-u10-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You haven't understood the jury's question. What do you ask?",
+          "answer": "Pourriez-vous reformuler la question ?",
+          "options": [
+            "Pourriez-vous partager mon avis ?",
+            "Pourriez-vous prendre la parole ?",
+            "Pourriez-vous reformuler la question ?"
+          ],
+          "itemId": "reformuler"
+        },
+        {
+          "id": "b2-u10-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the professor think of the question?",
+          "french": "Votre question est tout à fait pertinente, et je n'ai pas de réponse simple.",
+          "answer": "It's a good question",
+          "options": [
+            "It's a good question",
+            "It's off topic",
+            "It's too long"
+          ],
+          "itemId": "pertinent",
+          "audio": "assets/audio/b2/u10/votre_question_est_tout_a_fait_pertinente_et_je_nai_pas_de_reponse.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne partage pas votre avis, Madame.\" What does the speaker mean?",
+          "answer": "I disagree",
+          "options": [
+            "I don't understand",
+            "I agree",
+            "I disagree"
+          ],
+          "itemId": "partager-un-avis"
+        },
+        {
+          "id": "b2-u10-l4-e25",
+          "type": "match",
+          "prompt": "Match the phrase to the moment.",
+          "pairs": {
+            "Dans un premier temps": "au début",
+            "De plus": "au milieu",
+            "En conclusion": "à la fin"
+          },
+          "itemId": "en-conclusion"
+        },
+        {
+          "id": "b2-u10-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What was hard for him as a child?",
+          "french": "Petit, je ne disais jamais rien en classe. Prendre la parole devant les autres, c'était impossible.",
+          "answer": "Speaking in front of others",
+          "options": [
+            "Speaking in front of others",
+            "Listening",
+            "Writing"
+          ],
+          "itemId": "prendre-la-parole",
+          "audio": "assets/audio/b2/u10/petit_je_ne_disais_jamais_rien_en_classe_prendre_la_parole_devant_les.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Conclure",
+            "Pertinent",
+            "Approfondir",
+            "Résumer"
+          ],
+          "answer": "Pertinent",
+          "why": "The others are verbs.",
+          "itemId": "resumer"
+        },
+        {
+          "id": "b2-u10-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"C'est intéressant, mais trop rapide. Dites-en plus sur ce point.\" What does the teacher want?",
+          "answer": "Il faut approfondir.",
+          "options": [
+            "Il faut conclure.",
+            "Il faut approfondir.",
+            "Il faut résumer."
+          ],
+          "itemId": "approfondir"
+        },
+        {
+          "id": "b2-u10-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is her final word?",
+          "french": "En somme, le projet est bon, mais il manque un budget.",
+          "answer": "Good, without the money",
+          "options": [
+            "Finished",
+            "Bad, and expensive",
+            "Good, without the money"
+          ],
+          "itemId": "en-somme",
+          "audio": "assets/audio/b2/u10/en_somme_le_projet_est_bon_mais_il_manque_un_budget.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e30",
+          "type": "fillGap",
+          "prompt": "Pour ___, voici les trois idées à retenir.",
+          "answer": "résumer",
+          "options": [
+            "reformuler",
+            "résumé",
+            "résumer"
+          ],
+          "itemId": "resumer"
+        },
+        {
+          "id": "b2-u10-l4-e31",
+          "type": "buildSentence",
+          "english": "In conclusion, this measure is fair, but it is not enough. (use suffire)",
+          "tiles": [
+            "juste",
+            "mais",
+            "suffit",
+            "mesure",
+            "conclusion",
+            "est",
+            "cette",
+            "pas",
+            "elle",
+            "en",
+            "ne"
+          ],
+          "answer": "En conclusion, cette mesure est juste, mais elle ne suffit pas.",
+          "itemId": "en-conclusion"
+        },
+        {
+          "id": "b2-u10-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Votre remarque est très pertinent.",
+          "answer": "Votre remarque est très pertinente.",
+          "options": [
+            "pertinente",
+            "pertinents",
+            "pertinence"
+          ],
+          "why": "Remarque is feminine: pertinente, and you hear the t.",
+          "itemId": "pertinent"
+        },
+        {
+          "id": "b2-u10-l4-e33",
+          "type": "fillGap",
+          "prompt": "Vous avez la ___, Madame, nous vous écoutons.",
+          "answer": "parole",
+          "options": [
+            "trac",
+            "somme",
+            "parole"
+          ],
+          "itemId": "prendre-la-parole"
+        },
+        {
+          "id": "b2-u10-l4-e34",
+          "type": "translate",
+          "english": "I get nervous before every talk. (use le trac)",
+          "answer": "J'ai le trac avant chaque exposé.",
+          "alsoCorrect": [
+            "Avant chaque exposé, j'ai le trac."
+          ],
+          "itemId": "le-trac"
+        },
+        {
+          "id": "b2-u10-l4-e35",
+          "type": "buildSentence",
+          "english": "I don't share your opinion on this point. (polite)",
+          "tiles": [
+            "je",
+            "ce",
+            "ne",
+            "pas",
+            "partage",
+            "point",
+            "avis",
+            "sur",
+            "votre"
+          ],
+          "answer": "Je ne partage pas votre avis sur ce point.",
+          "alsoCorrect": [
+            "Sur ce point, je ne partage pas votre avis."
+          ],
+          "itemId": "partager-un-avis"
+        },
+        {
+          "id": "b2-u10-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il conclu toujours par une blague.",
+          "answer": "Il conclut toujours par une blague.",
+          "options": [
+            "conclure",
+            "conclus",
+            "conclut"
+          ],
+          "why": "With il, the ending is -t: il conclut. It sounds the same.",
+          "itemId": "conclure"
+        },
+        {
+          "id": "b2-u10-l4-e37",
+          "type": "fillGap",
+          "prompt": "Votre deuxième partie est trop courte, il faut l'___.",
+          "answer": "approfondir",
+          "options": [
+            "approfondir",
+            "approfondi",
+            "aborder"
+          ],
+          "itemId": "approfondir"
+        },
+        {
+          "id": "b2-u10-l4-e38",
+          "type": "buildSentence",
+          "english": "All in all, we have more questions than answers. (use nous)",
+          "tiles": [
+            "questions",
+            "en",
+            "de",
+            "que",
+            "nous",
+            "avons",
+            "réponses",
+            "plus",
+            "somme",
+            "de"
+          ],
+          "answer": "En somme, nous avons plus de questions que de réponses.",
+          "itemId": "en-somme"
+        },
+        {
+          "id": "b2-u10-l4-e39",
+          "type": "translate",
+          "english": "Could you rephrase the question? (polite)",
+          "answer": "Pourriez-vous reformuler la question ?",
+          "alsoCorrect": [
+            "Pouvez-vous reformuler la question ?"
+          ],
+          "itemId": "reformuler"
+        },
+        {
+          "id": "b2-u10-l4-e40",
+          "type": "dictation",
+          "answer": "J'ai conclu par une citation.",
+          "itemId": "conclure",
+          "audio": "assets/audio/b2/u10/jai_conclu_par_une_citation.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En conclusion, je dirais que tout dépend de nous.",
+          "itemId": "en-conclusion",
+          "audio": "assets/audio/b2/u10/en_conclusion_je_dirais_que_tout_depend_de_nous.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e42",
+          "type": "sayIt",
+          "english": "I'm afraid of speaking in public. (use la parole)",
+          "answer": "J'ai peur de prendre la parole.",
+          "alsoCorrect": [
+            "J'ai peur de prendre la parole en public."
+          ],
+          "itemId": "prendre-la-parole"
+        },
+        {
+          "id": "b2-u10-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais approfondir cette idée.",
+          "itemId": "approfondir",
+          "audio": "assets/audio/b2/u10/je_voudrais_approfondir_cette_idee.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e44",
+          "type": "sayIt",
+          "english": "To sum up, it's a yes.",
+          "answer": "Pour résumer, c'est oui.",
+          "itemId": "resumer"
+        },
+        {
+          "id": "b2-u10-l4-e45",
+          "type": "sayIt",
+          "english": "I don't share your opinion. (polite)",
+          "answer": "Je ne partage pas votre avis.",
+          "alsoCorrect": [
+            "Je ne partage pas votre opinion."
+          ],
+          "itemId": "partager-un-avis"
+        },
+        {
+          "id": "b2-u10-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Même les grands acteurs ont le trac.",
+          "itemId": "le-trac",
+          "audio": "assets/audio/b2/u10/meme_les_grands_acteurs_ont_le_trac.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e47",
+          "type": "sayIt",
+          "english": "It's a very relevant question.",
+          "answer": "C'est une question très pertinente.",
+          "itemId": "pertinent"
+        },
+        {
+          "id": "b2-u10-l4-e48",
+          "type": "sayIt",
+          "english": "Conclude a talk on \"Should we work four days a week?\": sum up, answer, and open a wider question.",
+          "answer": "En somme, … Je conclurai par…",
+          "itemId": "en-somme"
+        },
+        {
+          "id": "b2-u10-l4-e49",
+          "type": "dictation",
+          "answer": "Pourriez-vous reformuler votre question ?",
+          "itemId": "reformuler",
+          "audio": "assets/audio/b2/u10/pourriez_vous_reformuler_votre_question.mp3"
+        },
+        {
+          "id": "b2-u10-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Conclure une affaire\" in business. What happens?",
+          "answer": "The deal is done",
+          "options": [
+            "The deal is done",
+            "The shop shuts",
+            "The deal is lost"
+          ],
+          "itemId": "conclure"
+        },
+        {
+          "id": "b2-u10-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "En conclusion": "In conclusion",
+            "En somme": "In short, all in all",
+            "Résumer": "To sum up",
+            "Approfondir": "To go deeper into",
+            "Prendre la parole": "To speak in public",
+            "Reformuler": "To rephrase",
+            "Partager un avis": "To share an opinion",
+            "Le trac": "Stage fright"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l5",
+      "title": "Your ten minutes",
+      "outcome": "You can give a structured talk and answer questions about it.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u10-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un exposé": "A talk",
+            "Un sujet": "A subject",
+            "Une problématique": "A central question",
+            "Une partie": "A part",
+            "Un constat": "An observation",
+            "Une citation": "A quotation",
+            "Une objection": "An objection",
+            "Le trac": "Stage fright"
+          }
+        },
+        {
+          "id": "b2-u10-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "How do you begin?",
+          "french": "Partons d'un constat : un salarié sur trois se dit épuisé.",
+          "answer": "With a fact",
+          "options": [
+            "With a joke",
+            "With a fact",
+            "With a quotation"
+          ],
+          "itemId": "un-constat",
+          "audio": "assets/audio/b2/u10/partons_dun_constat_un_salarie_sur_trois_se_dit_epuise.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e3",
+          "type": "buildSentence",
+          "english": "To begin with, I will define the subject; then, I will answer the objections.",
+          "tiles": [
+            "je",
+            "répondrai",
+            "ensuite",
+            "le",
+            "objections",
+            "sujet",
+            "définirai",
+            "aux",
+            "temps",
+            "premier",
+            "un",
+            "dans",
+            "je"
+          ],
+          "answer": "Dans un premier temps, je définirai le sujet ; ensuite, je répondrai aux objections.",
+          "itemId": "dans-un-premier-temps"
+        },
+        {
+          "id": "b2-u10-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "D'une part, on gagne du temps ; d'autre part, on dépenses moins.",
+          "answer": "D'une part, on gagne du temps ; d'autre part, on dépense moins.",
+          "options": [
+            "dépensent",
+            "dépenser",
+            "dépense"
+          ],
+          "why": "With on, the ending is -e. It sounds the same.",
+          "itemId": "dune-part"
+        },
+        {
+          "id": "b2-u10-l5-e5",
+          "type": "fillGap",
+          "prompt": "On peut se ___ si trois jours de repos suffisent.",
+          "answer": "demander",
+          "options": [
+            "demande",
+            "définir",
+            "demander"
+          ],
+          "itemId": "se-demander"
+        },
+        {
+          "id": "b2-u10-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Il ne s'agit pas de paresse\", you say. What are you doing?",
+          "answer": "Removing a wrong idea",
+          "options": [
+            "Removing a wrong idea",
+            "Asking for a break",
+            "Admitting you're lazy"
+          ],
+          "itemId": "il-sagit-de"
+        },
+        {
+          "id": "b2-u10-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Aborder": "To deal with",
+            "Définir": "To define",
+            "Distinguer": "To distinguish",
+            "Illustrer": "To illustrate",
+            "Démontrer": "To show clearly",
+            "Résumer": "To sum up",
+            "Conclure": "To conclude"
+          }
+        },
+        {
+          "id": "b2-u10-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Which example do you give?",
+          "french": "Prenons l'exemple d'une petite entreprise de Nantes, qui est passée à quatre jours en 2021.",
+          "answer": "A small firm in Nantes",
+          "options": [
+            "A small firm in Nantes",
+            "A big factory",
+            "A school"
+          ],
+          "itemId": "prenons-lexemple",
+          "audio": "assets/audio/b2/u10/prenons_lexemple_dune_petite_entreprise_de_nantes_qui_est_passee_a.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e9",
+          "type": "fillGap",
+          "prompt": "Les salariés dorment mieux ; par ___, ils travaillent mieux.",
+          "answer": "conséquent",
+          "options": [
+            "contre",
+            "conséquent",
+            "exemple"
+          ],
+          "itemId": "par-consequent"
+        },
+        {
+          "id": "b2-u10-l5-e10",
+          "type": "match",
+          "prompt": "Everyday or formal? Match the pairs.",
+          "pairs": {
+            "Donc": "par conséquent",
+            "Par contre": "en revanche",
+            "Bref": "en somme",
+            "Et moi, je pense": "quant à moi, je pense"
+          },
+          "itemId": "en-revanche"
+        },
+        {
+          "id": "b2-u10-l5-e11",
+          "type": "buildSentence",
+          "english": "Not only are the employees rested, but they make fewer mistakes.",
+          "tiles": [
+            "seulement",
+            "moins",
+            "non",
+            "d'erreurs",
+            "salariés",
+            "font",
+            "reposés",
+            "ils",
+            "sont",
+            "les",
+            "mais"
+          ],
+          "answer": "Non seulement les salariés sont reposés, mais ils font moins d'erreurs.",
+          "itemId": "non-seulement"
+        },
+        {
+          "id": "b2-u10-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Il faut distinguer les bureaux et les hôpitals.",
+          "answer": "Il faut distinguer les bureaux et les hôpitaux.",
+          "options": [
+            "hôpitales",
+            "hospitalier",
+            "hôpitaux"
+          ],
+          "why": "Un hôpital, des hôpitaux.",
+          "itemId": "distinguer"
+        },
+        {
+          "id": "b2-u10-l5-e13",
+          "type": "translate",
+          "english": "This trend is recent.",
+          "answer": "Cette tendance est récente.",
+          "itemId": "une-tendance"
+        },
+        {
+          "id": "b2-u10-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What is the professor's objection?",
+          "french": "Votre exemple est intéressant. Or, il ne s'agit que de douze salariés. Est-ce suffisant ?",
+          "answer": "The example is too small",
+          "options": [
+            "The example is too small",
+            "The example is old",
+            "The example is false"
+          ],
+          "itemId": "or",
+          "audio": "assets/audio/b2/u10/votre_exemple_est_interessant_or_il_ne_sagit_que_de_douze_salaries.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "You need a few seconds to think. What do you say?",
+          "answer": "Pourriez-vous reformuler la question ?",
+          "options": [
+            "Pourriez-vous reformuler la question ?",
+            "Laissez tomber.",
+            "Je ne partage pas votre trac."
+          ],
+          "itemId": "reformuler"
+        },
+        {
+          "id": "b2-u10-l5-e16",
+          "type": "fillGap",
+          "prompt": "Votre remarque est ___, Monsieur, et je vous en remercie.",
+          "answer": "pertinente",
+          "options": [
+            "distinguée",
+            "fréquente",
+            "pertinente"
+          ],
+          "itemId": "pertinent"
+        },
+        {
+          "id": "b2-u10-l5-e17",
+          "type": "buildSentence",
+          "english": "It's a common objection, in particular among bosses.",
+          "tiles": [
+            "une",
+            "patrons",
+            "chez",
+            "les",
+            "notamment",
+            "fréquente",
+            "objection",
+            "c'est"
+          ],
+          "answer": "C'est une objection fréquente, notamment chez les patrons.",
+          "itemId": "notamment"
+        },
+        {
+          "id": "b2-u10-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Soit on essaie,": "soit on ne saura jamais.",
+            "Il faudrait approfondir": "cet aspect.",
+            "Je conclurai": "par une question."
+          },
+          "itemId": "soit-soit"
+        },
+        {
+          "id": "b2-u10-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Quand aux salaires, ils ne changent pas.",
+          "answer": "Quant aux salaires, ils ne changent pas.",
+          "options": [
+            "Camp",
+            "Qu'en",
+            "Quant"
+          ],
+          "why": "As for: quant à, with a t.",
+          "itemId": "quant-a"
+        },
+        {
+          "id": "b2-u10-l5-e20",
+          "type": "translate",
+          "english": "I'd like to go deeper into this aspect. (use approfondir)",
+          "answer": "Je voudrais approfondir cet aspect.",
+          "alsoCorrect": [
+            "J'aimerais approfondir cet aspect."
+          ],
+          "itemId": "un-aspect"
+        },
+        {
+          "id": "b2-u10-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does another member of the jury say?",
+          "french": "Quant à moi, je partage votre avis, mais j'aurais aimé une troisième partie sur les hôpitaux.",
+          "answer": "They agree, and want more",
+          "options": [
+            "They agree, and want more",
+            "They're bored",
+            "They disagree"
+          ],
+          "itemId": "partager-un-avis",
+          "audio": "assets/audio/b2/u10/quant_a_moi_je_partage_votre_avis_mais_jaurais_aime_une_troisieme.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e22",
+          "type": "match",
+          "prompt": "Put the talk in order. Match.",
+          "pairs": {
+            "1": "le constat",
+            "2": "la problématique",
+            "3": "les deux parties",
+            "4": "la conclusion"
+          },
+          "itemId": "une-problematique"
+        },
+        {
+          "id": "b2-u10-l5-e23",
+          "type": "fillGap",
+          "prompt": "___ nos jours, le temps vaut plus que l'argent.",
+          "answer": "De",
+          "options": [
+            "À",
+            "En",
+            "De"
+          ],
+          "itemId": "de-nos-jours"
+        },
+        {
+          "id": "b2-u10-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un sujet",
+            "De plus",
+            "Un aspect",
+            "Une partie"
+          ],
+          "answer": "De plus",
+          "why": "The others are nouns.",
+          "itemId": "de-plus"
+        },
+        {
+          "id": "b2-u10-l5-e25",
+          "type": "buildSentence",
+          "english": "Thus, everyone could speak, even the shy ones. (use prendre la parole)",
+          "tiles": [
+            "les",
+            "a",
+            "prendre",
+            "même",
+            "parole",
+            "la",
+            "le",
+            "monde",
+            "timides",
+            "ainsi",
+            "pu",
+            "tout"
+          ],
+          "answer": "Ainsi, tout le monde a pu prendre la parole, même les timides.",
+          "itemId": "ainsi"
+        },
+        {
+          "id": "b2-u10-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Pour résumer votre exposé en un mot ?\" asks the professor. What does he want?",
+          "answer": "A very short version",
+          "options": [
+            "Your name",
+            "A longer version",
+            "A very short version"
+          ],
+          "itemId": "resumer"
+        },
+        {
+          "id": "b2-u10-l5-e27",
+          "type": "dictation",
+          "answer": "La deuxième partie illustre bien votre propos.",
+          "itemId": "une-partie",
+          "audio": "assets/audio/b2/u10/la_deuxieme_partie_illustre_bien_votre_propos.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'avais le trac, mais je me suis lancé.",
+          "itemId": "le-trac",
+          "audio": "assets/audio/b2/u10/javais_le_trac_mais_je_me_suis_lance.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e29",
+          "type": "sayIt",
+          "english": "Let's start from a simple observation.",
+          "answer": "Partons d'un constat simple.",
+          "alsoCorrect": [
+            "Partons d'un simple constat."
+          ],
+          "itemId": "un-constat"
+        },
+        {
+          "id": "b2-u10-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En somme, tout dépend de ce qu'on veut démontrer.",
+          "itemId": "demontrer",
+          "audio": "assets/audio/b2/u10/en_somme_tout_depend_de_ce_quon_veut_demontrer.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e31",
+          "type": "sayIt",
+          "english": "Your central question is clear. (polite)",
+          "answer": "Votre problématique est claire.",
+          "itemId": "une-problematique"
+        },
+        {
+          "id": "b2-u10-l5-e32",
+          "type": "sayIt",
+          "english": "It's a delicate subject.",
+          "answer": "C'est un sujet délicat.",
+          "itemId": "un-sujet"
+        },
+        {
+          "id": "b2-u10-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Pour conclure, une citation de ma grand-mère.",
+          "itemId": "une-citation",
+          "audio": "assets/audio/b2/u10/pour_conclure_une_citation_de_ma_grand_mere.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e34",
+          "type": "sayIt",
+          "english": "I don't share your opinion. (polite)",
+          "answer": "Je ne partage pas votre avis.",
+          "alsoCorrect": [
+            "Je ne partage pas votre opinion."
+          ],
+          "itemId": "partager-un-avis"
+        },
+        {
+          "id": "b2-u10-l5-e35",
+          "type": "sayIt",
+          "english": "It's a common mistake.",
+          "answer": "C'est une erreur fréquente.",
+          "itemId": "frequent"
+        },
+        {
+          "id": "b2-u10-l5-e36",
+          "type": "sayIt",
+          "english": "You have one minute left. Conclude your talk, and thank the jury.",
+          "answer": "En conclusion, … Je vous remercie…",
+          "itemId": "en-conclusion"
+        },
+        {
+          "id": "b2-u10-l5-e37",
+          "type": "dictation",
+          "answer": "J'ai abordé tous les aspects du sujet.",
+          "itemId": "aborder",
+          "audio": "assets/audio/b2/u10/jai_aborde_tous_les_aspects_du_sujet.mp3"
+        },
+        {
+          "id": "b2-u10-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "The professor closes his notebook: \"Et si on commençait par vendredi ?\" What does he show?",
+          "answer": "He's convinced, with a smile",
+          "options": [
+            "He wants to work on Friday",
+            "He's convinced, with a smile",
+            "He's angry"
+          ],
+          "itemId": "en-somme"
+        },
+        {
+          "id": "b2-u10-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "D'une part…, d'autre part…": "On the one hand…, on the other…",
+            "Non seulement…, mais aussi…": "Not only…, but also…",
+            "Or": "Yet, as it happens",
+            "Quant à": "As for",
+            "Il s'agit de": "It's a matter of",
+            "Notamment": "In particular",
+            "Prendre la parole": "To speak in public",
+            "Une tendance": "A trend"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u10-rp",
+    "title": "Your ten minutes",
+    "setting": "A small lecture hall. You are giving a ten-minute talk: \"Should we work four days a week?\"",
+    "aiRole": "Professeur Aubry, chair of the jury, polite and curious, who always asks the question you hoped to avoid",
+    "learnerGoal": "Announce your plan, give your two main ideas with an example each, conclude, and answer the professor's questions.",
+    "openingLine": "Bonjour, prenez place. Vous avez dix minutes, puis nous vous poserons quelques questions. Nous vous écoutons.",
+    "targetPhrases": [
+      "Je vais aborder…",
+      "Dans un premier temps, …",
+      "D'une part…, d'autre part…",
+      "Prenons l'exemple de…",
+      "En conclusion, …"
+    ],
+    "maxTurns": 8
+  }
+}

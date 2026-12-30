@@ -1,0 +1,2982 @@
+{
+  "id": "a2-u04",
+  "level": "A2",
+  "number": 4,
+  "title": "Body & health",
+  "summary": "Say where it hurts, see a doctor and understand the advice.",
+  "goals": [
+    "Name the parts of the body",
+    "Say what hurts, and since when",
+    "Make an appointment with a doctor",
+    "Follow a doctor's instructions",
+    "Ask for help in an emergency"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u04-l1",
+      "title": "Where does it hurt?",
+      "topic": "The body",
+      "outcome": "You can name parts of the body and say where it hurts.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai-mal-a",
+          "type": "phrase",
+          "french": "J'ai mal à la tête",
+          "english": "I have a headache",
+          "verb": "avoir",
+          "pronunciation": "zhay mal ah la TET",
+          "audio": "assets/audio/a2/u04/jai_mal_a_la_tete.mp3",
+          "note": "\"I have pain at the head.\" Put any part of the body at the end.",
+          "exampleFrench": "J'ai mal à la tête ce matin.",
+          "exampleEnglish": "I have a headache this morning."
+        },
+        {
+          "id": "jai-mal-au",
+          "type": "grammar",
+          "french": "J'ai mal au ventre",
+          "english": "I have a stomach ache",
+          "verb": "avoir",
+          "pronunciation": "zhay mal oh VAHN-truh",
+          "audio": "assets/audio/a2/u04/jai_mal_au_ventre.mp3",
+          "note": "À + le becomes au, and à + les becomes aux: au ventre, aux dents.",
+          "exampleFrench": "J'ai trop mangé, j'ai mal au ventre.",
+          "exampleEnglish": "I ate too much, I have a stomach ache."
+        },
+        {
+          "id": "tu-as-mal-ou",
+          "type": "phrase",
+          "french": "Tu as mal où ?",
+          "english": "Where does it hurt? (to a friend)",
+          "verb": "avoir",
+          "pronunciation": "tew ah mal OO",
+          "audio": "assets/audio/a2/u04/tu_as_mal_ou.mp3",
+          "note": "A doctor says: Où est-ce que vous avez mal ?",
+          "exampleFrench": "Tu as mal où ? Au bras ?",
+          "exampleEnglish": "Where does it hurt? In your arm?"
+        },
+        {
+          "id": "la-gorge",
+          "type": "word",
+          "french": "La gorge",
+          "english": "The throat",
+          "pronunciation": "la GORZH",
+          "audio": "assets/audio/a2/u04/la_gorge.mp3",
+          "note": "A sore throat is mal à la gorge.",
+          "exampleFrench": "J'ai mal à la gorge quand je parle.",
+          "exampleEnglish": "My throat hurts when I speak."
+        },
+        {
+          "id": "le-dos",
+          "type": "word",
+          "french": "Le dos",
+          "english": "The back",
+          "pronunciation": "luh DOH",
+          "audio": "assets/audio/a2/u04/le_dos.mp3",
+          "note": "The s is silent.",
+          "exampleFrench": "Mon père a mal au dos.",
+          "exampleEnglish": "My father has a bad back."
+        },
+        {
+          "id": "la-jambe",
+          "type": "word",
+          "french": "La jambe",
+          "english": "The leg",
+          "pronunciation": "la ZHAHNB",
+          "audio": "assets/audio/a2/u04/la_jambe.mp3",
+          "note": "From hip to foot.",
+          "exampleFrench": "J'ai couru, j'ai mal aux jambes.",
+          "exampleEnglish": "I ran, my legs hurt."
+        },
+        {
+          "id": "le-bras",
+          "type": "word",
+          "french": "Le bras",
+          "english": "The arm",
+          "pronunciation": "luh BRAH",
+          "audio": "assets/audio/a2/u04/le_bras.mp3",
+          "note": "The s is silent. The hand is la main.",
+          "exampleFrench": "Il a mal au bras droit.",
+          "exampleEnglish": "His right arm hurts."
+        },
+        {
+          "id": "les-yeux",
+          "type": "word",
+          "french": "Les yeux",
+          "english": "The eyes",
+          "pronunciation": "lay ZYUH",
+          "audio": "assets/audio/a2/u04/les_yeux.mp3",
+          "note": "One eye is un œil. It has a very different plural.",
+          "exampleFrench": "Elle a les yeux noirs.",
+          "exampleEnglish": "She has black eyes."
+        },
+        {
+          "id": "la-bouche",
+          "type": "word",
+          "french": "La bouche",
+          "english": "The mouth",
+          "pronunciation": "la BOOSH",
+          "audio": "assets/audio/a2/u04/la_bouche.mp3",
+          "note": "You will hear it at the doctor's and the dentist's.",
+          "exampleFrench": "Ne parle pas la bouche pleine !",
+          "exampleEnglish": "Don't talk with your mouth full!"
+        },
+        {
+          "id": "le-corps",
+          "type": "word",
+          "french": "Le corps",
+          "english": "The body",
+          "pronunciation": "luh KOR",
+          "audio": "assets/audio/a2/u04/le_corps.mp3",
+          "note": "The p and the s are silent.",
+          "exampleFrench": "Le corps a besoin de sommeil.",
+          "exampleEnglish": "The body needs sleep."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u04-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je me lève": "I get up",
+            "Je me repose": "I rest",
+            "En retard": "Late",
+            "Ce matin": "This morning",
+            "Avant": "Before",
+            "Tôt": "Early"
+          }
+        },
+        {
+          "id": "a2-u04-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is he late?",
+          "french": "Je ne me suis pas réveillé",
+          "answer": "He didn't wake up",
+          "options": [
+            "He was ill",
+            "He didn't wake up",
+            "He missed his train"
+          ],
+          "itemId": "je-ne-me-suis-pas-reveille",
+          "audio": "assets/audio/a2/u03/je_ne_me_suis_pas_reveille.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je me brosses les dents.",
+          "answer": "Je me brosse les dents.",
+          "options": [
+            "brosse",
+            "brossez",
+            "brosser"
+          ],
+          "why": "With je, the verb ends in -e.",
+          "itemId": "je-me-brosse-les-dents"
+        },
+        {
+          "id": "a2-u04-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo holds his head and says \"J'ai mal à la tête.\" What is wrong?",
+          "answer": "He has a headache",
+          "options": [
+            "He is late",
+            "He has a headache",
+            "He is hungry"
+          ],
+          "itemId": "jai-mal-a"
+        },
+        {
+          "id": "a2-u04-l1-e5",
+          "type": "wordCard",
+          "itemId": "jai-mal-a"
+        },
+        {
+          "id": "a2-u04-l1-e6",
+          "type": "shadowing",
+          "french": "J'ai mal à la tête",
+          "itemId": "jai-mal-a",
+          "audio": "assets/audio/a2/u04/jai_mal_a_la_tete.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e7",
+          "type": "wordCard",
+          "itemId": "jai-mal-au"
+        },
+        {
+          "id": "a2-u04-l1-e8",
+          "type": "wordCard",
+          "itemId": "tu-as-mal-ou"
+        },
+        {
+          "id": "a2-u04-l1-e9",
+          "type": "wordCard",
+          "itemId": "la-gorge"
+        },
+        {
+          "id": "a2-u04-l1-e10",
+          "type": "shadowing",
+          "french": "La gorge",
+          "itemId": "la-gorge",
+          "audio": "assets/audio/a2/u04/la_gorge.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e11",
+          "type": "wordCard",
+          "itemId": "le-dos"
+        },
+        {
+          "id": "a2-u04-l1-e12",
+          "type": "wordCard",
+          "itemId": "la-jambe"
+        },
+        {
+          "id": "a2-u04-l1-e13",
+          "type": "wordCard",
+          "itemId": "le-bras"
+        },
+        {
+          "id": "a2-u04-l1-e14",
+          "type": "shadowing",
+          "french": "Le bras",
+          "itemId": "le-bras",
+          "audio": "assets/audio/a2/u04/le_bras.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e15",
+          "type": "wordCard",
+          "itemId": "les-yeux"
+        },
+        {
+          "id": "a2-u04-l1-e16",
+          "type": "wordCard",
+          "itemId": "la-bouche"
+        },
+        {
+          "id": "a2-u04-l1-e17",
+          "type": "wordCard",
+          "itemId": "le-corps"
+        },
+        {
+          "id": "a2-u04-l1-e18",
+          "type": "shadowing",
+          "french": "Le corps",
+          "itemId": "le-corps",
+          "audio": "assets/audio/a2/u04/le_corps.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "What hurts?",
+          "french": "J'ai mal au dos.",
+          "answer": "The back",
+          "options": [
+            "The arm",
+            "The back",
+            "The head"
+          ],
+          "itemId": "le-dos",
+          "audio": "assets/audio/a2/u04/jai_mal_au_dos.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La gorge": "The throat",
+            "Le bras": "The arm",
+            "La jambe": "The leg",
+            "Les yeux": "The eyes",
+            "La bouche": "The mouth"
+          }
+        },
+        {
+          "id": "a2-u04-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "You speak with it and eat with it. What is it?",
+          "answer": "La bouche",
+          "options": [
+            "Le bras",
+            "La jambe",
+            "La bouche"
+          ],
+          "itemId": "la-bouche"
+        },
+        {
+          "id": "a2-u04-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does the friend ask?",
+          "french": "Tu as mal où ?",
+          "answer": "Where it hurts",
+          "options": [
+            "Where it hurts",
+            "If you are tired",
+            "How it happened"
+          ],
+          "itemId": "tu-as-mal-ou",
+          "audio": "assets/audio/a2/u04/tu_as_mal_ou.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "You ate three desserts. What do you say?",
+          "answer": "J'ai mal au ventre.",
+          "options": [
+            "J'ai mal au bras.",
+            "J'ai mal au ventre.",
+            "J'ai mal aux yeux."
+          ],
+          "itemId": "jai-mal-au"
+        },
+        {
+          "id": "a2-u04-l1-e24",
+          "type": "match",
+          "prompt": "Match each part of the body to what you do with it.",
+          "pairs": {
+            "Les yeux": "regarder",
+            "La bouche": "manger",
+            "La jambe": "danser"
+          },
+          "itemId": "les-yeux"
+        },
+        {
+          "id": "a2-u04-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does she have?",
+          "french": "J'ai mal à la gorge.",
+          "answer": "A sore throat",
+          "options": [
+            "A stomach ache",
+            "A sore throat",
+            "A headache"
+          ],
+          "itemId": "la-gorge",
+          "audio": "assets/audio/a2/u04/jai_mal_a_la_gorge.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Le dos",
+            "La jambe",
+            "Le bras",
+            "Le corps"
+          ],
+          "answer": "Le corps",
+          "why": "The others are parts. Le corps is all of them together.",
+          "itemId": "le-corps"
+        },
+        {
+          "id": "a2-u04-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "You played football for three hours. What hurts?",
+          "answer": "Les jambes",
+          "options": [
+            "Les yeux",
+            "Les jambes",
+            "La bouche"
+          ],
+          "itemId": "la-jambe"
+        },
+        {
+          "id": "a2-u04-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem?",
+          "french": "J'ai mal à la tête depuis hier.",
+          "answer": "A headache",
+          "options": [
+            "A bad back",
+            "A sore throat",
+            "A headache"
+          ],
+          "itemId": "jai-mal-a",
+          "audio": "assets/audio/a2/u04/jai_mal_a_la_tete_depuis_hier.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e29",
+          "type": "fillGap",
+          "prompt": "J'ai mal ___ ventre.",
+          "answer": "au",
+          "options": [
+            "à la",
+            "aux",
+            "au"
+          ],
+          "itemId": "jai-mal-au"
+        },
+        {
+          "id": "a2-u04-l1-e30",
+          "type": "buildSentence",
+          "english": "My mother has a headache.",
+          "tiles": [
+            "ma",
+            "mère",
+            "mal",
+            "à",
+            "a",
+            "la",
+            "tête"
+          ],
+          "answer": "Ma mère a mal à la tête.",
+          "itemId": "jai-mal-a"
+        },
+        {
+          "id": "a2-u04-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "J'ai mal aux dos.",
+          "answer": "J'ai mal au dos.",
+          "options": [
+            "à la",
+            "au",
+            "aux"
+          ],
+          "why": "Dos is one thing and masculine: au dos.",
+          "itemId": "le-dos"
+        },
+        {
+          "id": "a2-u04-l1-e32",
+          "type": "fillGap",
+          "prompt": "J'ai mal ___ gorge.",
+          "answer": "à la",
+          "options": [
+            "au",
+            "aux",
+            "à la"
+          ],
+          "itemId": "la-gorge"
+        },
+        {
+          "id": "a2-u04-l1-e33",
+          "type": "translate",
+          "english": "Where does it hurt? (to a friend)",
+          "answer": "Tu as mal où ?",
+          "alsoCorrect": [
+            "Où est-ce que tu as mal ?",
+            "Où tu as mal ?",
+            "Où as-tu mal ?"
+          ],
+          "itemId": "tu-as-mal-ou"
+        },
+        {
+          "id": "a2-u04-l1-e34",
+          "type": "buildSentence",
+          "english": "His right arm has hurt since Monday.",
+          "tiles": [
+            "droit",
+            "a",
+            "bras",
+            "il",
+            "lundi",
+            "mal",
+            "depuis",
+            "au"
+          ],
+          "answer": "Il a mal au bras droit depuis lundi.",
+          "alsoCorrect": [
+            "Depuis lundi, il a mal au bras droit."
+          ],
+          "itemId": "le-bras"
+        },
+        {
+          "id": "a2-u04-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "J'ai mal au jambes.",
+          "answer": "J'ai mal aux jambes.",
+          "options": [
+            "aux",
+            "le",
+            "à la"
+          ],
+          "why": "Jambes is plural, so it is aux.",
+          "itemId": "la-jambe"
+        },
+        {
+          "id": "a2-u04-l1-e36",
+          "type": "fillGap",
+          "prompt": "Elle a les ___ bleus.",
+          "answer": "yeux",
+          "options": [
+            "bras",
+            "yeux",
+            "bouches"
+          ],
+          "itemId": "les-yeux"
+        },
+        {
+          "id": "a2-u04-l1-e37",
+          "type": "buildSentence",
+          "english": "The body needs water every day.",
+          "tiles": [
+            "le",
+            "d'eau",
+            "les",
+            "corps",
+            "jours",
+            "tous",
+            "besoin",
+            "a"
+          ],
+          "answer": "Le corps a besoin d'eau tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, le corps a besoin d'eau."
+          ],
+          "itemId": "le-corps"
+        },
+        {
+          "id": "a2-u04-l1-e38",
+          "type": "translate",
+          "english": "I have a stomach ache.",
+          "answer": "J'ai mal au ventre.",
+          "itemId": "jai-mal-au"
+        },
+        {
+          "id": "a2-u04-l1-e39",
+          "type": "dictation",
+          "answer": "Tu as mal à la bouche ?",
+          "itemId": "la-bouche",
+          "audio": "assets/audio/a2/u04/tu_as_mal_a_la_bouche.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai mal à la tête et à la gorge.",
+          "itemId": "la-gorge",
+          "audio": "assets/audio/a2/u04/jai_mal_a_la_tete_et_a_la_gorge.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e41",
+          "type": "sayIt",
+          "english": "Where does it hurt? (to a friend)",
+          "answer": "Tu as mal où ?",
+          "alsoCorrect": [
+            "Où est-ce que tu as mal ?",
+            "Où tu as mal ?"
+          ],
+          "itemId": "tu-as-mal-ou"
+        },
+        {
+          "id": "a2-u04-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a mal au bras gauche.",
+          "itemId": "le-bras",
+          "audio": "assets/audio/a2/u04/il_a_mal_au_bras_gauche.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e43",
+          "type": "sayIt",
+          "english": "I have a headache.",
+          "answer": "J'ai mal à la tête.",
+          "itemId": "jai-mal-a"
+        },
+        {
+          "id": "a2-u04-l1-e44",
+          "type": "sayIt",
+          "english": "My back hurts.",
+          "answer": "J'ai mal au dos.",
+          "itemId": "le-dos"
+        },
+        {
+          "id": "a2-u04-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon fils a mal au ventre.",
+          "itemId": "jai-mal-au",
+          "audio": "assets/audio/a2/u04/mon_fils_a_mal_au_ventre.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e46",
+          "type": "sayIt",
+          "english": "My eyes hurt.",
+          "answer": "J'ai mal aux yeux.",
+          "itemId": "les-yeux"
+        },
+        {
+          "id": "a2-u04-l1-e47",
+          "type": "sayIt",
+          "english": "What hurts after a long day? Say it with j'ai mal…",
+          "answer": "J'ai mal…",
+          "itemId": "le-corps"
+        },
+        {
+          "id": "a2-u04-l1-e48",
+          "type": "dictation",
+          "answer": "J'ai mal aux jambes ce matin.",
+          "itemId": "la-jambe",
+          "audio": "assets/audio/a2/u04/jai_mal_aux_jambes_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u04-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Ouvre la bouche !\" What do you do?",
+          "answer": "Open your mouth",
+          "options": [
+            "Give your hand",
+            "Close your eyes",
+            "Open your mouth"
+          ],
+          "itemId": "la-bouche"
+        },
+        {
+          "id": "a2-u04-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "La gorge": "The throat",
+            "Le dos": "The back",
+            "La jambe": "The leg",
+            "Le bras": "The arm",
+            "Les yeux": "The eyes",
+            "Le corps": "The body",
+            "Tu as mal où ?": "Where does it hurt?",
+            "J'ai mal au ventre": "I have a stomach ache"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u04-l2",
+      "title": "I'm ill",
+      "topic": "Feeling ill",
+      "outcome": "You can say how you feel, and since when.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-me-sens-mal",
+          "type": "grammar",
+          "french": "Je me sens mal",
+          "english": "I feel unwell",
+          "verb": "se sentir",
+          "pronunciation": "zhuh muh sahn MAL",
+          "audio": "assets/audio/a2/u04/je_me_sens_mal.mp3",
+          "note": "From se sentir. Never say je suis mal for this.",
+          "exampleFrench": "Je me sens mal ce soir.",
+          "exampleEnglish": "I feel unwell this evening."
+        },
+        {
+          "id": "malade",
+          "type": "word",
+          "french": "Malade",
+          "english": "Ill / Sick",
+          "pronunciation": "ma-LAD",
+          "audio": "assets/audio/a2/u04/malade.mp3",
+          "note": "The same for a man and a woman. Un malade is a patient.",
+          "exampleFrench": "Ma fille est malade.",
+          "exampleEnglish": "My daughter is ill."
+        },
+        {
+          "id": "jai-de-la-fievre",
+          "type": "phrase",
+          "french": "J'ai de la fièvre",
+          "english": "I have a temperature",
+          "verb": "avoir",
+          "pronunciation": "zhay duh la FYEH-vruh",
+          "audio": "assets/audio/a2/u04/jai_de_la_fievre.mp3",
+          "note": "French \"has fever\". From 38 degrees, it counts.",
+          "exampleFrench": "Il a de la fièvre depuis hier.",
+          "exampleEnglish": "He has had a temperature since yesterday."
+        },
+        {
+          "id": "je-tousse",
+          "type": "grammar",
+          "french": "Je tousse",
+          "english": "I cough / I'm coughing",
+          "verb": "tousser",
+          "pronunciation": "zhuh TOOSS",
+          "audio": "assets/audio/a2/u04/je_tousse.mp3",
+          "note": "From tousser. A regular -er verb.",
+          "exampleFrench": "Je tousse beaucoup la nuit.",
+          "exampleEnglish": "I cough a lot at night."
+        },
+        {
+          "id": "un-rhume",
+          "type": "word",
+          "french": "Un rhume",
+          "english": "A cold",
+          "pronunciation": "uhn REWM",
+          "audio": "assets/audio/a2/u04/un_rhume.mp3",
+          "note": "To have a cold: avoir un rhume, or être enrhumé.",
+          "exampleFrench": "Ce n'est qu'un petit rhume.",
+          "exampleEnglish": "It's only a little cold."
+        },
+        {
+          "id": "je-suis-tombe",
+          "type": "grammar",
+          "french": "Je suis tombé",
+          "english": "I fell (said by a man)",
+          "verb": "tomber",
+          "pronunciation": "zhuh swee tohn-BAY",
+          "audio": "assets/audio/a2/u04/je_suis_tombe.mp3",
+          "note": "Tomber uses être in the past. A woman writes tombée. Tomber malade is to fall ill.",
+          "exampleFrench": "Je suis tombé dans la rue.",
+          "exampleEnglish": "I fell in the street."
+        },
+        {
+          "id": "ca-fait-mal",
+          "type": "phrase",
+          "french": "Ça fait mal",
+          "english": "It hurts",
+          "verb": "faire",
+          "pronunciation": "sah feh MAL",
+          "audio": "assets/audio/a2/u04/ca_fait_mal.mp3",
+          "note": "For the thing that hurts. As a question: Ça fait mal ?",
+          "exampleFrench": "Aïe, ça fait mal !",
+          "exampleEnglish": "Ouch, it hurts!"
+        },
+        {
+          "id": "depuis-quand",
+          "type": "phrase",
+          "french": "Depuis quand ?",
+          "english": "Since when?",
+          "pronunciation": "duh-pwee KAHN",
+          "audio": "assets/audio/a2/u04/depuis_quand.mp3",
+          "note": "You know depuis. The answer uses it too: depuis trois jours.",
+          "exampleFrench": "Vous toussez depuis quand ?",
+          "exampleEnglish": "How long have you been coughing?"
+        },
+        {
+          "id": "fort",
+          "type": "word",
+          "french": "Fort",
+          "english": "Strong / Loud / Hard",
+          "pronunciation": "for",
+          "audio": "assets/audio/a2/u04/fort.mp3",
+          "note": "With a feminine word, forte, and then you hear the t.",
+          "exampleFrench": "J'ai une forte fièvre.",
+          "exampleEnglish": "I have a high temperature."
+        },
+        {
+          "id": "trop",
+          "type": "word",
+          "french": "Trop",
+          "english": "Too much / Too",
+          "pronunciation": "troh",
+          "audio": "assets/audio/a2/u04/trop.mp3",
+          "note": "You know trop cher. After a verb it means \"too much\".",
+          "exampleFrench": "Tu travailles trop.",
+          "exampleEnglish": "You work too much."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u04-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai mal à la tête": "I have a headache",
+            "J'ai mal au ventre": "I have a stomach ache",
+            "Le dos": "The back",
+            "La gorge": "The throat",
+            "Le bras": "The arm",
+            "Les yeux": "The eyes"
+          }
+        },
+        {
+          "id": "a2-u04-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where does it hurt?",
+          "french": "J'ai mal aux jambes.",
+          "answer": "The legs",
+          "options": [
+            "The legs",
+            "The eyes",
+            "The arms"
+          ],
+          "itemId": "la-jambe",
+          "audio": "assets/audio/a2/u04/jai_mal_aux_jambes.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e3",
+          "type": "fillGap",
+          "prompt": "J'ai mal ___ tête.",
+          "answer": "à la",
+          "options": [
+            "au",
+            "à la",
+            "aux"
+          ],
+          "itemId": "jai-mal-a"
+        },
+        {
+          "id": "a2-u04-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Aminata est malade, elle reste au lit.\" How is Aminata?",
+          "answer": "Ill",
+          "options": [
+            "On holiday",
+            "Ill",
+            "Busy"
+          ],
+          "itemId": "malade"
+        },
+        {
+          "id": "a2-u04-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l2-e6",
+          "type": "shadowing",
+          "french": "Je me sens mal",
+          "itemId": "je-me-sens-mal",
+          "audio": "assets/audio/a2/u04/je_me_sens_mal.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e7",
+          "type": "wordCard",
+          "itemId": "malade"
+        },
+        {
+          "id": "a2-u04-l2-e8",
+          "type": "wordCard",
+          "itemId": "jai-de-la-fievre"
+        },
+        {
+          "id": "a2-u04-l2-e9",
+          "type": "shadowing",
+          "french": "J'ai de la fièvre",
+          "itemId": "jai-de-la-fievre",
+          "audio": "assets/audio/a2/u04/jai_de_la_fievre.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e10",
+          "type": "wordCard",
+          "itemId": "je-tousse"
+        },
+        {
+          "id": "a2-u04-l2-e11",
+          "type": "wordCard",
+          "itemId": "un-rhume"
+        },
+        {
+          "id": "a2-u04-l2-e12",
+          "type": "wordCard",
+          "itemId": "je-suis-tombe"
+        },
+        {
+          "id": "a2-u04-l2-e13",
+          "type": "shadowing",
+          "french": "Je suis tombé",
+          "itemId": "je-suis-tombe",
+          "audio": "assets/audio/a2/u04/je_suis_tombe.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e14",
+          "type": "wordCard",
+          "itemId": "ca-fait-mal"
+        },
+        {
+          "id": "a2-u04-l2-e15",
+          "type": "wordCard",
+          "itemId": "depuis-quand"
+        },
+        {
+          "id": "a2-u04-l2-e16",
+          "type": "wordCard",
+          "itemId": "fort"
+        },
+        {
+          "id": "a2-u04-l2-e17",
+          "type": "shadowing",
+          "french": "Fort",
+          "itemId": "fort",
+          "audio": "assets/audio/a2/u04/fort.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e18",
+          "type": "wordCard",
+          "itemId": "trop"
+        },
+        {
+          "id": "a2-u04-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does he have?",
+          "french": "J'ai de la fièvre",
+          "answer": "A temperature",
+          "options": [
+            "A headache",
+            "A cold",
+            "A temperature"
+          ],
+          "itemId": "jai-de-la-fievre",
+          "audio": "assets/audio/a2/u04/jai_de_la_fievre.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Malade": "Ill",
+            "Un rhume": "A cold",
+            "Je tousse": "I'm coughing",
+            "Je suis tombé": "I fell",
+            "Ça fait mal": "It hurts"
+          }
+        },
+        {
+          "id": "a2-u04-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "You touch something very hot. What do you say?",
+          "answer": "Aïe, ça fait mal !",
+          "options": [
+            "Désolé, j'ai fini.",
+            "Super, c'est frais !",
+            "Aïe, ça fait mal !"
+          ],
+          "itemId": "ca-fait-mal"
+        },
+        {
+          "id": "a2-u04-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "What happened to her?",
+          "french": "Je suis tombée dans la rue.",
+          "answer": "She fell",
+          "options": [
+            "She forgot something",
+            "She fell",
+            "She got lost"
+          ],
+          "itemId": "je-suis-tombe",
+          "audio": "assets/audio/a2/u04/je_suis_tombee_dans_la_rue.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "The doctor asks \"Depuis quand ?\" What do you answer?",
+          "answer": "Depuis deux jours.",
+          "options": [
+            "Trois fois par jour.",
+            "À la jambe.",
+            "Depuis deux jours."
+          ],
+          "itemId": "depuis-quand"
+        },
+        {
+          "id": "a2-u04-l2-e24",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Avoir": "de la fièvre",
+            "Tomber": "malade",
+            "Se sentir": "mal"
+          },
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l2-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the friend think?",
+          "french": "Tu travailles trop !",
+          "answer": "You work too much",
+          "options": [
+            "You work too much",
+            "You work well",
+            "You don't work enough"
+          ],
+          "itemId": "trop",
+          "audio": "assets/audio/a2/u04/tu_travailles_trop.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Je tousse",
+            "Je tombe",
+            "Je me sens mal",
+            "Un rhume"
+          ],
+          "answer": "Un rhume",
+          "why": "The others are verbs.",
+          "itemId": "un-rhume"
+        },
+        {
+          "id": "a2-u04-l2-e27",
+          "type": "multipleChoice",
+          "prompt": "\"Je me sens mal.\" What does the person need?",
+          "answer": "Help",
+          "options": [
+            "The bill",
+            "Help",
+            "A coffee"
+          ],
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l2-e28",
+          "type": "listenAndChoose",
+          "prompt": "How is the noise?",
+          "french": "Le bruit est trop fort.",
+          "answer": "Too loud",
+          "options": [
+            "Too loud",
+            "Quiet",
+            "Funny"
+          ],
+          "itemId": "fort",
+          "audio": "assets/audio/a2/u04/le_bruit_est_trop_fort.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e29",
+          "type": "fillGap",
+          "prompt": "Je me ___ mal depuis ce matin.",
+          "answer": "sens",
+          "options": [
+            "sens",
+            "suis",
+            "sent"
+          ],
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l2-e30",
+          "type": "buildSentence",
+          "english": "My daughter has a temperature and she's coughing.",
+          "tiles": [
+            "a",
+            "fièvre",
+            "de",
+            "elle",
+            "fille",
+            "tousse",
+            "la",
+            "et",
+            "ma"
+          ],
+          "answer": "Ma fille a de la fièvre et elle tousse.",
+          "alsoCorrect": [
+            "Ma fille tousse et elle a de la fièvre."
+          ],
+          "itemId": "jai-de-la-fievre"
+        },
+        {
+          "id": "a2-u04-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Il a tombé dans le jardin.",
+          "answer": "Il est tombé dans le jardin.",
+          "options": [
+            "va",
+            "es",
+            "est"
+          ],
+          "why": "Tomber uses être: il est tombé.",
+          "itemId": "je-suis-tombe"
+        },
+        {
+          "id": "a2-u04-l2-e32",
+          "type": "fillGap",
+          "prompt": "Vous toussez depuis ___ ?",
+          "answer": "quand",
+          "options": [
+            "quand",
+            "combien",
+            "où"
+          ],
+          "itemId": "depuis-quand"
+        },
+        {
+          "id": "a2-u04-l2-e33",
+          "type": "translate",
+          "english": "I'm coughing a lot.",
+          "answer": "Je tousse beaucoup.",
+          "itemId": "je-tousse"
+        },
+        {
+          "id": "a2-u04-l2-e34",
+          "type": "buildSentence",
+          "english": "He's ill, he has a cold.",
+          "tiles": [
+            "il",
+            "il",
+            "un",
+            "a",
+            "malade",
+            "rhume",
+            "est"
+          ],
+          "answer": "Il est malade, il a un rhume.",
+          "alsoCorrect": [
+            "Il a un rhume, il est malade."
+          ],
+          "itemId": "un-rhume"
+        },
+        {
+          "id": "a2-u04-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère est malades.",
+          "answer": "Ma mère est malade.",
+          "options": [
+            "malade",
+            "marié",
+            "mal"
+          ],
+          "why": "Malade has no s for one person. It is the same for a man and a woman.",
+          "itemId": "malade"
+        },
+        {
+          "id": "a2-u04-l2-e36",
+          "type": "fillGap",
+          "prompt": "J'ai une ___ fièvre.",
+          "answer": "forte",
+          "options": [
+            "trop",
+            "forte",
+            "fort"
+          ],
+          "itemId": "fort"
+        },
+        {
+          "id": "a2-u04-l2-e37",
+          "type": "buildSentence",
+          "english": "I ate too much last night.",
+          "tiles": [
+            "soir",
+            "hier",
+            "j'ai",
+            "mangé",
+            "trop"
+          ],
+          "answer": "J'ai trop mangé hier soir.",
+          "alsoCorrect": [
+            "Hier soir, j'ai trop mangé."
+          ],
+          "itemId": "trop"
+        },
+        {
+          "id": "a2-u04-l2-e38",
+          "type": "translate",
+          "english": "It hurts!",
+          "answer": "Ça fait mal !",
+          "itemId": "ca-fait-mal"
+        },
+        {
+          "id": "a2-u04-l2-e39",
+          "type": "dictation",
+          "answer": "Je me sens très mal aujourd'hui.",
+          "itemId": "je-me-sens-mal",
+          "audio": "assets/audio/a2/u04/je_me_sens_tres_mal_aujourdhui.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai de la fièvre et je tousse.",
+          "itemId": "je-tousse",
+          "audio": "assets/audio/a2/u04/jai_de_la_fievre_et_je_tousse.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e41",
+          "type": "sayIt",
+          "english": "I'm ill.",
+          "answer": "Je suis malade.",
+          "itemId": "malade"
+        },
+        {
+          "id": "a2-u04-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis tombé et ça fait mal.",
+          "itemId": "ca-fait-mal",
+          "audio": "assets/audio/a2/u04/je_suis_tombe_et_ca_fait_mal.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e43",
+          "type": "sayIt",
+          "english": "I have a cold.",
+          "answer": "J'ai un rhume.",
+          "itemId": "un-rhume"
+        },
+        {
+          "id": "a2-u04-l2-e44",
+          "type": "sayIt",
+          "english": "I feel unwell.",
+          "answer": "Je me sens mal.",
+          "alsoCorrect": [
+            "Je ne me sens pas bien."
+          ],
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Depuis quand vous avez de la fièvre ?",
+          "itemId": "depuis-quand",
+          "audio": "assets/audio/a2/u04/depuis_quand_vous_avez_de_la_fievre.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e46",
+          "type": "sayIt",
+          "english": "I fell.",
+          "answer": "Je suis tombé.",
+          "alsoCorrect": [
+            "Je suis tombée."
+          ],
+          "itemId": "je-suis-tombe"
+        },
+        {
+          "id": "a2-u04-l2-e47",
+          "type": "sayIt",
+          "english": "You are ill. Say two things that are wrong, and since when.",
+          "answer": "Je… et j'ai… depuis…",
+          "itemId": "jai-de-la-fievre"
+        },
+        {
+          "id": "a2-u04-l2-e48",
+          "type": "dictation",
+          "answer": "Tu parles trop fort.",
+          "itemId": "fort",
+          "audio": "assets/audio/a2/u04/tu_parles_trop_fort.mp3"
+        },
+        {
+          "id": "a2-u04-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Je suis tombé malade en janvier.\" What happened in January?",
+          "answer": "He got ill",
+          "options": [
+            "He had an accident",
+            "He got better",
+            "He got ill"
+          ],
+          "itemId": "malade"
+        },
+        {
+          "id": "a2-u04-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Malade": "Ill",
+            "Un rhume": "A cold",
+            "Je tousse": "I'm coughing",
+            "J'ai de la fièvre": "I have a temperature",
+            "Je suis tombé": "I fell",
+            "Depuis quand ?": "Since when?",
+            "Fort": "Strong, loud",
+            "Trop": "Too much"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u04-l3",
+      "title": "At the doctor's",
+      "topic": "The doctor's orders",
+      "outcome": "You can make an appointment and follow a doctor's instructions.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-rendez-vous",
+          "type": "word",
+          "french": "Un rendez-vous",
+          "english": "An appointment",
+          "pronunciation": "uhn rahn-day-VOO",
+          "audio": "assets/audio/a2/u04/un_rendez_vous.mp3",
+          "note": "For the doctor or the bank, and for a date too.",
+          "exampleFrench": "J'ai un rendez-vous à dix heures.",
+          "exampleEnglish": "I have an appointment at ten."
+        },
+        {
+          "id": "une-ordonnance",
+          "type": "word",
+          "french": "Une ordonnance",
+          "english": "A prescription",
+          "pronunciation": "ewn or-doh-NAHNSS",
+          "audio": "assets/audio/a2/u04/une_ordonnance.mp3",
+          "note": "The doctor writes it, and you take it to the pharmacy.",
+          "exampleFrench": "Voici votre ordonnance.",
+          "exampleEnglish": "Here is your prescription."
+        },
+        {
+          "id": "un-medicament",
+          "type": "word",
+          "french": "Un médicament",
+          "english": "A medicine",
+          "pronunciation": "uhn may-dee-ka-MAHN",
+          "audio": "assets/audio/a2/u04/un_medicament.mp3",
+          "note": "A doctor is un médecin. The medicine is un médicament.",
+          "exampleFrench": "Ce médicament est très bon.",
+          "exampleEnglish": "This medicine is very good."
+        },
+        {
+          "id": "prenez",
+          "type": "grammar",
+          "french": "Prenez",
+          "english": "Take (an order, polite)",
+          "verb": "prendre",
+          "pronunciation": "pruh-NAY",
+          "audio": "assets/audio/a2/u04/prenez.mp3",
+          "note": "To give an order, use the vous form without vous. To a friend: prends.",
+          "exampleFrench": "Prenez ce médicament le soir.",
+          "exampleEnglish": "Take this medicine in the evening."
+        },
+        {
+          "id": "restez-au-lit",
+          "type": "phrase",
+          "french": "Restez au lit",
+          "english": "Stay in bed",
+          "verb": "rester",
+          "pronunciation": "ress-tay oh LEE",
+          "audio": "assets/audio/a2/u04/restez_au_lit.mp3",
+          "note": "To a friend: Reste au lit. With tu, -er verbs lose their s in an order.",
+          "exampleFrench": "Restez au lit pendant deux jours.",
+          "exampleEnglish": "Stay in bed for two days."
+        },
+        {
+          "id": "reposez-vous",
+          "type": "phrase",
+          "french": "Reposez-vous",
+          "english": "Get some rest",
+          "verb": "se reposer",
+          "pronunciation": "ruh-poh-zay VOO",
+          "audio": "assets/audio/a2/u04/reposez_vous.mp3",
+          "note": "The order from se reposer. To a friend: repose-toi.",
+          "exampleFrench": "Rentrez et reposez-vous.",
+          "exampleEnglish": "Go home and get some rest."
+        },
+        {
+          "id": "ne-sortez-pas",
+          "type": "grammar",
+          "french": "Ne sortez pas",
+          "english": "Don't go out",
+          "verb": "sortir",
+          "pronunciation": "nuh sor-tay PAH",
+          "audio": "assets/audio/a2/u04/ne_sortez_pas.mp3",
+          "note": "An order with no: ne and pas around the verb.",
+          "exampleFrench": "Ne sortez pas ce soir, il fait froid.",
+          "exampleEnglish": "Don't go out tonight, it's cold."
+        },
+        {
+          "id": "respirez",
+          "type": "word",
+          "french": "Respirez",
+          "english": "Breathe",
+          "verb": "respirer",
+          "pronunciation": "ress-pee-RAY",
+          "audio": "assets/audio/a2/u04/respirez.mp3",
+          "note": "From respirer. The doctor says it with a cold thing on your back.",
+          "exampleFrench": "Respirez bien fort.",
+          "exampleEnglish": "Take a deep breath."
+        },
+        {
+          "id": "une-fois",
+          "type": "phrase",
+          "french": "Trois fois par jour",
+          "english": "Three times a day",
+          "pronunciation": "trwah fwah par ZHOOR",
+          "audio": "assets/audio/a2/u04/trois_fois_par_jour.mp3",
+          "note": "Une fois is once, deux fois is twice.",
+          "exampleFrench": "Prenez-le trois fois par jour.",
+          "exampleEnglish": "Take it three times a day."
+        },
+        {
+          "id": "un-dentiste",
+          "type": "word",
+          "french": "Un dentiste",
+          "english": "A dentist",
+          "pronunciation": "uhn dahn-TEEST",
+          "audio": "assets/audio/a2/u04/un_dentiste.mp3",
+          "note": "For a woman: une dentiste.",
+          "exampleFrench": "Je vais chez le dentiste.",
+          "exampleEnglish": "I'm going to the dentist's."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u04-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Malade": "Ill",
+            "Je tousse": "I'm coughing",
+            "Un rhume": "A cold",
+            "Ça fait mal": "It hurts",
+            "La bouche": "The mouth",
+            "Fort": "Strong, loud"
+          }
+        },
+        {
+          "id": "a2-u04-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong?",
+          "french": "Mon fils a de la fièvre.",
+          "answer": "He has a temperature",
+          "options": [
+            "He fell",
+            "He has a cold",
+            "He has a temperature"
+          ],
+          "itemId": "jai-de-la-fievre",
+          "audio": "assets/audio/a2/u04/mon_fils_a_de_la_fievre.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je me sent mal.",
+          "answer": "Je me sens mal.",
+          "options": [
+            "sens",
+            "sentir",
+            "sentez"
+          ],
+          "why": "With je, it is sens. It sounds the same.",
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: the doctor gives you a paper for the pharmacy. \"Voici votre ordonnance.\" What is it?",
+          "answer": "A prescription",
+          "options": [
+            "A letter",
+            "A bill",
+            "A prescription"
+          ],
+          "itemId": "une-ordonnance"
+        },
+        {
+          "id": "a2-u04-l3-e5",
+          "type": "wordCard",
+          "itemId": "un-rendez-vous"
+        },
+        {
+          "id": "a2-u04-l3-e6",
+          "type": "shadowing",
+          "french": "Un rendez-vous",
+          "itemId": "un-rendez-vous",
+          "audio": "assets/audio/a2/u04/un_rendez_vous.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e7",
+          "type": "wordCard",
+          "itemId": "une-ordonnance"
+        },
+        {
+          "id": "a2-u04-l3-e8",
+          "type": "wordCard",
+          "itemId": "un-medicament"
+        },
+        {
+          "id": "a2-u04-l3-e9",
+          "type": "shadowing",
+          "french": "Un médicament",
+          "itemId": "un-medicament",
+          "audio": "assets/audio/a2/u04/un_medicament.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e10",
+          "type": "wordCard",
+          "itemId": "prenez"
+        },
+        {
+          "id": "a2-u04-l3-e11",
+          "type": "wordCard",
+          "itemId": "restez-au-lit"
+        },
+        {
+          "id": "a2-u04-l3-e12",
+          "type": "wordCard",
+          "itemId": "reposez-vous"
+        },
+        {
+          "id": "a2-u04-l3-e13",
+          "type": "shadowing",
+          "french": "Reposez-vous",
+          "itemId": "reposez-vous",
+          "audio": "assets/audio/a2/u04/reposez_vous.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e14",
+          "type": "wordCard",
+          "itemId": "ne-sortez-pas"
+        },
+        {
+          "id": "a2-u04-l3-e15",
+          "type": "wordCard",
+          "itemId": "respirez"
+        },
+        {
+          "id": "a2-u04-l3-e16",
+          "type": "shadowing",
+          "french": "Respirez",
+          "itemId": "respirez",
+          "audio": "assets/audio/a2/u04/respirez.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-fois"
+        },
+        {
+          "id": "a2-u04-l3-e18",
+          "type": "wordCard",
+          "itemId": "un-dentiste"
+        },
+        {
+          "id": "a2-u04-l3-e19",
+          "type": "shadowing",
+          "french": "Un dentiste",
+          "itemId": "un-dentiste",
+          "audio": "assets/audio/a2/u04/un_dentiste.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor say?",
+          "french": "Reposez-vous bien.",
+          "answer": "Get some rest",
+          "options": [
+            "Come back tomorrow",
+            "Get some rest",
+            "Take this"
+          ],
+          "itemId": "reposez-vous",
+          "audio": "assets/audio/a2/u04/reposez_vous_bien.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un rendez-vous": "An appointment",
+            "Un médicament": "A medicine",
+            "Prenez": "Take",
+            "Respirez": "Breathe",
+            "Une ordonnance": "A prescription"
+          }
+        },
+        {
+          "id": "a2-u04-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Your teeth hurt. Who do you see?",
+          "answer": "Un dentiste",
+          "options": [
+            "Un dentiste",
+            "Un cuisinier",
+            "Un vendeur"
+          ],
+          "itemId": "un-dentiste"
+        },
+        {
+          "id": "a2-u04-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "How often?",
+          "french": "Prenez ce médicament deux fois par jour.",
+          "answer": "Twice a day",
+          "options": [
+            "Three times a day",
+            "Once a day",
+            "Twice a day"
+          ],
+          "itemId": "une-fois",
+          "audio": "assets/audio/a2/u04/prenez_ce_medicament_deux_fois_par_jour.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "You have a high temperature. What does the doctor say?",
+          "answer": "Ne sortez pas.",
+          "options": [
+            "Sortez avec des amis.",
+            "Dansez un peu.",
+            "Ne sortez pas."
+          ],
+          "itemId": "ne-sortez-pas"
+        },
+        {
+          "id": "a2-u04-l3-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Prenez": "ce médicament",
+            "Restez": "au lit",
+            "Respirez": "bien fort"
+          },
+          "itemId": "restez-au-lit"
+        },
+        {
+          "id": "a2-u04-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want?",
+          "french": "Bonjour, je voudrais un rendez-vous.",
+          "answer": "An appointment",
+          "options": [
+            "A medicine",
+            "An appointment",
+            "A room"
+          ],
+          "itemId": "un-rendez-vous",
+          "audio": "assets/audio/a2/u04/bonjour_je_voudrais_un_rendez_vous.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un médecin",
+            "Respirez",
+            "Un dentiste",
+            "Un infirmier"
+          ],
+          "answer": "Respirez",
+          "why": "The others are people who look after you.",
+          "itemId": "respirez"
+        },
+        {
+          "id": "a2-u04-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "Which one is an order?",
+          "answer": "Prenez de l'eau.",
+          "options": [
+            "Vous voulez de l'eau ?",
+            "Vous prenez de l'eau.",
+            "Prenez de l'eau."
+          ],
+          "itemId": "prenez"
+        },
+        {
+          "id": "a2-u04-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor tell you?",
+          "french": "Restez au lit pendant trois jours.",
+          "answer": "To stay in bed",
+          "options": [
+            "To go out a little",
+            "To stay in bed",
+            "To come back in three days"
+          ],
+          "itemId": "restez-au-lit",
+          "audio": "assets/audio/a2/u04/restez_au_lit_pendant_trois_jours.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e30",
+          "type": "fillGap",
+          "prompt": "J'ai un ___ avec le médecin à midi.",
+          "answer": "rendez-vous",
+          "options": [
+            "rendez-vous",
+            "médicament",
+            "rhume"
+          ],
+          "itemId": "un-rendez-vous"
+        },
+        {
+          "id": "a2-u04-l3-e31",
+          "type": "buildSentence",
+          "english": "Take this medicine twice a day.",
+          "tiles": [
+            "par",
+            "ce",
+            "jour",
+            "prenez",
+            "fois",
+            "médicament",
+            "deux"
+          ],
+          "answer": "Prenez ce médicament deux fois par jour.",
+          "itemId": "une-fois"
+        },
+        {
+          "id": "a2-u04-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Monsieur, prends ce médicament.",
+          "answer": "Monsieur, prenez ce médicament.",
+          "options": [
+            "prenez",
+            "prends",
+            "prendre"
+          ],
+          "why": "To Monsieur you say vous, so the order is prenez.",
+          "itemId": "prenez"
+        },
+        {
+          "id": "a2-u04-l3-e33",
+          "type": "fillGap",
+          "prompt": "Rentrez à la maison et ___-vous.",
+          "answer": "reposez",
+          "options": [
+            "sortez",
+            "reposez",
+            "restez"
+          ],
+          "itemId": "reposez-vous"
+        },
+        {
+          "id": "a2-u04-l3-e34",
+          "type": "translate",
+          "english": "Don't go out!",
+          "answer": "Ne sortez pas !",
+          "alsoCorrect": [
+            "Ne sors pas !"
+          ],
+          "itemId": "ne-sortez-pas"
+        },
+        {
+          "id": "a2-u04-l3-e35",
+          "type": "buildSentence",
+          "english": "The pharmacy needs your prescription.",
+          "tiles": [
+            "la",
+            "ordonnance",
+            "a",
+            "besoin",
+            "de",
+            "pharmacie",
+            "votre"
+          ],
+          "answer": "La pharmacie a besoin de votre ordonnance.",
+          "itemId": "une-ordonnance"
+        },
+        {
+          "id": "a2-u04-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Restez aux lit.",
+          "answer": "Restez au lit.",
+          "options": [
+            "au",
+            "à la",
+            "aux"
+          ],
+          "why": "Lit is one thing and masculine: au lit.",
+          "itemId": "restez-au-lit"
+        },
+        {
+          "id": "a2-u04-l3-e37",
+          "type": "fillGap",
+          "prompt": "Ouvrez la bouche et ___ fort.",
+          "answer": "respirez",
+          "options": [
+            "dormez",
+            "respirez",
+            "mangez"
+          ],
+          "itemId": "respirez"
+        },
+        {
+          "id": "a2-u04-l3-e38",
+          "type": "buildSentence",
+          "english": "I have an appointment with the dentist tomorrow.",
+          "tiles": [
+            "rendez-vous",
+            "j'ai",
+            "le",
+            "demain",
+            "un",
+            "dentiste",
+            "avec"
+          ],
+          "answer": "J'ai un rendez-vous avec le dentiste demain.",
+          "alsoCorrect": [
+            "Demain, j'ai un rendez-vous avec le dentiste.",
+            "J'ai un rendez-vous demain avec le dentiste."
+          ],
+          "itemId": "un-dentiste"
+        },
+        {
+          "id": "a2-u04-l3-e39",
+          "type": "translate",
+          "english": "I'm looking for a medicine.",
+          "answer": "Je cherche un médicament.",
+          "itemId": "un-medicament"
+        },
+        {
+          "id": "a2-u04-l3-e40",
+          "type": "dictation",
+          "answer": "Prenez ce médicament le matin.",
+          "itemId": "un-medicament",
+          "audio": "assets/audio/a2/u04/prenez_ce_medicament_le_matin.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais un rendez-vous avec le médecin.",
+          "itemId": "un-rendez-vous",
+          "audio": "assets/audio/a2/u04/je_voudrais_un_rendez_vous_avec_le_medecin.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e42",
+          "type": "sayIt",
+          "english": "Breathe! (polite)",
+          "answer": "Respirez !",
+          "itemId": "respirez"
+        },
+        {
+          "id": "a2-u04-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ne sortez pas et reposez-vous.",
+          "itemId": "ne-sortez-pas",
+          "audio": "assets/audio/a2/u04/ne_sortez_pas_et_reposez_vous.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e44",
+          "type": "sayIt",
+          "english": "Three times a day.",
+          "answer": "Trois fois par jour.",
+          "alsoCorrect": [
+            "3 fois par jour."
+          ],
+          "itemId": "une-fois"
+        },
+        {
+          "id": "a2-u04-l3-e45",
+          "type": "sayIt",
+          "english": "Stay in bed. (polite)",
+          "answer": "Restez au lit.",
+          "itemId": "restez-au-lit"
+        },
+        {
+          "id": "a2-u04-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai une ordonnance pour ce médicament.",
+          "itemId": "une-ordonnance",
+          "audio": "assets/audio/a2/u04/jai_une_ordonnance_pour_ce_medicament.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e47",
+          "type": "sayIt",
+          "english": "Get some rest! (polite)",
+          "answer": "Reposez-vous !",
+          "alsoCorrect": [
+            "Reposez-vous bien !"
+          ],
+          "itemId": "reposez-vous"
+        },
+        {
+          "id": "a2-u04-l3-e48",
+          "type": "sayIt",
+          "english": "Your friend has a cold. Give two pieces of advice, as orders.",
+          "answer": "Reste… et prends…",
+          "itemId": "prenez"
+        },
+        {
+          "id": "a2-u04-l3-e49",
+          "type": "dictation",
+          "answer": "Je vais chez le dentiste lundi.",
+          "itemId": "un-dentiste",
+          "audio": "assets/audio/a2/u04/je_vais_chez_le_dentiste_lundi.mp3"
+        },
+        {
+          "id": "a2-u04-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Ne prenez pas ce médicament avant de manger.\" When do you take it?",
+          "answer": "After a meal",
+          "options": [
+            "After a meal",
+            "Before a meal"
+          ],
+          "itemId": "prenez"
+        },
+        {
+          "id": "a2-u04-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un rendez-vous": "An appointment",
+            "Une ordonnance": "A prescription",
+            "Un médicament": "A medicine",
+            "Restez au lit": "Stay in bed",
+            "Reposez-vous": "Get some rest",
+            "Ne sortez pas": "Don't go out",
+            "Trois fois par jour": "Three times a day",
+            "Un dentiste": "A dentist"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u04-l4",
+      "title": "Get well soon",
+      "topic": "Getting better",
+      "outcome": "You can say what you need, wish someone well and call for help.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai-besoin-de",
+          "type": "phrase",
+          "french": "J'ai besoin de…",
+          "english": "I need…",
+          "verb": "avoir",
+          "pronunciation": "zhay buh-zwan DUH",
+          "audio": "assets/audio/a2/u04/jai_besoin_de.mp3",
+          "note": "A thing or a verb can follow: besoin d'eau, besoin de dormir.",
+          "exampleFrench": "J'ai besoin de dormir.",
+          "exampleEnglish": "I need to sleep."
+        },
+        {
+          "id": "ca-va-mieux",
+          "type": "phrase",
+          "french": "Ça va mieux",
+          "english": "It's better / I'm feeling better",
+          "verb": "aller",
+          "pronunciation": "sah vah MYUH",
+          "audio": "assets/audio/a2/u04/ca_va_mieux.mp3",
+          "note": "Mieux is the \"better\" of bien. The x is silent.",
+          "exampleFrench": "Ça va mieux ce matin ?",
+          "exampleEnglish": "Are you feeling better this morning?"
+        },
+        {
+          "id": "soigne-toi-bien",
+          "type": "phrase",
+          "french": "Soigne-toi bien !",
+          "english": "Look after yourself! (to someone ill)",
+          "verb": "se soigner",
+          "pronunciation": "swan-yuh twah BYAN",
+          "audio": "assets/audio/a2/u04/soigne_toi_bien.mp3",
+          "note": "With vous: soignez-vous bien ! Another one: Bon rétablissement !",
+          "exampleFrench": "Tu es malade ? Soigne-toi bien !",
+          "exampleEnglish": "You're ill? Look after yourself!"
+        },
+        {
+          "id": "bon-courage",
+          "type": "phrase",
+          "french": "Bon courage !",
+          "english": "Good luck! / Hang in there!",
+          "pronunciation": "bohn koo-RAZH",
+          "audio": "assets/audio/a2/u04/bon_courage.mp3",
+          "note": "For something hard: a long day, a night at work. For an exam or a game: Bonne chance !",
+          "exampleFrench": "Tu travailles dimanche ? Bon courage !",
+          "exampleEnglish": "You're working on Sunday? Hang in there!"
+        },
+        {
+          "id": "au-secours",
+          "type": "phrase",
+          "french": "Au secours !",
+          "english": "Help!",
+          "pronunciation": "oh suh-KOOR",
+          "audio": "assets/audio/a2/u04/au_secours.mp3",
+          "note": "You shout it. For a little help, say Vous pouvez m'aider ?",
+          "exampleFrench": "Au secours, il est tombé !",
+          "exampleEnglish": "Help, he's fallen!"
+        },
+        {
+          "id": "appelez",
+          "type": "word",
+          "french": "Appelez…",
+          "english": "Call…",
+          "verb": "appeler",
+          "pronunciation": "ap-LAY",
+          "audio": "assets/audio/a2/u04/appelez.mp3",
+          "note": "From appeler, like je m'appelle. In Europe, 112 is the number for all emergencies.",
+          "exampleFrench": "Appelez un médecin, vite !",
+          "exampleEnglish": "Call a doctor, quickly!"
+        },
+        {
+          "id": "les-urgences",
+          "type": "word",
+          "french": "Les urgences",
+          "english": "A&E / The emergency room",
+          "pronunciation": "lay zewr-ZHAHNSS",
+          "audio": "assets/audio/a2/u04/les_urgences.mp3",
+          "note": "Always plural. One emergency: une urgence.",
+          "exampleFrench": "Il est allé aux urgences.",
+          "exampleEnglish": "He went to A&E."
+        },
+        {
+          "id": "grave",
+          "type": "word",
+          "french": "Grave",
+          "english": "Serious",
+          "pronunciation": "grav",
+          "audio": "assets/audio/a2/u04/grave.mp3",
+          "note": "Ce n'est pas grave is also how you say \"never mind\".",
+          "exampleFrench": "Ce n'est pas grave.",
+          "exampleEnglish": "It's not serious."
+        },
+        {
+          "id": "en-forme",
+          "type": "phrase",
+          "french": "En forme",
+          "english": "In good shape / Full of energy",
+          "pronunciation": "ahn FORM",
+          "audio": "assets/audio/a2/u04/en_forme.mp3",
+          "note": "For how you feel today, not only for sport.",
+          "exampleFrench": "Je suis en forme ce matin !",
+          "exampleEnglish": "I'm full of energy this morning!"
+        },
+        {
+          "id": "la-sante",
+          "type": "word",
+          "french": "La santé",
+          "english": "Health",
+          "pronunciation": "la sahn-TAY",
+          "audio": "assets/audio/a2/u04/la_sante.mp3",
+          "note": "When people raise their glasses, they say it too: Santé !",
+          "exampleFrench": "Nager, c'est bon pour la santé.",
+          "exampleEnglish": "Swimming is good for your health."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u04-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un rendez-vous": "An appointment",
+            "Un médicament": "A medicine",
+            "Prenez": "Take",
+            "Une ordonnance": "A prescription",
+            "Malade": "Ill",
+            "Trop": "Too much"
+          }
+        },
+        {
+          "id": "a2-u04-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor say?",
+          "french": "Ne sortez pas ce soir.",
+          "answer": "Don't go out",
+          "options": [
+            "Don't go out",
+            "Don't eat",
+            "Don't work"
+          ],
+          "itemId": "ne-sortez-pas",
+          "audio": "assets/audio/a2/u04/ne_sortez_pas_ce_soir.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e3",
+          "type": "fillGap",
+          "prompt": "Prenez ce médicament trois ___ par jour.",
+          "answer": "fois",
+          "options": [
+            "jours",
+            "fois",
+            "heures"
+          ],
+          "itemId": "une-fois"
+        },
+        {
+          "id": "a2-u04-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: yesterday you were ill. Today you say \"Ça va mieux.\" How do you feel?",
+          "answer": "Better",
+          "options": [
+            "The same",
+            "Worse",
+            "Better"
+          ],
+          "itemId": "ca-va-mieux"
+        },
+        {
+          "id": "a2-u04-l4-e5",
+          "type": "wordCard",
+          "itemId": "jai-besoin-de"
+        },
+        {
+          "id": "a2-u04-l4-e6",
+          "type": "shadowing",
+          "french": "J'ai besoin de…",
+          "itemId": "jai-besoin-de",
+          "audio": "assets/audio/a2/u04/jai_besoin_de.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e7",
+          "type": "wordCard",
+          "itemId": "ca-va-mieux"
+        },
+        {
+          "id": "a2-u04-l4-e8",
+          "type": "wordCard",
+          "itemId": "soigne-toi-bien"
+        },
+        {
+          "id": "a2-u04-l4-e9",
+          "type": "shadowing",
+          "french": "Soigne-toi bien !",
+          "itemId": "soigne-toi-bien",
+          "audio": "assets/audio/a2/u04/soigne_toi_bien.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e10",
+          "type": "wordCard",
+          "itemId": "bon-courage"
+        },
+        {
+          "id": "a2-u04-l4-e11",
+          "type": "wordCard",
+          "itemId": "au-secours"
+        },
+        {
+          "id": "a2-u04-l4-e12",
+          "type": "shadowing",
+          "french": "Au secours !",
+          "itemId": "au-secours",
+          "audio": "assets/audio/a2/u04/au_secours.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e13",
+          "type": "wordCard",
+          "itemId": "appelez"
+        },
+        {
+          "id": "a2-u04-l4-e14",
+          "type": "wordCard",
+          "itemId": "les-urgences"
+        },
+        {
+          "id": "a2-u04-l4-e15",
+          "type": "shadowing",
+          "french": "Les urgences",
+          "itemId": "les-urgences",
+          "audio": "assets/audio/a2/u04/les_urgences.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e16",
+          "type": "wordCard",
+          "itemId": "grave"
+        },
+        {
+          "id": "a2-u04-l4-e17",
+          "type": "wordCard",
+          "itemId": "en-forme"
+        },
+        {
+          "id": "a2-u04-l4-e18",
+          "type": "wordCard",
+          "itemId": "la-sante"
+        },
+        {
+          "id": "a2-u04-l4-e19",
+          "type": "shadowing",
+          "french": "La santé",
+          "itemId": "la-sante",
+          "audio": "assets/audio/a2/u04/la_sante.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he need?",
+          "french": "J'ai besoin de dormir.",
+          "answer": "To sleep",
+          "options": [
+            "To sleep",
+            "To go out",
+            "To eat"
+          ],
+          "itemId": "jai-besoin-de",
+          "audio": "assets/audio/a2/u04/jai_besoin_de_dormir.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Au secours !": "Help!",
+            "Grave": "Serious",
+            "La santé": "Health",
+            "En forme": "Full of energy",
+            "Les urgences": "The emergency room"
+          }
+        },
+        {
+          "id": "a2-u04-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Your colleague works all night. What do you say?",
+          "answer": "Bon courage !",
+          "options": [
+            "Bon appétit !",
+            "Bon courage !",
+            "Bonne nuit !"
+          ],
+          "itemId": "bon-courage"
+        },
+        {
+          "id": "a2-u04-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is it serious?",
+          "french": "Ce n'est pas grave.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "grave",
+          "audio": "assets/audio/a2/u04/ce_nest_pas_grave.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Someone falls and doesn't get up. What do you shout?",
+          "answer": "Appelez un médecin !",
+          "options": [
+            "Prenez un verre d'eau !",
+            "Appelez un médecin !",
+            "Soigne-toi bien !"
+          ],
+          "itemId": "appelez"
+        },
+        {
+          "id": "a2-u04-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "En forme": "fatigué",
+            "Ça va mieux": "je me sens mal",
+            "Grave": "ce n'est rien"
+          },
+          "itemId": "en-forme"
+        },
+        {
+          "id": "a2-u04-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she say to her friend who is ill?",
+          "french": "Soigne-toi bien !",
+          "answer": "Look after yourself",
+          "options": [
+            "Look after yourself",
+            "Hurry up",
+            "Have fun"
+          ],
+          "itemId": "soigne-toi-bien",
+          "audio": "assets/audio/a2/u04/soigne_toi_bien.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Au secours !",
+            "La santé",
+            "Bon courage !",
+            "Soigne-toi bien !"
+          ],
+          "answer": "La santé",
+          "why": "The others are things you say to someone.",
+          "itemId": "la-sante"
+        },
+        {
+          "id": "a2-u04-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "It's 2 a.m., and it is serious. Where do you go?",
+          "answer": "Aux urgences",
+          "options": [
+            "À la banque",
+            "Aux urgences",
+            "Au marché"
+          ],
+          "itemId": "les-urgences"
+        },
+        {
+          "id": "a2-u04-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What do you hear in the street?",
+          "french": "Au secours !",
+          "answer": "Someone needs help",
+          "options": [
+            "Someone is selling something",
+            "Someone is having fun",
+            "Someone needs help"
+          ],
+          "itemId": "au-secours",
+          "audio": "assets/audio/a2/u04/au_secours.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'ai besoin ___ médicament.",
+          "answer": "d'un",
+          "options": [
+            "d'un",
+            "un",
+            "à un"
+          ],
+          "itemId": "jai-besoin-de"
+        },
+        {
+          "id": "a2-u04-l4-e31",
+          "type": "buildSentence",
+          "english": "Quickly, call a doctor!",
+          "tiles": [
+            "médecin",
+            "appelez",
+            "vite",
+            "un"
+          ],
+          "answer": "Vite, appelez un médecin !",
+          "alsoCorrect": [
+            "Appelez vite un médecin !",
+            "Appelez un médecin, vite !"
+          ],
+          "itemId": "appelez"
+        },
+        {
+          "id": "a2-u04-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle est allée au urgences.",
+          "answer": "Elle est allée aux urgences.",
+          "options": [
+            "au",
+            "aux",
+            "à la"
+          ],
+          "why": "À + les becomes aux.",
+          "itemId": "les-urgences"
+        },
+        {
+          "id": "a2-u04-l4-e33",
+          "type": "fillGap",
+          "prompt": "Ça va ___, je n'ai pas de fièvre.",
+          "answer": "mieux",
+          "options": [
+            "mieux",
+            "trop",
+            "mal"
+          ],
+          "itemId": "ca-va-mieux"
+        },
+        {
+          "id": "a2-u04-l4-e34",
+          "type": "translate",
+          "english": "It's not serious.",
+          "answer": "Ce n'est pas grave.",
+          "alsoCorrect": [
+            "C'est pas grave."
+          ],
+          "itemId": "grave"
+        },
+        {
+          "id": "a2-u04-l4-e35",
+          "type": "buildSentence",
+          "english": "Sport is good for your health.",
+          "tiles": [
+            "sport",
+            "le",
+            "santé",
+            "la",
+            "bon",
+            "c'est",
+            "pour"
+          ],
+          "answer": "Le sport, c'est bon pour la santé.",
+          "alsoCorrect": [
+            "C'est bon pour la santé, le sport."
+          ],
+          "itemId": "la-sante"
+        },
+        {
+          "id": "a2-u04-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'ai besoin à me reposer.",
+          "answer": "J'ai besoin de me reposer.",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "Besoin always takes de: besoin de me reposer.",
+          "itemId": "jai-besoin-de"
+        },
+        {
+          "id": "a2-u04-l4-e37",
+          "type": "fillGap",
+          "prompt": "Tu es malade ? ___-toi bien !",
+          "answer": "Soigne",
+          "options": [
+            "Soigne",
+            "Amuse",
+            "Dépêche"
+          ],
+          "itemId": "soigne-toi-bien"
+        },
+        {
+          "id": "a2-u04-l4-e38",
+          "type": "buildSentence",
+          "english": "I'm full of energy this morning.",
+          "tiles": [
+            "je",
+            "ce",
+            "matin",
+            "suis",
+            "forme",
+            "en"
+          ],
+          "answer": "Je suis en forme ce matin.",
+          "alsoCorrect": [
+            "Ce matin, je suis en forme."
+          ],
+          "itemId": "en-forme"
+        },
+        {
+          "id": "a2-u04-l4-e39",
+          "type": "translate",
+          "english": "Help!",
+          "answer": "Au secours !",
+          "alsoCorrect": [
+            "À l'aide !"
+          ],
+          "itemId": "au-secours"
+        },
+        {
+          "id": "a2-u04-l4-e40",
+          "type": "dictation",
+          "answer": "Tu as un rendez-vous difficile ? Bon courage !",
+          "itemId": "bon-courage",
+          "audio": "assets/audio/a2/u04/tu_as_un_rendez_vous_difficile_bon_courage.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça va mieux, je n'ai pas mal.",
+          "itemId": "ca-va-mieux",
+          "audio": "assets/audio/a2/u04/ca_va_mieux_je_nai_pas_mal.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e42",
+          "type": "sayIt",
+          "english": "I need to rest.",
+          "answer": "J'ai besoin de me reposer.",
+          "itemId": "jai-besoin-de"
+        },
+        {
+          "id": "a2-u04-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au secours ! Appelez un médecin !",
+          "itemId": "appelez",
+          "audio": "assets/audio/a2/u04/au_secours_appelez_un_medecin.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e44",
+          "type": "sayIt",
+          "english": "Look after yourself! (to a friend)",
+          "answer": "Soigne-toi bien !",
+          "alsoCorrect": [
+            "Soigne-toi !"
+          ],
+          "itemId": "soigne-toi-bien"
+        },
+        {
+          "id": "a2-u04-l4-e45",
+          "type": "sayIt",
+          "english": "Is it serious?",
+          "answer": "C'est grave ?",
+          "alsoCorrect": [
+            "Est-ce que c'est grave ?"
+          ],
+          "itemId": "grave"
+        },
+        {
+          "id": "a2-u04-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est allé aux urgences hier soir.",
+          "itemId": "les-urgences",
+          "audio": "assets/audio/a2/u04/il_est_alle_aux_urgences_hier_soir.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e47",
+          "type": "sayIt",
+          "english": "Hang in there!",
+          "answer": "Bon courage !",
+          "itemId": "bon-courage"
+        },
+        {
+          "id": "a2-u04-l4-e48",
+          "type": "sayIt",
+          "english": "What do you do for your health? Say two things.",
+          "answer": "Pour la santé, je… et je…",
+          "itemId": "la-sante"
+        },
+        {
+          "id": "a2-u04-l4-e49",
+          "type": "dictation",
+          "answer": "Je suis en forme, ça va mieux.",
+          "itemId": "en-forme",
+          "audio": "assets/audio/a2/u04/je_suis_en_forme_ca_va_mieux.mp3"
+        },
+        {
+          "id": "a2-u04-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "People raise their glasses. \"Santé !\" What do you say back?",
+          "answer": "Santé !",
+          "options": [
+            "Bon courage !",
+            "Au secours !",
+            "Santé !"
+          ],
+          "itemId": "la-sante"
+        },
+        {
+          "id": "a2-u04-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai besoin de…": "I need…",
+            "Ça va mieux": "I'm feeling better",
+            "Au secours !": "Help!",
+            "Appelez": "Call",
+            "Les urgences": "The emergency room",
+            "Grave": "Serious",
+            "En forme": "Full of energy",
+            "Bon courage !": "Hang in there!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u04-l5",
+      "title": "A visit to the doctor",
+      "outcome": "You can tell a doctor what is wrong, and follow the advice.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u04-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "La gorge": "The throat",
+            "Le dos": "The back",
+            "La jambe": "The leg",
+            "Le bras": "The arm",
+            "Les yeux": "The eyes",
+            "La bouche": "The mouth",
+            "Le corps": "The body"
+          }
+        },
+        {
+          "id": "a2-u04-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "The doctor sees you. What is the question?",
+          "french": "Où est-ce que vous avez mal ?",
+          "answer": "Where it hurts",
+          "options": [
+            "Where it hurts",
+            "Since when it hurts",
+            "How you fell"
+          ],
+          "itemId": "tu-as-mal-ou",
+          "audio": "assets/audio/a2/u04/ou_est_ce_que_vous_avez_mal.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e3",
+          "type": "buildSentence",
+          "english": "I have a headache and I'm coughing.",
+          "tiles": [
+            "je",
+            "mal",
+            "la",
+            "j'ai",
+            "à",
+            "tousse",
+            "et",
+            "tête"
+          ],
+          "answer": "J'ai mal à la tête et je tousse.",
+          "alsoCorrect": [
+            "Je tousse et j'ai mal à la tête."
+          ],
+          "itemId": "jai-mal-a"
+        },
+        {
+          "id": "a2-u04-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "J'ai mal aux ventre.",
+          "answer": "J'ai mal au ventre.",
+          "options": [
+            "aux",
+            "au",
+            "à la"
+          ],
+          "why": "Ventre is one thing and masculine: au ventre.",
+          "itemId": "jai-mal-au"
+        },
+        {
+          "id": "a2-u04-l5-e5",
+          "type": "fillGap",
+          "prompt": "Depuis ___ ? Depuis trois jours.",
+          "answer": "quand",
+          "options": [
+            "où",
+            "quand",
+            "combien"
+          ],
+          "itemId": "depuis-quand"
+        },
+        {
+          "id": "a2-u04-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "He says \"Respirez fort.\" What do you do?",
+          "answer": "Breathe deeply",
+          "options": [
+            "Speak loudly",
+            "Stay in bed",
+            "Breathe deeply"
+          ],
+          "itemId": "respirez"
+        },
+        {
+          "id": "a2-u04-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Malade": "Ill",
+            "Un rhume": "A cold",
+            "Je tousse": "I'm coughing",
+            "J'ai de la fièvre": "I have a temperature",
+            "Je me sens mal": "I feel unwell",
+            "Ça fait mal": "It hurts",
+            "Grave": "Serious"
+          }
+        },
+        {
+          "id": "a2-u04-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What happened?",
+          "french": "Je suis tombé hier, et j'ai mal à la jambe.",
+          "answer": "He fell",
+          "options": [
+            "He got ill",
+            "He ran too much",
+            "He fell"
+          ],
+          "itemId": "je-suis-tombe",
+          "audio": "assets/audio/a2/u04/je_suis_tombe_hier_et_jai_mal_a_la_jambe.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e9",
+          "type": "fillGap",
+          "prompt": "Ma sœur est ___, elle reste au lit.",
+          "answer": "malade",
+          "options": [
+            "malade",
+            "pressée",
+            "mal"
+          ],
+          "itemId": "malade"
+        },
+        {
+          "id": "a2-u04-l5-e10",
+          "type": "match",
+          "prompt": "Match each problem to the right person or place.",
+          "pairs": {
+            "J'ai mal aux dents": "le dentiste",
+            "J'ai une ordonnance": "la pharmacie",
+            "C'est très grave": "les urgences"
+          },
+          "itemId": "un-dentiste"
+        },
+        {
+          "id": "a2-u04-l5-e11",
+          "type": "buildSentence",
+          "english": "I have had a temperature since yesterday.",
+          "tiles": [
+            "fièvre",
+            "depuis",
+            "la",
+            "j'ai",
+            "hier",
+            "de"
+          ],
+          "answer": "J'ai de la fièvre depuis hier.",
+          "alsoCorrect": [
+            "Depuis hier, j'ai de la fièvre."
+          ],
+          "itemId": "jai-de-la-fievre"
+        },
+        {
+          "id": "a2-u04-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Il se sens mal ce matin.",
+          "answer": "Il se sent mal ce matin.",
+          "options": [
+            "sentez",
+            "sentir",
+            "sent"
+          ],
+          "why": "With il, it is sent. It sounds the same.",
+          "itemId": "je-me-sens-mal"
+        },
+        {
+          "id": "a2-u04-l5-e13",
+          "type": "translate",
+          "english": "It hurts!",
+          "answer": "Ça fait mal !",
+          "itemId": "ca-fait-mal"
+        },
+        {
+          "id": "a2-u04-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor give you?",
+          "french": "Voici une ordonnance.",
+          "answer": "A prescription",
+          "options": [
+            "A prescription",
+            "An appointment",
+            "A medicine"
+          ],
+          "itemId": "une-ordonnance",
+          "audio": "assets/audio/a2/u04/voici_une_ordonnance.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Restez au lit et ne sortez pas.\" What can you do?",
+          "answer": "Sleep at home",
+          "options": [
+            "Sleep at home",
+            "See your friends",
+            "Go to work"
+          ],
+          "itemId": "ne-sortez-pas"
+        },
+        {
+          "id": "a2-u04-l5-e16",
+          "type": "fillGap",
+          "prompt": "___ ce médicament avant le repas.",
+          "answer": "Prenez",
+          "options": [
+            "Restez",
+            "Respirez",
+            "Prenez"
+          ],
+          "itemId": "prenez"
+        },
+        {
+          "id": "a2-u04-l5-e17",
+          "type": "buildSentence",
+          "english": "Get some rest for three days.",
+          "tiles": [
+            "jours",
+            "pendant",
+            "trois",
+            "reposez-vous"
+          ],
+          "answer": "Reposez-vous pendant trois jours.",
+          "alsoCorrect": [
+            "Pendant trois jours, reposez-vous."
+          ],
+          "itemId": "reposez-vous"
+        },
+        {
+          "id": "a2-u04-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Rester": "au lit",
+            "Prendre": "un médicament",
+            "Avoir": "un rendez-vous",
+            "Tomber": "malade"
+          },
+          "itemId": "restez-au-lit"
+        },
+        {
+          "id": "a2-u04-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "J'ai besoin à dormir.",
+          "answer": "J'ai besoin de dormir.",
+          "options": [
+            "pour",
+            "de",
+            "à"
+          ],
+          "why": "Besoin always takes de.",
+          "itemId": "jai-besoin-de"
+        },
+        {
+          "id": "a2-u04-l5-e20",
+          "type": "translate",
+          "english": "How many times a day? Say: three times a day.",
+          "answer": "Trois fois par jour.",
+          "alsoCorrect": [
+            "3 fois par jour."
+          ],
+          "itemId": "une-fois"
+        },
+        {
+          "id": "a2-u04-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How is she today?",
+          "french": "Ça va mieux, merci.",
+          "answer": "Better",
+          "options": [
+            "Tired",
+            "Better",
+            "Worse"
+          ],
+          "itemId": "ca-va-mieux",
+          "audio": "assets/audio/a2/u04/ca_va_mieux_merci.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e22",
+          "type": "match",
+          "prompt": "Match what you hear to what you answer.",
+          "pairs": {
+            "Je travaille cette nuit.": "Bon courage !",
+            "Je suis malade.": "Soigne-toi bien !",
+            "Désolé, j'ai oublié.": "Ce n'est pas grave."
+          },
+          "itemId": "soigne-toi-bien"
+        },
+        {
+          "id": "a2-u04-l5-e23",
+          "type": "fillGap",
+          "prompt": "Je voudrais un ___ avec le médecin.",
+          "answer": "rendez-vous",
+          "options": [
+            "rendez-vous",
+            "médicament",
+            "fois"
+          ],
+          "itemId": "un-rendez-vous"
+        },
+        {
+          "id": "a2-u04-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "La gorge",
+            "Les urgences",
+            "Le dos",
+            "La tête"
+          ],
+          "answer": "Les urgences",
+          "why": "The others are parts of the body.",
+          "itemId": "les-urgences"
+        },
+        {
+          "id": "a2-u04-l5-e25",
+          "type": "buildSentence",
+          "english": "Help! Call a doctor!",
+          "tiles": [
+            "secours",
+            "au",
+            "un",
+            "médecin",
+            "appelez"
+          ],
+          "answer": "Au secours ! Appelez un médecin !",
+          "itemId": "appelez"
+        },
+        {
+          "id": "a2-u04-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Je suis en forme !\" How does the person feel?",
+          "answer": "Great",
+          "options": [
+            "Tired",
+            "Great",
+            "Ill"
+          ],
+          "itemId": "en-forme"
+        },
+        {
+          "id": "a2-u04-l5-e27",
+          "type": "dictation",
+          "answer": "Tu manges trop vite, tu as mal au ventre.",
+          "itemId": "trop",
+          "audio": "assets/audio/a2/u04/tu_manges_trop_vite_tu_as_mal_au_ventre.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai mal au dos et aux jambes.",
+          "itemId": "le-dos",
+          "audio": "assets/audio/a2/u04/jai_mal_au_dos_et_aux_jambes.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e29",
+          "type": "sayIt",
+          "english": "I have a cold.",
+          "answer": "J'ai un rhume.",
+          "itemId": "un-rhume"
+        },
+        {
+          "id": "a2-u04-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je cherche un médicament pour la gorge.",
+          "itemId": "un-medicament",
+          "audio": "assets/audio/a2/u04/je_cherche_un_medicament_pour_la_gorge.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e31",
+          "type": "sayIt",
+          "english": "Is it serious?",
+          "answer": "C'est grave ?",
+          "alsoCorrect": [
+            "Est-ce que c'est grave ?"
+          ],
+          "itemId": "grave"
+        },
+        {
+          "id": "a2-u04-l5-e32",
+          "type": "sayIt",
+          "english": "My eyes hurt.",
+          "answer": "J'ai mal aux yeux.",
+          "itemId": "les-yeux"
+        },
+        {
+          "id": "a2-u04-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au secours, elle est tombée !",
+          "itemId": "au-secours",
+          "audio": "assets/audio/a2/u04/au_secours_elle_est_tombee.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e34",
+          "type": "sayIt",
+          "english": "You speak too loudly. (to a friend)",
+          "answer": "Tu parles trop fort.",
+          "itemId": "fort"
+        },
+        {
+          "id": "a2-u04-l5-e35",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bon courage pour ce soir !",
+          "itemId": "bon-courage",
+          "audio": "assets/audio/a2/u04/bon_courage_pour_ce_soir.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e36",
+          "type": "sayIt",
+          "english": "Tell the doctor what hurts, since when, and how you feel.",
+          "answer": "J'ai mal… depuis… Je me sens…",
+          "itemId": "je-tousse"
+        },
+        {
+          "id": "a2-u04-l5-e37",
+          "type": "dictation",
+          "answer": "Dormir, c'est bon pour la santé.",
+          "itemId": "la-sante",
+          "audio": "assets/audio/a2/u04/dormir_cest_bon_pour_la_sante.mp3"
+        },
+        {
+          "id": "a2-u04-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "The doctor smiles: \"Ce n'est qu'un rhume.\" What does he mean?",
+          "answer": "It's only a cold",
+          "options": [
+            "It's a bad cold",
+            "It's not a cold",
+            "It's only a cold"
+          ],
+          "itemId": "un-rhume"
+        },
+        {
+          "id": "a2-u04-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Un rendez-vous": "An appointment",
+            "Une ordonnance": "A prescription",
+            "Un médicament": "A medicine",
+            "Les urgences": "The emergency room",
+            "La santé": "Health",
+            "Ça va mieux": "I'm feeling better",
+            "J'ai besoin de…": "I need…",
+            "En forme": "Full of energy"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u04-rp",
+    "title": "At the doctor's",
+    "setting": "A small doctor's surgery. You have felt ill for three days, and the doctor is asking how you are.",
+    "aiRole": "Docteur Diop, a calm doctor who asks short, clear questions",
+    "learnerGoal": "Say what hurts and since when, answer the doctor's questions, and ask how to take the medicine.",
+    "openingLine": "Bonjour, asseyez-vous. Alors, qu'est-ce qui ne va pas ?",
+    "targetPhrases": [
+      "J'ai mal à la tête",
+      "Je tousse depuis trois jours",
+      "J'ai de la fièvre",
+      "Combien de fois par jour ?",
+      "C'est grave ?"
+    ],
+    "maxTurns": 8
+  }
+}

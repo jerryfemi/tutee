@@ -1,6 +1,3 @@
-import 'dart:convert';
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -17,16 +14,12 @@ import 'package:tutee/features/lesson/lesson_screen.dart';
 import 'package:tutee/features/lesson/pause/first_break.dart';
 
 import 'support/lesson_helpers.dart';
+import 'support/written_units.dart';
 
 const _lessonId = 'a1-u01-l1';
 
 void main() {
-  Unit written(String path) =>
-      Unit.fromJson(jsonDecode(File(path).readAsStringSync()) as Json);
-  final units = [
-    written('assets/content/a1/unit_01.json'),
-    written('assets/content/a1/unit_02.json'),
-  ];
+  final units = writtenUnits;
   final unit = units.first;
   final lesson = unit.lessons.firstWhere((l) => l.id == _lessonId);
 

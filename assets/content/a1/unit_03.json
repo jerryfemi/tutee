@@ -1,0 +1,2977 @@
+{
+  "id": "a1-u03",
+  "level": "A1",
+  "number": 3,
+  "title": "Countries & jobs",
+  "summary": "Say where you are from, where you live, what you do and which languages you speak.",
+  "goals": [
+    "Say yes and no",
+    "Say your nationality, for a man and for a woman",
+    "Ask where someone lives and say where you live",
+    "Say what you do, and use un and une",
+    "Use parler, habiter and travailler with je, tu, il and vous"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u03-l1",
+      "title": "Where are you from?",
+      "topic": "Countries",
+      "outcome": "You can say your nationality in French.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "oui",
+          "type": "word",
+          "french": "Oui",
+          "english": "Yes",
+          "pronunciation": "wee",
+          "audio": "assets/audio/a1/u03/oui.mp3",
+          "note": "One short sound, like the English word \"we\".",
+          "exampleFrench": "Oui, je suis de Lagos.",
+          "exampleEnglish": "Yes, I'm from Lagos."
+        },
+        {
+          "id": "non",
+          "type": "word",
+          "french": "Non",
+          "english": "No",
+          "pronunciation": "nohn",
+          "audio": "assets/audio/a1/u03/non.mp3",
+          "note": "Let it come through your nose, and stop before you say a full n. To be polite, say non, merci.",
+          "exampleFrench": "Non, je suis de Dakar.",
+          "exampleEnglish": "No, I'm from Dakar."
+        },
+        {
+          "id": "tu-es-dou",
+          "type": "phrase",
+          "french": "Tu es d'où ?",
+          "english": "Where are you from? (to a friend)",
+          "verb": "être",
+          "pronunciation": "tew eh DOO",
+          "audio": "assets/audio/a1/u03/tu_es_dou.mp3",
+          "note": "Word for word: you are from where? The polite one is Vous êtes d'où ?",
+          "exampleFrench": "Salut ! Tu es d'où ?",
+          "exampleEnglish": "Hi! Where are you from?"
+        },
+        {
+          "id": "nigerian",
+          "type": "word",
+          "french": "Nigérian",
+          "english": "Nigerian (a man)",
+          "pronunciation": "nee-zhay-RYAHN",
+          "audio": "assets/audio/a1/u03/nigerian.mp3",
+          "note": "A woman is nigériane, and there you do hear the n. As an adjective, a nationality has no capital letter in French.",
+          "exampleFrench": "Tunde est nigérian.",
+          "exampleEnglish": "Tunde is Nigerian."
+        },
+        {
+          "id": "francais",
+          "type": "word",
+          "french": "Français",
+          "english": "French (a man)",
+          "pronunciation": "frahn-SEH",
+          "audio": "assets/audio/a1/u03/francais.mp3",
+          "note": "The last s is silent. A woman is française, and there you hear a z: frahn-SEZ.",
+          "exampleFrench": "Lucas est français.",
+          "exampleEnglish": "Lucas is French."
+        },
+        {
+          "id": "ivoirien",
+          "type": "word",
+          "french": "Ivoirien",
+          "english": "Ivorian (a man)",
+          "pronunciation": "ee-vwah-RYAN",
+          "audio": "assets/audio/a1/u03/ivoirien.mp3",
+          "note": "From Côte d'Ivoire. A woman is ivoirienne, with a clear n: ee-vwah-RYEN.",
+          "exampleFrench": "Yao est ivoirien.",
+          "exampleEnglish": "Yao is Ivorian."
+        },
+        {
+          "id": "senegalais",
+          "type": "word",
+          "french": "Sénégalais",
+          "english": "Senegalese (a man)",
+          "pronunciation": "say-nay-ga-LEH",
+          "audio": "assets/audio/a1/u03/senegalais.mp3",
+          "note": "It works like français: a woman is sénégalaise, and there you hear a z.",
+          "exampleFrench": "Moussa est sénégalais.",
+          "exampleEnglish": "Moussa is Senegalese."
+        },
+        {
+          "id": "canadien",
+          "type": "word",
+          "french": "Canadien",
+          "english": "Canadian (a man)",
+          "pronunciation": "ka-na-DYAN",
+          "audio": "assets/audio/a1/u03/canadien.mp3",
+          "note": "It works like ivoirien: a woman is canadienne, with a clear n.",
+          "exampleFrench": "Paul est canadien.",
+          "exampleEnglish": "Paul is Canadian."
+        },
+        {
+          "id": "americain",
+          "type": "word",
+          "french": "Américain",
+          "english": "American (a man)",
+          "pronunciation": "ah-may-ree-KAN",
+          "audio": "assets/audio/a1/u03/americain.mp3",
+          "note": "The n only comes through your nose. A woman is américaine, and there you do hear it: ah-may-ree-KEN.",
+          "exampleFrench": "Je suis américain.",
+          "exampleEnglish": "I'm American."
+        },
+        {
+          "id": "mais",
+          "type": "word",
+          "french": "Mais",
+          "english": "But",
+          "pronunciation": "meh",
+          "audio": "assets/audio/a1/u03/mais.mp3",
+          "note": "The s is silent. It joins two ideas, like \"but\" in English.",
+          "exampleFrench": "Je suis français, mais je suis de Dakar.",
+          "exampleEnglish": "I'm French, but I'm from Dakar."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u03-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai": "I have",
+            "Tu as": "You have",
+            "Vous avez": "You have (polite)",
+            "Prêt": "Ready",
+            "Facile": "Easy",
+            "J'ai une question": "I have a question"
+          }
+        },
+        {
+          "id": "a1-u03-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "How old is he?",
+          "french": "Il a dix-huit ans.",
+          "answer": "18",
+          "options": [
+            "18",
+            "19",
+            "8",
+            "16"
+          ],
+          "itemId": "il-a",
+          "audio": "assets/audio/a1/u03/il_a_dix_huit_ans.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e3",
+          "type": "buildSentence",
+          "english": "I'm from Lagos. And you? (to a friend)",
+          "tiles": [
+            "Lagos",
+            "de",
+            "je",
+            "suis",
+            "toi",
+            "et"
+          ],
+          "answer": "Je suis de Lagos. Et toi ?",
+          "itemId": "je-suis-de"
+        },
+        {
+          "id": "a1-u03-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Tunde is from Lagos. He says \"Je suis nigérian.\" What is he telling you?",
+          "answer": "His nationality",
+          "options": [
+            "His nationality",
+            "His age",
+            "His job"
+          ],
+          "itemId": "nigerian"
+        },
+        {
+          "id": "a1-u03-l1-e5",
+          "type": "wordCard",
+          "itemId": "oui"
+        },
+        {
+          "id": "a1-u03-l1-e6",
+          "type": "shadowing",
+          "french": "Oui",
+          "itemId": "oui",
+          "audio": "assets/audio/a1/u03/oui.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e7",
+          "type": "wordCard",
+          "itemId": "non"
+        },
+        {
+          "id": "a1-u03-l1-e8",
+          "type": "wordCard",
+          "itemId": "tu-es-dou"
+        },
+        {
+          "id": "a1-u03-l1-e9",
+          "type": "shadowing",
+          "french": "Tu es d'où ?",
+          "itemId": "tu-es-dou",
+          "audio": "assets/audio/a1/u03/tu_es_dou.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e10",
+          "type": "wordCard",
+          "itemId": "nigerian"
+        },
+        {
+          "id": "a1-u03-l1-e11",
+          "type": "wordCard",
+          "itemId": "francais"
+        },
+        {
+          "id": "a1-u03-l1-e12",
+          "type": "wordCard",
+          "itemId": "ivoirien"
+        },
+        {
+          "id": "a1-u03-l1-e13",
+          "type": "shadowing",
+          "french": "Ivoirien",
+          "itemId": "ivoirien",
+          "audio": "assets/audio/a1/u03/ivoirien.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e14",
+          "type": "wordCard",
+          "itemId": "senegalais"
+        },
+        {
+          "id": "a1-u03-l1-e15",
+          "type": "wordCard",
+          "itemId": "canadien"
+        },
+        {
+          "id": "a1-u03-l1-e16",
+          "type": "wordCard",
+          "itemId": "americain"
+        },
+        {
+          "id": "a1-u03-l1-e17",
+          "type": "shadowing",
+          "french": "Américain",
+          "itemId": "americain",
+          "audio": "assets/audio/a1/u03/americain.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e18",
+          "type": "wordCard",
+          "itemId": "mais"
+        },
+        {
+          "id": "a1-u03-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Tu es d'où ?",
+          "answer": "Where are you from?",
+          "options": [
+            "Where are you?",
+            "Where are you from?",
+            "How old are you?"
+          ],
+          "itemId": "tu-es-dou",
+          "audio": "assets/audio/a1/u03/tu_es_dou.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Oui": "Yes",
+            "Non": "No",
+            "Mais": "But",
+            "Français": "French",
+            "Américain": "American"
+          }
+        },
+        {
+          "id": "a1-u03-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "Awa is a woman from Abidjan. What is she?",
+          "answer": "Ivoirienne",
+          "options": [
+            "Ivoirienne",
+            "Américaine",
+            "Ivoirien"
+          ],
+          "itemId": "ivoirien"
+        },
+        {
+          "id": "a1-u03-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "Is it a man or a woman?",
+          "french": "Je suis française.",
+          "answer": "A woman",
+          "options": [
+            "A woman",
+            "A man"
+          ],
+          "itemId": "francais",
+          "audio": "assets/audio/a1/u03/je_suis_francaise.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is a man?",
+          "answer": "Sénégalais",
+          "options": [
+            "Sénégalaise",
+            "Sénégalais",
+            "Canadienne"
+          ],
+          "itemId": "senegalais"
+        },
+        {
+          "id": "a1-u03-l1-e24",
+          "type": "match",
+          "prompt": "Match each person to a nationality.",
+          "pairs": {
+            "Ada, de Lagos": "nigériane",
+            "Paul, de Montréal": "canadien",
+            "Fatou, de Dakar": "sénégalaise",
+            "Lucas, de Paris": "français"
+          },
+          "itemId": "nigerian"
+        },
+        {
+          "id": "a1-u03-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Il est canadien.",
+          "answer": "Il est canadien.",
+          "options": [
+            "Il est américain.",
+            "Il est canadien.",
+            "Il est ivoirien."
+          ],
+          "itemId": "canadien",
+          "audio": "assets/audio/a1/u03/il_est_canadien.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Nigérian",
+            "Sénégalais",
+            "Oui",
+            "Américain"
+          ],
+          "answer": "Oui",
+          "why": "The others are nationalities.",
+          "itemId": "oui"
+        },
+        {
+          "id": "a1-u03-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "Someone offers you a coffee. You don't want it. What do you say?",
+          "answer": "Non, merci.",
+          "options": [
+            "Oui, merci.",
+            "Mais, merci.",
+            "Non, merci."
+          ],
+          "itemId": "non"
+        },
+        {
+          "id": "a1-u03-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "Is it a man or a woman?",
+          "french": "Je suis américain.",
+          "answer": "A man",
+          "options": [
+            "A man",
+            "A woman"
+          ],
+          "itemId": "americain",
+          "audio": "assets/audio/a1/u03/je_suis_americain.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e29",
+          "type": "fillGap",
+          "prompt": "Tu es d'___ ?",
+          "answer": "où",
+          "options": [
+            "où",
+            "oui",
+            "ou"
+          ],
+          "itemId": "tu-es-dou"
+        },
+        {
+          "id": "a1-u03-l1-e30",
+          "type": "fixTheMistake",
+          "wrong": "Awa est ivoirien.",
+          "answer": "Awa est ivoirienne.",
+          "options": [
+            "ivoire",
+            "ivoirienne",
+            "ivoiriens"
+          ],
+          "why": "Awa is a woman here, so the word ends in -enne: ivoirienne.",
+          "itemId": "ivoirien"
+        },
+        {
+          "id": "a1-u03-l1-e31",
+          "type": "buildSentence",
+          "english": "Yes, I'm Nigerian. (a woman)",
+          "tiles": [
+            "suis",
+            "oui",
+            "nigériane",
+            "je"
+          ],
+          "answer": "Oui, je suis nigériane.",
+          "itemId": "nigerian"
+        },
+        {
+          "id": "a1-u03-l1-e32",
+          "type": "fillGap",
+          "prompt": "Je suis américain, ___ je suis de Paris.",
+          "answer": "mais",
+          "options": [
+            "où",
+            "et vous",
+            "mais"
+          ],
+          "itemId": "mais"
+        },
+        {
+          "id": "a1-u03-l1-e33",
+          "type": "translate",
+          "english": "I'm French. (a man)",
+          "answer": "Je suis français.",
+          "alsoCorrect": [
+            "Moi, je suis français."
+          ],
+          "itemId": "francais"
+        },
+        {
+          "id": "a1-u03-l1-e34",
+          "type": "buildSentence",
+          "english": "No, I'm Canadian. And you? (a man, polite)",
+          "tiles": [
+            "suis",
+            "vous",
+            "je",
+            "non",
+            "canadien",
+            "et"
+          ],
+          "answer": "Non, je suis canadien. Et vous ?",
+          "itemId": "canadien"
+        },
+        {
+          "id": "a1-u03-l1-e35",
+          "type": "fillGap",
+          "prompt": "Elle est de Dakar. Elle est ___.",
+          "answer": "sénégalaise",
+          "options": [
+            "sénégalais",
+            "sénégalaise",
+            "canadienne"
+          ],
+          "itemId": "senegalais"
+        },
+        {
+          "id": "a1-u03-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Vous es d'où ?",
+          "answer": "Vous êtes d'où ?",
+          "options": [
+            "suis",
+            "êtes",
+            "est"
+          ],
+          "why": "With vous, the verb être is êtes.",
+          "itemId": "tu-es-dou"
+        },
+        {
+          "id": "a1-u03-l1-e37",
+          "type": "buildSentence",
+          "english": "He is American, but he is from Dakar.",
+          "tiles": [
+            "est",
+            "est",
+            "Dakar",
+            "de",
+            "il",
+            "américain",
+            "mais",
+            "il"
+          ],
+          "answer": "Il est américain, mais il est de Dakar.",
+          "alsoCorrect": [
+            "Il est de Dakar, mais il est américain."
+          ],
+          "itemId": "mais"
+        },
+        {
+          "id": "a1-u03-l1-e38",
+          "type": "translate",
+          "english": "Where are you from? (to a friend)",
+          "answer": "Tu es d'où ?",
+          "alsoCorrect": [
+            "D'où es-tu ?",
+            "D'où tu es ?",
+            "T'es d'où ?",
+            "Tu viens d'où ?",
+            "D'où viens-tu ?"
+          ],
+          "itemId": "tu-es-dou"
+        },
+        {
+          "id": "a1-u03-l1-e39",
+          "type": "dictation",
+          "answer": "Oui, je suis sénégalais.",
+          "itemId": "senegalais",
+          "audio": "assets/audio/a1/u03/oui_je_suis_senegalais.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu es d'où ?",
+          "itemId": "tu-es-dou",
+          "audio": "assets/audio/a1/u03/tu_es_dou.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Non, je suis ivoirien.",
+          "itemId": "ivoirien",
+          "audio": "assets/audio/a1/u03/non_je_suis_ivoirien.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e42",
+          "type": "sayIt",
+          "english": "Yes, I'm from Montréal.",
+          "answer": "Oui, je suis de Montréal.",
+          "itemId": "oui"
+        },
+        {
+          "id": "a1-u03-l1-e43",
+          "type": "sayIt",
+          "english": "He is Nigerian.",
+          "answer": "Il est nigérian.",
+          "itemId": "nigerian"
+        },
+        {
+          "id": "a1-u03-l1-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis américain, mais je suis de Lagos.",
+          "itemId": "mais",
+          "audio": "assets/audio/a1/u03/je_suis_americain_mais_je_suis_de_lagos.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e45",
+          "type": "sayIt",
+          "english": "She is French.",
+          "answer": "Elle est française.",
+          "itemId": "francais"
+        },
+        {
+          "id": "a1-u03-l1-e46",
+          "type": "sayIt",
+          "english": "No, thank you.",
+          "answer": "Non, merci.",
+          "itemId": "non"
+        },
+        {
+          "id": "a1-u03-l1-e47",
+          "type": "sayIt",
+          "english": "Where are you from? (polite)",
+          "answer": "Vous êtes d'où ?",
+          "alsoCorrect": [
+            "D'où êtes-vous ?",
+            "Vous venez d'où ?"
+          ],
+          "itemId": "tu-es-dou"
+        },
+        {
+          "id": "a1-u03-l1-e48",
+          "type": "dictation",
+          "answer": "Tu es d'où ?",
+          "itemId": "tu-es-dou",
+          "audio": "assets/audio/a1/u03/tu_es_dou.mp3"
+        },
+        {
+          "id": "a1-u03-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "Paul says \"Je suis de Montréal.\" What is his nationality?",
+          "answer": "Canadien",
+          "options": [
+            "Canadien",
+            "Américain",
+            "Français"
+          ],
+          "itemId": "canadien"
+        },
+        {
+          "id": "a1-u03-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Oui": "Yes",
+            "Non": "No",
+            "Mais": "But",
+            "Nigérian": "Nigerian",
+            "Ivoirien": "Ivorian",
+            "Sénégalais": "Senegalese",
+            "Tu es d'où ?": "Where are you from?",
+            "Américain": "American"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l2",
+      "title": "Where do you live?",
+      "topic": "Where you live",
+      "outcome": "You can say where you live, and ask others.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jhabite",
+          "type": "phrase",
+          "french": "J'habite à…",
+          "english": "I live in…",
+          "verb": "habiter",
+          "pronunciation": "zhah-BEET ah",
+          "audio": "assets/audio/a1/u03/jhabite_a.mp3",
+          "note": "The verb is habiter. The h is silent, so je becomes j'. À goes before the name of a town.",
+          "exampleFrench": "J'habite à Lagos.",
+          "exampleEnglish": "I live in Lagos."
+        },
+        {
+          "id": "tu-habites-ou",
+          "type": "phrase",
+          "french": "Tu habites où ?",
+          "english": "Where do you live? (to a friend)",
+          "verb": "habiter",
+          "pronunciation": "tew ah-beet OO",
+          "audio": "assets/audio/a1/u03/tu_habites_ou.mp3",
+          "note": "The s of habites is silent. In questions between friends, où often goes last.",
+          "exampleFrench": "Salut, Emma ! Tu habites où ?",
+          "exampleEnglish": "Hi, Emma! Where do you live?"
+        },
+        {
+          "id": "il-habite",
+          "type": "grammar",
+          "french": "Il habite",
+          "english": "He lives",
+          "verb": "habiter",
+          "pronunciation": "eel ah-BEET",
+          "audio": "assets/audio/a1/u03/il_habite.mp3",
+          "note": "J'habite, tu habites, il habite: all three verbs sound the same. She lives is elle habite.",
+          "exampleFrench": "Il habite à Abidjan.",
+          "exampleEnglish": "He lives in Abidjan."
+        },
+        {
+          "id": "vous-habitez",
+          "type": "grammar",
+          "french": "Vous habitez",
+          "english": "You live (polite, or several people)",
+          "verb": "habiter",
+          "pronunciation": "voo zah-bee-TAY",
+          "audio": "assets/audio/a1/u03/vous_habitez.mp3",
+          "note": "With vous, the ending is -ez and sounds like \"ay\". The s of vous sounds like a z.",
+          "exampleFrench": "Vous habitez où ?",
+          "exampleEnglish": "Where do you live?"
+        },
+        {
+          "id": "en-france",
+          "type": "phrase",
+          "french": "En France",
+          "english": "In France",
+          "pronunciation": "ahn FRAHNSS",
+          "audio": "assets/audio/a1/u03/en_france.mp3",
+          "note": "Countries that are feminine take en. Most of them end in -e: en France, en Côte d'Ivoire.",
+          "exampleFrench": "J'habite en France.",
+          "exampleEnglish": "I live in France."
+        },
+        {
+          "id": "au-nigeria",
+          "type": "phrase",
+          "french": "Au Nigeria",
+          "english": "In Nigeria",
+          "pronunciation": "oh nee-zhay-RYAH",
+          "audio": "assets/audio/a1/u03/au_nigeria.mp3",
+          "note": "Masculine countries take au: au Nigeria, au Sénégal, au Canada.",
+          "exampleFrench": "Il habite au Nigeria.",
+          "exampleEnglish": "He lives in Nigeria."
+        },
+        {
+          "id": "une-ville",
+          "type": "word",
+          "french": "Une ville",
+          "english": "A town / A city",
+          "pronunciation": "ewn VEEL",
+          "audio": "assets/audio/a1/u03/une_ville.mp3",
+          "note": "Une means \"a\" here. You'll meet un and une again in the next lesson.",
+          "exampleFrench": "Lagos est une ville.",
+          "exampleEnglish": "Lagos is a city."
+        },
+        {
+          "id": "un-pays",
+          "type": "word",
+          "french": "Un pays",
+          "english": "A country",
+          "pronunciation": "uhn pay-EE",
+          "audio": "assets/audio/a1/u03/un_pays.mp3",
+          "note": "Two sounds: pay, then ee. The s is silent.",
+          "exampleFrench": "Le Sénégal est un pays.",
+          "exampleEnglish": "Senegal is a country."
+        },
+        {
+          "id": "ici",
+          "type": "word",
+          "french": "Ici",
+          "english": "Here",
+          "pronunciation": "ee-SEE",
+          "audio": "assets/audio/a1/u03/ici.mp3",
+          "note": "It means the place where you are now.",
+          "exampleFrench": "J'habite ici.",
+          "exampleEnglish": "I live here."
+        },
+        {
+          "id": "maintenant",
+          "type": "word",
+          "french": "Maintenant",
+          "english": "Now",
+          "pronunciation": "mant-NAHN",
+          "audio": "assets/audio/a1/u03/maintenant.mp3",
+          "note": "You can skip the middle e. The last t is silent.",
+          "exampleFrench": "Maintenant, j'habite à Paris.",
+          "exampleEnglish": "Now I live in Paris."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u03-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Oui": "Yes",
+            "Non": "No",
+            "Mais": "But",
+            "Français": "French",
+            "Ivoirien": "Ivorian",
+            "Tu es d'où ?": "Where are you from?"
+          }
+        },
+        {
+          "id": "a1-u03-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is it a man or a woman?",
+          "french": "Elle est canadienne.",
+          "answer": "A woman",
+          "options": [
+            "A woman",
+            "A man"
+          ],
+          "itemId": "canadien",
+          "audio": "assets/audio/a1/u03/elle_est_canadienne.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e3",
+          "type": "fillGap",
+          "prompt": "Fatou est de Dakar. Elle est ___.",
+          "answer": "sénégalaise",
+          "options": [
+            "sénégalais",
+            "sénégalaise",
+            "ivoirienne"
+          ],
+          "itemId": "senegalais"
+        },
+        {
+          "id": "a1-u03-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Kofi says \"Je suis de Lagos, mais j'habite à Paris.\" Where is his home now?",
+          "answer": "In Paris",
+          "options": [
+            "In Paris",
+            "In Lagos",
+            "He doesn't say"
+          ],
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l2-e5",
+          "type": "wordCard",
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l2-e6",
+          "type": "shadowing",
+          "french": "J'habite à Lagos.",
+          "itemId": "jhabite",
+          "audio": "assets/audio/a1/u03/jhabite_a_lagos.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e7",
+          "type": "wordCard",
+          "itemId": "tu-habites-ou"
+        },
+        {
+          "id": "a1-u03-l2-e8",
+          "type": "shadowing",
+          "french": "Tu habites où ?",
+          "itemId": "tu-habites-ou",
+          "audio": "assets/audio/a1/u03/tu_habites_ou.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e9",
+          "type": "wordCard",
+          "itemId": "il-habite"
+        },
+        {
+          "id": "a1-u03-l2-e10",
+          "type": "wordCard",
+          "itemId": "vous-habitez"
+        },
+        {
+          "id": "a1-u03-l2-e11",
+          "type": "wordCard",
+          "itemId": "en-france"
+        },
+        {
+          "id": "a1-u03-l2-e12",
+          "type": "shadowing",
+          "french": "En France",
+          "itemId": "en-france",
+          "audio": "assets/audio/a1/u03/en_france.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e13",
+          "type": "wordCard",
+          "itemId": "au-nigeria"
+        },
+        {
+          "id": "a1-u03-l2-e14",
+          "type": "shadowing",
+          "french": "Au Nigeria",
+          "itemId": "au-nigeria",
+          "audio": "assets/audio/a1/u03/au_nigeria.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e15",
+          "type": "wordCard",
+          "itemId": "une-ville"
+        },
+        {
+          "id": "a1-u03-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-pays"
+        },
+        {
+          "id": "a1-u03-l2-e17",
+          "type": "wordCard",
+          "itemId": "ici"
+        },
+        {
+          "id": "a1-u03-l2-e18",
+          "type": "shadowing",
+          "french": "Ici",
+          "itemId": "ici",
+          "audio": "assets/audio/a1/u03/ici.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e19",
+          "type": "wordCard",
+          "itemId": "maintenant"
+        },
+        {
+          "id": "a1-u03-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Tu habites où ?",
+          "answer": "Where do you live?",
+          "options": [
+            "Where do you live?",
+            "Where are you from?",
+            "How old are you?"
+          ],
+          "itemId": "tu-habites-ou",
+          "audio": "assets/audio/a1/u03/tu_habites_ou.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une ville": "A city",
+            "Un pays": "A country",
+            "Ici": "Here",
+            "Maintenant": "Now",
+            "En France": "In France"
+          }
+        },
+        {
+          "id": "a1-u03-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "You don't know the man next to you. How do you ask where he lives?",
+          "answer": "Vous habitez où ?",
+          "options": [
+            "Tu habites où ?",
+            "Vous habitez où ?",
+            "Il habite où ?"
+          ],
+          "itemId": "vous-habitez"
+        },
+        {
+          "id": "a1-u03-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where does Awa live?",
+          "french": "Awa habite en Côte d'Ivoire.",
+          "answer": "In Côte d'Ivoire",
+          "options": [
+            "In Senegal",
+            "In Canada",
+            "In Côte d'Ivoire"
+          ],
+          "itemId": "il-habite",
+          "audio": "assets/audio/a1/u03/awa_habite_en_cote_divoire.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Lagos",
+            "Le Sénégal",
+            "Le Canada",
+            "La France"
+          ],
+          "answer": "Lagos",
+          "why": "The others are countries. Lagos is a city.",
+          "itemId": "un-pays"
+        },
+        {
+          "id": "a1-u03-l2-e25",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Il habite au Nigeria.",
+          "options": [
+            "Il habite en Nigeria.",
+            "Il habite à Nigeria.",
+            "Il habite au Nigeria."
+          ],
+          "itemId": "au-nigeria"
+        },
+        {
+          "id": "a1-u03-l2-e26",
+          "type": "match",
+          "prompt": "Match each word to its verb.",
+          "pairs": {
+            "J'": "habite à Lyon",
+            "Tu": "habites où ?",
+            "Vous": "habitez ici ?"
+          },
+          "itemId": "vous-habitez"
+        },
+        {
+          "id": "a1-u03-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "Does he live here?",
+          "french": "Oui, il habite ici.",
+          "answer": "Yes",
+          "options": [
+            "He doesn't say",
+            "No",
+            "Yes"
+          ],
+          "itemId": "ici",
+          "audio": "assets/audio/a1/u03/oui_il_habite_ici.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Lucas moved. He lived in Lyon. Today he lives in Paris. What does he say?",
+          "answer": "Maintenant, j'habite à Paris.",
+          "options": [
+            "Maintenant, j'habite à Paris.",
+            "Non, j'habite à Lyon.",
+            "Maintenant, j'habite à Lyon."
+          ],
+          "itemId": "maintenant"
+        },
+        {
+          "id": "a1-u03-l2-e29",
+          "type": "oddOneOut",
+          "options": [
+            "Mais",
+            "Une ville",
+            "Oui",
+            "Non"
+          ],
+          "answer": "Une ville",
+          "why": "Une ville is a place. The others are small words you use when you answer.",
+          "itemId": "une-ville"
+        },
+        {
+          "id": "a1-u03-l2-e30",
+          "type": "fillGap",
+          "prompt": "J'___ à Montréal.",
+          "answer": "habite",
+          "options": [
+            "habitez",
+            "habite",
+            "habites"
+          ],
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l2-e31",
+          "type": "buildSentence",
+          "english": "Do you live here? (polite)",
+          "tiles": [
+            "habitez",
+            "vous",
+            "ici"
+          ],
+          "answer": "Vous habitez ici ?",
+          "itemId": "vous-habitez"
+        },
+        {
+          "id": "a1-u03-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'habite à France.",
+          "answer": "J'habite en France.",
+          "options": [
+            "une",
+            "au",
+            "en"
+          ],
+          "why": "À is for towns. France is a feminine country, so it takes en.",
+          "itemId": "en-france"
+        },
+        {
+          "id": "a1-u03-l2-e33",
+          "type": "fillGap",
+          "prompt": "Tu ___ où ?",
+          "answer": "habites",
+          "options": [
+            "habitez",
+            "habites",
+            "habite"
+          ],
+          "itemId": "tu-habites-ou"
+        },
+        {
+          "id": "a1-u03-l2-e34",
+          "type": "buildSentence",
+          "english": "He is French, but he lives in Nigeria.",
+          "tiles": [
+            "habite",
+            "mais",
+            "est",
+            "il",
+            "au",
+            "il",
+            "français",
+            "Nigeria"
+          ],
+          "answer": "Il est français, mais il habite au Nigeria.",
+          "alsoCorrect": [
+            "Il habite au Nigeria, mais il est français."
+          ],
+          "itemId": "au-nigeria"
+        },
+        {
+          "id": "a1-u03-l2-e35",
+          "type": "translate",
+          "english": "I live in Lagos.",
+          "answer": "J'habite à Lagos.",
+          "alsoCorrect": [
+            "Moi, j'habite à Lagos."
+          ],
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l2-e36",
+          "type": "fillGap",
+          "prompt": "Le Canada est un ___.",
+          "answer": "pays",
+          "options": [
+            "ville",
+            "pays",
+            "ici"
+          ],
+          "itemId": "un-pays"
+        },
+        {
+          "id": "a1-u03-l2-e37",
+          "type": "fixTheMistake",
+          "wrong": "Vous habites ici ?",
+          "answer": "Vous habitez ici ?",
+          "options": [
+            "habite",
+            "habiter",
+            "habitez"
+          ],
+          "why": "With vous, the ending is -ez: vous habitez.",
+          "itemId": "vous-habitez"
+        },
+        {
+          "id": "a1-u03-l2-e38",
+          "type": "buildSentence",
+          "english": "Lagos is a city. I live here.",
+          "tiles": [
+            "Lagos",
+            "ici",
+            "une",
+            "j'habite",
+            "ville",
+            "est"
+          ],
+          "answer": "Lagos est une ville. J'habite ici.",
+          "itemId": "une-ville"
+        },
+        {
+          "id": "a1-u03-l2-e39",
+          "type": "translate",
+          "english": "Where do you live? (to a friend)",
+          "answer": "Tu habites où ?",
+          "alsoCorrect": [
+            "Où tu habites ?",
+            "Où habites-tu ?",
+            "Où est-ce que tu habites ?",
+            "T'habites où ?"
+          ],
+          "itemId": "tu-habites-ou"
+        },
+        {
+          "id": "a1-u03-l2-e40",
+          "type": "dictation",
+          "answer": "J'habite ici.",
+          "itemId": "ici",
+          "audio": "assets/audio/a1/u03/jhabite_ici.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu habites où ?",
+          "itemId": "tu-habites-ou",
+          "audio": "assets/audio/a1/u03/tu_habites_ou.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e42",
+          "type": "sayIt",
+          "english": "I live in… (say your own town)",
+          "answer": "J'habite à…",
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il habite au Nigeria.",
+          "itemId": "au-nigeria",
+          "audio": "assets/audio/a1/u03/il_habite_au_nigeria.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e44",
+          "type": "sayIt",
+          "english": "Where do you live? (polite)",
+          "answer": "Vous habitez où ?",
+          "alsoCorrect": [
+            "Où habitez-vous ?",
+            "Où est-ce que vous habitez ?",
+            "Où vous habitez ?"
+          ],
+          "itemId": "vous-habitez"
+        },
+        {
+          "id": "a1-u03-l2-e45",
+          "type": "sayIt",
+          "english": "She lives in France.",
+          "answer": "Elle habite en France.",
+          "itemId": "en-france"
+        },
+        {
+          "id": "a1-u03-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Maintenant, j'habite à Paris.",
+          "itemId": "maintenant",
+          "audio": "assets/audio/a1/u03/maintenant_jhabite_a_paris.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e47",
+          "type": "sayIt",
+          "english": "He lives here.",
+          "answer": "Il habite ici.",
+          "itemId": "il-habite"
+        },
+        {
+          "id": "a1-u03-l2-e48",
+          "type": "sayIt",
+          "english": "It's a country.",
+          "answer": "C'est un pays.",
+          "itemId": "un-pays"
+        },
+        {
+          "id": "a1-u03-l2-e49",
+          "type": "dictation",
+          "answer": "Vous habitez où ?",
+          "itemId": "vous-habitez",
+          "audio": "assets/audio/a1/u03/vous_habitez_ou.mp3"
+        },
+        {
+          "id": "a1-u03-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "Which one goes with Montréal?",
+          "answer": "J'habite à Montréal.",
+          "options": [
+            "J'habite au Montréal.",
+            "J'habite à Montréal.",
+            "J'habite en Montréal."
+          ],
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'habite à…": "I live in…",
+            "Tu habites où ?": "Where do you live?",
+            "Un pays": "A country",
+            "Une ville": "A city",
+            "Ici": "Here",
+            "Maintenant": "Now",
+            "Au Nigeria": "In Nigeria",
+            "En France": "In France"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l3",
+      "title": "What do you do?",
+      "topic": "Jobs",
+      "outcome": "You can say what you do, and use un and une.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une",
+          "type": "grammar",
+          "french": "Une",
+          "english": "A (with a feminine word)",
+          "pronunciation": "ewn",
+          "audio": "assets/audio/a1/u03/une.mp3",
+          "note": "Every French noun is masculine or feminine. Masculine words take un, feminine ones take une. In une you do hear the n.",
+          "exampleFrench": "C'est une ville.",
+          "exampleEnglish": "It's a city."
+        },
+        {
+          "id": "tu-fais-quoi",
+          "type": "phrase",
+          "french": "Tu fais quoi dans la vie ?",
+          "english": "What do you do? (to a friend)",
+          "verb": "faire",
+          "pronunciation": "tew feh kwah dahn la VEE",
+          "audio": "assets/audio/a1/u03/tu_fais_quoi_dans_la_vie.mp3",
+          "note": "Word for word: you do what in life? The polite one is Vous faites quoi dans la vie ?",
+          "exampleFrench": "Enchanté ! Tu fais quoi dans la vie ?",
+          "exampleEnglish": "Nice to meet you! What do you do?"
+        },
+        {
+          "id": "professeur",
+          "type": "word",
+          "french": "Professeur",
+          "english": "Teacher (a man)",
+          "pronunciation": "proh-feh-SUHR",
+          "audio": "assets/audio/a1/u03/professeur.mp3",
+          "note": "French leaves out \"a\" when you say your job: Je suis professeur. A woman is a professeure. It sounds the same. Everyone shortens it to prof.",
+          "exampleFrench": "Marc est professeur.",
+          "exampleEnglish": "Marc is a teacher."
+        },
+        {
+          "id": "medecin",
+          "type": "word",
+          "french": "Médecin",
+          "english": "Doctor",
+          "pronunciation": "mayd-SAN",
+          "audio": "assets/audio/a1/u03/medecin.mp3",
+          "note": "The same word for a man and a woman. The middle e is silent.",
+          "exampleFrench": "Inès est médecin.",
+          "exampleEnglish": "Inès is a doctor."
+        },
+        {
+          "id": "infirmier",
+          "type": "word",
+          "french": "Infirmier",
+          "english": "Nurse (a man)",
+          "pronunciation": "an-feer-MYAY",
+          "audio": "assets/audio/a1/u03/infirmier.mp3",
+          "note": "A woman is an infirmière, with a clear r at the end: an-feer-MYEHR.",
+          "exampleFrench": "Yao est infirmier.",
+          "exampleEnglish": "Yao is a nurse."
+        },
+        {
+          "id": "vendeur",
+          "type": "word",
+          "french": "Vendeur",
+          "english": "Shop assistant (a man)",
+          "pronunciation": "vahn-DUHR",
+          "audio": "assets/audio/a1/u03/vendeur.mp3",
+          "note": "A woman is a vendeuse, and it ends in a z sound: vahn-DUHZ.",
+          "exampleFrench": "Hugo est vendeur.",
+          "exampleEnglish": "Hugo is a shop assistant."
+        },
+        {
+          "id": "cuisinier",
+          "type": "word",
+          "french": "Cuisinier",
+          "english": "Cook (a man)",
+          "pronunciation": "kwee-zee-NYAY",
+          "audio": "assets/audio/a1/u03/cuisinier.mp3",
+          "note": "It works like infirmier: a woman is a cuisinière.",
+          "exampleFrench": "Moussa est cuisinier.",
+          "exampleEnglish": "Moussa is a cook."
+        },
+        {
+          "id": "ingenieur",
+          "type": "word",
+          "french": "Ingénieur",
+          "english": "Engineer",
+          "pronunciation": "an-zhay-NYUHR",
+          "audio": "assets/audio/a1/u03/ingenieur.mp3",
+          "note": "A woman can write ingénieure. It sounds the same.",
+          "exampleFrench": "Nadia est ingénieure.",
+          "exampleEnglish": "Nadia is an engineer."
+        },
+        {
+          "id": "je-travaille",
+          "type": "grammar",
+          "french": "Je travaille",
+          "english": "I work",
+          "verb": "travailler",
+          "pronunciation": "zhuh tra-VY",
+          "audio": "assets/audio/a1/u03/je_travaille.mp3",
+          "note": "The end rhymes with \"my\". The verb is travailler. With tu it is tu travailles, and it sounds the same.",
+          "exampleFrench": "Je travaille à Dakar.",
+          "exampleEnglish": "I work in Dakar."
+        },
+        {
+          "id": "il-travaille",
+          "type": "grammar",
+          "french": "Il travaille",
+          "english": "He works",
+          "verb": "travailler",
+          "pronunciation": "eel tra-VY",
+          "audio": "assets/audio/a1/u03/il_travaille.mp3",
+          "note": "It has the same ending as il habite: just -e. With vous, it is vous travaillez.",
+          "exampleFrench": "Il travaille ici.",
+          "exampleEnglish": "He works here."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u03-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'habite à…": "I live in…",
+            "Un pays": "A country",
+            "Maintenant": "Now",
+            "Ici": "Here",
+            "Une ville": "A city",
+            "Mais": "But"
+          }
+        },
+        {
+          "id": "a1-u03-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where does she live?",
+          "french": "Elle habite au Canada.",
+          "answer": "In Canada",
+          "options": [
+            "In Canada",
+            "In France",
+            "In Nigeria"
+          ],
+          "itemId": "il-habite",
+          "audio": "assets/audio/a1/u03/elle_habite_au_canada.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Tu habite où ?",
+          "answer": "Tu habites où ?",
+          "options": [
+            "habites",
+            "habitez",
+            "habiter"
+          ],
+          "why": "With tu, the verb ends in -es: tu habites. You don't hear the s.",
+          "itemId": "tu-habites-ou"
+        },
+        {
+          "id": "a1-u03-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Inès works in a hospital. She says \"Je suis médecin.\" What is her job?",
+          "answer": "Doctor",
+          "options": [
+            "Cook",
+            "Teacher",
+            "Doctor"
+          ],
+          "itemId": "medecin"
+        },
+        {
+          "id": "a1-u03-l3-e5",
+          "type": "wordCard",
+          "itemId": "une"
+        },
+        {
+          "id": "a1-u03-l3-e6",
+          "type": "shadowing",
+          "french": "Une",
+          "itemId": "une",
+          "audio": "assets/audio/a1/u03/une.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e7",
+          "type": "wordCard",
+          "itemId": "tu-fais-quoi"
+        },
+        {
+          "id": "a1-u03-l3-e8",
+          "type": "shadowing",
+          "french": "Tu fais quoi dans la vie ?",
+          "itemId": "tu-fais-quoi",
+          "audio": "assets/audio/a1/u03/tu_fais_quoi_dans_la_vie.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e9",
+          "type": "wordCard",
+          "itemId": "professeur"
+        },
+        {
+          "id": "a1-u03-l3-e10",
+          "type": "wordCard",
+          "itemId": "medecin"
+        },
+        {
+          "id": "a1-u03-l3-e11",
+          "type": "wordCard",
+          "itemId": "infirmier"
+        },
+        {
+          "id": "a1-u03-l3-e12",
+          "type": "shadowing",
+          "french": "Infirmier",
+          "itemId": "infirmier",
+          "audio": "assets/audio/a1/u03/infirmier.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e13",
+          "type": "wordCard",
+          "itemId": "vendeur"
+        },
+        {
+          "id": "a1-u03-l3-e14",
+          "type": "shadowing",
+          "french": "Vendeur",
+          "itemId": "vendeur",
+          "audio": "assets/audio/a1/u03/vendeur.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e15",
+          "type": "wordCard",
+          "itemId": "cuisinier"
+        },
+        {
+          "id": "a1-u03-l3-e16",
+          "type": "wordCard",
+          "itemId": "ingenieur"
+        },
+        {
+          "id": "a1-u03-l3-e17",
+          "type": "wordCard",
+          "itemId": "je-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e18",
+          "type": "shadowing",
+          "french": "Je travaille",
+          "itemId": "je-travaille",
+          "audio": "assets/audio/a1/u03/je_travaille.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e19",
+          "type": "wordCard",
+          "itemId": "il-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want to know?",
+          "french": "Tu fais quoi dans la vie ?",
+          "answer": "Your job",
+          "options": [
+            "Your age",
+            "Your job",
+            "Where you live"
+          ],
+          "itemId": "tu-fais-quoi",
+          "audio": "assets/audio/a1/u03/tu_fais_quoi_dans_la_vie.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e21",
+          "type": "match",
+          "prompt": "Match each job to its English.",
+          "pairs": {
+            "Médecin": "Doctor",
+            "Vendeur": "Shop assistant",
+            "Cuisinier": "Cook",
+            "Infirmier": "Nurse",
+            "Professeur": "Teacher"
+          }
+        },
+        {
+          "id": "a1-u03-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Which one is a woman?",
+          "answer": "Vendeuse",
+          "options": [
+            "Vendeuse",
+            "Cuisinier",
+            "Vendeur"
+          ],
+          "itemId": "vendeur"
+        },
+        {
+          "id": "a1-u03-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is it a man or a woman?",
+          "french": "Je suis infirmière.",
+          "answer": "A woman",
+          "options": [
+            "A man",
+            "A woman"
+          ],
+          "itemId": "infirmier",
+          "audio": "assets/audio/a1/u03/je_suis_infirmiere.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "How do you say \"I'm a teacher\"?",
+          "answer": "Je suis professeur.",
+          "options": [
+            "Je professeur.",
+            "J'ai professeur.",
+            "Je suis professeur."
+          ],
+          "itemId": "professeur"
+        },
+        {
+          "id": "a1-u03-l3-e25",
+          "type": "match",
+          "prompt": "Match a man's job to a woman's.",
+          "pairs": {
+            "Infirmier": "infirmière",
+            "Vendeur": "vendeuse",
+            "Professeur": "professeure",
+            "Cuisinier": "cuisinière"
+          }
+        },
+        {
+          "id": "a1-u03-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Une vendeuse",
+          "answer": "Une vendeuse",
+          "options": [
+            "Un vendeur",
+            "Une vendeuse"
+          ],
+          "itemId": "une",
+          "audio": "assets/audio/a1/u03/une_vendeuse.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e27",
+          "type": "multipleChoice",
+          "prompt": "She builds bridges. What is her job?",
+          "answer": "Ingénieure",
+          "options": [
+            "Cuisinière",
+            "Ingénieure",
+            "Infirmière"
+          ],
+          "itemId": "ingenieur"
+        },
+        {
+          "id": "a1-u03-l3-e28",
+          "type": "listenAndChoose",
+          "prompt": "Where does he work?",
+          "french": "Il travaille à Lyon.",
+          "answer": "In Lyon",
+          "options": [
+            "He doesn't work",
+            "In Paris",
+            "In Lyon"
+          ],
+          "itemId": "il-travaille",
+          "audio": "assets/audio/a1/u03/il_travaille_a_lyon.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e29",
+          "type": "oddOneOut",
+          "options": [
+            "Ingénieur",
+            "Je travaille",
+            "Cuisinier",
+            "Médecin"
+          ],
+          "answer": "Je travaille",
+          "why": "The others are jobs. Je travaille means \"I work\".",
+          "itemId": "je-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e30",
+          "type": "fillGap",
+          "prompt": "C'est ___ ville.",
+          "answer": "une",
+          "options": [
+            "une",
+            "je",
+            "un"
+          ],
+          "itemId": "une"
+        },
+        {
+          "id": "a1-u03-l3-e31",
+          "type": "buildSentence",
+          "english": "I'm a doctor. And you? (to a friend)",
+          "tiles": [
+            "je",
+            "suis",
+            "toi",
+            "et",
+            "médecin"
+          ],
+          "answer": "Je suis médecin. Et toi ?",
+          "itemId": "medecin"
+        },
+        {
+          "id": "a1-u03-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle est vendeur.",
+          "answer": "Elle est vendeuse.",
+          "options": [
+            "vendeuse",
+            "vend",
+            "vendez"
+          ],
+          "why": "For a woman, vendeur becomes vendeuse.",
+          "itemId": "vendeur"
+        },
+        {
+          "id": "a1-u03-l3-e33",
+          "type": "fillGap",
+          "prompt": "Je ___ à Abidjan.",
+          "answer": "travaille",
+          "options": [
+            "travailles",
+            "travaille",
+            "travaillez"
+          ],
+          "itemId": "je-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e34",
+          "type": "fixTheMistake",
+          "wrong": "Je travailles à Dakar.",
+          "answer": "Je travaille à Dakar.",
+          "options": [
+            "travaille",
+            "travaillez",
+            "travailler"
+          ],
+          "why": "With je, the verb ends in -e: je travaille. The -s is for tu.",
+          "itemId": "je-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e35",
+          "type": "buildSentence",
+          "english": "What do you do, Emma? (to a friend)",
+          "tiles": [
+            "dans",
+            "quoi",
+            "fais",
+            "vie",
+            "la",
+            "Emma",
+            "tu"
+          ],
+          "answer": "Tu fais quoi dans la vie, Emma ?",
+          "alsoCorrect": [
+            "Emma, tu fais quoi dans la vie ?"
+          ],
+          "itemId": "tu-fais-quoi"
+        },
+        {
+          "id": "a1-u03-l3-e36",
+          "type": "translate",
+          "english": "He is an engineer.",
+          "answer": "Il est ingénieur.",
+          "alsoCorrect": [
+            "C'est un ingénieur."
+          ],
+          "itemId": "ingenieur"
+        },
+        {
+          "id": "a1-u03-l3-e37",
+          "type": "fillGap",
+          "prompt": "Fatou est ___. Elle travaille au restaurant.",
+          "answer": "cuisinière",
+          "options": [
+            "cuisinière",
+            "ivoirien",
+            "cuisinier"
+          ],
+          "itemId": "cuisinier"
+        },
+        {
+          "id": "a1-u03-l3-e38",
+          "type": "translate",
+          "english": "He works here.",
+          "answer": "Il travaille ici.",
+          "alsoCorrect": [
+            "Il bosse ici."
+          ],
+          "itemId": "il-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e39",
+          "type": "buildSentence",
+          "english": "She is a teacher, and she works in Paris.",
+          "tiles": [
+            "Paris",
+            "travaille",
+            "professeure",
+            "elle",
+            "et",
+            "elle",
+            "à",
+            "est"
+          ],
+          "answer": "Elle est professeure et elle travaille à Paris.",
+          "itemId": "professeur"
+        },
+        {
+          "id": "a1-u03-l3-e40",
+          "type": "dictation",
+          "answer": "Je suis infirmier.",
+          "itemId": "infirmier",
+          "audio": "assets/audio/a1/u03/je_suis_infirmier.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu fais quoi dans la vie ?",
+          "itemId": "tu-fais-quoi",
+          "audio": "assets/audio/a1/u03/tu_fais_quoi_dans_la_vie.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e42",
+          "type": "sayIt",
+          "english": "I work in Lagos.",
+          "answer": "Je travaille à Lagos.",
+          "itemId": "je-travaille"
+        },
+        {
+          "id": "a1-u03-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle est médecin.",
+          "itemId": "medecin",
+          "audio": "assets/audio/a1/u03/elle_est_medecin.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e44",
+          "type": "sayIt",
+          "english": "He is a cook.",
+          "answer": "Il est cuisinier.",
+          "alsoCorrect": [
+            "C'est un cuisinier."
+          ],
+          "itemId": "cuisinier"
+        },
+        {
+          "id": "a1-u03-l3-e45",
+          "type": "sayIt",
+          "english": "It's a city.",
+          "answer": "C'est une ville.",
+          "itemId": "une"
+        },
+        {
+          "id": "a1-u03-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est ingénieur et il travaille ici.",
+          "itemId": "ingenieur",
+          "audio": "assets/audio/a1/u03/il_est_ingenieur_et_il_travaille_ici.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e47",
+          "type": "sayIt",
+          "english": "She is a nurse.",
+          "answer": "Elle est infirmière.",
+          "alsoCorrect": [
+            "C'est une infirmière."
+          ],
+          "itemId": "infirmier"
+        },
+        {
+          "id": "a1-u03-l3-e48",
+          "type": "sayIt",
+          "english": "I am… (say what you do: étudiant, vendeuse…)",
+          "answer": "Je suis…",
+          "itemId": "tu-fais-quoi"
+        },
+        {
+          "id": "a1-u03-l3-e49",
+          "type": "dictation",
+          "answer": "Tu travailles ici ?",
+          "itemId": "je-travaille",
+          "audio": "assets/audio/a1/u03/tu_travailles_ici.mp3"
+        },
+        {
+          "id": "a1-u03-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "Marc says \"Je suis prof.\" What does he do?",
+          "answer": "He teaches",
+          "options": [
+            "He sells things",
+            "He cooks",
+            "He teaches"
+          ],
+          "itemId": "professeur"
+        },
+        {
+          "id": "a1-u03-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Médecin": "Doctor",
+            "Professeur": "Teacher",
+            "Infirmier": "Nurse",
+            "Vendeur": "Shop assistant",
+            "Cuisinier": "Cook",
+            "Ingénieur": "Engineer",
+            "Je travaille": "I work",
+            "Il travaille": "He works"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l4",
+      "title": "I speak a little French",
+      "topic": "Languages",
+      "outcome": "You can say which languages you speak, and ask for help.",
+      "phaseSizes": [4, 13, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-parle",
+          "type": "grammar",
+          "french": "Je parle",
+          "english": "I speak",
+          "verb": "parler",
+          "pronunciation": "zhuh PARL",
+          "audio": "assets/audio/a1/u03/je_parle.mp3",
+          "note": "The verb is parler. The final e is silent, so it ends on the l.",
+          "exampleFrench": "Je parle avec Awa.",
+          "exampleEnglish": "I'm speaking with Awa."
+        },
+        {
+          "id": "tu-parles",
+          "type": "grammar",
+          "french": "Tu parles",
+          "english": "You speak (to a friend)",
+          "verb": "parler",
+          "pronunciation": "tew PARL",
+          "audio": "assets/audio/a1/u03/tu_parles.mp3",
+          "note": "It sounds just like je parle. The s is only there when you write.",
+          "exampleFrench": "Tu parles français ?",
+          "exampleEnglish": "Do you speak French?"
+        },
+        {
+          "id": "il-parle",
+          "type": "grammar",
+          "french": "Il parle",
+          "english": "He speaks",
+          "verb": "parler",
+          "pronunciation": "eel PARL",
+          "audio": "assets/audio/a1/u03/il_parle.mp3",
+          "note": "She speaks is elle parle. Learn the endings once: je -e, tu -es, il -e. Most French verbs work this way.",
+          "exampleFrench": "Il parle bien.",
+          "exampleEnglish": "He speaks well."
+        },
+        {
+          "id": "vous-parlez",
+          "type": "grammar",
+          "french": "Vous parlez",
+          "english": "You speak (polite, or several people)",
+          "verb": "parler",
+          "pronunciation": "voo par-LAY",
+          "audio": "assets/audio/a1/u03/vous_parlez.mp3",
+          "note": "The ending -ez sounds like \"ay\", as in vous habitez.",
+          "exampleFrench": "Vous parlez français ?",
+          "exampleEnglish": "Do you speak French?"
+        },
+        {
+          "id": "le-francais",
+          "type": "word",
+          "french": "Le français",
+          "english": "French (the language)",
+          "pronunciation": "luh frahn-SEH",
+          "audio": "assets/audio/a1/u03/le_francais.mp3",
+          "note": "The language is le français. After parler, leave out le: je parle français.",
+          "exampleFrench": "Le français, c'est facile !",
+          "exampleEnglish": "French is easy!"
+        },
+        {
+          "id": "langlais",
+          "type": "word",
+          "french": "L'anglais",
+          "english": "English (the language)",
+          "pronunciation": "lahn-GLEH",
+          "audio": "assets/audio/a1/u03/langlais.mp3",
+          "note": "Le becomes l' before a vowel. The s is silent.",
+          "exampleFrench": "Elle parle anglais.",
+          "exampleEnglish": "She speaks English."
+        },
+        {
+          "id": "un-peu",
+          "type": "phrase",
+          "french": "Un peu",
+          "english": "A little",
+          "pronunciation": "uhn PUH",
+          "audio": "assets/audio/a1/u03/un_peu.mp3",
+          "note": "Round your lips for peu, as for deux.",
+          "exampleFrench": "Je parle un peu français.",
+          "exampleEnglish": "I speak a little French."
+        },
+        {
+          "id": "parlez-lentement",
+          "type": "phrase",
+          "french": "Parlez lentement, s'il vous plaît",
+          "english": "Speak slowly, please",
+          "verb": "parler",
+          "pronunciation": "par-LAY lahnt-mahn seel voo PLEH",
+          "audio": "assets/audio/a1/u03/parlez_lentement_sil_vous_plait.mp3",
+          "note": "To a friend: parle lentement, s'il te plaît.",
+          "exampleFrench": "Désolé, parlez lentement, s'il vous plaît.",
+          "exampleEnglish": "Sorry, speak slowly, please."
+        },
+        {
+          "id": "je-ne-comprends-pas",
+          "type": "phrase",
+          "french": "Je ne comprends pas",
+          "english": "I don't understand",
+          "verb": "comprendre",
+          "pronunciation": "zhuh nuh kohn-prahn PAH",
+          "audio": "assets/audio/a1/u03/je_ne_comprends_pas.mp3",
+          "note": "Learn it as one block for now. Unit 6 shows how ne… pas works.",
+          "exampleFrench": "Désolé, je ne comprends pas.",
+          "exampleEnglish": "Sorry, I don't understand."
+        },
+        {
+          "id": "avec",
+          "type": "word",
+          "french": "Avec",
+          "english": "With",
+          "pronunciation": "ah-VEK",
+          "audio": "assets/audio/a1/u03/avec.mp3",
+          "note": "You do hear the c at the end, like a k.",
+          "exampleFrench": "Je travaille avec Marc.",
+          "exampleEnglish": "I work with Marc."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u03-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Médecin": "Doctor",
+            "Cuisinier": "Cook",
+            "Je travaille": "I work",
+            "Vendeur": "Shop assistant",
+            "J'habite à…": "I live in…",
+            "Un pays": "A country"
+          }
+        },
+        {
+          "id": "a1-u03-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she do?",
+          "french": "Elle est ingénieure.",
+          "answer": "She is an engineer",
+          "options": [
+            "She is an engineer",
+            "She is a cook",
+            "She is a nurse"
+          ],
+          "itemId": "ingenieur",
+          "audio": "assets/audio/a1/u03/elle_est_ingenieure.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e3",
+          "type": "fillGap",
+          "prompt": "Lagos est ___ ville.",
+          "answer": "une",
+          "options": [
+            "en",
+            "une",
+            "un"
+          ],
+          "itemId": "une"
+        },
+        {
+          "id": "a1-u03-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: someone says \"Je parle français.\" What do they mean?",
+          "answer": "I speak French",
+          "options": [
+            "I am French",
+            "I live in France",
+            "I speak French"
+          ],
+          "itemId": "je-parle"
+        },
+        {
+          "id": "a1-u03-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-parle"
+        },
+        {
+          "id": "a1-u03-l4-e6",
+          "type": "shadowing",
+          "french": "Je parle",
+          "itemId": "je-parle",
+          "audio": "assets/audio/a1/u03/je_parle.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e7",
+          "type": "wordCard",
+          "itemId": "tu-parles"
+        },
+        {
+          "id": "a1-u03-l4-e8",
+          "type": "wordCard",
+          "itemId": "il-parle"
+        },
+        {
+          "id": "a1-u03-l4-e9",
+          "type": "wordCard",
+          "itemId": "vous-parlez"
+        },
+        {
+          "id": "a1-u03-l4-e10",
+          "type": "shadowing",
+          "french": "Vous parlez",
+          "itemId": "vous-parlez",
+          "audio": "assets/audio/a1/u03/vous_parlez.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e11",
+          "type": "wordCard",
+          "itemId": "le-francais"
+        },
+        {
+          "id": "a1-u03-l4-e12",
+          "type": "wordCard",
+          "itemId": "langlais"
+        },
+        {
+          "id": "a1-u03-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-peu"
+        },
+        {
+          "id": "a1-u03-l4-e14",
+          "type": "shadowing",
+          "french": "Je parle un peu français.",
+          "itemId": "un-peu",
+          "audio": "assets/audio/a1/u03/je_parle_un_peu_francais.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e15",
+          "type": "wordCard",
+          "itemId": "parlez-lentement"
+        },
+        {
+          "id": "a1-u03-l4-e16",
+          "type": "wordCard",
+          "itemId": "je-ne-comprends-pas"
+        },
+        {
+          "id": "a1-u03-l4-e17",
+          "type": "wordCard",
+          "itemId": "avec"
+        },
+        {
+          "id": "a1-u03-l4-e18",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Vous parlez français ?",
+          "answer": "Do you speak French?",
+          "options": [
+            "Are you French?",
+            "Do you live in France?",
+            "Do you speak French?"
+          ],
+          "itemId": "vous-parlez",
+          "audio": "assets/audio/a1/u03/vous_parlez_francais.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e19",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je parle": "I speak",
+            "Un peu": "A little",
+            "Avec": "With",
+            "L'anglais": "English",
+            "Le français": "French",
+            "Je ne comprends pas": "I don't understand"
+          }
+        },
+        {
+          "id": "a1-u03-l4-e20",
+          "type": "multipleChoice",
+          "prompt": "Someone speaks much too fast. What do you say?",
+          "answer": "Parlez lentement, s'il vous plaît.",
+          "options": [
+            "Parlez français, s'il vous plaît.",
+            "Parlez lentement, s'il vous plaît.",
+            "Je parle un peu français."
+          ],
+          "itemId": "parlez-lentement"
+        },
+        {
+          "id": "a1-u03-l4-e21",
+          "type": "listenAndChoose",
+          "prompt": "Which language does Chloé speak?",
+          "french": "Chloé parle anglais.",
+          "answer": "English",
+          "options": [
+            "Both",
+            "English",
+            "French"
+          ],
+          "itemId": "il-parle",
+          "audio": "assets/audio/a1/u03/chloe_parle_anglais.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Someone asks \"Vous parlez français ?\" You are a beginner. What do you say?",
+          "answer": "Oui, un peu.",
+          "options": [
+            "Oui, un peu.",
+            "Oui, avec.",
+            "Oui, je suis français."
+          ],
+          "itemId": "un-peu"
+        },
+        {
+          "id": "a1-u03-l4-e23",
+          "type": "match",
+          "prompt": "Match each word to its verb.",
+          "pairs": {
+            "Je": "parle",
+            "Tu": "parles",
+            "Vous": "parlez"
+          },
+          "itemId": "tu-parles"
+        },
+        {
+          "id": "a1-u03-l4-e24",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem?",
+          "french": "Désolé, je ne comprends pas.",
+          "answer": "He doesn't understand",
+          "options": [
+            "He doesn't understand",
+            "He is tired",
+            "He has a question"
+          ],
+          "itemId": "je-ne-comprends-pas",
+          "audio": "assets/audio/a1/u03/desole_je_ne_comprends_pas.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e25",
+          "type": "oddOneOut",
+          "options": [
+            "Je travaille",
+            "L'anglais",
+            "Je parle",
+            "J'habite"
+          ],
+          "answer": "L'anglais",
+          "why": "The others are verbs, with je. L'anglais is a language.",
+          "itemId": "langlais"
+        },
+        {
+          "id": "a1-u03-l4-e26",
+          "type": "multipleChoice",
+          "prompt": "You want to know if your friend speaks English. What do you ask?",
+          "answer": "Tu parles anglais ?",
+          "options": [
+            "Tu parles anglais ?",
+            "Il parle anglais ?",
+            "Tu es anglais ?"
+          ],
+          "itemId": "tu-parles"
+        },
+        {
+          "id": "a1-u03-l4-e27",
+          "type": "listenAndChoose",
+          "prompt": "Who does he work with?",
+          "french": "Il travaille avec Nadia.",
+          "answer": "Nadia",
+          "options": [
+            "He doesn't say",
+            "Nobody",
+            "Nadia"
+          ],
+          "itemId": "avec",
+          "audio": "assets/audio/a1/u03/il_travaille_avec_nadia.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e28",
+          "type": "fillGap",
+          "prompt": "Tu ___ anglais ?",
+          "answer": "parles",
+          "options": [
+            "parle",
+            "parlez",
+            "parles"
+          ],
+          "itemId": "tu-parles"
+        },
+        {
+          "id": "a1-u03-l4-e29",
+          "type": "buildSentence",
+          "english": "I speak a little French.",
+          "tiles": [
+            "parle",
+            "un",
+            "peu",
+            "français",
+            "je"
+          ],
+          "answer": "Je parle un peu français.",
+          "itemId": "un-peu"
+        },
+        {
+          "id": "a1-u03-l4-e30",
+          "type": "fixTheMistake",
+          "wrong": "Elle parles français.",
+          "answer": "Elle parle français.",
+          "options": [
+            "parler",
+            "parle",
+            "parlez"
+          ],
+          "why": "With elle, the verb ends in -e: elle parle.",
+          "itemId": "il-parle"
+        },
+        {
+          "id": "a1-u03-l4-e31",
+          "type": "fillGap",
+          "prompt": "Vous ___ français, madame ?",
+          "answer": "parlez",
+          "options": [
+            "parle",
+            "parles",
+            "parlez"
+          ],
+          "itemId": "vous-parlez"
+        },
+        {
+          "id": "a1-u03-l4-e32",
+          "type": "translate",
+          "english": "I don't understand.",
+          "answer": "Je ne comprends pas.",
+          "alsoCorrect": [
+            "Je comprends pas.",
+            "Désolé, je ne comprends pas."
+          ],
+          "itemId": "je-ne-comprends-pas"
+        },
+        {
+          "id": "a1-u03-l4-e33",
+          "type": "buildSentence",
+          "english": "Speak slowly, please. (polite)",
+          "tiles": [
+            "lentement",
+            "s'il",
+            "parlez",
+            "plaît",
+            "vous"
+          ],
+          "answer": "Parlez lentement, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, parlez lentement."
+          ],
+          "itemId": "parlez-lentement"
+        },
+        {
+          "id": "a1-u03-l4-e34",
+          "type": "fixTheMistake",
+          "wrong": "Je parlez avec Paul.",
+          "answer": "Je parle avec Paul.",
+          "options": [
+            "parles",
+            "parler",
+            "parle"
+          ],
+          "why": "With je, the verb ends in -e: je parle.",
+          "itemId": "je-parle"
+        },
+        {
+          "id": "a1-u03-l4-e35",
+          "type": "fillGap",
+          "prompt": "___ français, c'est difficile !",
+          "answer": "Le",
+          "options": [
+            "Un",
+            "Le",
+            "La"
+          ],
+          "itemId": "le-francais"
+        },
+        {
+          "id": "a1-u03-l4-e36",
+          "type": "buildSentence",
+          "english": "He speaks English with Emma.",
+          "tiles": [
+            "Emma",
+            "parle",
+            "il",
+            "anglais",
+            "avec"
+          ],
+          "answer": "Il parle anglais avec Emma.",
+          "alsoCorrect": [
+            "Avec Emma, il parle anglais."
+          ],
+          "itemId": "avec"
+        },
+        {
+          "id": "a1-u03-l4-e37",
+          "type": "translate",
+          "english": "Do you speak English? (to a friend)",
+          "answer": "Tu parles anglais ?",
+          "alsoCorrect": [
+            "Est-ce que tu parles anglais ?",
+            "Parles-tu anglais ?",
+            "Tu parles l'anglais ?"
+          ],
+          "itemId": "langlais"
+        },
+        {
+          "id": "a1-u03-l4-e38",
+          "type": "dictation",
+          "answer": "Il parle un peu français.",
+          "itemId": "il-parle",
+          "audio": "assets/audio/a1/u03/il_parle_un_peu_francais.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous parlez français ?",
+          "itemId": "vous-parlez",
+          "audio": "assets/audio/a1/u03/vous_parlez_francais.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e40",
+          "type": "sayIt",
+          "english": "I speak a little French.",
+          "answer": "Je parle un peu français.",
+          "itemId": "un-peu"
+        },
+        {
+          "id": "a1-u03-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Parlez lentement, s'il vous plaît",
+          "itemId": "parlez-lentement",
+          "audio": "assets/audio/a1/u03/parlez_lentement_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e42",
+          "type": "sayIt",
+          "english": "I don't understand.",
+          "answer": "Je ne comprends pas.",
+          "alsoCorrect": [
+            "Je comprends pas."
+          ],
+          "itemId": "je-ne-comprends-pas"
+        },
+        {
+          "id": "a1-u03-l4-e43",
+          "type": "sayIt",
+          "english": "Do you speak French? (to a friend)",
+          "answer": "Tu parles français ?",
+          "alsoCorrect": [
+            "Est-ce que tu parles français ?",
+            "Parles-tu français ?"
+          ],
+          "itemId": "tu-parles"
+        },
+        {
+          "id": "a1-u03-l4-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je travaille avec Fatou.",
+          "itemId": "avec",
+          "audio": "assets/audio/a1/u03/je_travaille_avec_fatou.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e45",
+          "type": "sayIt",
+          "english": "French is easy!",
+          "answer": "Le français, c'est facile !",
+          "alsoCorrect": [
+            "Le français est facile !",
+            "C'est facile, le français !"
+          ],
+          "itemId": "le-francais"
+        },
+        {
+          "id": "a1-u03-l4-e46",
+          "type": "sayIt",
+          "english": "I speak English and… (add your other languages)",
+          "answer": "Je parle anglais et…",
+          "itemId": "langlais"
+        },
+        {
+          "id": "a1-u03-l4-e47",
+          "type": "dictation",
+          "answer": "Je ne comprends pas",
+          "itemId": "je-ne-comprends-pas",
+          "audio": "assets/audio/a1/u03/je_ne_comprends_pas.mp3"
+        },
+        {
+          "id": "a1-u03-l4-e48",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Il parle anglais.",
+          "options": [
+            "Il parles anglais.",
+            "Il parlez anglais.",
+            "Il parle anglais."
+          ],
+          "itemId": "il-parle"
+        },
+        {
+          "id": "a1-u03-l4-e49",
+          "type": "speedRound",
+          "pairs": {
+            "Je parle": "I speak",
+            "Vous parlez": "You speak",
+            "Un peu": "A little",
+            "Avec": "With",
+            "Je ne comprends pas": "I don't understand",
+            "L'anglais": "English (the language)",
+            "Parlez lentement, s'il vous plaît": "Speak slowly, please",
+            "Le français": "French (the language)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l5",
+      "title": "Meeting people in Abidjan",
+      "outcome": "You can introduce yourself fully to someone new.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u03-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Nigérian": "Nigerian",
+            "Sénégalais": "Senegalese",
+            "Ivoirien": "Ivorian",
+            "Canadien": "Canadian",
+            "Américain": "American",
+            "Français": "French"
+          }
+        },
+        {
+          "id": "a1-u03-l5-e2",
+          "type": "multipleChoice",
+          "prompt": "You are at a conference in Abidjan. Yao asks \"Vous êtes d'où ?\" What does he want to know?",
+          "answer": "Where you are from",
+          "options": [
+            "Where you are from",
+            "Where you live",
+            "What you do"
+          ],
+          "itemId": "tu-es-dou"
+        },
+        {
+          "id": "a1-u03-l5-e3",
+          "type": "buildSentence",
+          "english": "Hello! I'm from Lagos. And you? (polite)",
+          "tiles": [
+            "bonjour",
+            "Lagos",
+            "vous",
+            "de",
+            "et",
+            "je",
+            "suis"
+          ],
+          "answer": "Bonjour ! Je suis de Lagos. Et vous ?",
+          "itemId": "je-suis-de"
+        },
+        {
+          "id": "a1-u03-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Aminata est sénégalais.",
+          "answer": "Aminata est sénégalaise.",
+          "options": [
+            "sénégal",
+            "sénégalaises",
+            "sénégalaise"
+          ],
+          "why": "Aminata is a woman, so the word ends in -aise. You hear a z.",
+          "itemId": "senegalais"
+        },
+        {
+          "id": "a1-u03-l5-e5",
+          "type": "listenAndChoose",
+          "prompt": "What is Emma's nationality?",
+          "french": "Emma est canadienne.",
+          "answer": "Canadian",
+          "options": [
+            "French",
+            "Canadian",
+            "American"
+          ],
+          "itemId": "canadien",
+          "audio": "assets/audio/a1/u03/emma_est_canadienne.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e6",
+          "type": "fillGap",
+          "prompt": "Il est américain, ___ il habite ici.",
+          "answer": "mais",
+          "options": [
+            "mais",
+            "avec",
+            "non"
+          ],
+          "itemId": "mais"
+        },
+        {
+          "id": "a1-u03-l5-e7",
+          "type": "listenAndChoose",
+          "prompt": "What does Yao ask now?",
+          "french": "Vous habitez où ?",
+          "answer": "Where you live",
+          "options": [
+            "Where you live",
+            "What you do",
+            "Where you are from"
+          ],
+          "itemId": "vous-habitez",
+          "audio": "assets/audio/a1/u03/vous_habitez_ou.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e8",
+          "type": "match",
+          "prompt": "Match each place to its small word.",
+          "pairs": {
+            "J'habite à": "Lagos",
+            "J'habite en": "France",
+            "J'habite au": "Nigeria"
+          },
+          "itemId": "au-nigeria"
+        },
+        {
+          "id": "a1-u03-l5-e9",
+          "type": "fillGap",
+          "prompt": "J'habite ___ France.",
+          "answer": "en",
+          "options": [
+            "à",
+            "en",
+            "au"
+          ],
+          "itemId": "en-france"
+        },
+        {
+          "id": "a1-u03-l5-e10",
+          "type": "oddOneOut",
+          "options": [
+            "Une ville",
+            "Ici",
+            "Un pays",
+            "Lagos"
+          ],
+          "answer": "Ici",
+          "why": "The others are names or words for places on a map. Ici means \"here\".",
+          "itemId": "ici"
+        },
+        {
+          "id": "a1-u03-l5-e11",
+          "type": "buildSentence",
+          "english": "I'm Nigerian, but now I live in Paris. (a man)",
+          "tiles": [
+            "Paris",
+            "je",
+            "à",
+            "nigérian",
+            "maintenant",
+            "j'habite",
+            "suis",
+            "mais"
+          ],
+          "answer": "Je suis nigérian, mais maintenant, j'habite à Paris.",
+          "itemId": "maintenant"
+        },
+        {
+          "id": "a1-u03-l5-e12",
+          "type": "translate",
+          "english": "Paris is a city.",
+          "answer": "Paris est une ville.",
+          "alsoCorrect": [
+            "Paris, c'est une ville."
+          ],
+          "itemId": "une-ville"
+        },
+        {
+          "id": "a1-u03-l5-e13",
+          "type": "multipleChoice",
+          "prompt": "\"Le Sénégal est un pays.\" What does it say?",
+          "answer": "Senegal is a country",
+          "options": [
+            "He lives in Senegal",
+            "Senegal is a city",
+            "Senegal is a country"
+          ],
+          "itemId": "un-pays"
+        },
+        {
+          "id": "a1-u03-l5-e14",
+          "type": "speedRound",
+          "pairs": {
+            "Médecin": "Doctor",
+            "Infirmier": "Nurse",
+            "Professeur": "Teacher",
+            "Vendeur": "Shop assistant",
+            "Cuisinier": "Cook",
+            "Ingénieur": "Engineer",
+            "Je travaille": "I work"
+          }
+        },
+        {
+          "id": "a1-u03-l5-e15",
+          "type": "listenAndChoose",
+          "prompt": "What does Yao ask?",
+          "french": "Vous faites quoi dans la vie ?",
+          "answer": "What you do",
+          "options": [
+            "Where you live",
+            "How you are",
+            "What you do"
+          ],
+          "itemId": "tu-fais-quoi",
+          "audio": "assets/audio/a1/u03/vous_faites_quoi_dans_la_vie.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e16",
+          "type": "multipleChoice",
+          "prompt": "Which one means \"I'm a doctor\"?",
+          "answer": "Je suis médecin.",
+          "options": [
+            "C'est médecin.",
+            "Je suis médecin.",
+            "J'ai médecin."
+          ],
+          "itemId": "medecin"
+        },
+        {
+          "id": "a1-u03-l5-e17",
+          "type": "fixTheMistake",
+          "wrong": "Awa est cuisinier.",
+          "answer": "Awa est cuisinière.",
+          "options": [
+            "cuisiniers",
+            "cuisinière",
+            "cuisine"
+          ],
+          "why": "For a woman, -ier becomes -ière.",
+          "itemId": "cuisinier"
+        },
+        {
+          "id": "a1-u03-l5-e18",
+          "type": "fillGap",
+          "prompt": "Nadia est ingénieure. Elle ___ à Accra.",
+          "answer": "travaille",
+          "options": [
+            "travaille",
+            "travaillez",
+            "travailles"
+          ],
+          "itemId": "il-travaille"
+        },
+        {
+          "id": "a1-u03-l5-e19",
+          "type": "buildSentence",
+          "english": "What do you do? (to a friend)",
+          "tiles": [
+            "quoi",
+            "dans",
+            "tu",
+            "fais",
+            "la",
+            "vie"
+          ],
+          "answer": "Tu fais quoi dans la vie ?",
+          "itemId": "tu-fais-quoi"
+        },
+        {
+          "id": "a1-u03-l5-e20",
+          "type": "fillGap",
+          "prompt": "Yao est ___ professeur, et Awa est une infirmière.",
+          "answer": "un",
+          "options": [
+            "un",
+            "une",
+            "en"
+          ],
+          "itemId": "une"
+        },
+        {
+          "id": "a1-u03-l5-e21",
+          "type": "multipleChoice",
+          "prompt": "Yao speaks too fast. What do you say?",
+          "answer": "Parlez lentement, s'il vous plaît.",
+          "options": [
+            "Bonne journée !",
+            "Parlez lentement, s'il vous plaît.",
+            "Je parle avec Yao."
+          ],
+          "itemId": "parlez-lentement"
+        },
+        {
+          "id": "a1-u03-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Vous parlez français ?": "Oui, un peu.",
+            "Vous habitez où ?": "À Dakar.",
+            "Vous êtes d'où ?": "Je suis de Lagos.",
+            "Tu parles avec qui ?": "Avec Yao."
+          },
+          "itemId": "vous-parlez"
+        },
+        {
+          "id": "a1-u03-l5-e23",
+          "type": "fixTheMistake",
+          "wrong": "Tu parle anglais ?",
+          "answer": "Tu parles anglais ?",
+          "options": [
+            "parlez",
+            "parler",
+            "parles"
+          ],
+          "why": "With tu, the verb ends in -es: tu parles.",
+          "itemId": "tu-parles"
+        },
+        {
+          "id": "a1-u03-l5-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does Awa say?",
+          "french": "Je ne comprends pas",
+          "answer": "I don't understand",
+          "options": [
+            "I'm not from here",
+            "I don't speak English",
+            "I don't understand"
+          ],
+          "itemId": "je-ne-comprends-pas",
+          "audio": "assets/audio/a1/u03/je_ne_comprends_pas.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e25",
+          "type": "fillGap",
+          "prompt": "Je ___ un peu français.",
+          "answer": "parle",
+          "itemId": "je-parle"
+        },
+        {
+          "id": "a1-u03-l5-e26",
+          "type": "buildSentence",
+          "english": "Emma speaks English and French.",
+          "tiles": [
+            "parle",
+            "Emma",
+            "et",
+            "anglais",
+            "français"
+          ],
+          "answer": "Emma parle anglais et français.",
+          "alsoCorrect": [
+            "Emma parle français et anglais."
+          ],
+          "itemId": "il-parle"
+        },
+        {
+          "id": "a1-u03-l5-e27",
+          "type": "dictation",
+          "answer": "Oui, je parle anglais.",
+          "itemId": "langlais",
+          "audio": "assets/audio/a1/u03/oui_je_parle_anglais.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous êtes d'où ?",
+          "itemId": "tu-es-dou",
+          "audio": "assets/audio/a1/u03/vous_etes_dou.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e29",
+          "type": "sayIt",
+          "english": "I live in… (say your own town)",
+          "answer": "J'habite à…",
+          "itemId": "jhabite"
+        },
+        {
+          "id": "a1-u03-l5-e30",
+          "type": "sayIt",
+          "english": "Where do you live? (to a friend)",
+          "answer": "Tu habites où ?",
+          "alsoCorrect": [
+            "Où tu habites ?",
+            "Où habites-tu ?",
+            "Où est-ce que tu habites ?"
+          ],
+          "itemId": "tu-habites-ou"
+        },
+        {
+          "id": "a1-u03-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis ingénieur et je travaille à Lagos.",
+          "itemId": "ingenieur",
+          "audio": "assets/audio/a1/u03/je_suis_ingenieur_et_je_travaille_a_lagos.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e32",
+          "type": "sayIt",
+          "english": "She lives here.",
+          "answer": "Elle habite ici.",
+          "itemId": "il-habite"
+        },
+        {
+          "id": "a1-u03-l5-e33",
+          "type": "sayIt",
+          "english": "I work with Yao.",
+          "answer": "Je travaille avec Yao.",
+          "itemId": "avec"
+        },
+        {
+          "id": "a1-u03-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Parlez lentement, s'il vous plaît",
+          "itemId": "parlez-lentement",
+          "audio": "assets/audio/a1/u03/parlez_lentement_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e35",
+          "type": "sayIt",
+          "english": "No, I don't understand.",
+          "answer": "Non, je ne comprends pas.",
+          "alsoCorrect": [
+            "Non, je comprends pas."
+          ],
+          "itemId": "non"
+        },
+        {
+          "id": "a1-u03-l5-e36",
+          "type": "sayIt",
+          "english": "French is difficult, but I speak a little.",
+          "answer": "Le français, c'est difficile, mais je parle un peu.",
+          "alsoCorrect": [
+            "Le français est difficile, mais je parle un peu."
+          ],
+          "itemId": "le-francais"
+        },
+        {
+          "id": "a1-u03-l5-e37",
+          "type": "dictation",
+          "answer": "Vous parlez français ?",
+          "itemId": "vous-parlez",
+          "audio": "assets/audio/a1/u03/vous_parlez_francais.mp3"
+        },
+        {
+          "id": "a1-u03-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Yao says \"Bonne journée !\" You leave too. What do you say?",
+          "answer": "Merci, au revoir !",
+          "options": [
+            "Merci, au revoir !",
+            "Enchanté !",
+            "Oui, un peu."
+          ],
+          "itemId": "au-revoir"
+        },
+        {
+          "id": "a1-u03-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Oui": "Yes",
+            "Non": "No",
+            "Avec": "With",
+            "Un peu": "A little",
+            "Tu es d'où ?": "Where are you from?",
+            "Une ville": "A city",
+            "Un pays": "A country",
+            "Ici": "Here"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u03-rp",
+    "title": "Coffee break at a conference",
+    "setting": "The coffee break of a tech conference in Abidjan. Someone with a name badge comes up to you.",
+    "aiRole": "Yao, a friendly Ivorian engineer who loves meeting people and speaks slowly",
+    "learnerGoal": "Greet Yao, say where you are from and where you live, say what you do, and ask Yao the same.",
+    "openingLine": "Bonjour ! Moi, c'est Yao. Vous êtes d'où ?",
+    "targetPhrases": [
+      "Je suis de…",
+      "J'habite à…",
+      "Je suis ingénieur",
+      "Je travaille à…",
+      "Et vous ?",
+      "Je parle un peu français",
+      "Je ne comprends pas"
+    ],
+    "maxTurns": 8
+  }
+}

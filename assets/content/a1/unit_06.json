@@ -1,0 +1,3010 @@
+{
+  "id": "a1-u06",
+  "level": "A1",
+  "number": 6,
+  "title": "Daily routine",
+  "summary": "Talk about your day, say what you don't do, and explain why.",
+  "goals": [
+    "Describe your morning, afternoon and evening",
+    "Say what you don't do, with ne… pas",
+    "Ask why, and answer with parce que",
+    "Use all six forms of -er verbs, and of faire",
+    "Say how often you do something"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u06-l1",
+      "title": "Morning to evening",
+      "topic": "Your day",
+      "outcome": "You can describe your day from morning to evening.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-matin",
+          "type": "phrase",
+          "french": "Le matin",
+          "english": "In the morning",
+          "pronunciation": "luh ma-TAN",
+          "audio": "assets/audio/a1/u06/le_matin.mp3",
+          "note": "On its own it means \"every morning\". French needs no word for \"in\".",
+          "exampleFrench": "Le matin, je travaille.",
+          "exampleEnglish": "In the morning, I work."
+        },
+        {
+          "id": "lapres-midi",
+          "type": "phrase",
+          "french": "L'après-midi",
+          "english": "In the afternoon",
+          "pronunciation": "la-preh mee-DEE",
+          "audio": "assets/audio/a1/u06/lapres_midi.mp3",
+          "note": "Word for word: the after-noon. You know midi.",
+          "exampleFrench": "L'après-midi, je regarde le foot.",
+          "exampleEnglish": "In the afternoon, I watch football."
+        },
+        {
+          "id": "le-soir",
+          "type": "phrase",
+          "french": "Le soir",
+          "english": "In the evening",
+          "pronunciation": "luh SWAHR",
+          "audio": "assets/audio/a1/u06/le_soir.mp3",
+          "note": "From about six o'clock until you go to bed.",
+          "exampleFrench": "Le soir, je suis fatigué.",
+          "exampleEnglish": "In the evening, I'm tired."
+        },
+        {
+          "id": "je-mange",
+          "type": "grammar",
+          "french": "Je mange",
+          "english": "I eat",
+          "verb": "manger",
+          "pronunciation": "zhuh MAHNZH",
+          "audio": "assets/audio/a1/u06/je_mange.mp3",
+          "note": "The verb is manger. The endings are the ones you know: je mange, tu manges, il mange.",
+          "exampleFrench": "Je mange à midi.",
+          "exampleEnglish": "I eat at noon."
+        },
+        {
+          "id": "le-petit-dejeuner",
+          "type": "phrase",
+          "french": "Le petit-déjeuner",
+          "english": "Breakfast",
+          "pronunciation": "luh puh-tee day-zhuh-NAY",
+          "audio": "assets/audio/a1/u06/le_petit_dejeuner.mp3",
+          "note": "Le déjeuner is lunch, so breakfast is the \"little lunch\". In Canada and Belgium, le déjeuner is breakfast.",
+          "exampleFrench": "Le petit-déjeuner est à sept heures.",
+          "exampleEnglish": "Breakfast is at seven."
+        },
+        {
+          "id": "jecoute",
+          "type": "grammar",
+          "french": "J'écoute",
+          "english": "I listen to",
+          "verb": "écouter",
+          "pronunciation": "zhay-KOOT",
+          "audio": "assets/audio/a1/u06/jecoute.mp3",
+          "note": "The verb is écouter. \"To\" is already in it: j'écoute la musique.",
+          "exampleFrench": "J'écoute mon père.",
+          "exampleEnglish": "I listen to my father."
+        },
+        {
+          "id": "la-radio",
+          "type": "word",
+          "french": "La radio",
+          "english": "The radio",
+          "pronunciation": "la ra-DYOH",
+          "audio": "assets/audio/a1/u06/la_radio.mp3",
+          "note": "Feminine, like la photo. Both are short for longer words.",
+          "exampleFrench": "J'écoute la radio.",
+          "exampleEnglish": "I listen to the radio."
+        },
+        {
+          "id": "je-rentre",
+          "type": "grammar",
+          "french": "Je rentre",
+          "english": "I go home",
+          "verb": "rentrer",
+          "pronunciation": "zhuh RAHNTR",
+          "audio": "assets/audio/a1/u06/je_rentre.mp3",
+          "note": "The verb is rentrer. \"Home\" is already in it, though many add à la maison.",
+          "exampleFrench": "Je rentre à six heures.",
+          "exampleEnglish": "I go home at six."
+        },
+        {
+          "id": "a-la-maison",
+          "type": "phrase",
+          "french": "À la maison",
+          "english": "At home",
+          "pronunciation": "ah la meh-ZOHN",
+          "audio": "assets/audio/a1/u06/a_la_maison.mp3",
+          "note": "It means your home, even if you live in a flat.",
+          "exampleFrench": "Le soir, je suis à la maison.",
+          "exampleEnglish": "In the evening, I'm at home."
+        },
+        {
+          "id": "je-dine",
+          "type": "grammar",
+          "french": "Je dîne",
+          "english": "I have dinner",
+          "verb": "dîner",
+          "pronunciation": "zhuh DEEN",
+          "audio": "assets/audio/a1/u06/je_dine.mp3",
+          "note": "The verb is dîner. Le dîner is the meal.",
+          "exampleFrench": "Je dîne à huit heures.",
+          "exampleEnglish": "I have dinner at eight."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u06-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je vais": "I'm going",
+            "Quand ?": "When?",
+            "Aujourd'hui": "Today",
+            "Demain": "Tomorrow",
+            "J'arrive": "I'm coming",
+            "Midi": "Noon"
+          }
+        },
+        {
+          "id": "a1-u06-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "When does it start?",
+          "french": "Ça commence à dix heures et quart.",
+          "answer": "10:15",
+          "options": [
+            "10:15",
+            "10:45",
+            "10:30"
+          ],
+          "itemId": "et-quart",
+          "audio": "assets/audio/a1/u06/ca_commence_a_dix_heures_et_quart.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e3",
+          "type": "fillGap",
+          "prompt": "Demain, nous ___ au cinéma.",
+          "answer": "allons",
+          "options": [
+            "allons",
+            "vont",
+            "allez"
+          ],
+          "itemId": "nous-allons"
+        },
+        {
+          "id": "a1-u06-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Fatou says \"Le matin, j'écoute la radio.\" When does she listen to the radio?",
+          "answer": "In the morning",
+          "options": [
+            "At noon",
+            "In the morning",
+            "In the evening"
+          ],
+          "itemId": "le-matin"
+        },
+        {
+          "id": "a1-u06-l1-e5",
+          "type": "wordCard",
+          "itemId": "le-matin"
+        },
+        {
+          "id": "a1-u06-l1-e6",
+          "type": "shadowing",
+          "french": "Le matin",
+          "itemId": "le-matin",
+          "audio": "assets/audio/a1/u06/le_matin.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e7",
+          "type": "wordCard",
+          "itemId": "lapres-midi"
+        },
+        {
+          "id": "a1-u06-l1-e8",
+          "type": "wordCard",
+          "itemId": "le-soir"
+        },
+        {
+          "id": "a1-u06-l1-e9",
+          "type": "wordCard",
+          "itemId": "je-mange"
+        },
+        {
+          "id": "a1-u06-l1-e10",
+          "type": "shadowing",
+          "french": "Je mange",
+          "itemId": "je-mange",
+          "audio": "assets/audio/a1/u06/je_mange.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e11",
+          "type": "wordCard",
+          "itemId": "le-petit-dejeuner"
+        },
+        {
+          "id": "a1-u06-l1-e12",
+          "type": "wordCard",
+          "itemId": "jecoute"
+        },
+        {
+          "id": "a1-u06-l1-e13",
+          "type": "shadowing",
+          "french": "J'écoute",
+          "itemId": "jecoute",
+          "audio": "assets/audio/a1/u06/jecoute.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e14",
+          "type": "wordCard",
+          "itemId": "la-radio"
+        },
+        {
+          "id": "a1-u06-l1-e15",
+          "type": "wordCard",
+          "itemId": "je-rentre"
+        },
+        {
+          "id": "a1-u06-l1-e16",
+          "type": "wordCard",
+          "itemId": "a-la-maison"
+        },
+        {
+          "id": "a1-u06-l1-e17",
+          "type": "shadowing",
+          "french": "À la maison",
+          "itemId": "a-la-maison",
+          "audio": "assets/audio/a1/u06/a_la_maison.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e18",
+          "type": "wordCard",
+          "itemId": "je-dine"
+        },
+        {
+          "id": "a1-u06-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Je rentre à cinq heures.",
+          "answer": "I go home at five",
+          "options": [
+            "I get up at five",
+            "I start at five",
+            "I go home at five"
+          ],
+          "itemId": "je-rentre",
+          "audio": "assets/audio/a1/u06/je_rentre_a_cinq_heures.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Le matin": "In the morning",
+            "L'après-midi": "In the afternoon",
+            "Le soir": "In the evening",
+            "À la maison": "At home",
+            "La radio": "The radio"
+          }
+        },
+        {
+          "id": "a1-u06-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one comes first in the day?",
+          "answer": "Le petit-déjeuner",
+          "options": [
+            "Le soir",
+            "Le dîner",
+            "Le petit-déjeuner"
+          ],
+          "itemId": "le-petit-dejeuner"
+        },
+        {
+          "id": "a1-u06-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "What is she doing?",
+          "french": "Elle écoute la radio.",
+          "answer": "Listening to the radio",
+          "options": [
+            "Watching television",
+            "Listening to the radio",
+            "Looking for the radio"
+          ],
+          "itemId": "jecoute",
+          "audio": "assets/audio/a1/u06/elle_ecoute_la_radio.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "It's 3 p.m. Which part of the day is it?",
+          "answer": "L'après-midi",
+          "options": [
+            "Le soir",
+            "L'après-midi",
+            "Le matin"
+          ],
+          "itemId": "lapres-midi"
+        },
+        {
+          "id": "a1-u06-l1-e24",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je mange": "I eat",
+            "J'écoute": "I listen to",
+            "Je rentre": "I go home",
+            "Je dîne": "I have dinner",
+            "Je travaille": "I work"
+          }
+        },
+        {
+          "id": "a1-u06-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Je dîne à la maison.",
+          "answer": "Je dîne à la maison.",
+          "options": [
+            "Je dîne à la maison.",
+            "Je mange à midi.",
+            "Je suis à la maison."
+          ],
+          "itemId": "je-dine",
+          "audio": "assets/audio/a1/u06/je_dine_a_la_maison.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "La radio",
+            "Le soir",
+            "Le matin",
+            "L'après-midi"
+          ],
+          "answer": "La radio",
+          "why": "The others are parts of the day.",
+          "itemId": "la-radio"
+        },
+        {
+          "id": "a1-u06-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "Where is Paul? He says \"Je suis à la maison.\"",
+          "answer": "At home",
+          "options": [
+            "At the cinema",
+            "At work",
+            "At home"
+          ],
+          "itemId": "a-la-maison"
+        },
+        {
+          "id": "a1-u06-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "When does he eat?",
+          "french": "Il mange le soir.",
+          "answer": "In the evening",
+          "options": [
+            "At noon",
+            "In the evening",
+            "In the morning"
+          ],
+          "itemId": "le-soir",
+          "audio": "assets/audio/a1/u06/il_mange_le_soir.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e29",
+          "type": "fillGap",
+          "prompt": "Le matin, je ___ à sept heures.",
+          "answer": "mange",
+          "options": [
+            "mange",
+            "manges",
+            "mangez"
+          ],
+          "itemId": "je-mange"
+        },
+        {
+          "id": "a1-u06-l1-e30",
+          "type": "buildSentence",
+          "english": "In the evening, I'm at home.",
+          "tiles": [
+            "à",
+            "je",
+            "le",
+            "suis",
+            "soir",
+            "la",
+            "maison"
+          ],
+          "answer": "Le soir, je suis à la maison.",
+          "alsoCorrect": [
+            "Je suis à la maison le soir."
+          ],
+          "itemId": "a-la-maison"
+        },
+        {
+          "id": "a1-u06-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "Je dînes à huit heures.",
+          "answer": "Je dîne à huit heures.",
+          "options": [
+            "dîne",
+            "dîner",
+            "dînez"
+          ],
+          "why": "With je, the verb ends in -e: je dîne. The -s is for tu.",
+          "itemId": "je-dine"
+        },
+        {
+          "id": "a1-u06-l1-e32",
+          "type": "fillGap",
+          "prompt": "Je ___ à la maison à six heures.",
+          "answer": "rentre",
+          "options": [
+            "rentres",
+            "rentre",
+            "rentrez"
+          ],
+          "itemId": "je-rentre"
+        },
+        {
+          "id": "a1-u06-l1-e33",
+          "type": "translate",
+          "english": "I have dinner at eight.",
+          "answer": "Je dîne à huit heures.",
+          "alsoCorrect": [
+            "Je dîne à vingt heures.",
+            "Je mange à huit heures."
+          ],
+          "itemId": "je-dine"
+        },
+        {
+          "id": "a1-u06-l1-e34",
+          "type": "buildSentence",
+          "english": "In the afternoon, I listen to music.",
+          "tiles": [
+            "j'écoute",
+            "musique",
+            "l'après-midi",
+            "la"
+          ],
+          "answer": "L'après-midi, j'écoute la musique.",
+          "alsoCorrect": [
+            "J'écoute la musique l'après-midi."
+          ],
+          "itemId": "lapres-midi"
+        },
+        {
+          "id": "a1-u06-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "Le soir, tu mange à la maison ?",
+          "answer": "Le soir, tu manges à la maison ?",
+          "options": [
+            "manges",
+            "manger",
+            "mangez"
+          ],
+          "why": "With tu, the verb ends in -es: tu manges.",
+          "itemId": "je-mange"
+        },
+        {
+          "id": "a1-u06-l1-e36",
+          "type": "fillGap",
+          "prompt": "Le petit-___ est à huit heures.",
+          "answer": "déjeuner",
+          "options": [
+            "dîner",
+            "déjeuner",
+            "midi"
+          ],
+          "itemId": "le-petit-dejeuner"
+        },
+        {
+          "id": "a1-u06-l1-e37",
+          "type": "buildSentence",
+          "english": "In the morning, she listens to the radio.",
+          "tiles": [
+            "la",
+            "écoute",
+            "elle",
+            "le",
+            "matin",
+            "radio"
+          ],
+          "answer": "Le matin, elle écoute la radio.",
+          "alsoCorrect": [
+            "Elle écoute la radio le matin."
+          ],
+          "itemId": "la-radio"
+        },
+        {
+          "id": "a1-u06-l1-e38",
+          "type": "translate",
+          "english": "In the morning, I work.",
+          "answer": "Le matin, je travaille.",
+          "alsoCorrect": [
+            "Je travaille le matin."
+          ],
+          "itemId": "le-matin"
+        },
+        {
+          "id": "a1-u06-l1-e39",
+          "type": "dictation",
+          "answer": "Je rentre à cinq heures.",
+          "itemId": "je-rentre",
+          "audio": "assets/audio/a1/u06/je_rentre_a_cinq_heures.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le petit-déjeuner est à sept heures.",
+          "itemId": "le-petit-dejeuner",
+          "audio": "assets/audio/a1/u06/le_petit_dejeuner_est_a_sept_heures.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e41",
+          "type": "sayIt",
+          "english": "I listen to the radio.",
+          "answer": "J'écoute la radio.",
+          "itemId": "jecoute"
+        },
+        {
+          "id": "a1-u06-l1-e42",
+          "type": "sayIt",
+          "english": "I'm at home.",
+          "answer": "Je suis à la maison.",
+          "alsoCorrect": [
+            "Je suis chez moi."
+          ],
+          "itemId": "a-la-maison"
+        },
+        {
+          "id": "a1-u06-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'après-midi, je travaille.",
+          "itemId": "lapres-midi",
+          "audio": "assets/audio/a1/u06/lapres_midi_je_travaille.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e44",
+          "type": "sayIt",
+          "english": "In the evening, I have dinner at seven.",
+          "answer": "Le soir, je dîne à sept heures.",
+          "alsoCorrect": [
+            "Je dîne à sept heures le soir.",
+            "Le soir, je dîne à dix-neuf heures."
+          ],
+          "itemId": "je-dine"
+        },
+        {
+          "id": "a1-u06-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je mange avec ma famille.",
+          "itemId": "je-mange",
+          "audio": "assets/audio/a1/u06/je_mange_avec_ma_famille.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e46",
+          "type": "sayIt",
+          "english": "I go home at six.",
+          "answer": "Je rentre à six heures.",
+          "alsoCorrect": [
+            "Je rentre à la maison à six heures.",
+            "Je rentre à dix-huit heures."
+          ],
+          "itemId": "je-rentre"
+        },
+        {
+          "id": "a1-u06-l1-e47",
+          "type": "sayIt",
+          "english": "In the morning, I… (say one thing you do)",
+          "answer": "Le matin, je…",
+          "itemId": "le-matin"
+        },
+        {
+          "id": "a1-u06-l1-e48",
+          "type": "dictation",
+          "answer": "Le soir, j'écoute la radio.",
+          "itemId": "le-soir",
+          "audio": "assets/audio/a1/u06/le_soir_jecoute_la_radio.mp3"
+        },
+        {
+          "id": "a1-u06-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "Which one means \"I listen to my mother\"?",
+          "answer": "J'écoute ma mère.",
+          "options": [
+            "J'écoute ma mère.",
+            "Je regarde ma mère.",
+            "J'écoute à ma mère."
+          ],
+          "itemId": "jecoute"
+        },
+        {
+          "id": "a1-u06-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Le petit-déjeuner": "Breakfast",
+            "Le soir": "In the evening",
+            "L'après-midi": "In the afternoon",
+            "La radio": "The radio",
+            "Je mange": "I eat",
+            "Je rentre": "I go home",
+            "Je dîne": "I have dinner",
+            "À la maison": "At home"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-l2",
+      "title": "No, not today",
+      "topic": "Saying no",
+      "outcome": "You can say what you don't do, and why.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-ne-travaille-pas",
+          "type": "grammar",
+          "french": "Je ne travaille pas",
+          "english": "I don't work",
+          "verb": "travailler",
+          "pronunciation": "zhuh nuh tra-vy PAH",
+          "audio": "assets/audio/a1/u06/je_ne_travaille_pas.mp3",
+          "note": "Ne goes before the verb and pas after it, like a sandwich. When they speak, many people drop ne: je travaille pas.",
+          "exampleFrench": "Je ne travaille pas le dimanche.",
+          "exampleEnglish": "I don't work on Sundays."
+        },
+        {
+          "id": "je-naime-pas",
+          "type": "grammar",
+          "french": "Je n'aime pas…",
+          "english": "I don't like…",
+          "verb": "aimer",
+          "pronunciation": "zhuh nem PAH",
+          "audio": "assets/audio/a1/u06/je_naime_pas.mp3",
+          "note": "Ne becomes n' before a vowel.",
+          "exampleFrench": "Je n'aime pas le foot.",
+          "exampleEnglish": "I don't like football."
+        },
+        {
+          "id": "je-ne-sais-pas",
+          "type": "phrase",
+          "french": "Je ne sais pas",
+          "english": "I don't know",
+          "verb": "savoir",
+          "pronunciation": "zhuh nuh seh PAH",
+          "audio": "assets/audio/a1/u06/je_ne_sais_pas.mp3",
+          "note": "You will hear it said very fast, almost like \"shay-PAH\". The verb is savoir. It comes back in Unit 10.",
+          "exampleFrench": "Où est Marc ? Je ne sais pas.",
+          "exampleEnglish": "Where is Marc? I don't know."
+        },
+        {
+          "id": "libre",
+          "type": "word",
+          "french": "Libre",
+          "english": "Free",
+          "pronunciation": "LEEBR",
+          "audio": "assets/audio/a1/u06/libre.mp3",
+          "note": "Free as in \"not busy\". For something that costs nothing, French has another word.",
+          "exampleFrench": "Tu es libre samedi ?",
+          "exampleEnglish": "Are you free on Saturday?"
+        },
+        {
+          "id": "occupe",
+          "type": "word",
+          "french": "Occupé",
+          "english": "Busy (a man)",
+          "pronunciation": "oh-kew-PAY",
+          "audio": "assets/audio/a1/u06/occupe.mp3",
+          "note": "A woman writes occupée. It sounds the same. It is also what a toilet door says.",
+          "exampleFrench": "Désolé, je suis occupé.",
+          "exampleEnglish": "Sorry, I'm busy."
+        },
+        {
+          "id": "toujours",
+          "type": "word",
+          "french": "Toujours",
+          "english": "Always",
+          "pronunciation": "too-ZHOOR",
+          "audio": "assets/audio/a1/u06/toujours.mp3",
+          "note": "It goes right after the verb: il est toujours là. The s is silent.",
+          "exampleFrench": "Il est toujours fatigué.",
+          "exampleEnglish": "He is always tired."
+        },
+        {
+          "id": "souvent",
+          "type": "word",
+          "french": "Souvent",
+          "english": "Often",
+          "pronunciation": "soo-VAHN",
+          "audio": "assets/audio/a1/u06/souvent.mp3",
+          "note": "Right after the verb too. The t is silent.",
+          "exampleFrench": "Je mange souvent ici.",
+          "exampleEnglish": "I often eat here."
+        },
+        {
+          "id": "jamais",
+          "type": "word",
+          "french": "Jamais",
+          "english": "Never",
+          "pronunciation": "zha-MEH",
+          "audio": "assets/audio/a1/u06/jamais.mp3",
+          "note": "It takes the place of pas: je ne travaille jamais.",
+          "exampleFrench": "Je ne regarde jamais le foot.",
+          "exampleEnglish": "I never watch football."
+        },
+        {
+          "id": "pourquoi",
+          "type": "word",
+          "french": "Pourquoi ?",
+          "english": "Why?",
+          "pronunciation": "poor-KWAH",
+          "audio": "assets/audio/a1/u06/pourquoi.mp3",
+          "note": "Pour is \"for\" and quoi is \"what\": for what?",
+          "exampleFrench": "Pourquoi tu es là ?",
+          "exampleEnglish": "Why are you here?"
+        },
+        {
+          "id": "parce-que",
+          "type": "phrase",
+          "french": "Parce que",
+          "english": "Because",
+          "pronunciation": "parss kuh",
+          "audio": "assets/audio/a1/u06/parce_que.mp3",
+          "note": "It answers pourquoi. Before a vowel it becomes parce qu': parce qu'il est fatigué.",
+          "exampleFrench": "Parce que je suis fatigué.",
+          "exampleEnglish": "Because I'm tired."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u06-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je mange": "I eat",
+            "Je dîne": "I have dinner",
+            "À la maison": "At home",
+            "Le matin": "In the morning",
+            "Je rentre": "I go home",
+            "La radio": "The radio"
+          }
+        },
+        {
+          "id": "a1-u06-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "When does he work?",
+          "french": "Il travaille l'après-midi.",
+          "answer": "In the afternoon",
+          "options": [
+            "In the evening",
+            "In the morning",
+            "In the afternoon"
+          ],
+          "itemId": "lapres-midi",
+          "audio": "assets/audio/a1/u06/il_travaille_lapres_midi.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "J'écoutes la musique.",
+          "answer": "J'écoute la musique.",
+          "options": [
+            "j'écouter",
+            "j'écoutez",
+            "j'écoute"
+          ],
+          "why": "With je, the verb ends in -e: j'écoute.",
+          "itemId": "jecoute"
+        },
+        {
+          "id": "a1-u06-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Paul says \"Je ne travaille pas aujourd'hui.\" What kind of day is it?",
+          "answer": "A day off",
+          "options": [
+            "A busy day",
+            "A day off",
+            "A working day"
+          ],
+          "itemId": "je-ne-travaille-pas"
+        },
+        {
+          "id": "a1-u06-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-ne-travaille-pas"
+        },
+        {
+          "id": "a1-u06-l2-e6",
+          "type": "shadowing",
+          "french": "Je ne travaille pas",
+          "itemId": "je-ne-travaille-pas",
+          "audio": "assets/audio/a1/u06/je_ne_travaille_pas.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e7",
+          "type": "wordCard",
+          "itemId": "je-naime-pas"
+        },
+        {
+          "id": "a1-u06-l2-e8",
+          "type": "wordCard",
+          "itemId": "je-ne-sais-pas"
+        },
+        {
+          "id": "a1-u06-l2-e9",
+          "type": "shadowing",
+          "french": "Je ne sais pas",
+          "itemId": "je-ne-sais-pas",
+          "audio": "assets/audio/a1/u06/je_ne_sais_pas.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e10",
+          "type": "wordCard",
+          "itemId": "libre"
+        },
+        {
+          "id": "a1-u06-l2-e11",
+          "type": "wordCard",
+          "itemId": "occupe"
+        },
+        {
+          "id": "a1-u06-l2-e12",
+          "type": "wordCard",
+          "itemId": "toujours"
+        },
+        {
+          "id": "a1-u06-l2-e13",
+          "type": "shadowing",
+          "french": "Toujours",
+          "itemId": "toujours",
+          "audio": "assets/audio/a1/u06/toujours.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e14",
+          "type": "wordCard",
+          "itemId": "souvent"
+        },
+        {
+          "id": "a1-u06-l2-e15",
+          "type": "wordCard",
+          "itemId": "jamais"
+        },
+        {
+          "id": "a1-u06-l2-e16",
+          "type": "wordCard",
+          "itemId": "pourquoi"
+        },
+        {
+          "id": "a1-u06-l2-e17",
+          "type": "shadowing",
+          "french": "Pourquoi ?",
+          "itemId": "pourquoi",
+          "audio": "assets/audio/a1/u06/pourquoi.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e18",
+          "type": "wordCard",
+          "itemId": "parce-que"
+        },
+        {
+          "id": "a1-u06-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "Does she like football?",
+          "french": "Je n'aime pas le foot.",
+          "answer": "No",
+          "options": [
+            "Yes, a lot",
+            "No",
+            "Yes, a little"
+          ],
+          "itemId": "je-naime-pas",
+          "audio": "assets/audio/a1/u06/je_naime_pas_le_foot.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Toujours": "Always",
+            "Souvent": "Often",
+            "Jamais": "Never",
+            "Pourquoi ?": "Why?",
+            "Parce que": "Because"
+          }
+        },
+        {
+          "id": "a1-u06-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "A friend invites you on Saturday, but you work all day. What do you say?",
+          "answer": "Désolé, je suis occupé.",
+          "options": [
+            "Oui, je suis libre.",
+            "Je suis souvent ici.",
+            "Désolé, je suis occupé."
+          ],
+          "itemId": "occupe"
+        },
+        {
+          "id": "a1-u06-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Je ne sais pas",
+          "answer": "I don't know",
+          "options": [
+            "I don't work",
+            "I don't like it",
+            "I don't know"
+          ],
+          "itemId": "je-ne-sais-pas",
+          "audio": "assets/audio/a1/u06/je_ne_sais_pas.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Je ne travaille pas.",
+          "options": [
+            "Je ne travaille pas.",
+            "Je travaille ne pas.",
+            "Je ne pas travaille."
+          ],
+          "itemId": "je-ne-travaille-pas"
+        },
+        {
+          "id": "a1-u06-l2-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Toujours": "jamais",
+            "Libre": "occupé",
+            "J'aime": "je n'aime pas"
+          },
+          "itemId": "libre"
+        },
+        {
+          "id": "a1-u06-l2-e25",
+          "type": "listenAndChoose",
+          "prompt": "How often does he eat here?",
+          "french": "Il mange souvent ici.",
+          "answer": "Often",
+          "options": [
+            "Never",
+            "Always",
+            "Often"
+          ],
+          "itemId": "souvent",
+          "audio": "assets/audio/a1/u06/il_mange_souvent_ici.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Il est fatigué parce qu'il travaille beaucoup.\" Why is he tired?",
+          "answer": "He works a lot",
+          "options": [
+            "He never works",
+            "He doesn't know",
+            "He works a lot"
+          ],
+          "itemId": "parce-que"
+        },
+        {
+          "id": "a1-u06-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "What does your friend ask?",
+          "french": "Tu es libre demain ?",
+          "answer": "If you are free tomorrow",
+          "options": [
+            "Why you are free",
+            "If you are free tomorrow",
+            "If you are busy today"
+          ],
+          "itemId": "libre",
+          "audio": "assets/audio/a1/u06/tu_es_libre_demain.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Toujours",
+            "Jamais",
+            "Pourquoi ?",
+            "Souvent"
+          ],
+          "answer": "Pourquoi ?",
+          "why": "The others say how often. Pourquoi asks for a reason.",
+          "itemId": "pourquoi"
+        },
+        {
+          "id": "a1-u06-l2-e29",
+          "type": "fillGap",
+          "prompt": "Je ne travaille ___ le samedi.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "ne",
+            "non"
+          ],
+          "itemId": "je-ne-travaille-pas"
+        },
+        {
+          "id": "a1-u06-l2-e30",
+          "type": "buildSentence",
+          "english": "I don't like music.",
+          "tiles": [
+            "n'aime",
+            "pas",
+            "la",
+            "musique",
+            "je"
+          ],
+          "answer": "Je n'aime pas la musique.",
+          "itemId": "je-naime-pas"
+        },
+        {
+          "id": "a1-u06-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Il ne regarde non le foot.",
+          "answer": "Il ne regarde pas le foot.",
+          "options": [
+            "mais",
+            "ne",
+            "pas"
+          ],
+          "why": "Ne goes with pas. Non only means \"no\" on its own.",
+          "itemId": "je-ne-travaille-pas"
+        },
+        {
+          "id": "a1-u06-l2-e32",
+          "type": "fillGap",
+          "prompt": "___ tu es fatigué ? — Parce que je travaille beaucoup.",
+          "answer": "Pourquoi",
+          "options": [
+            "Comment",
+            "Quand",
+            "Pourquoi"
+          ],
+          "itemId": "pourquoi"
+        },
+        {
+          "id": "a1-u06-l2-e33",
+          "type": "translate",
+          "english": "I don't know.",
+          "answer": "Je ne sais pas.",
+          "alsoCorrect": [
+            "Je sais pas."
+          ],
+          "itemId": "je-ne-sais-pas"
+        },
+        {
+          "id": "a1-u06-l2-e34",
+          "type": "buildSentence",
+          "english": "She is always busy.",
+          "tiles": [
+            "est",
+            "toujours",
+            "occupée",
+            "elle"
+          ],
+          "answer": "Elle est toujours occupée.",
+          "itemId": "occupe"
+        },
+        {
+          "id": "a1-u06-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "Il est toujours occupée.",
+          "answer": "Il est toujours occupé.",
+          "options": [
+            "occupez",
+            "occupé",
+            "occuper"
+          ],
+          "why": "For a man, there is no extra e: occupé.",
+          "itemId": "toujours"
+        },
+        {
+          "id": "a1-u06-l2-e36",
+          "type": "fillGap",
+          "prompt": "Il ne travaille pas ici. Il ne travaille ___ ici : pas lundi, pas mardi…",
+          "answer": "jamais",
+          "options": [
+            "jamais",
+            "toujours",
+            "souvent"
+          ],
+          "itemId": "jamais"
+        },
+        {
+          "id": "a1-u06-l2-e37",
+          "type": "buildSentence",
+          "english": "I'm not free, because I work on Saturdays.",
+          "tiles": [
+            "travaille",
+            "ne",
+            "le",
+            "libre",
+            "je",
+            "samedi",
+            "suis",
+            "que",
+            "pas",
+            "parce",
+            "je"
+          ],
+          "answer": "Je ne suis pas libre, parce que je travaille le samedi.",
+          "itemId": "parce-que"
+        },
+        {
+          "id": "a1-u06-l2-e38",
+          "type": "translate",
+          "english": "He never works.",
+          "answer": "Il ne travaille jamais.",
+          "alsoCorrect": [
+            "Il travaille jamais."
+          ],
+          "itemId": "jamais"
+        },
+        {
+          "id": "a1-u06-l2-e39",
+          "type": "dictation",
+          "answer": "Je suis souvent à la maison.",
+          "itemId": "souvent",
+          "audio": "assets/audio/a1/u06/je_suis_souvent_a_la_maison.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne travaille pas le dimanche.",
+          "itemId": "je-ne-travaille-pas",
+          "audio": "assets/audio/a1/u06/je_ne_travaille_pas_le_dimanche.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e41",
+          "type": "sayIt",
+          "english": "I don't know.",
+          "answer": "Je ne sais pas.",
+          "alsoCorrect": [
+            "Je sais pas."
+          ],
+          "itemId": "je-ne-sais-pas"
+        },
+        {
+          "id": "a1-u06-l2-e42",
+          "type": "sayIt",
+          "english": "Are you free tomorrow? (to a friend)",
+          "answer": "Tu es libre demain ?",
+          "alsoCorrect": [
+            "Est-ce que tu es libre demain ?",
+            "Es-tu libre demain ?",
+            "T'es libre demain ?"
+          ],
+          "itemId": "libre"
+        },
+        {
+          "id": "a1-u06-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Parce que je suis fatigué.",
+          "itemId": "parce-que",
+          "audio": "assets/audio/a1/u06/parce_que_je_suis_fatigue.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e44",
+          "type": "sayIt",
+          "english": "Why are you here? (to a friend)",
+          "answer": "Pourquoi tu es là ?",
+          "alsoCorrect": [
+            "Pourquoi es-tu là ?",
+            "Pourquoi est-ce que tu es là ?",
+            "Pourquoi tu es ici ?"
+          ],
+          "itemId": "pourquoi"
+        },
+        {
+          "id": "a1-u06-l2-e45",
+          "type": "sayIt",
+          "english": "I don't like… (say one thing)",
+          "answer": "Je n'aime pas…",
+          "itemId": "je-naime-pas"
+        },
+        {
+          "id": "a1-u06-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle est toujours occupée le lundi.",
+          "itemId": "toujours",
+          "audio": "assets/audio/a1/u06/elle_est_toujours_occupee_le_lundi.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e47",
+          "type": "sayIt",
+          "english": "I never eat here.",
+          "answer": "Je ne mange jamais ici.",
+          "alsoCorrect": [
+            "Je mange jamais ici."
+          ],
+          "itemId": "jamais"
+        },
+        {
+          "id": "a1-u06-l2-e48",
+          "type": "dictation",
+          "answer": "Je ne sais pas",
+          "itemId": "je-ne-sais-pas",
+          "audio": "assets/audio/a1/u06/je_ne_sais_pas.mp3"
+        },
+        {
+          "id": "a1-u06-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "Someone asks \"Pourquoi tu apprends le français ?\" How does your answer start?",
+          "answer": "Parce que…",
+          "options": [
+            "Pourquoi…",
+            "Parce que…",
+            "Souvent…"
+          ],
+          "itemId": "parce-que"
+        },
+        {
+          "id": "a1-u06-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Libre": "Free",
+            "Occupé": "Busy",
+            "Toujours": "Always",
+            "Souvent": "Often",
+            "Jamais": "Never",
+            "Pourquoi ?": "Why?",
+            "Je ne sais pas": "I don't know",
+            "Parce que": "Because"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-l3",
+      "title": "We eat together",
+      "topic": "Your week",
+      "outcome": "You can talk about what we, you and they do.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "nous-parlons",
+          "type": "grammar",
+          "french": "Nous parlons",
+          "english": "We speak",
+          "verb": "parler",
+          "pronunciation": "noo par-LOHN",
+          "audio": "assets/audio/a1/u06/nous_parlons.mp3",
+          "note": "With nous, every -er verb ends in -ons. One vowel through the nose, and a silent s.",
+          "exampleFrench": "Nous parlons français.",
+          "exampleEnglish": "We speak French."
+        },
+        {
+          "id": "nous-mangeons",
+          "type": "grammar",
+          "french": "Nous mangeons",
+          "english": "We eat",
+          "verb": "manger",
+          "pronunciation": "noo mahn-ZHOHN",
+          "audio": "assets/audio/a1/u06/nous_mangeons.mp3",
+          "note": "It keeps its e, so that the g stays soft. Nous commençons gets its ç for the same reason.",
+          "exampleFrench": "Nous mangeons à midi.",
+          "exampleEnglish": "We eat at noon."
+        },
+        {
+          "id": "vous-ecoutez",
+          "type": "grammar",
+          "french": "Vous écoutez",
+          "english": "You listen to (polite, or several people)",
+          "verb": "écouter",
+          "pronunciation": "voo zay-koo-TAY",
+          "audio": "assets/audio/a1/u06/vous_ecoutez.mp3",
+          "note": "The s of vous sounds like a z before a vowel.",
+          "exampleFrench": "Vous écoutez la radio ?",
+          "exampleEnglish": "Do you listen to the radio?"
+        },
+        {
+          "id": "ils-travaillent",
+          "type": "grammar",
+          "french": "Ils travaillent",
+          "english": "They work",
+          "verb": "travailler",
+          "pronunciation": "eel tra-VY",
+          "audio": "assets/audio/a1/u06/ils_travaillent.mp3",
+          "note": "The ending -ent is silent. It sounds just like il travaille, so the rest of the sentence tells you.",
+          "exampleFrench": "Ils travaillent à Lyon.",
+          "exampleEnglish": "They work in Lyon."
+        },
+        {
+          "id": "elles-habitent",
+          "type": "grammar",
+          "french": "Elles habitent",
+          "english": "They live (only women)",
+          "verb": "habiter",
+          "pronunciation": "el zah-BEET",
+          "audio": "assets/audio/a1/u06/elles_habitent.mp3",
+          "note": "Before a vowel you hear a z, and that tells you it is several people: elles habitent, but elle habite.",
+          "exampleFrench": "Elles habitent ici.",
+          "exampleEnglish": "They live here."
+        },
+        {
+          "id": "on",
+          "type": "grammar",
+          "french": "On",
+          "english": "We (casual)",
+          "pronunciation": "ohn",
+          "audio": "assets/audio/a1/u06/on.mp3",
+          "note": "When they speak, the French say on far more than nous. The verb is the one for il: on mange, on va.",
+          "exampleFrench": "On mange ici ?",
+          "exampleEnglish": "Shall we eat here?"
+        },
+        {
+          "id": "ensemble",
+          "type": "word",
+          "french": "Ensemble",
+          "english": "Together",
+          "pronunciation": "ahn-SAHNBL",
+          "audio": "assets/audio/a1/u06/ensemble.mp3",
+          "note": "Two nasal sounds. The end is very light.",
+          "exampleFrench": "On travaille ensemble.",
+          "exampleEnglish": "We work together."
+        },
+        {
+          "id": "tous-les-jours",
+          "type": "phrase",
+          "french": "Tous les jours",
+          "english": "Every day",
+          "pronunciation": "too lay ZHOOR",
+          "audio": "assets/audio/a1/u06/tous_les_jours.mp3",
+          "note": "Word for word: all the days. None of the s's are heard.",
+          "exampleFrench": "Je mange ici tous les jours.",
+          "exampleEnglish": "I eat here every day."
+        },
+        {
+          "id": "la-semaine",
+          "type": "word",
+          "french": "La semaine",
+          "english": "The week",
+          "pronunciation": "la suh-MEN",
+          "audio": "assets/audio/a1/u06/la_semaine.mp3",
+          "note": "You know it from la semaine prochaine. En semaine means Monday to Friday.",
+          "exampleFrench": "La semaine, je travaille.",
+          "exampleEnglish": "During the week, I work."
+        },
+        {
+          "id": "le-travail",
+          "type": "word",
+          "french": "Le travail",
+          "english": "Work / The job",
+          "pronunciation": "luh tra-VY",
+          "audio": "assets/audio/a1/u06/le_travail.mp3",
+          "note": "It sounds just like the verb, je travaille.",
+          "exampleFrench": "J'aime mon travail.",
+          "exampleEnglish": "I like my job."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u06-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Toujours": "Always",
+            "Jamais": "Never",
+            "Libre": "Free",
+            "Occupé": "Busy",
+            "Pourquoi ?": "Why?",
+            "Parce que": "Because"
+          }
+        },
+        {
+          "id": "a1-u06-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he say?",
+          "french": "Je ne sais pas",
+          "answer": "He doesn't know",
+          "options": [
+            "He doesn't know",
+            "He isn't free",
+            "He doesn't work"
+          ],
+          "itemId": "je-ne-sais-pas",
+          "audio": "assets/audio/a1/u06/je_ne_sais_pas.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e3",
+          "type": "fillGap",
+          "prompt": "Elle ___ travaille pas le lundi.",
+          "answer": "ne",
+          "options": [
+            "ne",
+            "non",
+            "n'"
+          ],
+          "itemId": "je-ne-travaille-pas"
+        },
+        {
+          "id": "a1-u06-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Awa asks \"On mange ensemble ?\" What does she want?",
+          "answer": "To eat with you",
+          "options": [
+            "To cook for you",
+            "To eat with you",
+            "To eat alone"
+          ],
+          "itemId": "ensemble"
+        },
+        {
+          "id": "a1-u06-l3-e5",
+          "type": "wordCard",
+          "itemId": "nous-parlons"
+        },
+        {
+          "id": "a1-u06-l3-e6",
+          "type": "shadowing",
+          "french": "Nous parlons",
+          "itemId": "nous-parlons",
+          "audio": "assets/audio/a1/u06/nous_parlons.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e7",
+          "type": "wordCard",
+          "itemId": "nous-mangeons"
+        },
+        {
+          "id": "a1-u06-l3-e8",
+          "type": "wordCard",
+          "itemId": "vous-ecoutez"
+        },
+        {
+          "id": "a1-u06-l3-e9",
+          "type": "wordCard",
+          "itemId": "ils-travaillent"
+        },
+        {
+          "id": "a1-u06-l3-e10",
+          "type": "shadowing",
+          "french": "Ils travaillent",
+          "itemId": "ils-travaillent",
+          "audio": "assets/audio/a1/u06/ils_travaillent.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e11",
+          "type": "wordCard",
+          "itemId": "elles-habitent"
+        },
+        {
+          "id": "a1-u06-l3-e12",
+          "type": "wordCard",
+          "itemId": "on"
+        },
+        {
+          "id": "a1-u06-l3-e13",
+          "type": "shadowing",
+          "french": "On mange ici ?",
+          "itemId": "on",
+          "audio": "assets/audio/a1/u06/on_mange_ici.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e14",
+          "type": "wordCard",
+          "itemId": "ensemble"
+        },
+        {
+          "id": "a1-u06-l3-e15",
+          "type": "wordCard",
+          "itemId": "tous-les-jours"
+        },
+        {
+          "id": "a1-u06-l3-e16",
+          "type": "shadowing",
+          "french": "Tous les jours",
+          "itemId": "tous-les-jours",
+          "audio": "assets/audio/a1/u06/tous_les_jours.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e17",
+          "type": "wordCard",
+          "itemId": "la-semaine"
+        },
+        {
+          "id": "a1-u06-l3-e18",
+          "type": "wordCard",
+          "itemId": "le-travail"
+        },
+        {
+          "id": "a1-u06-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "On travaille ensemble.",
+          "answer": "We work together",
+          "options": [
+            "We work together",
+            "They work every day",
+            "We eat together"
+          ],
+          "itemId": "ensemble",
+          "audio": "assets/audio/a1/u06/on_travaille_ensemble.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Tous les jours": "Every day",
+            "La semaine": "The week",
+            "Le travail": "Work",
+            "Ensemble": "Together",
+            "On": "We (casual)"
+          }
+        },
+        {
+          "id": "a1-u06-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one says the same as \"On mange\" ?",
+          "answer": "Nous mangeons",
+          "options": [
+            "Ils mangent",
+            "Nous mangeons",
+            "Vous mangez"
+          ],
+          "itemId": "nous-mangeons"
+        },
+        {
+          "id": "a1-u06-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "One woman, or several?",
+          "french": "Elles habitent à Paris.",
+          "answer": "Several",
+          "options": [
+            "One",
+            "Several"
+          ],
+          "itemId": "elles-habitent",
+          "audio": "assets/audio/a1/u06/elles_habitent_a_paris.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Which word goes with \"travaillent\"?",
+          "answer": "Ils",
+          "options": [
+            "Nous",
+            "Il",
+            "Ils"
+          ],
+          "itemId": "ils-travaillent"
+        },
+        {
+          "id": "a1-u06-l3-e24",
+          "type": "match",
+          "prompt": "Match each word to its verb.",
+          "pairs": {
+            "Tu": "écoutes",
+            "Nous": "écoutons",
+            "Vous": "écoutez",
+            "Ils": "écoutent"
+          },
+          "itemId": "vous-ecoutez"
+        },
+        {
+          "id": "a1-u06-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "Who speaks English?",
+          "french": "Nous parlons anglais.",
+          "answer": "We do",
+          "options": [
+            "They do",
+            "We do",
+            "You do"
+          ],
+          "itemId": "nous-parlons",
+          "audio": "assets/audio/a1/u06/nous_parlons_anglais.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Je suis au travail.\" Where is Marc?",
+          "answer": "At work",
+          "options": [
+            "At the cinema",
+            "At work",
+            "At home"
+          ],
+          "itemId": "le-travail"
+        },
+        {
+          "id": "a1-u06-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "How often does she listen to the radio?",
+          "french": "Elle écoute la radio tous les jours.",
+          "answer": "Every day",
+          "options": [
+            "Every day",
+            "Every week",
+            "Never"
+          ],
+          "itemId": "tous-les-jours",
+          "audio": "assets/audio/a1/u06/elle_ecoute_la_radio_tous_les_jours.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e28",
+          "type": "oddOneOut",
+          "options": [
+            "La semaine",
+            "On",
+            "Nous",
+            "Vous"
+          ],
+          "answer": "La semaine",
+          "why": "The others are people: we and you.",
+          "itemId": "on"
+        },
+        {
+          "id": "a1-u06-l3-e29",
+          "type": "fillGap",
+          "prompt": "Nous ___ français ensemble.",
+          "answer": "parlons",
+          "options": [
+            "parlent",
+            "parlez",
+            "parlons"
+          ],
+          "itemId": "nous-parlons"
+        },
+        {
+          "id": "a1-u06-l3-e30",
+          "type": "buildSentence",
+          "english": "They work every day.",
+          "tiles": [
+            "jours",
+            "les",
+            "travaillent",
+            "ils",
+            "tous"
+          ],
+          "answer": "Ils travaillent tous les jours.",
+          "itemId": "ils-travaillent"
+        },
+        {
+          "id": "a1-u06-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Nous mangons à midi.",
+          "answer": "Nous mangeons à midi.",
+          "options": [
+            "mangez",
+            "mangent",
+            "mangeons"
+          ],
+          "why": "It keeps its e before -ons, so that the g stays soft.",
+          "itemId": "nous-mangeons"
+        },
+        {
+          "id": "a1-u06-l3-e32",
+          "type": "fillGap",
+          "prompt": "On ___ au cinéma ?",
+          "answer": "va",
+          "options": [
+            "vont",
+            "va",
+            "allons"
+          ],
+          "itemId": "on"
+        },
+        {
+          "id": "a1-u06-l3-e33",
+          "type": "translate",
+          "english": "You listen to the radio. (polite)",
+          "answer": "Vous écoutez la radio.",
+          "itemId": "vous-ecoutez"
+        },
+        {
+          "id": "a1-u06-l3-e34",
+          "type": "buildSentence",
+          "english": "During the week, we eat at home. (casual)",
+          "tiles": [
+            "à",
+            "mange",
+            "semaine",
+            "la",
+            "on",
+            "la",
+            "maison"
+          ],
+          "answer": "La semaine, on mange à la maison.",
+          "alsoCorrect": [
+            "On mange à la maison la semaine."
+          ],
+          "itemId": "la-semaine"
+        },
+        {
+          "id": "a1-u06-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "Elles habite à Dakar.",
+          "answer": "Elles habitent à Dakar.",
+          "options": [
+            "habitent",
+            "habitez",
+            "habites"
+          ],
+          "why": "Elles is several people, so the ending is -ent. It is silent, but you write it.",
+          "itemId": "elles-habitent"
+        },
+        {
+          "id": "a1-u06-l3-e36",
+          "type": "fillGap",
+          "prompt": "Mes parents ___ à Lagos.",
+          "answer": "travaillent",
+          "options": [
+            "travaille",
+            "travaillent",
+            "travaillons"
+          ],
+          "itemId": "ils-travaillent"
+        },
+        {
+          "id": "a1-u06-l3-e37",
+          "type": "buildSentence",
+          "english": "We work together every day. (casual)",
+          "tiles": [
+            "travaille",
+            "ensemble",
+            "jours",
+            "les",
+            "on",
+            "tous"
+          ],
+          "answer": "On travaille ensemble tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, on travaille ensemble."
+          ],
+          "itemId": "on"
+        },
+        {
+          "id": "a1-u06-l3-e38",
+          "type": "translate",
+          "english": "I like my job.",
+          "answer": "J'aime mon travail.",
+          "alsoCorrect": [
+            "J'aime bien mon travail."
+          ],
+          "itemId": "le-travail"
+        },
+        {
+          "id": "a1-u06-l3-e39",
+          "type": "dictation",
+          "answer": "On mange ensemble ?",
+          "itemId": "ensemble",
+          "audio": "assets/audio/a1/u06/on_mange_ensemble.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous parlons français tous les jours.",
+          "itemId": "nous-parlons",
+          "audio": "assets/audio/a1/u06/nous_parlons_francais_tous_les_jours.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e41",
+          "type": "sayIt",
+          "english": "We eat together. (casual)",
+          "answer": "On mange ensemble.",
+          "alsoCorrect": [
+            "Nous mangeons ensemble."
+          ],
+          "itemId": "ensemble"
+        },
+        {
+          "id": "a1-u06-l3-e42",
+          "type": "sayIt",
+          "english": "They live here. (only women)",
+          "answer": "Elles habitent ici.",
+          "itemId": "elles-habitent"
+        },
+        {
+          "id": "a1-u06-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous écoutez la radio ?",
+          "itemId": "vous-ecoutez",
+          "audio": "assets/audio/a1/u06/vous_ecoutez_la_radio.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e44",
+          "type": "sayIt",
+          "english": "I work every day.",
+          "answer": "Je travaille tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, je travaille."
+          ],
+          "itemId": "tous-les-jours"
+        },
+        {
+          "id": "a1-u06-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La semaine, nous mangeons à la maison.",
+          "itemId": "la-semaine",
+          "audio": "assets/audio/a1/u06/la_semaine_nous_mangeons_a_la_maison.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e46",
+          "type": "sayIt",
+          "english": "My parents work a lot.",
+          "answer": "Mes parents travaillent beaucoup.",
+          "itemId": "ils-travaillent"
+        },
+        {
+          "id": "a1-u06-l3-e47",
+          "type": "sayIt",
+          "english": "Every day, I… (say one thing you do every day)",
+          "answer": "Tous les jours, je…",
+          "itemId": "tous-les-jours"
+        },
+        {
+          "id": "a1-u06-l3-e48",
+          "type": "dictation",
+          "answer": "Nous mangeons à midi.",
+          "itemId": "nous-mangeons",
+          "audio": "assets/audio/a1/u06/nous_mangeons_a_midi.mp3"
+        },
+        {
+          "id": "a1-u06-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "It's Monday to Friday. What is it?",
+          "answer": "La semaine",
+          "options": [
+            "La semaine",
+            "Le week-end",
+            "Le soir"
+          ],
+          "itemId": "la-semaine"
+        },
+        {
+          "id": "a1-u06-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Nous parlons": "We speak",
+            "Nous mangeons": "We eat",
+            "Ils travaillent": "They work",
+            "Elles habitent": "They live",
+            "Ensemble": "Together",
+            "Tous les jours": "Every day",
+            "Vous écoutez": "You listen to",
+            "Le travail": "Work"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-l4",
+      "title": "What are you doing?",
+      "topic": "At home",
+      "outcome": "You can talk about housework and say what comes first.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-fais",
+          "type": "grammar",
+          "french": "Je fais",
+          "english": "I do / I make",
+          "verb": "faire",
+          "pronunciation": "zhuh FEH",
+          "audio": "assets/audio/a1/u06/je_fais.mp3",
+          "note": "The verb is faire, one of the most useful in French. You know tu fais from Tu fais quoi dans la vie ?",
+          "exampleFrench": "Je fais un café.",
+          "exampleEnglish": "I'm making a coffee."
+        },
+        {
+          "id": "il-fait",
+          "type": "grammar",
+          "french": "Il fait",
+          "english": "He does / He makes",
+          "verb": "faire",
+          "pronunciation": "eel FEH",
+          "audio": "assets/audio/a1/u06/il_fait.mp3",
+          "note": "Je fais, tu fais, il fait: all three sound the same.",
+          "exampleFrench": "Il fait beaucoup de choses.",
+          "exampleEnglish": "He does a lot of things."
+        },
+        {
+          "id": "nous-faisons",
+          "type": "grammar",
+          "french": "Nous faisons",
+          "english": "We do / We make",
+          "verb": "faire",
+          "pronunciation": "noo fuh-ZOHN",
+          "audio": "assets/audio/a1/u06/nous_faisons.mp3",
+          "note": "A surprise: here ai sounds like \"uh\".",
+          "exampleFrench": "Nous faisons un café.",
+          "exampleEnglish": "We are making a coffee."
+        },
+        {
+          "id": "vous-faites",
+          "type": "grammar",
+          "french": "Vous faites",
+          "english": "You do / You make (polite, or several people)",
+          "verb": "faire",
+          "pronunciation": "voo FET",
+          "audio": "assets/audio/a1/u06/vous_faites.mp3",
+          "note": "No -ez here! Only three verbs do this: vous faites, vous êtes, vous dites.",
+          "exampleFrench": "Vous faites quoi ?",
+          "exampleEnglish": "What are you doing?"
+        },
+        {
+          "id": "ils-font",
+          "type": "grammar",
+          "french": "Ils font",
+          "english": "They do / They make",
+          "verb": "faire",
+          "pronunciation": "eel FOHN",
+          "audio": "assets/audio/a1/u06/ils_font.mp3",
+          "note": "It rhymes with ils vont, ils sont and ils ont.",
+          "exampleFrench": "Ils font un gâteau.",
+          "exampleEnglish": "They are making a cake."
+        },
+        {
+          "id": "faire-les-courses",
+          "type": "phrase",
+          "french": "Faire les courses",
+          "english": "To do the food shopping",
+          "verb": "faire",
+          "pronunciation": "fehr lay KOORSS",
+          "audio": "assets/audio/a1/u06/faire_les_courses.mp3",
+          "note": "For food and things for the house. For clothes and fun, people say faire du shopping.",
+          "exampleFrench": "Je fais les courses le samedi.",
+          "exampleEnglish": "I do the shopping on Saturdays."
+        },
+        {
+          "id": "faire-la-cuisine",
+          "type": "phrase",
+          "french": "Faire la cuisine",
+          "english": "To cook",
+          "verb": "faire",
+          "pronunciation": "fehr la kwee-ZEEN",
+          "audio": "assets/audio/a1/u06/faire_la_cuisine.mp3",
+          "note": "La cuisine is also the kitchen. You know cuisinier, a cook.",
+          "exampleFrench": "Mon père fait la cuisine.",
+          "exampleEnglish": "My father does the cooking."
+        },
+        {
+          "id": "faire-le-menage",
+          "type": "phrase",
+          "french": "Faire le ménage",
+          "english": "To clean the house",
+          "verb": "faire",
+          "pronunciation": "fehr luh may-NAHZH",
+          "audio": "assets/audio/a1/u06/faire_le_menage.mp3",
+          "note": "Cleaning and tidying, all in one.",
+          "exampleFrench": "On fait le ménage ensemble.",
+          "exampleEnglish": "We clean the house together."
+        },
+        {
+          "id": "dabord",
+          "type": "phrase",
+          "french": "D'abord",
+          "english": "First",
+          "pronunciation": "da-BOR",
+          "audio": "assets/audio/a1/u06/dabord.mp3",
+          "note": "For the first thing you do. The d at the end is silent.",
+          "exampleFrench": "D'abord, je mange.",
+          "exampleEnglish": "First, I eat."
+        },
+        {
+          "id": "apres",
+          "type": "word",
+          "french": "Après",
+          "english": "After / Then",
+          "pronunciation": "a-PREH",
+          "audio": "assets/audio/a1/u06/apres.mp3",
+          "note": "Alone it means \"then\". Before a noun it means \"after\": après le travail.",
+          "exampleFrench": "Après, je travaille.",
+          "exampleEnglish": "Then I work."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u06-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "On": "We (casual)",
+            "Ensemble": "Together",
+            "Tous les jours": "Every day",
+            "Le travail": "Work",
+            "Souvent": "Often",
+            "La semaine": "The week"
+          }
+        },
+        {
+          "id": "a1-u06-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What do they do together?",
+          "french": "Nous mangeons ensemble.",
+          "answer": "They eat",
+          "options": [
+            "They eat",
+            "They work",
+            "They talk"
+          ],
+          "itemId": "nous-mangeons",
+          "audio": "assets/audio/a1/u06/nous_mangeons_ensemble.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Vous écouter la radio ?",
+          "answer": "Vous écoutez la radio ?",
+          "options": [
+            "écoute",
+            "écoutez",
+            "écoutent"
+          ],
+          "why": "With vous, the verb ends in -ez.",
+          "itemId": "vous-ecoutez"
+        },
+        {
+          "id": "a1-u06-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo is in the kitchen with eggs and flour. \"Je fais un gâteau.\" What is he doing?",
+          "answer": "Making a cake",
+          "options": [
+            "Eating a cake",
+            "Making a cake",
+            "Buying a cake"
+          ],
+          "itemId": "je-fais"
+        },
+        {
+          "id": "a1-u06-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-fais"
+        },
+        {
+          "id": "a1-u06-l4-e6",
+          "type": "shadowing",
+          "french": "Je fais",
+          "itemId": "je-fais",
+          "audio": "assets/audio/a1/u06/je_fais.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e7",
+          "type": "wordCard",
+          "itemId": "il-fait"
+        },
+        {
+          "id": "a1-u06-l4-e8",
+          "type": "wordCard",
+          "itemId": "nous-faisons"
+        },
+        {
+          "id": "a1-u06-l4-e9",
+          "type": "wordCard",
+          "itemId": "vous-faites"
+        },
+        {
+          "id": "a1-u06-l4-e10",
+          "type": "shadowing",
+          "french": "Vous faites",
+          "itemId": "vous-faites",
+          "audio": "assets/audio/a1/u06/vous_faites.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e11",
+          "type": "wordCard",
+          "itemId": "ils-font"
+        },
+        {
+          "id": "a1-u06-l4-e12",
+          "type": "wordCard",
+          "itemId": "faire-les-courses"
+        },
+        {
+          "id": "a1-u06-l4-e13",
+          "type": "shadowing",
+          "french": "Faire les courses",
+          "itemId": "faire-les-courses",
+          "audio": "assets/audio/a1/u06/faire_les_courses.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e14",
+          "type": "wordCard",
+          "itemId": "faire-la-cuisine"
+        },
+        {
+          "id": "a1-u06-l4-e15",
+          "type": "wordCard",
+          "itemId": "faire-le-menage"
+        },
+        {
+          "id": "a1-u06-l4-e16",
+          "type": "wordCard",
+          "itemId": "dabord"
+        },
+        {
+          "id": "a1-u06-l4-e17",
+          "type": "shadowing",
+          "french": "D'abord",
+          "itemId": "dabord",
+          "audio": "assets/audio/a1/u06/dabord.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e18",
+          "type": "wordCard",
+          "itemId": "apres"
+        },
+        {
+          "id": "a1-u06-l4-e19",
+          "type": "shadowing",
+          "french": "Après",
+          "itemId": "apres",
+          "audio": "assets/audio/a1/u06/apres.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does it mean?",
+          "french": "Vous faites quoi ?",
+          "answer": "What are you doing?",
+          "options": [
+            "What are you doing?",
+            "What do you like?",
+            "Where are you going?"
+          ],
+          "itemId": "vous-faites",
+          "audio": "assets/audio/a1/u06/vous_faites_quoi.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Faire les courses": "To do the shopping",
+            "Faire la cuisine": "To cook",
+            "Faire le ménage": "To clean the house",
+            "D'abord": "First",
+            "Après": "Then"
+          }
+        },
+        {
+          "id": "a1-u06-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Your house is a mess, and guests arrive at six. What do you do?",
+          "answer": "Je fais le ménage.",
+          "options": [
+            "Je regarde un film.",
+            "Je fais le ménage.",
+            "Je fais les courses."
+          ],
+          "itemId": "faire-le-menage"
+        },
+        {
+          "id": "a1-u06-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Ils font",
+          "answer": "Ils font",
+          "options": [
+            "Ils font",
+            "Ils ont",
+            "Ils vont"
+          ],
+          "itemId": "ils-font",
+          "audio": "assets/audio/a1/u06/ils_font.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "The fridge is empty. What do you do?",
+          "answer": "Je fais les courses.",
+          "options": [
+            "Je fais les courses.",
+            "Je dîne.",
+            "Je fais le ménage."
+          ],
+          "itemId": "faire-les-courses"
+        },
+        {
+          "id": "a1-u06-l4-e25",
+          "type": "match",
+          "prompt": "Match each word to its form of faire.",
+          "pairs": {
+            "Tu": "fais",
+            "Il": "fait",
+            "Nous": "faisons",
+            "Vous": "faites",
+            "Ils": "font"
+          },
+          "itemId": "nous-faisons"
+        },
+        {
+          "id": "a1-u06-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does he do at home?",
+          "french": "Il fait la cuisine.",
+          "answer": "He cooks",
+          "options": [
+            "He works",
+            "He cleans",
+            "He cooks"
+          ],
+          "itemId": "il-fait",
+          "audio": "assets/audio/a1/u06/il_fait_la_cuisine.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e27",
+          "type": "multipleChoice",
+          "prompt": "\"D'abord, je mange. Après, je travaille.\" What does Léa do first?",
+          "answer": "She eats",
+          "options": [
+            "She cooks",
+            "She works",
+            "She eats"
+          ],
+          "itemId": "dabord"
+        },
+        {
+          "id": "a1-u06-l4-e28",
+          "type": "listenAndChoose",
+          "prompt": "When do they watch the film?",
+          "french": "Après le dîner.",
+          "answer": "After dinner",
+          "options": [
+            "After dinner",
+            "During dinner",
+            "Before dinner"
+          ],
+          "itemId": "apres",
+          "audio": "assets/audio/a1/u06/apres_le_diner.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e29",
+          "type": "oddOneOut",
+          "options": [
+            "Je fais",
+            "Après",
+            "Souvent",
+            "D'abord"
+          ],
+          "answer": "Je fais",
+          "why": "The others say when or how often.",
+          "itemId": "je-fais"
+        },
+        {
+          "id": "a1-u06-l4-e30",
+          "type": "fillGap",
+          "prompt": "Je ___ un café.",
+          "answer": "fais",
+          "options": [
+            "faites",
+            "fait",
+            "fais"
+          ],
+          "itemId": "je-fais"
+        },
+        {
+          "id": "a1-u06-l4-e31",
+          "type": "buildSentence",
+          "english": "First, we do the shopping. (casual)",
+          "tiles": [
+            "fait",
+            "les",
+            "d'abord",
+            "courses",
+            "on"
+          ],
+          "answer": "D'abord, on fait les courses.",
+          "alsoCorrect": [
+            "On fait les courses d'abord."
+          ],
+          "itemId": "dabord"
+        },
+        {
+          "id": "a1-u06-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Vous faisez quoi ?",
+          "answer": "Vous faites quoi ?",
+          "options": [
+            "faire",
+            "faites",
+            "font"
+          ],
+          "why": "Faire is irregular: vous faites, with no -ez.",
+          "itemId": "vous-faites"
+        },
+        {
+          "id": "a1-u06-l4-e33",
+          "type": "fillGap",
+          "prompt": "Mes sœurs ___ le ménage.",
+          "answer": "font",
+          "options": [
+            "faisons",
+            "fait",
+            "font"
+          ],
+          "itemId": "ils-font"
+        },
+        {
+          "id": "a1-u06-l4-e34",
+          "type": "translate",
+          "english": "My mother cooks.",
+          "answer": "Ma mère fait la cuisine.",
+          "alsoCorrect": [
+            "Ma mère cuisine."
+          ],
+          "itemId": "faire-la-cuisine"
+        },
+        {
+          "id": "a1-u06-l4-e35",
+          "type": "buildSentence",
+          "english": "Then we make a coffee.",
+          "tiles": [
+            "après",
+            "un",
+            "nous",
+            "faisons",
+            "café"
+          ],
+          "answer": "Après, nous faisons un café.",
+          "alsoCorrect": [
+            "Nous faisons un café après."
+          ],
+          "itemId": "nous-faisons"
+        },
+        {
+          "id": "a1-u06-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il fais le ménage.",
+          "answer": "Il fait le ménage.",
+          "options": [
+            "font",
+            "fait",
+            "faites"
+          ],
+          "why": "With il, faire ends in a t: il fait.",
+          "itemId": "il-fait"
+        },
+        {
+          "id": "a1-u06-l4-e37",
+          "type": "fillGap",
+          "prompt": "Je fais les ___ le samedi.",
+          "answer": "courses",
+          "options": [
+            "cuisine",
+            "courses",
+            "ménage"
+          ],
+          "itemId": "faire-les-courses"
+        },
+        {
+          "id": "a1-u06-l4-e38",
+          "type": "buildSentence",
+          "english": "I don't like cleaning the house.",
+          "tiles": [
+            "je",
+            "le",
+            "pas",
+            "ménage",
+            "faire",
+            "n'aime"
+          ],
+          "answer": "Je n'aime pas faire le ménage.",
+          "itemId": "faire-le-menage"
+        },
+        {
+          "id": "a1-u06-l4-e39",
+          "type": "translate",
+          "english": "What are you doing? (to a friend)",
+          "answer": "Tu fais quoi ?",
+          "alsoCorrect": [
+            "Qu'est-ce que tu fais ?",
+            "Que fais-tu ?"
+          ],
+          "itemId": "je-fais"
+        },
+        {
+          "id": "a1-u06-l4-e40",
+          "type": "dictation",
+          "answer": "Après, je fais la cuisine.",
+          "itemId": "apres",
+          "audio": "assets/audio/a1/u06/apres_je_fais_la_cuisine.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qu'est-ce que vous faites ?",
+          "itemId": "vous-faites",
+          "audio": "assets/audio/a1/u06/quest_ce_que_vous_faites.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e42",
+          "type": "sayIt",
+          "english": "I do the shopping on Saturdays.",
+          "answer": "Je fais les courses le samedi.",
+          "alsoCorrect": [
+            "Le samedi, je fais les courses."
+          ],
+          "itemId": "faire-les-courses"
+        },
+        {
+          "id": "a1-u06-l4-e43",
+          "type": "sayIt",
+          "english": "He cooks every day.",
+          "answer": "Il fait la cuisine tous les jours.",
+          "alsoCorrect": [
+            "Il cuisine tous les jours.",
+            "Tous les jours, il fait la cuisine."
+          ],
+          "itemId": "il-fait"
+        },
+        {
+          "id": "a1-u06-l4-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'abord, nous faisons le ménage.",
+          "itemId": "nous-faisons",
+          "audio": "assets/audio/a1/u06/dabord_nous_faisons_le_menage.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e45",
+          "type": "sayIt",
+          "english": "They're making a cake.",
+          "answer": "Ils font un gâteau.",
+          "alsoCorrect": [
+            "Elles font un gâteau."
+          ],
+          "itemId": "ils-font"
+        },
+        {
+          "id": "a1-u06-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Après le travail, je rentre à la maison.",
+          "itemId": "apres",
+          "audio": "assets/audio/a1/u06/apres_le_travail_je_rentre_a_la_maison.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e47",
+          "type": "sayIt",
+          "english": "I never clean the house.",
+          "answer": "Je ne fais jamais le ménage.",
+          "alsoCorrect": [
+            "Je fais jamais le ménage."
+          ],
+          "itemId": "faire-le-menage"
+        },
+        {
+          "id": "a1-u06-l4-e48",
+          "type": "sayIt",
+          "english": "First I…, then I… (say two things you do in the morning)",
+          "answer": "D'abord, je… Après, je…",
+          "itemId": "dabord"
+        },
+        {
+          "id": "a1-u06-l4-e49",
+          "type": "dictation",
+          "answer": "Il fait les courses.",
+          "itemId": "il-fait",
+          "audio": "assets/audio/a1/u06/il_fait_les_courses.mp3"
+        },
+        {
+          "id": "a1-u06-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Vous faites la cuisine ?",
+          "options": [
+            "Vous faire la cuisine ?",
+            "Vous faisez la cuisine ?",
+            "Vous faites la cuisine ?"
+          ],
+          "itemId": "faire-la-cuisine"
+        },
+        {
+          "id": "a1-u06-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je fais": "I do",
+            "Nous faisons": "We do",
+            "Vous faites": "You do",
+            "Ils font": "They do",
+            "D'abord": "First",
+            "Après": "Then",
+            "Faire les courses": "To do the shopping",
+            "Faire la cuisine": "To cook"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-l5",
+      "title": "Your new flatmate",
+      "outcome": "You can compare your days and find time together.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u06-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Le matin": "In the morning",
+            "L'après-midi": "In the afternoon",
+            "Le soir": "In the evening",
+            "Le petit-déjeuner": "Breakfast",
+            "La radio": "The radio",
+            "À la maison": "At home",
+            "Je dîne": "I have dinner"
+          }
+        },
+        {
+          "id": "a1-u06-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Hugo tells you about his morning. What does he do?",
+          "french": "Le matin, j'écoute la radio.",
+          "answer": "He listens to the radio",
+          "options": [
+            "He goes to work",
+            "He listens to the radio",
+            "He makes breakfast"
+          ],
+          "itemId": "jecoute",
+          "audio": "assets/audio/a1/u06/le_matin_jecoute_la_radio.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e3",
+          "type": "fillGap",
+          "prompt": "Le soir, je ___ à sept heures.",
+          "answer": "rentre",
+          "options": [
+            "rentre",
+            "rentres",
+            "rentrent"
+          ],
+          "itemId": "je-rentre"
+        },
+        {
+          "id": "a1-u06-l5-e4",
+          "type": "buildSentence",
+          "english": "In the morning, I eat at home.",
+          "tiles": [
+            "à",
+            "la",
+            "matin",
+            "maison",
+            "le",
+            "je",
+            "mange"
+          ],
+          "answer": "Le matin, je mange à la maison.",
+          "alsoCorrect": [
+            "Je mange à la maison le matin."
+          ],
+          "itemId": "je-mange"
+        },
+        {
+          "id": "a1-u06-l5-e5",
+          "type": "multipleChoice",
+          "prompt": "Hugo asks \"Tu es à la maison l'après-midi ?\" When does he mean?",
+          "answer": "Between noon and evening",
+          "options": [
+            "Early in the morning",
+            "Between noon and evening",
+            "At night"
+          ],
+          "itemId": "lapres-midi"
+        },
+        {
+          "id": "a1-u06-l5-e6",
+          "type": "translate",
+          "english": "I have dinner at eight.",
+          "answer": "Je dîne à huit heures.",
+          "alsoCorrect": [
+            "Je dîne à vingt heures.",
+            "Je mange à huit heures."
+          ],
+          "itemId": "je-dine"
+        },
+        {
+          "id": "a1-u06-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Toujours": "Always",
+            "Souvent": "Often",
+            "Jamais": "Never",
+            "Libre": "Free",
+            "Occupé": "Busy",
+            "Pourquoi ?": "Why?",
+            "Parce que": "Because"
+          }
+        },
+        {
+          "id": "a1-u06-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Does Hugo work on Fridays?",
+          "french": "Je ne travaille pas le vendredi.",
+          "answer": "No",
+          "options": [
+            "Yes, always",
+            "Yes, often",
+            "No"
+          ],
+          "itemId": "je-ne-travaille-pas",
+          "audio": "assets/audio/a1/u06/je_ne_travaille_pas_le_vendredi.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e9",
+          "type": "fillGap",
+          "prompt": "Je ne fais ___ le ménage. C'est toujours Marc.",
+          "answer": "jamais",
+          "options": [
+            "souvent",
+            "jamais",
+            "toujours"
+          ],
+          "itemId": "jamais"
+        },
+        {
+          "id": "a1-u06-l5-e10",
+          "type": "fixTheMistake",
+          "wrong": "Hugo est occupée aujourd'hui.",
+          "answer": "Hugo est occupé aujourd'hui.",
+          "options": [
+            "occupé",
+            "occuper",
+            "occupez"
+          ],
+          "why": "Hugo is a man, so there is no extra e: occupé.",
+          "itemId": "occupe"
+        },
+        {
+          "id": "a1-u06-l5-e11",
+          "type": "buildSentence",
+          "english": "Why are you always tired? (to a friend)",
+          "tiles": [
+            "tu",
+            "toujours",
+            "fatigué",
+            "pourquoi",
+            "es"
+          ],
+          "answer": "Pourquoi tu es toujours fatigué ?",
+          "alsoCorrect": [
+            "Tu es toujours fatigué, pourquoi ?"
+          ],
+          "itemId": "pourquoi"
+        },
+        {
+          "id": "a1-u06-l5-e12",
+          "type": "multipleChoice",
+          "prompt": "You ask where Marc is. Hugo has no idea. What does he say?",
+          "answer": "Je ne sais pas.",
+          "options": [
+            "Je n'aime pas.",
+            "Je ne sais pas.",
+            "Je ne travaille pas."
+          ],
+          "itemId": "je-ne-sais-pas"
+        },
+        {
+          "id": "a1-u06-l5-e13",
+          "type": "translate",
+          "english": "I don't like music.",
+          "answer": "Je n'aime pas la musique.",
+          "alsoCorrect": [
+            "J'aime pas la musique."
+          ],
+          "itemId": "je-naime-pas"
+        },
+        {
+          "id": "a1-u06-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Who does the cooking?",
+          "french": "Mes parents font la cuisine.",
+          "answer": "His parents",
+          "options": [
+            "His parents",
+            "He does",
+            "His father"
+          ],
+          "itemId": "ils-font",
+          "audio": "assets/audio/a1/u06/mes_parents_font_la_cuisine.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e15",
+          "type": "match",
+          "prompt": "Match each word to its verb.",
+          "pairs": {
+            "Nous": "parlons",
+            "Vous": "parlez",
+            "Ils": "parlent",
+            "On": "parle"
+          },
+          "itemId": "nous-parlons"
+        },
+        {
+          "id": "a1-u06-l5-e16",
+          "type": "fillGap",
+          "prompt": "Vous ___ les courses quand ?",
+          "answer": "faites",
+          "options": [
+            "font",
+            "faites",
+            "faisez"
+          ],
+          "itemId": "vous-faites"
+        },
+        {
+          "id": "a1-u06-l5-e17",
+          "type": "fixTheMistake",
+          "wrong": "Mes amis travaille à Lyon.",
+          "answer": "Mes amis travaillent à Lyon.",
+          "options": [
+            "travaillent",
+            "travaillons",
+            "travailles"
+          ],
+          "why": "Mes amis is several people, so the ending is -ent. It is silent.",
+          "itemId": "ils-travaillent"
+        },
+        {
+          "id": "a1-u06-l5-e18",
+          "type": "buildSentence",
+          "english": "My sisters live together.",
+          "tiles": [
+            "habitent",
+            "ensemble",
+            "sœurs",
+            "mes"
+          ],
+          "answer": "Mes sœurs habitent ensemble.",
+          "itemId": "elles-habitent"
+        },
+        {
+          "id": "a1-u06-l5-e19",
+          "type": "oddOneOut",
+          "options": [
+            "Le travail",
+            "Vous écoutez",
+            "Nous mangeons",
+            "Il fait"
+          ],
+          "answer": "Le travail",
+          "why": "The others are verbs with their person. Le travail is a noun.",
+          "itemId": "le-travail"
+        },
+        {
+          "id": "a1-u06-l5-e20",
+          "type": "dictation",
+          "answer": "On travaille tous les jours.",
+          "itemId": "tous-les-jours",
+          "audio": "assets/audio/a1/u06/on_travaille_tous_les_jours.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Hugo suggest?",
+          "french": "On fait la cuisine ensemble ?",
+          "answer": "Cooking together",
+          "options": [
+            "Eating out",
+            "Cleaning together",
+            "Cooking together"
+          ],
+          "itemId": "faire-la-cuisine",
+          "audio": "assets/audio/a1/u06/on_fait_la_cuisine_ensemble.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Tu es libre samedi ?": "Non, je suis occupé.",
+            "Pourquoi ?": "Parce que je travaille.",
+            "On mange quand ?": "À huit heures.",
+            "Vous faites quoi ?": "Nous faisons le ménage."
+          },
+          "itemId": "faire-le-menage"
+        },
+        {
+          "id": "a1-u06-l5-e23",
+          "type": "fillGap",
+          "prompt": "D'abord, on fait les courses. ___, on mange.",
+          "answer": "Après",
+          "options": [
+            "Pourquoi",
+            "Jamais",
+            "Après"
+          ],
+          "itemId": "dabord"
+        },
+        {
+          "id": "a1-u06-l5-e24",
+          "type": "fixTheMistake",
+          "wrong": "Nous fait un gâteau.",
+          "answer": "Nous faisons un gâteau.",
+          "options": [
+            "faisons",
+            "faites",
+            "font"
+          ],
+          "why": "With nous, the form is faisons. You say \"fuh-ZOHN\".",
+          "itemId": "nous-faisons"
+        },
+        {
+          "id": "a1-u06-l5-e25",
+          "type": "buildSentence",
+          "english": "He often eats here during the week.",
+          "tiles": [
+            "ici",
+            "la",
+            "mange",
+            "semaine",
+            "souvent",
+            "il"
+          ],
+          "answer": "Il mange souvent ici la semaine.",
+          "alsoCorrect": [
+            "La semaine, il mange souvent ici."
+          ],
+          "itemId": "la-semaine"
+        },
+        {
+          "id": "a1-u06-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "Hugo says \"Je suis libre après le travail.\" When can you meet him?",
+          "answer": "When he finishes work",
+          "options": [
+            "When he finishes work",
+            "Before work",
+            "At lunch"
+          ],
+          "itemId": "apres"
+        },
+        {
+          "id": "a1-u06-l5-e27",
+          "type": "translate",
+          "english": "We eat together. (casual)",
+          "answer": "On mange ensemble.",
+          "alsoCorrect": [
+            "Nous mangeons ensemble."
+          ],
+          "itemId": "ensemble"
+        },
+        {
+          "id": "a1-u06-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu es libre samedi soir ?",
+          "itemId": "libre",
+          "audio": "assets/audio/a1/u06/tu_es_libre_samedi_soir.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e29",
+          "type": "sayIt",
+          "english": "I'm busy.",
+          "answer": "Je suis occupé.",
+          "alsoCorrect": [
+            "Je suis occupée."
+          ],
+          "itemId": "occupe"
+        },
+        {
+          "id": "a1-u06-l5-e30",
+          "type": "sayIt",
+          "english": "I work every day.",
+          "answer": "Je travaille tous les jours.",
+          "alsoCorrect": [
+            "Tous les jours, je travaille."
+          ],
+          "itemId": "tous-les-jours"
+        },
+        {
+          "id": "a1-u06-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Parce que je rentre à neuf heures.",
+          "itemId": "parce-que",
+          "audio": "assets/audio/a1/u06/parce_que_je_rentre_a_neuf_heures.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e32",
+          "type": "sayIt",
+          "english": "What are you doing? (to a friend)",
+          "answer": "Tu fais quoi ?",
+          "alsoCorrect": [
+            "Qu'est-ce que tu fais ?",
+            "Que fais-tu ?"
+          ],
+          "itemId": "je-fais"
+        },
+        {
+          "id": "a1-u06-l5-e33",
+          "type": "sayIt",
+          "english": "I do the shopping on Sundays.",
+          "answer": "Je fais les courses le dimanche.",
+          "alsoCorrect": [
+            "Le dimanche, je fais les courses."
+          ],
+          "itemId": "faire-les-courses"
+        },
+        {
+          "id": "a1-u06-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous mangeons à la maison ce soir.",
+          "itemId": "nous-mangeons",
+          "audio": "assets/audio/a1/u06/nous_mangeons_a_la_maison_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e35",
+          "type": "sayIt",
+          "english": "I often listen to the radio.",
+          "answer": "J'écoute souvent la radio.",
+          "itemId": "souvent"
+        },
+        {
+          "id": "a1-u06-l5-e36",
+          "type": "sayIt",
+          "english": "I never… (say one thing you never do)",
+          "answer": "Je ne… jamais…",
+          "itemId": "jamais"
+        },
+        {
+          "id": "a1-u06-l5-e37",
+          "type": "dictation",
+          "answer": "On dîne ensemble ce soir ?",
+          "itemId": "on",
+          "audio": "assets/audio/a1/u06/on_dine_ensemble_ce_soir.mp3"
+        },
+        {
+          "id": "a1-u06-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Hugo asks \"Vous écoutez la radio, ici ?\" Who is he talking to?",
+          "answer": "You and the others",
+          "options": [
+            "One friend",
+            "A child",
+            "You and the others"
+          ],
+          "itemId": "vous-ecoutez"
+        },
+        {
+          "id": "a1-u06-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Il fait": "He does",
+            "Ils font": "They do",
+            "Nous parlons": "We speak",
+            "On": "We (casual)",
+            "Je ne sais pas": "I don't know",
+            "Le petit-déjeuner": "Breakfast",
+            "Tous les jours": "Every day",
+            "Je rentre": "I go home"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u06-rp",
+    "title": "A new flatmate",
+    "setting": "The kitchen of a shared flat in Lyon. You have just moved in, and your flatmate wants to know what your days are like.",
+    "aiRole": "Hugo, your easy-going new flatmate",
+    "learnerGoal": "Tell Hugo about your morning and evening, say one thing you never do, ask about Hugo's week, and find a time to eat together.",
+    "openingLine": "Salut ! Ça va ? Alors, tu travailles le matin ?",
+    "targetPhrases": [
+      "Le matin, je mange à…",
+      "Je ne travaille pas le…",
+      "Pourquoi ?",
+      "Parce que…",
+      "Tous les jours",
+      "On mange ensemble ?"
+    ],
+    "maxTurns": 8
+  }
+}

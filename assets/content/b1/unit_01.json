@@ -1,0 +1,3034 @@
+{
+  "id": "b1-u01",
+  "level": "B1",
+  "number": 1,
+  "title": "Telling stories",
+  "summary": "Tell a story properly: set the scene, say what happened, and keep people listening.",
+  "goals": [
+    "Choose between the two pasts: il pleuvait, il est tombé",
+    "Say what was happening when something else happened",
+    "Say what had just happened, and what was going on",
+    "Tell a scary or a funny story",
+    "React when someone tells you a story"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u01-l1",
+      "title": "The scene and the event",
+      "topic": "Two pasts",
+      "outcome": "You can set a scene, then say what happened in it.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-pleuvait",
+          "type": "grammar",
+          "french": "Il pleuvait",
+          "english": "It was raining",
+          "verb": "pleuvoir",
+          "pronunciation": "eel pluh-VEH",
+          "audio": "assets/audio/b1/u01/il_pleuvait.mp3",
+          "note": "The scene goes in the imparfait: the weather, the place, how people felt. Nothing moves forward yet.",
+          "exampleFrench": "Il pleuvait et la rue était vide.",
+          "exampleEnglish": "It was raining and the street was empty."
+        },
+        {
+          "id": "soudain",
+          "type": "phrase",
+          "french": "Soudain",
+          "english": "Suddenly",
+          "pronunciation": "soo-DAN",
+          "audio": "assets/audio/b1/u01/soudain.mp3",
+          "note": "After soudain comes an event, so use the passé composé.",
+          "exampleFrench": "Soudain, la porte s'est ouverte.",
+          "exampleEnglish": "Suddenly, the door opened."
+        },
+        {
+          "id": "tout-a-coup",
+          "type": "phrase",
+          "french": "Tout à coup",
+          "english": "All of a sudden",
+          "pronunciation": "too ta KOO",
+          "audio": "assets/audio/b1/u01/tout_a_coup.mp3",
+          "note": "More common than soudain when speaking.",
+          "exampleFrench": "Tout à coup, il a crié.",
+          "exampleEnglish": "All of a sudden, he shouted."
+        },
+        {
+          "id": "pendant-que",
+          "type": "phrase",
+          "french": "Pendant que",
+          "english": "While",
+          "pronunciation": "pahn-dahn KUH",
+          "audio": "assets/audio/b1/u01/pendant_que.mp3",
+          "note": "Pendant goes before a noun, and pendant que before a whole sentence.",
+          "exampleFrench": "Pendant que je dormais, il a neigé.",
+          "exampleEnglish": "While I was sleeping, it snowed."
+        },
+        {
+          "id": "jai-couru",
+          "type": "grammar",
+          "french": "J'ai couru",
+          "english": "I ran",
+          "verb": "courir",
+          "pronunciation": "zhay koo-REW",
+          "audio": "assets/audio/b1/u01/jai_couru.mp3",
+          "note": "From courir. Like all events, it takes the passé composé.",
+          "exampleFrench": "J'ai couru jusqu'à la maison.",
+          "exampleEnglish": "I ran all the way home."
+        },
+        {
+          "id": "jai-entendu",
+          "type": "grammar",
+          "french": "J'ai entendu",
+          "english": "I heard",
+          "verb": "entendre",
+          "pronunciation": "zhay ahn-tahn-DEW",
+          "audio": "assets/audio/b1/u01/jai_entendu.mp3",
+          "note": "Entendre is to hear, and écouter is to listen.",
+          "exampleFrench": "J'ai entendu un bruit bizarre.",
+          "exampleEnglish": "I heard a strange noise."
+        },
+        {
+          "id": "ca-sest-passe",
+          "type": "phrase",
+          "french": "Ça s'est passé…",
+          "english": "It happened…",
+          "verb": "se passer",
+          "pronunciation": "sah say pah-SAY",
+          "audio": "assets/audio/b1/u01/ca_sest_passe.mp3",
+          "note": "Say where or when after it.",
+          "exampleFrench": "Ça s'est passé un dimanche matin.",
+          "exampleEnglish": "It happened on a Sunday morning."
+        },
+        {
+          "id": "vide",
+          "type": "word",
+          "french": "Vide",
+          "english": "Empty",
+          "pronunciation": "veed",
+          "audio": "assets/audio/b1/u01/vide.mp3",
+          "note": "The same for masculine and feminine. The opposite is plein, full.",
+          "exampleFrench": "Le bus était presque vide.",
+          "exampleEnglish": "The bus was almost empty."
+        },
+        {
+          "id": "bizarre",
+          "type": "word",
+          "french": "Bizarre",
+          "english": "Strange",
+          "pronunciation": "bee-ZAR",
+          "audio": "assets/audio/b1/u01/bizarre.mp3",
+          "note": "Less strong than in English: just \"odd\".",
+          "exampleFrench": "C'est bizarre, il ne répond pas.",
+          "exampleEnglish": "It's odd, he isn't answering."
+        },
+        {
+          "id": "jusqua",
+          "type": "word",
+          "french": "Jusqu'à",
+          "english": "Until / As far as",
+          "pronunciation": "zhewss-KAH",
+          "audio": "assets/audio/b1/u01/jusqua.mp3",
+          "note": "For time and for distance: jusqu'à minuit, jusqu'à la gare.",
+          "exampleFrench": "Il a marché jusqu'au pont.",
+          "exampleEnglish": "He walked as far as the bridge."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u01-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut": "You have to",
+            "Un conseil": "A piece of advice",
+            "Un entretien": "A job interview",
+            "J'espère que…": "I hope that…",
+            "Heureux": "Happy",
+            "Je me souviens de…": "I remember…"
+          }
+        },
+        {
+          "id": "b1-u01-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did she use to do every summer?",
+          "french": "Quand j'étais petite, on allait chez ma tante tous les étés.",
+          "answer": "Go to her aunt's",
+          "options": [
+            "Stay at home",
+            "Go to her aunt's",
+            "Go to the sea"
+          ],
+          "itemId": "on-mangeait",
+          "audio": "assets/audio/b1/u01/quand_jetais_petite_on_allait_chez_ma_tante_tous_les_etes.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Mon oncle avais un vélo rouge.",
+          "answer": "Mon oncle avait un vélo rouge.",
+          "options": [
+            "avait",
+            "avaient",
+            "avoir"
+          ],
+          "why": "With il, write avait. It sounds the same.",
+          "itemId": "javais"
+        },
+        {
+          "id": "b1-u01-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je dormais. Soudain, j'ai entendu un bruit.\" Which part is the event?",
+          "answer": "The noise",
+          "options": [
+            "The sleep",
+            "The noise"
+          ],
+          "itemId": "jai-entendu"
+        },
+        {
+          "id": "b1-u01-l1-e5",
+          "type": "wordCard",
+          "itemId": "il-pleuvait"
+        },
+        {
+          "id": "b1-u01-l1-e6",
+          "type": "shadowing",
+          "french": "Il pleuvait",
+          "itemId": "il-pleuvait",
+          "audio": "assets/audio/b1/u01/il_pleuvait.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e7",
+          "type": "wordCard",
+          "itemId": "soudain"
+        },
+        {
+          "id": "b1-u01-l1-e8",
+          "type": "shadowing",
+          "french": "Soudain",
+          "itemId": "soudain",
+          "audio": "assets/audio/b1/u01/soudain.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e9",
+          "type": "wordCard",
+          "itemId": "tout-a-coup"
+        },
+        {
+          "id": "b1-u01-l1-e10",
+          "type": "wordCard",
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u01-l1-e11",
+          "type": "shadowing",
+          "french": "Pendant que",
+          "itemId": "pendant-que",
+          "audio": "assets/audio/b1/u01/pendant_que.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e12",
+          "type": "wordCard",
+          "itemId": "jai-couru"
+        },
+        {
+          "id": "b1-u01-l1-e13",
+          "type": "wordCard",
+          "itemId": "jai-entendu"
+        },
+        {
+          "id": "b1-u01-l1-e14",
+          "type": "shadowing",
+          "french": "J'ai entendu",
+          "itemId": "jai-entendu",
+          "audio": "assets/audio/b1/u01/jai_entendu.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e15",
+          "type": "wordCard",
+          "itemId": "ca-sest-passe"
+        },
+        {
+          "id": "b1-u01-l1-e16",
+          "type": "wordCard",
+          "itemId": "vide"
+        },
+        {
+          "id": "b1-u01-l1-e17",
+          "type": "shadowing",
+          "french": "Vide",
+          "itemId": "vide",
+          "audio": "assets/audio/b1/u01/vide.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e18",
+          "type": "wordCard",
+          "itemId": "bizarre"
+        },
+        {
+          "id": "b1-u01-l1-e19",
+          "type": "wordCard",
+          "itemId": "jusqua"
+        },
+        {
+          "id": "b1-u01-l1-e20",
+          "type": "shadowing",
+          "french": "Jusqu'à",
+          "itemId": "jusqua",
+          "audio": "assets/audio/b1/u01/jusqua.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e21",
+          "type": "listenAndChoose",
+          "prompt": "What was the weather like that evening?",
+          "french": "C'était un soir d'hiver, il pleuvait et il faisait très froid.",
+          "answer": "Cold and wet",
+          "options": [
+            "Warm and wet",
+            "Cold and dry",
+            "Cold and wet"
+          ],
+          "itemId": "il-pleuvait",
+          "audio": "assets/audio/b1/u01/cetait_un_soir_dhiver_il_pleuvait_et_il_faisait_tres_froid.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Soudain": "Suddenly",
+            "Pendant que": "While",
+            "J'ai entendu": "I heard",
+            "Vide": "Empty",
+            "Bizarre": "Strange"
+          }
+        },
+        {
+          "id": "b1-u01-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "\"Il lisait quand le téléphone a sonné.\" What was going on already?",
+          "answer": "He was reading",
+          "options": [
+            "The phone was ringing",
+            "He was reading"
+          ],
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u01-l1-e24",
+          "type": "listenAndChoose",
+          "prompt": "What did the person do?",
+          "french": "J'ai eu peur et j'ai couru jusqu'à la gare.",
+          "answer": "Ran to the station",
+          "options": [
+            "Ran home",
+            "Walked to the station",
+            "Ran to the station"
+          ],
+          "itemId": "jai-couru",
+          "audio": "assets/audio/b1/u01/jai_eu_peur_et_jai_couru_jusqua_la_gare.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e25",
+          "type": "multipleChoice",
+          "prompt": "Which one sets the scene?",
+          "answer": "La rue était vide.",
+          "options": [
+            "Il a ouvert la porte.",
+            "La rue était vide.",
+            "J'ai crié."
+          ],
+          "itemId": "vide"
+        },
+        {
+          "id": "b1-u01-l1-e26",
+          "type": "match",
+          "prompt": "Is it the scene or an event? Match each one.",
+          "pairs": {
+            "Il faisait nuit": "the scene, how it was",
+            "Tout à coup, il est tombé": "an event, it happened once",
+            "Chaque soir, il sortait": "a habit, again and again"
+          },
+          "itemId": "tout-a-coup"
+        },
+        {
+          "id": "b1-u01-l1-e27",
+          "type": "listenAndChoose",
+          "prompt": "When did it happen?",
+          "french": "Ça s'est passé un lundi matin, avant le travail.",
+          "answer": "One Monday morning",
+          "options": [
+            "Every Monday morning",
+            "One Monday evening",
+            "One Monday morning"
+          ],
+          "itemId": "ca-sest-passe",
+          "audio": "assets/audio/b1/u01/ca_sest_passe_un_lundi_matin_avant_le_travail.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Tout à coup",
+            "Pendant que",
+            "Soudain",
+            "Bizarre"
+          ],
+          "answer": "Bizarre",
+          "why": "The others help you to tell a story in time.",
+          "itemId": "soudain"
+        },
+        {
+          "id": "b1-u01-l1-e29",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai attendu jusqu'à minuit.\" When did this person stop waiting?",
+          "answer": "At midnight",
+          "options": [
+            "After an hour",
+            "At midnight",
+            "Before midnight"
+          ],
+          "itemId": "jusqua"
+        },
+        {
+          "id": "b1-u01-l1-e30",
+          "type": "listenAndChoose",
+          "prompt": "What did he find strange?",
+          "french": "C'est bizarre, il n'y avait personne dans le bus.",
+          "answer": "The bus was empty",
+          "options": [
+            "The bus was late",
+            "The bus was empty",
+            "The bus was full"
+          ],
+          "itemId": "bizarre",
+          "audio": "assets/audio/b1/u01/cest_bizarre_il_ny_avait_personne_dans_le_bus.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e31",
+          "type": "fillGap",
+          "prompt": "Je dormais quand j'___ un grand bruit.",
+          "answer": "ai entendu",
+          "options": [
+            "ai entendu",
+            "entends",
+            "entendais"
+          ],
+          "itemId": "jai-entendu"
+        },
+        {
+          "id": "b1-u01-l1-e32",
+          "type": "buildSentence",
+          "english": "While I was cooking, my brother went out.",
+          "tiles": [
+            "que",
+            "faisais",
+            "pendant",
+            "mon",
+            "la",
+            "je",
+            "est",
+            "frère",
+            "cuisine",
+            "sorti"
+          ],
+          "answer": "Pendant que je faisais la cuisine, mon frère est sorti.",
+          "alsoCorrect": [
+            "Mon frère est sorti pendant que je faisais la cuisine."
+          ],
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u01-l1-e33",
+          "type": "fixTheMistake",
+          "wrong": "Il pleut hier soir quand je suis sorti.",
+          "answer": "Il pleuvait hier soir quand je suis sorti.",
+          "options": [
+            "pleuvoir",
+            "pleuvra",
+            "pleuvait"
+          ],
+          "why": "It is the scene, in the past: il pleuvait.",
+          "itemId": "il-pleuvait"
+        },
+        {
+          "id": "b1-u01-l1-e34",
+          "type": "fillGap",
+          "prompt": "Hier soir, il ___ et j'avais oublié mon parapluie.",
+          "answer": "pleuvait",
+          "options": [
+            "pleut",
+            "pleuvait",
+            "pleuvoir"
+          ],
+          "itemId": "il-pleuvait"
+        },
+        {
+          "id": "b1-u01-l1-e35",
+          "type": "translate",
+          "english": "All of a sudden, someone shouted.",
+          "answer": "Tout à coup, quelqu'un a crié.",
+          "alsoCorrect": [
+            "Soudain, quelqu'un a crié."
+          ],
+          "itemId": "tout-a-coup"
+        },
+        {
+          "id": "b1-u01-l1-e36",
+          "type": "buildSentence",
+          "english": "I ran as far as the bridge.",
+          "tiles": [
+            "pont",
+            "jusqu'au",
+            "j'ai",
+            "couru"
+          ],
+          "answer": "J'ai couru jusqu'au pont.",
+          "itemId": "jusqua"
+        },
+        {
+          "id": "b1-u01-l1-e37",
+          "type": "fixTheMistake",
+          "wrong": "J'ai couru jusqu'à marché.",
+          "answer": "J'ai couru jusqu'au marché.",
+          "options": [
+            "jusqu'au",
+            "jusque",
+            "jusqu'aux"
+          ],
+          "why": "À + le becomes au: jusqu'au marché.",
+          "itemId": "jusqua"
+        },
+        {
+          "id": "b1-u01-l1-e38",
+          "type": "fillGap",
+          "prompt": "Le restaurant était ___ : nous étions seuls.",
+          "answer": "vide",
+          "options": [
+            "vide",
+            "plein",
+            "bizarre"
+          ],
+          "itemId": "vide"
+        },
+        {
+          "id": "b1-u01-l1-e39",
+          "type": "buildSentence",
+          "english": "It happened a long time ago, in a small village.",
+          "tiles": [
+            "dans",
+            "longtemps",
+            "s'est",
+            "passé",
+            "ça",
+            "un",
+            "y",
+            "petit",
+            "il",
+            "village",
+            "a"
+          ],
+          "answer": "Ça s'est passé il y a longtemps, dans un petit village.",
+          "alsoCorrect": [
+            "Ça s'est passé dans un petit village, il y a longtemps."
+          ],
+          "itemId": "ca-sest-passe"
+        },
+        {
+          "id": "b1-u01-l1-e40",
+          "type": "translate",
+          "english": "I heard a strange noise.",
+          "answer": "J'ai entendu un bruit bizarre.",
+          "alsoCorrect": [
+            "J'ai entendu un drôle de bruit."
+          ],
+          "itemId": "bizarre"
+        },
+        {
+          "id": "b1-u01-l1-e41",
+          "type": "dictation",
+          "answer": "Soudain, il a commencé à courir.",
+          "itemId": "soudain",
+          "audio": "assets/audio/b1/u01/soudain_il_a_commence_a_courir.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il pleuvait et le train était vide.",
+          "itemId": "il-pleuvait",
+          "audio": "assets/audio/b1/u01/il_pleuvait_et_le_train_etait_vide.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e43",
+          "type": "sayIt",
+          "english": "I ran home.",
+          "answer": "J'ai couru jusqu'à la maison.",
+          "alsoCorrect": [
+            "J'ai couru à la maison.",
+            "J'ai couru chez moi."
+          ],
+          "itemId": "jai-couru"
+        },
+        {
+          "id": "b1-u01-l1-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Pendant que tu dormais, j'ai entendu un bruit.",
+          "itemId": "pendant-que",
+          "audio": "assets/audio/b1/u01/pendant_que_tu_dormais_jai_entendu_un_bruit.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e45",
+          "type": "sayIt",
+          "english": "It's strange.",
+          "answer": "C'est bizarre.",
+          "alsoCorrect": [
+            "C'est étrange."
+          ],
+          "itemId": "bizarre"
+        },
+        {
+          "id": "b1-u01-l1-e46",
+          "type": "sayIt",
+          "english": "Suddenly, the door opened.",
+          "answer": "Soudain, la porte s'est ouverte.",
+          "alsoCorrect": [
+            "Tout à coup, la porte s'est ouverte."
+          ],
+          "itemId": "soudain"
+        },
+        {
+          "id": "b1-u01-l1-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça s'est passé un soir, à Dakar.",
+          "itemId": "ca-sest-passe",
+          "audio": "assets/audio/b1/u01/ca_sest_passe_un_soir_a_dakar.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e48",
+          "type": "sayIt",
+          "english": "I waited until midnight.",
+          "answer": "J'ai attendu jusqu'à minuit.",
+          "itemId": "jusqua"
+        },
+        {
+          "id": "b1-u01-l1-e49",
+          "type": "sayIt",
+          "english": "Set the scene of a story in three sentences: the time, the weather, the place.",
+          "answer": "C'était un soir… Il… La…",
+          "itemId": "il-pleuvait"
+        },
+        {
+          "id": "b1-u01-l1-e50",
+          "type": "dictation",
+          "answer": "Tout à coup, le bus était vide.",
+          "itemId": "tout-a-coup",
+          "audio": "assets/audio/b1/u01/tout_a_coup_le_bus_etait_vide.mp3"
+        },
+        {
+          "id": "b1-u01-l1-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Il marchait quand il a vu l'accident.\" Which word tells you the event?",
+          "answer": "a vu",
+          "options": [
+            "marchait",
+            "a vu"
+          ],
+          "itemId": "jai-entendu"
+        },
+        {
+          "id": "b1-u01-l1-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Il pleuvait": "It was raining",
+            "Soudain": "Suddenly",
+            "Pendant que": "While",
+            "J'ai couru": "I ran",
+            "J'ai entendu": "I heard",
+            "Vide": "Empty",
+            "Ça s'est passé…": "It happened…",
+            "Jusqu'à": "Until, as far as"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-l2",
+      "title": "I was just about to leave",
+      "topic": "Exactly when",
+      "outcome": "You can say what was going on, what had just happened and what was about to happen.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-train-de",
+          "type": "phrase",
+          "french": "J'étais en train de…",
+          "english": "I was in the middle of…",
+          "verb": "être",
+          "pronunciation": "zhay-teh ahn tran DUH",
+          "audio": "assets/audio/b1/u01/jetais_en_train_de.mp3",
+          "note": "For an action that was going on. No train here! A whole verb follows.",
+          "exampleFrench": "J'étais en train de cuisiner.",
+          "exampleEnglish": "I was in the middle of cooking."
+        },
+        {
+          "id": "je-viens-de",
+          "type": "phrase",
+          "french": "Je viens de…",
+          "english": "I have just…",
+          "verb": "venir",
+          "pronunciation": "zhuh vyan DUH",
+          "audio": "assets/audio/b1/u01/je_viens_de.mp3",
+          "note": "Venir de and a whole verb, for something that happened a moment ago.",
+          "exampleFrench": "Je viens de manger, merci.",
+          "exampleEnglish": "I've just eaten, thanks."
+        },
+        {
+          "id": "je-venais-de",
+          "type": "phrase",
+          "french": "Je venais de…",
+          "english": "I had just…",
+          "verb": "venir",
+          "pronunciation": "zhuh vuh-neh DUH",
+          "audio": "assets/audio/b1/u01/je_venais_de.mp3",
+          "note": "The same thing, inside a story in the past.",
+          "exampleFrench": "Je venais de rentrer quand il a appelé.",
+          "exampleEnglish": "I had just come home when he called."
+        },
+        {
+          "id": "jallais",
+          "type": "phrase",
+          "french": "J'allais…",
+          "english": "I was about to… / I was going to…",
+          "verb": "aller",
+          "pronunciation": "zha-LEH",
+          "audio": "assets/audio/b1/u01/jallais.mp3",
+          "note": "Aller in the imparfait and a whole verb.",
+          "exampleFrench": "J'allais partir quand tu es arrivé.",
+          "exampleEnglish": "I was about to leave when you arrived."
+        },
+        {
+          "id": "au-moment-ou",
+          "type": "phrase",
+          "french": "Au moment où",
+          "english": "Just when / At the moment when",
+          "pronunciation": "oh mo-mahn OO",
+          "audio": "assets/audio/b1/u01/au_moment_ou.mp3",
+          "note": "Où is not only for places. It works for time too.",
+          "exampleFrench": "Au moment où je sortais, il a plu.",
+          "exampleEnglish": "Just when I was going out, it rained."
+        },
+        {
+          "id": "des-que",
+          "type": "phrase",
+          "french": "Dès que",
+          "english": "As soon as",
+          "pronunciation": "deh KUH",
+          "audio": "assets/audio/b1/u01/des_que.mp3",
+          "note": "Quick and useful: dès que possible is \"as soon as possible\".",
+          "exampleFrench": "Dès que je l'ai vu, j'ai compris.",
+          "exampleEnglish": "As soon as I saw him, I understood."
+        },
+        {
+          "id": "sonner",
+          "type": "word",
+          "french": "Sonner",
+          "english": "To ring",
+          "verb": "sonner",
+          "pronunciation": "soh-NAY",
+          "audio": "assets/audio/b1/u01/sonner.mp3",
+          "note": "For a phone, an alarm or a doorbell.",
+          "exampleFrench": "Quelqu'un a sonné à la porte.",
+          "exampleEnglish": "Someone rang the doorbell."
+        },
+        {
+          "id": "crier",
+          "type": "word",
+          "french": "Crier",
+          "english": "To shout",
+          "verb": "crier",
+          "pronunciation": "kree-YAY",
+          "audio": "assets/audio/b1/u01/crier.mp3",
+          "note": "A false friend: to cry is pleurer.",
+          "exampleFrench": "Elle a crié mon nom.",
+          "exampleEnglish": "She shouted my name."
+        },
+        {
+          "id": "pleurer",
+          "type": "word",
+          "french": "Pleurer",
+          "english": "To cry",
+          "verb": "pleurer",
+          "pronunciation": "pluh-RAY",
+          "audio": "assets/audio/b1/u01/pleurer.mp3",
+          "note": "For tears. It looks like pleuvoir, and that helps to remember it.",
+          "exampleFrench": "Le bébé pleurait depuis une heure.",
+          "exampleEnglish": "The baby had been crying for an hour."
+        },
+        {
+          "id": "presque",
+          "type": "word",
+          "french": "Presque",
+          "english": "Almost",
+          "pronunciation": "PRESS-kuh",
+          "audio": "assets/audio/b1/u01/presque.mp3",
+          "note": "Before a number, a word or a verb: presque vide, presque fini.",
+          "exampleFrench": "J'ai presque fini.",
+          "exampleEnglish": "I've almost finished."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u01-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Soudain": "Suddenly",
+            "Pendant que": "While",
+            "J'ai entendu": "I heard",
+            "Vide": "Empty",
+            "Bizarre": "Strange",
+            "Jusqu'à": "Until, as far as"
+          }
+        },
+        {
+          "id": "b1-u01-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where did he run to?",
+          "french": "Il a eu peur et il a couru jusqu'au village.",
+          "answer": "To the village",
+          "options": [
+            "To the bridge",
+            "To the station",
+            "To the village"
+          ],
+          "itemId": "jai-couru",
+          "audio": "assets/audio/b1/u01/il_a_eu_peur_et_il_a_couru_jusquau_village.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e3",
+          "type": "fillGap",
+          "prompt": "Pendant qu'elle ___, le téléphone a sonné.",
+          "answer": "dormait",
+          "options": [
+            "dormait",
+            "dormir",
+            "a dormi"
+          ],
+          "itemId": "pendant-que"
+        },
+        {
+          "id": "b1-u01-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you call a friend at noon. \"Je viens de me lever !\" When did they get up?",
+          "answer": "A moment ago",
+          "options": [
+            "Hours ago",
+            "A moment ago",
+            "They're still in bed"
+          ],
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l2-e5",
+          "type": "wordCard",
+          "itemId": "en-train-de"
+        },
+        {
+          "id": "b1-u01-l2-e6",
+          "type": "shadowing",
+          "french": "J'étais en train de…",
+          "itemId": "en-train-de",
+          "audio": "assets/audio/b1/u01/jetais_en_train_de.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e7",
+          "type": "wordCard",
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l2-e8",
+          "type": "wordCard",
+          "itemId": "je-venais-de"
+        },
+        {
+          "id": "b1-u01-l2-e9",
+          "type": "shadowing",
+          "french": "Je venais de…",
+          "itemId": "je-venais-de",
+          "audio": "assets/audio/b1/u01/je_venais_de.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e10",
+          "type": "wordCard",
+          "itemId": "jallais"
+        },
+        {
+          "id": "b1-u01-l2-e11",
+          "type": "wordCard",
+          "itemId": "au-moment-ou"
+        },
+        {
+          "id": "b1-u01-l2-e12",
+          "type": "shadowing",
+          "french": "Au moment où",
+          "itemId": "au-moment-ou",
+          "audio": "assets/audio/b1/u01/au_moment_ou.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e13",
+          "type": "wordCard",
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u01-l2-e14",
+          "type": "wordCard",
+          "itemId": "sonner"
+        },
+        {
+          "id": "b1-u01-l2-e15",
+          "type": "shadowing",
+          "french": "Sonner",
+          "itemId": "sonner",
+          "audio": "assets/audio/b1/u01/sonner.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e16",
+          "type": "wordCard",
+          "itemId": "crier"
+        },
+        {
+          "id": "b1-u01-l2-e17",
+          "type": "wordCard",
+          "itemId": "pleurer"
+        },
+        {
+          "id": "b1-u01-l2-e18",
+          "type": "shadowing",
+          "french": "Pleurer",
+          "itemId": "pleurer",
+          "audio": "assets/audio/b1/u01/pleurer.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e19",
+          "type": "wordCard",
+          "itemId": "presque"
+        },
+        {
+          "id": "b1-u01-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What was she doing?",
+          "french": "Désolée, j'étais en train de me doucher.",
+          "answer": "Having a shower",
+          "options": [
+            "Having a shower",
+            "Cooking",
+            "Sleeping"
+          ],
+          "itemId": "en-train-de",
+          "audio": "assets/audio/b1/u01/desolee_jetais_en_train_de_me_doucher.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je viens de…": "I have just…",
+            "J'allais…": "I was about to…",
+            "Dès que": "As soon as",
+            "Presque": "Almost",
+            "Crier": "To shout"
+          }
+        },
+        {
+          "id": "b1-u01-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"J'allais t'appeler !\" Did the person call?",
+          "answer": "Not yet",
+          "options": [
+            "Not yet",
+            "Yes, a minute ago"
+          ],
+          "itemId": "jallais"
+        },
+        {
+          "id": "b1-u01-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why did he leave the party?",
+          "french": "Je venais d'arriver quand il est parti. C'était bizarre.",
+          "answer": "We don't know",
+          "options": [
+            "He was tired",
+            "He was late",
+            "We don't know"
+          ],
+          "itemId": "je-venais-de",
+          "audio": "assets/audio/b1/u01/je_venais_darriver_quand_il_est_parti_cetait_bizarre.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "A child falls, and there are tears. What is the child doing?",
+          "answer": "Il pleure.",
+          "options": [
+            "Il crie.",
+            "Il pleure.",
+            "Il sonne."
+          ],
+          "itemId": "pleurer"
+        },
+        {
+          "id": "b1-u01-l2-e25",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Dès que je l'ai vue,": "j'ai couru vers elle.",
+            "J'allais sortir": "quand il a plu.",
+            "J'étais en train de lire": "quand on a sonné."
+          },
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u01-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What happened at the door?",
+          "french": "On était à table quand quelqu'un a sonné.",
+          "answer": "Someone rang",
+          "options": [
+            "Someone rang",
+            "Someone shouted",
+            "Someone fell"
+          ],
+          "itemId": "sonner",
+          "audio": "assets/audio/b1/u01/on_etait_a_table_quand_quelquun_a_sonne.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Pleurer",
+            "Presque",
+            "Crier",
+            "Sonner"
+          ],
+          "answer": "Presque",
+          "why": "The others make a noise, and they are verbs.",
+          "itemId": "crier"
+        },
+        {
+          "id": "b1-u01-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Au moment où je suis entré, tout le monde s'est tu.\" When did people stop talking?",
+          "answer": "When I came in",
+          "options": [
+            "When I came in",
+            "A long time after",
+            "Before I came in"
+          ],
+          "itemId": "au-moment-ou"
+        },
+        {
+          "id": "b1-u01-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Is the work done?",
+          "french": "Encore cinq minutes, j'ai presque fini.",
+          "answer": "Almost",
+          "options": [
+            "Not at all",
+            "Yes",
+            "Almost"
+          ],
+          "itemId": "presque",
+          "audio": "assets/audio/b1/u01/encore_cinq_minutes_jai_presque_fini.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e30",
+          "type": "fillGap",
+          "prompt": "Je ___ de rentrer quand le téléphone a sonné.",
+          "answer": "venais",
+          "options": [
+            "allais",
+            "étais",
+            "venais"
+          ],
+          "itemId": "je-venais-de"
+        },
+        {
+          "id": "b1-u01-l2-e31",
+          "type": "buildSentence",
+          "english": "I was in the middle of eating when you called. (to a friend)",
+          "tiles": [
+            "train",
+            "appelé",
+            "manger",
+            "quand",
+            "tu",
+            "en",
+            "j'étais",
+            "as",
+            "de"
+          ],
+          "answer": "J'étais en train de manger quand tu as appelé.",
+          "alsoCorrect": [
+            "Quand tu as appelé, j'étais en train de manger."
+          ],
+          "itemId": "en-train-de"
+        },
+        {
+          "id": "b1-u01-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je viens à finir mon travail.",
+          "answer": "Je viens de finir mon travail.",
+          "options": [
+            "de",
+            "par",
+            "pour"
+          ],
+          "why": "A moment ago: venir de.",
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l2-e33",
+          "type": "fillGap",
+          "prompt": "J'___ sortir quand ma mère est arrivée.",
+          "answer": "allais",
+          "options": [
+            "étais",
+            "allais",
+            "irai"
+          ],
+          "itemId": "jallais"
+        },
+        {
+          "id": "b1-u01-l2-e34",
+          "type": "translate",
+          "english": "I've just eaten.",
+          "answer": "Je viens de manger.",
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l2-e35",
+          "type": "buildSentence",
+          "english": "As soon as he arrived, the baby stopped crying.",
+          "tiles": [
+            "pleurer",
+            "bébé",
+            "arrivé",
+            "qu'il",
+            "a",
+            "le",
+            "est",
+            "arrêté",
+            "dès",
+            "de"
+          ],
+          "answer": "Dès qu'il est arrivé, le bébé a arrêté de pleurer.",
+          "alsoCorrect": [
+            "Le bébé a arrêté de pleurer dès qu'il est arrivé."
+          ],
+          "itemId": "pleurer"
+        },
+        {
+          "id": "b1-u01-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'étais en train à dormir.",
+          "answer": "J'étais en train de dormir.",
+          "options": [
+            "pour",
+            "de",
+            "en"
+          ],
+          "why": "Always en train de, then a whole verb.",
+          "itemId": "en-train-de"
+        },
+        {
+          "id": "b1-u01-l2-e37",
+          "type": "fillGap",
+          "prompt": "Le bus est arrivé au moment ___ je partais.",
+          "answer": "où",
+          "options": [
+            "où",
+            "que",
+            "quand"
+          ],
+          "itemId": "au-moment-ou"
+        },
+        {
+          "id": "b1-u01-l2-e38",
+          "type": "buildSentence",
+          "english": "Someone rang, but there was nobody at the door.",
+          "tiles": [
+            "il",
+            "mais",
+            "personne",
+            "la",
+            "a",
+            "à",
+            "quelqu'un",
+            "porte",
+            "n'y",
+            "avait",
+            "sonné"
+          ],
+          "answer": "Quelqu'un a sonné, mais il n'y avait personne à la porte.",
+          "itemId": "sonner"
+        },
+        {
+          "id": "b1-u01-l2-e39",
+          "type": "translate",
+          "english": "Why are you shouting? (to a friend)",
+          "answer": "Pourquoi tu cries ?",
+          "alsoCorrect": [
+            "Pourquoi est-ce que tu cries ?",
+            "Tu cries pourquoi ?",
+            "Pourquoi cries-tu ?"
+          ],
+          "itemId": "crier"
+        },
+        {
+          "id": "b1-u01-l2-e40",
+          "type": "dictation",
+          "answer": "Dès que j'ai su, je t'ai appelé.",
+          "itemId": "des-que",
+          "audio": "assets/audio/b1/u01/des_que_jai_su_je_tai_appele.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'étais en train de lire quand tu as sonné.",
+          "itemId": "sonner",
+          "audio": "assets/audio/b1/u01/jetais_en_train_de_lire_quand_tu_as_sonne.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e42",
+          "type": "sayIt",
+          "english": "I've just arrived.",
+          "answer": "Je viens d'arriver.",
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'allais justement t'appeler !",
+          "itemId": "jallais",
+          "audio": "assets/audio/b1/u01/jallais_justement_tappeler.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e44",
+          "type": "sayIt",
+          "english": "I'd just come home.",
+          "answer": "Je venais de rentrer.",
+          "itemId": "je-venais-de"
+        },
+        {
+          "id": "b1-u01-l2-e45",
+          "type": "sayIt",
+          "english": "I've almost finished.",
+          "answer": "J'ai presque fini.",
+          "alsoCorrect": [
+            "J'ai presque terminé."
+          ],
+          "itemId": "presque"
+        },
+        {
+          "id": "b1-u01-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Au moment où je l'ai vu, j'ai crié.",
+          "itemId": "au-moment-ou",
+          "audio": "assets/audio/b1/u01/au_moment_ou_je_lai_vu_jai_crie.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e47",
+          "type": "sayIt",
+          "english": "As soon as possible.",
+          "answer": "Dès que possible.",
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u01-l2-e48",
+          "type": "sayIt",
+          "english": "What were you doing the last time someone rang at your door?",
+          "answer": "J'étais en train de… quand…",
+          "itemId": "en-train-de"
+        },
+        {
+          "id": "b1-u01-l2-e49",
+          "type": "dictation",
+          "answer": "Elle pleurait presque.",
+          "itemId": "pleurer",
+          "audio": "assets/audio/b1/u01/elle_pleurait_presque.mp3"
+        },
+        {
+          "id": "b1-u01-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je viens de le voir.\" When did the person see him?",
+          "answer": "A moment ago",
+          "options": [
+            "A moment ago",
+            "Long ago",
+            "They will see him soon"
+          ],
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'étais en train de…": "I was in the middle of…",
+            "Je viens de…": "I have just…",
+            "Je venais de…": "I had just…",
+            "J'allais…": "I was about to…",
+            "Dès que": "As soon as",
+            "Crier": "To shout",
+            "Sonner": "To ring",
+            "Au moment où": "Just when"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-l3",
+      "title": "I was so scared",
+      "topic": "A scary story",
+      "outcome": "You can tell a scary story, with what people felt and decided.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai-eu-peur",
+          "type": "phrase",
+          "french": "J'ai eu peur",
+          "english": "I got scared",
+          "verb": "avoir",
+          "pronunciation": "zhay ew PUHR",
+          "audio": "assets/audio/b1/u01/jai_eu_peur.mp3",
+          "note": "French \"has fear\". J'avais peur is the feeling that lasts, and j'ai eu peur is the moment it starts.",
+          "exampleFrench": "J'ai eu peur quand il a crié.",
+          "exampleEnglish": "I got scared when he shouted."
+        },
+        {
+          "id": "je-me-suis-rendu-compte",
+          "type": "phrase",
+          "french": "Je me suis rendu compte que…",
+          "english": "I realised that…",
+          "verb": "se rendre compte",
+          "pronunciation": "zhuh muh swee rahn-dew KOHNT kuh",
+          "audio": "assets/audio/b1/u01/je_me_suis_rendu_compte_que.mp3",
+          "note": "From se rendre compte. Réaliser also exists, but this one is always safe.",
+          "exampleFrench": "Je me suis rendu compte que j'étais seul.",
+          "exampleEnglish": "I realised that I was alone."
+        },
+        {
+          "id": "jai-decide",
+          "type": "phrase",
+          "french": "J'ai décidé de…",
+          "english": "I decided to…",
+          "verb": "décider",
+          "pronunciation": "zhay day-see-DAY duh",
+          "audio": "assets/audio/b1/u01/jai_decide_de.mp3",
+          "note": "De and a whole verb.",
+          "exampleFrench": "J'ai décidé de rester.",
+          "exampleEnglish": "I decided to stay."
+        },
+        {
+          "id": "un-voleur",
+          "type": "word",
+          "french": "Un voleur",
+          "english": "A thief",
+          "pronunciation": "uhn vo-LUHR",
+          "audio": "assets/audio/b1/u01/un_voleur.mp3",
+          "note": "From voler, which means both to steal and to fly. A woman: une voleuse.",
+          "exampleFrench": "Le voleur est parti par la fenêtre.",
+          "exampleEnglish": "The thief left through the window."
+        },
+        {
+          "id": "la-police",
+          "type": "word",
+          "french": "La police",
+          "english": "The police",
+          "pronunciation": "la po-LEESS",
+          "audio": "assets/audio/b1/u01/la_police.mp3",
+          "note": "One word for many people, but the verb stays singular: la police arrive.",
+          "exampleFrench": "On a appelé la police.",
+          "exampleEnglish": "We called the police."
+        },
+        {
+          "id": "la-fenetre",
+          "type": "word",
+          "french": "La fenêtre",
+          "english": "The window",
+          "pronunciation": "la fuh-NEH-truh",
+          "audio": "assets/audio/b1/u01/la_fenetre.mp3",
+          "note": "A shop window is une vitrine.",
+          "exampleFrench": "Il a regardé par la fenêtre.",
+          "exampleEnglish": "He looked out of the window."
+        },
+        {
+          "id": "le-noir",
+          "type": "word",
+          "french": "Le noir",
+          "english": "The dark",
+          "pronunciation": "luh NWAR",
+          "audio": "assets/audio/b1/u01/le_noir.mp3",
+          "note": "You know the colour. Dans le noir: in the dark.",
+          "exampleFrench": "J'avais peur du noir.",
+          "exampleEnglish": "I was afraid of the dark."
+        },
+        {
+          "id": "se-cacher",
+          "type": "word",
+          "french": "Se cacher",
+          "english": "To hide",
+          "verb": "se cacher",
+          "pronunciation": "suh ka-SHAY",
+          "audio": "assets/audio/b1/u01/se_cacher.mp3",
+          "note": "To hide a thing is cacher, without se.",
+          "exampleFrench": "Je me suis caché sous le lit.",
+          "exampleEnglish": "I hid under the bed."
+        },
+        {
+          "id": "doucement",
+          "type": "word",
+          "french": "Doucement",
+          "english": "Quietly / Gently / Slowly",
+          "pronunciation": "dooss-MAHN",
+          "audio": "assets/audio/b1/u01/doucement.mp3",
+          "note": "One word for all three. To someone who goes too fast: Doucement !",
+          "exampleFrench": "J'ai ouvert la porte doucement.",
+          "exampleEnglish": "I opened the door gently."
+        },
+        {
+          "id": "en-fait",
+          "type": "phrase",
+          "french": "En fait",
+          "english": "Actually / In fact",
+          "pronunciation": "ahn FET",
+          "audio": "assets/audio/b1/u01/en_fait.mp3",
+          "note": "You hear the t. Careful: actuellement is not \"actually\", it means \"at the moment\".",
+          "exampleFrench": "En fait, c'était le chat !",
+          "exampleEnglish": "Actually, it was the cat!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u01-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je viens de…": "I have just…",
+            "Dès que": "As soon as",
+            "Crier": "To shout",
+            "Pleurer": "To cry",
+            "Presque": "Almost",
+            "J'allais…": "I was about to…"
+          }
+        },
+        {
+          "id": "b1-u01-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What was he about to do?",
+          "french": "J'allais dormir quand j'ai entendu un bruit.",
+          "answer": "Go to sleep",
+          "options": [
+            "Get up",
+            "Go out",
+            "Go to sleep"
+          ],
+          "itemId": "jallais",
+          "audio": "assets/audio/b1/u01/jallais_dormir_quand_jai_entendu_un_bruit.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "J'étais en train de lisais.",
+          "answer": "J'étais en train de lire.",
+          "options": [
+            "lis",
+            "lire",
+            "lu"
+          ],
+          "why": "After en train de, the verb stays whole.",
+          "itemId": "en-train-de"
+        },
+        {
+          "id": "b1-u01-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il faisait noir. J'ai entendu un cri. J'ai eu peur.\" How did the person feel?",
+          "answer": "Scared",
+          "options": [
+            "Scared",
+            "Bored",
+            "Happy"
+          ],
+          "itemId": "jai-eu-peur"
+        },
+        {
+          "id": "b1-u01-l3-e5",
+          "type": "wordCard",
+          "itemId": "jai-eu-peur"
+        },
+        {
+          "id": "b1-u01-l3-e6",
+          "type": "shadowing",
+          "french": "J'ai eu peur",
+          "itemId": "jai-eu-peur",
+          "audio": "assets/audio/b1/u01/jai_eu_peur.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e7",
+          "type": "wordCard",
+          "itemId": "je-me-suis-rendu-compte"
+        },
+        {
+          "id": "b1-u01-l3-e8",
+          "type": "shadowing",
+          "french": "Je me suis rendu compte que…",
+          "itemId": "je-me-suis-rendu-compte",
+          "audio": "assets/audio/b1/u01/je_me_suis_rendu_compte_que.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e9",
+          "type": "wordCard",
+          "itemId": "jai-decide"
+        },
+        {
+          "id": "b1-u01-l3-e10",
+          "type": "wordCard",
+          "itemId": "un-voleur"
+        },
+        {
+          "id": "b1-u01-l3-e11",
+          "type": "shadowing",
+          "french": "Un voleur",
+          "itemId": "un-voleur",
+          "audio": "assets/audio/b1/u01/un_voleur.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e12",
+          "type": "wordCard",
+          "itemId": "la-police"
+        },
+        {
+          "id": "b1-u01-l3-e13",
+          "type": "wordCard",
+          "itemId": "la-fenetre"
+        },
+        {
+          "id": "b1-u01-l3-e14",
+          "type": "shadowing",
+          "french": "La fenêtre",
+          "itemId": "la-fenetre",
+          "audio": "assets/audio/b1/u01/la_fenetre.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e15",
+          "type": "wordCard",
+          "itemId": "le-noir"
+        },
+        {
+          "id": "b1-u01-l3-e16",
+          "type": "wordCard",
+          "itemId": "se-cacher"
+        },
+        {
+          "id": "b1-u01-l3-e17",
+          "type": "shadowing",
+          "french": "Se cacher",
+          "itemId": "se-cacher",
+          "audio": "assets/audio/b1/u01/se_cacher.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e18",
+          "type": "wordCard",
+          "itemId": "doucement"
+        },
+        {
+          "id": "b1-u01-l3-e19",
+          "type": "wordCard",
+          "itemId": "en-fait"
+        },
+        {
+          "id": "b1-u01-l3-e20",
+          "type": "shadowing",
+          "french": "En fait",
+          "itemId": "en-fait",
+          "audio": "assets/audio/b1/u01/en_fait.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e21",
+          "type": "listenAndChoose",
+          "prompt": "What did he realise?",
+          "french": "Je me suis rendu compte que j'avais perdu ma clé.",
+          "answer": "He had lost his key",
+          "options": [
+            "He had lost his way",
+            "He was late",
+            "He had lost his key"
+          ],
+          "itemId": "je-me-suis-rendu-compte",
+          "audio": "assets/audio/b1/u01/je_me_suis_rendu_compte_que_javais_perdu_ma_cle.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un voleur": "A thief",
+            "La fenêtre": "The window",
+            "Se cacher": "To hide",
+            "Doucement": "Quietly",
+            "J'ai eu peur": "I got scared"
+          }
+        },
+        {
+          "id": "b1-u01-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Someone has stolen your phone. Who do you call?",
+          "answer": "La police",
+          "options": [
+            "Le voisin",
+            "La police",
+            "Le voleur"
+          ],
+          "itemId": "la-police"
+        },
+        {
+          "id": "b1-u01-l3-e24",
+          "type": "listenAndChoose",
+          "prompt": "Where did the child hide?",
+          "french": "Il s'est caché derrière la porte.",
+          "answer": "Behind the door",
+          "options": [
+            "In the garden",
+            "Under the bed",
+            "Behind the door"
+          ],
+          "itemId": "se-cacher",
+          "audio": "assets/audio/b1/u01/il_sest_cache_derriere_la_porte.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e25",
+          "type": "multipleChoice",
+          "prompt": "You thought it was a thief, but it was your brother. How do you say it?",
+          "answer": "En fait, c'était mon frère.",
+          "options": [
+            "Dès que c'était mon frère.",
+            "En fait, c'était mon frère.",
+            "Jusqu'à mon frère."
+          ],
+          "itemId": "en-fait"
+        },
+        {
+          "id": "b1-u01-l3-e26",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Regarder": "par la fenêtre",
+            "Avoir": "peur du noir",
+            "Appeler": "la police"
+          },
+          "itemId": "le-noir"
+        },
+        {
+          "id": "b1-u01-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "What did she decide?",
+          "french": "Finalement, j'ai décidé d'appeler la police.",
+          "answer": "To call the police",
+          "options": [
+            "To go home",
+            "To call the police",
+            "To open the door"
+          ],
+          "itemId": "jai-decide",
+          "audio": "assets/audio/b1/u01/finalement_jai_decide_dappeler_la_police.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Un voleur",
+            "La police",
+            "Un voisin",
+            "Doucement"
+          ],
+          "answer": "Doucement",
+          "why": "The others are people.",
+          "itemId": "un-voleur"
+        },
+        {
+          "id": "b1-u01-l3-e29",
+          "type": "multipleChoice",
+          "prompt": "Your friend is driving much too fast. What do you say?",
+          "answer": "Doucement !",
+          "options": [
+            "Doucement !",
+            "En fait !",
+            "Bravo !"
+          ],
+          "itemId": "doucement"
+        },
+        {
+          "id": "b1-u01-l3-e30",
+          "type": "listenAndChoose",
+          "prompt": "How did the thief get in?",
+          "french": "Le voleur est entré par la fenêtre de la cuisine.",
+          "answer": "Through a window",
+          "options": [
+            "Through a window",
+            "Through the garden",
+            "Through the door"
+          ],
+          "itemId": "la-fenetre",
+          "audio": "assets/audio/b1/u01/le_voleur_est_entre_par_la_fenetre_de_la_cuisine.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e31",
+          "type": "fillGap",
+          "prompt": "J'ai ___ peur quand la lumière s'est éteinte.",
+          "answer": "eu",
+          "options": [
+            "été",
+            "fait",
+            "eu"
+          ],
+          "itemId": "jai-eu-peur"
+        },
+        {
+          "id": "b1-u01-l3-e32",
+          "type": "buildSentence",
+          "english": "I realised that the window was open.",
+          "tiles": [
+            "la",
+            "me",
+            "était",
+            "compte",
+            "rendu",
+            "je",
+            "ouverte",
+            "que",
+            "fenêtre",
+            "suis"
+          ],
+          "answer": "Je me suis rendu compte que la fenêtre était ouverte.",
+          "itemId": "je-me-suis-rendu-compte"
+        },
+        {
+          "id": "b1-u01-l3-e33",
+          "type": "fixTheMistake",
+          "wrong": "J'ai décidé à partir demain.",
+          "answer": "J'ai décidé de partir demain.",
+          "options": [
+            "de",
+            "pour",
+            "en"
+          ],
+          "why": "Décider de, then a whole verb.",
+          "itemId": "jai-decide"
+        },
+        {
+          "id": "b1-u01-l3-e34",
+          "type": "fillGap",
+          "prompt": "Elle s'est ___ sous la table.",
+          "answer": "cachée",
+          "options": [
+            "cacher",
+            "cachée",
+            "caché"
+          ],
+          "itemId": "se-cacher"
+        },
+        {
+          "id": "b1-u01-l3-e35",
+          "type": "translate",
+          "english": "Actually, it was the neighbour.",
+          "answer": "En fait, c'était le voisin.",
+          "alsoCorrect": [
+            "En fait, c'était la voisine."
+          ],
+          "itemId": "en-fait"
+        },
+        {
+          "id": "b1-u01-l3-e36",
+          "type": "buildSentence",
+          "english": "We called the police, but the thief was already far away. (casual)",
+          "tiles": [
+            "on",
+            "était",
+            "mais",
+            "appelé",
+            "voleur",
+            "police",
+            "le",
+            "a",
+            "déjà",
+            "la",
+            "loin"
+          ],
+          "answer": "On a appelé la police, mais le voleur était déjà loin.",
+          "itemId": "un-voleur"
+        },
+        {
+          "id": "b1-u01-l3-e37",
+          "type": "fixTheMistake",
+          "wrong": "La police arrivent dans dix minutes.",
+          "answer": "La police arrive dans dix minutes.",
+          "options": [
+            "arrives",
+            "arrive",
+            "arriver"
+          ],
+          "why": "La police is one thing in French: elle arrive.",
+          "itemId": "la-police"
+        },
+        {
+          "id": "b1-u01-l3-e38",
+          "type": "fillGap",
+          "prompt": "Parle plus ___, le bébé dort.",
+          "answer": "doucement",
+          "options": [
+            "doucement",
+            "fort",
+            "vite"
+          ],
+          "itemId": "doucement"
+        },
+        {
+          "id": "b1-u01-l3-e39",
+          "type": "buildSentence",
+          "english": "When I was little, I was afraid of the dark.",
+          "tiles": [
+            "j'avais",
+            "noir",
+            "petit",
+            "j'étais",
+            "peur",
+            "du",
+            "quand"
+          ],
+          "answer": "Quand j'étais petit, j'avais peur du noir.",
+          "alsoCorrect": [
+            "J'avais peur du noir quand j'étais petit."
+          ],
+          "itemId": "le-noir"
+        },
+        {
+          "id": "b1-u01-l3-e40",
+          "type": "translate",
+          "english": "He looked out of the window.",
+          "answer": "Il a regardé par la fenêtre.",
+          "itemId": "la-fenetre"
+        },
+        {
+          "id": "b1-u01-l3-e41",
+          "type": "dictation",
+          "answer": "J'ai eu très peur, en fait.",
+          "itemId": "jai-eu-peur",
+          "audio": "assets/audio/b1/u01/jai_eu_tres_peur_en_fait.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me suis caché derrière la porte.",
+          "itemId": "se-cacher",
+          "audio": "assets/audio/b1/u01/je_me_suis_cache_derriere_la_porte.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e43",
+          "type": "sayIt",
+          "english": "I got scared.",
+          "answer": "J'ai eu peur.",
+          "itemId": "jai-eu-peur"
+        },
+        {
+          "id": "b1-u01-l3-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On a appelé la police tout de suite.",
+          "itemId": "la-police",
+          "audio": "assets/audio/b1/u01/on_a_appele_la_police_tout_de_suite.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e45",
+          "type": "sayIt",
+          "english": "I decided to leave.",
+          "answer": "J'ai décidé de partir.",
+          "itemId": "jai-decide"
+        },
+        {
+          "id": "b1-u01-l3-e46",
+          "type": "sayIt",
+          "english": "There's someone at the window!",
+          "answer": "Il y a quelqu'un à la fenêtre !",
+          "itemId": "la-fenetre"
+        },
+        {
+          "id": "b1-u01-l3-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me suis rendu compte que c'était un voleur.",
+          "itemId": "un-voleur",
+          "audio": "assets/audio/b1/u01/je_me_suis_rendu_compte_que_cetait_un_voleur.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e48",
+          "type": "sayIt",
+          "english": "Actually, it was the cat.",
+          "answer": "En fait, c'était le chat.",
+          "itemId": "en-fait"
+        },
+        {
+          "id": "b1-u01-l3-e49",
+          "type": "sayIt",
+          "english": "Tell a moment when you were scared: the scene, the event, and what it was in the end.",
+          "answer": "Il faisait… Soudain… En fait…",
+          "itemId": "le-noir"
+        },
+        {
+          "id": "b1-u01-l3-e50",
+          "type": "dictation",
+          "answer": "Il a fermé la porte doucement dans le noir.",
+          "itemId": "doucement",
+          "audio": "assets/audio/b1/u01/il_a_ferme_la_porte_doucement_dans_le_noir.mp3"
+        },
+        {
+          "id": "b1-u01-l3-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Il ne s'est pas rendu compte qu'il était tard.\" What does it mean?",
+          "answer": "He didn't notice the time",
+          "options": [
+            "He didn't notice the time",
+            "He knew it was late",
+            "He wasn't late"
+          ],
+          "itemId": "je-me-suis-rendu-compte"
+        },
+        {
+          "id": "b1-u01-l3-e52",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai eu peur": "I got scared",
+            "J'ai décidé de…": "I decided to…",
+            "Un voleur": "A thief",
+            "La fenêtre": "The window",
+            "Se cacher": "To hide",
+            "Doucement": "Quietly",
+            "Le noir": "The dark",
+            "En fait": "Actually"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-l4",
+      "title": "No way!",
+      "topic": "Listening and reacting",
+      "outcome": "You can react to a story and give it a good ending.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "incroyable",
+          "type": "word",
+          "french": "Incroyable !",
+          "english": "Unbelievable!",
+          "pronunciation": "an-krwah-YABL",
+          "audio": "assets/audio/b1/u01/incroyable.mp3",
+          "note": "From croire, to believe. For good and for bad.",
+          "exampleFrench": "Quelle histoire incroyable !",
+          "exampleEnglish": "What an unbelievable story!"
+        },
+        {
+          "id": "cest-pas-vrai",
+          "type": "phrase",
+          "french": "C'est pas vrai !",
+          "english": "No way! / You're kidding!",
+          "pronunciation": "say pah VREH",
+          "audio": "assets/audio/b1/u01/cest_pas_vrai.mp3",
+          "note": "You don't think the person is lying. It's just surprise.",
+          "exampleFrench": "Tu as gagné ? C'est pas vrai !",
+          "exampleEnglish": "You won? No way!"
+        },
+        {
+          "id": "et-alors",
+          "type": "phrase",
+          "french": "Et alors ?",
+          "english": "And then?",
+          "pronunciation": "ay a-LOR",
+          "audio": "assets/audio/b1/u01/et_alors.mp3",
+          "note": "Said with interest, it means \"go on\". Said coldly, it means \"so what?\"",
+          "exampleFrench": "Il a ouvert la porte. Et alors ?",
+          "exampleEnglish": "He opened the door. And then?"
+        },
+        {
+          "id": "quelle-chance",
+          "type": "phrase",
+          "french": "Quelle chance !",
+          "english": "How lucky!",
+          "pronunciation": "kel SHAHNSS",
+          "audio": "assets/audio/b1/u01/quelle_chance.mp3",
+          "note": "La chance is luck. Bad luck is la malchance, or pas de chance.",
+          "exampleFrench": "Tu as retrouvé ton sac ? Quelle chance !",
+          "exampleEnglish": "You found your bag? How lucky!"
+        },
+        {
+          "id": "le-pauvre",
+          "type": "phrase",
+          "french": "Le pauvre !",
+          "english": "Poor thing! / Poor him!",
+          "pronunciation": "luh POH-vruh",
+          "audio": "assets/audio/b1/u01/le_pauvre.mp3",
+          "note": "For a woman: la pauvre ! You also say mon pauvre to a friend.",
+          "exampleFrench": "Il est à l'hôpital ? Le pauvre !",
+          "exampleEnglish": "He's in hospital? Poor thing!"
+        },
+        {
+          "id": "finalement",
+          "type": "word",
+          "french": "Finalement",
+          "english": "In the end",
+          "pronunciation": "fee-nal-MAHN",
+          "audio": "assets/audio/b1/u01/finalement.mp3",
+          "note": "For how things turned out after all.",
+          "exampleFrench": "Finalement, tout s'est bien passé.",
+          "exampleEnglish": "In the end, everything went well."
+        },
+        {
+          "id": "un-accident",
+          "type": "word",
+          "french": "Un accident",
+          "english": "An accident",
+          "pronunciation": "uhn nak-see-DAHN",
+          "audio": "assets/audio/b1/u01/un_accident.mp3",
+          "note": "The two c's sound like \"ks\".",
+          "exampleFrench": "J'ai vu un accident ce matin.",
+          "exampleEnglish": "I saw an accident this morning."
+        },
+        {
+          "id": "blesse",
+          "type": "word",
+          "french": "Blessé",
+          "english": "Injured / Hurt",
+          "pronunciation": "bleh-SAY",
+          "audio": "assets/audio/b1/u01/blesse.mp3",
+          "note": "Not \"blessed\"! As a noun: un blessé, an injured person.",
+          "exampleFrench": "Personne n'est blessé.",
+          "exampleEnglish": "Nobody is hurt."
+        },
+        {
+          "id": "on-a-ri",
+          "type": "grammar",
+          "french": "On a ri",
+          "english": "We laughed",
+          "verb": "rire",
+          "pronunciation": "ohn ah REE",
+          "audio": "assets/audio/b1/u01/on_a_ri.mp3",
+          "note": "From rire. Il a ri, on a ri. To smile is sourire.",
+          "exampleFrench": "On a ri pendant une heure.",
+          "exampleEnglish": "We laughed for an hour."
+        },
+        {
+          "id": "donc",
+          "type": "word",
+          "french": "Donc",
+          "english": "So / Therefore",
+          "pronunciation": "dohnk",
+          "audio": "assets/audio/b1/u01/donc.mp3",
+          "note": "You hear the c when it starts a sentence or stands before a vowel.",
+          "exampleFrench": "Il pleuvait, donc on est rentrés.",
+          "exampleEnglish": "It was raining, so we went home."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u01-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai eu peur": "I got scared",
+            "Un voleur": "A thief",
+            "Se cacher": "To hide",
+            "En fait": "Actually",
+            "Doucement": "Quietly",
+            "J'ai entendu": "I heard"
+          }
+        },
+        {
+          "id": "b1-u01-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What was it in the end?",
+          "french": "On a eu peur, mais en fait, c'était le vent.",
+          "answer": "The wind",
+          "options": [
+            "The neighbour",
+            "The wind",
+            "A thief"
+          ],
+          "itemId": "en-fait",
+          "audio": "assets/audio/b1/u01/on_a_eu_peur_mais_en_fait_cetait_le_vent.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je me suis rendu compte ___ j'avais oublié mon passeport.",
+          "answer": "que",
+          "options": [
+            "qui",
+            "que",
+            "de"
+          ],
+          "itemId": "je-me-suis-rendu-compte"
+        },
+        {
+          "id": "b1-u01-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you tell a friend you met a film star on the bus. \"C'est pas vrai !\" What does your friend feel?",
+          "answer": "Surprise",
+          "options": [
+            "Anger",
+            "Sadness",
+            "Surprise"
+          ],
+          "itemId": "cest-pas-vrai"
+        },
+        {
+          "id": "b1-u01-l4-e5",
+          "type": "wordCard",
+          "itemId": "incroyable"
+        },
+        {
+          "id": "b1-u01-l4-e6",
+          "type": "shadowing",
+          "french": "Incroyable !",
+          "itemId": "incroyable",
+          "audio": "assets/audio/b1/u01/incroyable.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e7",
+          "type": "wordCard",
+          "itemId": "cest-pas-vrai"
+        },
+        {
+          "id": "b1-u01-l4-e8",
+          "type": "wordCard",
+          "itemId": "et-alors"
+        },
+        {
+          "id": "b1-u01-l4-e9",
+          "type": "shadowing",
+          "french": "Et alors ?",
+          "itemId": "et-alors",
+          "audio": "assets/audio/b1/u01/et_alors.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e10",
+          "type": "wordCard",
+          "itemId": "quelle-chance"
+        },
+        {
+          "id": "b1-u01-l4-e11",
+          "type": "wordCard",
+          "itemId": "le-pauvre"
+        },
+        {
+          "id": "b1-u01-l4-e12",
+          "type": "shadowing",
+          "french": "Le pauvre !",
+          "itemId": "le-pauvre",
+          "audio": "assets/audio/b1/u01/le_pauvre.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e13",
+          "type": "wordCard",
+          "itemId": "finalement"
+        },
+        {
+          "id": "b1-u01-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-accident"
+        },
+        {
+          "id": "b1-u01-l4-e15",
+          "type": "shadowing",
+          "french": "Un accident",
+          "itemId": "un-accident",
+          "audio": "assets/audio/b1/u01/un_accident.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e16",
+          "type": "wordCard",
+          "itemId": "blesse"
+        },
+        {
+          "id": "b1-u01-l4-e17",
+          "type": "wordCard",
+          "itemId": "on-a-ri"
+        },
+        {
+          "id": "b1-u01-l4-e18",
+          "type": "shadowing",
+          "french": "On a ri",
+          "itemId": "on-a-ri",
+          "audio": "assets/audio/b1/u01/on_a_ri.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e19",
+          "type": "wordCard",
+          "itemId": "donc"
+        },
+        {
+          "id": "b1-u01-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Was anyone hurt?",
+          "french": "Il y a eu un accident, mais personne n'est blessé.",
+          "answer": "No",
+          "options": [
+            "Yes, several",
+            "Yes, one person",
+            "No"
+          ],
+          "itemId": "blesse",
+          "audio": "assets/audio/b1/u01/il_y_a_eu_un_accident_mais_personne_nest_blesse.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Incroyable !": "Unbelievable!",
+            "Quelle chance !": "How lucky!",
+            "Finalement": "In the end",
+            "C'est pas vrai !": "No way!",
+            "Donc": "So"
+          }
+        },
+        {
+          "id": "b1-u01-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Your friend broke a leg on the first day of the holidays. What do you say?",
+          "answer": "Le pauvre !",
+          "options": [
+            "Le pauvre !",
+            "Félicitations !",
+            "Quelle chance !"
+          ],
+          "itemId": "le-pauvre"
+        },
+        {
+          "id": "b1-u01-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she want?",
+          "french": "Il y avait un homme devant la porte. Et alors ?",
+          "answer": "The rest of the story",
+          "options": [
+            "The man's name",
+            "The rest of the story",
+            "A shorter story"
+          ],
+          "itemId": "et-alors",
+          "audio": "assets/audio/b1/u01/il_y_avait_un_homme_devant_la_porte_et_alors.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You lost your wallet, and someone brought it back with all the money. What do people say?",
+          "answer": "Quelle chance !",
+          "options": [
+            "Et alors ?",
+            "Quelle chance !",
+            "Le pauvre !"
+          ],
+          "itemId": "quelle-chance"
+        },
+        {
+          "id": "b1-u01-l4-e25",
+          "type": "match",
+          "prompt": "Match what happened to the reaction.",
+          "pairs": {
+            "J'ai perdu mon travail.": "Ma pauvre !",
+            "J'ai gagné mille euros !": "Quelle chance !",
+            "J'ai rencontré le président.": "C'est pas vrai !"
+          },
+          "itemId": "cest-pas-vrai"
+        },
+        {
+          "id": "b1-u01-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "How was the evening?",
+          "french": "On a mangé, on a parlé et on a beaucoup ri.",
+          "answer": "Fun",
+          "options": [
+            "Sad",
+            "Boring",
+            "Fun"
+          ],
+          "itemId": "on-a-ri",
+          "audio": "assets/audio/b1/u01/on_a_mange_on_a_parle_et_on_a_beaucoup_ri.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Quelle chance !",
+            "Incroyable !",
+            "Le pauvre !",
+            "Un accident"
+          ],
+          "answer": "Un accident",
+          "why": "The others are reactions.",
+          "itemId": "incroyable"
+        },
+        {
+          "id": "b1-u01-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il était malade, donc il est resté au lit.\" Why did he stay in bed?",
+          "answer": "He was ill",
+          "options": [
+            "He was lazy",
+            "It was late",
+            "He was ill"
+          ],
+          "itemId": "donc"
+        },
+        {
+          "id": "b1-u01-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Did they go out?",
+          "french": "On voulait sortir, mais finalement, on est restés à la maison.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "finalement",
+          "audio": "assets/audio/b1/u01/on_voulait_sortir_mais_finalement_on_est_restes_a_la_maison.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'ai raté le train, ___ je suis venu en voiture.",
+          "answer": "donc",
+          "options": [
+            "donc",
+            "parce que",
+            "mais"
+          ],
+          "itemId": "donc"
+        },
+        {
+          "id": "b1-u01-l4-e31",
+          "type": "buildSentence",
+          "english": "In the end, everything went well.",
+          "tiles": [
+            "finalement",
+            "tout",
+            "s'est",
+            "passé",
+            "bien"
+          ],
+          "answer": "Finalement, tout s'est bien passé.",
+          "alsoCorrect": [
+            "Tout s'est bien passé, finalement."
+          ],
+          "itemId": "finalement"
+        },
+        {
+          "id": "b1-u01-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Trois personnes sont blessé.",
+          "answer": "Trois personnes sont blessées.",
+          "options": [
+            "blesser",
+            "blessées",
+            "blessée"
+          ],
+          "why": "Several people, and personne is feminine: blessées.",
+          "itemId": "blesse"
+        },
+        {
+          "id": "b1-u01-l4-e33",
+          "type": "fillGap",
+          "prompt": "Il a eu un ___ avec sa voiture, mais ça va.",
+          "answer": "accident",
+          "options": [
+            "voleur",
+            "noir",
+            "accident"
+          ],
+          "itemId": "un-accident"
+        },
+        {
+          "id": "b1-u01-l4-e34",
+          "type": "translate",
+          "english": "How lucky!",
+          "answer": "Quelle chance !",
+          "itemId": "quelle-chance"
+        },
+        {
+          "id": "b1-u01-l4-e35",
+          "type": "buildSentence",
+          "english": "It's an unbelievable story, but it's true.",
+          "tiles": [
+            "une",
+            "c'est",
+            "vrai",
+            "mais",
+            "histoire",
+            "incroyable",
+            "c'est"
+          ],
+          "answer": "C'est une histoire incroyable, mais c'est vrai.",
+          "itemId": "incroyable"
+        },
+        {
+          "id": "b1-u01-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "On a rit toute la soirée.",
+          "answer": "On a ri toute la soirée.",
+          "options": [
+            "ri",
+            "rire",
+            "rient"
+          ],
+          "why": "After avoir, use the past form: ri, with no t.",
+          "itemId": "on-a-ri"
+        },
+        {
+          "id": "b1-u01-l4-e37",
+          "type": "fillGap",
+          "prompt": "Ta sœur est encore malade ? La ___ !",
+          "answer": "pauvre",
+          "options": [
+            "vide",
+            "pauvre",
+            "chance"
+          ],
+          "itemId": "le-pauvre"
+        },
+        {
+          "id": "b1-u01-l4-e38",
+          "type": "buildSentence",
+          "english": "He opened the box. And then?",
+          "tiles": [
+            "et",
+            "a",
+            "boîte",
+            "alors",
+            "ouvert",
+            "il",
+            "la"
+          ],
+          "answer": "Il a ouvert la boîte. Et alors ?",
+          "itemId": "et-alors"
+        },
+        {
+          "id": "b1-u01-l4-e39",
+          "type": "translate",
+          "english": "There was an accident in front of the school.",
+          "answer": "Il y a eu un accident devant l'école.",
+          "alsoCorrect": [
+            "Il y avait un accident devant l'école."
+          ],
+          "itemId": "un-accident"
+        },
+        {
+          "id": "b1-u01-l4-e40",
+          "type": "dictation",
+          "answer": "Il pleuvait, donc on a pris un taxi.",
+          "itemId": "donc",
+          "audio": "assets/audio/b1/u01/il_pleuvait_donc_on_a_pris_un_taxi.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est pas vrai ! Raconte !",
+          "itemId": "cest-pas-vrai",
+          "audio": "assets/audio/b1/u01/cest_pas_vrai_raconte.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e42",
+          "type": "sayIt",
+          "english": "And then?",
+          "answer": "Et alors ?",
+          "alsoCorrect": [
+            "Et après ?"
+          ],
+          "itemId": "et-alors"
+        },
+        {
+          "id": "b1-u01-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le pauvre, il a eu un accident.",
+          "itemId": "le-pauvre",
+          "audio": "assets/audio/b1/u01/le_pauvre_il_a_eu_un_accident.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e44",
+          "type": "sayIt",
+          "english": "Unbelievable!",
+          "answer": "Incroyable !",
+          "alsoCorrect": [
+            "C'est incroyable !"
+          ],
+          "itemId": "incroyable"
+        },
+        {
+          "id": "b1-u01-l4-e45",
+          "type": "sayIt",
+          "english": "We laughed a lot. (casual)",
+          "answer": "On a beaucoup ri.",
+          "alsoCorrect": [
+            "On a bien ri."
+          ],
+          "itemId": "on-a-ri"
+        },
+        {
+          "id": "b1-u01-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Finalement, personne n'était blessé.",
+          "itemId": "blesse",
+          "audio": "assets/audio/b1/u01/finalement_personne_netait_blesse.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e47",
+          "type": "sayIt",
+          "english": "In the end, I stayed.",
+          "answer": "Finalement, je suis resté.",
+          "alsoCorrect": [
+            "Finalement, je suis restée."
+          ],
+          "itemId": "finalement"
+        },
+        {
+          "id": "b1-u01-l4-e48",
+          "type": "sayIt",
+          "english": "Your friend found an old photo of you on the internet. React!",
+          "answer": "C'est pas vrai ! …",
+          "itemId": "cest-pas-vrai"
+        },
+        {
+          "id": "b1-u01-l4-e49",
+          "type": "dictation",
+          "answer": "Quelle chance, tu n'es pas blessé !",
+          "itemId": "quelle-chance",
+          "audio": "assets/audio/b1/u01/quelle_chance_tu_nes_pas_blesse.mp3"
+        },
+        {
+          "id": "b1-u01-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai raté mon examen. — Et alors ?\" said with a cold voice. What does it mean here?",
+          "answer": "So what?",
+          "options": [
+            "Tell me more",
+            "Poor you",
+            "So what?"
+          ],
+          "itemId": "et-alors"
+        },
+        {
+          "id": "b1-u01-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Incroyable !": "Unbelievable!",
+            "C'est pas vrai !": "No way!",
+            "Et alors ?": "And then?",
+            "Quelle chance !": "How lucky!",
+            "Finalement": "In the end",
+            "Un accident": "An accident",
+            "Blessé": "Injured",
+            "Donc": "So"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-l5",
+      "title": "You won't believe it",
+      "outcome": "You can tell a whole story, from the scene to the ending.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u01-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Soudain": "Suddenly",
+            "Pendant que": "While",
+            "Dès que": "As soon as",
+            "Jusqu'à": "Until, as far as",
+            "Presque": "Almost",
+            "Finalement": "In the end",
+            "Donc": "So",
+            "En fait": "Actually"
+          }
+        },
+        {
+          "id": "b1-u01-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Chloé wants a story. What does she ask first?",
+          "french": "Ça s'est passé où ?",
+          "answer": "Where it happened",
+          "options": [
+            "Who was there",
+            "When it happened",
+            "Where it happened"
+          ],
+          "itemId": "ca-sest-passe",
+          "audio": "assets/audio/b1/u01/ca_sest_passe_ou.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e3",
+          "type": "buildSentence",
+          "english": "It was raining, and the street was empty.",
+          "tiles": [
+            "vide",
+            "rue",
+            "pleuvait",
+            "la",
+            "et",
+            "était",
+            "il"
+          ],
+          "answer": "Il pleuvait, et la rue était vide.",
+          "alsoCorrect": [
+            "La rue était vide, et il pleuvait."
+          ],
+          "itemId": "il-pleuvait"
+        },
+        {
+          "id": "b1-u01-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Je marchais quand il a tombé tout à coup.",
+          "answer": "Je marchais quand il est tombé tout à coup.",
+          "options": [
+            "est",
+            "es",
+            "va"
+          ],
+          "why": "Tomber uses être in the past: il est tombé.",
+          "itemId": "jai-entendu"
+        },
+        {
+          "id": "b1-u01-l5-e5",
+          "type": "fillGap",
+          "prompt": "J'étais en ___ de rentrer chez moi.",
+          "answer": "train",
+          "options": [
+            "cours",
+            "train",
+            "fait"
+          ],
+          "itemId": "en-train-de"
+        },
+        {
+          "id": "b1-u01-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She says \"C'est pas vrai !\" What should you do?",
+          "answer": "Go on with the story",
+          "options": [
+            "Go on with the story",
+            "Say sorry",
+            "Prove it"
+          ],
+          "itemId": "cest-pas-vrai"
+        },
+        {
+          "id": "b1-u01-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai couru": "I ran",
+            "J'ai entendu": "I heard",
+            "J'ai décidé de…": "I decided to…",
+            "Je viens de…": "I have just…",
+            "Je venais de…": "I had just…",
+            "Se cacher": "To hide",
+            "Crier": "To shout"
+          }
+        },
+        {
+          "id": "b1-u01-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What was he doing when the thief came in?",
+          "french": "J'étais en train de me doucher quand le voleur est entré.",
+          "answer": "Having a shower",
+          "options": [
+            "Sleeping",
+            "Having a shower",
+            "Watching TV"
+          ],
+          "itemId": "un-voleur",
+          "audio": "assets/audio/b1/u01/jetais_en_train_de_me_doucher_quand_le_voleur_est_entre.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e9",
+          "type": "fillGap",
+          "prompt": "J'___ appeler la police quand j'ai vu le chat.",
+          "answer": "allais",
+          "options": [
+            "irai",
+            "étais",
+            "allais"
+          ],
+          "itemId": "jallais"
+        },
+        {
+          "id": "b1-u01-l5-e10",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Pendant que je dormais,": "il a neigé.",
+            "Dès qu'il m'a vu,": "il a couru.",
+            "Au moment où je sortais,": "le téléphone a sonné."
+          },
+          "itemId": "au-moment-ou"
+        },
+        {
+          "id": "b1-u01-l5-e11",
+          "type": "buildSentence",
+          "english": "I had just closed the window when someone shouted.",
+          "tiles": [
+            "venais",
+            "quelqu'un",
+            "fermer",
+            "je",
+            "de",
+            "a",
+            "quand",
+            "crié",
+            "la",
+            "fenêtre"
+          ],
+          "answer": "Je venais de fermer la fenêtre quand quelqu'un a crié.",
+          "alsoCorrect": [
+            "Quand quelqu'un a crié, je venais de fermer la fenêtre."
+          ],
+          "itemId": "je-venais-de"
+        },
+        {
+          "id": "b1-u01-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Je me suis rendu compte de j'étais seul.",
+          "answer": "Je me suis rendu compte que j'étais seul.",
+          "options": [
+            "que",
+            "où",
+            "qui"
+          ],
+          "why": "Before a whole sentence, use que.",
+          "itemId": "je-me-suis-rendu-compte"
+        },
+        {
+          "id": "b1-u01-l5-e13",
+          "type": "translate",
+          "english": "I hid in the dark.",
+          "answer": "Je me suis caché dans le noir.",
+          "alsoCorrect": [
+            "Je me suis cachée dans le noir."
+          ],
+          "itemId": "le-noir"
+        },
+        {
+          "id": "b1-u01-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What happened in the end?",
+          "french": "Finalement, la police a trouvé mon sac dans le jardin.",
+          "answer": "The bag was found",
+          "options": [
+            "Nothing was found",
+            "The bag was found",
+            "The thief was found"
+          ],
+          "itemId": "la-police",
+          "audio": "assets/audio/b1/u01/finalement_la_police_a_trouve_mon_sac_dans_le_jardin.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Le bébé pleurait.\" What could you hear?",
+          "answer": "A baby crying",
+          "options": [
+            "A baby crying",
+            "A baby laughing",
+            "A baby shouting for joy"
+          ],
+          "itemId": "pleurer"
+        },
+        {
+          "id": "b1-u01-l5-e16",
+          "type": "fillGap",
+          "prompt": "Dès ___ je suis arrivé, j'ai fermé la porte.",
+          "answer": "que",
+          "options": [
+            "quand",
+            "où",
+            "que"
+          ],
+          "itemId": "des-que"
+        },
+        {
+          "id": "b1-u01-l5-e17",
+          "type": "buildSentence",
+          "english": "I decided to open the door gently.",
+          "tiles": [
+            "d'ouvrir",
+            "la",
+            "doucement",
+            "décidé",
+            "j'ai",
+            "porte"
+          ],
+          "answer": "J'ai décidé d'ouvrir la porte doucement.",
+          "alsoCorrect": [
+            "J'ai décidé d'ouvrir doucement la porte."
+          ],
+          "itemId": "jai-decide"
+        },
+        {
+          "id": "b1-u01-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Vide": "plein",
+            "Pleurer": "rire",
+            "Doucement": "fort",
+            "Vrai": "faux"
+          },
+          "itemId": "vide"
+        },
+        {
+          "id": "b1-u01-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il y a eu une accident hier.",
+          "answer": "Il y a eu un accident hier.",
+          "options": [
+            "un",
+            "des",
+            "le"
+          ],
+          "why": "Accident is masculine: un accident.",
+          "itemId": "un-accident"
+        },
+        {
+          "id": "b1-u01-l5-e20",
+          "type": "translate",
+          "english": "It was strange.",
+          "answer": "C'était bizarre.",
+          "alsoCorrect": [
+            "C'était étrange."
+          ],
+          "itemId": "bizarre"
+        },
+        {
+          "id": "b1-u01-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How did everyone react?",
+          "french": "Tout le monde a ri, et moi aussi, finalement.",
+          "answer": "They laughed",
+          "options": [
+            "They laughed",
+            "They cried",
+            "They shouted"
+          ],
+          "itemId": "on-a-ri",
+          "audio": "assets/audio/b1/u01/tout_le_monde_a_ri_et_moi_aussi_finalement.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e22",
+          "type": "match",
+          "prompt": "Match the story to the reaction.",
+          "pairs": {
+            "Mon chat est tombé du toit, mais il va bien.": "Quelle chance !",
+            "Mon frère s'est blessé.": "Le pauvre !",
+            "Alors, j'ai ouvert la porte…": "Et alors ?"
+          },
+          "itemId": "et-alors"
+        },
+        {
+          "id": "b1-u01-l5-e23",
+          "type": "fillGap",
+          "prompt": "Il est tombé, mais il n'est pas ___.",
+          "answer": "blessé",
+          "options": [
+            "vide",
+            "blessé",
+            "blessée"
+          ],
+          "itemId": "blesse"
+        },
+        {
+          "id": "b1-u01-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Soudain",
+            "La fenêtre",
+            "Dès que",
+            "Tout à coup"
+          ],
+          "answer": "La fenêtre",
+          "why": "The others tell you when.",
+          "itemId": "la-fenetre"
+        },
+        {
+          "id": "b1-u01-l5-e25",
+          "type": "buildSentence",
+          "english": "He ran until morning.",
+          "tiles": [
+            "couru",
+            "jusqu'au",
+            "a",
+            "il",
+            "matin"
+          ],
+          "answer": "Il a couru jusqu'au matin.",
+          "itemId": "jusqua"
+        },
+        {
+          "id": "b1-u01-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Quelle chance !\" says Chloé. How does your story end?",
+          "answer": "Well",
+          "options": [
+            "Well",
+            "Badly"
+          ],
+          "itemId": "quelle-chance"
+        },
+        {
+          "id": "b1-u01-l5-e27",
+          "type": "dictation",
+          "answer": "Tout à coup, on a sonné à la porte.",
+          "itemId": "sonner",
+          "audio": "assets/audio/b1/u01/tout_a_coup_on_a_sonne_a_la_porte.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai eu peur, donc j'ai couru.",
+          "itemId": "jai-eu-peur",
+          "audio": "assets/audio/b1/u01/jai_eu_peur_donc_jai_couru.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e29",
+          "type": "sayIt",
+          "english": "All of a sudden, he shouted.",
+          "answer": "Tout à coup, il a crié.",
+          "alsoCorrect": [
+            "Soudain, il a crié."
+          ],
+          "itemId": "crier"
+        },
+        {
+          "id": "b1-u01-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une histoire incroyable.",
+          "itemId": "incroyable",
+          "audio": "assets/audio/b1/u01/cest_une_histoire_incroyable.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e31",
+          "type": "sayIt",
+          "english": "I've just seen Paul.",
+          "answer": "Je viens de voir Paul.",
+          "itemId": "je-viens-de"
+        },
+        {
+          "id": "b1-u01-l5-e32",
+          "type": "sayIt",
+          "english": "Poor him!",
+          "answer": "Le pauvre !",
+          "itemId": "le-pauvre"
+        },
+        {
+          "id": "b1-u01-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Pendant qu'on mangeait, il est parti.",
+          "itemId": "pendant-que",
+          "audio": "assets/audio/b1/u01/pendant_quon_mangeait_il_est_parti.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e34",
+          "type": "sayIt",
+          "english": "I've almost finished my story.",
+          "answer": "J'ai presque fini mon histoire.",
+          "alsoCorrect": [
+            "J'ai presque terminé mon histoire."
+          ],
+          "itemId": "presque"
+        },
+        {
+          "id": "b1-u01-l5-e35",
+          "type": "sayIt",
+          "english": "I ran to the car.",
+          "answer": "J'ai couru jusqu'à la voiture.",
+          "alsoCorrect": [
+            "J'ai couru à la voiture."
+          ],
+          "itemId": "jai-couru"
+        },
+        {
+          "id": "b1-u01-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Chloé your story: the scene, the event, the ending.",
+          "answer": "C'était… Soudain… Finalement…",
+          "itemId": "finalement"
+        },
+        {
+          "id": "b1-u01-l5-e37",
+          "type": "dictation",
+          "answer": "Il s'est caché, donc personne ne l'a vu.",
+          "itemId": "se-cacher",
+          "audio": "assets/audio/b1/u01/il_sest_cache_donc_personne_ne_la_vu.mp3"
+        },
+        {
+          "id": "b1-u01-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Chloé asks \"Et c'est vraiment vrai ?\" You smile. \"En fait…\" What comes next?",
+          "answer": "The truth",
+          "options": [
+            "The truth",
+            "The end of dinner",
+            "Another question"
+          ],
+          "itemId": "en-fait"
+        },
+        {
+          "id": "b1-u01-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "J'étais en train de…": "I was in the middle of…",
+            "J'allais…": "I was about to…",
+            "Au moment où": "Just when",
+            "Tout à coup": "All of a sudden",
+            "Incroyable !": "Unbelievable!",
+            "Bizarre": "Strange",
+            "Doucement": "Quietly",
+            "La fenêtre": "The window"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u01-rp",
+    "title": "You won't believe it",
+    "setting": "Dinner with friends. Someone asks for a true story, and everyone looks at you.",
+    "aiRole": "Chloé, a friend who interrupts all the time because she wants every detail",
+    "learnerGoal": "Tell a true or invented story: set the scene, say what happened, how you felt, and how it ended. Answer Chloé's questions on the way.",
+    "openingLine": "Allez, raconte-nous quelque chose d'incroyable ! Ça s'est passé où ?",
+    "targetPhrases": [
+      "C'était un soir d'hiver…",
+      "J'étais en train de…",
+      "Tout à coup, …",
+      "Je me suis rendu compte que…",
+      "Heureusement, …"
+    ],
+    "maxTurns": 8
+  }
+}
