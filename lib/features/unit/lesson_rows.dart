@@ -24,13 +24,15 @@ class CurrentLessonCard extends StatelessWidget {
   const CurrentLessonCard({
     super.key,
     required this.lesson,
-    required this.number,
+    required this.name,
     required this.run,
     required this.onPressed,
   });
 
   final Lesson lesson;
-  final int number;
+
+  /// "Lesson 2" or "Sound stop".
+  final String name;
   final LessonRun run;
   final VoidCallback onPressed;
 
@@ -42,7 +44,7 @@ class CurrentLessonCard extends StatelessWidget {
 
     return HeroCard(
       children: [
-        Text('Lesson $number · Now', style: onBlue(AppText.label)),
+        Text('$name · Now', style: onBlue(AppText.label)),
         const SizedBox(height: AppSpace.md),
         Text(lesson.title, style: onBlue(AppText.heading2)),
         Text(_size(lesson), style: onBlue(AppText.caption)),
@@ -81,6 +83,24 @@ class DoneLessonRow extends StatelessWidget {
         color: AppColors.primaryText,
         semanticLabel: 'Play again',
       ),
+      onTap: onTap,
+    );
+  }
+}
+
+/// A sound stop the learner went past, to do whenever they like.
+class OpenLessonRow extends StatelessWidget {
+  const OpenLessonRow({super.key, required this.lesson, required this.onTap});
+
+  final Lesson lesson;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return RowTile(
+      leading: const RowBadge(AppIcons.headphones),
+      title: lesson.title,
+      note: _size(lesson),
       onTap: onTap,
     );
   }
