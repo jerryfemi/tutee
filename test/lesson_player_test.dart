@@ -9,6 +9,7 @@ import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/feedback_panel.dart';
 import 'package:tutee/core/widgets/lesson_progress_bar.dart';
 import 'package:tutee/core/widgets/motion/hop.dart';
+import 'package:tutee/core/widgets/word_chip.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/features/lesson/lesson_screen.dart';
@@ -106,7 +107,7 @@ void main() {
 
     expect(find.text('You can greet anyone in French.'), findsOneWidget);
     expect(find.text('9'), findsOneWidget);
-    expect(find.text('+7'), findsOneWidget);
+    expect(find.byType(WordChip), findsNWidgets(6));
     final saved = await ProgressRepository().loadProgress();
     expect(saved.completedLessonIds, {_lessonId});
     expect(saved.lessonRuns, isEmpty);
