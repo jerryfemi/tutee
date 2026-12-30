@@ -54,7 +54,7 @@ void main() {
       )!;
       expect(started.isStarted, isTrue);
       expect(started.progress, 0.5);
-      expect(started.number, 2);
+      expect(started.name, 'lesson 2');
     });
   });
 

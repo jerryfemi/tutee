@@ -14,11 +14,15 @@ class WordPickTile extends StatelessWidget {
   const WordPickTile(
     this.word, {
     super.key,
+    this.audio,
     this.state = OptionTileState.idle,
     required this.onPressed,
   });
 
   final String word;
+
+  /// Its recording. Without one, the device's voice says it.
+  final String? audio;
   final OptionTileState state;
 
   /// Null once the question has been answered.
@@ -59,7 +63,7 @@ class WordPickTile extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 SpeakerButton(
-                  Sound.french(word),
+                  Sound.french(word, asset: audio),
                   label: 'Hear $word',
                   size: 20,
                   color: AppColors.primaryText,

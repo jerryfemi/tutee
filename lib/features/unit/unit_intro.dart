@@ -5,6 +5,7 @@ import '../../core/text/french_text.dart';
 import '../../core/widgets/lesson_progress_bar.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../data/models/models.dart';
+import '../../domain/course/lesson_name.dart';
 
 /// What a unit is about and how much of it is done, with Pompon standing on the
 /// bottom edge. For the soft blue part of its page.
@@ -16,7 +17,7 @@ class UnitIntro extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final lessons = unit.lessons.length;
+    final lessons = unit.numberedLessons.length;
     return Row(
       crossAxisAlignment: CrossAxisAlignment.end,
       children: [

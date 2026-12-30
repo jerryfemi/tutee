@@ -1,0 +1,78 @@
+import 'package:flutter/material.dart';
+
+import '../../../app/theme.dart';
+import '../../../core/icons/app_icons.dart';
+import '../../../core/services/sound.dart';
+import '../../../core/text/french_text.dart';
+import '../../../core/widgets/speaker_button.dart';
+import '../../../core/widgets/squishy_button.dart';
+
+/// Something new, big and out loud. For the blue part of a word or sound card.
+class BlueWord extends StatelessWidget {
+  const BlueWord({
+    super.key,
+    required this.tag,
+    required this.word,
+    required this.sound,
+    this.guide,
+  });
+
+  /// What it is, such as "New word · 1 of 9".
+  final String tag;
+  final String word;
+
+  /// A line under it: how it sounds, or where it is heard.
+  final String? guide;
+  final FrenchSound sound;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        const SizedBox(height: AppSpace.phoneGutter),
+        Container(
+          padding: const EdgeInsets.symmetric(
+            horizontal: AppSpace.lg,
+            vertical: AppSpace.xs,
+          ),
+          decoration: BoxDecoration(
+            color: AppColors.surface,
+            borderRadius: BorderRadius.circular(AppRadius.full),
+          ),
+          child: Text(
+            tag,
+            style: AppText.label.copyWith(color: AppColors.primaryText),
+          ),
+        ),
+        const SizedBox(height: AppSpace.sm),
+        // Long phrases shrink to one line instead of breaking.
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text.rich(
+            TextSpan(
+              text: word.withFrenchSpacing,
+              locale: const Locale('fr', 'FR'),
+            ),
+            style: AppText.bigWord.copyWith(color: AppColors.onPrimary),
+          ),
+        ),
+        if (guide case final guide?)
+          Text(
+            guide,
+            style: AppText.title.copyWith(color: AppColors.onPrimary),
+            textAlign: TextAlign.center,
+          ),
+        const SizedBox(height: AppSpace.xl),
+        ListenButton(sound, variant: SquishyVariant.onBlue, size: 88),
+        const SizedBox(height: AppSpace.sm),
+        SoundLink(
+          'Slower',
+          sound: sound.copyWith(slow: true),
+          icon: AppIcons.slower,
+          color: AppColors.onPrimary,
+        ),
+        const SizedBox(height: AppSpace.phoneGutter),
+      ],
+    );
+  }
+}

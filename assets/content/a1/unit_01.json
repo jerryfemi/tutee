@@ -1936,6 +1936,226 @@
       ]
     },
     {
+      "id": "a1-u01-s1",
+      "title": "The “on” in bonjour",
+      "kind": "sound",
+      "outcome": "You can tell “bon” from “beau”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u01-s1-e1",
+          "type": "soundCard",
+          "title": "on",
+          "french": "bon",
+          "steps": [
+            "Make your lips small and round, as if you were saying “oh”.",
+            "Let the sound come through your nose as well.",
+            "Stop before the n. Your tongue stays down, so you never say it.",
+            "To check, hold the sound and pinch your nose. If it changes, you have it."
+          ],
+          "audio": "assets/audio/a1/u01/bon.mp3"
+        },
+        {
+          "id": "a1-u01-s1-e2",
+          "type": "soundAlike",
+          "answer": "bon",
+          "options": [
+            {
+              "word": "bon",
+              "english": "good",
+              "french": "C'est bon.",
+              "audio": "assets/audio/a1/u01/cest_bon.mp3"
+            },
+            {
+              "word": "beau",
+              "english": "beautiful",
+              "french": "C'est beau.",
+              "audio": "assets/audio/a1/u01/cest_beau.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-e3",
+          "type": "soundAlike",
+          "answer": "pot",
+          "options": [
+            {
+              "word": "pont",
+              "english": "bridge",
+              "french": "C'est le pont.",
+              "audio": "assets/audio/a1/u01/cest_le_pont.mp3"
+            },
+            {
+              "word": "pot",
+              "english": "pot, jar",
+              "french": "C'est le pot.",
+              "audio": "assets/audio/a1/u01/cest_le_pot.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-e4",
+          "type": "soundAlike",
+          "answer": "long",
+          "options": [
+            {
+              "word": "long",
+              "english": "long",
+              "french": "C'est long.",
+              "audio": "assets/audio/a1/u01/cest_long.mp3"
+            },
+            {
+              "word": "l'eau",
+              "english": "the water",
+              "french": "C'est l'eau.",
+              "audio": "assets/audio/a1/u01/cest_leau.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "Your lips are round for “beau” and for “bon”. So what changes?",
+          "answer": "For “bon”, air goes through your nose too",
+          "options": ["For “bon”, air goes through your nose too", "For “bon”, you say a clear n at the end", "For “bon”, you smile"]
+        },
+        {
+          "id": "a1-u01-s1-e6",
+          "type": "soundAlike",
+          "answer": "beau",
+          "options": [
+            {
+              "word": "bon",
+              "english": "good",
+              "french": "C'est bon.",
+              "audio": "assets/audio/a1/u01/cest_bon.mp3"
+            },
+            {
+              "word": "beau",
+              "english": "beautiful",
+              "french": "C'est beau.",
+              "audio": "assets/audio/a1/u01/cest_beau.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-e7",
+          "type": "soundAlike",
+          "answer": "don",
+          "options": [
+            {
+              "word": "don",
+              "english": "gift",
+              "french": "Le don",
+              "audio": "assets/audio/a1/u01/le_don.mp3"
+            },
+            {
+              "word": "dos",
+              "english": "back (of the body)",
+              "french": "Le dos",
+              "audio": "assets/audio/a1/u01/le_dos.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-e8",
+          "type": "fillGap",
+          "prompt": "b___jour",
+          "answer": "on",
+          "options": ["on", "an", "in"],
+          "itemId": "bonjour"
+        },
+        {
+          "id": "a1-u01-s1-e9",
+          "type": "oddOneOut",
+          "options": ["Bonjour", "Bonsoir", "Bonne nuit", "Ils sont"],
+          "answer": "Bonne nuit",
+          "why": "In “bonne” you do hear the n. The others have the “on” sound."
+        },
+        {
+          "id": "a1-u01-s1-e10",
+          "type": "fillGap",
+          "prompt": "ils s___t",
+          "answer": "on",
+          "options": ["on", "o", "an"],
+          "itemId": "ils-sont"
+        },
+        {
+          "id": "a1-u01-s1-e11",
+          "type": "multipleChoice",
+          "prompt": "Which one starts with the sound of “bon”?",
+          "answer": "Bonsoir",
+          "options": ["Au revoir", "Bonsoir", "Salut"],
+          "itemId": "bonsoir"
+        },
+        {
+          "id": "a1-u01-s1-e12",
+          "type": "shadowing",
+          "french": "C'est beau.",
+          "hint": "Is it a plain “oh”?",
+          "audio": "assets/audio/a1/u01/cest_beau.mp3"
+        },
+        {
+          "id": "a1-u01-s1-e13",
+          "type": "shadowing",
+          "french": "C'est bon.",
+          "hint": "Does yours stop before the n?",
+          "audio": "assets/audio/a1/u01/cest_bon.mp3"
+        },
+        {
+          "id": "a1-u01-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le pot, le pont",
+          "hint": "Do your two words sound different?",
+          "audio": "assets/audio/a1/u01/le_pot_le_pont.mp3"
+        },
+        {
+          "id": "a1-u01-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonjour, bonsoir",
+          "hint": "Do both start through your nose?",
+          "audio": "assets/audio/a1/u01/bonjour_bonsoir.mp3"
+        },
+        {
+          "id": "a1-u01-s1-e16",
+          "type": "dictation",
+          "answer": "C'est bon.",
+          "audio": "assets/audio/a1/u01/cest_bon.mp3"
+        },
+        {
+          "id": "a1-u01-s1-e17",
+          "type": "soundAlike",
+          "answer": "pont",
+          "options": [
+            {
+              "word": "pont",
+              "english": "bridge",
+              "french": "C'est le pont.",
+              "audio": "assets/audio/a1/u01/cest_le_pont.mp3"
+            },
+            {
+              "word": "pot",
+              "english": "pot, jar",
+              "french": "C'est le pot.",
+              "audio": "assets/audio/a1/u01/cest_le_pot.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bonsoir ! Ils sont fatigués.",
+          "hint": "Can you hear “on” twice?",
+          "itemId": "ils-sont",
+          "audio": "assets/audio/a1/u01/bonsoir_ils_sont_fatigues.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u01-l5",
       "title": "At the party",
       "outcome": "You can have a first chat in French.",

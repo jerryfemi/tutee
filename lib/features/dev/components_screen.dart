@@ -25,6 +25,7 @@ import 'sheets_demo.dart';
 import 'status_states_demo.dart';
 import 'tab_bar_demo.dart';
 import 'tour_demo.dart';
+import 'sound_pieces_demo.dart';
 import 'speech_check_demo.dart';
 
 /// A test bench for the design system: every component and every Pompon state
@@ -200,6 +201,10 @@ class ComponentsScreen extends HookWidget {
               Text('Lesson pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const LessonPiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Sound stops', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const SoundPiecesDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Speech checking', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import '../../data/models/models.dart';
+import 'lesson_name.dart';
 
 /// Where something on the road is for the learner.
 enum CourseState { done, now, later }
@@ -130,11 +131,22 @@ class UnitProgress {
   final bool isSkipped;
 }
 
+/// Sound stops never hold a unit back: one can be added after a learner has
+/// finished the unit.
 extension UnitDone on Unit {
   bool isDoneIn(UserProgress progress) =>
-      lessons.isNotEmpty &&
-      lessons.every((l) => progress.completedLessonIds.contains(l.id));
+      lessons.isNotEmpty && lessonsDoneIn(progress) == numberedLessons.length;
 
-  int lessonsDoneIn(UserProgress progress) =>
-      lessons.where((l) => progress.completedLessonIds.contains(l.id)).length;
+  int lessonsDoneIn(UserProgress progress) => numberedLessons
+      .where((l) => progress.completedLessonIds.contains(l.id))
+      .length;
+
+  /// Whether [lesson] is a sound stop that wasn't done, with a later lesson
+  /// finished already. It stays open, but isn't the next thing to do.
+  bool isSkipped(Lesson lesson, UserProgress progress) =>
+      lesson.isSoundStop &&
+      !progress.completedLessonIds.contains(lesson.id) &&
+      lessons
+          .skip(lessons.indexOf(lesson) + 1)
+          .any((l) => progress.completedLessonIds.contains(l.id));
 }

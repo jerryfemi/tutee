@@ -15,6 +15,7 @@ import 'drill_layout.dart';
 import 'drill_question.dart';
 import 'drill_tag.dart';
 import 'drill_text.dart';
+import 'drills/sound_card.dart';
 import 'drills/speaking/speaking_drill.dart';
 import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
@@ -67,6 +68,7 @@ class DrillPlayer extends HookConsumerWidget {
     final exercise = shown.value;
     // A drill can bring back a word from an earlier lesson.
     final earlierItems = ref.watch(lessonItemsProvider).value;
+    final recordings = ref.watch(wordRecordingsProvider).value;
     final item =
         lesson.items.where((item) => item.id == exercise?.itemId).firstOrNull ??
         earlierItems?[exercise?.itemId];
@@ -117,12 +119,19 @@ class DrillPlayer extends HookConsumerWidget {
     if (exercise == null) return end(context);
 
     final answered = grade.value != null;
+    // Tapped answers are already marked on their tiles.
+    final spelledOut = exercise.isTapped
+        ? null
+        : exercise.correctAnswers.firstOrNull;
     final feedback = switch (grade.value) {
       null => null,
       final result => FeedbackPanel(
         grade: result,
-        // Tapped answers are already marked on their tiles.
-        answer: exercise.isTapped ? null : exercise.correctAnswers.firstOrNull,
+        answer: spelledOut,
+        // A dictation is heard again as it was given.
+        audio: sound?.french == spelledOut
+            ? sound?.asset
+            : recordings?[spelledOut],
         line: drillReason(exercise, item, result),
         onNext: next,
       ),
@@ -137,6 +146,11 @@ class DrillPlayer extends HookConsumerWidget {
         position:
             '${lesson.items.indexOf(item) + 1} of '
             '${lesson.items.length}',
+        onDone: () => answer(AnswerGrade.correct),
+      ),
+      SoundCardExercise() => SoundCard(
+        key: drillKey,
+        exercise: exercise,
         onDone: () => answer(AnswerGrade.correct),
       ),
       SpeedRoundExercise() => WordFlash(
@@ -154,7 +168,10 @@ class DrillPlayer extends HookConsumerWidget {
       ),
       _ => null,
     };
-    final onBlue = ownScreen is WordCard || ownScreen is WordFlash;
+    final onBlue =
+        ownScreen is WordCard ||
+        ownScreen is SoundCard ||
+        ownScreen is WordFlash;
 
     final drill =
         ownScreen ??

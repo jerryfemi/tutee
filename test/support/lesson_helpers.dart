@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:tutee/app/course_providers.dart';
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/lip_sync/spoken_line.dart';
@@ -122,6 +123,7 @@ Future<List<AnswerGrade>> showDrill(
   FakeAudio? audio,
   FakeRecording? recording,
   FakeChecker? checker,
+  Map<String, String> recordings = const {},
 }) async {
   final grades = <AnswerGrade>[];
   await tester.pumpWidget(
@@ -132,6 +134,7 @@ Future<List<AnswerGrade>> showDrill(
           recording ?? FakeRecording(),
         ),
         speechCheckerProvider.overrideWithValue(checker),
+        wordRecordingsProvider.overrideWith((ref) => recordings),
       ],
       child: MaterialApp(
         theme: AppTheme.light(),
@@ -159,7 +162,7 @@ Future<void> tapMic(WidgetTester tester, String label) async {
 /// Answers [e] right and goes on to the next one.
 Future<void> playRight(WidgetTester tester, Exercise e) async {
   switch (e) {
-    case WordCardExercise():
+    case WordCardExercise() || SoundCardExercise():
       return tap(tester, 'Got it');
     case ShadowingExercise() || RepeatAfterMeExercise() || SayItExercise():
       await tapMic(tester, 'Start recording');
@@ -167,6 +170,7 @@ Future<void> playRight(WidgetTester tester, Exercise e) async {
       return tap(tester, 'Sounds good');
     case MultipleChoiceExercise(:final answer) ||
         ListenAndChooseExercise(:final answer) ||
+        SoundAlikeExercise(:final answer) ||
         OddOneOutExercise(:final answer) ||
         FillGapExercise(:final answer) when e.isTapped:
       await tapOn(tester, tile(answer));

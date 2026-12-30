@@ -32,7 +32,9 @@ class DrillQuestion extends StatelessWidget {
       return _GapSentence(prompt, filling: answered ? answer : null);
     }
     final text = switch (exercise) {
-      ListenAndChooseExercise() || DictationExercise() => null,
+      ListenAndChooseExercise() ||
+      SoundAlikeExercise() ||
+      DictationExercise() => null,
       OddOneOutExercise() => "Which one doesn't belong?",
       MultipleChoiceExercise(:final prompt) ||
       MatchExercise(:final prompt) => prompt,

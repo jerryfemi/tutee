@@ -184,9 +184,11 @@ void main() {
     test('accents still count when tapping: ou is not où', () {
       const e = Exercise.soundAlike(
         id: 'x',
-        french: 'Tu habites où ?',
         answer: 'où',
-        options: ['ou', 'où'],
+        options: [
+          SoundOption(word: 'ou', english: 'or', french: 'ou'),
+          SoundOption(word: 'où', english: 'where', french: 'où'),
+        ],
       );
       expect(e.grade('ou'), AnswerGrade.tryAgain);
       expect(e.grade('où'), AnswerGrade.correct);

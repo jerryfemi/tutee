@@ -41,7 +41,7 @@ class ContinueCard extends StatelessWidget {
           const SizedBox(height: AppSpace.md),
         ],
         SquishyButton(
-          label: next.isStarted ? 'Continue' : 'Start lesson ${next.number}',
+          label: next.isStarted ? 'Continue' : 'Start ${next.name}',
           icon: AppIcons.play,
           variant: SquishyVariant.onBlue,
           onPressed: onPressed,

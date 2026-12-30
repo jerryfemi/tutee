@@ -348,8 +348,9 @@ $RoleplayScenarioCopyWith<$Res>? get roleplay {
 /// @nodoc
 mixin _$Lesson {
 
- String get id; String get title; List<LessonItem> get items; List<Exercise> get exercises;/// How many exercises each phase has, in order (warm-up, meet, recognise,
-/// use, speak, wrap-up). Empty until a lesson is fully written.
+ String get id; String get title; LessonKind get kind; List<LessonItem> get items; List<Exercise> get exercises;/// How many exercises each phase has, in order (warm-up, meet, recognise,
+/// use, speak, wrap-up; for a sound stop hear, see, say, use). Empty until
+/// a lesson is fully written.
  List<int> get phaseSizes;/// What its words are about, in a word or two, e.g. "Greetings". Lessons
 /// can share one. The learner can practise it on its own.
  String? get topic;/// What the learner can do afterwards, such as "You can greet anyone in
@@ -368,20 +369,20 @@ $LessonCopyWith<Lesson> get copyWith => _$LessonCopyWithImpl<Lesson>(this as Les
 @override
 bool operator ==(Object other) {
   final _this = this as Lesson;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Lesson&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.title, _this.title) || other.title == _this.title)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.exercises, _this.exercises)&&const DeepCollectionEquality().equals(other.phaseSizes, _this.phaseSizes)&&(identical(other.topic, _this.topic) || other.topic == _this.topic)&&(identical(other.outcome, _this.outcome) || other.outcome == _this.outcome));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Lesson&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.exercises, _this.exercises)&&const DeepCollectionEquality().equals(other.phaseSizes, _this.phaseSizes)&&(identical(other.topic, _this.topic) || other.topic == _this.topic)&&(identical(other.outcome, _this.outcome) || other.outcome == _this.outcome));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as Lesson;
-  return Object.hash(runtimeType,_this.id,_this.title,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.exercises),const DeepCollectionEquality().hash(_this.phaseSizes),_this.topic,_this.outcome);
+  return Object.hash(runtimeType,_this.id,_this.title,_this.kind,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.exercises),const DeepCollectionEquality().hash(_this.phaseSizes),_this.topic,_this.outcome);
 }
 
 @override
 String toString() {
   final _this = this as Lesson;
-  return 'Lesson(id: ${_this.id}, title: ${_this.title}, items: ${_this.items}, exercises: ${_this.exercises}, phaseSizes: ${_this.phaseSizes}, topic: ${_this.topic}, outcome: ${_this.outcome})';
+  return 'Lesson(id: ${_this.id}, title: ${_this.title}, kind: ${_this.kind}, items: ${_this.items}, exercises: ${_this.exercises}, phaseSizes: ${_this.phaseSizes}, topic: ${_this.topic}, outcome: ${_this.outcome})';
 }
 
 
@@ -392,7 +393,7 @@ abstract mixin class $LessonCopyWith<$Res>  {
   factory $LessonCopyWith(Lesson value, $Res Function(Lesson) _then) = _$LessonCopyWithImpl;
 @useResult
 $Res call({
- String id, String title, List<LessonItem> items, List<Exercise> exercises, List<int> phaseSizes, String? topic, String? outcome
+ String id, String title, LessonKind kind, List<LessonItem> items, List<Exercise> exercises, List<int> phaseSizes, String? topic, String? outcome
 });
 
 
@@ -409,11 +410,12 @@ class _$LessonCopyWithImpl<$Res>
 
 /// Create a copy of Lesson
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? items = null,Object? exercises = null,Object? phaseSizes = null,Object? topic = freezed,Object? outcome = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? kind = null,Object? items = null,Object? exercises = null,Object? phaseSizes = null,Object? topic = freezed,Object? outcome = freezed,}) {
   return _then(Lesson(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
-as String,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
+as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
+as LessonKind,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<LessonItem>,exercises: null == exercises ? _self.exercises : exercises // ignore: cast_nullable_to_non_nullable
 as List<Exercise>,phaseSizes: null == phaseSizes ? _self.phaseSizes : phaseSizes // ignore: cast_nullable_to_non_nullable
 as List<int>,topic: freezed == topic ? _self.topic : topic // ignore: cast_nullable_to_non_nullable
@@ -503,10 +505,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String title,  List<LessonItem> items,  List<Exercise> exercises,  List<int> phaseSizes,  String? topic,  String? outcome)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String title,  LessonKind kind,  List<LessonItem> items,  List<Exercise> exercises,  List<int> phaseSizes,  String? topic,  String? outcome)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Lesson() when $default != null:
-return $default(_that.id,_that.title,_that.items,_that.exercises,_that.phaseSizes,_that.topic,_that.outcome);case _:
+return $default(_that.id,_that.title,_that.kind,_that.items,_that.exercises,_that.phaseSizes,_that.topic,_that.outcome);case _:
   return orElse();
 
 }
@@ -524,10 +526,10 @@ return $default(_that.id,_that.title,_that.items,_that.exercises,_that.phaseSize
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String title,  List<LessonItem> items,  List<Exercise> exercises,  List<int> phaseSizes,  String? topic,  String? outcome)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String title,  LessonKind kind,  List<LessonItem> items,  List<Exercise> exercises,  List<int> phaseSizes,  String? topic,  String? outcome)  $default,) {final _that = this;
 switch (_that) {
 case _Lesson():
-return $default(_that.id,_that.title,_that.items,_that.exercises,_that.phaseSizes,_that.topic,_that.outcome);case _:
+return $default(_that.id,_that.title,_that.kind,_that.items,_that.exercises,_that.phaseSizes,_that.topic,_that.outcome);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -544,10 +546,10 @@ return $default(_that.id,_that.title,_that.items,_that.exercises,_that.phaseSize
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String title,  List<LessonItem> items,  List<Exercise> exercises,  List<int> phaseSizes,  String? topic,  String? outcome)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String title,  LessonKind kind,  List<LessonItem> items,  List<Exercise> exercises,  List<int> phaseSizes,  String? topic,  String? outcome)?  $default,) {final _that = this;
 switch (_that) {
 case _Lesson() when $default != null:
-return $default(_that.id,_that.title,_that.items,_that.exercises,_that.phaseSizes,_that.topic,_that.outcome);case _:
+return $default(_that.id,_that.title,_that.kind,_that.items,_that.exercises,_that.phaseSizes,_that.topic,_that.outcome);case _:
   return null;
 
 }
@@ -558,12 +560,13 @@ return $default(_that.id,_that.title,_that.items,_that.exercises,_that.phaseSize
 /// @nodoc
 @JsonSerializable()
 
-class _Lesson implements Lesson {
-  const _Lesson({required this.id, required this.title, required  List<LessonItem> items, required  List<Exercise> exercises,  List<int> phaseSizes = const <int>[], this.topic, this.outcome}): _items = items,_exercises = exercises,_phaseSizes = phaseSizes;
+class _Lesson extends Lesson {
+  const _Lesson({required this.id, required this.title, this.kind = LessonKind.words, required  List<LessonItem> items, required  List<Exercise> exercises,  List<int> phaseSizes = const <int>[], this.topic, this.outcome}): _items = items,_exercises = exercises,_phaseSizes = phaseSizes,super._();
   factory _Lesson.fromJson(Map<String, dynamic> json) => _$LessonFromJson(json);
 
 @override final  String id;
 @override final  String title;
+@override@JsonKey() final  LessonKind kind;
  final  List<LessonItem> _items;
 @override List<LessonItem> get items {
   if (_items is EqualUnmodifiableListView) return _items;
@@ -579,10 +582,12 @@ class _Lesson implements Lesson {
 }
 
 /// How many exercises each phase has, in order (warm-up, meet, recognise,
-/// use, speak, wrap-up). Empty until a lesson is fully written.
+/// use, speak, wrap-up; for a sound stop hear, see, say, use). Empty until
+/// a lesson is fully written.
  final  List<int> _phaseSizes;
 /// How many exercises each phase has, in order (warm-up, meet, recognise,
-/// use, speak, wrap-up). Empty until a lesson is fully written.
+/// use, speak, wrap-up; for a sound stop hear, see, say, use). Empty until
+/// a lesson is fully written.
 @override@JsonKey() List<int> get phaseSizes {
   if (_phaseSizes is EqualUnmodifiableListView) return _phaseSizes;
   // ignore: implicit_dynamic_type
@@ -609,18 +614,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Lesson&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.exercises, _exercises)&&const DeepCollectionEquality().equals(other.phaseSizes, _phaseSizes)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.outcome, outcome) || other.outcome == outcome));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Lesson&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.kind, kind) || other.kind == kind)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.exercises, _exercises)&&const DeepCollectionEquality().equals(other.phaseSizes, _phaseSizes)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.outcome, outcome) || other.outcome == outcome));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,id,title,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_exercises),const DeepCollectionEquality().hash(_phaseSizes),topic,outcome);
+    return Object.hash(runtimeType,id,title,kind,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_exercises),const DeepCollectionEquality().hash(_phaseSizes),topic,outcome);
 }
 
 @override
 String toString() {
-    return 'Lesson(id: $id, title: $title, items: $items, exercises: $exercises, phaseSizes: $phaseSizes, topic: $topic, outcome: $outcome)';
+    return 'Lesson(id: $id, title: $title, kind: $kind, items: $items, exercises: $exercises, phaseSizes: $phaseSizes, topic: $topic, outcome: $outcome)';
 }
 
 
@@ -631,7 +636,7 @@ abstract mixin class _$LessonCopyWith<$Res> implements $LessonCopyWith<$Res> {
   factory _$LessonCopyWith(_Lesson value, $Res Function(_Lesson) _then) = __$LessonCopyWithImpl;
 @override @useResult
 $Res call({
- String id, String title, List<LessonItem> items, List<Exercise> exercises, List<int> phaseSizes, String? topic, String? outcome
+ String id, String title, LessonKind kind, List<LessonItem> items, List<Exercise> exercises, List<int> phaseSizes, String? topic, String? outcome
 });
 
 
@@ -648,11 +653,12 @@ class __$LessonCopyWithImpl<$Res>
 
 /// Create a copy of Lesson
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? items = null,Object? exercises = null,Object? phaseSizes = null,Object? topic = freezed,Object? outcome = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? kind = null,Object? items = null,Object? exercises = null,Object? phaseSizes = null,Object? topic = freezed,Object? outcome = freezed,}) {
   return _then(_Lesson(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
-as String,items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
+as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
+as LessonKind,items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
 as List<LessonItem>,exercises: null == exercises ? _self._exercises : exercises // ignore: cast_nullable_to_non_nullable
 as List<Exercise>,phaseSizes: null == phaseSizes ? _self._phaseSizes : phaseSizes // ignore: cast_nullable_to_non_nullable
 as List<int>,topic: freezed == topic ? _self.topic : topic // ignore: cast_nullable_to_non_nullable
