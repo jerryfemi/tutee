@@ -12,7 +12,7 @@ import '../../core/widgets/text_link.dart';
 import '../../data/models/models.dart';
 import '../plan/plan_words.dart';
 
-/// The end of the welcome: the plan, and the first lesson one tap away.
+/// The end of the welcome: the plan, and the way into the app.
 class PlanReady extends ConsumerWidget {
   const PlanReady({
     super.key,
@@ -53,8 +53,8 @@ class PlanReady extends ConsumerWidget {
           ),
           const SizedBox(height: AppSpace.md),
           SquishyButton(
-            label: 'Start lesson 1',
-            icon: AppIcons.play,
+            label: "Let's go",
+            icon: AppIcons.next,
             onPressed: onStart,
           ),
           TextLink('Change my plan', onPressed: onChange),

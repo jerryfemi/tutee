@@ -10,6 +10,7 @@ import '../../domain/today_plan.dart';
 import '../practice/open_practice.dart';
 import '../streak/streak_pill.dart';
 import '../streak/streak_sheet.dart';
+import '../tour/tour.dart';
 import 'continue_card.dart';
 import 'home_data.dart';
 import 'home_greeting.dart';
@@ -49,7 +50,11 @@ class HomeScreen extends ConsumerWidget {
             ),
             main: [
               if (next != null)
-                ContinueCard(next: next, onPressed: learn!)
+                ContinueCard(
+                  key: ref.watch(lessonCardAnchorProvider),
+                  next: next,
+                  onPressed: learn!,
+                )
               else
                 AllDoneCard(onReview: () => context.go('/practice')),
               const SizedBox(height: AppSpace.lg),

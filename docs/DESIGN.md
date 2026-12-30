@@ -30,7 +30,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Blue screens** are for meeting a word and for Word flash.
 - **Feedback** appears under the answers with the Next button. Above the panel, Pompon steps aside to make room, as he does for the keyboard when the answer is typed. Beside it he stays.
 - **The progress bar has one part per phase** of the lesson.
-- **The first lesson has one break,** after the new words: blue without confetti, the words they met, "Keep going", and a quiet "Take a tour of the app". No other lesson stops.
+- **No lesson stops halfway,** not even the first one.
 - **After a lesson:** blue with confetti for the lesson, then coral for the streak, once a day. Coming back after a break is calm: soft cobalt, a wave, and never a word about missed days.
 - **When Pompon speaks, his mouth moves.** A Pompon on a screen with French sound uses `useLipSync`. After replacing a recording, run `tool/voice/time_mouths.dart`. He never mouths along to the learner's recording.
 - **Speaking:** the learner compares their take with Pompon's and decides. Until speech is checked, never call it right or wrong. Once it is, each word is clear or "try again", and Pompon is happy or encouraging, never sad. The mic button is coral only while it records.
@@ -46,7 +46,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **`HeroCard`** is the one strong block of colour, with the main button in it.
 - **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
 - **The tab bar** floats. The open tab stands on a round blue button that springs across. Pages scroll under it and end above it.
-- **The tour** dims the page and leaves the tabs bright. Pompon's bubble points at one tab at a time, which lights up without opening. It can be skipped, and ends back in the lesson.
+- **The tour** comes right after the welcome. It dims the page and leaves the tabs bright. Pompon's bubble points at one tab at a time, which lights up without opening. It can be skipped, and ends on the lit lesson card: "Start here".
 - **Practice** has Pompon's pick of the day in the blue card, then everything else as `PracticeTile`s: on an edge, because they are buttons. A locked one lies flat, and says what opens it when pressed.
 - **`Celebration`** is the blue end screen of a lesson, a practice or a review. Confetti is for lessons only.
 - **Sheets** go through `showAppSheet`.
