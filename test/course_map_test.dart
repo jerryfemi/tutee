@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/course/course_map.dart';
+import 'package:tutee/domain/course/next_lesson.dart';
 
 import 'support/app_helpers.dart';
 
@@ -37,6 +38,63 @@ void main() {
     expect(map.current.wordsLearned, unit1.allItems.length);
     expect(map.current.now!.summary.id, 'a1-u02');
     expect(map.unitsBefore(map.level(CefrLevel.a2)), 10);
+  });
+
+  group('with everything that is written', () {
+    late List<Unit> written;
+    setUpAll(() async {
+      final content = fileContent();
+      written = [
+        for (final level in syllabus.levels)
+          for (final unit in level.units)
+            if (unit.isAvailable) await content.loadUnit(unit.id),
+      ];
+    });
+
+    /// Every lesson of [levels], done.
+    UserProgress after(Iterable<LevelSummary> levels) {
+      final ids = {
+        for (final level in levels)
+          for (final unit in level.units) unit.id,
+      };
+      return UserProgress(
+        completedLessonIds: {
+          for (final unit in written)
+            if (ids.contains(unit.id))
+              for (final lesson in unit.lessons) lesson.id,
+        },
+      );
+    }
+
+    test('finishing a level opens the next, where Home continues too', () {
+      for (var i = 0; i < syllabus.levels.length - 1; i++) {
+        final progress = after(syllabus.levels.take(i + 1));
+        final map = CourseMap.of(syllabus, written, progress);
+        final reason = 'after ${syllabus.levels[i].level.code}';
+        expect(map.levels[i].state, CourseState.done, reason: reason);
+        expect(map.currentIndex, i + 1, reason: reason);
+        expect(map.unitsBefore(map.current), 0, reason: reason);
+        expect(
+          map.current.now!.summary.id,
+          NextLesson.find(written, progress)!.unit.id,
+          reason: reason,
+        );
+      }
+    });
+
+    test('the last written lesson leads to what is still being written', () {
+      final progress = after(syllabus.levels);
+      final map = CourseMap.of(syllabus, written, progress);
+      expect(NextLesson.find(written, progress), isNull);
+      expect(map.current.code, CefrLevel.c2);
+      expect(map.current.now!.summary.id, 'c2-u07');
+    });
+
+    test('an exam that is not written is not in the way', () {
+      final map = CourseMap.of(syllabus, written, const UserProgress());
+      expect(map.unitsBefore(map.level(CefrLevel.a2)), 10);
+      expect(map.levels.first.units.last.isSkipped, isTrue);
+    });
   });
 
   test('every ability belongs to a unit of its own level', () {

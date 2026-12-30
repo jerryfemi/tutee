@@ -29,7 +29,8 @@ class UnitRow extends StatelessWidget {
       CourseState.done => 'Replay',
       CourseState.now when summary.isAvailable => 'Now',
       CourseState.now => 'Soon', // still being written
-      CourseState.later => levelIsOpen ? 'Next' : 'Locked',
+      CourseState.later when !levelIsOpen => 'Locked',
+      CourseState.later => unit.isSkipped ? 'Soon' : 'Next',
     };
     final open = state != CourseState.later && summary.isAvailable;
 

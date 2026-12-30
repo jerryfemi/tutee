@@ -450,6 +450,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 5.6e: B1 is written and open, except its practice exam |
 | 2026-12-29 | Step 5.6f: B2 is written and open, except its practice exam |
 | 2026-12-29 | Step 5.6g: C1 is written and open, except its practice exam |
+| 2026-12-30 | Finishing a level opens the next one on the Road, though its practice exam isn't written yet. The exam says "Soon" and doesn't count as a unit still to do |
 | 2026-12-30 | Step 5.6h: C2 is written and open, except its practice exam |
 | 2026-12-29 | Lessons 4 and 5 of Unit 1 and all of Unit 2 have Pompon's voice (5.2). The recorder now takes out the rumble under his voice and the breath after words, and warns when there is a clank after the last word. Lessons 1 to 3 are cleaned too. A unit takes about half a megabyte to a megabyte |
 | 2026-12-30 | A1 Units 3 to 5 have Pompon's voice (5.2). Every clip was checked for noise before the first word and after the last one |
