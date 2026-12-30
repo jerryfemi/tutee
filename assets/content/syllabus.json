@@ -457,37 +457,43 @@
           "id": "c2-u01",
           "number": 1,
           "title": "Literary French",
-          "focus": "Passé simple"
+          "focus": "Passé simple",
+          "contentPath": "assets/content/c2/unit_01.json"
         },
         {
           "id": "c2-u02",
           "number": 2,
           "title": "Style & rhetoric",
-          "focus": "Rhetorical devices"
+          "focus": "Rhetorical devices",
+          "contentPath": "assets/content/c2/unit_02.json"
         },
         {
           "id": "c2-u03",
           "number": 3,
           "title": "Accents",
-          "focus": "Regional and African French"
+          "focus": "Regional and African French",
+          "contentPath": "assets/content/c2/unit_03.json"
         },
         {
           "id": "c2-u04",
           "number": 4,
           "title": "Specialised fields",
-          "focus": "Law, medicine, tech"
+          "focus": "Law, medicine, tech",
+          "contentPath": "assets/content/c2/unit_04.json"
         },
         {
           "id": "c2-u05",
           "number": 5,
           "title": "Humour",
-          "focus": "Wordplay and cultural references"
+          "focus": "Wordplay and cultural references",
+          "contentPath": "assets/content/c2/unit_05.json"
         },
         {
           "id": "c2-u06",
           "number": 6,
           "title": "Near-native writing",
-          "focus": "Precision and style"
+          "focus": "Precision and style",
+          "contentPath": "assets/content/c2/unit_06.json"
         },
         {
           "id": "c2-u07",

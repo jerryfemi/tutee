@@ -1,0 +1,2978 @@
+{
+  "id": "c2-u01",
+  "level": "C2",
+  "number": 1,
+  "title": "Literary French",
+  "summary": "Read a novel or a tale in the original: the passé simple, old words, and the way writers look at the world.",
+  "goals": [
+    "Recognise the passé simple of the most common verbs",
+    "Follow a tale or a novel, from \"Il était une fois\" to the last line",
+    "Understand literary turns: ne… point, fût-ce, nul ne",
+    "Enjoy the words writers use for light, silence and feelings",
+    "Read a page aloud, with the right music"
+  ],
+  "lessons": [
+    {
+      "id": "c2-u01-l1",
+      "title": "The tense of books",
+      "topic": "The passé simple",
+      "outcome": "You can recognise the past tense that novels are written in.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "le-passe-simple",
+          "type": "word",
+          "french": "Le passé simple",
+          "english": "The past historic",
+          "pronunciation": "luh pah-say SANPL",
+          "audio": "assets/audio/c2/u01/le_passe_simple.mp3",
+          "note": "For books, tales and history. Nobody says it in conversation: you only need to recognise it.",
+          "exampleFrench": "Ce roman est écrit au passé simple.",
+          "exampleEnglish": "This novel is written in the past historic."
+        },
+        {
+          "id": "il-fut",
+          "type": "grammar",
+          "french": "Il fut",
+          "english": "He was (literary)",
+          "pronunciation": "eel FEW",
+          "audio": "assets/audio/c2/u01/il_fut.mp3",
+          "note": "From être. In speech: il a été, il était.",
+          "exampleFrench": "Il fut roi pendant vingt ans.",
+          "exampleEnglish": "He was king for twenty years."
+        },
+        {
+          "id": "il-eut",
+          "type": "grammar",
+          "french": "Il eut",
+          "english": "He had (literary)",
+          "pronunciation": "eel EW",
+          "audio": "assets/audio/c2/u01/il_eut.mp3",
+          "note": "From avoir. Written with two letters, but a single sound.",
+          "exampleFrench": "Il eut peur.",
+          "exampleEnglish": "He was afraid."
+        },
+        {
+          "id": "il-fit",
+          "type": "grammar",
+          "french": "Il fit",
+          "english": "He did / He made (literary)",
+          "pronunciation": "eel FEE",
+          "audio": "assets/audio/c2/u01/il_fit.mp3",
+          "note": "From faire. In dialogue: « Ah ! » fit-il, for \"he said\".",
+          "exampleFrench": "Elle fit un pas.",
+          "exampleEnglish": "She took a step."
+        },
+        {
+          "id": "il-vint",
+          "type": "grammar",
+          "french": "Il vint",
+          "english": "He came (literary)",
+          "pronunciation": "eel VAN",
+          "audio": "assets/audio/c2/u01/il_vint.mp3",
+          "note": "From venir. Tenir goes the same way: il tint.",
+          "exampleFrench": "Un homme vint à la porte.",
+          "exampleEnglish": "A man came to the door."
+        },
+        {
+          "id": "il-alla",
+          "type": "grammar",
+          "french": "Il alla",
+          "english": "He went (literary)",
+          "pronunciation": "eel a-LA",
+          "audio": "assets/audio/c2/u01/il_alla.mp3",
+          "note": "Verbs in -er: il alla, il parla, il ferma.",
+          "exampleFrench": "Elle alla vers la fenêtre.",
+          "exampleEnglish": "She went towards the window."
+        },
+        {
+          "id": "il-prit",
+          "type": "grammar",
+          "french": "Il prit",
+          "english": "He took (literary)",
+          "pronunciation": "eel PREE",
+          "audio": "assets/audio/c2/u01/il_prit.mp3",
+          "note": "From prendre. Mettre: il mit. Dire: il dit.",
+          "exampleFrench": "Il prit son manteau.",
+          "exampleEnglish": "He took his coat."
+        },
+        {
+          "id": "il-vit",
+          "type": "grammar",
+          "french": "Il vit",
+          "english": "He saw (literary)",
+          "pronunciation": "eel VEE",
+          "audio": "assets/audio/c2/u01/il_vit.mp3",
+          "note": "From voir. Careful: il vit also means \"he lives\"!",
+          "exampleFrench": "Il vit une lumière au loin.",
+          "exampleEnglish": "He saw a light in the distance."
+        },
+        {
+          "id": "il-mourut",
+          "type": "grammar",
+          "french": "Il mourut",
+          "english": "He died (literary)",
+          "pronunciation": "eel moo-REW",
+          "audio": "assets/audio/c2/u01/il_mourut.mp3",
+          "note": "From mourir. The opposite: il naquit, he was born.",
+          "exampleFrench": "Elle mourut jeune.",
+          "exampleEnglish": "She died young."
+        },
+        {
+          "id": "ils-parlerent",
+          "type": "grammar",
+          "french": "Ils parlèrent",
+          "english": "They spoke (literary)",
+          "pronunciation": "eel par-LEHR",
+          "audio": "assets/audio/c2/u01/ils_parlerent.mp3",
+          "note": "The plural always ends in -rent: ils furent, ils firent, ils vinrent.",
+          "exampleFrench": "Ils parlèrent toute la nuit.",
+          "exampleEnglish": "They spoke all night."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u01-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Force est de constater que": "One has to admit that",
+            "La chute": "The closing line",
+            "Percutant": "Punchy",
+            "Un roman": "A novel",
+            "Un extrait": "An extract",
+            "Se dérouler": "To take place"
+          }
+        },
+        {
+          "id": "c2-u01-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is the text so strong?",
+          "french": "Trois phrases courtes, et une chute qui vous coupe le souffle.",
+          "answer": "The ending",
+          "options": [
+            "The length",
+            "The photos",
+            "The ending"
+          ],
+          "itemId": "la-chute",
+          "audio": "assets/audio/c2/u01/trois_phrases_courtes_et_une_chute_qui_vous_coupe_le_souffle.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e3",
+          "type": "fillGap",
+          "prompt": "Relisez-vous : il reste une ___ dans le titre.",
+          "answer": "coquille",
+          "options": [
+            "accroche",
+            "coquille",
+            "tribune"
+          ],
+          "itemId": "une-coquille"
+        },
+        {
+          "id": "c2-u01-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a history book says \"Louis XIV fut roi à quatre ans.\" What does \"fut\" mean?",
+          "answer": "Was",
+          "options": [
+            "Was",
+            "Fled",
+            "Did"
+          ],
+          "itemId": "il-fut"
+        },
+        {
+          "id": "c2-u01-l1-e5",
+          "type": "wordCard",
+          "itemId": "le-passe-simple"
+        },
+        {
+          "id": "c2-u01-l1-e6",
+          "type": "shadowing",
+          "french": "Le passé simple",
+          "itemId": "le-passe-simple",
+          "audio": "assets/audio/c2/u01/le_passe_simple.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e7",
+          "type": "wordCard",
+          "itemId": "il-fut"
+        },
+        {
+          "id": "c2-u01-l1-e8",
+          "type": "wordCard",
+          "itemId": "il-eut"
+        },
+        {
+          "id": "c2-u01-l1-e9",
+          "type": "shadowing",
+          "french": "Il eut",
+          "itemId": "il-eut",
+          "audio": "assets/audio/c2/u01/il_eut.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e10",
+          "type": "wordCard",
+          "itemId": "il-fit"
+        },
+        {
+          "id": "c2-u01-l1-e11",
+          "type": "wordCard",
+          "itemId": "il-vint"
+        },
+        {
+          "id": "c2-u01-l1-e12",
+          "type": "shadowing",
+          "french": "Il vint",
+          "itemId": "il-vint",
+          "audio": "assets/audio/c2/u01/il_vint.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e13",
+          "type": "wordCard",
+          "itemId": "il-alla"
+        },
+        {
+          "id": "c2-u01-l1-e14",
+          "type": "wordCard",
+          "itemId": "il-prit"
+        },
+        {
+          "id": "c2-u01-l1-e15",
+          "type": "shadowing",
+          "french": "Il prit",
+          "itemId": "il-prit",
+          "audio": "assets/audio/c2/u01/il_prit.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e16",
+          "type": "wordCard",
+          "itemId": "il-vit"
+        },
+        {
+          "id": "c2-u01-l1-e17",
+          "type": "wordCard",
+          "itemId": "il-mourut"
+        },
+        {
+          "id": "c2-u01-l1-e18",
+          "type": "shadowing",
+          "french": "Il mourut",
+          "itemId": "il-mourut",
+          "audio": "assets/audio/c2/u01/il_mourut.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e19",
+          "type": "wordCard",
+          "itemId": "ils-parlerent"
+        },
+        {
+          "id": "c2-u01-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did the man do?",
+          "french": "Il prit son chapeau, ouvrit la porte et disparut dans la nuit.",
+          "answer": "Took his hat and left",
+          "options": [
+            "Took his hat and left",
+            "Slept",
+            "Lost his hat"
+          ],
+          "itemId": "il-prit",
+          "audio": "assets/audio/c2/u01/il_prit_son_chapeau_ouvrit_la_porte_et_disparut_dans_la_nuit.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e21",
+          "type": "match",
+          "prompt": "Match the book form to everyday French.",
+          "pairs": {
+            "Il eut": "il a eu",
+            "Il fit": "il a fait",
+            "Il vint": "il est venu",
+            "Il vit": "il a vu",
+            "Il prit": "il a pris"
+          },
+          "itemId": "il-eut"
+        },
+        {
+          "id": "c2-u01-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Where will you meet \"ils se marièrent et eurent beaucoup d'enfants\"?",
+          "answer": "Dans un conte",
+          "options": [
+            "Dans un bus",
+            "Dans un conte",
+            "Dans un texto"
+          ],
+          "itemId": "le-passe-simple"
+        },
+        {
+          "id": "c2-u01-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What happened to the old captain?",
+          "french": "Le vieux capitaine mourut en mer, un soir de janvier, comme il l'avait souhaité.",
+          "answer": "He died at sea",
+          "options": [
+            "He got married",
+            "He died at sea",
+            "He came home"
+          ],
+          "itemId": "il-mourut",
+          "audio": "assets/audio/c2/u01/le_vieux_capitaine_mourut_en_mer_un_soir_de_janvier_comme_il_lavait.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Il vit un loup\" in a tale, and \"Il vit à Lyon\" on a form. What is the difference?",
+          "answer": "He saw, he lives",
+          "options": [
+            "He saw, he lives",
+            "None",
+            "He lives, he saw"
+          ],
+          "itemId": "il-vit"
+        },
+        {
+          "id": "c2-u01-l1-e25",
+          "type": "match",
+          "prompt": "Match the verb to its form.",
+          "pairs": {
+            "Aller": "il alla",
+            "Parler": "ils parlèrent",
+            "Mourir": "il mourut",
+            "Être": "il fut"
+          },
+          "itemId": "ils-parlerent"
+        },
+        {
+          "id": "c2-u01-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who arrived?",
+          "french": "Un matin de mars, un étranger vint au village, avec un singe sur l'épaule.",
+          "answer": "A stranger",
+          "options": [
+            "A stranger",
+            "A brother",
+            "A doctor"
+          ],
+          "itemId": "il-vint",
+          "audio": "assets/audio/c2/u01/un_matin_de_mars_un_etranger_vint_au_village_avec_un_singe_sur_lepaule.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Il alla",
+            "Il partit",
+            "Il fit",
+            "Il vint"
+          ],
+          "answer": "Il fit",
+          "why": "The others are about moving from place to place.",
+          "itemId": "il-fit"
+        },
+        {
+          "id": "c2-u01-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "« Tiens ! » fit-elle. What did she do?",
+          "answer": "She spoke",
+          "options": [
+            "She left",
+            "She made a cake",
+            "She spoke"
+          ],
+          "itemId": "il-fit"
+        },
+        {
+          "id": "c2-u01-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where did the child go?",
+          "french": "L'enfant alla jusqu'au bord du puits et se pencha.",
+          "answer": "To the well",
+          "options": [
+            "To school",
+            "To the well",
+            "To the sea"
+          ],
+          "itemId": "il-alla",
+          "audio": "assets/audio/c2/u01/lenfant_alla_jusquau_bord_du_puits_et_se_pencha.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e30",
+          "type": "fillGap",
+          "prompt": "Quand elle entendit le bruit, elle ___ peur.",
+          "answer": "eut",
+          "options": [
+            "fit",
+            "eut",
+            "fut"
+          ],
+          "itemId": "il-eut"
+        },
+        {
+          "id": "c2-u01-l1-e31",
+          "type": "buildSentence",
+          "english": "Napoleon was emperor for ten years. (literary, use fut)",
+          "tiles": [
+            "fut",
+            "napoléon",
+            "pendant",
+            "empereur",
+            "ans",
+            "dix"
+          ],
+          "answer": "Napoléon fut empereur pendant dix ans.",
+          "alsoCorrect": [
+            "Pendant dix ans, Napoléon fut empereur."
+          ],
+          "itemId": "il-fut"
+        },
+        {
+          "id": "c2-u01-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les trois frères parla jusqu'au matin.",
+          "answer": "Les trois frères parlèrent jusqu'au matin.",
+          "options": [
+            "parlons",
+            "parlas",
+            "parlèrent"
+          ],
+          "why": "Three brothers: ils parlèrent.",
+          "itemId": "ils-parlerent"
+        },
+        {
+          "id": "c2-u01-l1-e33",
+          "type": "fillGap",
+          "prompt": "Une vieille femme ___ à la porte et demanda du pain.",
+          "answer": "vint",
+          "options": [
+            "fit",
+            "vint",
+            "vingt"
+          ],
+          "itemId": "il-vint"
+        },
+        {
+          "id": "c2-u01-l1-e34",
+          "type": "translate",
+          "english": "He took his coat. (literary)",
+          "answer": "Il prit son manteau.",
+          "itemId": "il-prit"
+        },
+        {
+          "id": "c2-u01-l1-e35",
+          "type": "buildSentence",
+          "english": "In a tale, the past historic makes the story move forward. (use avancer)",
+          "tiles": [
+            "l'histoire",
+            "fait",
+            "passé",
+            "avancer",
+            "simple",
+            "le",
+            "dans",
+            "conte",
+            "un"
+          ],
+          "answer": "Dans un conte, le passé simple fait avancer l'histoire.",
+          "alsoCorrect": [
+            "Le passé simple fait avancer l'histoire, dans un conte."
+          ],
+          "itemId": "le-passe-simple"
+        },
+        {
+          "id": "c2-u01-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle fut un pas vers lui.",
+          "answer": "Elle fit un pas vers lui.",
+          "options": [
+            "fuit",
+            "vit",
+            "fit"
+          ],
+          "why": "To take a step is faire un pas: elle fit.",
+          "itemId": "il-fit"
+        },
+        {
+          "id": "c2-u01-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il ouvrit les yeux et ___ une lumière.",
+          "answer": "vit",
+          "options": [
+            "fut",
+            "vint",
+            "vit"
+          ],
+          "itemId": "il-vit"
+        },
+        {
+          "id": "c2-u01-l1-e38",
+          "type": "buildSentence",
+          "english": "She went towards the window and closed it. (literary, use aller)",
+          "tiles": [
+            "ferma",
+            "et",
+            "elle",
+            "vers",
+            "la",
+            "fenêtre",
+            "alla",
+            "la"
+          ],
+          "answer": "Elle alla vers la fenêtre et la ferma.",
+          "itemId": "il-alla"
+        },
+        {
+          "id": "c2-u01-l1-e39",
+          "type": "translate",
+          "english": "She died young. (literary)",
+          "answer": "Elle mourut jeune.",
+          "itemId": "il-mourut"
+        },
+        {
+          "id": "c2-u01-l1-e40",
+          "type": "dictation",
+          "answer": "Il eut froid, il eut faim, et il fut seul.",
+          "itemId": "il-eut",
+          "audio": "assets/audio/c2/u01/il_eut_froid_il_eut_faim_et_il_fut_seul.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il fut roi pendant vingt ans.",
+          "itemId": "il-fut",
+          "audio": "assets/audio/c2/u01/il_fut_roi_pendant_vingt_ans.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e42",
+          "type": "sayIt",
+          "english": "Say it as a book would: They spoke all night.",
+          "answer": "Ils parlèrent toute la nuit.",
+          "alsoCorrect": [
+            "Elles parlèrent toute la nuit."
+          ],
+          "itemId": "ils-parlerent"
+        },
+        {
+          "id": "c2-u01-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un homme vint à la porte.",
+          "itemId": "il-vint",
+          "audio": "assets/audio/c2/u01/un_homme_vint_a_la_porte.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e44",
+          "type": "sayIt",
+          "english": "Now say it in everyday French: Il prit son manteau.",
+          "answer": "Il a pris son manteau.",
+          "itemId": "il-prit"
+        },
+        {
+          "id": "c2-u01-l1-e45",
+          "type": "sayIt",
+          "english": "This novel is written in the past historic.",
+          "answer": "Ce roman est écrit au passé simple.",
+          "itemId": "le-passe-simple"
+        },
+        {
+          "id": "c2-u01-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle fit un pas, puis un autre.",
+          "itemId": "il-fit",
+          "audio": "assets/audio/c2/u01/elle_fit_un_pas_puis_un_autre.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e47",
+          "type": "sayIt",
+          "english": "Say it as a book would: He saw a light in the distance.",
+          "answer": "Il vit une lumière au loin.",
+          "itemId": "il-vit"
+        },
+        {
+          "id": "c2-u01-l1-e48",
+          "type": "sayIt",
+          "english": "Tell this in everyday French: \"Il alla à la fenêtre, vit la neige et eut froid.\" Then add what happened next.",
+          "answer": "Il est allé à la fenêtre, il a vu… Ensuite, …",
+          "itemId": "il-alla"
+        },
+        {
+          "id": "c2-u01-l1-e49",
+          "type": "dictation",
+          "answer": "Elle mourut un soir d'hiver.",
+          "itemId": "il-mourut",
+          "audio": "assets/audio/c2/u01/elle_mourut_un_soir_dhiver.mp3"
+        },
+        {
+          "id": "c2-u01-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "Who uses the passé simple today, out loud?",
+          "answer": "Almost nobody",
+          "options": [
+            "Everybody",
+            "Almost nobody",
+            "Only children"
+          ],
+          "itemId": "le-passe-simple"
+        },
+        {
+          "id": "c2-u01-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il fut": "He was",
+            "Il eut": "He had",
+            "Il fit": "He did, he made",
+            "Il vint": "He came",
+            "Il alla": "He went",
+            "Il vit": "He saw",
+            "Il mourut": "He died",
+            "Ils parlèrent": "They spoke"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u01-l2",
+      "title": "Once upon a time",
+      "topic": "How a story is told",
+      "outcome": "You can follow a tale from its first words to its last.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-etait-une-fois",
+          "type": "phrase",
+          "french": "Il était une fois",
+          "english": "Once upon a time",
+          "pronunciation": "eel ay-teh tewn FWAH",
+          "audio": "assets/audio/c2/u01/il_etait_une_fois.mp3",
+          "note": "Literally: there was one time. The door of every tale.",
+          "exampleFrench": "Il était une fois une reine triste.",
+          "exampleEnglish": "Once upon a time there was a sad queen."
+        },
+        {
+          "id": "jadis",
+          "type": "word",
+          "french": "Jadis",
+          "english": "Long ago / In days of old",
+          "pronunciation": "zha-DEESS",
+          "audio": "assets/audio/c2/u01/jadis.mp3",
+          "note": "You hear the final s. Poetic.",
+          "exampleFrench": "Jadis, on lisait à la bougie.",
+          "exampleEnglish": "Long ago, people read by candlelight."
+        },
+        {
+          "id": "naguere",
+          "type": "word",
+          "french": "Naguère",
+          "english": "Not long ago",
+          "pronunciation": "na-GEHR",
+          "audio": "assets/audio/c2/u01/naguere.mp3",
+          "note": "From \"il n'y a guère\". Often confused with jadis, even by the French.",
+          "exampleFrench": "Naguère encore, la mer venait jusqu'ici.",
+          "exampleEnglish": "Not so long ago, the sea came up to here."
+        },
+        {
+          "id": "lorsque",
+          "type": "word",
+          "french": "Lorsque",
+          "english": "When",
+          "pronunciation": "LORSK",
+          "audio": "assets/audio/c2/u01/lorsque.mp3",
+          "note": "The written quand. Never in a question. Before il: lorsqu'il.",
+          "exampleFrench": "Lorsque la nuit tomba, il partit.",
+          "exampleEnglish": "When night fell, he left."
+        },
+        {
+          "id": "des-lors",
+          "type": "phrase",
+          "french": "Dès lors",
+          "english": "From then on",
+          "pronunciation": "deh LOR",
+          "audio": "assets/audio/c2/u01/des_lors.mp3",
+          "note": "Also \"consequently\" in an argument.",
+          "exampleFrench": "Dès lors, elle ne rit plus.",
+          "exampleEnglish": "From then on, she laughed no more."
+        },
+        {
+          "id": "un-narrateur",
+          "type": "word",
+          "french": "Un narrateur",
+          "english": "A narrator",
+          "pronunciation": "uhn na-ra-TUHR",
+          "audio": "assets/audio/c2/u01/un_narrateur.mp3",
+          "note": "Not the author: the voice that tells the story.",
+          "exampleFrench": "Le narrateur ment, je crois.",
+          "exampleEnglish": "The narrator is lying, I think."
+        },
+        {
+          "id": "un-recit",
+          "type": "word",
+          "french": "Un récit",
+          "english": "A story / An account",
+          "pronunciation": "uhn ray-SEE",
+          "audio": "assets/audio/c2/u01/un_recit.mp3",
+          "note": "True or invented. The t is silent.",
+          "exampleFrench": "Son récit est bouleversant.",
+          "exampleEnglish": "His account is deeply moving."
+        },
+        {
+          "id": "errer",
+          "type": "word",
+          "french": "Errer",
+          "english": "To wander",
+          "verb": "errer",
+          "pronunciation": "ay-RAY",
+          "audio": "assets/audio/c2/u01/errer.mp3",
+          "note": "With no aim. Un chien errant: a stray dog.",
+          "exampleFrench": "Il erra dans les rues.",
+          "exampleEnglish": "He wandered through the streets."
+        },
+        {
+          "id": "laube",
+          "type": "word",
+          "french": "L'aube",
+          "english": "Dawn",
+          "pronunciation": "LOHB",
+          "audio": "assets/audio/c2/u01/laube.mp3",
+          "note": "À l'aube: at dawn. After it comes l'aurore.",
+          "exampleFrench": "Ils partirent à l'aube.",
+          "exampleEnglish": "They left at dawn."
+        },
+        {
+          "id": "un-sort",
+          "type": "word",
+          "french": "Un sort",
+          "english": "A spell / Fate",
+          "pronunciation": "uhn SOR",
+          "audio": "assets/audio/c2/u01/un_sort.mp3",
+          "note": "Jeter un sort: to cast a spell. Tirer au sort: to draw lots.",
+          "exampleFrench": "La sorcière lui jeta un sort.",
+          "exampleEnglish": "The witch cast a spell on him."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u01-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il fut": "He was",
+            "Il vint": "He came",
+            "Il prit": "He took",
+            "Ils parlèrent": "They spoke",
+            "Un personnage": "A character",
+            "Le dénouement": "The ending"
+          }
+        },
+        {
+          "id": "c2-u01-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did she see?",
+          "french": "Elle leva les yeux et vit, tout en haut de la tour, une petite flamme bleue.",
+          "answer": "A flame",
+          "options": [
+            "A face",
+            "A flame",
+            "A bird"
+          ],
+          "itemId": "il-vit",
+          "audio": "assets/audio/c2/u01/elle_leva_les_yeux_et_vit_tout_en_haut_de_la_tour_une_petite_flamme.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Le roi eurent trois filles.",
+          "answer": "Le roi eut trois filles.",
+          "options": [
+            "eus",
+            "eu",
+            "eut"
+          ],
+          "why": "One king: il eut.",
+          "itemId": "il-eut"
+        },
+        {
+          "id": "c2-u01-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il était une fois une princesse qui détestait les princes.\" What is starting?",
+          "answer": "A tale",
+          "options": [
+            "A recipe",
+            "A trial",
+            "A tale"
+          ],
+          "itemId": "il-etait-une-fois"
+        },
+        {
+          "id": "c2-u01-l2-e5",
+          "type": "wordCard",
+          "itemId": "il-etait-une-fois"
+        },
+        {
+          "id": "c2-u01-l2-e6",
+          "type": "shadowing",
+          "french": "Il était une fois",
+          "itemId": "il-etait-une-fois",
+          "audio": "assets/audio/c2/u01/il_etait_une_fois.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e7",
+          "type": "wordCard",
+          "itemId": "jadis"
+        },
+        {
+          "id": "c2-u01-l2-e8",
+          "type": "wordCard",
+          "itemId": "naguere"
+        },
+        {
+          "id": "c2-u01-l2-e9",
+          "type": "shadowing",
+          "french": "Naguère",
+          "itemId": "naguere",
+          "audio": "assets/audio/c2/u01/naguere.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e10",
+          "type": "wordCard",
+          "itemId": "lorsque"
+        },
+        {
+          "id": "c2-u01-l2-e11",
+          "type": "wordCard",
+          "itemId": "des-lors"
+        },
+        {
+          "id": "c2-u01-l2-e12",
+          "type": "shadowing",
+          "french": "Dès lors",
+          "itemId": "des-lors",
+          "audio": "assets/audio/c2/u01/des_lors.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e13",
+          "type": "wordCard",
+          "itemId": "un-narrateur"
+        },
+        {
+          "id": "c2-u01-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-recit"
+        },
+        {
+          "id": "c2-u01-l2-e15",
+          "type": "shadowing",
+          "french": "Un récit",
+          "itemId": "un-recit",
+          "audio": "assets/audio/c2/u01/un_recit.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e16",
+          "type": "wordCard",
+          "itemId": "errer"
+        },
+        {
+          "id": "c2-u01-l2-e17",
+          "type": "wordCard",
+          "itemId": "laube"
+        },
+        {
+          "id": "c2-u01-l2-e18",
+          "type": "shadowing",
+          "french": "L'aube",
+          "itemId": "laube",
+          "audio": "assets/audio/c2/u01/laube.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-sort"
+        },
+        {
+          "id": "c2-u01-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "When did they leave?",
+          "french": "Ils partirent à l'aube, alors que tout le village dormait encore.",
+          "answer": "Very early",
+          "options": [
+            "At noon",
+            "Very early",
+            "At midnight"
+          ],
+          "itemId": "laube",
+          "audio": "assets/audio/c2/u01/ils_partirent_a_laube_alors_que_tout_le_village_dormait_encore.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Jadis": "Long ago",
+            "Lorsque": "When",
+            "Dès lors": "From then on",
+            "Errer": "To wander",
+            "Un narrateur": "A narrator"
+          }
+        },
+        {
+          "id": "c2-u01-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "The witch points at the prince, and he becomes a frog. What has she done?",
+          "answer": "Elle lui a jeté un sort.",
+          "options": [
+            "Elle lui a jeté un sort.",
+            "Elle a erré.",
+            "Elle lui a jeté une pierre."
+          ],
+          "itemId": "un-sort"
+        },
+        {
+          "id": "c2-u01-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who is telling the story?",
+          "french": "Dans ce roman, le narrateur est un chat. Il voit tout, et il juge tout le monde.",
+          "answer": "A cat",
+          "options": [
+            "A cat",
+            "A judge",
+            "The author"
+          ],
+          "itemId": "un-narrateur",
+          "audio": "assets/audio/c2/u01/dans_ce_roman_le_narrateur_est_un_chat_il_voit_tout_et_il_juge_tout.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Naguère encore, on jouait dans cette rue.\" When was that?",
+          "answer": "Fairly recently",
+          "options": [
+            "Tomorrow",
+            "Fairly recently",
+            "A thousand years ago"
+          ],
+          "itemId": "naguere"
+        },
+        {
+          "id": "c2-u01-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Il était une fois": "un pêcheur très pauvre.",
+            "Ils partirent": "à l'aube.",
+            "La fée lui jeta": "un sort.",
+            "Il erra": "dans la forêt."
+          },
+          "itemId": "errer"
+        },
+        {
+          "id": "c2-u01-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What did the soldier leave behind?",
+          "french": "À quatre-vingt-dix ans, il écrivit enfin le récit de sa guerre, pour ses petits-enfants.",
+          "answer": "A written account",
+          "options": [
+            "A letter to the king",
+            "A written account",
+            "A medal"
+          ],
+          "itemId": "un-recit",
+          "audio": "assets/audio/c2/u01/a_quatre_vingt_dix_ans_il_ecrivit_enfin_le_recit_de_sa_guerre_pour.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Naguère",
+            "Jadis",
+            "Autrefois",
+            "Lorsque"
+          ],
+          "answer": "Lorsque",
+          "why": "The others mean \"in the past\".",
+          "itemId": "jadis"
+        },
+        {
+          "id": "c2-u01-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Lorsqu'elle sourit, le ciel s'éclaircit.\" Which everyday word could replace \"lorsque\"?",
+          "answer": "Quand",
+          "options": [
+            "Quand",
+            "Mais",
+            "Si"
+          ],
+          "itemId": "lorsque"
+        },
+        {
+          "id": "c2-u01-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What changed after the letter?",
+          "french": "Il reçut la lettre un lundi. Dès lors, il ne parla plus à personne.",
+          "answer": "He stopped speaking",
+          "options": [
+            "He stopped speaking",
+            "He left on Monday",
+            "He began to write"
+          ],
+          "itemId": "des-lors",
+          "audio": "assets/audio/c2/u01/il_recut_la_lettre_un_lundi_des_lors_il_ne_parla_plus_a_personne.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e30",
+          "type": "fillGap",
+          "prompt": "___ était une fois un roi qui avait perdu son rire.",
+          "answer": "Il",
+          "options": [
+            "Ce",
+            "Il",
+            "On"
+          ],
+          "itemId": "il-etait-une-fois"
+        },
+        {
+          "id": "c2-u01-l2-e31",
+          "type": "buildSentence",
+          "english": "When dawn came, the ship had disappeared. (use lorsque and vint)",
+          "tiles": [
+            "disparu",
+            "le",
+            "navire",
+            "lorsque",
+            "vint",
+            "avait",
+            "l'aube"
+          ],
+          "answer": "Lorsque l'aube vint, le navire avait disparu.",
+          "alsoCorrect": [
+            "Le navire avait disparu lorsque l'aube vint."
+          ],
+          "itemId": "lorsque"
+        },
+        {
+          "id": "c2-u01-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Le narrateurs connaît la fin avant nous.",
+          "answer": "Le narrateur connaît la fin avant nous.",
+          "options": [
+            "narration",
+            "narratrice",
+            "narrateur"
+          ],
+          "why": "One narrator: no s. It sounds the same.",
+          "itemId": "un-narrateur"
+        },
+        {
+          "id": "c2-u01-l2-e33",
+          "type": "fillGap",
+          "prompt": "Le vieux magicien lui jeta un ___.",
+          "answer": "sort",
+          "options": [
+            "sable",
+            "sort",
+            "récit"
+          ],
+          "itemId": "un-sort"
+        },
+        {
+          "id": "c2-u01-l2-e34",
+          "type": "translate",
+          "english": "They left at dawn. (literary)",
+          "answer": "Ils partirent à l'aube.",
+          "alsoCorrect": [
+            "Elles partirent à l'aube."
+          ],
+          "itemId": "laube"
+        },
+        {
+          "id": "c2-u01-l2-e35",
+          "type": "buildSentence",
+          "english": "Long ago, wolves wandered in this forest. (use erraient)",
+          "tiles": [
+            "loups",
+            "dans",
+            "des",
+            "forêt",
+            "jadis",
+            "cette",
+            "erraient"
+          ],
+          "answer": "Jadis, des loups erraient dans cette forêt.",
+          "alsoCorrect": [
+            "Des loups erraient jadis dans cette forêt.",
+            "Des loups erraient dans cette forêt, jadis."
+          ],
+          "itemId": "jadis"
+        },
+        {
+          "id": "c2-u01-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il erras trois jours dans le désert.",
+          "answer": "Il erra trois jours dans le désert.",
+          "options": [
+            "erra",
+            "errer",
+            "erré"
+          ],
+          "why": "With il, the ending is -a: il erra. It sounds the same.",
+          "itemId": "errer"
+        },
+        {
+          "id": "c2-u01-l2-e37",
+          "type": "fillGap",
+          "prompt": "Elle jura de partir. Dès ___, plus rien ne la retint.",
+          "answer": "lors",
+          "options": [
+            "fois",
+            "lors",
+            "que"
+          ],
+          "itemId": "des-lors"
+        },
+        {
+          "id": "c2-u01-l2-e38",
+          "type": "buildSentence",
+          "english": "Not so long ago, people told stories by the fire. (use on)",
+          "tiles": [
+            "encore",
+            "du",
+            "on",
+            "racontait",
+            "coin",
+            "feu",
+            "au",
+            "histoires",
+            "naguère",
+            "des"
+          ],
+          "answer": "Naguère encore, on racontait des histoires au coin du feu.",
+          "itemId": "naguere"
+        },
+        {
+          "id": "c2-u01-l2-e39",
+          "type": "translate",
+          "english": "His account is deeply moving.",
+          "answer": "Son récit est bouleversant.",
+          "itemId": "un-recit"
+        },
+        {
+          "id": "c2-u01-l2-e40",
+          "type": "dictation",
+          "answer": "Jadis, on lisait à la bougie.",
+          "itemId": "jadis",
+          "audio": "assets/audio/c2/u01/jadis_on_lisait_a_la_bougie.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il était une fois une reine triste.",
+          "itemId": "il-etait-une-fois",
+          "audio": "assets/audio/c2/u01/il_etait_une_fois_une_reine_triste.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e42",
+          "type": "sayIt",
+          "english": "When night fell, he left. (literary)",
+          "answer": "Lorsque la nuit tomba, il partit.",
+          "itemId": "lorsque"
+        },
+        {
+          "id": "c2-u01-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Dès lors, elle ne rit plus.",
+          "itemId": "des-lors",
+          "audio": "assets/audio/c2/u01/des_lors_elle_ne_rit_plus.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e44",
+          "type": "sayIt",
+          "english": "The narrator is lying, I think.",
+          "answer": "Le narrateur ment, je crois.",
+          "alsoCorrect": [
+            "Je crois que le narrateur ment."
+          ],
+          "itemId": "un-narrateur"
+        },
+        {
+          "id": "c2-u01-l2-e45",
+          "type": "sayIt",
+          "english": "The witch cast a spell on him. (literary)",
+          "answer": "La sorcière lui jeta un sort.",
+          "itemId": "un-sort"
+        },
+        {
+          "id": "c2-u01-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il erra longtemps dans les rues vides.",
+          "itemId": "errer",
+          "audio": "assets/audio/c2/u01/il_erra_longtemps_dans_les_rues_vides.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e47",
+          "type": "sayIt",
+          "english": "Not so long ago, the sea came up to here.",
+          "answer": "Naguère encore, la mer venait jusqu'ici.",
+          "alsoCorrect": [
+            "Naguère, la mer venait jusqu'ici."
+          ],
+          "itemId": "naguere"
+        },
+        {
+          "id": "c2-u01-l2-e48",
+          "type": "sayIt",
+          "english": "Tell a tale in five sentences, as a book would. Begin with the magic words.",
+          "answer": "Il était une fois… Un jour, à l'aube, … Dès lors, …",
+          "itemId": "un-recit"
+        },
+        {
+          "id": "c2-u01-l2-e49",
+          "type": "dictation",
+          "answer": "Lorsque l'aube vint, il dormait.",
+          "itemId": "laube",
+          "audio": "assets/audio/c2/u01/lorsque_laube_vint_il_dormait.mp3"
+        },
+        {
+          "id": "c2-u01-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"On va tirer au sort.\" How will the winner be chosen?",
+          "answer": "By chance",
+          "options": [
+            "By magic",
+            "By chance",
+            "By a vote"
+          ],
+          "itemId": "un-sort"
+        },
+        {
+          "id": "c2-u01-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il était une fois": "Once upon a time",
+            "Jadis": "Long ago",
+            "Naguère": "Not long ago",
+            "Dès lors": "From then on",
+            "Un récit": "A story, an account",
+            "Errer": "To wander",
+            "L'aube": "Dawn",
+            "Un sort": "A spell"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u01-l3",
+      "title": "Old music",
+      "topic": "Literary turns of phrase",
+      "outcome": "You can understand the elegant negatives and wishes of written French.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "ne-point",
+          "type": "grammar",
+          "french": "Ne… point",
+          "english": "Not (literary)",
+          "pronunciation": "nuh PWAN",
+          "audio": "assets/audio/c2/u01/ne_point.mp3",
+          "note": "An old ne… pas. Still heard in parts of the countryside.",
+          "exampleFrench": "Je ne le crois point.",
+          "exampleEnglish": "I do not believe it."
+        },
+        {
+          "id": "ne-guere",
+          "type": "grammar",
+          "french": "Ne… guère",
+          "english": "Hardly / Not much",
+          "pronunciation": "nuh GEHR",
+          "audio": "assets/audio/c2/u01/ne_guere.mp3",
+          "note": "Still used in careful speech.",
+          "exampleFrench": "Il ne sort guère.",
+          "exampleEnglish": "He hardly goes out."
+        },
+        {
+          "id": "nul-ne",
+          "type": "phrase",
+          "french": "Nul ne",
+          "english": "No one (formal)",
+          "pronunciation": "newl nuh",
+          "audio": "assets/audio/c2/u01/nul_ne.mp3",
+          "note": "Nul n'est censé ignorer la loi: ignorance of the law is no excuse.",
+          "exampleFrench": "Nul ne sait où il vit.",
+          "exampleEnglish": "No one knows where he lives."
+        },
+        {
+          "id": "fut-ce",
+          "type": "phrase",
+          "french": "Fût-ce",
+          "english": "Even if it were / Be it only",
+          "pronunciation": "FEWSS",
+          "audio": "assets/audio/c2/u01/fut_ce.mp3",
+          "note": "The literary ne serait-ce que. Watch the hat on the u.",
+          "exampleFrench": "Reste, fût-ce une heure.",
+          "exampleEnglish": "Stay, be it only an hour."
+        },
+        {
+          "id": "quil-fut",
+          "type": "grammar",
+          "french": "Bien qu'il fût",
+          "english": "Although he was (literary)",
+          "pronunciation": "byan keel FEW",
+          "audio": "assets/audio/c2/u01/bien_quil_fut.mp3",
+          "note": "The imperfect subjunctive. Today: bien qu'il soit. One hat, and the mood changes!",
+          "exampleFrench": "Bien qu'il fût riche, il vivait seul.",
+          "exampleEnglish": "Although he was rich, he lived alone."
+        },
+        {
+          "id": "sitot",
+          "type": "word",
+          "french": "Sitôt",
+          "english": "As soon as / No sooner",
+          "pronunciation": "see-TOH",
+          "audio": "assets/audio/c2/u01/sitot.mp3",
+          "note": "Sitôt dit, sitôt fait: no sooner said than done.",
+          "exampleFrench": "Sitôt arrivé, il s'endormit.",
+          "exampleEnglish": "As soon as he arrived, he fell asleep."
+        },
+        {
+          "id": "a-linsu-de",
+          "type": "phrase",
+          "french": "À l'insu de",
+          "english": "Without the knowledge of",
+          "pronunciation": "ah lan-SEW duh",
+          "audio": "assets/audio/c2/u01/a_linsu_de.mp3",
+          "note": "À mon insu: without my knowing.",
+          "exampleFrench": "Il partit à l'insu de tous.",
+          "exampleEnglish": "He left without anyone knowing."
+        },
+        {
+          "id": "je-ne-saurais",
+          "type": "phrase",
+          "french": "Je ne saurais dire",
+          "english": "I couldn't say",
+          "pronunciation": "zhuh nuh soh-reh DEER",
+          "audio": "assets/audio/c2/u01/je_ne_saurais_dire.mp3",
+          "note": "No pas! Oser, pouvoir and cesser can drop it too.",
+          "exampleFrench": "Je ne saurais dire pourquoi.",
+          "exampleEnglish": "I couldn't say why."
+        },
+        {
+          "id": "puisse",
+          "type": "word",
+          "french": "Puisse",
+          "english": "May… (a wish)",
+          "pronunciation": "PWEESS",
+          "audio": "assets/audio/c2/u01/puisse.mp3",
+          "note": "The subjunctive of pouvoir, put first.",
+          "exampleFrench": "Puisse-t-il revenir !",
+          "exampleEnglish": "May he come back!"
+        },
+        {
+          "id": "o-combien",
+          "type": "phrase",
+          "french": "Ô combien",
+          "english": "Oh so / How very",
+          "pronunciation": "oh kohn-BYAN",
+          "audio": "assets/audio/c2/u01/o_combien.mp3",
+          "note": "Slightly theatrical, on purpose.",
+          "exampleFrench": "C'est une question ô combien difficile.",
+          "exampleEnglish": "It's an oh so difficult question."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u01-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Jadis": "Long ago",
+            "Dès lors": "From then on",
+            "Errer": "To wander",
+            "Un narrateur": "A narrator",
+            "Quoique": "Although",
+            "Ne serait-ce que": "Even just"
+          }
+        },
+        {
+          "id": "c2-u01-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What happened at dawn?",
+          "french": "À l'aube, lorsque la brume se leva, le château avait disparu.",
+          "answer": "The castle was gone",
+          "options": [
+            "The castle was gone",
+            "It rained",
+            "The king woke up"
+          ],
+          "itemId": "laube",
+          "audio": "assets/audio/c2/u01/a_laube_lorsque_la_brume_se_leva_le_chateau_avait_disparu.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e3",
+          "type": "fillGap",
+          "prompt": "___ la porte s'ouvrit, tous se turent.",
+          "answer": "Lorsque",
+          "options": [
+            "Naguère",
+            "Lorsque",
+            "Jadis"
+          ],
+          "itemId": "lorsque"
+        },
+        {
+          "id": "c2-u01-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je ne vous oublierai point.\" What is the speaker saying?",
+          "answer": "I won't forget you",
+          "options": [
+            "I won't forget you",
+            "I'll forget you",
+            "Don't forget me"
+          ],
+          "itemId": "ne-point"
+        },
+        {
+          "id": "c2-u01-l3-e5",
+          "type": "wordCard",
+          "itemId": "ne-point"
+        },
+        {
+          "id": "c2-u01-l3-e6",
+          "type": "shadowing",
+          "french": "Ne… point",
+          "itemId": "ne-point",
+          "audio": "assets/audio/c2/u01/ne_point.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e7",
+          "type": "wordCard",
+          "itemId": "ne-guere"
+        },
+        {
+          "id": "c2-u01-l3-e8",
+          "type": "wordCard",
+          "itemId": "nul-ne"
+        },
+        {
+          "id": "c2-u01-l3-e9",
+          "type": "shadowing",
+          "french": "Nul ne",
+          "itemId": "nul-ne",
+          "audio": "assets/audio/c2/u01/nul_ne.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e10",
+          "type": "wordCard",
+          "itemId": "fut-ce"
+        },
+        {
+          "id": "c2-u01-l3-e11",
+          "type": "wordCard",
+          "itemId": "quil-fut"
+        },
+        {
+          "id": "c2-u01-l3-e12",
+          "type": "shadowing",
+          "french": "Bien qu'il fût",
+          "itemId": "quil-fut",
+          "audio": "assets/audio/c2/u01/bien_quil_fut.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e13",
+          "type": "wordCard",
+          "itemId": "sitot"
+        },
+        {
+          "id": "c2-u01-l3-e14",
+          "type": "wordCard",
+          "itemId": "a-linsu-de"
+        },
+        {
+          "id": "c2-u01-l3-e15",
+          "type": "shadowing",
+          "french": "À l'insu de",
+          "itemId": "a-linsu-de",
+          "audio": "assets/audio/c2/u01/a_linsu_de.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e16",
+          "type": "wordCard",
+          "itemId": "je-ne-saurais"
+        },
+        {
+          "id": "c2-u01-l3-e17",
+          "type": "wordCard",
+          "itemId": "puisse"
+        },
+        {
+          "id": "c2-u01-l3-e18",
+          "type": "shadowing",
+          "french": "Puisse",
+          "itemId": "puisse",
+          "audio": "assets/audio/c2/u01/puisse.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e19",
+          "type": "wordCard",
+          "itemId": "o-combien"
+        },
+        {
+          "id": "c2-u01-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What do people know about the painter?",
+          "french": "Nul ne connaît le vrai nom de ce peintre, mort en 1623 dans la misère.",
+          "answer": "Not his name",
+          "options": [
+            "Only his age",
+            "Not his name",
+            "Everything"
+          ],
+          "itemId": "nul-ne",
+          "audio": "assets/audio/c2/u01/nul_ne_connait_le_vrai_nom_de_ce_peintre_mort_en_1623_dans_la_misere.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Ne… guère": "Hardly",
+            "Nul ne": "No one",
+            "Sitôt": "As soon as",
+            "À l'insu de": "Without the knowledge of",
+            "Puisse": "May…, a wish"
+          }
+        },
+        {
+          "id": "c2-u01-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Bien qu'il fût malade, il dansa.\" How would you say it today?",
+          "answer": "Bien qu'il soit malade, il danse.",
+          "options": [
+            "S'il est malade, il danse.",
+            "Parce qu'il est malade, il danse.",
+            "Bien qu'il soit malade, il danse."
+          ],
+          "itemId": "quil-fut"
+        },
+        {
+          "id": "c2-u01-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the mother wish?",
+          "french": "Puisses-tu trouver là-bas la paix que tu n'as pas trouvée ici, mon fils.",
+          "answer": "Peace for her son",
+          "options": [
+            "A letter",
+            "Peace for her son",
+            "Money for her son"
+          ],
+          "itemId": "puisse",
+          "audio": "assets/audio/c2/u01/puisses_tu_trouver_la_bas_la_paix_que_tu_nas_pas_trouvee_ici_mon_fils.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne saurais vous répondre.\" Can the person answer?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "je-ne-saurais"
+        },
+        {
+          "id": "c2-u01-l3-e25",
+          "type": "match",
+          "prompt": "Match the literary phrase to the everyday one.",
+          "pairs": {
+            "Ne… point": "ne… pas",
+            "Nul ne": "personne ne",
+            "Fût-ce": "ne serait-ce que",
+            "Sitôt": "dès que"
+          },
+          "itemId": "fut-ce"
+        },
+        {
+          "id": "c2-u01-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "How did she marry?",
+          "french": "Ils se marièrent un mardi, à l'insu de leurs deux familles.",
+          "answer": "In secret",
+          "options": [
+            "In secret",
+            "In church, with everyone",
+            "In a hurry"
+          ],
+          "itemId": "a-linsu-de",
+          "audio": "assets/audio/c2/u01/ils_se_marierent_un_mardi_a_linsu_de_leurs_deux_familles.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Ne… guère",
+            "Ne… point",
+            "Ô combien",
+            "Nul ne"
+          ],
+          "answer": "Ô combien",
+          "why": "The others are negative.",
+          "itemId": "o-combien"
+        },
+        {
+          "id": "c2-u01-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Le vieux comte ne parlait guère.\" How much did the count speak?",
+          "answer": "Very little",
+          "options": [
+            "A lot",
+            "Very little",
+            "Not at all, ever"
+          ],
+          "itemId": "ne-guere"
+        },
+        {
+          "id": "c2-u01-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "How long did it take?",
+          "french": "« Construisez-moi un pont ! » Sitôt dit, sitôt fait : le lendemain, le pont était là.",
+          "answer": "No time at all",
+          "options": [
+            "It never came",
+            "A year",
+            "No time at all"
+          ],
+          "itemId": "sitot",
+          "audio": "assets/audio/c2/u01/construisez_moi_un_pont_sitot_dit_sitot_fait_le_lendemain_le_pont.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e30",
+          "type": "fillGap",
+          "prompt": "Elle quitta la maison à l'___ de son père.",
+          "answer": "insu",
+          "options": [
+            "aube",
+            "insu",
+            "envers"
+          ],
+          "itemId": "a-linsu-de"
+        },
+        {
+          "id": "c2-u01-l3-e31",
+          "type": "buildSentence",
+          "english": "No one knows how the story ends. (use nul)",
+          "tiles": [
+            "finit",
+            "nul",
+            "sait",
+            "ne",
+            "comment",
+            "l'histoire"
+          ],
+          "answer": "Nul ne sait comment finit l'histoire.",
+          "itemId": "nul-ne"
+        },
+        {
+          "id": "c2-u01-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je ne le connais points, Monsieur.",
+          "answer": "Je ne le connais point, Monsieur.",
+          "options": [
+            "poing",
+            "pointe",
+            "point"
+          ],
+          "why": "Ne… point never takes an s. It sounds the same.",
+          "itemId": "ne-point"
+        },
+        {
+          "id": "c2-u01-l3-e33",
+          "type": "fillGap",
+          "prompt": "___-t-elle nous pardonner un jour !",
+          "answer": "Puisse",
+          "options": [
+            "Pouvait",
+            "Puisse",
+            "Peut"
+          ],
+          "itemId": "puisse"
+        },
+        {
+          "id": "c2-u01-l3-e34",
+          "type": "translate",
+          "english": "He hardly goes out. (use guère)",
+          "answer": "Il ne sort guère.",
+          "itemId": "ne-guere"
+        },
+        {
+          "id": "c2-u01-l3-e35",
+          "type": "buildSentence",
+          "english": "Although he was a king, he washed his own shirts. (literary, use fût)",
+          "tiles": [
+            "fût",
+            "lui-même",
+            "qu'il",
+            "ses",
+            "chemises",
+            "bien",
+            "lavait",
+            "roi",
+            "il"
+          ],
+          "answer": "Bien qu'il fût roi, il lavait lui-même ses chemises.",
+          "alsoCorrect": [
+            "Bien qu'il fût roi, il lavait ses chemises lui-même."
+          ],
+          "itemId": "quil-fut"
+        },
+        {
+          "id": "c2-u01-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Sitôt arrivée, il demanda à boire.",
+          "answer": "Sitôt arrivé, il demanda à boire.",
+          "options": [
+            "arrivé",
+            "arrivait",
+            "arriver"
+          ],
+          "why": "It's about il: arrivé. It sounds the same.",
+          "itemId": "sitot"
+        },
+        {
+          "id": "c2-u01-l3-e37",
+          "type": "fillGap",
+          "prompt": "Accordez-moi un instant, ___ une minute.",
+          "answer": "fût-ce",
+          "options": [
+            "fût-ce",
+            "puisse",
+            "sitôt"
+          ],
+          "itemId": "fut-ce"
+        },
+        {
+          "id": "c2-u01-l3-e38",
+          "type": "buildSentence",
+          "english": "He was an oh so patient teacher. (use c'était)",
+          "tiles": [
+            "professeur",
+            "combien",
+            "patient",
+            "c'était",
+            "ô",
+            "un"
+          ],
+          "answer": "C'était un professeur ô combien patient.",
+          "itemId": "o-combien"
+        },
+        {
+          "id": "c2-u01-l3-e39",
+          "type": "translate",
+          "english": "I couldn't say why. (literary)",
+          "answer": "Je ne saurais dire pourquoi.",
+          "itemId": "je-ne-saurais"
+        },
+        {
+          "id": "c2-u01-l3-e40",
+          "type": "dictation",
+          "answer": "Nul ne le vit partir.",
+          "itemId": "nul-ne",
+          "audio": "assets/audio/c2/u01/nul_ne_le_vit_partir.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne le crois point.",
+          "itemId": "ne-point",
+          "audio": "assets/audio/c2/u01/je_ne_le_crois_point.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e42",
+          "type": "sayIt",
+          "english": "May he come back!",
+          "answer": "Puisse-t-il revenir !",
+          "itemId": "puisse"
+        },
+        {
+          "id": "c2-u01-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Bien qu'il fût riche, il vivait seul.",
+          "itemId": "quil-fut",
+          "audio": "assets/audio/c2/u01/bien_quil_fut_riche_il_vivait_seul.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e44",
+          "type": "sayIt",
+          "english": "He left without anyone knowing. (literary, use insu)",
+          "answer": "Il partit à l'insu de tous.",
+          "itemId": "a-linsu-de"
+        },
+        {
+          "id": "c2-u01-l3-e45",
+          "type": "sayIt",
+          "english": "As soon as he arrived, he fell asleep. (literary)",
+          "answer": "Sitôt arrivé, il s'endormit.",
+          "itemId": "sitot"
+        },
+        {
+          "id": "c2-u01-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Reste, fût-ce une heure.",
+          "itemId": "fut-ce",
+          "audio": "assets/audio/c2/u01/reste_fut_ce_une_heure.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e47",
+          "type": "sayIt",
+          "english": "It's an oh so difficult question.",
+          "answer": "C'est une question ô combien difficile.",
+          "itemId": "o-combien"
+        },
+        {
+          "id": "c2-u01-l3-e48",
+          "type": "sayIt",
+          "english": "Turn this into everyday French, then explain it: \"Nul ne saurait vivre sans amour, fût-ce un roi.\"",
+          "answer": "Personne ne peut… même…",
+          "itemId": "je-ne-saurais"
+        },
+        {
+          "id": "c2-u01-l3-e49",
+          "type": "dictation",
+          "answer": "Il ne dort guère, et ne mange point.",
+          "itemId": "ne-guere",
+          "audio": "assets/audio/c2/u01/il_ne_dort_guere_et_ne_mange_point.mp3"
+        },
+        {
+          "id": "c2-u01-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Nul n'est censé ignorer la loi.\" You didn't know the rule. Does it help you?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "nul-ne"
+        },
+        {
+          "id": "c2-u01-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Ne… point": "Not, in books",
+            "Ne… guère": "Hardly",
+            "Fût-ce": "Be it only",
+            "Bien qu'il fût": "Although he was",
+            "Sitôt": "As soon as",
+            "À l'insu de": "Without the knowledge of",
+            "Je ne saurais dire": "I couldn't say",
+            "Ô combien": "Oh so"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u01-l4",
+      "title": "Light and silence",
+      "topic": "A writer's words",
+      "outcome": "You can feel the shades in a literary description.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "contempler",
+          "type": "word",
+          "french": "Contempler",
+          "english": "To gaze at / To contemplate",
+          "verb": "contempler",
+          "pronunciation": "kohn-tahn-PLAY",
+          "audio": "assets/audio/c2/u01/contempler.mp3",
+          "note": "Long, quietly, with pleasure or wonder.",
+          "exampleFrench": "Elle contemplait la mer.",
+          "exampleEnglish": "She was gazing at the sea."
+        },
+        {
+          "id": "songer",
+          "type": "word",
+          "french": "Songer à",
+          "english": "To think of / To dream of",
+          "verb": "songer",
+          "pronunciation": "sohn-ZHAY ah",
+          "audio": "assets/audio/c2/u01/songer_a.mp3",
+          "note": "Softer than penser. Un songe is a dream.",
+          "exampleFrench": "Il songeait à son enfance.",
+          "exampleEnglish": "He was thinking of his childhood."
+        },
+        {
+          "id": "murmurer",
+          "type": "word",
+          "french": "Murmurer",
+          "english": "To murmur / To whisper",
+          "verb": "murmurer",
+          "pronunciation": "mewr-mew-RAY",
+          "audio": "assets/audio/c2/u01/murmurer.mp3",
+          "note": "People do it, and so do streams.",
+          "exampleFrench": "« Viens », murmura-t-il.",
+          "exampleEnglish": "\"Come,\" he murmured."
+        },
+        {
+          "id": "fremir",
+          "type": "word",
+          "french": "Frémir",
+          "english": "To shiver / To quiver",
+          "verb": "frémir",
+          "pronunciation": "fray-MEER",
+          "audio": "assets/audio/c2/u01/fremir.mp3",
+          "note": "From fear, or like leaves in the wind. In a recipe: to simmer.",
+          "exampleFrench": "Elle frémit en l'entendant.",
+          "exampleEnglish": "She shivered on hearing him."
+        },
+        {
+          "id": "secrier",
+          "type": "word",
+          "french": "S'écrier",
+          "english": "To exclaim",
+          "verb": "s'écrier",
+          "pronunciation": "say-kree-AY",
+          "audio": "assets/audio/c2/u01/secrier.mp3",
+          "note": "In dialogue: « Enfin ! » s'écria-t-elle.",
+          "exampleFrench": "« Enfin ! » s'écria-t-elle.",
+          "exampleEnglish": "\"At last!\" she exclaimed."
+        },
+        {
+          "id": "le-crepuscule",
+          "type": "word",
+          "french": "Le crépuscule",
+          "english": "Dusk / Twilight",
+          "pronunciation": "luh kray-pews-KEWL",
+          "audio": "assets/audio/c2/u01/le_crepuscule.mp3",
+          "note": "The other end of the day from l'aube.",
+          "exampleFrench": "Le crépuscule tombait sur le port.",
+          "exampleEnglish": "Dusk was falling over the harbour."
+        },
+        {
+          "id": "la-brume",
+          "type": "word",
+          "french": "La brume",
+          "english": "Mist",
+          "pronunciation": "la BREWM",
+          "audio": "assets/audio/c2/u01/la_brume.mp3",
+          "note": "Lighter than le brouillard. Brumeux: misty.",
+          "exampleFrench": "La brume cachait l'île.",
+          "exampleEnglish": "Mist hid the island."
+        },
+        {
+          "id": "une-lueur",
+          "type": "word",
+          "french": "Une lueur",
+          "english": "A glimmer",
+          "pronunciation": "ewn lew-UHR",
+          "audio": "assets/audio/c2/u01/une_lueur.mp3",
+          "note": "Une lueur d'espoir: a glimmer of hope.",
+          "exampleFrench": "Une lueur brillait dans la nuit.",
+          "exampleEnglish": "A glimmer shone in the night."
+        },
+        {
+          "id": "la-melancolie",
+          "type": "word",
+          "french": "La mélancolie",
+          "english": "Melancholy",
+          "pronunciation": "la may-lahn-ko-LEE",
+          "audio": "assets/audio/c2/u01/la_melancolie.mp3",
+          "note": "A gentle, almost pleasant sadness.",
+          "exampleFrench": "Cette chanson est pleine de mélancolie.",
+          "exampleEnglish": "This song is full of melancholy."
+        },
+        {
+          "id": "paisible",
+          "type": "word",
+          "french": "Paisible",
+          "english": "Peaceful",
+          "pronunciation": "peh-ZEEBL",
+          "audio": "assets/audio/c2/u01/paisible.mp3",
+          "note": "From paix. For a village, a sleep, a face.",
+          "exampleFrench": "Il menait une vie paisible.",
+          "exampleEnglish": "He led a peaceful life."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u01-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Ne… guère": "Hardly",
+            "Nul ne": "No one",
+            "Sitôt": "As soon as",
+            "À l'insu de": "Without the knowledge of",
+            "Bouleversant": "Deeply moving",
+            "Avoir le cafard": "To feel down"
+          }
+        },
+        {
+          "id": "c2-u01-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What was the old woman's habit?",
+          "french": "La vieille dame ne parlait guère, mais elle écoutait comme personne.",
+          "answer": "Listening",
+          "options": [
+            "Singing",
+            "Listening",
+            "Talking"
+          ],
+          "itemId": "ne-guere",
+          "audio": "assets/audio/c2/u01/la_vieille_dame_ne_parlait_guere_mais_elle_ecoutait_comme_personne.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Puissent-elle être heureuse !",
+          "answer": "Puisse-t-elle être heureuse !",
+          "options": [
+            "Puisses-elle",
+            "Puis-t-elle",
+            "Puisse-t-elle"
+          ],
+          "why": "One person: puisse-t-elle, with a t to help the voice.",
+          "itemId": "puisse"
+        },
+        {
+          "id": "c2-u01-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Assis sur le rocher, il contempla longtemps le soleil qui se couchait.\" What did he do?",
+          "answer": "Looked, quietly",
+          "options": [
+            "Complained",
+            "Slept",
+            "Looked, quietly"
+          ],
+          "itemId": "contempler"
+        },
+        {
+          "id": "c2-u01-l4-e5",
+          "type": "wordCard",
+          "itemId": "contempler"
+        },
+        {
+          "id": "c2-u01-l4-e6",
+          "type": "shadowing",
+          "french": "Contempler",
+          "itemId": "contempler",
+          "audio": "assets/audio/c2/u01/contempler.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e7",
+          "type": "wordCard",
+          "itemId": "songer"
+        },
+        {
+          "id": "c2-u01-l4-e8",
+          "type": "wordCard",
+          "itemId": "murmurer"
+        },
+        {
+          "id": "c2-u01-l4-e9",
+          "type": "shadowing",
+          "french": "Murmurer",
+          "itemId": "murmurer",
+          "audio": "assets/audio/c2/u01/murmurer.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e10",
+          "type": "wordCard",
+          "itemId": "fremir"
+        },
+        {
+          "id": "c2-u01-l4-e11",
+          "type": "wordCard",
+          "itemId": "secrier"
+        },
+        {
+          "id": "c2-u01-l4-e12",
+          "type": "shadowing",
+          "french": "S'écrier",
+          "itemId": "secrier",
+          "audio": "assets/audio/c2/u01/secrier.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e13",
+          "type": "wordCard",
+          "itemId": "le-crepuscule"
+        },
+        {
+          "id": "c2-u01-l4-e14",
+          "type": "wordCard",
+          "itemId": "la-brume"
+        },
+        {
+          "id": "c2-u01-l4-e15",
+          "type": "shadowing",
+          "french": "La brume",
+          "itemId": "la-brume",
+          "audio": "assets/audio/c2/u01/la_brume.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e16",
+          "type": "wordCard",
+          "itemId": "une-lueur"
+        },
+        {
+          "id": "c2-u01-l4-e17",
+          "type": "wordCard",
+          "itemId": "la-melancolie"
+        },
+        {
+          "id": "c2-u01-l4-e18",
+          "type": "shadowing",
+          "french": "La mélancolie",
+          "itemId": "la-melancolie",
+          "audio": "assets/audio/c2/u01/la_melancolie.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e19",
+          "type": "wordCard",
+          "itemId": "paisible"
+        },
+        {
+          "id": "c2-u01-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What time of day is it?",
+          "french": "C'était l'heure du crépuscule : les chats devenaient gris, et les premières lampes s'allumaient.",
+          "answer": "Evening",
+          "options": [
+            "Noon",
+            "Evening",
+            "Morning"
+          ],
+          "itemId": "le-crepuscule",
+          "audio": "assets/audio/c2/u01/cetait_lheure_du_crepuscule_les_chats_devenaient_gris_et_les.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Contempler": "To gaze at",
+            "Songer à": "To think of",
+            "Frémir": "To shiver",
+            "Une lueur": "A glimmer",
+            "Paisible": "Peaceful"
+          }
+        },
+        {
+          "id": "c2-u01-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "« Le feu ! Le feu ! » What did the guard do?",
+          "answer": "Il s'écria.",
+          "options": [
+            "Il s'écria.",
+            "Il songea.",
+            "Il murmura."
+          ],
+          "itemId": "secrier"
+        },
+        {
+          "id": "c2-u01-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why couldn't the sailors see the coast?",
+          "french": "Une brume épaisse flottait sur l'eau, et le phare lui-même avait disparu.",
+          "answer": "Because of the mist",
+          "options": [
+            "It was night",
+            "There was no coast",
+            "Because of the mist"
+          ],
+          "itemId": "la-brume",
+          "audio": "assets/audio/c2/u01/une_brume_epaisse_flottait_sur_leau_et_le_phare_lui_meme_avait_disparu.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Les feuilles frémissaient.\" What were the leaves doing?",
+          "answer": "Moving gently",
+          "options": [
+            "Falling",
+            "Burning",
+            "Moving gently"
+          ],
+          "itemId": "fremir"
+        },
+        {
+          "id": "c2-u01-l4-e25",
+          "type": "match",
+          "prompt": "Match the sound to the verb.",
+          "pairs": {
+            "Tout bas": "murmurer",
+            "Très fort": "s'écrier",
+            "Sans un mot": "contempler"
+          },
+          "itemId": "murmurer"
+        },
+        {
+          "id": "c2-u01-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is left for the family?",
+          "french": "Les recherches continuent depuis dix jours. Il reste une lueur d'espoir.",
+          "answer": "A little hope",
+          "options": [
+            "A little hope",
+            "Good news",
+            "No hope"
+          ],
+          "itemId": "une-lueur",
+          "audio": "assets/audio/c2/u01/les_recherches_continuent_depuis_dix_jours_il_reste_une_lueur_despoir.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La brume",
+            "Le crépuscule",
+            "L'aube",
+            "La mélancolie"
+          ],
+          "answer": "La mélancolie",
+          "why": "You can see the others outside.",
+          "itemId": "la-melancolie"
+        },
+        {
+          "id": "c2-u01-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "« Il songea à elle toute la nuit. » What was he doing?",
+          "answer": "Thinking of her",
+          "options": [
+            "Thinking of her",
+            "Looking for her",
+            "Speaking to her"
+          ],
+          "itemId": "songer"
+        },
+        {
+          "id": "c2-u01-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What was the village like?",
+          "french": "C'était un village paisible, où le seul événement du jour était le passage du facteur.",
+          "answer": "Quiet",
+          "options": [
+            "Crowded",
+            "Quiet",
+            "Dangerous"
+          ],
+          "itemId": "paisible",
+          "audio": "assets/audio/c2/u01/cetait_un_village_paisible_ou_le_seul_evenement_du_jour_etait_le.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e30",
+          "type": "fillGap",
+          "prompt": "« Ne dis rien », ___-t-elle à son oreille.",
+          "answer": "murmura",
+          "options": [
+            "murmura",
+            "s'écria",
+            "frémit"
+          ],
+          "itemId": "murmurer"
+        },
+        {
+          "id": "c2-u01-l4-e31",
+          "type": "buildSentence",
+          "english": "He often thought of the peaceful house of his childhood. (use songeait)",
+          "tiles": [
+            "la",
+            "maison",
+            "son",
+            "songeait",
+            "de",
+            "enfance",
+            "souvent",
+            "il",
+            "à",
+            "paisible"
+          ],
+          "answer": "Il songeait souvent à la maison paisible de son enfance.",
+          "alsoCorrect": [
+            "Souvent, il songeait à la maison paisible de son enfance."
+          ],
+          "itemId": "songer"
+        },
+        {
+          "id": "c2-u01-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle contempla la mer, plein de mélancolie.",
+          "answer": "Elle contempla la mer, pleine de mélancolie.",
+          "options": [
+            "pleins",
+            "plaine",
+            "pleine"
+          ],
+          "why": "It's about elle: pleine.",
+          "itemId": "la-melancolie"
+        },
+        {
+          "id": "c2-u01-l4-e33",
+          "type": "fillGap",
+          "prompt": "Au loin, une ___ tremblait derrière la vitre.",
+          "answer": "lueur",
+          "options": [
+            "aube",
+            "lueur",
+            "brume"
+          ],
+          "itemId": "une-lueur"
+        },
+        {
+          "id": "c2-u01-l4-e34",
+          "type": "translate",
+          "english": "She shivered on hearing him. (literary)",
+          "answer": "Elle frémit en l'entendant.",
+          "itemId": "fremir"
+        },
+        {
+          "id": "c2-u01-l4-e35",
+          "type": "buildSentence",
+          "english": "At dusk, the mist came up from the river. (literary, use monta)",
+          "tiles": [
+            "la",
+            "la",
+            "au",
+            "monta",
+            "rivière",
+            "crépuscule",
+            "de",
+            "brume"
+          ],
+          "answer": "Au crépuscule, la brume monta de la rivière.",
+          "alsoCorrect": [
+            "La brume monta de la rivière au crépuscule."
+          ],
+          "itemId": "la-brume"
+        },
+        {
+          "id": "c2-u01-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "« Enfin ! » s'écriat le roi.",
+          "answer": "« Enfin ! » s'écria le roi.",
+          "options": [
+            "s'écria",
+            "s'écrié",
+            "s'écrier"
+          ],
+          "why": "With il, the ending is -a, with no t. It sounds the same.",
+          "itemId": "secrier"
+        },
+        {
+          "id": "c2-u01-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il dormait d'un sommeil ___, un livre sur le ventre.",
+          "answer": "paisible",
+          "options": [
+            "brumeux",
+            "paisible",
+            "crépuscule"
+          ],
+          "itemId": "paisible"
+        },
+        {
+          "id": "c2-u01-l4-e38",
+          "type": "buildSentence",
+          "english": "They gazed at the stars without saying a word. (use contemplaient)",
+          "tiles": [
+            "contemplaient",
+            "ils",
+            "mot",
+            "étoiles",
+            "les",
+            "dire",
+            "sans",
+            "un"
+          ],
+          "answer": "Ils contemplaient les étoiles sans dire un mot.",
+          "alsoCorrect": [
+            "Sans dire un mot, ils contemplaient les étoiles."
+          ],
+          "itemId": "contempler"
+        },
+        {
+          "id": "c2-u01-l4-e39",
+          "type": "translate",
+          "english": "Dusk was falling over the harbour.",
+          "answer": "Le crépuscule tombait sur le port.",
+          "itemId": "le-crepuscule"
+        },
+        {
+          "id": "c2-u01-l4-e40",
+          "type": "dictation",
+          "answer": "Une lueur d'espoir brilla dans ses yeux.",
+          "itemId": "une-lueur",
+          "audio": "assets/audio/c2/u01/une_lueur_despoir_brilla_dans_ses_yeux.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La brume cachait l'île.",
+          "itemId": "la-brume",
+          "audio": "assets/audio/c2/u01/la_brume_cachait_lile.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e42",
+          "type": "sayIt",
+          "english": "He was thinking of his childhood. (use songer)",
+          "answer": "Il songeait à son enfance.",
+          "itemId": "songer"
+        },
+        {
+          "id": "c2-u01-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Viens », murmura-t-il.",
+          "itemId": "murmurer",
+          "audio": "assets/audio/c2/u01/viens_murmura_t_il.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e44",
+          "type": "sayIt",
+          "english": "She was gazing at the sea.",
+          "answer": "Elle contemplait la mer.",
+          "itemId": "contempler"
+        },
+        {
+          "id": "c2-u01-l4-e45",
+          "type": "sayIt",
+          "english": "This song is full of melancholy.",
+          "answer": "Cette chanson est pleine de mélancolie.",
+          "itemId": "la-melancolie"
+        },
+        {
+          "id": "c2-u01-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Enfin ! » s'écria-t-elle.",
+          "itemId": "secrier",
+          "audio": "assets/audio/c2/u01/enfin_secria_t_elle.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e47",
+          "type": "sayIt",
+          "english": "He led a peaceful life.",
+          "answer": "Il menait une vie paisible.",
+          "itemId": "paisible"
+        },
+        {
+          "id": "c2-u01-l4-e48",
+          "type": "sayIt",
+          "english": "Describe the view from a window at dusk, as a novelist would: the light, one sound, one feeling.",
+          "answer": "Le crépuscule… Une lueur… Je songe à…",
+          "itemId": "le-crepuscule"
+        },
+        {
+          "id": "c2-u01-l4-e49",
+          "type": "dictation",
+          "answer": "Les feuilles frémissaient dans la brume.",
+          "itemId": "fremir",
+          "audio": "assets/audio/c2/u01/les_feuilles_fremissaient_dans_la_brume.mp3"
+        },
+        {
+          "id": "c2-u01-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "In a recipe: \"Laissez frémir dix minutes.\" What should the water do?",
+          "answer": "Barely boil",
+          "options": [
+            "Freeze",
+            "Barely boil",
+            "Boil hard"
+          ],
+          "itemId": "fremir"
+        },
+        {
+          "id": "c2-u01-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Songer à": "To think of",
+            "Murmurer": "To murmur",
+            "S'écrier": "To exclaim",
+            "Le crépuscule": "Dusk",
+            "La brume": "Mist",
+            "Une lueur": "A glimmer",
+            "La mélancolie": "Melancholy",
+            "Contempler": "To gaze at"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u01-l5",
+      "title": "The bookshop reading",
+      "outcome": "You can read a literary page and talk about it.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c2-u01-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Le passé simple": "The past historic",
+            "Un narrateur": "A narrator",
+            "Un récit": "A story",
+            "Un sort": "A spell",
+            "L'aube": "Dawn",
+            "Le crépuscule": "Dusk",
+            "La brume": "Mist",
+            "Une lueur": "A glimmer"
+          }
+        },
+        {
+          "id": "c2-u01-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "How does Aliénor begin?",
+          "french": "« Il était une fois une île que nul ne trouvait sur les cartes. »",
+          "answer": "With an island nobody can find",
+          "options": [
+            "With an island nobody can find",
+            "With a map",
+            "With a king"
+          ],
+          "itemId": "il-etait-une-fois",
+          "audio": "assets/audio/c2/u01/il_etait_une_fois_une_ile_que_nul_ne_trouvait_sur_les_cartes.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e3",
+          "type": "buildSentence",
+          "english": "When dusk came, an old man came to the harbour. (literary, use tomba)",
+          "tiles": [
+            "le",
+            "crépuscule",
+            "vint",
+            "au",
+            "un",
+            "port",
+            "vieil",
+            "homme",
+            "lorsque",
+            "tomba"
+          ],
+          "answer": "Lorsque le crépuscule tomba, un vieil homme vint au port.",
+          "alsoCorrect": [
+            "Un vieil homme vint au port lorsque le crépuscule tomba."
+          ],
+          "itemId": "il-vint"
+        },
+        {
+          "id": "c2-u01-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Il prirent une petite barque et partit seul.",
+          "answer": "Il prit une petite barque et partit seul.",
+          "options": [
+            "prie",
+            "prix",
+            "prit"
+          ],
+          "why": "One man: il prit. Then: il partit.",
+          "itemId": "il-prit"
+        },
+        {
+          "id": "c2-u01-l5-e5",
+          "type": "fillGap",
+          "prompt": "Il n'___ point peur, car il connaissait la mer.",
+          "answer": "eut",
+          "options": [
+            "eut",
+            "fit",
+            "fut"
+          ],
+          "itemId": "il-eut"
+        },
+        {
+          "id": "c2-u01-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Il fut, dit-on, un grand capitaine.\" How would you say it today?",
+          "answer": "Il a été un grand capitaine.",
+          "options": [
+            "Il fuit un grand capitaine.",
+            "Il sera un grand capitaine.",
+            "Il a été un grand capitaine."
+          ],
+          "itemId": "il-fut"
+        },
+        {
+          "id": "c2-u01-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Contempler": "To gaze at",
+            "Errer": "To wander",
+            "Frémir": "To shiver",
+            "Murmurer": "To murmur",
+            "S'écrier": "To exclaim",
+            "Songer à": "To think of",
+            "Paisible": "Peaceful"
+          }
+        },
+        {
+          "id": "c2-u01-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What did the old man see?",
+          "french": "À l'aube, il vit une lueur dans la brume, puis une plage, puis une enfant.",
+          "answer": "A light, a beach, a child",
+          "options": [
+            "Nothing",
+            "A ship",
+            "A light, a beach, a child"
+          ],
+          "itemId": "il-vit",
+          "audio": "assets/audio/c2/u01/a_laube_il_vit_une_lueur_dans_la_brume_puis_une_plage_puis_une_enfant.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e9",
+          "type": "fillGap",
+          "prompt": "« Je vous attendais », ___-t-elle si bas qu'il crut rêver.",
+          "answer": "murmura",
+          "options": [
+            "murmura",
+            "s'écria",
+            "frémit"
+          ],
+          "itemId": "murmurer"
+        },
+        {
+          "id": "c2-u01-l5-e10",
+          "type": "match",
+          "prompt": "Match the literary phrase to the everyday one.",
+          "pairs": {
+            "Il ne parlait guère": "il parlait peu",
+            "Nul ne savait": "personne ne savait",
+            "Sitôt levé": "dès qu'il fut debout",
+            "À l'insu de tous": "en secret"
+          },
+          "itemId": "a-linsu-de"
+        },
+        {
+          "id": "c2-u01-l5-e11",
+          "type": "buildSentence",
+          "english": "From then on, he no longer thought of the harbour. (use songer, literary)",
+          "tiles": [
+            "plus",
+            "il",
+            "songea",
+            "au",
+            "dès",
+            "lors",
+            "port",
+            "ne"
+          ],
+          "answer": "Dès lors, il ne songea plus au port.",
+          "itemId": "des-lors"
+        },
+        {
+          "id": "c2-u01-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Ils parla de la mer jusqu'au soir.",
+          "answer": "Ils parlèrent de la mer jusqu'au soir.",
+          "options": [
+            "parlèrent",
+            "parlions",
+            "parlas"
+          ],
+          "why": "Two people: ils parlèrent.",
+          "itemId": "ils-parlerent"
+        },
+        {
+          "id": "c2-u01-l5-e13",
+          "type": "translate",
+          "english": "No one knows where he lives. (use nul)",
+          "answer": "Nul ne sait où il vit.",
+          "itemId": "nul-ne"
+        },
+        {
+          "id": "c2-u01-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What did the child ask?",
+          "french": "« Restez, fût-ce une nuit », dit l'enfant. Il resta sept ans.",
+          "answer": "To stay one night",
+          "options": [
+            "To sing",
+            "To leave",
+            "To stay one night"
+          ],
+          "itemId": "fut-ce",
+          "audio": "assets/audio/c2/u01/restez_fut_ce_une_nuit_dit_lenfant_il_resta_sept_ans.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Il resta sept ans.\" Then he left while she slept. How?",
+          "answer": "À son insu",
+          "options": [
+            "À son insu",
+            "À l'aise",
+            "À la rigueur"
+          ],
+          "itemId": "a-linsu-de"
+        },
+        {
+          "id": "c2-u01-l5-e16",
+          "type": "fillGap",
+          "prompt": "Bien qu'il ___ vieux, il rama sans s'arrêter.",
+          "answer": "fût",
+          "options": [
+            "est",
+            "fût",
+            "sera"
+          ],
+          "itemId": "quil-fut"
+        },
+        {
+          "id": "c2-u01-l5-e17",
+          "type": "buildSentence",
+          "english": "Although he was tired, he went as far as the church. (literary, use alla)",
+          "tiles": [
+            "jusqu'à",
+            "l'église",
+            "alla",
+            "qu'il",
+            "il",
+            "fût",
+            "fatigué",
+            "bien"
+          ],
+          "answer": "Bien qu'il fût fatigué, il alla jusqu'à l'église.",
+          "alsoCorrect": [
+            "Il alla jusqu'à l'église, bien qu'il fût fatigué."
+          ],
+          "itemId": "il-alla"
+        },
+        {
+          "id": "c2-u01-l5-e18",
+          "type": "match",
+          "prompt": "Match the word to its time.",
+          "pairs": {
+            "Jadis": "il y a très longtemps",
+            "Naguère": "il y a peu",
+            "Dès lors": "à partir de ce moment",
+            "Sitôt": "tout de suite après"
+          },
+          "itemId": "naguere"
+        },
+        {
+          "id": "c2-u01-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il eut les yeux vers la tour et ne vit personne.",
+          "answer": "Il leva les yeux vers la tour et ne vit personne.",
+          "options": [
+            "leva",
+            "vint",
+            "fut"
+          ],
+          "why": "To look up is lever les yeux: il leva.",
+          "itemId": "il-vit"
+        },
+        {
+          "id": "c2-u01-l5-e20",
+          "type": "translate",
+          "english": "As soon as he arrived, he fell asleep. (literary)",
+          "answer": "Sitôt arrivé, il s'endormit.",
+          "itemId": "sitot"
+        },
+        {
+          "id": "c2-u01-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How does the tale end?",
+          "french": "Il mourut un soir de brume. On trouva dans sa main un petit coquillage bleu.",
+          "answer": "The man dies, holding a shell",
+          "options": [
+            "The man dies, holding a shell",
+            "He marries",
+            "He finds gold"
+          ],
+          "itemId": "il-mourut",
+          "audio": "assets/audio/c2/u01/il_mourut_un_soir_de_brume_on_trouva_dans_sa_main_un_petit_coquillage.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "L'aube": "le crépuscule",
+            "Murmurer": "s'écrier",
+            "Paisible": "agité"
+          },
+          "itemId": "paisible"
+        },
+        {
+          "id": "c2-u01-l5-e23",
+          "type": "fillGap",
+          "prompt": "Tiens, dit Aliénor, le ___ ne dit pas si l'île existait.",
+          "answer": "narrateur",
+          "options": [
+            "crépuscule",
+            "narrateur",
+            "sort"
+          ],
+          "itemId": "un-narrateur"
+        },
+        {
+          "id": "c2-u01-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un conte",
+            "Une lueur",
+            "Un récit",
+            "Un roman"
+          ],
+          "answer": "Une lueur",
+          "why": "The others are stories.",
+          "itemId": "un-recit"
+        },
+        {
+          "id": "c2-u01-l5-e25",
+          "type": "buildSentence",
+          "english": "It's an oh so sad story, and yet I'm smiling.",
+          "tiles": [
+            "histoire",
+            "une",
+            "ô",
+            "je",
+            "pourtant",
+            "combien",
+            "souris",
+            "c'est",
+            "triste",
+            "et"
+          ],
+          "answer": "C'est une histoire ô combien triste, et pourtant je souris.",
+          "itemId": "o-combien"
+        },
+        {
+          "id": "c2-u01-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne saurais dire si c'est un rêve\", says a customer. What does the person mean?",
+          "answer": "I can't tell",
+          "options": [
+            "I know very well",
+            "I never dream",
+            "I can't tell"
+          ],
+          "itemId": "je-ne-saurais"
+        },
+        {
+          "id": "c2-u01-l5-e27",
+          "type": "dictation",
+          "answer": "Elle erra longtemps, puis elle fit demi-tour.",
+          "itemId": "il-fit",
+          "audio": "assets/audio/c2/u01/elle_erra_longtemps_puis_elle_fit_demi_tour.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Jadis, nul ne fermait sa porte.",
+          "itemId": "jadis",
+          "audio": "assets/audio/c2/u01/jadis_nul_ne_fermait_sa_porte.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e29",
+          "type": "sayIt",
+          "english": "May he come back!",
+          "answer": "Puisse-t-il revenir !",
+          "itemId": "puisse"
+        },
+        {
+          "id": "c2-u01-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne le crois point.",
+          "itemId": "ne-point",
+          "audio": "assets/audio/c2/u01/je_ne_le_crois_point.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e31",
+          "type": "sayIt",
+          "english": "He hardly goes out. (use guère)",
+          "answer": "Il ne sort guère.",
+          "itemId": "ne-guere"
+        },
+        {
+          "id": "c2-u01-l5-e32",
+          "type": "sayIt",
+          "english": "This song is full of melancholy.",
+          "answer": "Cette chanson est pleine de mélancolie.",
+          "itemId": "la-melancolie"
+        },
+        {
+          "id": "c2-u01-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "« Enfin ! » s'écria-t-elle.",
+          "itemId": "secrier",
+          "audio": "assets/audio/c2/u01/enfin_secria_t_elle.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e34",
+          "type": "sayIt",
+          "english": "The witch cast a spell on him. (literary)",
+          "answer": "La sorcière lui jeta un sort.",
+          "itemId": "un-sort"
+        },
+        {
+          "id": "c2-u01-l5-e35",
+          "type": "sayIt",
+          "english": "When night fell, he left. (literary)",
+          "answer": "Lorsque la nuit tomba, il partit.",
+          "itemId": "lorsque"
+        },
+        {
+          "id": "c2-u01-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Aliénor's tale again, in everyday French, and say which moment you prefer.",
+          "answer": "C'est l'histoire d'un vieil homme qui a pris… Ce que je préfère, c'est…",
+          "itemId": "le-passe-simple"
+        },
+        {
+          "id": "c2-u01-l5-e37",
+          "type": "dictation",
+          "answer": "Il contempla la mer jusqu'à l'aube.",
+          "itemId": "contempler",
+          "audio": "assets/audio/c2/u01/il_contempla_la_mer_jusqua_laube.mp3"
+        },
+        {
+          "id": "c2-u01-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "A shell falls from between the pages of the book. Aliénor whispers: \"Nul ne sait d'où il vient.\" What does she let you believe?",
+          "answer": "The tale may be true",
+          "options": [
+            "The tale may be true",
+            "The sea is near",
+            "The book is cheap"
+          ],
+          "itemId": "nul-ne"
+        },
+        {
+          "id": "c2-u01-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Il fut": "He was",
+            "Il vint": "He came",
+            "Il vit": "He saw",
+            "Il mourut": "He died",
+            "Fût-ce": "Be it only",
+            "Bien qu'il fût": "Although he was",
+            "Naguère": "Not long ago",
+            "Puisse": "May…, a wish"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c2-u01-rp",
+    "title": "The bookshop reading",
+    "setting": "A tiny bookshop in Saint-Malo, on a stormy evening. Every Thursday, customers read a page aloud and talk about it.",
+    "aiRole": "Aliénor, the bookseller, who speaks almost like a nineteenth-century novel",
+    "learnerGoal": "Read the opening of a tale, tell its story in everyday French, and say which sentence you find most beautiful, and why.",
+    "openingLine": "Entrez, entrez, la tempête n'est point faite pour les lecteurs ! Asseyez-vous là. Que nous lirez-vous ce soir ?",
+    "targetPhrases": [
+      "Il était une fois…",
+      "Nul ne sait…",
+      "Lorsque la nuit tomba…",
+      "Je ne saurais dire pourquoi.",
+      "C'est ô combien vrai."
+    ],
+    "maxTurns": 8
+  }
+}

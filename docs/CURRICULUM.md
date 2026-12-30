@@ -296,12 +296,12 @@ About varies guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| c2-u01 | Literary French | Passé simple | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u02 | Style & rhetoric | Rhetorical devices | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u03 | Accents | Regional and African French | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u04 | Specialised fields | Law, medicine, tech | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u05 | Humour | Wordplay and cultural references | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u06 | Near-native writing | Precision and style | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u01 | Literary French | Passé simple | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u02 | Style & rhetoric | Rhetorical devices | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u03 | Accents | Regional and African French | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u04 | Specialised fields | Law, medicine, tech | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u05 | Humour | Wordplay and cultural references | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u06 | Near-native writing | Precision and style | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | c2-u07 | DALF C2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
 **The verbs and sentence tools of each C2 unit.** C2 is about reading and hearing everything, and sounding like yourself in French.
@@ -456,3 +456,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | Order of verbs, grammar and vocabulary settled for B2 (section 4). |
 | 2026-12-29 | B2 written: 400 items and 2430 exercises. No French speaker has checked them. Three words of the order changed: *si bien que* is taught in place of *de sorte que*, *souligner* in place of *interpréter*, and *emprunter* is left out (*un prêt* is taught). |
 | 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |
+| 2026-12-30 | C2 written: 240 items and 1458 exercises. No French speaker has checked them. The whole course, A1 to C2, now has its teaching lessons. |
