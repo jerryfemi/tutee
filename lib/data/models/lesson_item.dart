@@ -26,6 +26,9 @@ abstract class LessonItem with _$LessonItem {
     /// Short explanation in English (usage, register, pronunciation tip).
     String? note,
     String? exampleFrench,
+
+    /// Asset path of Pompon saying [exampleFrench], like [audio].
+    String? exampleAudio,
     String? exampleEnglish,
 
     /// The verb it is a form of or built around, as in the dictionary, e.g.
