@@ -29,6 +29,7 @@ class SpeakingDrill extends HookConsumerWidget {
     super.key,
     required this.exercise,
     required this.item,
+    this.audio,
     required this.onDone,
     required this.onSkip,
     this.bubble,
@@ -36,6 +37,9 @@ class SpeakingDrill extends HookConsumerWidget {
 
   final Exercise exercise;
   final LessonItem? item;
+
+  /// Pompon's recording, for an exercise that names none itself.
+  final String? audio;
   final VoidCallback onDone;
   final VoidCallback onSkip;
 
@@ -44,7 +48,7 @@ class SpeakingDrill extends HookConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final audio = ref.watch(audioServiceProvider);
+    final player = ref.watch(audioServiceProvider);
     final service = ref.watch(recordingServiceProvider);
     final recorder = useRecorder(service);
     final hinted = useState(false);
@@ -59,9 +63,9 @@ class SpeakingDrill extends HookConsumerWidget {
       recorder.take,
       french,
     );
-    final pompon = FrenchSound(french, asset: asset);
+    final pompon = FrenchSound(french, asset: asset ?? audio);
     void toggleMic() {
-      audio.stop(); // or the mic would record Pompon
+      player.stop(); // or the mic would record Pompon
       recorder.toggle();
     }
 
@@ -86,7 +90,7 @@ class SpeakingDrill extends HookConsumerWidget {
           seconds: take.seconds,
           check: check.result,
           onAgain: () {
-            audio.stop();
+            player.stop();
             recorder.clear();
           },
           onDone: onDone,
