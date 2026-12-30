@@ -19,6 +19,12 @@ look() { # name, apk, then the switches to set
 adb shell getprop ro.hardware.egl
 adb shell dumpsys SurfaceFlinger | grep -m2 GLES
 look warm-up app.apk
-look app app.apk
-look grid grid.apk
-look grid-debug grid-debug.apk
+look flutter flutter.apk
+for t in 20 40; do
+  sleep 20
+  adb shell screencap /data/local/tmp/s.raw
+  adb pull /data/local/tmp/s.raw /tmp/later.raw >/dev/null
+  python3 "$(dirname "$0")/find_pompon.py" "flutter $t later" /tmp/later.raw
+done
+adb shell dumpsys window | grep -E 'mCurrentFocus'
+adb logcat -d | grep -E ' flutter *:' | tail -20
