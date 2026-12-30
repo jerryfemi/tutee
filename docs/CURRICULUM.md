@@ -133,9 +133,9 @@ About 60-100 guided hours in total to reach this level.
 |---|---|---|---|---|---|---|
 | a1-u01 | Bonjour! | Greetings, names, être | [x] | 5 of 5, waiting for a French check. Lesson 5 still needs its games: `chatFill`, `guessGame`, `detective` | [ ] | [ ] |
 | a1-u02 | Alphabet & numbers | Spelling, numbers 0-20, *avoir* and ages | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
-| a1-u03 | Countries & jobs | Nationalities, first -er verbs, *un / une* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u04 | Family & people | *mon / ma / mes*, adjectives, *aimer* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u05 | Time & dates | Numbers to 100, days, telling time, *je vais* + verb | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u03 | Countries & jobs | Nationalities, first -er verbs, *un / une* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u04 | Family & people | *mon / ma / mes*, adjectives, *aimer* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u05 | Time & dates | Numbers to 100, days, telling time, *je vais* + verb | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a1-u06 | Daily routine | Everyday verbs, *ne… pas* | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u07 | At the café | Articles, ordering politely, *avoir faim* | [x] | 0 of 5 | [ ] | [ ] |
 | a1-u08 | Shopping | Prices, *pouvoir*, *trop cher* | [x] | 0 of 5 | [ ] | [ ] |
@@ -357,6 +357,10 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 - **Register is labelled.** Every phrase is marked casual, neutral or formal when it matters.
 - **Male and female forms** are shown when they differ (*étudiant / étudiante*).
 - **Sample names and places** reflect learners' lives: Lagos, Abidjan, Montréal and Paris, not only Paris.
+- **Ready for other languages.** Learners will one day read the meanings in their own language, starting from the same lessons. A translation will replace the English texts by id, so:
+  - **Ids never change** once learners have the lesson.
+  - **Comparisons with English stay in `note` and `pronunciation`.** Every language needs its own.
+  - **No exercise depends on how English is spelled or sounds.** The letter-sound drills of Unit 2 do; a translator rewrites those.
 - **Pronunciation** guides are written for English readers, with the stressed part in capitals: *bon-ZHOOR*.
 - **Ids:** units `a1-u01`, lessons `a1-u01-l1`, exercises `a1-u01-l1-e1`. Audio: `assets/audio/<level>/<unit>/<name>.mp3`.
 
@@ -374,3 +378,5 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-28 | A1 Unit 2 written: 40 items, 236 exercises. Like Unit 1, Lesson 4 teaches a verb and Lesson 5 is the review. 17, 18 and 19 are one item, because they follow one pattern. |
 | 2026-12-28 | Lessons have a `topic` and items a `verb`, for practising by choice. Units 1 and 2 are labelled. |
 | 2026-12-29 | Proposed, not approved: five short sound stops for the nasal vowels, one in each of A1 Units 1 to 5 (section 5). |
+| 2026-12-29 | A1 Units 3 to 5 written: 120 items and 720 exercises. No French speaker has checked them. *Son, sa, ses* joins *mon* and *ton* in Unit 4, because the family needs it. *Oui* and *non* are taught in Unit 3. |
+| 2026-12-29 | Rules for adding other languages later, in section 7. |

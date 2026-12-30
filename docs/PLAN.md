@@ -272,6 +272,10 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.6b Unit 2.** Alphabet, numbers to 20, *avoir* and ages, following the new A1 order in CURRICULUM.md.
   - **Written:** Lessons 1-5. A French speaker must check them.
   - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
+- [ ] **5.6c The rest of A1.** Units 3 to 10, in the order of CURRICULUM.md.
+  - **Written:** Units 3 to 5. A French speaker must check them.
+  - **Still to do:** Units 6 to 10, then for each unit the games in Lesson 5, the unit check, and the recordings (5.2).
+  - **Tests go through every unit in `syllabus.json`** (`test/support/written_units.dart`), so a new unit is checked and played once it is listed.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.7b Nasal sound stops.** *Proposal, waiting for Oyindamola's yes. Don't build it before that.* Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
   - **Stops 1 and 2 don't need the backend.** Stops 3 to 5 are written with their units.
@@ -422,3 +426,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
 | 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
 | 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
+| 2026-12-29 | Step 5.6c: A1 Units 3 to 5 are written and open. The lesson tests find the written units by themselves |
