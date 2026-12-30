@@ -100,6 +100,8 @@ abstract final class AppMotion {
 
   /// Something travelling to its new place, such as a word into a sentence.
   static const fly = Duration(milliseconds: 340);
+  /// Pompon running to his place in another tab.
+  static const run = Duration(milliseconds: 420);
   static const settle = Cubic(0.3, 0.1, 0.2, 1);
   /// Something new coming in, and the moment between two that come together.
   static const arrive = Duration(milliseconds: 280);

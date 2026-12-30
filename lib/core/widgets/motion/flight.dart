@@ -20,12 +20,20 @@ class Flight extends HookWidget {
     required this.id,
     this.resizes = false,
     required this.child,
-  });
+  }) : _hasTabs = false;
+
+  /// For something with a place in several tabs, such as Pompon: each time a
+  /// tab opens, he runs there from where he was in the one before. The page can
+  /// scroll without leaving him behind.
+  const Flight.betweenTabs({super.key, required this.id, required this.child})
+    : resizes = true,
+      _hasTabs = true;
 
   final Object id;
 
   /// Whether it also grows or shrinks from its old size.
   final bool resizes;
+  final bool _hasTabs;
   final Widget child;
 
   @override
@@ -33,7 +41,7 @@ class Flight extends HookWidget {
     final places = FlightArea.maybeOf(context);
     final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     final trip = useAnimationController(
-      duration: AppMotion.fly,
+      duration: _hasTabs ? AppMotion.run : AppMotion.fly,
       initialValue: 1,
     );
 
@@ -44,6 +52,9 @@ class Flight extends HookWidget {
       trip: trip,
       resizes: resizes,
       still: still,
+      follows: _hasTabs,
+      // A closed tab has its tickers off.
+      isShown: !_hasTabs || TickerMode.valuesOf(context).enabled,
       child: child,
     );
   }
@@ -86,6 +97,8 @@ class _FlightPainter extends SingleChildRenderObjectWidget {
     required this.trip,
     required this.resizes,
     required this.still,
+    required this.follows,
+    required this.isShown,
     super.child,
   });
 
@@ -94,17 +107,23 @@ class _FlightPainter extends SingleChildRenderObjectWidget {
   final AnimationController trip;
   final bool resizes;
   final bool still;
+  final bool follows;
+  final bool isShown;
 
   @override
   RenderObject createRenderObject(BuildContext context) =>
       RenderFlight(id, places, trip)
         ..resizes = resizes
-        ..still = still;
+        ..still = still
+        ..follows = follows
+        ..isShown = isShown;
 
   @override
   void updateRenderObject(BuildContext context, RenderFlight renderObject) =>
       renderObject
         ..update(id, places)
         ..resizes = resizes
-        ..still = still;
+        ..still = still
+        ..follows = follows
+        ..isShown = isShown;
 }
