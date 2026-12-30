@@ -1,0 +1,34 @@
+# The first launch, from Pompon's hello to the plan.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: ".*Let's talk French together.*"
+    timeout: 90000
+- takeScreenshot: 01-welcome
+- tapOn: 'Turn on my mic'
+- runFlow:
+    file: say_it.yaml
+    env:
+      SHOT: 02-first-word
+- runFlow:
+    when:
+      visible: 'Keep going'
+    commands:
+      - takeScreenshot: 03-you-spoke
+      - tapOn: 'Keep going'
+- extendedWaitUntil:
+    visible: '.*What should Pompon call you.*'
+    timeout: 20000
+- inputText: 'Camille'
+- takeScreenshot: 04-name
+- tapOn: 'Continue'
+- extendedWaitUntil:
+    visible: '.*Set your goal.*'
+    timeout: 20000
+- takeScreenshot: 05-goal
+- tapOn: 'Build my plan'
+- extendedWaitUntil:
+    visible: '.*Your plan is ready, Camille.*'
+    timeout: 20000
+- takeScreenshot: 06-plan
+- tapOn: 'Start lesson 1'
