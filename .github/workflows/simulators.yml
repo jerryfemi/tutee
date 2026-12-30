@@ -1,19 +1,16 @@
 # Taps through the app on an iPhone simulator and an Android emulator, and films it.
 # The films and pictures are on the run's page, under "Artifacts".
 #
-# "Run workflow" also publishes them as a pre-release, so they have links that
-# work without a GitHub account.
+# They are also published as a pre-release, so they have links that work without
+# a GitHub account.
 #
 # It costs nothing while the repository is public: these are standard runners.
 # In a private one, the Mac would use up the free minutes quickly.
 name: Simulators
 
 on:
-  # Not on every merge: a run is slow, and Macs are scarce.
+  # Only by hand: a run is slow, and Macs are scarce.
   workflow_dispatch:
-  # Checks a change to the tour before it is merged.
-  pull_request:
-    paths: ['.github/workflows/simulators.yml', '.maestro/**']
 
 permissions:
   contents: read
@@ -132,7 +129,8 @@ jobs:
 
       - run: flutter pub get --enforce-lockfile
 
-      - run: flutter build apk --release --target-platform android-x64
+      # Its own start file, because Pompon doesn't show on the emulator otherwise.
+      - run: flutter build apk --release --target-platform android-x64 -t tool/simulator/main.dart
 
       - name: Install Maestro
         run: |
@@ -171,8 +169,6 @@ jobs:
           retention-days: 30
 
   publish:
-    # A pull request only checks the tour.
-    if: github.event_name == 'workflow_dispatch'
     needs: [iphone-film, android]
     runs-on: ubuntu-latest
     timeout-minutes: 10
