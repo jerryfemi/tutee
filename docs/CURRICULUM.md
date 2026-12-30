@@ -168,17 +168,32 @@ About 160-200 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| a2-u01 | Last weekend | Passé composé with avoir | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u02 | Trips | Passé composé with être | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u03 | Daily habits | Reflexive verbs | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u04 | Body & health | At the doctor | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u05 | Travel & bookings | Transport, hotels | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u06 | Weather | Seasons, comparisons | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u07 | Childhood | Imparfait introduction | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u08 | Clothes | le/la/lui pronouns | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u09 | Invitations | Futur simple | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u10 | Work & study | il faut, giving advice | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u01 | Last weekend | Passé composé with avoir | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u02 | Trips | Passé composé with être | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u03 | Daily habits | Reflexive verbs | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u04 | Body & health | At the doctor | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u05 | Travel & bookings | Transport, hotels | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u06 | Weather | Seasons, comparisons | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u07 | Childhood | Imparfait introduction | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u08 | Clothes | le/la/lui pronouns | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u09 | Invitations | Futur simple | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u10 | Work & study | il faut, giving advice | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a2-u11 | DELF A2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each A2 unit.** As in A1, later units count on this order. A2 looks back first, then ahead, because the past is what learners need most.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *manger, regarder, finir, voir, faire, prendre* in the past | *j'ai* + past form, *je n'ai pas…*, *il y a deux jours* | *hier, samedi dernier, génial, ennuyeux* |
+| 2 | *aller, partir, arriver, rester, venir* in the past | *je suis allé(e)*, *pendant*, when to use être or avoir | *avion, valise, plage, hôtel* |
+| 3 | *se lever, se coucher, se dépêcher, se reposer* | *je me, tu te, il se*, *d'habitude*, *je me suis levé(e)* | *tôt, tard, pressé* |
+| 4 | *avoir mal, se sentir, tomber, tousser* | *j'ai mal à la tête*, giving orders, *depuis* | the body, *malade, une ordonnance* |
+| 5 | *réserver, changer, perdre, attendre* | *je voudrais réserver*, *est-ce qu'il est possible de…* | *aller-retour, quai, complet, en retard* |
+| 6 | *pleuvoir, neiger, il fait* | *plus… que, moins… que, aussi… que, le plus* | seasons, *meilleur* |
+| 7 | *être, avoir, jouer, habiter* in the imparfait | *quand j'étais petit*, *avant… maintenant* | school, games, *timide, sage* |
+| 8 | *porter, mettre, essayer, aller à quelqu'un* | *le, la, les, lui, leur* in front of the verb | clothes, sizes, *long, court, joli* |
+| 9 | *être, avoir, aller, faire, voir* in the future | *si* + present, then future, *quand* + future | *invitation, apporter, fêter* |
+| 10 | *falloir, devoir, réussir, conseiller* | *il faut*, *tu devrais*, *ne… plus*, *ne… rien* | studies, *un stage, un collègue, un conseil* |
 
 ### B1: Hold real conversations and give opinions
 
@@ -381,3 +396,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | A1 Units 3 to 5 written: 120 items and 720 exercises. No French speaker has checked them. *Son, sa, ses* joins *mon* and *ton* in Unit 4, because the family needs it. *Oui* and *non* are taught in Unit 3. |
 | 2026-12-29 | Rules for adding other languages later, in section 7. |
 | 2026-12-29 | A1 Units 6 to 10 written: 200 items and 1198 exercises. No French speaker has checked them. Every teaching lesson of A1 is now written; the practice exam, unit checks, games and role-plays wait for their screens. |
+| 2026-12-29 | A2 written: 400 items and 2419 exercises. No French speaker has checked them. Not in the outline before: health words with *au, à la, aux*, and *ne… plus* with *personne* in Unit 10. |

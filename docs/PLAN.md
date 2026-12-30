@@ -276,6 +276,9 @@ Proves the lesson format before writing 50 more units in it.
   - **Written:** Units 3 to 10. A French speaker must check them.
   - **Still to do:** for each unit the games in Lesson 5, the unit check, and the recordings (5.2). Then the practice exam (Unit 11), which needs its own design.
   - **Tests go through every unit in `syllabus.json`** (`test/support/written_units.dart`), so a new unit is checked and played once it is listed.
+- [ ] **5.6d A2.** In the order of CURRICULUM.md.
+  - **Written:** every teaching unit. A French speaker must check them.
+  - **Still to do:** the same as for A1 in 5.6c.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.7b Nasal sound stops.** *Proposal, waiting for Oyindamola's yes. Don't build it before that.* Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
   - **Stops 1 and 2 don't need the backend.** Stops 3 to 5 are written with their units.
@@ -428,3 +431,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
 | 2026-12-29 | Step 5.6c: A1 Units 3 to 5 are written and open. The lesson tests find the written units by themselves |
 | 2026-12-29 | Step 5.6c: A1 Units 6 to 10 are written and open |
+| 2026-12-29 | Step 5.6d: A2 is written and open, except its practice exam |
