@@ -253,7 +253,7 @@ Proves the lesson format before writing 50 more units in it.
   - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
   - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
   - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
-  - [ ] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
+  - [x] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
   - [ ] **Batch 5:** Pompon runs from tab to tab.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
@@ -471,3 +471,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9 started, livelier movement: words fly into the sentence and into the gap, Pompon hops at a right answer, and a miss gets a small nudge. The shared pieces are in `core/widgets/motion/`, with no new package |
 | 2026-12-30 | Step 4.9, batch 2: the next question slides in while Pompon stays, and new words and reviews are a deck of cards. New words are now white cards on blue |
 | 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
+| 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
