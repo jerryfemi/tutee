@@ -1,0 +1,3043 @@
+{
+  "id": "b1-u10",
+  "level": "B1",
+  "number": 10,
+  "title": "Complaints and emails",
+  "summary": "Say politely that something is wrong, write a formal email, and get your money back.",
+  "goals": [
+    "Report a problem with an order",
+    "Complain firmly but politely",
+    "Write a formal email from start to finish",
+    "Contrast ideas: cependant, malgré, pourtant",
+    "Ask for a refund or an exchange"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u10-l1",
+      "title": "It never arrived",
+      "topic": "An order",
+      "outcome": "You can report a problem with something you ordered.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "commander",
+          "type": "word",
+          "french": "Commander",
+          "english": "To order",
+          "verb": "commander",
+          "pronunciation": "ko-mahn-DAY",
+          "audio": "assets/audio/b1/u10/commander.mp3",
+          "note": "In a restaurant or on a website.",
+          "exampleFrench": "J'ai commandé un livre.",
+          "exampleEnglish": "I ordered a book."
+        },
+        {
+          "id": "une-commande",
+          "type": "word",
+          "french": "Une commande",
+          "english": "An order",
+          "pronunciation": "ewn ko-MAHND",
+          "audio": "assets/audio/b1/u10/une_commande.mp3",
+          "note": "What you ordered. Mon numéro de commande: my order number.",
+          "exampleFrench": "Où est ma commande ?",
+          "exampleEnglish": "Where is my order?"
+        },
+        {
+          "id": "livrer",
+          "type": "word",
+          "french": "Livrer",
+          "english": "To deliver",
+          "verb": "livrer",
+          "pronunciation": "lee-VRAY",
+          "audio": "assets/audio/b1/u10/livrer.mp3",
+          "note": "The delivery is la livraison.",
+          "exampleFrench": "Vous livrez le samedi ?",
+          "exampleEnglish": "Do you deliver on Saturdays?"
+        },
+        {
+          "id": "un-colis",
+          "type": "word",
+          "french": "Un colis",
+          "english": "A parcel",
+          "pronunciation": "uhn ko-LEE",
+          "audio": "assets/audio/b1/u10/un_colis.mp3",
+          "note": "The s is silent. Un paquet is smaller, or a present.",
+          "exampleFrench": "Le colis est vide !",
+          "exampleEnglish": "The parcel is empty!"
+        },
+        {
+          "id": "recevoir",
+          "type": "word",
+          "french": "Recevoir",
+          "english": "To receive / To get",
+          "verb": "recevoir",
+          "pronunciation": "ruh-suh-VWAR",
+          "audio": "assets/audio/b1/u10/recevoir.mp3",
+          "note": "Je reçois, j'ai reçu.",
+          "exampleFrench": "Je n'ai rien reçu.",
+          "exampleEnglish": "I haven't received anything."
+        },
+        {
+          "id": "abime",
+          "type": "word",
+          "french": "Abîmé",
+          "english": "Damaged",
+          "pronunciation": "a-bee-MAY",
+          "audio": "assets/audio/b1/u10/abime.mp3",
+          "note": "From abîmer. Cassé is broken.",
+          "exampleFrench": "La boîte est arrivée abîmée.",
+          "exampleEnglish": "The box arrived damaged."
+        },
+        {
+          "id": "fonctionner",
+          "type": "word",
+          "french": "Fonctionner",
+          "english": "To work (for a machine)",
+          "verb": "fonctionner",
+          "pronunciation": "fohnk-syo-NAY",
+          "audio": "assets/audio/b1/u10/fonctionner.mp3",
+          "note": "A little more formal than marcher.",
+          "exampleFrench": "L'appareil ne fonctionne pas.",
+          "exampleEnglish": "The device doesn't work."
+        },
+        {
+          "id": "un-client",
+          "type": "word",
+          "french": "Un client",
+          "english": "A customer",
+          "pronunciation": "uhn klee-AHN",
+          "audio": "assets/audio/b1/u10/un_client.mp3",
+          "note": "A woman: une cliente. Le service clients is customer service.",
+          "exampleFrench": "Le client est roi.",
+          "exampleEnglish": "The customer is king."
+        },
+        {
+          "id": "une-facture",
+          "type": "word",
+          "french": "Une facture",
+          "english": "A bill / An invoice",
+          "pronunciation": "ewn fak-TEWR",
+          "audio": "assets/audio/b1/u10/une_facture.mp3",
+          "note": "For electricity, or an order. In a restaurant, it's l'addition.",
+          "exampleFrench": "Gardez bien la facture.",
+          "exampleEnglish": "Keep the invoice safe."
+        },
+        {
+          "id": "au-sujet-de",
+          "type": "phrase",
+          "french": "Au sujet de",
+          "english": "About / Regarding",
+          "pronunciation": "oh sew-ZHEH duh",
+          "audio": "assets/audio/b1/u10/au_sujet_de.mp3",
+          "note": "A clear way to start a call or an email.",
+          "exampleFrench": "J'appelle au sujet de ma commande.",
+          "exampleEnglish": "I'm calling about my order."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u10-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'en ai besoin": "I need it",
+            "Celui-ci": "This one",
+            "S'occuper de": "To take care of",
+            "C'est-à-dire": "That is to say",
+            "Rendre": "To give back",
+            "Lourd": "Heavy"
+          }
+        },
+        {
+          "id": "b1-u10-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want?",
+          "french": "Celui dont vous parlez est trop lourd. J'en voudrais un plus léger.",
+          "answer": "A lighter one",
+          "options": [
+            "A bigger one",
+            "A cheaper one",
+            "A lighter one"
+          ],
+          "itemId": "leger",
+          "audio": "assets/audio/b1/u10/celui_dont_vous_parlez_est_trop_lourd_jen_voudrais_un_plus_leger.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "C'est la dame que vend des fleurs.",
+          "answer": "C'est la dame qui vend des fleurs.",
+          "options": [
+            "où",
+            "qui",
+            "dont"
+          ],
+          "why": "Before a verb, use qui.",
+          "itemId": "qui-pronom"
+        },
+        {
+          "id": "b1-u10-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'ai commandé des chaussures sur Internet.\" What did the person do?",
+          "answer": "Bought shoes online",
+          "options": [
+            "Bought shoes online",
+            "Tried on shoes in a shop",
+            "Sold shoes"
+          ],
+          "itemId": "commander"
+        },
+        {
+          "id": "b1-u10-l1-e5",
+          "type": "wordCard",
+          "itemId": "commander"
+        },
+        {
+          "id": "b1-u10-l1-e6",
+          "type": "shadowing",
+          "french": "Commander",
+          "itemId": "commander",
+          "audio": "assets/audio/b1/u10/commander.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e7",
+          "type": "wordCard",
+          "itemId": "une-commande"
+        },
+        {
+          "id": "b1-u10-l1-e8",
+          "type": "wordCard",
+          "itemId": "livrer"
+        },
+        {
+          "id": "b1-u10-l1-e9",
+          "type": "shadowing",
+          "french": "Livrer",
+          "itemId": "livrer",
+          "audio": "assets/audio/b1/u10/livrer.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-colis"
+        },
+        {
+          "id": "b1-u10-l1-e11",
+          "type": "wordCard",
+          "itemId": "recevoir"
+        },
+        {
+          "id": "b1-u10-l1-e12",
+          "type": "shadowing",
+          "french": "Recevoir",
+          "itemId": "recevoir",
+          "audio": "assets/audio/b1/u10/recevoir.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e13",
+          "type": "wordCard",
+          "itemId": "abime"
+        },
+        {
+          "id": "b1-u10-l1-e14",
+          "type": "wordCard",
+          "itemId": "fonctionner"
+        },
+        {
+          "id": "b1-u10-l1-e15",
+          "type": "shadowing",
+          "french": "Fonctionner",
+          "itemId": "fonctionner",
+          "audio": "assets/audio/b1/u10/fonctionner.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-client"
+        },
+        {
+          "id": "b1-u10-l1-e17",
+          "type": "wordCard",
+          "itemId": "une-facture"
+        },
+        {
+          "id": "b1-u10-l1-e18",
+          "type": "shadowing",
+          "french": "Une facture",
+          "itemId": "une-facture",
+          "audio": "assets/audio/b1/u10/une_facture.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e19",
+          "type": "wordCard",
+          "itemId": "au-sujet-de"
+        },
+        {
+          "id": "b1-u10-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong?",
+          "french": "J'attends un colis depuis deux semaines, et il n'est toujours pas là.",
+          "answer": "The parcel is late",
+          "options": [
+            "The parcel is too heavy",
+            "The parcel is damaged",
+            "The parcel is late"
+          ],
+          "itemId": "un-colis",
+          "audio": "assets/audio/b1/u10/jattends_un_colis_depuis_deux_semaines_et_il_nest_toujours_pas_la.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Commander": "To order",
+            "Livrer": "To deliver",
+            "Recevoir": "To receive",
+            "Fonctionner": "To work",
+            "Abîmé": "Damaged"
+          }
+        },
+        {
+          "id": "b1-u10-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Votre commande est prête\", says the message. What is ready?",
+          "answer": "What you ordered",
+          "options": [
+            "Your table",
+            "Your answer",
+            "What you ordered"
+          ],
+          "itemId": "une-commande"
+        },
+        {
+          "id": "b1-u10-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What happened to the parcel?",
+          "french": "Le colis est arrivé, mais il est complètement abîmé.",
+          "answer": "It's damaged",
+          "options": [
+            "It's lost",
+            "It's damaged",
+            "It's empty"
+          ],
+          "itemId": "abime",
+          "audio": "assets/audio/b1/u10/le_colis_est_arrive_mais_il_est_completement_abime.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You press the button and nothing happens. What do you say?",
+          "answer": "Ça ne fonctionne pas.",
+          "options": [
+            "Ce n'est pas commandé.",
+            "Ça ne fonctionne pas.",
+            "Ça n'est pas livré."
+          ],
+          "itemId": "fonctionner"
+        },
+        {
+          "id": "b1-u10-l1-e25",
+          "type": "match",
+          "prompt": "Match the question to the answer.",
+          "pairs": {
+            "Vous appelez à quel sujet ?": "Au sujet de ma facture.",
+            "Vous livrez quand ?": "Demain matin.",
+            "Vous avez reçu mon message ?": "Oui, hier soir."
+          },
+          "itemId": "au-sujet-de"
+        },
+        {
+          "id": "b1-u10-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who is speaking?",
+          "french": "Je suis cliente chez vous depuis dix ans, et c'est la première fois que ça arrive.",
+          "answer": "A customer",
+          "options": [
+            "A customer",
+            "A new employee",
+            "The boss"
+          ],
+          "itemId": "un-client",
+          "audio": "assets/audio/b1/u10/je_suis_cliente_chez_vous_depuis_dix_ans_et_cest_la_premiere_fois_que.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Commander",
+            "Recevoir",
+            "Livrer",
+            "Une facture"
+          ],
+          "answer": "Une facture",
+          "why": "The others are verbs.",
+          "itemId": "une-facture"
+        },
+        {
+          "id": "b1-u10-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"On vous livre entre huit heures et midi.\" What should you do?",
+          "answer": "Stay at home that morning",
+          "options": [
+            "Wait until evening",
+            "Stay at home that morning",
+            "Go to the shop"
+          ],
+          "itemId": "livrer"
+        },
+        {
+          "id": "b1-u10-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did she get?",
+          "french": "J'ai commandé une robe noire, et j'ai reçu une robe rouge !",
+          "answer": "A red dress",
+          "options": [
+            "A black dress",
+            "Nothing",
+            "A red dress"
+          ],
+          "itemId": "recevoir",
+          "audio": "assets/audio/b1/u10/jai_commande_une_robe_noire_et_jai_recu_une_robe_rouge.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e30",
+          "type": "fillGap",
+          "prompt": "Je vous appelle au ___ de ma dernière facture.",
+          "answer": "sujet",
+          "options": [
+            "colis",
+            "sujet",
+            "client"
+          ],
+          "itemId": "au-sujet-de"
+        },
+        {
+          "id": "b1-u10-l1-e31",
+          "type": "buildSentence",
+          "english": "I ordered a table, but I received two chairs.",
+          "tiles": [
+            "deux",
+            "j'ai",
+            "une",
+            "mais",
+            "j'ai",
+            "chaises",
+            "reçu",
+            "commandé",
+            "table"
+          ],
+          "answer": "J'ai commandé une table, mais j'ai reçu deux chaises.",
+          "itemId": "recevoir"
+        },
+        {
+          "id": "b1-u10-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'ai recevoir votre message hier.",
+          "answer": "J'ai reçu votre message hier.",
+          "options": [
+            "reçu",
+            "reçois",
+            "reçoit"
+          ],
+          "why": "After ai, use the past form: reçu.",
+          "itemId": "recevoir"
+        },
+        {
+          "id": "b1-u10-l1-e33",
+          "type": "fillGap",
+          "prompt": "La machine à laver ne ___ plus.",
+          "answer": "fonctionne",
+          "options": [
+            "fonctionne",
+            "livre",
+            "fonctionner"
+          ],
+          "itemId": "fonctionner"
+        },
+        {
+          "id": "b1-u10-l1-e34",
+          "type": "translate",
+          "english": "Where is my order?",
+          "answer": "Où est ma commande ?",
+          "alsoCorrect": [
+            "Elle est où, ma commande ?"
+          ],
+          "itemId": "une-commande"
+        },
+        {
+          "id": "b1-u10-l1-e35",
+          "type": "buildSentence",
+          "english": "The parcel was damaged when I opened it.",
+          "tiles": [
+            "abîmé",
+            "l'ai",
+            "quand",
+            "colis",
+            "le",
+            "était",
+            "ouvert",
+            "je"
+          ],
+          "answer": "Le colis était abîmé quand je l'ai ouvert.",
+          "alsoCorrect": [
+            "Quand je l'ai ouvert, le colis était abîmé."
+          ],
+          "itemId": "un-colis"
+        },
+        {
+          "id": "b1-u10-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ma commande est arrivée abîmé.",
+          "answer": "Ma commande est arrivée abîmée.",
+          "options": [
+            "abîmer",
+            "abîmés",
+            "abîmée"
+          ],
+          "why": "Commande is feminine: abîmée. It sounds the same.",
+          "itemId": "abime"
+        },
+        {
+          "id": "b1-u10-l1-e37",
+          "type": "fillGap",
+          "prompt": "Vous avez la ___ ? Il me faut une preuve d'achat.",
+          "answer": "facture",
+          "options": [
+            "cliente",
+            "livraison",
+            "facture"
+          ],
+          "itemId": "une-facture"
+        },
+        {
+          "id": "b1-u10-l1-e38",
+          "type": "buildSentence",
+          "english": "Do you deliver to people's homes on Saturdays?",
+          "tiles": [
+            "samedi",
+            "domicile",
+            "est-ce",
+            "le",
+            "livrez",
+            "à",
+            "que",
+            "vous"
+          ],
+          "answer": "Est-ce que vous livrez à domicile le samedi ?",
+          "alsoCorrect": [
+            "Est-ce que vous livrez le samedi à domicile ?"
+          ],
+          "itemId": "livrer"
+        },
+        {
+          "id": "b1-u10-l1-e39",
+          "type": "translate",
+          "english": "The customers are not happy.",
+          "answer": "Les clients ne sont pas contents.",
+          "alsoCorrect": [
+            "Les clients sont pas contents."
+          ],
+          "itemId": "un-client"
+        },
+        {
+          "id": "b1-u10-l1-e40",
+          "type": "dictation",
+          "answer": "J'ai commandé ce livre il y a un mois.",
+          "itemId": "commander",
+          "audio": "assets/audio/b1/u10/jai_commande_ce_livre_il_y_a_un_mois.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous appelle au sujet d'un colis.",
+          "itemId": "au-sujet-de",
+          "audio": "assets/audio/b1/u10/je_vous_appelle_au_sujet_dun_colis.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e42",
+          "type": "sayIt",
+          "english": "I haven't received anything.",
+          "answer": "Je n'ai rien reçu.",
+          "alsoCorrect": [
+            "J'ai rien reçu."
+          ],
+          "itemId": "recevoir"
+        },
+        {
+          "id": "b1-u10-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un bon client garde ses factures.",
+          "itemId": "une-facture",
+          "audio": "assets/audio/b1/u10/un_bon_client_garde_ses_factures.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e44",
+          "type": "sayIt",
+          "english": "It doesn't work. (use fonctionner)",
+          "answer": "Ça ne fonctionne pas.",
+          "alsoCorrect": [
+            "Ça fonctionne pas.",
+            "Cela ne fonctionne pas.",
+            "Il ne fonctionne pas.",
+            "Elle ne fonctionne pas."
+          ],
+          "itemId": "fonctionner"
+        },
+        {
+          "id": "b1-u10-l1-e45",
+          "type": "sayIt",
+          "english": "The box is damaged.",
+          "answer": "La boîte est abîmée.",
+          "itemId": "abime"
+        },
+        {
+          "id": "b1-u10-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On m'a livré la mauvaise commande.",
+          "itemId": "une-commande",
+          "audio": "assets/audio/b1/u10/on_ma_livre_la_mauvaise_commande.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e47",
+          "type": "sayIt",
+          "english": "I ordered a lamp last week.",
+          "answer": "J'ai commandé une lampe la semaine dernière.",
+          "alsoCorrect": [
+            "La semaine dernière, j'ai commandé une lampe."
+          ],
+          "itemId": "commander"
+        },
+        {
+          "id": "b1-u10-l1-e48",
+          "type": "sayIt",
+          "english": "Something you ordered went wrong. What did you order, and what happened?",
+          "answer": "J'avais commandé… mais…",
+          "itemId": "un-colis"
+        },
+        {
+          "id": "b1-u10-l1-e49",
+          "type": "dictation",
+          "answer": "Vous livrez aussi à l'étranger ?",
+          "itemId": "livrer",
+          "audio": "assets/audio/b1/u10/vous_livrez_aussi_a_letranger.mp3"
+        },
+        {
+          "id": "b1-u10-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Le client est roi.\" What does this saying mean?",
+          "answer": "The customer comes first",
+          "options": [
+            "The customer comes first",
+            "Kings shop here",
+            "The shop is expensive"
+          ],
+          "itemId": "un-client"
+        },
+        {
+          "id": "b1-u10-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Commander": "To order",
+            "Une commande": "An order",
+            "Un colis": "A parcel",
+            "Recevoir": "To receive",
+            "Abîmé": "Damaged",
+            "Fonctionner": "To work",
+            "Un client": "A customer",
+            "Au sujet de": "About, regarding"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l2",
+      "title": "This is not acceptable",
+      "topic": "Complaining politely",
+      "outcome": "You can complain firmly, and say what you want.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "se-plaindre",
+          "type": "phrase",
+          "french": "Se plaindre de",
+          "english": "To complain about",
+          "verb": "se plaindre",
+          "pronunciation": "suh PLAN-druh duh",
+          "audio": "assets/audio/b1/u10/se_plaindre_de.mp3",
+          "note": "Je me plains, il se plaint, je me suis plaint.",
+          "exampleFrench": "Il se plaint toujours du bruit.",
+          "exampleEnglish": "He's always complaining about the noise."
+        },
+        {
+          "id": "rembourser",
+          "type": "word",
+          "french": "Rembourser",
+          "english": "To refund / To pay back",
+          "verb": "rembourser",
+          "pronunciation": "rahn-boor-SAY",
+          "audio": "assets/audio/b1/u10/rembourser.mp3",
+          "note": "From la bourse, an old word for a purse.",
+          "exampleFrench": "Je voudrais être remboursé.",
+          "exampleEnglish": "I'd like a refund."
+        },
+        {
+          "id": "echanger",
+          "type": "word",
+          "french": "Échanger",
+          "english": "To exchange",
+          "verb": "échanger",
+          "pronunciation": "ay-shahn-ZHAY",
+          "audio": "assets/audio/b1/u10/echanger.mp3",
+          "note": "With contre: échanger une taille contre une autre.",
+          "exampleFrench": "Je voudrais l'échanger.",
+          "exampleEnglish": "I'd like to exchange it."
+        },
+        {
+          "id": "exiger",
+          "type": "word",
+          "french": "Exiger",
+          "english": "To demand",
+          "verb": "exiger",
+          "pronunciation": "ehg-zee-ZHAY",
+          "audio": "assets/audio/b1/u10/exiger.mp3",
+          "note": "Strong. Keep it for when politeness has failed.",
+          "exampleFrench": "J'exige une réponse.",
+          "exampleEnglish": "I demand an answer."
+        },
+        {
+          "id": "inadmissible",
+          "type": "word",
+          "french": "Inadmissible",
+          "english": "Unacceptable",
+          "pronunciation": "ee-nad-mee-SEEBL",
+          "audio": "assets/audio/b1/u10/inadmissible.mp3",
+          "note": "C'est inadmissible ! is strong, but not rude.",
+          "exampleFrench": "Ce retard est inadmissible !",
+          "exampleEnglish": "This delay is unacceptable!"
+        },
+        {
+          "id": "un-responsable",
+          "type": "word",
+          "french": "Le responsable",
+          "english": "The person in charge",
+          "pronunciation": "luh ress-pohn-SABL",
+          "audio": "assets/audio/b1/u10/le_responsable.mp3",
+          "note": "You know responsable, the adjective. With le, it's the manager.",
+          "exampleFrench": "Je voudrais parler au responsable.",
+          "exampleEnglish": "I'd like to speak to the person in charge."
+        },
+        {
+          "id": "une-reclamation",
+          "type": "word",
+          "french": "Une réclamation",
+          "english": "A complaint (to a company)",
+          "pronunciation": "ewn ray-kla-ma-SYOHN",
+          "audio": "assets/audio/b1/u10/une_reclamation.mp3",
+          "note": "Faire une réclamation. A false friend of \"reclamation\"; and une plainte is for the police.",
+          "exampleFrench": "J'ai fait une réclamation.",
+          "exampleEnglish": "I made a complaint."
+        },
+        {
+          "id": "la-garantie",
+          "type": "word",
+          "french": "La garantie",
+          "english": "The guarantee / The warranty",
+          "pronunciation": "la ga-rahn-TEE",
+          "audio": "assets/audio/b1/u10/la_garantie.mp3",
+          "note": "Sous garantie: still covered.",
+          "exampleFrench": "Il est encore sous garantie.",
+          "exampleEnglish": "It's still under guarantee."
+        },
+        {
+          "id": "malgre",
+          "type": "word",
+          "french": "Malgré",
+          "english": "Despite / In spite of",
+          "pronunciation": "mal-GRAY",
+          "audio": "assets/audio/b1/u10/malgre.mp3",
+          "note": "Before a noun, never before a verb.",
+          "exampleFrench": "Malgré mes trois messages, rien.",
+          "exampleEnglish": "Despite my three messages, nothing."
+        },
+        {
+          "id": "pourtant",
+          "type": "word",
+          "french": "Pourtant",
+          "english": "And yet",
+          "pronunciation": "poor-TAHN",
+          "audio": "assets/audio/b1/u10/pourtant.mp3",
+          "note": "Not pour + tant! It shows a surprise.",
+          "exampleFrench": "J'ai pourtant payé !",
+          "exampleEnglish": "And yet I paid!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u10-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un colis": "A parcel",
+            "Livrer": "To deliver",
+            "Recevoir": "To receive",
+            "Une facture": "An invoice",
+            "Ceux qui": "Those who",
+            "Précis": "Precise"
+          }
+        },
+        {
+          "id": "b1-u10-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem?",
+          "french": "J'ai reçu ma commande hier, mais l'appareil ne fonctionne pas du tout.",
+          "answer": "The device doesn't work",
+          "options": [
+            "The order is late",
+            "The device doesn't work",
+            "It's the wrong colour"
+          ],
+          "itemId": "fonctionner",
+          "audio": "assets/audio/b1/u10/jai_recu_ma_commande_hier_mais_lappareil_ne_fonctionne_pas_du_tout.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e3",
+          "type": "fillGap",
+          "prompt": "Bonjour, j'appelle au ___ de ma commande.",
+          "answer": "sujet",
+          "options": [
+            "lieu",
+            "bout",
+            "sujet"
+          ],
+          "itemId": "au-sujet-de"
+        },
+        {
+          "id": "b1-u10-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je n'en veux plus. Je voudrais être remboursé.\" What does the person want?",
+          "answer": "Their money back",
+          "options": [
+            "Their money back",
+            "A smaller one",
+            "A new one"
+          ],
+          "itemId": "rembourser"
+        },
+        {
+          "id": "b1-u10-l2-e5",
+          "type": "wordCard",
+          "itemId": "se-plaindre"
+        },
+        {
+          "id": "b1-u10-l2-e6",
+          "type": "shadowing",
+          "french": "Se plaindre de",
+          "itemId": "se-plaindre",
+          "audio": "assets/audio/b1/u10/se_plaindre_de.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e7",
+          "type": "wordCard",
+          "itemId": "rembourser"
+        },
+        {
+          "id": "b1-u10-l2-e8",
+          "type": "wordCard",
+          "itemId": "echanger"
+        },
+        {
+          "id": "b1-u10-l2-e9",
+          "type": "shadowing",
+          "french": "Échanger",
+          "itemId": "echanger",
+          "audio": "assets/audio/b1/u10/echanger.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e10",
+          "type": "wordCard",
+          "itemId": "exiger"
+        },
+        {
+          "id": "b1-u10-l2-e11",
+          "type": "wordCard",
+          "itemId": "inadmissible"
+        },
+        {
+          "id": "b1-u10-l2-e12",
+          "type": "shadowing",
+          "french": "Inadmissible",
+          "itemId": "inadmissible",
+          "audio": "assets/audio/b1/u10/inadmissible.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e13",
+          "type": "wordCard",
+          "itemId": "un-responsable"
+        },
+        {
+          "id": "b1-u10-l2-e14",
+          "type": "wordCard",
+          "itemId": "une-reclamation"
+        },
+        {
+          "id": "b1-u10-l2-e15",
+          "type": "shadowing",
+          "french": "Une réclamation",
+          "itemId": "une-reclamation",
+          "audio": "assets/audio/b1/u10/une_reclamation.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e16",
+          "type": "wordCard",
+          "itemId": "la-garantie"
+        },
+        {
+          "id": "b1-u10-l2-e17",
+          "type": "wordCard",
+          "itemId": "malgre"
+        },
+        {
+          "id": "b1-u10-l2-e18",
+          "type": "shadowing",
+          "french": "Malgré",
+          "itemId": "malgre",
+          "audio": "assets/audio/b1/u10/malgre.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e19",
+          "type": "wordCard",
+          "itemId": "pourtant"
+        },
+        {
+          "id": "b1-u10-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the neighbour do?",
+          "french": "Mon voisin se plaint de tout : du bruit, des enfants, de la pluie…",
+          "answer": "Complains about everything",
+          "options": [
+            "Makes noise",
+            "Complains about everything",
+            "Helps everyone"
+          ],
+          "itemId": "se-plaindre",
+          "audio": "assets/audio/b1/u10/mon_voisin_se_plaint_de_tout_du_bruit_des_enfants_de_la_pluie.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La garantie": "The guarantee",
+            "Rembourser": "To refund",
+            "Échanger": "To exchange",
+            "Malgré": "Despite",
+            "Pourtant": "And yet"
+          }
+        },
+        {
+          "id": "b1-u10-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "The jumper is too small, but you love it. What do you ask?",
+          "answer": "Je peux l'échanger ?",
+          "options": [
+            "Je peux me plaindre ?",
+            "Je peux l'exiger ?",
+            "Je peux l'échanger ?"
+          ],
+          "itemId": "echanger"
+        },
+        {
+          "id": "b1-u10-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Does she have to pay for the repair?",
+          "french": "Ne vous inquiétez pas, votre téléphone est encore sous garantie.",
+          "answer": "No, it's covered",
+          "options": [
+            "No, it's covered",
+            "Yes, all of it",
+            "Yes, half of it"
+          ],
+          "itemId": "la-garantie",
+          "audio": "assets/audio/b1/u10/ne_vous_inquietez_pas_votre_telephone_est_encore_sous_garantie.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Trois heures d'attente ! C'est inadmissible !\" How does the person feel?",
+          "answer": "Furious",
+          "options": [
+            "Delighted",
+            "Bored",
+            "Furious"
+          ],
+          "itemId": "inadmissible"
+        },
+        {
+          "id": "b1-u10-l2-e25",
+          "type": "match",
+          "prompt": "Match each start to its end.",
+          "pairs": {
+            "Malgré la pluie,": "on est sortis.",
+            "J'ai payé, et pourtant": "je n'ai rien reçu.",
+            "Si vous n'êtes pas content,": "faites une réclamation."
+          },
+          "itemId": "pourtant"
+        },
+        {
+          "id": "b1-u10-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Who does he want to see?",
+          "french": "Je voudrais parler au responsable du magasin, s'il vous plaît.",
+          "answer": "The manager",
+          "options": [
+            "The manager",
+            "The police",
+            "A customer"
+          ],
+          "itemId": "un-responsable",
+          "audio": "assets/audio/b1/u10/je_voudrais_parler_au_responsable_du_magasin_sil_vous_plait.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Pourtant",
+            "Malgré",
+            "Une réclamation",
+            "Donc"
+          ],
+          "answer": "Une réclamation",
+          "why": "The others link ideas.",
+          "itemId": "malgre"
+        },
+        {
+          "id": "b1-u10-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'exige des excuses !\" Is this stronger than \"je voudrais des excuses\"?",
+          "answer": "Yes, much stronger",
+          "options": [
+            "Yes, much stronger",
+            "No, the same",
+            "No, softer"
+          ],
+          "itemId": "exiger"
+        },
+        {
+          "id": "b1-u10-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What did she do?",
+          "french": "J'ai fait une réclamation, et ils m'ont répondu en deux jours.",
+          "answer": "Made a complaint",
+          "options": [
+            "Lost her receipt",
+            "Made a complaint",
+            "Ordered again"
+          ],
+          "itemId": "une-reclamation",
+          "audio": "assets/audio/b1/u10/jai_fait_une_reclamation_et_ils_mont_repondu_en_deux_jours.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e30",
+          "type": "fillGap",
+          "prompt": "Elle se ___ souvent de son patron.",
+          "answer": "plaint",
+          "options": [
+            "plaint",
+            "plaindre",
+            "plains"
+          ],
+          "itemId": "se-plaindre"
+        },
+        {
+          "id": "b1-u10-l2-e31",
+          "type": "buildSentence",
+          "english": "I'd like to exchange this coat for a bigger one.",
+          "tiles": [
+            "manteau",
+            "plus",
+            "grand",
+            "je",
+            "ce",
+            "échanger",
+            "voudrais",
+            "un",
+            "contre"
+          ],
+          "answer": "Je voudrais échanger ce manteau contre un plus grand.",
+          "itemId": "echanger"
+        },
+        {
+          "id": "b1-u10-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Pourtant la pluie, je sors.",
+          "answer": "Malgré la pluie, je sors.",
+          "options": [
+            "Cependant",
+            "Parce",
+            "Malgré"
+          ],
+          "why": "Before a noun, use malgré.",
+          "itemId": "malgre"
+        },
+        {
+          "id": "b1-u10-l2-e33",
+          "type": "fillGap",
+          "prompt": "L'appareil est cassé, je veux être ___.",
+          "answer": "remboursé",
+          "options": [
+            "remboursé",
+            "exigé",
+            "livré"
+          ],
+          "itemId": "rembourser"
+        },
+        {
+          "id": "b1-u10-l2-e34",
+          "type": "translate",
+          "english": "It's unacceptable!",
+          "answer": "C'est inadmissible !",
+          "alsoCorrect": [
+            "C'est inacceptable !"
+          ],
+          "itemId": "inadmissible"
+        },
+        {
+          "id": "b1-u10-l2-e35",
+          "type": "buildSentence",
+          "english": "I called three times, and yet nobody has answered.",
+          "tiles": [
+            "n'a",
+            "pourtant",
+            "répondu",
+            "trois",
+            "et",
+            "appelé",
+            "j'ai",
+            "personne",
+            "fois"
+          ],
+          "answer": "J'ai appelé trois fois, et pourtant personne n'a répondu.",
+          "itemId": "pourtant"
+        },
+        {
+          "id": "b1-u10-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Nous exigons une réponse.",
+          "answer": "Nous exigeons une réponse.",
+          "options": [
+            "exigeons",
+            "exigez",
+            "exiger"
+          ],
+          "why": "Before -ons, keep the e: exigeons.",
+          "itemId": "exiger"
+        },
+        {
+          "id": "b1-u10-l2-e37",
+          "type": "fillGap",
+          "prompt": "Il est tombé en panne après la fin de la ___.",
+          "answer": "garantie",
+          "options": [
+            "réclamation",
+            "garantie",
+            "facture"
+          ],
+          "itemId": "la-garantie"
+        },
+        {
+          "id": "b1-u10-l2-e38",
+          "type": "buildSentence",
+          "english": "Can I speak to the person in charge?",
+          "tiles": [
+            "peux",
+            "que",
+            "parler",
+            "responsable",
+            "est-ce",
+            "je",
+            "au"
+          ],
+          "answer": "Est-ce que je peux parler au responsable ?",
+          "itemId": "un-responsable"
+        },
+        {
+          "id": "b1-u10-l2-e39",
+          "type": "translate",
+          "english": "I made a complaint.",
+          "answer": "J'ai fait une réclamation.",
+          "itemId": "une-reclamation"
+        },
+        {
+          "id": "b1-u10-l2-e40",
+          "type": "dictation",
+          "answer": "Malgré la garantie, ils refusent de payer.",
+          "itemId": "la-garantie",
+          "audio": "assets/audio/b1/u10/malgre_la_garantie_ils_refusent_de_payer.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne me plains jamais, mais là, c'est trop.",
+          "itemId": "se-plaindre",
+          "audio": "assets/audio/b1/u10/je_ne_me_plains_jamais_mais_la_cest_trop.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e42",
+          "type": "sayIt",
+          "english": "I'd like a refund. (use être)",
+          "answer": "Je voudrais être remboursé.",
+          "alsoCorrect": [
+            "Je voudrais être remboursée.",
+            "J'aimerais être remboursé.",
+            "J'aimerais être remboursée."
+          ],
+          "itemId": "rembourser"
+        },
+        {
+          "id": "b1-u10-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est pourtant écrit sur votre site.",
+          "itemId": "pourtant",
+          "audio": "assets/audio/b1/u10/cest_pourtant_ecrit_sur_votre_site.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e44",
+          "type": "sayIt",
+          "english": "I'd like to exchange it.",
+          "answer": "Je voudrais l'échanger.",
+          "alsoCorrect": [
+            "J'aimerais l'échanger."
+          ],
+          "itemId": "echanger"
+        },
+        {
+          "id": "b1-u10-l2-e45",
+          "type": "sayIt",
+          "english": "I'd like to speak to the person in charge.",
+          "answer": "Je voudrais parler au responsable.",
+          "alsoCorrect": [
+            "J'aimerais parler au responsable."
+          ],
+          "itemId": "un-responsable"
+        },
+        {
+          "id": "b1-u10-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ce retard est inadmissible.",
+          "itemId": "inadmissible",
+          "audio": "assets/audio/b1/u10/ce_retard_est_inadmissible.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e47",
+          "type": "sayIt",
+          "english": "Despite the rain, we went out. (casual)",
+          "answer": "Malgré la pluie, on est sortis.",
+          "alsoCorrect": [
+            "On est sortis malgré la pluie."
+          ],
+          "itemId": "malgre"
+        },
+        {
+          "id": "b1-u10-l2-e48",
+          "type": "sayIt",
+          "english": "Your new phone breaks after one week. What do you say in the shop?",
+          "answer": "J'ai acheté… Il est sous garantie… Je voudrais…",
+          "itemId": "une-reclamation"
+        },
+        {
+          "id": "b1-u10-l2-e49",
+          "type": "dictation",
+          "answer": "Nous exigeons d'être remboursés.",
+          "itemId": "exiger",
+          "audio": "assets/audio/b1/u10/nous_exigeons_detre_rembourses.mp3"
+        },
+        {
+          "id": "b1-u10-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'y a pas de quoi se plaindre.\" What does this mean?",
+          "answer": "Things are fine",
+          "options": [
+            "Things are terrible",
+            "Things are fine",
+            "Complain now"
+          ],
+          "itemId": "se-plaindre"
+        },
+        {
+          "id": "b1-u10-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Se plaindre de": "To complain about",
+            "Rembourser": "To refund",
+            "Échanger": "To exchange",
+            "Exiger": "To demand",
+            "Le responsable": "The person in charge",
+            "Malgré": "Despite",
+            "Pourtant": "And yet",
+            "Une réclamation": "A complaint"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l3",
+      "title": "Dear Sir or Madam",
+      "topic": "A formal email",
+      "outcome": "You can write a polite, formal email from the first line to the last.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-vous-ecris-pour",
+          "type": "phrase",
+          "french": "Je vous écris pour…",
+          "english": "I'm writing to…",
+          "verb": "écrire",
+          "pronunciation": "zhuh voo zay-KREE poor",
+          "audio": "assets/audio/b1/u10/je_vous_ecris_pour.mp3",
+          "note": "The first line of any formal email.",
+          "exampleFrench": "Je vous écris pour signaler un problème.",
+          "exampleEnglish": "I'm writing to report a problem."
+        },
+        {
+          "id": "suite-a",
+          "type": "phrase",
+          "french": "Suite à…",
+          "english": "Following…",
+          "pronunciation": "SWEET ah",
+          "audio": "assets/audio/b1/u10/suite_a.mp3",
+          "note": "Refers to what came before: a call, an email, a visit.",
+          "exampleFrench": "Suite à notre appel, voici ma facture.",
+          "exampleEnglish": "Following our call, here is my invoice."
+        },
+        {
+          "id": "en-piece-jointe",
+          "type": "phrase",
+          "french": "En pièce jointe",
+          "english": "Attached (to an email)",
+          "pronunciation": "ahn pyess ZHWANT",
+          "audio": "assets/audio/b1/u10/en_piece_jointe.mp3",
+          "note": "Une pièce jointe is the file itself.",
+          "exampleFrench": "Vous trouverez la facture en pièce jointe.",
+          "exampleEnglish": "You'll find the invoice attached."
+        },
+        {
+          "id": "je-vous-remercie",
+          "type": "phrase",
+          "french": "Je vous remercie",
+          "english": "Thank you (formal)",
+          "verb": "remercier",
+          "pronunciation": "zhuh voo ruh-mehr-SEE",
+          "audio": "assets/audio/b1/u10/je_vous_remercie.mp3",
+          "note": "From remercier. With de and a verb, or pour and a thing.",
+          "exampleFrench": "Je vous remercie de votre réponse.",
+          "exampleEnglish": "Thank you for your reply."
+        },
+        {
+          "id": "veuillez",
+          "type": "phrase",
+          "french": "Veuillez…",
+          "english": "Please… (formal)",
+          "verb": "vouloir",
+          "pronunciation": "vuh-YAY",
+          "audio": "assets/audio/b1/u10/veuillez.mp3",
+          "note": "A very formal order from vouloir. You read it on signs too.",
+          "exampleFrench": "Veuillez patienter.",
+          "exampleEnglish": "Please wait."
+        },
+        {
+          "id": "cordialement",
+          "type": "word",
+          "french": "Cordialement",
+          "english": "Kind regards",
+          "pronunciation": "kor-dyal-MAHN",
+          "audio": "assets/audio/b1/u10/cordialement.mp3",
+          "note": "The safe way to end a work email.",
+          "exampleFrench": "Cordialement, Louise Martin",
+          "exampleEnglish": "Kind regards, Louise Martin"
+        },
+        {
+          "id": "cependant",
+          "type": "word",
+          "french": "Cependant",
+          "english": "However",
+          "pronunciation": "suh-pahn-DAHN",
+          "audio": "assets/audio/b1/u10/cependant.mp3",
+          "note": "Formal. Friends say mais or par contre.",
+          "exampleFrench": "Cependant, je n'ai rien reçu.",
+          "exampleEnglish": "However, I haven't received anything."
+        },
+        {
+          "id": "signaler",
+          "type": "word",
+          "french": "Signaler",
+          "english": "To report / To point out",
+          "verb": "signaler",
+          "pronunciation": "see-nya-LAY",
+          "audio": "assets/audio/b1/u10/signaler.mp3",
+          "note": "A problem, a mistake, an accident.",
+          "exampleFrench": "Je voudrais signaler une erreur.",
+          "exampleEnglish": "I'd like to report a mistake."
+        },
+        {
+          "id": "joindre",
+          "type": "word",
+          "french": "Joindre",
+          "english": "To reach (by phone)",
+          "verb": "joindre",
+          "pronunciation": "ZHWAN-druh",
+          "audio": "assets/audio/b1/u10/joindre.mp3",
+          "note": "Also to attach a file: je joins ma facture.",
+          "exampleFrench": "Vous pouvez me joindre le matin.",
+          "exampleEnglish": "You can reach me in the morning."
+        },
+        {
+          "id": "une-reponse",
+          "type": "word",
+          "french": "Une réponse",
+          "english": "An answer / A reply",
+          "pronunciation": "ewn ray-POHNSS",
+          "audio": "assets/audio/b1/u10/une_reponse.mp3",
+          "note": "From répondre.",
+          "exampleFrench": "J'attends votre réponse.",
+          "exampleEnglish": "I look forward to your reply."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u10-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Rembourser": "To refund",
+            "Malgré": "Despite",
+            "Pourtant": "And yet",
+            "Se plaindre de": "To complain about",
+            "Une commande": "An order",
+            "S'occuper de": "To take care of"
+          }
+        },
+        {
+          "id": "b1-u10-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What would they like to do?",
+          "french": "Si c'est possible, nous aimerions échanger nos billets contre ceux de dimanche.",
+          "answer": "Change the day",
+          "options": [
+            "Get money back",
+            "Complain",
+            "Change the day"
+          ],
+          "itemId": "echanger",
+          "audio": "assets/audio/b1/u10/si_cest_possible_nous_aimerions_echanger_nos_billets_contre_ceux_de.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Cependant mes appels, personne ne répond.",
+          "answer": "Malgré mes appels, personne ne répond.",
+          "options": [
+            "Pourtant",
+            "Malgré",
+            "Parce"
+          ],
+          "why": "Before a noun, use malgré.",
+          "itemId": "malgre"
+        },
+        {
+          "id": "b1-u10-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: an email ends with \"Cordialement, Karim Benali\". What does \"Cordialement\" do?",
+          "answer": "It closes the email politely",
+          "options": [
+            "It closes the email politely",
+            "It asks a question",
+            "It says sorry"
+          ],
+          "itemId": "cordialement"
+        },
+        {
+          "id": "b1-u10-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-vous-ecris-pour"
+        },
+        {
+          "id": "b1-u10-l3-e6",
+          "type": "shadowing",
+          "french": "Je vous écris pour…",
+          "itemId": "je-vous-ecris-pour",
+          "audio": "assets/audio/b1/u10/je_vous_ecris_pour.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e7",
+          "type": "wordCard",
+          "itemId": "suite-a"
+        },
+        {
+          "id": "b1-u10-l3-e8",
+          "type": "wordCard",
+          "itemId": "en-piece-jointe"
+        },
+        {
+          "id": "b1-u10-l3-e9",
+          "type": "shadowing",
+          "french": "En pièce jointe",
+          "itemId": "en-piece-jointe",
+          "audio": "assets/audio/b1/u10/en_piece_jointe.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e10",
+          "type": "wordCard",
+          "itemId": "je-vous-remercie"
+        },
+        {
+          "id": "b1-u10-l3-e11",
+          "type": "wordCard",
+          "itemId": "veuillez"
+        },
+        {
+          "id": "b1-u10-l3-e12",
+          "type": "shadowing",
+          "french": "Veuillez…",
+          "itemId": "veuillez",
+          "audio": "assets/audio/b1/u10/veuillez.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e13",
+          "type": "wordCard",
+          "itemId": "cordialement"
+        },
+        {
+          "id": "b1-u10-l3-e14",
+          "type": "wordCard",
+          "itemId": "cependant"
+        },
+        {
+          "id": "b1-u10-l3-e15",
+          "type": "shadowing",
+          "french": "Cependant",
+          "itemId": "cependant",
+          "audio": "assets/audio/b1/u10/cependant.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e16",
+          "type": "wordCard",
+          "itemId": "signaler"
+        },
+        {
+          "id": "b1-u10-l3-e17",
+          "type": "wordCard",
+          "itemId": "joindre"
+        },
+        {
+          "id": "b1-u10-l3-e18",
+          "type": "shadowing",
+          "french": "Joindre",
+          "itemId": "joindre",
+          "audio": "assets/audio/b1/u10/joindre.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e19",
+          "type": "wordCard",
+          "itemId": "une-reponse"
+        },
+        {
+          "id": "b1-u10-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why is she writing?",
+          "french": "Je vous écris pour signaler une erreur sur ma facture.",
+          "answer": "There's a mistake on the bill",
+          "options": [
+            "To pay the bill",
+            "There's a mistake on the bill",
+            "To order something"
+          ],
+          "itemId": "je-vous-ecris-pour",
+          "audio": "assets/audio/b1/u10/je_vous_ecris_pour_signaler_une_erreur_sur_ma_facture.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Cependant": "However",
+            "Signaler": "To report",
+            "Joindre": "To reach",
+            "Une réponse": "An answer",
+            "Suite à": "Following"
+          }
+        },
+        {
+          "id": "b1-u10-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "Where do you find the photo of the broken lamp?",
+          "answer": "En pièce jointe",
+          "options": [
+            "Au sujet",
+            "Cordialement",
+            "En pièce jointe"
+          ],
+          "itemId": "en-piece-jointe"
+        },
+        {
+          "id": "b1-u10-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What must you do?",
+          "french": "Tous nos conseillers sont occupés. Veuillez patienter quelques instants.",
+          "answer": "Wait",
+          "options": [
+            "Press one",
+            "Wait",
+            "Call back tomorrow"
+          ],
+          "itemId": "veuillez",
+          "audio": "assets/audio/b1/u10/tous_nos_conseillers_sont_occupes_veuillez_patienter_quelques_instants.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "Which one would you write to a company?",
+          "answer": "Je vous remercie de votre aide.",
+          "options": [
+            "Je vous remercie de votre aide.",
+            "Merci mille fois, mon pote !"
+          ],
+          "itemId": "je-vous-remercie"
+        },
+        {
+          "id": "b1-u10-l3-e25",
+          "type": "match",
+          "prompt": "Friend or company? Match the pairs that mean the same.",
+          "pairs": {
+            "Mais": "cependant",
+            "Merci": "je vous remercie",
+            "Bises": "cordialement",
+            "Réponds-moi": "veuillez me répondre"
+          },
+          "itemId": "cependant"
+        },
+        {
+          "id": "b1-u10-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "When can they call her?",
+          "french": "Vous pouvez me joindre au bureau entre quatorze et seize heures.",
+          "answer": "In the afternoon",
+          "options": [
+            "In the evening",
+            "In the morning",
+            "In the afternoon"
+          ],
+          "itemId": "joindre",
+          "audio": "assets/audio/b1/u10/vous_pouvez_me_joindre_au_bureau_entre_quatorze_et_seize_heures.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Remercier",
+            "Signaler",
+            "Joindre",
+            "Une réponse"
+          ],
+          "answer": "Une réponse",
+          "why": "The others are verbs.",
+          "itemId": "signaler"
+        },
+        {
+          "id": "b1-u10-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Suite à notre conversation de lundi, …\" What happened on Monday?",
+          "answer": "They talked",
+          "options": [
+            "They fought",
+            "They talked",
+            "They'll talk next Monday"
+          ],
+          "itemId": "suite-a"
+        },
+        {
+          "id": "b1-u10-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is he still waiting for?",
+          "french": "Je vous ai écrit le trois mars, et j'attends toujours une réponse.",
+          "answer": "A reply",
+          "options": [
+            "A reply",
+            "A refund",
+            "A parcel"
+          ],
+          "itemId": "une-reponse",
+          "audio": "assets/audio/b1/u10/je_vous_ai_ecrit_le_trois_mars_et_jattends_toujours_une_reponse.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e30",
+          "type": "fillGap",
+          "prompt": "Je vous ___ pour demander un remboursement.",
+          "answer": "écris",
+          "options": [
+            "écrit",
+            "écrire",
+            "écris"
+          ],
+          "itemId": "je-vous-ecris-pour"
+        },
+        {
+          "id": "b1-u10-l3-e31",
+          "type": "buildSentence",
+          "english": "You will find my invoice attached. (polite)",
+          "tiles": [
+            "ma",
+            "en",
+            "pièce",
+            "facture",
+            "jointe",
+            "trouverez",
+            "vous"
+          ],
+          "answer": "Vous trouverez ma facture en pièce jointe.",
+          "itemId": "en-piece-jointe"
+        },
+        {
+          "id": "b1-u10-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Veuillez patientez, s'il vous plaît.",
+          "answer": "Veuillez patienter, s'il vous plaît.",
+          "options": [
+            "patienté",
+            "patiente",
+            "patienter"
+          ],
+          "why": "After veuillez, the verb stays whole: patienter. It sounds the same.",
+          "itemId": "veuillez"
+        },
+        {
+          "id": "b1-u10-l3-e33",
+          "type": "fillGap",
+          "prompt": "Suite ___ votre message, je vous envoie les photos.",
+          "answer": "à",
+          "options": [
+            "pour",
+            "à",
+            "de"
+          ],
+          "itemId": "suite-a"
+        },
+        {
+          "id": "b1-u10-l3-e34",
+          "type": "translate",
+          "english": "Thank you for your reply. (formal, use remercier)",
+          "answer": "Je vous remercie de votre réponse.",
+          "alsoCorrect": [
+            "Je vous remercie pour votre réponse."
+          ],
+          "itemId": "je-vous-remercie"
+        },
+        {
+          "id": "b1-u10-l3-e35",
+          "type": "buildSentence",
+          "english": "The product is good. However, it arrived late.",
+          "tiles": [
+            "est",
+            "le",
+            "arrivé",
+            "bon",
+            "en",
+            "cependant",
+            "produit",
+            "retard",
+            "est",
+            "il"
+          ],
+          "answer": "Le produit est bon. Cependant, il est arrivé en retard.",
+          "itemId": "cependant"
+        },
+        {
+          "id": "b1-u10-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais signalé un problème.",
+          "answer": "Je voudrais signaler un problème.",
+          "options": [
+            "signaler",
+            "signale",
+            "signalez"
+          ],
+          "why": "After voudrais, the verb stays whole: signaler. It sounds the same.",
+          "itemId": "signaler"
+        },
+        {
+          "id": "b1-u10-l3-e37",
+          "type": "fillGap",
+          "prompt": "J'ai essayé de vous ___ par téléphone, sans succès.",
+          "answer": "joindre",
+          "options": [
+            "joindre",
+            "signaler",
+            "remercier"
+          ],
+          "itemId": "joindre"
+        },
+        {
+          "id": "b1-u10-l3-e38",
+          "type": "buildSentence",
+          "english": "I look forward to your reply. Kind regards. (use attendre)",
+          "tiles": [
+            "réponse",
+            "j'attends",
+            "votre",
+            "cordialement"
+          ],
+          "answer": "J'attends votre réponse. Cordialement.",
+          "itemId": "cordialement"
+        },
+        {
+          "id": "b1-u10-l3-e39",
+          "type": "translate",
+          "english": "I haven't had an answer.",
+          "answer": "Je n'ai pas eu de réponse.",
+          "alsoCorrect": [
+            "Je n'ai pas reçu de réponse.",
+            "J'ai pas eu de réponse."
+          ],
+          "itemId": "une-reponse"
+        },
+        {
+          "id": "b1-u10-l3-e40",
+          "type": "dictation",
+          "answer": "Veuillez trouver ma réponse en pièce jointe.",
+          "itemId": "en-piece-jointe",
+          "audio": "assets/audio/b1/u10/veuillez_trouver_ma_reponse_en_piece_jointe.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous écris suite à notre appel.",
+          "itemId": "suite-a",
+          "audio": "assets/audio/b1/u10/je_vous_ecris_suite_a_notre_appel.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e42",
+          "type": "sayIt",
+          "english": "I'm writing to report a problem. (formal)",
+          "answer": "Je vous écris pour signaler un problème.",
+          "itemId": "je-vous-ecris-pour"
+        },
+        {
+          "id": "b1-u10-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous remercie de votre patience.",
+          "itemId": "je-vous-remercie",
+          "audio": "assets/audio/b1/u10/je_vous_remercie_de_votre_patience.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e44",
+          "type": "sayIt",
+          "english": "Please wait. (formal)",
+          "answer": "Veuillez patienter.",
+          "alsoCorrect": [
+            "Veuillez attendre."
+          ],
+          "itemId": "veuillez"
+        },
+        {
+          "id": "b1-u10-l3-e45",
+          "type": "sayIt",
+          "english": "You can reach me in the morning. (polite)",
+          "answer": "Vous pouvez me joindre le matin.",
+          "alsoCorrect": [
+            "Le matin, vous pouvez me joindre."
+          ],
+          "itemId": "joindre"
+        },
+        {
+          "id": "b1-u10-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cependant, le problème continue.",
+          "itemId": "cependant",
+          "audio": "assets/audio/b1/u10/cependant_le_probleme_continue.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e47",
+          "type": "sayIt",
+          "english": "I look forward to your reply. (use attendre)",
+          "answer": "J'attends votre réponse.",
+          "itemId": "une-reponse"
+        },
+        {
+          "id": "b1-u10-l3-e48",
+          "type": "sayIt",
+          "english": "Say your email out loud: why you're writing, what happened, what you'd like.",
+          "answer": "Madame, Monsieur, je vous écris pour… Cordialement, …",
+          "itemId": "cordialement"
+        },
+        {
+          "id": "b1-u10-l3-e49",
+          "type": "dictation",
+          "answer": "Je vous signale une erreur.",
+          "itemId": "signaler",
+          "audio": "assets/audio/b1/u10/je_vous_signale_une_erreur.mp3"
+        },
+        {
+          "id": "b1-u10-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "An email starts \"Madame, Monsieur,\". Who is it for?",
+          "answer": "Someone whose name you don't know",
+          "options": [
+            "A child",
+            "Someone whose name you don't know",
+            "A close friend"
+          ],
+          "itemId": "je-vous-ecris-pour"
+        },
+        {
+          "id": "b1-u10-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je vous écris pour…": "I'm writing to…",
+            "Suite à…": "Following…",
+            "En pièce jointe": "Attached",
+            "Veuillez…": "Please…",
+            "Cordialement": "Kind regards",
+            "Cependant": "However",
+            "Signaler": "To report",
+            "Joindre": "To reach"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l4",
+      "title": "We're very sorry",
+      "topic": "Finding a solution",
+      "outcome": "You can understand an answer, agree on a solution and thank people.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "sexcuser",
+          "type": "word",
+          "french": "S'excuser",
+          "english": "To apologise",
+          "verb": "s'excuser",
+          "pronunciation": "sex-kew-ZAY",
+          "audio": "assets/audio/b1/u10/sexcuser.mp3",
+          "note": "Je m'excuse, or better: je vous prie de m'excuser.",
+          "exampleFrench": "Il s'est excusé tout de suite.",
+          "exampleEnglish": "He apologised straight away."
+        },
+        {
+          "id": "annuler",
+          "type": "word",
+          "french": "Annuler",
+          "english": "To cancel",
+          "verb": "annuler",
+          "pronunciation": "a-new-LAY",
+          "audio": "assets/audio/b1/u10/annuler.mp3",
+          "note": "An order, a trip or a meeting.",
+          "exampleFrench": "Je voudrais annuler ma commande.",
+          "exampleEnglish": "I'd like to cancel my order."
+        },
+        {
+          "id": "remplacer",
+          "type": "word",
+          "french": "Remplacer",
+          "english": "To replace",
+          "verb": "remplacer",
+          "pronunciation": "rahn-pla-SAY",
+          "audio": "assets/audio/b1/u10/remplacer.mp3",
+          "note": "With par: remplacer une lampe par une autre.",
+          "exampleFrench": "On va vous le remplacer.",
+          "exampleEnglish": "We'll replace it for you."
+        },
+        {
+          "id": "renvoyer",
+          "type": "word",
+          "french": "Renvoyer",
+          "english": "To send back",
+          "verb": "renvoyer",
+          "pronunciation": "rahn-vwa-YAY",
+          "audio": "assets/audio/b1/u10/renvoyer.mp3",
+          "note": "Envoyer with re-. Also to fire somebody!",
+          "exampleFrench": "Renvoyez-nous le colis.",
+          "exampleEnglish": "Send the parcel back to us."
+        },
+        {
+          "id": "un-delai",
+          "type": "word",
+          "french": "Un délai",
+          "english": "A time limit / A waiting time",
+          "pronunciation": "uhn day-LEH",
+          "audio": "assets/audio/b1/u10/un_delai.mp3",
+          "note": "Not a delay! That's un retard.",
+          "exampleFrench": "Le délai est de quinze jours.",
+          "exampleEnglish": "The time limit is two weeks."
+        },
+        {
+          "id": "un-bon-dachat",
+          "type": "phrase",
+          "french": "Un bon d'achat",
+          "english": "A voucher",
+          "pronunciation": "uhn bohn da-SHAH",
+          "audio": "assets/audio/b1/u10/un_bon_dachat.mp3",
+          "note": "\"A good for buying\": money to spend in the same shop.",
+          "exampleFrench": "Ils m'ont offert un bon d'achat.",
+          "exampleEnglish": "They gave me a voucher."
+        },
+        {
+          "id": "satisfait",
+          "type": "word",
+          "french": "Satisfait",
+          "english": "Satisfied",
+          "pronunciation": "sa-tees-FEH",
+          "audio": "assets/audio/b1/u10/satisfait.mp3",
+          "note": "A woman: satisfaite, and you hear the t.",
+          "exampleFrench": "Je ne suis pas satisfait du service.",
+          "exampleEnglish": "I'm not satisfied with the service."
+        },
+        {
+          "id": "le-reglement",
+          "type": "word",
+          "french": "Le règlement",
+          "english": "The rules / The payment",
+          "pronunciation": "luh reh-gluh-MAHN",
+          "audio": "assets/audio/b1/u10/le_reglement.mp3",
+          "note": "The rules of a place, or the paying of a bill.",
+          "exampleFrench": "C'est contre le règlement.",
+          "exampleEnglish": "It's against the rules."
+        },
+        {
+          "id": "jai-droit-a",
+          "type": "phrase",
+          "french": "J'ai droit à…",
+          "english": "I'm entitled to…",
+          "verb": "avoir",
+          "pronunciation": "zhay DRWAH ah",
+          "audio": "assets/audio/b1/u10/jai_droit_a.mp3",
+          "note": "Without le: avoir droit à. With de and a verb: avoir le droit de.",
+          "exampleFrench": "J'ai droit à un remboursement.",
+          "exampleEnglish": "I'm entitled to a refund."
+        },
+        {
+          "id": "dans-ce-cas",
+          "type": "phrase",
+          "french": "Dans ce cas",
+          "english": "In that case",
+          "pronunciation": "dahn suh KAH",
+          "audio": "assets/audio/b1/u10/dans_ce_cas.mp3",
+          "note": "Opens your answer when things change.",
+          "exampleFrench": "Dans ce cas, je préfère annuler.",
+          "exampleEnglish": "In that case, I'd rather cancel."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u10-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Cependant": "However",
+            "Signaler": "To report",
+            "Une réponse": "An answer",
+            "En pièce jointe": "Attached",
+            "Exiger": "To demand",
+            "Un colis": "A parcel"
+          }
+        },
+        {
+          "id": "b1-u10-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the company send?",
+          "french": "Vous trouverez votre facture en pièce jointe de ce message.",
+          "answer": "A bill",
+          "options": [
+            "A bill",
+            "A photo",
+            "A parcel"
+          ],
+          "itemId": "en-piece-jointe",
+          "audio": "assets/audio/b1/u10/vous_trouverez_votre_facture_en_piece_jointe_de_ce_message.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e3",
+          "type": "fillGap",
+          "prompt": "___ laisser un message après le signal.",
+          "answer": "Veuillez",
+          "options": [
+            "Vouloir",
+            "Veuillez",
+            "Voulez"
+          ],
+          "itemId": "veuillez"
+        },
+        {
+          "id": "b1-u10-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Désolé, le concert est annulé.\" What happened to the concert?",
+          "answer": "It won't take place",
+          "options": [
+            "It won't take place",
+            "It's free",
+            "It starts later"
+          ],
+          "itemId": "annuler"
+        },
+        {
+          "id": "b1-u10-l4-e5",
+          "type": "wordCard",
+          "itemId": "sexcuser"
+        },
+        {
+          "id": "b1-u10-l4-e6",
+          "type": "shadowing",
+          "french": "S'excuser",
+          "itemId": "sexcuser",
+          "audio": "assets/audio/b1/u10/sexcuser.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e7",
+          "type": "wordCard",
+          "itemId": "annuler"
+        },
+        {
+          "id": "b1-u10-l4-e8",
+          "type": "wordCard",
+          "itemId": "remplacer"
+        },
+        {
+          "id": "b1-u10-l4-e9",
+          "type": "shadowing",
+          "french": "Remplacer",
+          "itemId": "remplacer",
+          "audio": "assets/audio/b1/u10/remplacer.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e10",
+          "type": "wordCard",
+          "itemId": "renvoyer"
+        },
+        {
+          "id": "b1-u10-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-delai"
+        },
+        {
+          "id": "b1-u10-l4-e12",
+          "type": "shadowing",
+          "french": "Un délai",
+          "itemId": "un-delai",
+          "audio": "assets/audio/b1/u10/un_delai.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-bon-dachat"
+        },
+        {
+          "id": "b1-u10-l4-e14",
+          "type": "wordCard",
+          "itemId": "satisfait"
+        },
+        {
+          "id": "b1-u10-l4-e15",
+          "type": "shadowing",
+          "french": "Satisfait",
+          "itemId": "satisfait",
+          "audio": "assets/audio/b1/u10/satisfait.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e16",
+          "type": "wordCard",
+          "itemId": "le-reglement"
+        },
+        {
+          "id": "b1-u10-l4-e17",
+          "type": "wordCard",
+          "itemId": "jai-droit-a"
+        },
+        {
+          "id": "b1-u10-l4-e18",
+          "type": "shadowing",
+          "french": "J'ai droit à…",
+          "itemId": "jai-droit-a",
+          "audio": "assets/audio/b1/u10/jai_droit_a.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e19",
+          "type": "wordCard",
+          "itemId": "dans-ce-cas"
+        },
+        {
+          "id": "b1-u10-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did the company do?",
+          "french": "Ils se sont excusés, et ils m'ont envoyé des fleurs !",
+          "answer": "Said sorry",
+          "options": [
+            "Said no",
+            "Said nothing",
+            "Said sorry"
+          ],
+          "itemId": "sexcuser",
+          "audio": "assets/audio/b1/u10/ils_se_sont_excuses_et_ils_mont_envoye_des_fleurs.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Annuler": "To cancel",
+            "Remplacer": "To replace",
+            "Renvoyer": "To send back",
+            "Satisfait": "Satisfied",
+            "Un délai": "A time limit"
+          }
+        },
+        {
+          "id": "b1-u10-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You can spend it in the shop, but it isn't cash. What is it?",
+          "answer": "Un bon d'achat",
+          "options": [
+            "Un règlement",
+            "Un bon d'achat",
+            "Un délai"
+          ],
+          "itemId": "un-bon-dachat"
+        },
+        {
+          "id": "b1-u10-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "How long does he have?",
+          "french": "Vous avez un délai de trente jours pour renvoyer l'article.",
+          "answer": "30 days",
+          "options": [
+            "13 days",
+            "30 days",
+            "3 days"
+          ],
+          "itemId": "un-delai",
+          "audio": "assets/audio/b1/u10/vous_avez_un_delai_de_trente_jours_pour_renvoyer_larticle.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "The answer is \"Impossible, c'est le règlement.\" What is stopping you?",
+          "answer": "The rules",
+          "options": [
+            "The price",
+            "The weather",
+            "The rules"
+          ],
+          "itemId": "le-reglement"
+        },
+        {
+          "id": "b1-u10-l4-e25",
+          "type": "match",
+          "prompt": "Match the situation to the answer.",
+          "pairs": {
+            "Il n'y a plus de tables rouges.": "Dans ce cas, je prends la bleue.",
+            "Il est cassé.": "On va le remplacer.",
+            "Ce n'est pas la bonne taille.": "Renvoyez-le-nous."
+          },
+          "itemId": "dans-ce-cas"
+        },
+        {
+          "id": "b1-u10-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Is she happy?",
+          "french": "Franchement, je suis très satisfaite, ils ont tout réglé en une journée.",
+          "answer": "Yes, very",
+          "options": [
+            "No, not at all",
+            "She's not sure",
+            "Yes, very"
+          ],
+          "itemId": "satisfait",
+          "audio": "assets/audio/b1/u10/franchement_je_suis_tres_satisfaite_ils_ont_tout_regle_en_une_journee.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Remplacer",
+            "Le règlement",
+            "Renvoyer",
+            "Annuler"
+          ],
+          "answer": "Le règlement",
+          "why": "The others are verbs.",
+          "itemId": "remplacer"
+        },
+        {
+          "id": "b1-u10-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Your train is three hours late. What might you say?",
+          "answer": "J'ai droit à un remboursement.",
+          "options": [
+            "J'ai droit à un retard.",
+            "J'ai droit à une valise.",
+            "J'ai droit à un remboursement."
+          ],
+          "itemId": "jai-droit-a"
+        },
+        {
+          "id": "b1-u10-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What must he do with the shoes?",
+          "french": "Renvoyez-nous les chaussures dans leur boîte, c'est gratuit.",
+          "answer": "Send them back",
+          "options": [
+            "Send them back",
+            "Keep them",
+            "Throw them away"
+          ],
+          "itemId": "renvoyer",
+          "audio": "assets/audio/b1/u10/renvoyez_nous_les_chaussures_dans_leur_boite_cest_gratuit.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e30",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ mon rendez-vous de demain.",
+          "answer": "annuler",
+          "options": [
+            "annuler",
+            "annulé",
+            "annulez"
+          ],
+          "itemId": "annuler"
+        },
+        {
+          "id": "b1-u10-l4-e31",
+          "type": "buildSentence",
+          "english": "We're going to replace your phone with a new one. (use nous)",
+          "tiles": [
+            "nous",
+            "par",
+            "votre",
+            "téléphone",
+            "remplacer",
+            "neuf",
+            "allons",
+            "un"
+          ],
+          "answer": "Nous allons remplacer votre téléphone par un neuf.",
+          "itemId": "remplacer"
+        },
+        {
+          "id": "b1-u10-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle s'est excuser hier.",
+          "answer": "Elle s'est excusée hier.",
+          "options": [
+            "excusent",
+            "excusée",
+            "excuse"
+          ],
+          "why": "After s'est, use the past form: excusée. It sounds the same.",
+          "itemId": "sexcuser"
+        },
+        {
+          "id": "b1-u10-l4-e33",
+          "type": "fillGap",
+          "prompt": "J'ai droit ___ une réponse.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "itemId": "jai-droit-a"
+        },
+        {
+          "id": "b1-u10-l4-e34",
+          "type": "translate",
+          "english": "In that case, I'll take this one. (a coat)",
+          "answer": "Dans ce cas, je prends celui-ci.",
+          "alsoCorrect": [
+            "Dans ce cas, je vais prendre celui-ci."
+          ],
+          "itemId": "dans-ce-cas"
+        },
+        {
+          "id": "b1-u10-l4-e35",
+          "type": "buildSentence",
+          "english": "The time limit for sending back a parcel is two weeks.",
+          "tiles": [
+            "pour",
+            "un",
+            "le",
+            "deux",
+            "délai",
+            "semaines",
+            "est",
+            "de",
+            "renvoyer",
+            "colis"
+          ],
+          "answer": "Le délai pour renvoyer un colis est de deux semaines.",
+          "itemId": "un-delai"
+        },
+        {
+          "id": "b1-u10-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mes parents ne sont pas satisfait.",
+          "answer": "Mes parents ne sont pas satisfaits.",
+          "options": [
+            "satisfaire",
+            "satisfaite",
+            "satisfaits"
+          ],
+          "why": "Two people: satisfaits, with an s. It sounds the same.",
+          "itemId": "satisfait"
+        },
+        {
+          "id": "b1-u10-l4-e37",
+          "type": "fillGap",
+          "prompt": "Le ___ interdit de fumer ici.",
+          "answer": "règlement",
+          "options": [
+            "règlement",
+            "bon",
+            "délai"
+          ],
+          "itemId": "le-reglement"
+        },
+        {
+          "id": "b1-u10-l4-e38",
+          "type": "buildSentence",
+          "english": "They gave me a voucher for fifty euros. (use offrir)",
+          "tiles": [
+            "euros",
+            "ils",
+            "un",
+            "d'achat",
+            "m'ont",
+            "cinquante",
+            "offert",
+            "de",
+            "bon"
+          ],
+          "answer": "Ils m'ont offert un bon d'achat de cinquante euros.",
+          "itemId": "un-bon-dachat"
+        },
+        {
+          "id": "b1-u10-l4-e39",
+          "type": "translate",
+          "english": "I sent the parcel back.",
+          "answer": "J'ai renvoyé le colis.",
+          "itemId": "renvoyer"
+        },
+        {
+          "id": "b1-u10-l4-e40",
+          "type": "dictation",
+          "answer": "Dans ce cas, nous annulons la commande.",
+          "itemId": "annuler",
+          "audio": "assets/audio/b1/u10/dans_ce_cas_nous_annulons_la_commande.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez droit à un bon d'achat.",
+          "itemId": "un-bon-dachat",
+          "audio": "assets/audio/b1/u10/vous_avez_droit_a_un_bon_dachat.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e42",
+          "type": "sayIt",
+          "english": "I'd like to cancel my order.",
+          "answer": "Je voudrais annuler ma commande.",
+          "alsoCorrect": [
+            "J'aimerais annuler ma commande."
+          ],
+          "itemId": "annuler"
+        },
+        {
+          "id": "b1-u10-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous nous excusons pour ce retard.",
+          "itemId": "sexcuser",
+          "audio": "assets/audio/b1/u10/nous_nous_excusons_pour_ce_retard.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e44",
+          "type": "sayIt",
+          "english": "I'm not satisfied.",
+          "answer": "Je ne suis pas satisfait.",
+          "alsoCorrect": [
+            "Je ne suis pas satisfaite.",
+            "Je suis pas satisfait.",
+            "Je suis pas satisfaite."
+          ],
+          "itemId": "satisfait"
+        },
+        {
+          "id": "b1-u10-l4-e45",
+          "type": "sayIt",
+          "english": "In that case, I'd like to be paid back.",
+          "answer": "Dans ce cas, je voudrais être remboursé.",
+          "alsoCorrect": [
+            "Dans ce cas, je voudrais être remboursée.",
+            "Dans ce cas, j'aimerais être remboursé.",
+            "Dans ce cas, j'aimerais être remboursée."
+          ],
+          "itemId": "dans-ce-cas"
+        },
+        {
+          "id": "b1-u10-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le délai est trop court.",
+          "itemId": "un-delai",
+          "audio": "assets/audio/b1/u10/le_delai_est_trop_court.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e47",
+          "type": "sayIt",
+          "english": "It's against the rules.",
+          "answer": "C'est contre le règlement.",
+          "itemId": "le-reglement"
+        },
+        {
+          "id": "b1-u10-l4-e48",
+          "type": "sayIt",
+          "english": "The shop offers you a voucher, but you want your money. What do you say?",
+          "answer": "Je vous remercie, mais… J'ai droit à…",
+          "itemId": "jai-droit-a"
+        },
+        {
+          "id": "b1-u10-l4-e49",
+          "type": "dictation",
+          "answer": "On vous remplace l'appareil gratuitement.",
+          "itemId": "remplacer",
+          "audio": "assets/audio/b1/u10/on_vous_remplace_lappareil_gratuitement.mp3"
+        },
+        {
+          "id": "b1-u10-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Satisfait ou remboursé\" on a poster. What does it promise?",
+          "answer": "Your money back if you're not happy",
+          "options": [
+            "A prize",
+            "Free delivery",
+            "Your money back if you're not happy"
+          ],
+          "itemId": "satisfait"
+        },
+        {
+          "id": "b1-u10-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "S'excuser": "To apologise",
+            "Annuler": "To cancel",
+            "Remplacer": "To replace",
+            "Renvoyer": "To send back",
+            "Un délai": "A time limit",
+            "Un bon d'achat": "A voucher",
+            "J'ai droit à…": "I'm entitled to…",
+            "Dans ce cas": "In that case"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l5",
+      "title": "The broken kettle",
+      "outcome": "You can solve a problem with a company by phone and by email.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u10-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Commander": "To order",
+            "Une commande": "An order",
+            "Livrer": "To deliver",
+            "Un colis": "A parcel",
+            "Recevoir": "To receive",
+            "Abîmé": "Damaged",
+            "Fonctionner": "To work",
+            "Une facture": "An invoice"
+          }
+        },
+        {
+          "id": "b1-u10-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "How does Louise answer the phone?",
+          "french": "Service clients, bonjour. Vous appelez au sujet d'une commande ?",
+          "answer": "She asks about an order",
+          "options": [
+            "She asks you to pay",
+            "She asks about an order",
+            "She says sorry"
+          ],
+          "itemId": "au-sujet-de",
+          "audio": "assets/audio/b1/u10/service_clients_bonjour_vous_appelez_au_sujet_dune_commande.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e3",
+          "type": "buildSentence",
+          "english": "I ordered a kettle, and it doesn't work.",
+          "tiles": [
+            "fonctionne",
+            "une",
+            "et",
+            "bouilloire",
+            "j'ai",
+            "pas",
+            "elle",
+            "commandé",
+            "ne"
+          ],
+          "answer": "J'ai commandé une bouilloire, et elle ne fonctionne pas.",
+          "itemId": "commander"
+        },
+        {
+          "id": "b1-u10-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Je me plaint du retard.",
+          "answer": "Je me plains du retard.",
+          "options": [
+            "plains",
+            "plaindre",
+            "plainte"
+          ],
+          "why": "With je: je me plains. It sounds the same.",
+          "itemId": "se-plaindre"
+        },
+        {
+          "id": "b1-u10-l5-e5",
+          "type": "fillGap",
+          "prompt": "___ trois appels, je n'ai pas eu de réponse.",
+          "answer": "Malgré",
+          "options": [
+            "Pourtant",
+            "Cependant",
+            "Malgré"
+          ],
+          "itemId": "malgre"
+        },
+        {
+          "id": "b1-u10-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Louise says \"Veuillez patienter.\" What do you do?",
+          "answer": "Wait",
+          "options": [
+            "Shout",
+            "Hang up",
+            "Wait"
+          ],
+          "itemId": "veuillez"
+        },
+        {
+          "id": "b1-u10-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Rembourser": "To refund",
+            "Échanger": "To exchange",
+            "Remplacer": "To replace",
+            "Renvoyer": "To send back",
+            "Annuler": "To cancel",
+            "S'excuser": "To apologise",
+            "Exiger": "To demand"
+          }
+        },
+        {
+          "id": "b1-u10-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does she ask for first?",
+          "french": "Pouvez-vous me donner votre numéro de commande, s'il vous plaît ?",
+          "answer": "The order number",
+          "options": [
+            "The address",
+            "The order number",
+            "The price"
+          ],
+          "itemId": "une-commande",
+          "audio": "assets/audio/b1/u10/pouvez_vous_me_donner_votre_numero_de_commande_sil_vous_plait.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e9",
+          "type": "fillGap",
+          "prompt": "Il est encore sous ___, je l'ai acheté en mai.",
+          "answer": "garantie",
+          "options": [
+            "garantie",
+            "facture",
+            "délai"
+          ],
+          "itemId": "la-garantie"
+        },
+        {
+          "id": "b1-u10-l5-e10",
+          "type": "match",
+          "prompt": "Match the pairs that mean the same.",
+          "pairs": {
+            "Mais": "cependant",
+            "Le patron": "le responsable",
+            "Merci": "je vous remercie",
+            "Cassé": "qui ne fonctionne plus"
+          },
+          "itemId": "un-responsable"
+        },
+        {
+          "id": "b1-u10-l5-e11",
+          "type": "buildSentence",
+          "english": "I sent you an email, and yet nobody has answered.",
+          "tiles": [
+            "n'a",
+            "un",
+            "et",
+            "ai",
+            "répondu",
+            "envoyé",
+            "pourtant",
+            "personne",
+            "je",
+            "mail",
+            "vous"
+          ],
+          "answer": "Je vous ai envoyé un mail, et pourtant personne n'a répondu.",
+          "itemId": "pourtant"
+        },
+        {
+          "id": "b1-u10-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Nous exigons d'être livrés cette semaine.",
+          "answer": "Nous exigeons d'être livrés cette semaine.",
+          "options": [
+            "exigeons",
+            "exiger",
+            "exigez"
+          ],
+          "why": "Before -ons, keep the e: exigeons.",
+          "itemId": "exiger"
+        },
+        {
+          "id": "b1-u10-l5-e13",
+          "type": "translate",
+          "english": "I'd like a refund. (use être)",
+          "answer": "Je voudrais être remboursé.",
+          "alsoCorrect": [
+            "Je voudrais être remboursée.",
+            "J'aimerais être remboursé.",
+            "J'aimerais être remboursée."
+          ],
+          "itemId": "rembourser"
+        },
+        {
+          "id": "b1-u10-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Louise offer?",
+          "french": "Je peux vous proposer un bon d'achat de trente euros.",
+          "answer": "A voucher",
+          "options": [
+            "A new kettle",
+            "Nothing",
+            "A voucher"
+          ],
+          "itemId": "un-bon-dachat",
+          "audio": "assets/audio/b1/u10/je_peux_vous_proposer_un_bon_dachat_de_trente_euros.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "You answer \"Dans ce cas, je voudrais parler au responsable.\" Did you accept?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "dans-ce-cas"
+        },
+        {
+          "id": "b1-u10-l5-e16",
+          "type": "fillGap",
+          "prompt": "Vous avez ___ à un remboursement, c'est la loi.",
+          "answer": "droit",
+          "options": [
+            "délai",
+            "droit",
+            "besoin"
+          ],
+          "itemId": "jai-droit-a"
+        },
+        {
+          "id": "b1-u10-l5-e17",
+          "type": "buildSentence",
+          "english": "Following our call, I'm sending you my invoice.",
+          "tiles": [
+            "envoie",
+            "vous",
+            "à",
+            "je",
+            "facture",
+            "suite",
+            "appel",
+            "notre",
+            "ma"
+          ],
+          "answer": "Suite à notre appel, je vous envoie ma facture.",
+          "itemId": "suite-a"
+        },
+        {
+          "id": "b1-u10-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Faire": "une réclamation",
+            "Respecter": "le règlement",
+            "Attendre": "une réponse",
+            "Renvoyer": "un colis"
+          },
+          "itemId": "une-reclamation"
+        },
+        {
+          "id": "b1-u10-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Le colis est arrivé abîmée.",
+          "answer": "Le colis est arrivé abîmé.",
+          "options": [
+            "abîmer",
+            "abîmé",
+            "abîmées"
+          ],
+          "why": "Colis is masculine: abîmé. It sounds the same.",
+          "itemId": "abime"
+        },
+        {
+          "id": "b1-u10-l5-e20",
+          "type": "translate",
+          "english": "You will find the photo attached. (polite)",
+          "answer": "Vous trouverez la photo en pièce jointe.",
+          "alsoCorrect": [
+            "En pièce jointe, vous trouverez la photo."
+          ],
+          "itemId": "en-piece-jointe"
+        },
+        {
+          "id": "b1-u10-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How long will the refund take?",
+          "french": "Le délai est de dix jours, vous recevrez un message.",
+          "answer": "Ten days",
+          "options": [
+            "Two days",
+            "Six weeks",
+            "Ten days"
+          ],
+          "itemId": "un-delai",
+          "audio": "assets/audio/b1/u10/le_delai_est_de_dix_jours_vous_recevrez_un_message.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e22",
+          "type": "match",
+          "prompt": "Match the start to the end of the email.",
+          "pairs": {
+            "Madame, Monsieur,": "le début",
+            "Je vous écris pour…": "la raison",
+            "Cordialement,": "la fin"
+          },
+          "itemId": "cordialement"
+        },
+        {
+          "id": "b1-u10-l5-e23",
+          "type": "fillGap",
+          "prompt": "Je vous écris ___ signaler un problème.",
+          "answer": "pour",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "itemId": "je-vous-ecris-pour"
+        },
+        {
+          "id": "b1-u10-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Une facture",
+            "Une réponse",
+            "Une réclamation",
+            "Un client"
+          ],
+          "answer": "Un client",
+          "why": "The others are written.",
+          "itemId": "un-client"
+        },
+        {
+          "id": "b1-u10-l5-e25",
+          "type": "buildSentence",
+          "english": "The delay is unacceptable; however, your service was polite.",
+          "tiles": [
+            "est",
+            "poli",
+            "inadmissible",
+            "cependant",
+            "le",
+            "service",
+            "était",
+            "votre",
+            "retard"
+          ],
+          "answer": "Le retard est inadmissible ; cependant, votre service était poli.",
+          "itemId": "cependant"
+        },
+        {
+          "id": "b1-u10-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"C'est bon, on vous l'échange !\" What will you get?",
+          "answer": "Another kettle",
+          "options": [
+            "An apology only",
+            "Another kettle",
+            "Your money"
+          ],
+          "itemId": "echanger"
+        },
+        {
+          "id": "b1-u10-l5-e27",
+          "type": "dictation",
+          "answer": "On vous livrera un appareil neuf lundi.",
+          "itemId": "livrer",
+          "audio": "assets/audio/b1/u10/on_vous_livrera_un_appareil_neuf_lundi.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je vous remercie de votre réponse rapide.",
+          "itemId": "une-reponse",
+          "audio": "assets/audio/b1/u10/je_vous_remercie_de_votre_reponse_rapide.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e29",
+          "type": "sayIt",
+          "english": "I haven't received the parcel.",
+          "answer": "Je n'ai pas reçu le colis.",
+          "alsoCorrect": [
+            "J'ai pas reçu le colis."
+          ],
+          "itemId": "recevoir"
+        },
+        {
+          "id": "b1-u10-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je m'excuse, c'est une erreur de notre part.",
+          "itemId": "sexcuser",
+          "audio": "assets/audio/b1/u10/je_mexcuse_cest_une_erreur_de_notre_part.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e31",
+          "type": "sayIt",
+          "english": "It's unacceptable.",
+          "answer": "C'est inadmissible.",
+          "alsoCorrect": [
+            "C'est inacceptable."
+          ],
+          "itemId": "inadmissible"
+        },
+        {
+          "id": "b1-u10-l5-e32",
+          "type": "sayIt",
+          "english": "You can reach me in the morning. (polite)",
+          "answer": "Vous pouvez me joindre le matin.",
+          "alsoCorrect": [
+            "Le matin, vous pouvez me joindre."
+          ],
+          "itemId": "joindre"
+        },
+        {
+          "id": "b1-u10-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais signaler une erreur sur la facture.",
+          "itemId": "signaler",
+          "audio": "assets/audio/b1/u10/je_voudrais_signaler_une_erreur_sur_la_facture.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e34",
+          "type": "sayIt",
+          "english": "Thank you for your help. (formal, use remercier)",
+          "answer": "Je vous remercie de votre aide.",
+          "alsoCorrect": [
+            "Je vous remercie pour votre aide."
+          ],
+          "itemId": "je-vous-remercie"
+        },
+        {
+          "id": "b1-u10-l5-e35",
+          "type": "sayIt",
+          "english": "I'm satisfied with the answer.",
+          "answer": "Je suis satisfait de la réponse.",
+          "alsoCorrect": [
+            "Je suis satisfaite de la réponse."
+          ],
+          "itemId": "satisfait"
+        },
+        {
+          "id": "b1-u10-l5-e36",
+          "type": "sayIt",
+          "english": "Louise says \"Désolée, le délai est dépassé.\" Stay polite, and convince her.",
+          "answer": "Je comprends, cependant… J'ai droit à…",
+          "itemId": "jai-droit-a"
+        },
+        {
+          "id": "b1-u10-l5-e37",
+          "type": "dictation",
+          "answer": "Le règlement, c'est le règlement.",
+          "itemId": "le-reglement",
+          "audio": "assets/audio/b1/u10/le_reglement_cest_le_reglement.mp3"
+        },
+        {
+          "id": "b1-u10-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "At the end, Louise says \"J'annule la facture.\" How much do you pay?",
+          "answer": "Nothing",
+          "options": [
+            "Everything",
+            "Half",
+            "Nothing"
+          ],
+          "itemId": "annuler"
+        },
+        {
+          "id": "b1-u10-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Une réclamation": "A complaint",
+            "La garantie": "The guarantee",
+            "Malgré": "Despite",
+            "Pourtant": "And yet",
+            "Cependant": "However",
+            "En pièce jointe": "Attached",
+            "Cordialement": "Kind regards",
+            "Une réponse": "An answer"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u10-rp",
+    "title": "The broken kettle",
+    "setting": "A phone call to customer service. The kettle you ordered arrived three weeks late, and it doesn't work.",
+    "aiRole": "Louise, from customer service, polite and calm, who follows her rules until you give a good reason",
+    "learnerGoal": "Explain the problem, give your order number, say what you want (a refund or a new one), and stay polite when she says no the first time.",
+    "openingLine": "Service clients, bonjour. Louise à votre écoute. Que puis-je faire pour vous ?",
+    "targetPhrases": [
+      "Je vous appelle au sujet de…",
+      "J'ai commandé…",
+      "Malgré…",
+      "Je voudrais être remboursé(e).",
+      "Pourriez-vous… ?"
+    ],
+    "maxTurns": 8
+  }
+}
