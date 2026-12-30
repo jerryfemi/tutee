@@ -68,6 +68,7 @@ class DrillPlayer extends HookConsumerWidget {
     final exercise = shown.value;
     // A drill can bring back a word from an earlier lesson.
     final earlierItems = ref.watch(lessonItemsProvider).value;
+    final recordings = ref.watch(wordRecordingsProvider).value;
     final item =
         lesson.items.where((item) => item.id == exercise?.itemId).firstOrNull ??
         earlierItems?[exercise?.itemId];
@@ -118,12 +119,19 @@ class DrillPlayer extends HookConsumerWidget {
     if (exercise == null) return end(context);
 
     final answered = grade.value != null;
+    // Tapped answers are already marked on their tiles.
+    final spelledOut = exercise.isTapped
+        ? null
+        : exercise.correctAnswers.firstOrNull;
     final feedback = switch (grade.value) {
       null => null,
       final result => FeedbackPanel(
         grade: result,
-        // Tapped answers are already marked on their tiles.
-        answer: exercise.isTapped ? null : exercise.correctAnswers.firstOrNull,
+        answer: spelledOut,
+        // A dictation is heard again as it was given.
+        audio: sound?.french == spelledOut
+            ? sound?.asset
+            : recordings?[spelledOut],
         line: drillReason(exercise, item, result),
         onNext: next,
       ),
