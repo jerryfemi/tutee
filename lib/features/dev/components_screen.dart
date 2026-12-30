@@ -241,7 +241,7 @@ class ComponentsScreen extends HookWidget {
               const SizedBox(height: AppSpace.md),
               const TabBarDemo(),
               const SizedBox(height: AppSpace.xxl),
-              Text('First break and tour', style: AppText.heading2),
+              Text('Tour', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const TourDemo(),
               const SizedBox(height: AppSpace.xxl),
