@@ -4,6 +4,8 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/icons/app_icons.dart';
 import 'package:tutee/core/widgets/app_tab.dart';
 import 'package:tutee/core/widgets/app_tab_bar.dart';
+import 'package:tutee/core/widgets/pompon/standing_pompon.dart';
+import 'package:tutee/core/widgets/pompon/tab_pompon.dart';
 import 'package:tutee/data/models/models.dart';
 
 import 'support/app_helpers.dart';
@@ -24,6 +26,24 @@ void main() {
       await tapOn(tester, tab(label));
       expect(router.location, path);
     }
+  });
+
+  testWidgets('Pompon is in every tab but Me, where he dives away', (
+    tester,
+  ) async {
+    await openApp(
+      tester,
+      progress: const UserProgress(completedLessonIds: {'a1-u01-l1'}),
+    );
+    for (final label in ['Road', 'Practice', 'Home']) {
+      await tapOn(tester, tab(label));
+      expect(find.byType(TabPompon), findsOneWidget, reason: label);
+    }
+    await tapOn(tester, tab('Me'));
+    await tester.pump(AppMotion.run * 2);
+    expect(find.byType(StandingPompon), findsNothing);
+    await tapOn(tester, tab('Home'));
+    expect(find.byType(TabPompon), findsOneWidget);
   });
 
   testWidgets('says how many words wait, and which tab is open', (
