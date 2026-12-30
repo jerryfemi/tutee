@@ -1,0 +1,28 @@
+# Lesson 1 up to its break: guesses, new words and lines to say.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: 'Start lesson'
+    timeout: 20000
+- takeScreenshot: 07-lesson-intro
+- tapOn: 'Start lesson'
+- runFlow: { file: pick.yaml, env: { ANSWER: 'Thank you', SHOT: 08-right } }
+# Wrong on purpose, to see how a miss looks. It comes back later.
+- runFlow: { file: pick.yaml, env: { ANSWER: 'A coffee!', SHOT: 09-miss } }
+- runFlow: { file: pick.yaml, env: { ANSWER: 'When someone leaves', SHOT: 10-listen } }
+- extendedWaitUntil:
+    visible: '.*1 of 9.*'
+    timeout: 20000
+- takeScreenshot: 11-new-word
+- runFlow: { file: new_word.yaml, env: { N: "1" } }
+- runFlow: { file: new_word.yaml, env: { N: "2" } }
+- runFlow: { file: say_it.yaml, env: { SHOT: 12-say-it } }
+- runFlow: { file: new_word.yaml, env: { N: "3" } }
+- runFlow: { file: new_word.yaml, env: { N: "4" } }
+- tapOn: "I can't speak now"
+- runFlow: { file: new_word.yaml, env: { N: "5" } }
+- runFlow: { file: new_word.yaml, env: { N: "6" } }
+- runFlow: { file: new_word.yaml, env: { N: "7" } }
+- tapOn: "I can't speak now"
+- runFlow: { file: new_word.yaml, env: { N: "8" } }
+- runFlow: { file: new_word.yaml, env: { N: "9" } }
