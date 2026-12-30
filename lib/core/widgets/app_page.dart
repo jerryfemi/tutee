@@ -11,6 +11,7 @@ class AppPage extends StatelessWidget {
     required this.main,
     this.side = const [],
     this.edgeToEdge = false,
+    this.headerStays = false,
   });
 
   /// Reaches the edges and starts under the status bar, so it can colour
@@ -24,32 +25,49 @@ class AppPage extends StatelessWidget {
   /// Leaves no gutter around [main], for something that keeps its own.
   final bool edgeToEdge;
 
-  @override
-  Widget build(BuildContext context) {
-    final gutter = edgeToEdge ? 0.0 : ScreenSize.of(context).gutter;
+  /// Keeps [header] in place while the rest scrolls under it, for a page that
+  /// opens scrolled. A low window has no room for that.
+  final bool headerStays;
 
-    return SingleChildScrollView(
-      // Room at the end for a phone's own bar, or the tab bar.
-      padding: EdgeInsets.only(
-        bottom: AppSpace.xl + MediaQuery.paddingOf(context).bottom,
-      ),
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(
-            maxWidth: AppLayout.desktopMaxContent,
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              header,
-              Padding(
-                padding: EdgeInsets.fromLTRB(gutter, AppSpace.lg, gutter, 0),
-                child: side.isEmpty ? _column(main) : _mainAndSide(),
-              ),
-            ],
-          ),
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final content = _content(context);
+      if (!headerStays || box.maxHeight < AppLayout.pinnedFromHeight) {
+        return _scrolling(context, [header, content]);
+      }
+      return Column(
+        children: [
+          _centred([header]),
+          Expanded(child: _scrolling(context, [content])),
+        ],
+      );
+    },
+  );
+
+  Widget _scrolling(BuildContext context, List<Widget> children) =>
+      SingleChildScrollView(
+        // Room at the end for a phone's own bar, or the tab bar.
+        padding: EdgeInsets.only(
+          bottom: AppSpace.xl + MediaQuery.paddingOf(context).bottom,
         ),
-      ),
+        child: _centred(children),
+      );
+
+  Widget _centred(List<Widget> children) => Center(
+    // Only as tall as what is in it.
+    heightFactor: 1,
+    child: ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: AppLayout.desktopMaxContent),
+      child: _column(children),
+    ),
+  );
+
+  Widget _content(BuildContext context) {
+    final gutter = edgeToEdge ? 0.0 : ScreenSize.of(context).gutter;
+    return Padding(
+      padding: EdgeInsets.fromLTRB(gutter, AppSpace.lg, gutter, 0),
+      child: side.isEmpty ? _column(main) : _mainAndSide(),
     );
   }
 
