@@ -4,6 +4,7 @@ import '../../app/theme.dart';
 import '../../core/services/sound.dart';
 import '../../core/text/french_text.dart';
 import '../../core/widgets/example_card.dart';
+import '../../core/widgets/motion/arrive.dart';
 import '../../core/widgets/speaker_button.dart';
 import '../../data/models/models.dart';
 
@@ -53,7 +54,15 @@ class ReviewCard extends StatelessWidget {
             style: AppText.heading1,
             textAlign: TextAlign.center,
           ),
-          if (open) ..._answer() else ..._prompt(),
+          if (open)
+            Arrive(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: _answer(),
+              ),
+            )
+          else
+            ..._prompt(),
         ],
       ),
     );
