@@ -1,9 +1,13 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/core/services/sound.dart';
+import 'package:tutee/core/widgets/speaker_button.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/course/course_map.dart';
 import 'package:tutee/domain/course/lesson_name.dart';
 import 'package:tutee/domain/course/next_lesson.dart';
 import 'package:tutee/features/lesson/drill_answers.dart';
+import 'package:tutee/features/lesson/drill_player.dart';
 import 'package:tutee/features/lesson/drills/sound_card.dart';
 import 'package:tutee/features/lesson/drills/speaking/speaking_drill.dart';
 
@@ -54,6 +58,52 @@ void main() {
       expect(router.location, '/unit/a1-u01/lesson/${stop.id}');
       expect(find.text('Sound stop'), findsOneWidget);
     });
+  });
+
+  test('each word to tell apart is one Pompon has recorded', () {
+    final units = [writtenUnit(1), writtenUnit(2)];
+    final recorded = {
+      for (final unit in units)
+        for (final item in unit.allItems)
+          if (item.audio != null) item.french,
+    };
+    for (final unit in units) {
+      final stop = unit.lessons.firstWhere((l) => l.isSoundStop);
+      for (final drill in stop.exercises.whereType<OddOneOutExercise>()) {
+        expect(recorded, containsAll(drill.options), reason: drill.id);
+      }
+    }
+  });
+
+  testWidgets('a dictation is heard again in the same recording', (
+    tester,
+  ) async {
+    final dictation = stop.exercises.whereType<DictationExercise>().first;
+    await showDrill(
+      tester,
+      (_) => DrillPlayer(
+        lesson: stop.copyWith(exercises: [dictation]),
+        saved: const LessonRun(),
+        leaving: (title: '', message: ''),
+        onLeave: () {},
+        onAnswered: (_) {},
+        end: (_) => const SizedBox.shrink(),
+      ),
+    );
+    await tester.enterText(find.byType(TextField), dictation.answer);
+    await tester.pumpAndSettle();
+    await tap(tester, 'Check');
+    final again = tester.widget<SpeakerButton>(
+      find.ancestor(
+        of: find.byTooltip('Hear it'),
+        matching: find.byType(SpeakerButton),
+      ),
+    );
+    expect(
+      again.sound,
+      Sound.french(dictation.answer, asset: dictation.audio),
+    );
+    await tester.pumpAndSettle();
   });
 
   const pair = SoundAlikeExercise(
