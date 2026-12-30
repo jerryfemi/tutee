@@ -1,0 +1,2989 @@
+{
+  "id": "b2-u07",
+  "level": "B2",
+  "number": 7,
+  "title": "Education",
+  "summary": "Talk about school, compare systems, and say what helps people learn.",
+  "goals": [
+    "Describe a school system: collège, lycée, bac",
+    "Say \"whatever\" and \"anyone\": quel que soit, n'importe qui",
+    "Show how two things change together: plus…, plus…",
+    "Talk about effort, failure and encouragement",
+    "Give your view on a school reform"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u07-l1",
+      "title": "From school to the bac",
+      "topic": "School",
+      "outcome": "You can explain how school works in France.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-eleve",
+          "type": "word",
+          "french": "Un élève",
+          "english": "A pupil / A school student",
+          "pronunciation": "uhn nay-LEV",
+          "audio": "assets/audio/b2/u07/un_eleve.mp3",
+          "note": "Up to eighteen. At university: un étudiant.",
+          "exampleFrench": "Il y a trente élèves par classe.",
+          "exampleEnglish": "There are thirty pupils per class."
+        },
+        {
+          "id": "enseigner",
+          "type": "word",
+          "french": "Enseigner",
+          "english": "To teach",
+          "verb": "enseigner",
+          "pronunciation": "ahn-seh-NYAY",
+          "audio": "assets/audio/b2/u07/enseigner.mp3",
+          "note": "Enseigner une matière à quelqu'un. The person is un enseignant.",
+          "exampleFrench": "Elle enseigne l'histoire.",
+          "exampleEnglish": "She teaches history."
+        },
+        {
+          "id": "une-matiere",
+          "type": "word",
+          "french": "Une matière",
+          "english": "A subject (at school)",
+          "pronunciation": "ewn ma-TYEHR",
+          "audio": "assets/audio/b2/u07/une_matiere.mp3",
+          "note": "Maths, history, art… Un sujet is a topic.",
+          "exampleFrench": "Quelle est ta matière préférée ?",
+          "exampleEnglish": "What's your favourite subject?"
+        },
+        {
+          "id": "le-college",
+          "type": "word",
+          "french": "Le collège",
+          "english": "Middle school",
+          "pronunciation": "luh ko-LEZH",
+          "audio": "assets/audio/b2/u07/le_college.mp3",
+          "note": "From eleven to fifteen. A false friend: it's not a university.",
+          "exampleFrench": "Mon fils entre au collège.",
+          "exampleEnglish": "My son is starting middle school."
+        },
+        {
+          "id": "le-lycee",
+          "type": "word",
+          "french": "Le lycée",
+          "english": "High school",
+          "pronunciation": "luh lee-SAY",
+          "audio": "assets/audio/b2/u07/le_lycee.mp3",
+          "note": "From fifteen to eighteen. It looks feminine, but it's le lycée.",
+          "exampleFrench": "On s'est connus au lycée.",
+          "exampleEnglish": "We met in high school."
+        },
+        {
+          "id": "le-bac",
+          "type": "word",
+          "french": "Le bac",
+          "english": "The final high-school exam",
+          "pronunciation": "luh BAK",
+          "audio": "assets/audio/b2/u07/le_bac.mp3",
+          "note": "Short for le baccalauréat. You pass it at about eighteen.",
+          "exampleFrench": "Elle a eu son bac avec mention.",
+          "exampleEnglish": "She passed her bac with honours."
+        },
+        {
+          "id": "echouer",
+          "type": "word",
+          "french": "Échouer",
+          "english": "To fail",
+          "verb": "échouer",
+          "pronunciation": "ay-SHWAY",
+          "audio": "assets/audio/b2/u07/echouer.mp3",
+          "note": "The opposite of réussir. Échouer à un examen.",
+          "exampleFrench": "Il a échoué de deux points.",
+          "exampleEnglish": "He failed by two points."
+        },
+        {
+          "id": "redoubler",
+          "type": "word",
+          "french": "Redoubler",
+          "english": "To repeat a year",
+          "verb": "redoubler",
+          "pronunciation": "ruh-doo-BLAY",
+          "audio": "assets/audio/b2/u07/redoubler.mp3",
+          "note": "The same class, one more time.",
+          "exampleFrench": "J'ai redoublé ma seconde.",
+          "exampleEnglish": "I repeated my first year of high school."
+        },
+        {
+          "id": "obligatoire",
+          "type": "word",
+          "french": "Obligatoire",
+          "english": "Compulsory",
+          "pronunciation": "oh-blee-ga-TWAR",
+          "audio": "assets/audio/b2/u07/obligatoire.mp3",
+          "note": "In France, school is compulsory from three to sixteen.",
+          "exampleFrench": "L'anglais est obligatoire.",
+          "exampleEnglish": "English is compulsory."
+        },
+        {
+          "id": "secher-un-cours",
+          "type": "word",
+          "french": "Sécher un cours",
+          "english": "To skip a class",
+          "verb": "sécher",
+          "pronunciation": "say-SHAY uhn KOOR",
+          "audio": "assets/audio/b2/u07/secher_un_cours.mp3",
+          "note": "Familiar. Sécher also means to dry.",
+          "exampleFrench": "Il a encore séché les maths.",
+          "exampleEnglish": "He skipped maths again."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u07-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Mettre en place": "To set up",
+            "Une démarche": "A procedure",
+            "Toutefois": "However",
+            "Lors de": "During, at the time of",
+            "Le manque de": "The lack of",
+            "Obtenir": "To get, to obtain"
+          }
+        },
+        {
+          "id": "b2-u07-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the letter say?",
+          "french": "Votre demande a bien été reçue. Toutefois, une pièce est manquante. Veuillez l'envoyer dans les plus brefs délais.",
+          "answer": "A document is missing",
+          "options": [
+            "The request is refused",
+            "Everything is complete",
+            "A document is missing"
+          ],
+          "itemId": "dans-les-plus-brefs-delais",
+          "audio": "assets/audio/b2/u07/votre_demande_a_bien_ete_recue_toutefois_une_piece_est_manquante.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e3",
+          "type": "fillGap",
+          "prompt": "Les notes ___ affichées demain dans le hall.",
+          "answer": "seront",
+          "options": [
+            "seront",
+            "ont",
+            "sera"
+          ],
+          "itemId": "sera-fermee"
+        },
+        {
+          "id": "b2-u07-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'ai raté mes examens, alors je refais la même année.\" What is the person doing?",
+          "answer": "Il redouble.",
+          "options": [
+            "Il sèche.",
+            "Il redouble.",
+            "Il enseigne."
+          ],
+          "itemId": "redoubler"
+        },
+        {
+          "id": "b2-u07-l1-e5",
+          "type": "wordCard",
+          "itemId": "un-eleve"
+        },
+        {
+          "id": "b2-u07-l1-e6",
+          "type": "shadowing",
+          "french": "Un élève",
+          "itemId": "un-eleve",
+          "audio": "assets/audio/b2/u07/un_eleve.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e7",
+          "type": "wordCard",
+          "itemId": "enseigner"
+        },
+        {
+          "id": "b2-u07-l1-e8",
+          "type": "wordCard",
+          "itemId": "une-matiere"
+        },
+        {
+          "id": "b2-u07-l1-e9",
+          "type": "shadowing",
+          "french": "Une matière",
+          "itemId": "une-matiere",
+          "audio": "assets/audio/b2/u07/une_matiere.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e10",
+          "type": "wordCard",
+          "itemId": "le-college"
+        },
+        {
+          "id": "b2-u07-l1-e11",
+          "type": "wordCard",
+          "itemId": "le-lycee"
+        },
+        {
+          "id": "b2-u07-l1-e12",
+          "type": "shadowing",
+          "french": "Le lycée",
+          "itemId": "le-lycee",
+          "audio": "assets/audio/b2/u07/le_lycee.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e13",
+          "type": "wordCard",
+          "itemId": "le-bac"
+        },
+        {
+          "id": "b2-u07-l1-e14",
+          "type": "wordCard",
+          "itemId": "echouer"
+        },
+        {
+          "id": "b2-u07-l1-e15",
+          "type": "shadowing",
+          "french": "Échouer",
+          "itemId": "echouer",
+          "audio": "assets/audio/b2/u07/echouer.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e16",
+          "type": "wordCard",
+          "itemId": "redoubler"
+        },
+        {
+          "id": "b2-u07-l1-e17",
+          "type": "wordCard",
+          "itemId": "obligatoire"
+        },
+        {
+          "id": "b2-u07-l1-e18",
+          "type": "shadowing",
+          "french": "Obligatoire",
+          "itemId": "obligatoire",
+          "audio": "assets/audio/b2/u07/obligatoire.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e19",
+          "type": "wordCard",
+          "itemId": "secher-un-cours"
+        },
+        {
+          "id": "b2-u07-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she teach?",
+          "french": "Ma cousine enseigne la physique dans un lycée de banlieue.",
+          "answer": "Physics",
+          "options": [
+            "History",
+            "French",
+            "Physics"
+          ],
+          "itemId": "enseigner",
+          "audio": "assets/audio/b2/u07/ma_cousine_enseigne_la_physique_dans_un_lycee_de_banlieue.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Redoubler": "To repeat a year",
+            "Échouer": "To fail",
+            "Une matière": "A subject",
+            "Le collège": "Middle school",
+            "Obligatoire": "Compulsory"
+          }
+        },
+        {
+          "id": "b2-u07-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Maths, history, music. What are they?",
+          "answer": "Des matières",
+          "options": [
+            "Des matières",
+            "Des élèves",
+            "Des collèges"
+          ],
+          "itemId": "une-matiere"
+        },
+        {
+          "id": "b2-u07-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Did she get the exam?",
+          "french": "Elle a eu son bac du premier coup, avec seize de moyenne !",
+          "answer": "Yes, first time",
+          "options": [
+            "No, she failed",
+            "Yes, the second time",
+            "Yes, first time"
+          ],
+          "itemId": "le-bac",
+          "audio": "assets/audio/b2/u07/elle_a_eu_son_bac_du_premier_coup_avec_seize_de_moyenne.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Tom should be in class, but he's playing football. What is he doing?",
+          "answer": "Il sèche un cours.",
+          "options": [
+            "Il redouble.",
+            "Il sèche un cours.",
+            "Il enseigne le sport."
+          ],
+          "itemId": "secher-un-cours"
+        },
+        {
+          "id": "b2-u07-l1-e25",
+          "type": "match",
+          "prompt": "Match the age to the place.",
+          "pairs": {
+            "8 ans": "l'école primaire",
+            "13 ans": "le collège",
+            "17 ans": "le lycée",
+            "21 ans": "l'université"
+          },
+          "itemId": "le-lycee"
+        },
+        {
+          "id": "b2-u07-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Do they have to wear a uniform?",
+          "french": "Dans cette école, l'uniforme n'est pas obligatoire, mais presque tout le monde le porte.",
+          "answer": "No, but most do",
+          "options": [
+            "No, and nobody does",
+            "Yes, always",
+            "No, but most do"
+          ],
+          "itemId": "obligatoire",
+          "audio": "assets/audio/b2/u07/dans_cette_ecole_luniforme_nest_pas_obligatoire_mais_presque_tout_le.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un cours",
+            "Un élève",
+            "Un examen",
+            "Une matière"
+          ],
+          "answer": "Un élève",
+          "why": "The others are not people.",
+          "itemId": "un-eleve"
+        },
+        {
+          "id": "b2-u07-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Échouer, ce n'est pas la fin du monde.\" When do you say this?",
+          "answer": "After a bad result",
+          "options": [
+            "After a good result",
+            "After a bad result",
+            "Before a party"
+          ],
+          "itemId": "echouer"
+        },
+        {
+          "id": "b2-u07-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where did they meet?",
+          "french": "On est amis depuis le collège : on avait onze ans, on s'est assis l'un à côté de l'autre, et voilà.",
+          "answer": "In middle school",
+          "options": [
+            "At work",
+            "At university",
+            "In middle school"
+          ],
+          "itemId": "le-college",
+          "audio": "assets/audio/b2/u07/on_est_amis_depuis_le_college_on_avait_onze_ans_on_sest_assis_lun_a.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e30",
+          "type": "fillGap",
+          "prompt": "Il a ___ à son examen, il est très déçu.",
+          "answer": "échoué",
+          "options": [
+            "enseigné",
+            "réussi",
+            "échoué"
+          ],
+          "itemId": "echouer"
+        },
+        {
+          "id": "b2-u07-l1-e31",
+          "type": "buildSentence",
+          "english": "School is compulsory from the age of three.",
+          "tiles": [
+            "partir",
+            "l'école",
+            "obligatoire",
+            "à",
+            "trois",
+            "est",
+            "de",
+            "ans"
+          ],
+          "answer": "L'école est obligatoire à partir de trois ans.",
+          "alsoCorrect": [
+            "À partir de trois ans, l'école est obligatoire."
+          ],
+          "itemId": "obligatoire"
+        },
+        {
+          "id": "b2-u07-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ils enseigne le français au Maroc.",
+          "answer": "Ils enseignent le français au Maroc.",
+          "options": [
+            "enseignent",
+            "enseigner",
+            "enseignes"
+          ],
+          "why": "Several people: ils enseignent. It sounds the same.",
+          "itemId": "enseigner"
+        },
+        {
+          "id": "b2-u07-l1-e33",
+          "type": "fillGap",
+          "prompt": "Après le collège, on va au ___.",
+          "answer": "lycée",
+          "options": [
+            "lycée",
+            "bac",
+            "matière"
+          ],
+          "itemId": "le-lycee"
+        },
+        {
+          "id": "b2-u07-l1-e34",
+          "type": "translate",
+          "english": "What's your favourite subject? (to a friend)",
+          "answer": "Quelle est ta matière préférée ?",
+          "alsoCorrect": [
+            "C'est quoi, ta matière préférée ?"
+          ],
+          "itemId": "une-matiere"
+        },
+        {
+          "id": "b2-u07-l1-e35",
+          "type": "buildSentence",
+          "english": "The pupils were tested in three subjects.",
+          "tiles": [
+            "testés",
+            "été",
+            "élèves",
+            "matières",
+            "trois",
+            "ont",
+            "dans",
+            "les"
+          ],
+          "answer": "Les élèves ont été testés dans trois matières.",
+          "itemId": "un-eleve"
+        },
+        {
+          "id": "b2-u07-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle a redoubler sa première année.",
+          "answer": "Elle a redoublé sa première année.",
+          "options": [
+            "redouble",
+            "redoublez",
+            "redoublé"
+          ],
+          "why": "After a, use the past form: redoublé. It sounds the same.",
+          "itemId": "redoubler"
+        },
+        {
+          "id": "b2-u07-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il ___ les cours pour aller à la plage.",
+          "answer": "sèche",
+          "options": [
+            "séché",
+            "enseigne",
+            "sèche"
+          ],
+          "itemId": "secher-un-cours"
+        },
+        {
+          "id": "b2-u07-l1-e38",
+          "type": "buildSentence",
+          "english": "Without the bac, he couldn't go to university.",
+          "tiles": [
+            "ne",
+            "le",
+            "pas",
+            "l'université",
+            "à",
+            "sans",
+            "aller",
+            "bac",
+            "il",
+            "pouvait"
+          ],
+          "answer": "Sans le bac, il ne pouvait pas aller à l'université.",
+          "itemId": "le-bac"
+        },
+        {
+          "id": "b2-u07-l1-e39",
+          "type": "translate",
+          "english": "My son is starting middle school.",
+          "answer": "Mon fils entre au collège.",
+          "itemId": "le-college"
+        },
+        {
+          "id": "b2-u07-l1-e40",
+          "type": "dictation",
+          "answer": "On s'est rencontrés au lycée.",
+          "itemId": "le-lycee",
+          "audio": "assets/audio/b2/u07/on_sest_rencontres_au_lycee.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Trente élèves, c'est trop pour une classe.",
+          "itemId": "un-eleve",
+          "audio": "assets/audio/b2/u07/trente_eleves_cest_trop_pour_une_classe.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e42",
+          "type": "sayIt",
+          "english": "English is compulsory.",
+          "answer": "L'anglais est obligatoire.",
+          "itemId": "obligatoire"
+        },
+        {
+          "id": "b2-u07-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai séché un cours une seule fois dans ma vie.",
+          "itemId": "secher-un-cours",
+          "audio": "assets/audio/b2/u07/jai_seche_un_cours_une_seule_fois_dans_ma_vie.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e44",
+          "type": "sayIt",
+          "english": "She teaches history.",
+          "answer": "Elle enseigne l'histoire.",
+          "itemId": "enseigner"
+        },
+        {
+          "id": "b2-u07-l1-e45",
+          "type": "sayIt",
+          "english": "He failed by two points.",
+          "answer": "Il a échoué de deux points.",
+          "itemId": "echouer"
+        },
+        {
+          "id": "b2-u07-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quelle matière tu détestais au collège ?",
+          "itemId": "le-college",
+          "audio": "assets/audio/b2/u07/quelle_matiere_tu_detestais_au_college.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e47",
+          "type": "sayIt",
+          "english": "I repeated a year.",
+          "answer": "J'ai redoublé.",
+          "alsoCorrect": [
+            "J'ai redoublé une année.",
+            "J'ai redoublé une classe."
+          ],
+          "itemId": "redoubler"
+        },
+        {
+          "id": "b2-u07-l1-e48",
+          "type": "sayIt",
+          "english": "Compare school in your country and in France: ages, exams, subjects.",
+          "answer": "Chez nous, le lycée… Contrairement à la France…",
+          "itemId": "le-bac"
+        },
+        {
+          "id": "b2-u07-l1-e49",
+          "type": "dictation",
+          "answer": "Quelle est la matière la plus difficile ?",
+          "itemId": "une-matiere",
+          "audio": "assets/audio/b2/u07/quelle_est_la_matiere_la_plus_difficile.mp3"
+        },
+        {
+          "id": "b2-u07-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Un élève\" or \"un étudiant\": who is ten years old?",
+          "answer": "Un élève",
+          "options": [
+            "Un élève",
+            "Un étudiant"
+          ],
+          "itemId": "un-eleve"
+        },
+        {
+          "id": "b2-u07-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Enseigner": "To teach",
+            "Le collège": "Middle school",
+            "Le lycée": "High school",
+            "Le bac": "The final high-school exam",
+            "Échouer": "To fail",
+            "Redoubler": "To repeat a year",
+            "Obligatoire": "Compulsory",
+            "Sécher un cours": "To skip a class"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-l2",
+      "title": "Whatever you do",
+      "topic": "Anyone, anything",
+      "outcome": "You can say that something is true in every case.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "quel-que-soit",
+          "type": "grammar",
+          "french": "Quel que soit l'âge",
+          "english": "Whatever the age",
+          "pronunciation": "KEL kuh swah LAHZH",
+          "audio": "assets/audio/b2/u07/quel_que_soit_lage.mp3",
+          "note": "Three words, and the subjunctive. It agrees: quelle que soit la raison.",
+          "exampleFrench": "On apprend, quel que soit l'âge.",
+          "exampleEnglish": "We learn, whatever our age."
+        },
+        {
+          "id": "quoi-que",
+          "type": "grammar",
+          "french": "Quoi que tu fasses",
+          "english": "Whatever you do",
+          "pronunciation": "KWAH kuh tew FASS",
+          "audio": "assets/audio/b2/u07/quoi_que_tu_fasses.mp3",
+          "note": "In two words here. Quoique in one word means bien que.",
+          "exampleFrench": "Quoi que tu fasses, je te soutiens.",
+          "exampleEnglish": "Whatever you do, I support you."
+        },
+        {
+          "id": "ou-que",
+          "type": "grammar",
+          "french": "Où que tu ailles",
+          "english": "Wherever you go",
+          "pronunciation": "OO kuh tew EYE",
+          "audio": "assets/audio/b2/u07/ou_que_tu_ailles.mp3",
+          "note": "With the subjunctive, as always with these.",
+          "exampleFrench": "Où que tu ailles, écris-moi.",
+          "exampleEnglish": "Wherever you go, write to me."
+        },
+        {
+          "id": "nimporte-qui",
+          "type": "word",
+          "french": "N'importe qui",
+          "english": "Anyone (at all)",
+          "pronunciation": "nan-port KEE",
+          "audio": "assets/audio/b2/u07/nimporte_qui.mp3",
+          "note": "N'importe qui peut le faire: it takes no talent.",
+          "exampleFrench": "N'importe qui peut apprendre.",
+          "exampleEnglish": "Anyone can learn."
+        },
+        {
+          "id": "nimporte-quoi",
+          "type": "word",
+          "french": "N'importe quoi",
+          "english": "Anything / Nonsense",
+          "pronunciation": "nan-port KWAH",
+          "audio": "assets/audio/b2/u07/nimporte_quoi.mp3",
+          "note": "C'est n'importe quoi ! is \"That's ridiculous!\"",
+          "exampleFrench": "Il mange n'importe quoi.",
+          "exampleEnglish": "He eats any old thing."
+        },
+        {
+          "id": "nimporte-quel",
+          "type": "word",
+          "french": "N'importe quel",
+          "english": "Any",
+          "pronunciation": "nan-port KEL",
+          "audio": "assets/audio/b2/u07/nimporte_quel.mp3",
+          "note": "Before a noun, and it agrees: n'importe quelle question.",
+          "exampleFrench": "Posez-moi n'importe quelle question.",
+          "exampleEnglish": "Ask me any question."
+        },
+        {
+          "id": "peu-importe",
+          "type": "phrase",
+          "french": "Peu importe",
+          "english": "It doesn't matter",
+          "pronunciation": "PUH an-PORT",
+          "audio": "assets/audio/b2/u07/peu_importe.mp3",
+          "note": "Peu importe le prix: no matter the price.",
+          "exampleFrench": "Rouge ou bleu, peu importe.",
+          "exampleEnglish": "Red or blue, it doesn't matter."
+        },
+        {
+          "id": "un-effort",
+          "type": "word",
+          "french": "Un effort",
+          "english": "An effort",
+          "pronunciation": "uhn neh-FOR",
+          "audio": "assets/audio/b2/u07/un_effort.mp3",
+          "note": "Faire un effort: to make one.",
+          "exampleFrench": "Fais un petit effort !",
+          "exampleEnglish": "Make a little effort!"
+        },
+        {
+          "id": "la-reussite",
+          "type": "word",
+          "french": "La réussite",
+          "english": "Success",
+          "pronunciation": "la ray-ew-SEET",
+          "audio": "assets/audio/b2/u07/la_reussite.mp3",
+          "note": "From réussir. Un succès is close, and is also used for films.",
+          "exampleFrench": "La réussite demande du travail.",
+          "exampleEnglish": "Success takes work."
+        },
+        {
+          "id": "meriter",
+          "type": "word",
+          "french": "Mériter",
+          "english": "To deserve",
+          "verb": "mériter",
+          "pronunciation": "may-ree-TAY",
+          "audio": "assets/audio/b2/u07/meriter.mp3",
+          "note": "Tu l'as bien mérité: you've earned it.",
+          "exampleFrench": "Tu mérites une pause.",
+          "exampleEnglish": "You deserve a break."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u07-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un élève": "A pupil",
+            "Échouer": "To fail",
+            "Enseigner": "To teach",
+            "Une matière": "A subject",
+            "Obligatoire": "Compulsory",
+            "Prévoir": "To plan, to expect"
+          }
+        },
+        {
+          "id": "b2-u07-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is the mother angry?",
+          "french": "Il a séché trois cours cette semaine, et personne ne nous a prévenus !",
+          "answer": "Nobody told her",
+          "options": [
+            "Nobody told her",
+            "The school is closed",
+            "He failed an exam"
+          ],
+          "itemId": "secher-un-cours",
+          "audio": "assets/audio/b2/u07/il_a_seche_trois_cours_cette_semaine_et_personne_ne_nous_a_prevenus.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Les élèves qui échoue peuvent essayer encore.",
+          "answer": "Les élèves qui échouent peuvent essayer encore.",
+          "options": [
+            "échouer",
+            "échouent",
+            "échoues"
+          ],
+          "why": "Several people: ils échouent. It sounds the same.",
+          "itemId": "echouer"
+        },
+        {
+          "id": "b2-u07-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Tu préfères du thé ou du café ?\" \"Peu importe !\" What does the friend want?",
+          "answer": "Either is fine",
+          "options": [
+            "Nothing",
+            "Either is fine",
+            "Coffee"
+          ],
+          "itemId": "peu-importe"
+        },
+        {
+          "id": "b2-u07-l2-e5",
+          "type": "wordCard",
+          "itemId": "quel-que-soit"
+        },
+        {
+          "id": "b2-u07-l2-e6",
+          "type": "shadowing",
+          "french": "Quel que soit l'âge",
+          "itemId": "quel-que-soit",
+          "audio": "assets/audio/b2/u07/quel_que_soit_lage.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e7",
+          "type": "wordCard",
+          "itemId": "quoi-que"
+        },
+        {
+          "id": "b2-u07-l2-e8",
+          "type": "wordCard",
+          "itemId": "ou-que"
+        },
+        {
+          "id": "b2-u07-l2-e9",
+          "type": "shadowing",
+          "french": "Où que tu ailles",
+          "itemId": "ou-que",
+          "audio": "assets/audio/b2/u07/ou_que_tu_ailles.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e10",
+          "type": "wordCard",
+          "itemId": "nimporte-qui"
+        },
+        {
+          "id": "b2-u07-l2-e11",
+          "type": "wordCard",
+          "itemId": "nimporte-quoi"
+        },
+        {
+          "id": "b2-u07-l2-e12",
+          "type": "shadowing",
+          "french": "N'importe quoi",
+          "itemId": "nimporte-quoi",
+          "audio": "assets/audio/b2/u07/nimporte_quoi.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e13",
+          "type": "wordCard",
+          "itemId": "nimporte-quel"
+        },
+        {
+          "id": "b2-u07-l2-e14",
+          "type": "wordCard",
+          "itemId": "peu-importe"
+        },
+        {
+          "id": "b2-u07-l2-e15",
+          "type": "shadowing",
+          "french": "Peu importe",
+          "itemId": "peu-importe",
+          "audio": "assets/audio/b2/u07/peu_importe.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-effort"
+        },
+        {
+          "id": "b2-u07-l2-e17",
+          "type": "wordCard",
+          "itemId": "la-reussite"
+        },
+        {
+          "id": "b2-u07-l2-e18",
+          "type": "shadowing",
+          "french": "La réussite",
+          "itemId": "la-reussite",
+          "audio": "assets/audio/b2/u07/la_reussite.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e19",
+          "type": "wordCard",
+          "itemId": "meriter"
+        },
+        {
+          "id": "b2-u07-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "When can they call?",
+          "french": "Quelle que soit l'heure, tu peux m'appeler.",
+          "answer": "At any time",
+          "options": [
+            "At any time",
+            "Before noon",
+            "Never"
+          ],
+          "itemId": "quel-que-soit",
+          "audio": "assets/audio/b2/u07/quelle_que_soit_lheure_tu_peux_mappeler.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Peu importe": "It doesn't matter",
+            "N'importe qui": "Anyone at all",
+            "Un effort": "An effort",
+            "La réussite": "Success",
+            "Mériter": "To deserve"
+          }
+        },
+        {
+          "id": "b2-u07-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Les vaches volent la nuit !\" What do you answer?",
+          "answer": "C'est n'importe quoi !",
+          "options": [
+            "C'est mérité !",
+            "C'est n'importe qui !",
+            "C'est n'importe quoi !"
+          ],
+          "itemId": "nimporte-quoi"
+        },
+        {
+          "id": "b2-u07-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher think of Awa's result?",
+          "french": "Awa a travaillé tous les soirs pendant six mois. Cette réussite, elle la mérite !",
+          "answer": "She earned it",
+          "options": [
+            "She was lucky",
+            "She cheated",
+            "She earned it"
+          ],
+          "itemId": "meriter",
+          "audio": "assets/audio/b2/u07/awa_a_travaille_tous_les_soirs_pendant_six_mois_cette_reussite_elle.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Quoi que tu décides, je serai là.\" When will the person be there?",
+          "answer": "In every case",
+          "options": [
+            "In every case",
+            "If you decide well",
+            "Never"
+          ],
+          "itemId": "quoi-que"
+        },
+        {
+          "id": "b2-u07-l2-e25",
+          "type": "match",
+          "prompt": "Match the word to its use.",
+          "pairs": {
+            "N'importe quel": "jour me convient",
+            "N'importe où": "je te retrouverai",
+            "N'importe quand": "tu peux passer",
+            "N'importe qui": "peut entrer"
+          },
+          "itemId": "nimporte-quel"
+        },
+        {
+          "id": "b2-u07-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What must Tom do?",
+          "french": "Tom est intelligent, mais sans effort, ça ne suffira pas.",
+          "answer": "Work harder",
+          "options": [
+            "Change school",
+            "Work harder",
+            "Rest"
+          ],
+          "itemId": "un-effort",
+          "audio": "assets/audio/b2/u07/tom_est_intelligent_mais_sans_effort_ca_ne_suffira_pas.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La réussite",
+            "Échouer",
+            "Enseigner",
+            "Mériter"
+          ],
+          "answer": "La réussite",
+          "why": "The others are verbs.",
+          "itemId": "la-reussite"
+        },
+        {
+          "id": "b2-u07-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"N'importe qui ne peut pas être professeur.\" Is it easy to be a teacher, for this person?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "nimporte-qui"
+        },
+        {
+          "id": "b2-u07-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the grandmother promise?",
+          "french": "Où que tu sois dans le monde, il y aura toujours une chambre pour toi ici.",
+          "answer": "A room, always",
+          "options": [
+            "Money each month",
+            "A trip",
+            "A room, always"
+          ],
+          "itemId": "ou-que",
+          "audio": "assets/audio/b2/u07/ou_que_tu_sois_dans_le_monde_il_y_aura_toujours_une_chambre_pour_toi.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e30",
+          "type": "fillGap",
+          "prompt": "Quelle que ___ la question, il a une réponse.",
+          "answer": "soit",
+          "options": [
+            "est",
+            "soit",
+            "sera"
+          ],
+          "itemId": "quel-que-soit"
+        },
+        {
+          "id": "b2-u07-l2-e31",
+          "type": "buildSentence",
+          "english": "Whatever you say, he doesn't listen. (to a friend)",
+          "tiles": [
+            "que",
+            "pas",
+            "quoi",
+            "il",
+            "dises",
+            "n'écoute",
+            "tu"
+          ],
+          "answer": "Quoi que tu dises, il n'écoute pas.",
+          "itemId": "quoi-que"
+        },
+        {
+          "id": "b2-u07-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Quel que soit la raison, c'est interdit.",
+          "answer": "Quelle que soit la raison, c'est interdit.",
+          "options": [
+            "Quelle",
+            "Quelles",
+            "Quoi"
+          ],
+          "why": "Raison is feminine: quelle que soit la raison.",
+          "itemId": "quel-que-soit"
+        },
+        {
+          "id": "b2-u07-l2-e33",
+          "type": "fillGap",
+          "prompt": "Prends n'importe ___ livre, ils sont tous bons.",
+          "answer": "quel",
+          "options": [
+            "quel",
+            "qui",
+            "quoi"
+          ],
+          "itemId": "nimporte-quel"
+        },
+        {
+          "id": "b2-u07-l2-e34",
+          "type": "translate",
+          "english": "Anyone can learn.",
+          "answer": "N'importe qui peut apprendre.",
+          "alsoCorrect": [
+            "Tout le monde peut apprendre."
+          ],
+          "itemId": "nimporte-qui"
+        },
+        {
+          "id": "b2-u07-l2-e35",
+          "type": "buildSentence",
+          "english": "Wherever he goes, he makes friends.",
+          "tiles": [
+            "aille",
+            "fait",
+            "amis",
+            "il",
+            "qu'il",
+            "où",
+            "se",
+            "des"
+          ],
+          "answer": "Où qu'il aille, il se fait des amis.",
+          "itemId": "ou-que"
+        },
+        {
+          "id": "b2-u07-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Tu as fait un gros effort, tu mérite une pause.",
+          "answer": "Tu as fait un gros effort, tu mérites une pause.",
+          "options": [
+            "mériter",
+            "mérité",
+            "mérites"
+          ],
+          "why": "With tu, the ending is -es: tu mérites. It sounds the same.",
+          "itemId": "meriter"
+        },
+        {
+          "id": "b2-u07-l2-e37",
+          "type": "fillGap",
+          "prompt": "Le prix, ___ importe : c'est pour son anniversaire.",
+          "answer": "peu",
+          "options": [
+            "peu",
+            "plus",
+            "pas"
+          ],
+          "itemId": "peu-importe"
+        },
+        {
+          "id": "b2-u07-l2-e38",
+          "type": "buildSentence",
+          "english": "Success depends more on effort than on talent.",
+          "tiles": [
+            "l'effort",
+            "que",
+            "dépend",
+            "la",
+            "de",
+            "du",
+            "réussite",
+            "plus",
+            "talent"
+          ],
+          "answer": "La réussite dépend plus de l'effort que du talent.",
+          "itemId": "la-reussite"
+        },
+        {
+          "id": "b2-u07-l2-e39",
+          "type": "translate",
+          "english": "He eats any old thing.",
+          "answer": "Il mange n'importe quoi.",
+          "itemId": "nimporte-quoi"
+        },
+        {
+          "id": "b2-u07-l2-e40",
+          "type": "dictation",
+          "answer": "Encore un petit effort, on y est presque !",
+          "itemId": "un-effort",
+          "audio": "assets/audio/b2/u07/encore_un_petit_effort_on_y_est_presque.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Où que tu ailles, n'oublie pas d'où tu viens.",
+          "itemId": "ou-que",
+          "audio": "assets/audio/b2/u07/ou_que_tu_ailles_noublie_pas_dou_tu_viens.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e42",
+          "type": "sayIt",
+          "english": "It doesn't matter.",
+          "answer": "Peu importe.",
+          "alsoCorrect": [
+            "Ça n'a pas d'importance.",
+            "Ce n'est pas important."
+          ],
+          "itemId": "peu-importe"
+        },
+        {
+          "id": "b2-u07-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est vraiment n'importe quoi !",
+          "itemId": "nimporte-quoi",
+          "audio": "assets/audio/b2/u07/cest_vraiment_nimporte_quoi.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e44",
+          "type": "sayIt",
+          "english": "You deserve a break. (to a friend)",
+          "answer": "Tu mérites une pause.",
+          "itemId": "meriter"
+        },
+        {
+          "id": "b2-u07-l2-e45",
+          "type": "sayIt",
+          "english": "Ask me any question. (polite)",
+          "answer": "Posez-moi n'importe quelle question.",
+          "itemId": "nimporte-quel"
+        },
+        {
+          "id": "b2-u07-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "N'importe qui peut réussir avec un peu d'aide.",
+          "itemId": "nimporte-qui",
+          "audio": "assets/audio/b2/u07/nimporte_qui_peut_reussir_avec_un_peu_daide.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e47",
+          "type": "sayIt",
+          "english": "Whatever you do, I support you. (to a friend)",
+          "answer": "Quoi que tu fasses, je te soutiens.",
+          "alsoCorrect": [
+            "Je te soutiens, quoi que tu fasses."
+          ],
+          "itemId": "quoi-que"
+        },
+        {
+          "id": "b2-u07-l2-e48",
+          "type": "sayIt",
+          "english": "What advice would you give to every child, whatever their school or their family?",
+          "answer": "Quel que soit… Quoi que tu fasses…",
+          "itemId": "la-reussite"
+        },
+        {
+          "id": "b2-u07-l2-e49",
+          "type": "dictation",
+          "answer": "Quel que soit le résultat, je suis fier de toi.",
+          "itemId": "quel-que-soit",
+          "audio": "assets/audio/b2/u07/quel_que_soit_le_resultat_je_suis_fier_de_toi.mp3"
+        },
+        {
+          "id": "b2-u07-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tu l'as bien mérité !\" can be a compliment or a criticism. After a silly accident, what is it?",
+          "answer": "A criticism",
+          "options": [
+            "A compliment",
+            "A criticism"
+          ],
+          "itemId": "meriter"
+        },
+        {
+          "id": "b2-u07-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Quel que soit l'âge": "Whatever the age",
+            "Quoi que tu fasses": "Whatever you do",
+            "Où que tu ailles": "Wherever you go",
+            "N'importe qui": "Anyone at all",
+            "N'importe quoi": "Anything, nonsense",
+            "N'importe quel": "Any",
+            "Un effort": "An effort",
+            "La réussite": "Success"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-l3",
+      "title": "The more, the better",
+      "topic": "Motivation",
+      "outcome": "You can say how two things change together, and what motivates people.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "plus-plus",
+          "type": "grammar",
+          "french": "Plus je lis, plus j'apprends",
+          "english": "The more I read, the more I learn",
+          "pronunciation": "plew zhuh LEE plew zha-PRAN",
+          "audio": "assets/audio/b2/u07/plus_je_lis_plus_japprends.mp3",
+          "note": "No le, and no que. Just plus at the start of each half.",
+          "exampleFrench": "Plus je lis, plus j'apprends.",
+          "exampleEnglish": "The more I read, the more I learn."
+        },
+        {
+          "id": "moins-plus",
+          "type": "grammar",
+          "french": "Moins je dors, plus je mange",
+          "english": "The less I sleep, the more I eat",
+          "pronunciation": "mwan zhuh DOR plew zhuh MAHNZH",
+          "audio": "assets/audio/b2/u07/moins_je_dors_plus_je_mange.mp3",
+          "note": "Mix them as you like: plus…, moins… and moins…, plus…",
+          "exampleFrench": "Moins il travaille, plus il se plaint.",
+          "exampleEnglish": "The less he works, the more he complains."
+        },
+        {
+          "id": "autant-que",
+          "type": "grammar",
+          "french": "Autant que",
+          "english": "As much as",
+          "pronunciation": "oh-TAHN kuh",
+          "audio": "assets/audio/b2/u07/autant_que.mp3",
+          "note": "With a noun: autant de livres que toi, as many books as you.",
+          "exampleFrench": "Elle travaille autant que lui.",
+          "exampleEnglish": "She works as much as him."
+        },
+        {
+          "id": "encourager",
+          "type": "word",
+          "french": "Encourager",
+          "english": "To encourage",
+          "verb": "encourager",
+          "pronunciation": "ahn-koo-ra-ZHAY",
+          "audio": "assets/audio/b2/u07/encourager.mp3",
+          "note": "With à and a verb: encourager à parler. From courage.",
+          "exampleFrench": "Il faut les encourager.",
+          "exampleEnglish": "They need encouragement."
+        },
+        {
+          "id": "punir",
+          "type": "word",
+          "french": "Punir",
+          "english": "To punish",
+          "verb": "punir",
+          "pronunciation": "pew-NEER",
+          "audio": "assets/audio/b2/u07/punir.mp3",
+          "note": "Like finir. A punishment: une punition.",
+          "exampleFrench": "On ne punit pas une erreur.",
+          "exampleEnglish": "You don't punish a mistake."
+        },
+        {
+          "id": "feliciter",
+          "type": "word",
+          "french": "Féliciter",
+          "english": "To congratulate",
+          "verb": "féliciter",
+          "pronunciation": "fay-lee-see-TAY",
+          "audio": "assets/audio/b2/u07/feliciter.mp3",
+          "note": "From félicitations, which you know.",
+          "exampleFrench": "Le directeur l'a félicitée.",
+          "exampleEnglish": "The head congratulated her."
+        },
+        {
+          "id": "lautorite",
+          "type": "word",
+          "french": "L'autorité",
+          "english": "Authority",
+          "pronunciation": "loh-toh-ree-TAY",
+          "audio": "assets/audio/b2/u07/lautorite.mp3",
+          "note": "Avoir de l'autorité: people listen to you.",
+          "exampleFrench": "Ce professeur a de l'autorité.",
+          "exampleEnglish": "This teacher has authority."
+        },
+        {
+          "id": "le-niveau",
+          "type": "word",
+          "french": "Le niveau",
+          "english": "The level",
+          "pronunciation": "luh nee-VOH",
+          "audio": "assets/audio/b2/u07/le_niveau.mp3",
+          "note": "Of a language, a school, or a river.",
+          "exampleFrench": "Tu as quel niveau en français ?",
+          "exampleEnglish": "What's your level in French?"
+        },
+        {
+          "id": "se-concentrer",
+          "type": "word",
+          "french": "Se concentrer",
+          "english": "To concentrate",
+          "verb": "se concentrer",
+          "pronunciation": "suh kohn-sahn-TRAY",
+          "audio": "assets/audio/b2/u07/se_concentrer.mp3",
+          "note": "Hard with a phone on the table.",
+          "exampleFrench": "J'ai du mal à me concentrer.",
+          "exampleEnglish": "I have trouble concentrating."
+        },
+        {
+          "id": "avoir-du-mal-a",
+          "type": "phrase",
+          "french": "Avoir du mal à",
+          "english": "To have trouble (doing)",
+          "verb": "avoir",
+          "pronunciation": "a-vwar dew MAL ah",
+          "audio": "assets/audio/b2/u07/avoir_du_mal_a.mp3",
+          "note": "Not avoir mal, which is pain. With a whole verb.",
+          "exampleFrench": "Il a du mal à lire.",
+          "exampleEnglish": "He has trouble reading."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u07-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Quoi que tu fasses": "Whatever you do",
+            "N'importe qui": "Anyone at all",
+            "Peu importe": "It doesn't matter",
+            "Mériter": "To deserve",
+            "La réussite": "Success",
+            "Redoubler": "To repeat a year"
+          }
+        },
+        {
+          "id": "b2-u07-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the father say?",
+          "french": "Quelles que soient tes notes, tu restes mon fils. Mais un petit effort en maths, ce serait bien !",
+          "answer": "He loves him, and wants more effort",
+          "options": [
+            "He's furious",
+            "He loves him, and wants more effort",
+            "He doesn't care"
+          ],
+          "itemId": "quel-que-soit",
+          "audio": "assets/audio/b2/u07/quelles_que_soient_tes_notes_tu_restes_mon_fils_mais_un_petit_effort.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il répond n'importe ___, sans réfléchir.",
+          "answer": "quoi",
+          "options": [
+            "qui",
+            "quel",
+            "quoi"
+          ],
+          "itemId": "nimporte-quoi"
+        },
+        {
+          "id": "b2-u07-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Plus je cours, plus j'ai faim.\" What happens after a long run?",
+          "answer": "Great hunger",
+          "options": [
+            "No hunger",
+            "Sleep",
+            "Great hunger"
+          ],
+          "itemId": "plus-plus"
+        },
+        {
+          "id": "b2-u07-l3-e5",
+          "type": "wordCard",
+          "itemId": "plus-plus"
+        },
+        {
+          "id": "b2-u07-l3-e6",
+          "type": "shadowing",
+          "french": "Plus je lis, plus j'apprends",
+          "itemId": "plus-plus",
+          "audio": "assets/audio/b2/u07/plus_je_lis_plus_japprends.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e7",
+          "type": "wordCard",
+          "itemId": "moins-plus"
+        },
+        {
+          "id": "b2-u07-l3-e8",
+          "type": "wordCard",
+          "itemId": "autant-que"
+        },
+        {
+          "id": "b2-u07-l3-e9",
+          "type": "shadowing",
+          "french": "Autant que",
+          "itemId": "autant-que",
+          "audio": "assets/audio/b2/u07/autant_que.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e10",
+          "type": "wordCard",
+          "itemId": "encourager"
+        },
+        {
+          "id": "b2-u07-l3-e11",
+          "type": "wordCard",
+          "itemId": "punir"
+        },
+        {
+          "id": "b2-u07-l3-e12",
+          "type": "shadowing",
+          "french": "Punir",
+          "itemId": "punir",
+          "audio": "assets/audio/b2/u07/punir.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e13",
+          "type": "wordCard",
+          "itemId": "feliciter"
+        },
+        {
+          "id": "b2-u07-l3-e14",
+          "type": "wordCard",
+          "itemId": "lautorite"
+        },
+        {
+          "id": "b2-u07-l3-e15",
+          "type": "shadowing",
+          "french": "L'autorité",
+          "itemId": "lautorite",
+          "audio": "assets/audio/b2/u07/lautorite.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e16",
+          "type": "wordCard",
+          "itemId": "le-niveau"
+        },
+        {
+          "id": "b2-u07-l3-e17",
+          "type": "wordCard",
+          "itemId": "se-concentrer"
+        },
+        {
+          "id": "b2-u07-l3-e18",
+          "type": "shadowing",
+          "french": "Se concentrer",
+          "itemId": "se-concentrer",
+          "audio": "assets/audio/b2/u07/se_concentrer.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e19",
+          "type": "wordCard",
+          "itemId": "avoir-du-mal-a"
+        },
+        {
+          "id": "b2-u07-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is hard for Tom?",
+          "french": "Tom a du mal à se concentrer plus de dix minutes. Après, il regarde par la fenêtre.",
+          "answer": "Staying focused",
+          "options": [
+            "Staying focused",
+            "Reading",
+            "Speaking"
+          ],
+          "itemId": "se-concentrer",
+          "audio": "assets/audio/b2/u07/tom_a_du_mal_a_se_concentrer_plus_de_dix_minutes_apres_il_regarde_par.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Encourager": "To encourage",
+            "Punir": "To punish",
+            "Féliciter": "To congratulate",
+            "Autant que": "As much as",
+            "Plus je lis, plus j'apprends": "The more I read, the more I learn"
+          }
+        },
+        {
+          "id": "b2-u07-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Moins on en parle, mieux c'est.\" What should people do about the subject?",
+          "answer": "Stay quiet",
+          "options": [
+            "Stay quiet",
+            "Write a book",
+            "Talk a lot"
+          ],
+          "itemId": "moins-plus"
+        },
+        {
+          "id": "b2-u07-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the head do?",
+          "french": "Le directeur est venu dans la classe pour féliciter Awa devant tout le monde.",
+          "answer": "Praised her",
+          "options": [
+            "Asked her to leave",
+            "Punished her",
+            "Praised her"
+          ],
+          "itemId": "feliciter",
+          "audio": "assets/audio/b2/u07/le_directeur_est_venu_dans_la_classe_pour_feliciter_awa_devant_tout.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "When this teacher comes in, everyone goes silent, and nobody is afraid. What does this teacher have?",
+          "answer": "De l'autorité",
+          "options": [
+            "Du mal",
+            "De l'autorité",
+            "Un petit niveau"
+          ],
+          "itemId": "lautorite"
+        },
+        {
+          "id": "b2-u07-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Punir": "féliciter",
+            "Encourager": "décourager",
+            "Se concentrer": "rêver",
+            "Avoir du mal à": "faire facilement"
+          },
+          "itemId": "punir"
+        },
+        {
+          "id": "b2-u07-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "How is her Spanish?",
+          "french": "J'ai un bon niveau à l'écrit, mais dès que quelqu'un me parle, je panique !",
+          "answer": "Good on paper, not in speech",
+          "options": [
+            "Good on paper, not in speech",
+            "Good in speech",
+            "Bad everywhere"
+          ],
+          "itemId": "le-niveau",
+          "audio": "assets/audio/b2/u07/jai_un_bon_niveau_a_lecrit_mais_des_que_quelquun_me_parle_je_panique.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Encourager",
+            "Le niveau",
+            "Féliciter",
+            "Punir"
+          ],
+          "answer": "Le niveau",
+          "why": "The others are verbs.",
+          "itemId": "le-niveau"
+        },
+        {
+          "id": "b2-u07-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Elle gagne autant que son mari.\" Who earns more?",
+          "answer": "Neither",
+          "options": [
+            "She does",
+            "Her husband",
+            "Neither"
+          ],
+          "itemId": "autant-que"
+        },
+        {
+          "id": "b2-u07-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What works with children, for her?",
+          "french": "Les enfants ont besoin qu'on les encourage, pas qu'on les compare aux autres.",
+          "answer": "Encouragement",
+          "options": [
+            "Encouragement",
+            "Punishment",
+            "Comparison"
+          ],
+          "itemId": "encourager",
+          "audio": "assets/audio/b2/u07/les_enfants_ont_besoin_quon_les_encourage_pas_quon_les_compare_aux.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e30",
+          "type": "fillGap",
+          "prompt": "___ il crie, moins on l'écoute.",
+          "answer": "Plus",
+          "options": [
+            "Plus",
+            "Autant",
+            "Peu"
+          ],
+          "itemId": "plus-plus"
+        },
+        {
+          "id": "b2-u07-l3-e31",
+          "type": "buildSentence",
+          "english": "The more we encourage him, the more progress he makes. (use on)",
+          "tiles": [
+            "progrès",
+            "l'encourage",
+            "il",
+            "des",
+            "fait",
+            "plus",
+            "on",
+            "plus"
+          ],
+          "answer": "Plus on l'encourage, plus il fait des progrès.",
+          "itemId": "encourager"
+        },
+        {
+          "id": "b2-u07-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'ai du mal de me lever le matin.",
+          "answer": "J'ai du mal à me lever le matin.",
+          "options": [
+            "pour",
+            "en",
+            "à"
+          ],
+          "why": "The phrase is avoir du mal à.",
+          "itemId": "avoir-du-mal-a"
+        },
+        {
+          "id": "b2-u07-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il a eu ___ de points que sa sœur : quinze chacun.",
+          "answer": "autant",
+          "options": [
+            "plus",
+            "moins",
+            "autant"
+          ],
+          "itemId": "autant-que"
+        },
+        {
+          "id": "b2-u07-l3-e34",
+          "type": "translate",
+          "english": "You don't punish a mistake. (use on)",
+          "answer": "On ne punit pas une erreur.",
+          "alsoCorrect": [
+            "On punit pas une erreur."
+          ],
+          "itemId": "punir"
+        },
+        {
+          "id": "b2-u07-l3-e35",
+          "type": "buildSentence",
+          "english": "The less he sleeps, the less he can concentrate.",
+          "tiles": [
+            "il",
+            "dort",
+            "se",
+            "peut",
+            "moins",
+            "il",
+            "moins",
+            "concentrer"
+          ],
+          "answer": "Moins il dort, moins il peut se concentrer.",
+          "itemId": "moins-plus"
+        },
+        {
+          "id": "b2-u07-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils nous ont féliciter pour notre travail.",
+          "answer": "Ils nous ont félicités pour notre travail.",
+          "options": [
+            "félicitez",
+            "félicités",
+            "félicite"
+          ],
+          "why": "After ont, use the past form: félicités. It sounds the same.",
+          "itemId": "feliciter"
+        },
+        {
+          "id": "b2-u07-l3-e37",
+          "type": "fillGap",
+          "prompt": "Le ___ de la classe est très bon cette année.",
+          "answer": "niveau",
+          "options": [
+            "mal",
+            "effort",
+            "niveau"
+          ],
+          "itemId": "le-niveau"
+        },
+        {
+          "id": "b2-u07-l3-e38",
+          "type": "buildSentence",
+          "english": "Authority doesn't mean that you have to shout. (use il faut)",
+          "tiles": [
+            "qu'il",
+            "ne",
+            "signifie",
+            "pas",
+            "l'autorité",
+            "faut",
+            "crier"
+          ],
+          "answer": "L'autorité ne signifie pas qu'il faut crier.",
+          "itemId": "lautorite"
+        },
+        {
+          "id": "b2-u07-l3-e39",
+          "type": "translate",
+          "english": "I have trouble concentrating.",
+          "answer": "J'ai du mal à me concentrer.",
+          "itemId": "se-concentrer"
+        },
+        {
+          "id": "b2-u07-l3-e40",
+          "type": "dictation",
+          "answer": "Moins j'ai de temps, plus je suis efficace.",
+          "itemId": "moins-plus",
+          "audio": "assets/audio/b2/u07/moins_jai_de_temps_plus_je_suis_efficace.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Plus on le punit, moins il travaille.",
+          "itemId": "punir",
+          "audio": "assets/audio/b2/u07/plus_on_le_punit_moins_il_travaille.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e42",
+          "type": "sayIt",
+          "english": "The more I read, the more I learn.",
+          "answer": "Plus je lis, plus j'apprends.",
+          "itemId": "plus-plus"
+        },
+        {
+          "id": "b2-u07-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle a de l'autorité sans jamais crier.",
+          "itemId": "lautorite",
+          "audio": "assets/audio/b2/u07/elle_a_de_lautorite_sans_jamais_crier.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e44",
+          "type": "sayIt",
+          "english": "He has trouble reading.",
+          "answer": "Il a du mal à lire.",
+          "itemId": "avoir-du-mal-a"
+        },
+        {
+          "id": "b2-u07-l3-e45",
+          "type": "sayIt",
+          "english": "She works as much as him.",
+          "answer": "Elle travaille autant que lui.",
+          "itemId": "autant-que"
+        },
+        {
+          "id": "b2-u07-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je tiens à féliciter toute l'équipe.",
+          "itemId": "feliciter",
+          "audio": "assets/audio/b2/u07/je_tiens_a_feliciter_toute_lequipe.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e47",
+          "type": "sayIt",
+          "english": "What's your level in French? (to a friend)",
+          "answer": "Tu as quel niveau en français ?",
+          "alsoCorrect": [
+            "Quel est ton niveau en français ?",
+            "Quel niveau tu as en français ?"
+          ],
+          "itemId": "le-niveau"
+        },
+        {
+          "id": "b2-u07-l3-e48",
+          "type": "sayIt",
+          "english": "Do rewards and punishments work? Say what motivated you at school.",
+          "answer": "Plus on m'encourageait, plus…",
+          "itemId": "encourager"
+        },
+        {
+          "id": "b2-u07-l3-e49",
+          "type": "dictation",
+          "answer": "Il a du mal à accepter l'échec.",
+          "itemId": "avoir-du-mal-a",
+          "audio": "assets/audio/b2/u07/il_a_du_mal_a_accepter_lechec.mp3"
+        },
+        {
+          "id": "b2-u07-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Plus on est de fous, plus on rit.\" What does this proverb invite you to do?",
+          "answer": "Bring more people",
+          "options": [
+            "Laugh at someone",
+            "Stay alone",
+            "Bring more people"
+          ],
+          "itemId": "plus-plus"
+        },
+        {
+          "id": "b2-u07-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Moins je dors, plus je mange": "The less I sleep, the more I eat",
+            "Autant que": "As much as",
+            "Encourager": "To encourage",
+            "Punir": "To punish",
+            "Féliciter": "To congratulate",
+            "Le niveau": "The level",
+            "Se concentrer": "To concentrate",
+            "Avoir du mal à": "To have trouble"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-l4",
+      "title": "Changing school",
+      "topic": "Reform",
+      "outcome": "You can discuss what is wrong with a school system and what could change.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-reforme",
+          "type": "word",
+          "french": "Une réforme",
+          "english": "A reform",
+          "pronunciation": "ewn ray-FORM",
+          "audio": "assets/audio/b2/u07/une_reforme.mp3",
+          "note": "Of schools, pensions, spelling… France discusses one all the time.",
+          "exampleFrench": "La réforme est contestée.",
+          "exampleEnglish": "The reform is disputed."
+        },
+        {
+          "id": "lechec",
+          "type": "word",
+          "french": "L'échec",
+          "english": "Failure",
+          "pronunciation": "lay-SHEK",
+          "audio": "assets/audio/b2/u07/lechec.mp3",
+          "note": "From échouer. Les échecs, in the plural, is also chess!",
+          "exampleFrench": "L'échec fait partie de la vie.",
+          "exampleEnglish": "Failure is part of life."
+        },
+        {
+          "id": "legalite-des-chances",
+          "type": "phrase",
+          "french": "L'égalité des chances",
+          "english": "Equal opportunities",
+          "pronunciation": "lay-ga-lee-tay day SHAHNSS",
+          "audio": "assets/audio/b2/u07/legalite_des_chances.mp3",
+          "note": "The same start for all, rich or poor.",
+          "exampleFrench": "L'école doit garantir l'égalité des chances.",
+          "exampleEnglish": "School must guarantee equal opportunities."
+        },
+        {
+          "id": "la-pression",
+          "type": "word",
+          "french": "La pression",
+          "english": "Pressure",
+          "pronunciation": "la preh-SYOHN",
+          "audio": "assets/audio/b2/u07/la_pression.mp3",
+          "note": "Mettre la pression à quelqu'un. In a café, une pression is a draught beer!",
+          "exampleFrench": "Les élèves sont sous pression.",
+          "exampleEnglish": "The pupils are under pressure."
+        },
+        {
+          "id": "etre-doue-pour",
+          "type": "phrase",
+          "french": "Être doué pour",
+          "english": "To be gifted at",
+          "verb": "être",
+          "pronunciation": "eh-truh DWAY poor",
+          "audio": "assets/audio/b2/u07/etre_doue_pour.mp3",
+          "note": "A woman: douée. Not gifted at all: nul en.",
+          "exampleFrench": "Elle est douée pour les langues.",
+          "exampleEnglish": "She's gifted at languages."
+        },
+        {
+          "id": "une-bourse",
+          "type": "word",
+          "french": "Une bourse",
+          "english": "A grant / A scholarship",
+          "pronunciation": "ewn BOORSS",
+          "audio": "assets/audio/b2/u07/une_bourse.mp3",
+          "note": "La Bourse, with a capital, is the stock market.",
+          "exampleFrench": "Il a obtenu une bourse.",
+          "exampleEnglish": "He got a scholarship."
+        },
+        {
+          "id": "former",
+          "type": "word",
+          "french": "Former",
+          "english": "To train",
+          "verb": "former",
+          "pronunciation": "for-MAY",
+          "audio": "assets/audio/b2/u07/former.mp3",
+          "note": "From une formation. Former des enseignants: to train teachers.",
+          "exampleFrench": "On forme les profs au numérique.",
+          "exampleEnglish": "Teachers are trained in digital skills."
+        },
+        {
+          "id": "le-programme",
+          "type": "word",
+          "french": "Le programme",
+          "english": "The syllabus / The programme",
+          "pronunciation": "luh proh-GRAM",
+          "audio": "assets/audio/b2/u07/le_programme.mp3",
+          "note": "What must be taught in the year. Also what's on tonight.",
+          "exampleFrench": "Le programme est trop chargé.",
+          "exampleEnglish": "The syllabus is too full."
+        },
+        {
+          "id": "par-coeur",
+          "type": "phrase",
+          "french": "Par cœur",
+          "english": "By heart",
+          "pronunciation": "par KUHR",
+          "audio": "assets/audio/b2/u07/par_coeur.mp3",
+          "note": "Apprendre par cœur, connaître par cœur.",
+          "exampleFrench": "J'ai appris ce poème par cœur.",
+          "exampleEnglish": "I learnt this poem by heart."
+        },
+        {
+          "id": "lesprit-critique",
+          "type": "phrase",
+          "french": "L'esprit critique",
+          "english": "Critical thinking",
+          "pronunciation": "leh-SPREE kree-TEEK",
+          "audio": "assets/audio/b2/u07/lesprit_critique.mp3",
+          "note": "To think for yourself, and check.",
+          "exampleFrench": "L'école développe l'esprit critique.",
+          "exampleEnglish": "School develops critical thinking."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u07-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Plus je lis, plus j'apprends": "The more I read, the more I learn",
+            "Punir": "To punish",
+            "Féliciter": "To congratulate",
+            "Avoir du mal à": "To have trouble",
+            "Autant que": "As much as",
+            "Mettre en place": "To set up"
+          }
+        },
+        {
+          "id": "b2-u07-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she notice in her class?",
+          "french": "Moins il y a d'élèves dans la classe, plus chacun ose parler.",
+          "answer": "Small groups help pupils speak",
+          "options": [
+            "Small groups help pupils speak",
+            "Big groups are better",
+            "Nobody speaks"
+          ],
+          "itemId": "moins-plus",
+          "audio": "assets/audio/b2/u07/moins_il_y_a_deleves_dans_la_classe_plus_chacun_ose_parler.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je l'encourage pour continuer.",
+          "answer": "Je l'encourage à continuer.",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "The phrase is encourager à.",
+          "itemId": "encourager"
+        },
+        {
+          "id": "b2-u07-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Elle joue du piano sans avoir jamais pris de cours.\" How is she with music?",
+          "answer": "Elle est douée.",
+          "options": [
+            "Elle a échoué.",
+            "Elle est sous pression.",
+            "Elle est douée."
+          ],
+          "itemId": "etre-doue-pour"
+        },
+        {
+          "id": "b2-u07-l4-e5",
+          "type": "wordCard",
+          "itemId": "une-reforme"
+        },
+        {
+          "id": "b2-u07-l4-e6",
+          "type": "shadowing",
+          "french": "Une réforme",
+          "itemId": "une-reforme",
+          "audio": "assets/audio/b2/u07/une_reforme.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e7",
+          "type": "wordCard",
+          "itemId": "lechec"
+        },
+        {
+          "id": "b2-u07-l4-e8",
+          "type": "wordCard",
+          "itemId": "legalite-des-chances"
+        },
+        {
+          "id": "b2-u07-l4-e9",
+          "type": "shadowing",
+          "french": "L'égalité des chances",
+          "itemId": "legalite-des-chances",
+          "audio": "assets/audio/b2/u07/legalite_des_chances.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e10",
+          "type": "wordCard",
+          "itemId": "la-pression"
+        },
+        {
+          "id": "b2-u07-l4-e11",
+          "type": "wordCard",
+          "itemId": "etre-doue-pour"
+        },
+        {
+          "id": "b2-u07-l4-e12",
+          "type": "shadowing",
+          "french": "Être doué pour",
+          "itemId": "etre-doue-pour",
+          "audio": "assets/audio/b2/u07/etre_doue_pour.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e13",
+          "type": "wordCard",
+          "itemId": "une-bourse"
+        },
+        {
+          "id": "b2-u07-l4-e14",
+          "type": "wordCard",
+          "itemId": "former"
+        },
+        {
+          "id": "b2-u07-l4-e15",
+          "type": "shadowing",
+          "french": "Former",
+          "itemId": "former",
+          "audio": "assets/audio/b2/u07/former.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e16",
+          "type": "wordCard",
+          "itemId": "le-programme"
+        },
+        {
+          "id": "b2-u07-l4-e17",
+          "type": "wordCard",
+          "itemId": "par-coeur"
+        },
+        {
+          "id": "b2-u07-l4-e18",
+          "type": "shadowing",
+          "french": "Par cœur",
+          "itemId": "par-coeur",
+          "audio": "assets/audio/b2/u07/par_coeur.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e19",
+          "type": "wordCard",
+          "itemId": "lesprit-critique"
+        },
+        {
+          "id": "b2-u07-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "How is Karim paying for his studies?",
+          "french": "Karim a obtenu une bourse de cinq cents euros par mois, sinon il n'aurait pas pu étudier.",
+          "answer": "With a grant",
+          "options": [
+            "With a grant",
+            "With a loan",
+            "With his parents' money"
+          ],
+          "itemId": "une-bourse",
+          "audio": "assets/audio/b2/u07/karim_a_obtenu_une_bourse_de_cinq_cents_euros_par_mois_sinon_il.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Être doué pour": "To be gifted at",
+            "Une bourse": "A grant",
+            "L'échec": "Failure",
+            "Par cœur": "By heart",
+            "Former": "To train"
+          }
+        },
+        {
+          "id": "b2-u07-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "The minister wants to change the exams, the hours and the subjects. What is it?",
+          "answer": "Une réforme",
+          "options": [
+            "Un poème",
+            "Une bourse",
+            "Une réforme"
+          ],
+          "itemId": "une-reforme"
+        },
+        {
+          "id": "b2-u07-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the teachers' problem?",
+          "french": "Le programme est si chargé qu'on n'a jamais le temps de répondre aux questions.",
+          "answer": "Too much to teach",
+          "options": [
+            "No books",
+            "Too much to teach",
+            "Too few pupils"
+          ],
+          "itemId": "le-programme",
+          "audio": "assets/audio/b2/u07/le_programme_est_si_charge_quon_na_jamais_le_temps_de_repondre_aux.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Tu connais cette chanson ?\" \"Du début à la fin !\" How does the friend know it?",
+          "answer": "Par cœur",
+          "options": [
+            "Par échec",
+            "Par cœur",
+            "Sous pression"
+          ],
+          "itemId": "par-coeur"
+        },
+        {
+          "id": "b2-u07-l4-e25",
+          "type": "match",
+          "prompt": "Match the idea to an example.",
+          "pairs": {
+            "L'égalité des chances": "la même école pour tous",
+            "L'esprit critique": "vérifier une information",
+            "La pression": "un examen chaque semaine"
+          },
+          "itemId": "legalite-des-chances"
+        },
+        {
+          "id": "b2-u07-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does this school try to teach?",
+          "french": "Ici, on n'apprend pas seulement des dates. On développe l'esprit critique : qui parle, et pourquoi ?",
+          "answer": "To think and question",
+          "options": [
+            "To think and question",
+            "To learn dates",
+            "To obey"
+          ],
+          "itemId": "lesprit-critique",
+          "audio": "assets/audio/b2/u07/ici_on_napprend_pas_seulement_des_dates_on_developpe_lesprit_critique.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "L'échec",
+            "La réussite",
+            "Une bourse",
+            "La pression"
+          ],
+          "answer": "Une bourse",
+          "why": "The others aren't money.",
+          "itemId": "lechec"
+        },
+        {
+          "id": "b2-u07-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "The pupils sleep badly, and the parents ask for the marks every night. What is there too much of?",
+          "answer": "De pression",
+          "options": [
+            "De pression",
+            "De bourse",
+            "De réforme"
+          ],
+          "itemId": "la-pression"
+        },
+        {
+          "id": "b2-u07-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What do teachers ask for?",
+          "french": "On nous demande d'aider des élèves en grande difficulté, mais personne ne nous a formés pour ça.",
+          "answer": "Training",
+          "options": [
+            "A pay rise",
+            "New buildings",
+            "Training"
+          ],
+          "itemId": "former",
+          "audio": "assets/audio/b2/u07/on_nous_demande_daider_des_eleves_en_grande_difficulte_mais_personne.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e30",
+          "type": "fillGap",
+          "prompt": "Il n'est pas très ___ pour le dessin, mais il adore ça.",
+          "answer": "doué",
+          "options": [
+            "formé",
+            "doué",
+            "chargé"
+          ],
+          "itemId": "etre-doue-pour"
+        },
+        {
+          "id": "b2-u07-l4-e31",
+          "type": "buildSentence",
+          "english": "The reform should reduce the pressure on the pupils.",
+          "tiles": [
+            "devrait",
+            "pression",
+            "élèves",
+            "la",
+            "réduire",
+            "sur",
+            "les",
+            "réforme",
+            "la"
+          ],
+          "answer": "La réforme devrait réduire la pression sur les élèves.",
+          "itemId": "la-pression"
+        },
+        {
+          "id": "b2-u07-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle a appris son texte par cours.",
+          "answer": "Elle a appris son texte par cœur.",
+          "options": [
+            "cour",
+            "cœur",
+            "corps"
+          ],
+          "why": "By heart: par cœur, with œ.",
+          "itemId": "par-coeur"
+        },
+        {
+          "id": "b2-u07-l4-e33",
+          "type": "fillGap",
+          "prompt": "L'___ m'a appris plus que la réussite.",
+          "answer": "échec",
+          "options": [
+            "égalité",
+            "élève",
+            "échec"
+          ],
+          "itemId": "lechec"
+        },
+        {
+          "id": "b2-u07-l4-e34",
+          "type": "translate",
+          "english": "He got a scholarship.",
+          "answer": "Il a obtenu une bourse.",
+          "alsoCorrect": [
+            "Il a eu une bourse."
+          ],
+          "itemId": "une-bourse"
+        },
+        {
+          "id": "b2-u07-l4-e35",
+          "type": "buildSentence",
+          "english": "This programme trains young people without diplomas.",
+          "tiles": [
+            "jeunes",
+            "forme",
+            "programme",
+            "ce",
+            "des",
+            "diplôme",
+            "sans"
+          ],
+          "answer": "Ce programme forme des jeunes sans diplôme.",
+          "itemId": "former"
+        },
+        {
+          "id": "b2-u07-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les deux sœurs sont doués pour le sport.",
+          "answer": "Les deux sœurs sont douées pour le sport.",
+          "options": [
+            "douées",
+            "doué",
+            "douer"
+          ],
+          "why": "Sœurs is feminine: douées. It sounds the same.",
+          "itemId": "etre-doue-pour"
+        },
+        {
+          "id": "b2-u07-l4-e37",
+          "type": "fillGap",
+          "prompt": "Sans bourses, l'égalité des ___ reste un rêve.",
+          "answer": "chances",
+          "options": [
+            "échecs",
+            "réformes",
+            "chances"
+          ],
+          "itemId": "legalite-des-chances"
+        },
+        {
+          "id": "b2-u07-l4-e38",
+          "type": "buildSentence",
+          "english": "Critical thinking is more useful than a lesson learnt by heart.",
+          "tiles": [
+            "critique",
+            "l'esprit",
+            "plus",
+            "apprise",
+            "utile",
+            "par",
+            "qu'une",
+            "cœur",
+            "leçon",
+            "est"
+          ],
+          "answer": "L'esprit critique est plus utile qu'une leçon apprise par cœur.",
+          "itemId": "lesprit-critique"
+        },
+        {
+          "id": "b2-u07-l4-e39",
+          "type": "translate",
+          "english": "The syllabus is too full.",
+          "answer": "Le programme est trop chargé.",
+          "itemId": "le-programme"
+        },
+        {
+          "id": "b2-u07-l4-e40",
+          "type": "dictation",
+          "answer": "Encore une réforme, et rien ne change !",
+          "itemId": "une-reforme",
+          "audio": "assets/audio/b2/u07/encore_une_reforme_et_rien_ne_change.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'échec fait partie de l'apprentissage.",
+          "itemId": "lechec",
+          "audio": "assets/audio/b2/u07/lechec_fait_partie_de_lapprentissage.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e42",
+          "type": "sayIt",
+          "english": "She's gifted at languages.",
+          "answer": "Elle est douée pour les langues.",
+          "itemId": "etre-doue-pour"
+        },
+        {
+          "id": "b2-u07-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'égalité des chances commence à la maternelle.",
+          "itemId": "legalite-des-chances",
+          "audio": "assets/audio/b2/u07/legalite_des_chances_commence_a_la_maternelle.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e44",
+          "type": "sayIt",
+          "english": "I know it by heart. (use le)",
+          "answer": "Je le connais par cœur.",
+          "alsoCorrect": [
+            "Je le sais par cœur."
+          ],
+          "itemId": "par-coeur"
+        },
+        {
+          "id": "b2-u07-l4-e45",
+          "type": "sayIt",
+          "english": "The pupils are under pressure.",
+          "answer": "Les élèves sont sous pression.",
+          "itemId": "la-pression"
+        },
+        {
+          "id": "b2-u07-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un bon programme développe l'esprit critique.",
+          "itemId": "le-programme",
+          "audio": "assets/audio/b2/u07/un_bon_programme_developpe_lesprit_critique.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e47",
+          "type": "sayIt",
+          "english": "We must train the teachers. (use il faut)",
+          "answer": "Il faut former les professeurs.",
+          "alsoCorrect": [
+            "Il faut former les enseignants.",
+            "Il faut former les profs."
+          ],
+          "itemId": "former"
+        },
+        {
+          "id": "b2-u07-l4-e48",
+          "type": "sayIt",
+          "english": "You are the new minister of education. Present your reform in three points.",
+          "answer": "Ma réforme prévoit… Quelle que soit…",
+          "itemId": "une-reforme"
+        },
+        {
+          "id": "b2-u07-l4-e49",
+          "type": "dictation",
+          "answer": "Cette bourse a changé sa vie.",
+          "itemId": "une-bourse",
+          "audio": "assets/audio/b2/u07/cette_bourse_a_change_sa_vie.mp3"
+        },
+        {
+          "id": "b2-u07-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Jouer aux échecs\": what do you need?",
+          "answer": "A board and a king",
+          "options": [
+            "A bad mark",
+            "A board and a king",
+            "A grant"
+          ],
+          "itemId": "lechec"
+        },
+        {
+          "id": "b2-u07-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une réforme": "A reform",
+            "L'échec": "Failure",
+            "L'égalité des chances": "Equal opportunities",
+            "La pression": "Pressure",
+            "Une bourse": "A grant",
+            "Former": "To train",
+            "Le programme": "The syllabus",
+            "L'esprit critique": "Critical thinking"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-l5",
+      "title": "The parents' evening",
+      "outcome": "You can talk about a pupil's difficulties and defend another solution.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u07-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un élève": "A pupil",
+            "Une matière": "A subject",
+            "Le collège": "Middle school",
+            "Le lycée": "High school",
+            "Échouer": "To fail",
+            "Redoubler": "To repeat a year",
+            "Le niveau": "The level",
+            "Un effort": "An effort"
+          }
+        },
+        {
+          "id": "b2-u07-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Monsieur Leroux complain about?",
+          "french": "Tom a séché deux cours ce mois-ci, et il rend ses devoirs en retard.",
+          "answer": "Missed classes and late homework",
+          "options": [
+            "Bad language",
+            "Noise in class",
+            "Missed classes and late homework"
+          ],
+          "itemId": "secher-un-cours",
+          "audio": "assets/audio/b2/u07/tom_a_seche_deux_cours_ce_mois_ci_et_il_rend_ses_devoirs_en_retard.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e3",
+          "type": "buildSentence",
+          "english": "The more you punish him, the less he works. (polite)",
+          "tiles": [
+            "il",
+            "travaille",
+            "vous",
+            "le",
+            "punissez",
+            "moins",
+            "plus"
+          ],
+          "answer": "Plus vous le punissez, moins il travaille.",
+          "itemId": "punir"
+        },
+        {
+          "id": "b2-u07-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Il a du mal de comprendre les fractions.",
+          "answer": "Il a du mal à comprendre les fractions.",
+          "options": [
+            "à",
+            "en",
+            "pour"
+          ],
+          "why": "The phrase is avoir du mal à.",
+          "itemId": "avoir-du-mal-a"
+        },
+        {
+          "id": "b2-u07-l5-e5",
+          "type": "fillGap",
+          "prompt": "Quel que ___ le problème, il y a une solution.",
+          "answer": "soit",
+          "options": [
+            "est",
+            "sera",
+            "soit"
+          ],
+          "itemId": "quel-que-soit"
+        },
+        {
+          "id": "b2-u07-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "He says \"En maths, c'est l'échec.\" What do you hear?",
+          "answer": "Tom is failing",
+          "options": [
+            "Tom is doing well",
+            "Tom is failing",
+            "Tom plays chess"
+          ],
+          "itemId": "lechec"
+        },
+        {
+          "id": "b2-u07-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Encourager": "To encourage",
+            "Féliciter": "To congratulate",
+            "Mériter": "To deserve",
+            "Se concentrer": "To concentrate",
+            "Former": "To train",
+            "Peu importe": "It doesn't matter",
+            "La réussite": "Success"
+          }
+        },
+        {
+          "id": "b2-u07-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What is Tom good at?",
+          "french": "En revanche, il est très doué pour la musique. Il connaît des morceaux entiers par cœur.",
+          "answer": "Music",
+          "options": [
+            "Music",
+            "Sport",
+            "Maths"
+          ],
+          "itemId": "etre-doue-pour",
+          "audio": "assets/audio/b2/u07/en_revanche_il_est_tres_doue_pour_la_musique_il_connait_des_morceaux.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e9",
+          "type": "fillGap",
+          "prompt": "Tom travaille ___ que les autres, mais il est lent.",
+          "answer": "autant",
+          "options": [
+            "tant de",
+            "autant",
+            "peu"
+          ],
+          "itemId": "autant-que"
+        },
+        {
+          "id": "b2-u07-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Où que je sois,": "il peut m'appeler.",
+            "Quoi que je dise,": "il ne m'écoute pas.",
+            "N'importe quel élève": "peut avoir du mal."
+          },
+          "itemId": "ou-que"
+        },
+        {
+          "id": "b2-u07-l5-e11",
+          "type": "buildSentence",
+          "english": "He deserves to be encouraged, not compared.",
+          "tiles": [
+            "mérite",
+            "pas",
+            "comparé",
+            "il",
+            "encouragé",
+            "d'être"
+          ],
+          "answer": "Il mérite d'être encouragé, pas comparé.",
+          "itemId": "encourager"
+        },
+        {
+          "id": "b2-u07-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Vous pouvez m'écrire à n'importe quel heure.",
+          "answer": "Vous pouvez m'écrire à n'importe quelle heure.",
+          "options": [
+            "quoi",
+            "quelles",
+            "quelle"
+          ],
+          "why": "Heure is feminine: n'importe quelle heure.",
+          "itemId": "nimporte-quel"
+        },
+        {
+          "id": "b2-u07-l5-e13",
+          "type": "translate",
+          "english": "Whatever he does, I'm proud of him.",
+          "answer": "Quoi qu'il fasse, je suis fier de lui.",
+          "alsoCorrect": [
+            "Quoi qu'il fasse, je suis fière de lui.",
+            "Je suis fier de lui, quoi qu'il fasse.",
+            "Je suis fière de lui, quoi qu'il fasse."
+          ],
+          "itemId": "quoi-que"
+        },
+        {
+          "id": "b2-u07-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Who else has trouble?",
+          "french": "N'importe qui aurait du mal avec un programme pareil ! La moitié de la classe est perdue.",
+          "answer": "Half the class",
+          "options": [
+            "Half the class",
+            "Only Tom",
+            "Nobody"
+          ],
+          "itemId": "nimporte-qui",
+          "audio": "assets/audio/b2/u07/nimporte_qui_aurait_du_mal_avec_un_programme_pareil_la_moitie_de_la.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Apprendre par cœur, ça ne sert à rien s'il ne comprend pas\", you say. What do you want for Tom?",
+          "answer": "Understanding",
+          "options": [
+            "Less music",
+            "Understanding",
+            "More memory work"
+          ],
+          "itemId": "par-coeur"
+        },
+        {
+          "id": "b2-u07-l5-e16",
+          "type": "fillGap",
+          "prompt": "Moins il ___, plus il est nerveux.",
+          "answer": "dort",
+          "options": [
+            "dors",
+            "dormir",
+            "dort"
+          ],
+          "itemId": "moins-plus"
+        },
+        {
+          "id": "b2-u07-l5-e17",
+          "type": "buildSentence",
+          "english": "School is compulsory, but repeating the year isn't.",
+          "tiles": [
+            "redoubler",
+            "l'est",
+            "est",
+            "obligatoire",
+            "l'école",
+            "pas",
+            "ne",
+            "mais"
+          ],
+          "answer": "L'école est obligatoire, mais redoubler ne l'est pas.",
+          "itemId": "obligatoire"
+        },
+        {
+          "id": "b2-u07-l5-e18",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Une bourse": "de l'argent pour étudier",
+            "Le bac": "un examen",
+            "Une réforme": "un grand changement",
+            "Un enseignant": "quelqu'un qui fait cours"
+          },
+          "itemId": "une-bourse"
+        },
+        {
+          "id": "b2-u07-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Tous les élèves mérite une deuxième chance.",
+          "answer": "Tous les élèves méritent une deuxième chance.",
+          "options": [
+            "mérites",
+            "mériter",
+            "méritent"
+          ],
+          "why": "Several people: ils méritent. It sounds the same.",
+          "itemId": "meriter"
+        },
+        {
+          "id": "b2-u07-l5-e20",
+          "type": "translate",
+          "english": "He's under too much pressure. (use il y a … sur lui)",
+          "answer": "Il y a trop de pression sur lui.",
+          "itemId": "la-pression"
+        },
+        {
+          "id": "b2-u07-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Monsieur Leroux suggest at last?",
+          "french": "On pourrait mettre en place une heure d'aide par semaine, avec un élève du lycée.",
+          "answer": "Weekly help from an older student",
+          "options": [
+            "Changing school",
+            "Weekly help from an older student",
+            "Repeating the year"
+          ],
+          "itemId": "le-lycee",
+          "audio": "assets/audio/b2/u07/on_pourrait_mettre_en_place_une_heure_daide_par_semaine_avec_un_eleve.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "La réussite": "l'échec",
+            "Punir": "féliciter",
+            "Réussir": "échouer",
+            "Obligatoire": "au choix"
+          },
+          "itemId": "echouer"
+        },
+        {
+          "id": "b2-u07-l5-e23",
+          "type": "fillGap",
+          "prompt": "Le ___ de la classe est élevé, mais Tom peut suivre.",
+          "answer": "niveau",
+          "options": [
+            "niveau",
+            "collège",
+            "bac"
+          ],
+          "itemId": "le-niveau"
+        },
+        {
+          "id": "b2-u07-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un professeur",
+            "Un directeur",
+            "Un élève",
+            "L'autorité"
+          ],
+          "answer": "L'autorité",
+          "why": "The others are people.",
+          "itemId": "lautorite"
+        },
+        {
+          "id": "b2-u07-l5-e25",
+          "type": "buildSentence",
+          "english": "The syllabus leaves no time for critical thinking.",
+          "tiles": [
+            "critique",
+            "laisse",
+            "l'esprit",
+            "ne",
+            "le",
+            "pour",
+            "programme",
+            "temps",
+            "pas",
+            "de"
+          ],
+          "answer": "Le programme ne laisse pas de temps pour l'esprit critique.",
+          "itemId": "lesprit-critique"
+        },
+        {
+          "id": "b2-u07-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Redoubler ? C'est n'importe quoi !\" says Tom in the car. What does he think?",
+          "answer": "It's ridiculous",
+          "options": [
+            "It doesn't matter",
+            "It's fair",
+            "It's ridiculous"
+          ],
+          "itemId": "nimporte-quoi"
+        },
+        {
+          "id": "b2-u07-l5-e27",
+          "type": "dictation",
+          "answer": "L'égalité des chances, ça se construit.",
+          "itemId": "legalite-des-chances",
+          "audio": "assets/audio/b2/u07/legalite_des_chances_ca_se_construit.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Plus on attend, plus ce sera difficile.",
+          "itemId": "plus-plus",
+          "audio": "assets/audio/b2/u07/plus_on_attend_plus_ce_sera_difficile.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e29",
+          "type": "sayIt",
+          "english": "He has trouble concentrating.",
+          "answer": "Il a du mal à se concentrer.",
+          "itemId": "se-concentrer"
+        },
+        {
+          "id": "b2-u07-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quelle matière est-ce qu'il préfère au collège ?",
+          "itemId": "une-matiere",
+          "audio": "assets/audio/b2/u07/quelle_matiere_est_ce_quil_prefere_au_college.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e31",
+          "type": "sayIt",
+          "english": "It doesn't matter.",
+          "answer": "Peu importe.",
+          "alsoCorrect": [
+            "Ça n'a pas d'importance.",
+            "Ce n'est pas important."
+          ],
+          "itemId": "peu-importe"
+        },
+        {
+          "id": "b2-u07-l5-e32",
+          "type": "sayIt",
+          "english": "Make an effort! (to a friend)",
+          "answer": "Fais un effort !",
+          "itemId": "un-effort"
+        },
+        {
+          "id": "b2-u07-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais vous féliciter pour votre patience.",
+          "itemId": "feliciter",
+          "audio": "assets/audio/b2/u07/je_voudrais_vous_feliciter_pour_votre_patience.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e34",
+          "type": "sayIt",
+          "english": "We need teachers who are trained. (use il faut)",
+          "answer": "Il faut des enseignants formés.",
+          "alsoCorrect": [
+            "Il faut des professeurs formés.",
+            "Il faut des profs formés."
+          ],
+          "itemId": "former"
+        },
+        {
+          "id": "b2-u07-l5-e35",
+          "type": "sayIt",
+          "english": "She teaches history.",
+          "answer": "Elle enseigne l'histoire.",
+          "itemId": "enseigner"
+        },
+        {
+          "id": "b2-u07-l5-e36",
+          "type": "sayIt",
+          "english": "Last word to Monsieur Leroux: why Tom shouldn't repeat the year, and what you'll do at home.",
+          "answer": "Je doute que redoubler soit… Quoi qu'il arrive, …",
+          "itemId": "redoubler"
+        },
+        {
+          "id": "b2-u07-l5-e37",
+          "type": "dictation",
+          "answer": "La réussite de Tom dépend de nous tous.",
+          "itemId": "la-reussite",
+          "audio": "assets/audio/b2/u07/la_reussite_de_tom_depend_de_nous_tous.mp3"
+        },
+        {
+          "id": "b2-u07-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "In June, Tom gets twelve out of twenty. What do you say?",
+          "answer": "Tu l'as mérité, bravo !",
+          "options": [
+            "Tu redoubles !",
+            "Tu l'as mérité, bravo !",
+            "Peu importe !"
+          ],
+          "itemId": "le-bac"
+        },
+        {
+          "id": "b2-u07-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Quel que soit l'âge": "Whatever the age",
+            "N'importe qui": "Anyone at all",
+            "Plus je lis, plus j'apprends": "The more I read, the more I learn",
+            "Autant que": "As much as",
+            "Avoir du mal à": "To have trouble",
+            "Être doué pour": "To be gifted at",
+            "Le programme": "The syllabus",
+            "Une réforme": "A reform"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u07-rp",
+    "title": "The parents' evening",
+    "setting": "A classroom at six in the evening, on chairs that are far too small. It's the parents' evening.",
+    "aiRole": "Monsieur Leroux, the maths teacher, who wants your nephew Tom to repeat the year",
+    "learnerGoal": "Explain how Tom works at home, ask why he's struggling, disagree with repeating the year, and suggest something else.",
+    "openingLine": "Bonsoir. Vous êtes l'oncle ou la tante de Tom, c'est ça ? Asseyez-vous, je ne vais pas vous mentir : ça ne va pas fort.",
+    "targetPhrases": [
+      "Plus on le punit, moins il…",
+      "Quel que soit…",
+      "Il a besoin d'être encouragé.",
+      "Je doute que redoubler…",
+      "Et si on essayait… ?"
+    ],
+    "maxTurns": 8
+  }
+}

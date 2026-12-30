@@ -1,0 +1,2996 @@
+{
+  "id": "a2-u10",
+  "level": "A2",
+  "number": 10,
+  "title": "Work & study",
+  "summary": "Talk about your studies and your job, and give good advice.",
+  "goals": [
+    "Talk about school, courses and exams",
+    "Describe a job and a workplace",
+    "Give advice: il faut, tu devrais",
+    "Say what you no longer do",
+    "Get ready for a job interview"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u10-l1",
+      "title": "I passed my exam!",
+      "topic": "Studying",
+      "outcome": "You can talk about your studies, your classes and your exams.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jetudie",
+          "type": "grammar",
+          "french": "J'étudie",
+          "english": "I study / I'm studying",
+          "verb": "étudier",
+          "pronunciation": "zhay-tew-DEE",
+          "audio": "assets/audio/a2/u10/jetudie.mp3",
+          "note": "For university or a subject. For homework tonight, say je travaille.",
+          "exampleFrench": "J'étudie le droit à Dakar.",
+          "exampleEnglish": "I'm studying law in Dakar."
+        },
+        {
+          "id": "luniversite",
+          "type": "word",
+          "french": "L'université",
+          "english": "University",
+          "pronunciation": "lew-nee-vehr-see-TAY",
+          "audio": "assets/audio/a2/u10/luniversite.mp3",
+          "note": "People also say la fac.",
+          "exampleFrench": "Elle va à l'université.",
+          "exampleEnglish": "She goes to university."
+        },
+        {
+          "id": "un-cours",
+          "type": "word",
+          "french": "Un cours",
+          "english": "A class / A lesson",
+          "pronunciation": "uhn KOOR",
+          "audio": "assets/audio/a2/u10/un_cours.mp3",
+          "note": "The s is always there, and always silent.",
+          "exampleFrench": "J'ai un cours de français à dix heures.",
+          "exampleEnglish": "I have a French class at ten."
+        },
+        {
+          "id": "les-devoirs",
+          "type": "word",
+          "french": "Les devoirs",
+          "english": "Homework",
+          "pronunciation": "lay duh-VWAR",
+          "audio": "assets/audio/a2/u10/les_devoirs.mp3",
+          "note": "Plural in French. From devoir, \"to have to\".",
+          "exampleFrench": "Tu as fait tes devoirs ?",
+          "exampleEnglish": "Have you done your homework?"
+        },
+        {
+          "id": "un-examen",
+          "type": "word",
+          "french": "Un examen",
+          "english": "An exam",
+          "pronunciation": "uhn neg-za-MAN",
+          "audio": "assets/audio/a2/u10/un_examen.mp3",
+          "note": "The end sounds like main.",
+          "exampleFrench": "Mon examen est lundi.",
+          "exampleEnglish": "My exam is on Monday."
+        },
+        {
+          "id": "je-passe-un-examen",
+          "type": "phrase",
+          "french": "Je passe un examen",
+          "english": "I'm taking an exam",
+          "verb": "passer",
+          "pronunciation": "zhuh pass uhn neg-za-MAN",
+          "audio": "assets/audio/a2/u10/je_passe_un_examen.mp3",
+          "note": "Careful: passer is only to sit the exam. To pass it is réussir.",
+          "exampleFrench": "Je passe un examen demain matin.",
+          "exampleEnglish": "I'm taking an exam tomorrow morning."
+        },
+        {
+          "id": "jai-reussi",
+          "type": "grammar",
+          "french": "J'ai réussi",
+          "english": "I passed / I succeeded",
+          "verb": "réussir",
+          "pronunciation": "zhay ray-ew-SEE",
+          "audio": "assets/audio/a2/u10/jai_reussi.mp3",
+          "note": "From réussir. The opposite is j'ai raté.",
+          "exampleFrench": "J'ai réussi mon examen !",
+          "exampleEnglish": "I passed my exam!"
+        },
+        {
+          "id": "une-note",
+          "type": "word",
+          "french": "Une note",
+          "english": "A mark / A grade",
+          "pronunciation": "ewn NOT",
+          "audio": "assets/audio/a2/u10/une_note.mp3",
+          "note": "In France, marks go from 0 to 20.",
+          "exampleFrench": "J'ai une bonne note en français.",
+          "exampleEnglish": "I have a good mark in French."
+        },
+        {
+          "id": "un-diplome",
+          "type": "word",
+          "french": "Un diplôme",
+          "english": "A degree / A diploma",
+          "pronunciation": "uhn dee-PLOHM",
+          "audio": "assets/audio/a2/u10/un_diplome.mp3",
+          "note": "For any qualification, not only university.",
+          "exampleFrench": "J'ai un diplôme d'infirmier.",
+          "exampleEnglish": "I have a nursing diploma."
+        },
+        {
+          "id": "expliquer",
+          "type": "word",
+          "french": "Expliquer",
+          "english": "To explain",
+          "verb": "expliquer",
+          "pronunciation": "ex-plee-KAY",
+          "audio": "assets/audio/a2/u10/expliquer.mp3",
+          "note": "You explain something à someone: explique-moi !",
+          "exampleFrench": "Vous pouvez expliquer, s'il vous plaît ?",
+          "exampleEnglish": "Can you explain, please?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u10-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une idée": "An idea",
+            "Un invité": "A guest",
+            "J'espère que…": "I hope that…",
+            "Félicitations !": "Congratulations!",
+            "Plus tard": "Later",
+            "Un jour": "One day"
+          }
+        },
+        {
+          "id": "a2-u10-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What will happen if the weather is nice?",
+          "french": "S'il fait beau, on ira à la campagne.",
+          "answer": "They'll go to the countryside",
+          "options": [
+            "They'll go to the countryside",
+            "They'll stay at home",
+            "They'll go to the beach"
+          ],
+          "itemId": "sil-pleut",
+          "audio": "assets/audio/a2/u10/sil_fait_beau_on_ira_a_la_campagne.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e3",
+          "type": "fillGap",
+          "prompt": "Mes parents ___ dans une semaine.",
+          "answer": "viendront",
+          "options": [
+            "viendra",
+            "viendront",
+            "viendrai"
+          ],
+          "itemId": "ils-viendront"
+        },
+        {
+          "id": "a2-u10-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Léa jumps up and down: \"J'ai réussi !\" What happened?",
+          "answer": "She passed",
+          "options": [
+            "She fell",
+            "She forgot",
+            "She passed"
+          ],
+          "itemId": "jai-reussi"
+        },
+        {
+          "id": "a2-u10-l1-e5",
+          "type": "wordCard",
+          "itemId": "jetudie"
+        },
+        {
+          "id": "a2-u10-l1-e6",
+          "type": "shadowing",
+          "french": "J'étudie",
+          "itemId": "jetudie",
+          "audio": "assets/audio/a2/u10/jetudie.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e7",
+          "type": "wordCard",
+          "itemId": "luniversite"
+        },
+        {
+          "id": "a2-u10-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-cours"
+        },
+        {
+          "id": "a2-u10-l1-e9",
+          "type": "shadowing",
+          "french": "Un cours",
+          "itemId": "un-cours",
+          "audio": "assets/audio/a2/u10/un_cours.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e10",
+          "type": "wordCard",
+          "itemId": "les-devoirs"
+        },
+        {
+          "id": "a2-u10-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-examen"
+        },
+        {
+          "id": "a2-u10-l1-e12",
+          "type": "shadowing",
+          "french": "Un examen",
+          "itemId": "un-examen",
+          "audio": "assets/audio/a2/u10/un_examen.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e13",
+          "type": "wordCard",
+          "itemId": "je-passe-un-examen"
+        },
+        {
+          "id": "a2-u10-l1-e14",
+          "type": "wordCard",
+          "itemId": "jai-reussi"
+        },
+        {
+          "id": "a2-u10-l1-e15",
+          "type": "shadowing",
+          "french": "J'ai réussi",
+          "itemId": "jai-reussi",
+          "audio": "assets/audio/a2/u10/jai_reussi.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e16",
+          "type": "wordCard",
+          "itemId": "une-note"
+        },
+        {
+          "id": "a2-u10-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-diplome"
+        },
+        {
+          "id": "a2-u10-l1-e18",
+          "type": "shadowing",
+          "french": "Un diplôme",
+          "itemId": "un-diplome",
+          "audio": "assets/audio/a2/u10/un_diplome.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e19",
+          "type": "wordCard",
+          "itemId": "expliquer"
+        },
+        {
+          "id": "a2-u10-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is he doing tomorrow?",
+          "french": "Demain, je passe un examen.",
+          "answer": "Taking an exam",
+          "options": [
+            "Getting a diploma",
+            "Taking an exam",
+            "Starting a course"
+          ],
+          "itemId": "je-passe-un-examen",
+          "audio": "assets/audio/a2/u10/demain_je_passe_un_examen.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un cours": "A class",
+            "Les devoirs": "Homework",
+            "Une note": "A mark",
+            "Un diplôme": "A degree",
+            "J'ai réussi": "I passed"
+          }
+        },
+        {
+          "id": "a2-u10-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "You don't understand the lesson. What do you ask the teacher?",
+          "answer": "Vous pouvez expliquer ?",
+          "options": [
+            "Vous pouvez sortir ?",
+            "Vous pouvez payer ?",
+            "Vous pouvez expliquer ?"
+          ],
+          "itemId": "expliquer"
+        },
+        {
+          "id": "a2-u10-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she study?",
+          "french": "J'étudie la médecine à Abidjan.",
+          "answer": "Medicine",
+          "options": [
+            "French",
+            "Music",
+            "Medicine"
+          ],
+          "itemId": "jetudie",
+          "audio": "assets/audio/a2/u10/jetudie_la_medecine_a_abidjan.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You are eighteen, school is over, and you want to study more. Where do you go?",
+          "answer": "À l'université",
+          "options": [
+            "À la caisse",
+            "À l'université",
+            "À la pharmacie"
+          ],
+          "itemId": "luniversite"
+        },
+        {
+          "id": "a2-u10-l1-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "J'ai réussi": "j'ai raté",
+            "Une bonne note": "une mauvaise note",
+            "Le cours commence": "le cours est fini"
+          },
+          "itemId": "une-note"
+        },
+        {
+          "id": "a2-u10-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the mother ask?",
+          "french": "Tu as fini tes devoirs ?",
+          "answer": "If the homework is done",
+          "options": [
+            "If the exam went well",
+            "If the class is over",
+            "If the homework is done"
+          ],
+          "itemId": "les-devoirs",
+          "audio": "assets/audio/a2/u10/tu_as_fini_tes_devoirs.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une note",
+            "Un cours",
+            "Un examen",
+            "Expliquer"
+          ],
+          "answer": "Expliquer",
+          "why": "The others are things. Expliquer is a verb.",
+          "itemId": "un-cours"
+        },
+        {
+          "id": "a2-u10-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai passé mon examen hier.\" Do you know if he passed?",
+          "answer": "No, only that he took it",
+          "options": [
+            "Yes, he passed",
+            "No, only that he took it"
+          ],
+          "itemId": "je-passe-un-examen"
+        },
+        {
+          "id": "a2-u10-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "When is the exam?",
+          "french": "L'examen est jeudi matin.",
+          "answer": "Thursday morning",
+          "options": [
+            "Tuesday morning",
+            "Thursday evening",
+            "Thursday morning"
+          ],
+          "itemId": "un-examen",
+          "audio": "assets/audio/a2/u10/lexamen_est_jeudi_matin.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e30",
+          "type": "fillGap",
+          "prompt": "J'ai ___ mon examen, je suis très content !",
+          "answer": "réussi",
+          "options": [
+            "oublié",
+            "réussi",
+            "raté"
+          ],
+          "itemId": "jai-reussi"
+        },
+        {
+          "id": "a2-u10-l1-e31",
+          "type": "buildSentence",
+          "english": "I have a French class on Monday morning.",
+          "tiles": [
+            "un",
+            "j'ai",
+            "cours",
+            "lundi",
+            "de",
+            "matin",
+            "français"
+          ],
+          "answer": "J'ai un cours de français lundi matin.",
+          "alsoCorrect": [
+            "Lundi matin, j'ai un cours de français."
+          ],
+          "itemId": "un-cours"
+        },
+        {
+          "id": "a2-u10-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ma sœur étudies à l'université.",
+          "answer": "Ma sœur étudie à l'université.",
+          "options": [
+            "étudier",
+            "étudie",
+            "étudiez"
+          ],
+          "why": "With elle, the verb ends in -e: elle étudie.",
+          "itemId": "jetudie"
+        },
+        {
+          "id": "a2-u10-l1-e33",
+          "type": "fillGap",
+          "prompt": "Je ne sors pas, je dois faire mes ___.",
+          "answer": "devoirs",
+          "options": [
+            "devoirs",
+            "diplômes",
+            "examen"
+          ],
+          "itemId": "les-devoirs"
+        },
+        {
+          "id": "a2-u10-l1-e34",
+          "type": "translate",
+          "english": "I have a good mark.",
+          "answer": "J'ai une bonne note.",
+          "alsoCorrect": [
+            "J'ai eu une bonne note."
+          ],
+          "itemId": "une-note"
+        },
+        {
+          "id": "a2-u10-l1-e35",
+          "type": "buildSentence",
+          "english": "Could you explain this word, please?",
+          "tiles": [
+            "plaît",
+            "s'il",
+            "pourriez-vous",
+            "vous",
+            "mot",
+            "expliquer",
+            "ce"
+          ],
+          "answer": "Pourriez-vous expliquer ce mot, s'il vous plaît ?",
+          "itemId": "expliquer"
+        },
+        {
+          "id": "a2-u10-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'ai réussir mon examen.",
+          "answer": "J'ai réussi mon examen.",
+          "options": [
+            "réussis",
+            "réussi",
+            "réussit"
+          ],
+          "why": "After avoir, use the past form: réussi.",
+          "itemId": "jai-reussi"
+        },
+        {
+          "id": "a2-u10-l1-e37",
+          "type": "fillGap",
+          "prompt": "Je ___ un examen important demain.",
+          "answer": "passe",
+          "options": [
+            "fais",
+            "passe",
+            "réussis"
+          ],
+          "itemId": "je-passe-un-examen"
+        },
+        {
+          "id": "a2-u10-l1-e38",
+          "type": "buildSentence",
+          "english": "She has a cook's diploma.",
+          "tiles": [
+            "cuisinier",
+            "elle",
+            "diplôme",
+            "a",
+            "un",
+            "de"
+          ],
+          "answer": "Elle a un diplôme de cuisinier.",
+          "itemId": "un-diplome"
+        },
+        {
+          "id": "a2-u10-l1-e39",
+          "type": "translate",
+          "english": "My brother goes to university.",
+          "answer": "Mon frère va à l'université.",
+          "itemId": "luniversite"
+        },
+        {
+          "id": "a2-u10-l1-e40",
+          "type": "dictation",
+          "answer": "L'examen était très difficile.",
+          "itemId": "un-examen",
+          "audio": "assets/audio/a2/u10/lexamen_etait_tres_difficile.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'étudie le français depuis un an.",
+          "itemId": "jetudie",
+          "audio": "assets/audio/a2/u10/jetudie_le_francais_depuis_un_an.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e42",
+          "type": "sayIt",
+          "english": "I passed my exam!",
+          "answer": "J'ai réussi mon examen !",
+          "alsoCorrect": [
+            "J'ai eu mon examen !"
+          ],
+          "itemId": "jai-reussi"
+        },
+        {
+          "id": "a2-u10-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu peux m'expliquer ce cours ?",
+          "itemId": "expliquer",
+          "audio": "assets/audio/a2/u10/tu_peux_mexpliquer_ce_cours.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e44",
+          "type": "sayIt",
+          "english": "I'm taking an exam tomorrow.",
+          "answer": "Je passe un examen demain.",
+          "alsoCorrect": [
+            "Demain, je passe un examen."
+          ],
+          "itemId": "je-passe-un-examen"
+        },
+        {
+          "id": "a2-u10-l1-e45",
+          "type": "sayIt",
+          "english": "I did my homework.",
+          "answer": "J'ai fait mes devoirs.",
+          "itemId": "les-devoirs"
+        },
+        {
+          "id": "a2-u10-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a eu son diplôme à l'université.",
+          "itemId": "luniversite",
+          "audio": "assets/audio/a2/u10/il_a_eu_son_diplome_a_luniversite.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e47",
+          "type": "sayIt",
+          "english": "I have a class at nine.",
+          "answer": "J'ai un cours à neuf heures.",
+          "itemId": "un-cours"
+        },
+        {
+          "id": "a2-u10-l1-e48",
+          "type": "sayIt",
+          "english": "What do you study, or what did you study? Say how it was.",
+          "answer": "J'étudie… C'est…",
+          "alsoCorrect": [
+            "J'ai étudié… C'était…"
+          ],
+          "itemId": "jetudie"
+        },
+        {
+          "id": "a2-u10-l1-e49",
+          "type": "dictation",
+          "answer": "J'ai une bonne note à mon examen.",
+          "itemId": "une-note",
+          "audio": "assets/audio/a2/u10/jai_une_bonne_note_a_mon_examen.mp3"
+        },
+        {
+          "id": "a2-u10-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Mon cousin a trois diplômes.\" What do you think?",
+          "answer": "He studied a lot",
+          "options": [
+            "He studied a lot",
+            "He has three jobs",
+            "He is three years old"
+          ],
+          "itemId": "un-diplome"
+        },
+        {
+          "id": "a2-u10-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'étudie": "I study",
+            "L'université": "University",
+            "Un cours": "A class",
+            "Les devoirs": "Homework",
+            "Un examen": "An exam",
+            "J'ai réussi": "I passed",
+            "Un diplôme": "A degree",
+            "Expliquer": "To explain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l2",
+      "title": "My colleagues",
+      "topic": "At work",
+      "outcome": "You can describe your job, your workplace and the people there.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-entreprise",
+          "type": "word",
+          "french": "Une entreprise",
+          "english": "A company",
+          "pronunciation": "ewn nahn-truh-PREEZ",
+          "audio": "assets/audio/a2/u10/une_entreprise.mp3",
+          "note": "Informally, people say une boîte, a box.",
+          "exampleFrench": "Je travaille dans une petite entreprise.",
+          "exampleEnglish": "I work in a small company."
+        },
+        {
+          "id": "un-bureau",
+          "type": "word",
+          "french": "Un bureau",
+          "english": "An office / A desk",
+          "pronunciation": "uhn bew-ROH",
+          "audio": "assets/audio/a2/u10/un_bureau.mp3",
+          "note": "The room and the table are the same word.",
+          "exampleFrench": "Mon bureau est au troisième étage.",
+          "exampleEnglish": "My office is on the third floor."
+        },
+        {
+          "id": "un-collegue",
+          "type": "word",
+          "french": "Un collègue",
+          "english": "A colleague",
+          "pronunciation": "uhn ko-LEG",
+          "audio": "assets/audio/a2/u10/un_collegue.mp3",
+          "note": "For a woman: une collègue.",
+          "exampleFrench": "Mes collègues sont sympas.",
+          "exampleEnglish": "My colleagues are nice."
+        },
+        {
+          "id": "le-patron",
+          "type": "word",
+          "french": "Le patron",
+          "english": "The boss",
+          "pronunciation": "luh pa-TROHN",
+          "audio": "assets/audio/a2/u10/le_patron.mp3",
+          "note": "A woman: la patronne. Also for the owner of a café.",
+          "exampleFrench": "Mon patron est très gentil.",
+          "exampleEnglish": "My boss is very kind."
+        },
+        {
+          "id": "un-stage",
+          "type": "word",
+          "french": "Un stage",
+          "english": "An internship",
+          "pronunciation": "uhn STAZH",
+          "audio": "assets/audio/a2/u10/un_stage.mp3",
+          "note": "Not a stage for a concert: that is une scène.",
+          "exampleFrench": "Je fais un stage de deux mois.",
+          "exampleEnglish": "I'm doing a two-month internship."
+        },
+        {
+          "id": "une-reunion",
+          "type": "word",
+          "french": "Une réunion",
+          "english": "A meeting",
+          "pronunciation": "ewn ray-ew-NYOHN",
+          "audio": "assets/audio/a2/u10/une_reunion.mp3",
+          "note": "At work. Family reunions are réunions de famille.",
+          "exampleFrench": "La réunion commence à neuf heures.",
+          "exampleEnglish": "The meeting starts at nine."
+        },
+        {
+          "id": "un-metier",
+          "type": "word",
+          "french": "Un métier",
+          "english": "A job / A trade",
+          "pronunciation": "uhn may-TYAY",
+          "audio": "assets/audio/a2/u10/un_metier.mp3",
+          "note": "What you are: cook, nurse… Le travail is what you do every day.",
+          "exampleFrench": "C'est un beau métier.",
+          "exampleEnglish": "It's a fine job."
+        },
+        {
+          "id": "au-chomage",
+          "type": "phrase",
+          "french": "Au chômage",
+          "english": "Unemployed",
+          "pronunciation": "oh shoh-MAZH",
+          "audio": "assets/audio/a2/u10/au_chomage.mp3",
+          "note": "Être au chômage: a word you will hear in the news, too.",
+          "exampleFrench": "Mon frère est au chômage depuis mars.",
+          "exampleEnglish": "My brother has been out of work since March."
+        },
+        {
+          "id": "un-salaire",
+          "type": "word",
+          "french": "Un salaire",
+          "english": "A salary",
+          "pronunciation": "uhn sa-LEHR",
+          "audio": "assets/audio/a2/u10/un_salaire.mp3",
+          "note": "In France, people give it per month.",
+          "exampleFrench": "Le salaire n'est pas très bon.",
+          "exampleEnglish": "The salary isn't very good."
+        },
+        {
+          "id": "responsable",
+          "type": "word",
+          "french": "Responsable",
+          "english": "In charge / Responsible",
+          "pronunciation": "ress-pohn-SABL",
+          "audio": "assets/audio/a2/u10/responsable.mp3",
+          "note": "You are responsable de something. It ends in -able, not -ible.",
+          "exampleFrench": "Elle est responsable du magasin.",
+          "exampleEnglish": "She's in charge of the shop."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u10-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un cours": "A class",
+            "Un examen": "An exam",
+            "J'ai réussi": "I passed",
+            "Une note": "A mark",
+            "Expliquer": "To explain",
+            "J'étudie": "I study"
+          }
+        },
+        {
+          "id": "a2-u10-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did he not do?",
+          "french": "Désolé, je n'ai pas fait mes devoirs.",
+          "answer": "His homework",
+          "options": [
+            "The shopping",
+            "His exam",
+            "His homework"
+          ],
+          "itemId": "les-devoirs",
+          "audio": "assets/audio/a2/u10/desole_je_nai_pas_fait_mes_devoirs.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je passé un examen demain.",
+          "answer": "Je passe un examen demain.",
+          "options": [
+            "passer",
+            "passes",
+            "passe"
+          ],
+          "why": "Demain, so the present: je passe, without an accent.",
+          "itemId": "je-passe-un-examen"
+        },
+        {
+          "id": "a2-u10-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Marc est mon collègue.\" How do you know Marc?",
+          "answer": "We work together",
+          "options": [
+            "We work together",
+            "We live together",
+            "We are brothers"
+          ],
+          "itemId": "un-collegue"
+        },
+        {
+          "id": "a2-u10-l2-e5",
+          "type": "wordCard",
+          "itemId": "une-entreprise"
+        },
+        {
+          "id": "a2-u10-l2-e6",
+          "type": "shadowing",
+          "french": "Une entreprise",
+          "itemId": "une-entreprise",
+          "audio": "assets/audio/a2/u10/une_entreprise.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e7",
+          "type": "wordCard",
+          "itemId": "un-bureau"
+        },
+        {
+          "id": "a2-u10-l2-e8",
+          "type": "wordCard",
+          "itemId": "un-collegue"
+        },
+        {
+          "id": "a2-u10-l2-e9",
+          "type": "shadowing",
+          "french": "Un collègue",
+          "itemId": "un-collegue",
+          "audio": "assets/audio/a2/u10/un_collegue.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e10",
+          "type": "wordCard",
+          "itemId": "le-patron"
+        },
+        {
+          "id": "a2-u10-l2-e11",
+          "type": "wordCard",
+          "itemId": "un-stage"
+        },
+        {
+          "id": "a2-u10-l2-e12",
+          "type": "shadowing",
+          "french": "Un stage",
+          "itemId": "un-stage",
+          "audio": "assets/audio/a2/u10/un_stage.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e13",
+          "type": "wordCard",
+          "itemId": "une-reunion"
+        },
+        {
+          "id": "a2-u10-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-metier"
+        },
+        {
+          "id": "a2-u10-l2-e15",
+          "type": "shadowing",
+          "french": "Un métier",
+          "itemId": "un-metier",
+          "audio": "assets/audio/a2/u10/un_metier.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e16",
+          "type": "wordCard",
+          "itemId": "au-chomage"
+        },
+        {
+          "id": "a2-u10-l2-e17",
+          "type": "wordCard",
+          "itemId": "un-salaire"
+        },
+        {
+          "id": "a2-u10-l2-e18",
+          "type": "shadowing",
+          "french": "Un salaire",
+          "itemId": "un-salaire",
+          "audio": "assets/audio/a2/u10/un_salaire.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e19",
+          "type": "wordCard",
+          "itemId": "responsable"
+        },
+        {
+          "id": "a2-u10-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where does he work?",
+          "french": "Je travaille dans une grande entreprise.",
+          "answer": "In a big company",
+          "options": [
+            "In a hospital",
+            "In a big company",
+            "In a small company"
+          ],
+          "itemId": "une-entreprise",
+          "audio": "assets/audio/a2/u10/je_travaille_dans_une_grande_entreprise.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un collègue": "A colleague",
+            "Le patron": "The boss",
+            "Un stage": "An internship",
+            "Une réunion": "A meeting",
+            "Un salaire": "A salary"
+          }
+        },
+        {
+          "id": "a2-u10-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "He has no job and is looking for one. What is he?",
+          "answer": "Au chômage",
+          "options": [
+            "En réunion",
+            "Au chômage",
+            "En vacances"
+          ],
+          "itemId": "au-chomage"
+        },
+        {
+          "id": "a2-u10-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Where is her desk?",
+          "french": "Mon bureau est à côté de la porte.",
+          "answer": "Next to the door",
+          "options": [
+            "Next to the door",
+            "Behind the door",
+            "On the first floor"
+          ],
+          "itemId": "un-bureau",
+          "audio": "assets/audio/a2/u10/mon_bureau_est_a_cote_de_la_porte.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Cook, nurse, engineer: what are they?",
+          "answer": "Des métiers",
+          "options": [
+            "Des réunions",
+            "Des métiers",
+            "Des salaires"
+          ],
+          "itemId": "un-metier"
+        },
+        {
+          "id": "a2-u10-l2-e25",
+          "type": "match",
+          "prompt": "Match the person to what they do.",
+          "pairs": {
+            "Le patron": "paie les salaires",
+            "L'étudiant": "fait un stage",
+            "Le collègue": "travaille avec moi"
+          },
+          "itemId": "un-stage"
+        },
+        {
+          "id": "a2-u10-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is she in charge of?",
+          "french": "Je suis responsable de la caisse.",
+          "answer": "The cash desk",
+          "options": [
+            "The shop",
+            "The kitchen",
+            "The cash desk"
+          ],
+          "itemId": "responsable",
+          "audio": "assets/audio/a2/u10/je_suis_responsable_de_la_caisse.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un vendeur",
+            "Un collègue",
+            "Un salaire",
+            "Un patron"
+          ],
+          "answer": "Un salaire",
+          "why": "The others are people.",
+          "itemId": "un-salaire"
+        },
+        {
+          "id": "a2-u10-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je suis en réunion, je t'appelle plus tard.\" Why can't she talk?",
+          "answer": "She's in a meeting",
+          "options": [
+            "She's asleep",
+            "She's in a meeting",
+            "She's on the bus"
+          ],
+          "itemId": "une-reunion"
+        },
+        {
+          "id": "a2-u10-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of his boss?",
+          "french": "Mon patron ne dit jamais merci.",
+          "answer": "He isn't very kind",
+          "options": [
+            "He is funny",
+            "He isn't very kind",
+            "He is great"
+          ],
+          "itemId": "le-patron",
+          "audio": "assets/audio/a2/u10/mon_patron_ne_dit_jamais_merci.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e30",
+          "type": "fillGap",
+          "prompt": "La ___ commence à dix heures dans le bureau du patron.",
+          "answer": "réunion",
+          "options": [
+            "note",
+            "entreprise",
+            "réunion"
+          ],
+          "itemId": "une-reunion"
+        },
+        {
+          "id": "a2-u10-l2-e31",
+          "type": "buildSentence",
+          "english": "My colleagues are very nice.",
+          "tiles": [
+            "sont",
+            "mes",
+            "sympas",
+            "très",
+            "collègues"
+          ],
+          "answer": "Mes collègues sont très sympas.",
+          "itemId": "un-collegue"
+        },
+        {
+          "id": "a2-u10-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle fait une stage de trois mois.",
+          "answer": "Elle fait un stage de trois mois.",
+          "options": [
+            "un",
+            "la",
+            "des"
+          ],
+          "why": "Stage is masculine: un stage.",
+          "itemId": "un-stage"
+        },
+        {
+          "id": "a2-u10-l2-e33",
+          "type": "fillGap",
+          "prompt": "Elle est ___ du magasin.",
+          "answer": "responsable",
+          "options": [
+            "patron",
+            "métier",
+            "responsable"
+          ],
+          "itemId": "responsable"
+        },
+        {
+          "id": "a2-u10-l2-e34",
+          "type": "translate",
+          "english": "He is unemployed.",
+          "answer": "Il est au chômage.",
+          "itemId": "au-chomage"
+        },
+        {
+          "id": "a2-u10-l2-e35",
+          "type": "buildSentence",
+          "english": "The boss's office is on the first floor.",
+          "tiles": [
+            "premier",
+            "étage",
+            "patron",
+            "est",
+            "au",
+            "bureau",
+            "le",
+            "du"
+          ],
+          "answer": "Le bureau du patron est au premier étage.",
+          "itemId": "un-bureau"
+        },
+        {
+          "id": "a2-u10-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "C'est un belle métier.",
+          "answer": "C'est un beau métier.",
+          "options": [
+            "belles",
+            "bonne",
+            "beau"
+          ],
+          "why": "Métier is masculine: un beau métier.",
+          "itemId": "un-metier"
+        },
+        {
+          "id": "a2-u10-l2-e37",
+          "type": "fillGap",
+          "prompt": "Le ___ est bon : je gagne bien ma vie.",
+          "answer": "salaire",
+          "options": [
+            "salaire",
+            "bureau",
+            "stage"
+          ],
+          "itemId": "un-salaire"
+        },
+        {
+          "id": "a2-u10-l2-e38",
+          "type": "buildSentence",
+          "english": "I've been working in this company for three years.",
+          "tiles": [
+            "ans",
+            "entreprise",
+            "trois",
+            "cette",
+            "travaille",
+            "je",
+            "dans",
+            "depuis"
+          ],
+          "answer": "Je travaille dans cette entreprise depuis trois ans.",
+          "alsoCorrect": [
+            "Depuis trois ans, je travaille dans cette entreprise."
+          ],
+          "itemId": "une-entreprise"
+        },
+        {
+          "id": "a2-u10-l2-e39",
+          "type": "translate",
+          "english": "My boss is very kind.",
+          "answer": "Mon patron est très gentil.",
+          "alsoCorrect": [
+            "Ma patronne est très gentille."
+          ],
+          "itemId": "le-patron"
+        },
+        {
+          "id": "a2-u10-l2-e40",
+          "type": "dictation",
+          "answer": "J'ai une réunion avec mes collègues.",
+          "itemId": "une-reunion",
+          "audio": "assets/audio/a2/u10/jai_une_reunion_avec_mes_collegues.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je fais un stage dans une petite entreprise.",
+          "itemId": "un-stage",
+          "audio": "assets/audio/a2/u10/je_fais_un_stage_dans_une_petite_entreprise.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e42",
+          "type": "sayIt",
+          "english": "I have a meeting at two o'clock.",
+          "answer": "J'ai une réunion à deux heures.",
+          "alsoCorrect": [
+            "J'ai une réunion à quatorze heures."
+          ],
+          "itemId": "une-reunion"
+        },
+        {
+          "id": "a2-u10-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon collègue est au chômage maintenant.",
+          "itemId": "au-chomage",
+          "audio": "assets/audio/a2/u10/mon_collegue_est_au_chomage_maintenant.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e44",
+          "type": "sayIt",
+          "english": "It's a difficult job. (use métier)",
+          "answer": "C'est un métier difficile.",
+          "itemId": "un-metier"
+        },
+        {
+          "id": "a2-u10-l2-e45",
+          "type": "sayIt",
+          "english": "I'm in the office.",
+          "answer": "Je suis au bureau.",
+          "alsoCorrect": [
+            "Je suis dans le bureau."
+          ],
+          "itemId": "un-bureau"
+        },
+        {
+          "id": "a2-u10-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le salaire n'est pas important pour moi.",
+          "itemId": "un-salaire",
+          "audio": "assets/audio/a2/u10/le_salaire_nest_pas_important_pour_moi.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e47",
+          "type": "sayIt",
+          "english": "She's in charge of the kitchen.",
+          "answer": "Elle est responsable de la cuisine.",
+          "itemId": "responsable"
+        },
+        {
+          "id": "a2-u10-l2-e48",
+          "type": "sayIt",
+          "english": "Describe a job that you know: the place, the people, the boss.",
+          "answer": "Je travaille… Mes collègues… Mon patron…",
+          "itemId": "une-entreprise"
+        },
+        {
+          "id": "a2-u10-l2-e49",
+          "type": "dictation",
+          "answer": "Le patron est dans son bureau.",
+          "itemId": "le-patron",
+          "audio": "assets/audio/a2/u10/le_patron_est_dans_son_bureau.mp3"
+        },
+        {
+          "id": "a2-u10-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je cherche un stage.\" Who usually says it?",
+          "answer": "A student",
+          "options": [
+            "A tourist",
+            "A boss",
+            "A student"
+          ],
+          "itemId": "un-stage"
+        },
+        {
+          "id": "a2-u10-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une entreprise": "A company",
+            "Un bureau": "An office",
+            "Un collègue": "A colleague",
+            "Le patron": "The boss",
+            "Responsable": "In charge",
+            "Un métier": "A job, a trade",
+            "Un salaire": "A salary",
+            "Au chômage": "Unemployed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l3",
+      "title": "You should rest",
+      "topic": "Giving advice",
+      "outcome": "You can give advice, and say what someone must or no longer does.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-faut",
+          "type": "grammar",
+          "french": "Il faut",
+          "english": "You have to / It is necessary to",
+          "verb": "falloir",
+          "pronunciation": "eel FOH",
+          "audio": "assets/audio/a2/u10/il_faut.mp3",
+          "note": "From falloir. It only exists with il, and it speaks to everyone. A whole verb follows.",
+          "exampleFrench": "Il faut travailler pour réussir.",
+          "exampleEnglish": "You have to work to succeed."
+        },
+        {
+          "id": "il-ne-faut-pas",
+          "type": "grammar",
+          "french": "Il ne faut pas",
+          "english": "You mustn't",
+          "verb": "falloir",
+          "pronunciation": "eel nuh foh PAH",
+          "audio": "assets/audio/a2/u10/il_ne_faut_pas.mp3",
+          "note": "Careful: it means \"you must not\", not \"you don't have to\".",
+          "exampleFrench": "Il ne faut pas fumer ici.",
+          "exampleEnglish": "You mustn't smoke here."
+        },
+        {
+          "id": "tu-devrais",
+          "type": "grammar",
+          "french": "Tu devrais",
+          "english": "You should (to a friend)",
+          "verb": "devoir",
+          "pronunciation": "tew duh-VREH",
+          "audio": "assets/audio/a2/u10/tu_devrais.mp3",
+          "note": "From devoir. Softer than tu dois: it's advice, not an order.",
+          "exampleFrench": "Tu devrais dormir plus.",
+          "exampleEnglish": "You should sleep more."
+        },
+        {
+          "id": "vous-devriez",
+          "type": "grammar",
+          "french": "Vous devriez",
+          "english": "You should (polite, or several)",
+          "verb": "devoir",
+          "pronunciation": "voo duh-vree-YAY",
+          "audio": "assets/audio/a2/u10/vous_devriez.mp3",
+          "note": "The same ending as pourriez-vous.",
+          "exampleFrench": "Vous devriez voir un médecin.",
+          "exampleEnglish": "You should see a doctor."
+        },
+        {
+          "id": "un-conseil",
+          "type": "word",
+          "french": "Un conseil",
+          "english": "A piece of advice",
+          "pronunciation": "uhn kohn-SAY",
+          "audio": "assets/audio/a2/u10/un_conseil.mp3",
+          "note": "You can count it in French: un conseil, deux conseils.",
+          "exampleFrench": "Tu as un conseil pour moi ?",
+          "exampleEnglish": "Do you have any advice for me?"
+        },
+        {
+          "id": "je-te-conseille-de",
+          "type": "phrase",
+          "french": "Je te conseille de…",
+          "english": "I advise you to…",
+          "verb": "conseiller",
+          "pronunciation": "zhuh tuh kohn-SAY duh",
+          "audio": "assets/audio/a2/u10/je_te_conseille_de.mp3",
+          "note": "From conseiller. The person is te or vous, then de and a whole verb.",
+          "exampleFrench": "Je te conseille de partir tôt.",
+          "exampleEnglish": "I advise you to leave early."
+        },
+        {
+          "id": "je-ne-travaille-plus",
+          "type": "grammar",
+          "french": "Je ne travaille plus",
+          "english": "I don't work any more",
+          "verb": "travailler",
+          "pronunciation": "zhuh nuh tra-vie PLEW",
+          "audio": "assets/audio/a2/u10/je_ne_travaille_plus.mp3",
+          "note": "Ne… plus: it was true before, and now it isn't. The s of plus is silent.",
+          "exampleFrench": "Je ne travaille plus ici.",
+          "exampleEnglish": "I don't work here any more."
+        },
+        {
+          "id": "il-ny-a-personne",
+          "type": "phrase",
+          "french": "Il n'y a personne",
+          "english": "There is nobody",
+          "pronunciation": "eel nyah pehr-SON",
+          "audio": "assets/audio/a2/u10/il_ny_a_personne.mp3",
+          "note": "Une personne is a person. With ne, personne is nobody.",
+          "exampleFrench": "Il n'y a personne au bureau.",
+          "exampleEnglish": "There's nobody in the office."
+        },
+        {
+          "id": "important",
+          "type": "word",
+          "french": "Important",
+          "english": "Important",
+          "pronunciation": "an-por-TAHN",
+          "audio": "assets/audio/a2/u10/important.mp3",
+          "note": "With a feminine word: importante, and you hear the t.",
+          "exampleFrench": "C'est une réunion importante.",
+          "exampleEnglish": "It's an important meeting."
+        },
+        {
+          "id": "arreter-de",
+          "type": "phrase",
+          "french": "Arrêter de…",
+          "english": "To stop (doing)",
+          "verb": "arrêter",
+          "pronunciation": "ah-reh-TAY duh",
+          "audio": "assets/audio/a2/u10/arreter_de.mp3",
+          "note": "De and a whole verb: arrêter de fumer.",
+          "exampleFrench": "Tu devrais arrêter de travailler le dimanche.",
+          "exampleEnglish": "You should stop working on Sundays."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u10-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un collègue": "A colleague",
+            "Une réunion": "A meeting",
+            "Un bureau": "An office",
+            "Au chômage": "Unemployed",
+            "Un salaire": "A salary",
+            "Les devoirs": "Homework"
+          }
+        },
+        {
+          "id": "a2-u10-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is Hugo doing?",
+          "french": "Hugo fait un stage à l'hôpital.",
+          "answer": "An internship",
+          "options": [
+            "An internship",
+            "An exam",
+            "A meeting"
+          ],
+          "itemId": "un-stage",
+          "audio": "assets/audio/a2/u10/hugo_fait_un_stage_a_lhopital.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e3",
+          "type": "fillGap",
+          "prompt": "Elle est responsable ___ magasin.",
+          "answer": "du",
+          "options": [
+            "de la",
+            "de",
+            "du"
+          ],
+          "itemId": "responsable"
+        },
+        {
+          "id": "a2-u10-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo is always tired. A friend says \"Tu devrais dormir plus.\" What is it?",
+          "answer": "Advice",
+          "options": [
+            "A question",
+            "An invitation",
+            "Advice"
+          ],
+          "itemId": "tu-devrais"
+        },
+        {
+          "id": "a2-u10-l3-e5",
+          "type": "wordCard",
+          "itemId": "il-faut"
+        },
+        {
+          "id": "a2-u10-l3-e6",
+          "type": "shadowing",
+          "french": "Il faut",
+          "itemId": "il-faut",
+          "audio": "assets/audio/a2/u10/il_faut.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e7",
+          "type": "wordCard",
+          "itemId": "il-ne-faut-pas"
+        },
+        {
+          "id": "a2-u10-l3-e8",
+          "type": "wordCard",
+          "itemId": "tu-devrais"
+        },
+        {
+          "id": "a2-u10-l3-e9",
+          "type": "shadowing",
+          "french": "Tu devrais",
+          "itemId": "tu-devrais",
+          "audio": "assets/audio/a2/u10/tu_devrais.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e10",
+          "type": "wordCard",
+          "itemId": "vous-devriez"
+        },
+        {
+          "id": "a2-u10-l3-e11",
+          "type": "wordCard",
+          "itemId": "un-conseil"
+        },
+        {
+          "id": "a2-u10-l3-e12",
+          "type": "shadowing",
+          "french": "Un conseil",
+          "itemId": "un-conseil",
+          "audio": "assets/audio/a2/u10/un_conseil.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e13",
+          "type": "wordCard",
+          "itemId": "je-te-conseille-de"
+        },
+        {
+          "id": "a2-u10-l3-e14",
+          "type": "shadowing",
+          "french": "Je te conseille de…",
+          "itemId": "je-te-conseille-de",
+          "audio": "assets/audio/a2/u10/je_te_conseille_de.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e15",
+          "type": "wordCard",
+          "itemId": "je-ne-travaille-plus"
+        },
+        {
+          "id": "a2-u10-l3-e16",
+          "type": "wordCard",
+          "itemId": "il-ny-a-personne"
+        },
+        {
+          "id": "a2-u10-l3-e17",
+          "type": "shadowing",
+          "french": "Il n'y a personne",
+          "itemId": "il-ny-a-personne",
+          "audio": "assets/audio/a2/u10/il_ny_a_personne.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e18",
+          "type": "wordCard",
+          "itemId": "important"
+        },
+        {
+          "id": "a2-u10-l3-e19",
+          "type": "wordCard",
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "a2-u10-l3-e20",
+          "type": "shadowing",
+          "french": "Arrêter de…",
+          "itemId": "arreter-de",
+          "audio": "assets/audio/a2/u10/arreter_de.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is not allowed here?",
+          "french": "Il ne faut pas manger ici.",
+          "answer": "Eating",
+          "options": [
+            "Eating",
+            "Talking",
+            "Sleeping"
+          ],
+          "itemId": "il-ne-faut-pas",
+          "audio": "assets/audio/a2/u10/il_ne_faut_pas_manger_ici.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Il faut": "You have to",
+            "Tu devrais": "You should",
+            "Un conseil": "A piece of advice",
+            "Il n'y a personne": "There is nobody",
+            "Important": "That matters"
+          }
+        },
+        {
+          "id": "a2-u10-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "You used to work here, and you left. What do you say?",
+          "answer": "Je ne travaille plus ici.",
+          "options": [
+            "Je travaille toujours ici.",
+            "Je ne travaille plus ici.",
+            "Je ne travaille pas encore ici."
+          ],
+          "itemId": "je-ne-travaille-plus"
+        },
+        {
+          "id": "a2-u10-l3-e24",
+          "type": "listenAndChoose",
+          "prompt": "Who is in the office?",
+          "french": "Il n'y a personne au bureau.",
+          "answer": "Nobody",
+          "options": [
+            "Everybody",
+            "One person",
+            "Nobody"
+          ],
+          "itemId": "il-ny-a-personne",
+          "audio": "assets/audio/a2/u10/il_ny_a_personne_au_bureau.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e25",
+          "type": "multipleChoice",
+          "prompt": "You speak to Madame Sarr, who looks ill. What do you say?",
+          "answer": "Vous devriez voir un médecin.",
+          "options": [
+            "Tu devrais voir un médecin.",
+            "Vous devriez voir un médecin.",
+            "Il devrait voir un médecin."
+          ],
+          "itemId": "vous-devriez"
+        },
+        {
+          "id": "a2-u10-l3-e26",
+          "type": "match",
+          "prompt": "Match the problem to the advice.",
+          "pairs": {
+            "Je suis fatigué.": "Il faut dormir.",
+            "J'ai mal aux dents.": "Tu devrais voir un dentiste.",
+            "Je tousse beaucoup.": "Il faut arrêter de fumer."
+          },
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "a2-u10-l3-e27",
+          "type": "listenAndChoose",
+          "prompt": "What is the advice?",
+          "french": "Je te conseille de prendre le train.",
+          "answer": "To take the train",
+          "options": [
+            "To take the train",
+            "To leave early",
+            "To take the bus"
+          ],
+          "itemId": "je-te-conseille-de",
+          "audio": "assets/audio/a2/u10/je_te_conseille_de_prendre_le_train.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Il faut",
+            "Un conseil",
+            "Tu devrais",
+            "Vous devriez"
+          ],
+          "answer": "Un conseil",
+          "why": "The others come before a verb.",
+          "itemId": "un-conseil"
+        },
+        {
+          "id": "a2-u10-l3-e29",
+          "type": "multipleChoice",
+          "prompt": "\"Il ne faut pas être en retard.\" What does it mean?",
+          "answer": "You mustn't be late",
+          "options": [
+            "You can be late",
+            "You don't have to hurry",
+            "You mustn't be late"
+          ],
+          "itemId": "il-ne-faut-pas"
+        },
+        {
+          "id": "a2-u10-l3-e30",
+          "type": "listenAndChoose",
+          "prompt": "How is this meeting?",
+          "french": "C'est une réunion très importante.",
+          "answer": "Important",
+          "options": [
+            "Boring",
+            "Long",
+            "Important"
+          ],
+          "itemId": "important",
+          "audio": "assets/audio/a2/u10/cest_une_reunion_tres_importante.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e31",
+          "type": "fillGap",
+          "prompt": "Il ___ écouter le professeur.",
+          "answer": "faut",
+          "options": [
+            "fait",
+            "faut",
+            "dois"
+          ],
+          "itemId": "il-faut"
+        },
+        {
+          "id": "a2-u10-l3-e32",
+          "type": "buildSentence",
+          "english": "You should rest a little. (to a friend)",
+          "tiles": [
+            "peu",
+            "reposer",
+            "tu",
+            "te",
+            "un",
+            "devrais"
+          ],
+          "answer": "Tu devrais te reposer un peu.",
+          "itemId": "tu-devrais"
+        },
+        {
+          "id": "a2-u10-l3-e33",
+          "type": "fixTheMistake",
+          "wrong": "Vous devrais prendre le train.",
+          "answer": "Vous devriez prendre le train.",
+          "options": [
+            "devriez",
+            "devrait",
+            "devrions"
+          ],
+          "why": "With vous: vous devriez.",
+          "itemId": "vous-devriez"
+        },
+        {
+          "id": "a2-u10-l3-e34",
+          "type": "fillGap",
+          "prompt": "Je te conseille ___ avant neuf heures.",
+          "answer": "d'arriver",
+          "options": [
+            "à arriver",
+            "arrivé",
+            "d'arriver"
+          ],
+          "itemId": "je-te-conseille-de"
+        },
+        {
+          "id": "a2-u10-l3-e35",
+          "type": "translate",
+          "english": "There is nobody.",
+          "answer": "Il n'y a personne.",
+          "alsoCorrect": [
+            "Y a personne."
+          ],
+          "itemId": "il-ny-a-personne"
+        },
+        {
+          "id": "a2-u10-l3-e36",
+          "type": "buildSentence",
+          "english": "You mustn't forget your diploma.",
+          "tiles": [
+            "diplôme",
+            "pas",
+            "faut",
+            "votre",
+            "oublier",
+            "ne",
+            "il"
+          ],
+          "answer": "Il ne faut pas oublier votre diplôme.",
+          "itemId": "il-ne-faut-pas"
+        },
+        {
+          "id": "a2-u10-l3-e37",
+          "type": "fixTheMistake",
+          "wrong": "Il faut mangez avant l'examen.",
+          "answer": "Il faut manger avant l'examen.",
+          "options": [
+            "mangé",
+            "mange",
+            "manger"
+          ],
+          "why": "After il faut, the verb stays whole: manger.",
+          "itemId": "il-faut"
+        },
+        {
+          "id": "a2-u10-l3-e38",
+          "type": "fillGap",
+          "prompt": "Il a changé de travail : il ne travaille ___ ici.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "toujours",
+            "encore"
+          ],
+          "itemId": "je-ne-travaille-plus"
+        },
+        {
+          "id": "a2-u10-l3-e39",
+          "type": "buildSentence",
+          "english": "He wants to stop smoking.",
+          "tiles": [
+            "il",
+            "fumer",
+            "arrêter",
+            "veut",
+            "de"
+          ],
+          "answer": "Il veut arrêter de fumer.",
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "a2-u10-l3-e40",
+          "type": "translate",
+          "english": "It's very important.",
+          "answer": "C'est très important.",
+          "itemId": "important"
+        },
+        {
+          "id": "a2-u10-l3-e41",
+          "type": "dictation",
+          "answer": "Merci pour tes conseils.",
+          "itemId": "un-conseil",
+          "audio": "assets/audio/a2/u10/merci_pour_tes_conseils.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu devrais parler avec ton patron.",
+          "itemId": "tu-devrais",
+          "audio": "assets/audio/a2/u10/tu_devrais_parler_avec_ton_patron.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e43",
+          "type": "sayIt",
+          "english": "You have to work. (use il faut)",
+          "answer": "Il faut travailler.",
+          "itemId": "il-faut"
+        },
+        {
+          "id": "a2-u10-l3-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il ne faut pas arriver en retard.",
+          "itemId": "il-ne-faut-pas",
+          "audio": "assets/audio/a2/u10/il_ne_faut_pas_arriver_en_retard.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e45",
+          "type": "sayIt",
+          "english": "I don't work here any more.",
+          "answer": "Je ne travaille plus ici.",
+          "alsoCorrect": [
+            "Je travaille plus ici."
+          ],
+          "itemId": "je-ne-travaille-plus"
+        },
+        {
+          "id": "a2-u10-l3-e46",
+          "type": "sayIt",
+          "english": "Do you have any advice? (to a friend)",
+          "answer": "Tu as un conseil ?",
+          "alsoCorrect": [
+            "Tu as des conseils ?",
+            "Est-ce que tu as un conseil ?"
+          ],
+          "itemId": "un-conseil"
+        },
+        {
+          "id": "a2-u10-l3-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je te conseille de voir un médecin.",
+          "itemId": "je-te-conseille-de",
+          "audio": "assets/audio/a2/u10/je_te_conseille_de_voir_un_medecin.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e48",
+          "type": "sayIt",
+          "english": "You should stay in bed. (polite)",
+          "answer": "Vous devriez rester au lit.",
+          "itemId": "vous-devriez"
+        },
+        {
+          "id": "a2-u10-l3-e49",
+          "type": "sayIt",
+          "english": "A friend is always late. Give two pieces of advice.",
+          "answer": "Tu devrais… et il faut…",
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "a2-u10-l3-e50",
+          "type": "dictation",
+          "answer": "Il n'y a personne à la réunion.",
+          "itemId": "il-ny-a-personne",
+          "audio": "assets/audio/a2/u10/il_ny_a_personne_a_la_reunion.mp3"
+        },
+        {
+          "id": "a2-u10-l3-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Tu devrais arrêter de t'excuser !\" What does your friend do too much?",
+          "answer": "Say sorry",
+          "options": [
+            "Sleep",
+            "Say sorry",
+            "Work"
+          ],
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "a2-u10-l3-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut": "You have to",
+            "Il ne faut pas": "You mustn't",
+            "Tu devrais": "You should",
+            "Un conseil": "A piece of advice",
+            "Il n'y a personne": "There is nobody",
+            "Important": "That matters",
+            "Je ne travaille plus": "I don't work any more",
+            "Vous devriez": "You should (polite)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l4",
+      "title": "The interview",
+      "topic": "Looking for a job",
+      "outcome": "You can look for a job and talk about yourself in an interview.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-annonce",
+          "type": "word",
+          "french": "Une annonce",
+          "english": "A job advert / An ad",
+          "pronunciation": "ewn na-NOHNSS",
+          "audio": "assets/audio/a2/u10/une_annonce.mp3",
+          "note": "For a job, a flat or a used car.",
+          "exampleFrench": "J'ai vu votre annonce sur Internet.",
+          "exampleEnglish": "I saw your advert on the internet."
+        },
+        {
+          "id": "un-cv",
+          "type": "word",
+          "french": "Un CV",
+          "english": "A CV / A résumé",
+          "pronunciation": "uhn say-VAY",
+          "audio": "assets/audio/a2/u10/un_cv.mp3",
+          "note": "You say the two letters.",
+          "exampleFrench": "Voici mon CV.",
+          "exampleEnglish": "Here is my CV."
+        },
+        {
+          "id": "un-entretien",
+          "type": "word",
+          "french": "Un entretien",
+          "english": "A job interview",
+          "pronunciation": "uhn nahn-truh-TYAN",
+          "audio": "assets/audio/a2/u10/un_entretien.mp3",
+          "note": "With a journalist, it is une interview.",
+          "exampleFrench": "J'ai un entretien mardi.",
+          "exampleEnglish": "I have an interview on Tuesday."
+        },
+        {
+          "id": "jai-envoye",
+          "type": "grammar",
+          "french": "J'ai envoyé",
+          "english": "I sent",
+          "verb": "envoyer",
+          "pronunciation": "zhay ahn-vwah-YAY",
+          "audio": "assets/audio/a2/u10/jai_envoye.mp3",
+          "note": "From envoyer: an email, a message, a parcel.",
+          "exampleFrench": "J'ai envoyé mon CV hier.",
+          "exampleEnglish": "I sent my CV yesterday."
+        },
+        {
+          "id": "lexperience",
+          "type": "word",
+          "french": "L'expérience",
+          "english": "Experience",
+          "pronunciation": "lex-pay-RYAHNSS",
+          "audio": "assets/audio/a2/u10/lexperience.mp3",
+          "note": "You \"have\" experience: j'ai deux ans d'expérience.",
+          "exampleFrench": "J'ai trois ans d'expérience.",
+          "exampleEnglish": "I have three years' experience."
+        },
+        {
+          "id": "motive",
+          "type": "word",
+          "french": "Motivé",
+          "english": "Motivated / Keen",
+          "pronunciation": "mo-tee-VAY",
+          "audio": "assets/audio/a2/u10/motive.mp3",
+          "note": "Every interview has this word. A woman writes motivée.",
+          "exampleFrench": "Je suis très motivé.",
+          "exampleEnglish": "I'm very motivated."
+        },
+        {
+          "id": "serieux",
+          "type": "word",
+          "french": "Sérieux",
+          "english": "Serious / Reliable",
+          "pronunciation": "say-RYUH",
+          "audio": "assets/audio/a2/u10/serieux.mp3",
+          "note": "Good news at work: someone you can trust. For an illness, use grave. A woman: sérieuse.",
+          "exampleFrench": "C'est un collègue sérieux.",
+          "exampleEnglish": "He's a reliable colleague."
+        },
+        {
+          "id": "je-gagne",
+          "type": "grammar",
+          "french": "Je gagne",
+          "english": "I earn / I win",
+          "verb": "gagner",
+          "pronunciation": "zhuh GAN-yuh",
+          "audio": "assets/audio/a2/u10/je_gagne.mp3",
+          "note": "Money or a game: gagner is for both.",
+          "exampleFrench": "Je gagne deux mille euros par mois.",
+          "exampleEnglish": "I earn two thousand euros a month."
+        },
+        {
+          "id": "a-mon-avis",
+          "type": "phrase",
+          "french": "À mon avis",
+          "english": "In my opinion",
+          "pronunciation": "ah mohn na-VEE",
+          "audio": "assets/audio/a2/u10/a_mon_avis.mp3",
+          "note": "The s of avis is silent. For a friend: à ton avis ?",
+          "exampleFrench": "À mon avis, c'est un bon travail.",
+          "exampleEnglish": "In my opinion, it's a good job."
+        },
+        {
+          "id": "utile",
+          "type": "word",
+          "french": "Utile",
+          "english": "Useful",
+          "pronunciation": "ew-TEEL",
+          "audio": "assets/audio/a2/u10/utile.mp3",
+          "note": "The opposite is inutile, useless.",
+          "exampleFrench": "Parler français, c'est utile.",
+          "exampleEnglish": "Speaking French is useful."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u10-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut": "You have to",
+            "Un conseil": "A piece of advice",
+            "Important": "That matters",
+            "Le patron": "The boss",
+            "Un métier": "A job, a trade",
+            "Il n'y a personne": "There is nobody"
+          }
+        },
+        {
+          "id": "a2-u10-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the advice?",
+          "french": "Tu devrais arrêter de travailler le soir.",
+          "answer": "To stop working in the evening",
+          "options": [
+            "To sleep in the morning",
+            "To stop working in the evening",
+            "To work in the evening"
+          ],
+          "itemId": "tu-devrais",
+          "audio": "assets/audio/a2/u10/tu_devrais_arreter_de_travailler_le_soir.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il fait arriver à l'heure.",
+          "answer": "Il faut arriver à l'heure.",
+          "options": [
+            "faut",
+            "faux",
+            "fait"
+          ],
+          "why": "You must: il faut. Il fait is for the weather.",
+          "itemId": "il-faut"
+        },
+        {
+          "id": "a2-u10-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Aminata puts on a jacket and says \"J'ai un entretien à dix heures.\" What is it for?",
+          "answer": "A new job",
+          "options": [
+            "A new flat",
+            "A new job",
+            "A new dress"
+          ],
+          "itemId": "un-entretien"
+        },
+        {
+          "id": "a2-u10-l4-e5",
+          "type": "wordCard",
+          "itemId": "une-annonce"
+        },
+        {
+          "id": "a2-u10-l4-e6",
+          "type": "shadowing",
+          "french": "Une annonce",
+          "itemId": "une-annonce",
+          "audio": "assets/audio/a2/u10/une_annonce.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-cv"
+        },
+        {
+          "id": "a2-u10-l4-e8",
+          "type": "wordCard",
+          "itemId": "un-entretien"
+        },
+        {
+          "id": "a2-u10-l4-e9",
+          "type": "shadowing",
+          "french": "Un entretien",
+          "itemId": "un-entretien",
+          "audio": "assets/audio/a2/u10/un_entretien.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e10",
+          "type": "wordCard",
+          "itemId": "jai-envoye"
+        },
+        {
+          "id": "a2-u10-l4-e11",
+          "type": "wordCard",
+          "itemId": "lexperience"
+        },
+        {
+          "id": "a2-u10-l4-e12",
+          "type": "shadowing",
+          "french": "L'expérience",
+          "itemId": "lexperience",
+          "audio": "assets/audio/a2/u10/lexperience.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e13",
+          "type": "wordCard",
+          "itemId": "motive"
+        },
+        {
+          "id": "a2-u10-l4-e14",
+          "type": "wordCard",
+          "itemId": "serieux"
+        },
+        {
+          "id": "a2-u10-l4-e15",
+          "type": "shadowing",
+          "french": "Sérieux",
+          "itemId": "serieux",
+          "audio": "assets/audio/a2/u10/serieux.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e16",
+          "type": "wordCard",
+          "itemId": "je-gagne"
+        },
+        {
+          "id": "a2-u10-l4-e17",
+          "type": "wordCard",
+          "itemId": "a-mon-avis"
+        },
+        {
+          "id": "a2-u10-l4-e18",
+          "type": "shadowing",
+          "french": "À mon avis",
+          "itemId": "a-mon-avis",
+          "audio": "assets/audio/a2/u10/a_mon_avis.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e19",
+          "type": "wordCard",
+          "itemId": "utile"
+        },
+        {
+          "id": "a2-u10-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did she send?",
+          "french": "J'ai envoyé mon CV ce matin.",
+          "answer": "Her CV",
+          "options": [
+            "A photo",
+            "Her diploma",
+            "Her CV"
+          ],
+          "itemId": "jai-envoye",
+          "audio": "assets/audio/a2/u10/jai_envoye_mon_cv_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une annonce": "A job advert",
+            "Un entretien": "A job interview",
+            "L'expérience": "Experience",
+            "Motivé": "Motivated",
+            "Utile": "Useful"
+          }
+        },
+        {
+          "id": "a2-u10-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "It is one or two pages about you, your diplomas and your jobs. What is it?",
+          "answer": "Un CV",
+          "options": [
+            "Un CV",
+            "Un conseil",
+            "Un salaire"
+          ],
+          "itemId": "un-cv"
+        },
+        {
+          "id": "a2-u10-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "How much experience does he have?",
+          "french": "J'ai cinq ans d'expérience.",
+          "answer": "Five years",
+          "options": [
+            "Five months",
+            "Five years",
+            "Fifteen years"
+          ],
+          "itemId": "lexperience",
+          "audio": "assets/audio/a2/u10/jai_cinq_ans_dexperience.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You want to say what you think. How do you start?",
+          "answer": "À mon avis…",
+          "options": [
+            "À bientôt…",
+            "À mon avis…",
+            "À la fin…"
+          ],
+          "itemId": "a-mon-avis"
+        },
+        {
+          "id": "a2-u10-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Sérieux": "drôle",
+            "Utile": "inutile",
+            "Je gagne": "je perds"
+          },
+          "itemId": "serieux"
+        },
+        {
+          "id": "a2-u10-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say about the advert?",
+          "french": "J'ai lu votre annonce sur Internet.",
+          "answer": "They read it online",
+          "options": [
+            "They heard it on the radio",
+            "They wrote it",
+            "They read it online"
+          ],
+          "itemId": "une-annonce",
+          "audio": "assets/audio/a2/u10/jai_lu_votre_annonce_sur_internet.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un CV",
+            "Utile",
+            "Motivé",
+            "Sérieux"
+          ],
+          "answer": "Un CV",
+          "why": "The others describe a person or a thing.",
+          "itemId": "motive"
+        },
+        {
+          "id": "a2-u10-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je gagne bien ma vie.\" What does it mean?",
+          "answer": "I earn good money",
+          "options": [
+            "I have a good family",
+            "I earn good money",
+            "I play well"
+          ],
+          "itemId": "je-gagne"
+        },
+        {
+          "id": "a2-u10-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of this course?",
+          "french": "Ce cours est très utile pour mon travail.",
+          "answer": "It's useful",
+          "options": [
+            "It's expensive",
+            "It's useful",
+            "It's boring"
+          ],
+          "itemId": "utile",
+          "audio": "assets/audio/a2/u10/ce_cours_est_tres_utile_pour_mon_travail.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'ai ___ mon CV à trois entreprises.",
+          "answer": "envoyé",
+          "options": [
+            "envoyer",
+            "envoie",
+            "envoyé"
+          ],
+          "itemId": "jai-envoye"
+        },
+        {
+          "id": "a2-u10-l4-e31",
+          "type": "buildSentence",
+          "english": "In my opinion, you should wait. (to a friend)",
+          "tiles": [
+            "tu",
+            "mon",
+            "attendre",
+            "devrais",
+            "avis",
+            "à"
+          ],
+          "answer": "À mon avis, tu devrais attendre.",
+          "alsoCorrect": [
+            "Tu devrais attendre, à mon avis."
+          ],
+          "itemId": "a-mon-avis"
+        },
+        {
+          "id": "a2-u10-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ma sœur est très motivé.",
+          "answer": "Ma sœur est très motivée.",
+          "options": [
+            "motivée",
+            "motivés",
+            "motiver"
+          ],
+          "why": "For a woman, add an e: motivée. It sounds the same.",
+          "itemId": "motive"
+        },
+        {
+          "id": "a2-u10-l4-e33",
+          "type": "fillGap",
+          "prompt": "J'ai un ___ avec la patronne mardi.",
+          "answer": "entretien",
+          "options": [
+            "annonce",
+            "CV",
+            "entretien"
+          ],
+          "itemId": "un-entretien"
+        },
+        {
+          "id": "a2-u10-l4-e34",
+          "type": "translate",
+          "english": "I have two years' experience.",
+          "answer": "J'ai deux ans d'expérience.",
+          "alsoCorrect": [
+            "J'ai 2 ans d'expérience."
+          ],
+          "itemId": "lexperience"
+        },
+        {
+          "id": "a2-u10-l4-e35",
+          "type": "buildSentence",
+          "english": "I'm sending you my CV and my diploma. (polite)",
+          "tiles": [
+            "je",
+            "cV",
+            "mon",
+            "mon",
+            "et",
+            "diplôme",
+            "envoie",
+            "vous"
+          ],
+          "answer": "Je vous envoie mon CV et mon diplôme.",
+          "alsoCorrect": [
+            "Je vous envoie mon diplôme et mon CV."
+          ],
+          "itemId": "un-cv"
+        },
+        {
+          "id": "a2-u10-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'ai vu votre annonces hier.",
+          "answer": "J'ai vu votre annonce hier.",
+          "options": [
+            "annoncer",
+            "annonce",
+            "annoncé"
+          ],
+          "why": "Votre goes with one thing here: annonce, no s.",
+          "itemId": "une-annonce"
+        },
+        {
+          "id": "a2-u10-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il n'est jamais en retard et il travaille bien : il est ___.",
+          "answer": "sérieux",
+          "options": [
+            "sérieux",
+            "au chômage",
+            "utiles"
+          ],
+          "itemId": "serieux"
+        },
+        {
+          "id": "a2-u10-l4-e38",
+          "type": "buildSentence",
+          "english": "I earn more than before.",
+          "tiles": [
+            "gagne",
+            "qu'avant",
+            "plus",
+            "je"
+          ],
+          "answer": "Je gagne plus qu'avant.",
+          "itemId": "je-gagne"
+        },
+        {
+          "id": "a2-u10-l4-e39",
+          "type": "translate",
+          "english": "It's very useful.",
+          "answer": "C'est très utile.",
+          "itemId": "utile"
+        },
+        {
+          "id": "a2-u10-l4-e40",
+          "type": "dictation",
+          "answer": "Je cherche une personne sérieuse et motivée.",
+          "itemId": "serieux",
+          "audio": "assets/audio/a2/u10/je_cherche_une_personne_serieuse_et_motivee.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai vu votre annonce et je suis très motivé.",
+          "itemId": "une-annonce",
+          "audio": "assets/audio/a2/u10/jai_vu_votre_annonce_et_je_suis_tres_motive.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e42",
+          "type": "sayIt",
+          "english": "I sent my CV yesterday.",
+          "answer": "J'ai envoyé mon CV hier.",
+          "alsoCorrect": [
+            "Hier, j'ai envoyé mon CV."
+          ],
+          "itemId": "jai-envoye"
+        },
+        {
+          "id": "a2-u10-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai un entretien dans une grande entreprise.",
+          "itemId": "un-entretien",
+          "audio": "assets/audio/a2/u10/jai_un_entretien_dans_une_grande_entreprise.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e44",
+          "type": "sayIt",
+          "english": "I am motivated and reliable.",
+          "answer": "Je suis motivé et sérieux.",
+          "alsoCorrect": [
+            "Je suis motivée et sérieuse."
+          ],
+          "itemId": "motive"
+        },
+        {
+          "id": "a2-u10-l4-e45",
+          "type": "sayIt",
+          "english": "I have experience.",
+          "answer": "J'ai de l'expérience.",
+          "itemId": "lexperience"
+        },
+        {
+          "id": "a2-u10-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À mon avis, il gagne bien sa vie.",
+          "itemId": "je-gagne",
+          "audio": "assets/audio/a2/u10/a_mon_avis_il_gagne_bien_sa_vie.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e47",
+          "type": "sayIt",
+          "english": "In my opinion, it's useful.",
+          "answer": "À mon avis, c'est utile.",
+          "itemId": "a-mon-avis"
+        },
+        {
+          "id": "a2-u10-l4-e48",
+          "type": "sayIt",
+          "english": "Present yourself in an interview: your studies, your experience, what you are like.",
+          "answer": "J'ai… ans d'expérience. Je suis…",
+          "itemId": "un-cv"
+        },
+        {
+          "id": "a2-u10-l4-e49",
+          "type": "dictation",
+          "answer": "C'est utile de parler deux langues.",
+          "itemId": "utile",
+          "audio": "assets/audio/a2/u10/cest_utile_de_parler_deux_langues.mp3"
+        },
+        {
+          "id": "a2-u10-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Quel est votre plus beau souvenir au travail ?\" Where do you hear this?",
+          "answer": "At a job interview",
+          "options": [
+            "At a job interview",
+            "At the doctor's",
+            "At the station"
+          ],
+          "itemId": "un-entretien"
+        },
+        {
+          "id": "a2-u10-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une annonce": "A job advert",
+            "Un entretien": "A job interview",
+            "J'ai envoyé": "I sent",
+            "L'expérience": "Experience",
+            "Motivé": "Motivated",
+            "Sérieux": "Serious, reliable",
+            "Je gagne": "I earn",
+            "À mon avis": "In my opinion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l5",
+      "title": "A friend needs advice",
+      "outcome": "You can talk about work and studies, and give a friend good advice.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u10-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un collègue": "A colleague",
+            "Le patron": "The boss",
+            "Un bureau": "An office",
+            "Une réunion": "A meeting",
+            "Un salaire": "A salary",
+            "Un métier": "A job, a trade",
+            "Un stage": "An internship",
+            "Une entreprise": "A company"
+          }
+        },
+        {
+          "id": "a2-u10-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Hugo looks sad. What does he say?",
+          "french": "Mon travail ne me plaît plus.",
+          "answer": "He doesn't like his job any more",
+          "options": [
+            "He has no job",
+            "He doesn't like his job any more",
+            "He has a new job"
+          ],
+          "itemId": "je-ne-travaille-plus",
+          "audio": "assets/audio/a2/u10/mon_travail_ne_me_plait_plus.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e3",
+          "type": "buildSentence",
+          "english": "In my opinion, you should look for another job. (to a friend)",
+          "tiles": [
+            "devrais",
+            "tu",
+            "à",
+            "mon",
+            "chercher",
+            "avis",
+            "autre",
+            "travail",
+            "un"
+          ],
+          "answer": "À mon avis, tu devrais chercher un autre travail.",
+          "alsoCorrect": [
+            "Tu devrais chercher un autre travail, à mon avis."
+          ],
+          "itemId": "a-mon-avis"
+        },
+        {
+          "id": "a2-u10-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Tu devrait parler avec ton patron.",
+          "answer": "Tu devrais parler avec ton patron.",
+          "options": [
+            "devrais",
+            "devriez",
+            "devrions"
+          ],
+          "why": "With tu, the ending is -ais: tu devrais.",
+          "itemId": "tu-devrais"
+        },
+        {
+          "id": "a2-u10-l5-e5",
+          "type": "fillGap",
+          "prompt": "Je te ___ de prendre des vacances.",
+          "answer": "conseille",
+          "options": [
+            "devrais",
+            "conseil",
+            "conseille"
+          ],
+          "itemId": "je-te-conseille-de"
+        },
+        {
+          "id": "a2-u10-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Hugo says \"Oui, mais il n'y a personne pour m'aider.\" What is his problem?",
+          "answer": "Nobody helps him",
+          "options": [
+            "Nobody helps him",
+            "He has no time",
+            "He has no money"
+          ],
+          "itemId": "il-ny-a-personne"
+        },
+        {
+          "id": "a2-u10-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "L'université": "University",
+            "Un cours": "A class",
+            "Les devoirs": "Homework",
+            "Un examen": "An exam",
+            "Une note": "A mark",
+            "Un diplôme": "A degree",
+            "Expliquer": "To explain"
+          }
+        },
+        {
+          "id": "a2-u10-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What is Hugo's news about his sister?",
+          "french": "Ma sœur a réussi son examen !",
+          "answer": "She passed",
+          "options": [
+            "She passed",
+            "She failed",
+            "She is studying"
+          ],
+          "itemId": "jai-reussi",
+          "audio": "assets/audio/a2/u10/ma_soeur_a_reussi_son_examen.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e9",
+          "type": "fillGap",
+          "prompt": "Elle ___ la médecine à Dakar.",
+          "answer": "étudie",
+          "options": [
+            "réussit",
+            "étudie",
+            "passe"
+          ],
+          "itemId": "jetudie"
+        },
+        {
+          "id": "a2-u10-l5-e10",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Passer": "un examen",
+            "Faire": "ses devoirs",
+            "Avoir": "une bonne note",
+            "Aller": "à l'université"
+          },
+          "itemId": "je-passe-un-examen"
+        },
+        {
+          "id": "a2-u10-l5-e11",
+          "type": "buildSentence",
+          "english": "You have to work a lot to have a degree.",
+          "tiles": [
+            "travailler",
+            "beaucoup",
+            "un",
+            "faut",
+            "diplôme",
+            "il",
+            "avoir",
+            "pour"
+          ],
+          "answer": "Il faut travailler beaucoup pour avoir un diplôme.",
+          "alsoCorrect": [
+            "Il faut beaucoup travailler pour avoir un diplôme.",
+            "Pour avoir un diplôme, il faut travailler beaucoup.",
+            "Pour avoir un diplôme, il faut beaucoup travailler."
+          ],
+          "itemId": "un-diplome"
+        },
+        {
+          "id": "a2-u10-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Il faut faites tes devoirs.",
+          "answer": "Il faut faire tes devoirs.",
+          "options": [
+            "faire",
+            "fait",
+            "fais"
+          ],
+          "why": "After il faut, the verb stays whole: faire.",
+          "itemId": "il-faut"
+        },
+        {
+          "id": "a2-u10-l5-e13",
+          "type": "translate",
+          "english": "Can you explain? (to a friend)",
+          "answer": "Tu peux expliquer ?",
+          "alsoCorrect": [
+            "Est-ce que tu peux expliquer ?",
+            "Tu peux m'expliquer ?"
+          ],
+          "itemId": "expliquer"
+        },
+        {
+          "id": "a2-u10-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the advert ask for?",
+          "french": "Nous cherchons une personne avec deux ans d'expérience.",
+          "answer": "Two years' experience",
+          "options": [
+            "A car",
+            "A degree",
+            "Two years' experience"
+          ],
+          "itemId": "lexperience",
+          "audio": "assets/audio/a2/u10/nous_cherchons_une_personne_avec_deux_ans_dexperience.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Mon collègue est au chômage.\" What happened to him?",
+          "answer": "He lost his job",
+          "options": [
+            "He lost his job",
+            "He is on holiday",
+            "He got a better job"
+          ],
+          "itemId": "au-chomage"
+        },
+        {
+          "id": "a2-u10-l5-e16",
+          "type": "fillGap",
+          "prompt": "J'ai ___ mon CV hier soir.",
+          "answer": "envoyé",
+          "options": [
+            "envoie",
+            "envoyer",
+            "envoyé"
+          ],
+          "itemId": "jai-envoye"
+        },
+        {
+          "id": "a2-u10-l5-e17",
+          "type": "buildSentence",
+          "english": "You mustn't forget the interview.",
+          "tiles": [
+            "faut",
+            "oublier",
+            "pas",
+            "il",
+            "ne",
+            "l'entretien"
+          ],
+          "answer": "Il ne faut pas oublier l'entretien.",
+          "itemId": "il-ne-faut-pas"
+        },
+        {
+          "id": "a2-u10-l5-e18",
+          "type": "match",
+          "prompt": "Match the problem to the advice.",
+          "pairs": {
+            "Je dors mal.": "Il faut arrêter le café.",
+            "Je gagne peu.": "Tu devrais changer de travail.",
+            "J'ai un entretien.": "Mets une belle veste."
+          },
+          "itemId": "arreter-de"
+        },
+        {
+          "id": "a2-u10-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "C'est une réunion très important.",
+          "answer": "C'est une réunion très importante.",
+          "options": [
+            "importants",
+            "importantes",
+            "importante"
+          ],
+          "why": "Réunion is feminine: importante.",
+          "itemId": "important"
+        },
+        {
+          "id": "a2-u10-l5-e20",
+          "type": "translate",
+          "english": "It's very useful advice.",
+          "answer": "C'est un conseil très utile.",
+          "alsoCorrect": [
+            "C'est très utile, ce conseil."
+          ],
+          "itemId": "utile"
+        },
+        {
+          "id": "a2-u10-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Hugo earn?",
+          "french": "Je gagne mille euros par mois.",
+          "answer": "A thousand a month",
+          "options": [
+            "A hundred a day",
+            "A thousand a month",
+            "Two thousand a month"
+          ],
+          "itemId": "je-gagne",
+          "audio": "assets/audio/a2/u10/je_gagne_mille_euros_par_mois.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e22",
+          "type": "match",
+          "prompt": "Match each thing to where you find it.",
+          "pairs": {
+            "Une annonce": "sur Internet",
+            "Un patron": "au bureau",
+            "Un professeur": "à l'université"
+          },
+          "itemId": "une-annonce"
+        },
+        {
+          "id": "a2-u10-l5-e23",
+          "type": "fillGap",
+          "prompt": "Vous ___ appeler l'entreprise, Madame.",
+          "answer": "devriez",
+          "options": [
+            "devriez",
+            "devrait",
+            "devrais"
+          ],
+          "itemId": "vous-devriez"
+        },
+        {
+          "id": "a2-u10-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un travail",
+            "Un stage",
+            "Un CV",
+            "Un métier"
+          ],
+          "answer": "Un CV",
+          "why": "The others are things you do.",
+          "itemId": "un-cv"
+        },
+        {
+          "id": "a2-u10-l5-e25",
+          "type": "buildSentence",
+          "english": "The company is looking for reliable people.",
+          "tiles": [
+            "des",
+            "gens",
+            "sérieux",
+            "l'entreprise",
+            "cherche"
+          ],
+          "answer": "L'entreprise cherche des gens sérieux.",
+          "itemId": "serieux"
+        },
+        {
+          "id": "a2-u10-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "The new colleague says \"Je suis très motivée.\" What is she like?",
+          "answer": "She really wants to work",
+          "options": [
+            "She is really late",
+            "She really wants to work",
+            "She is really tired"
+          ],
+          "itemId": "motive"
+        },
+        {
+          "id": "a2-u10-l5-e27",
+          "type": "dictation",
+          "answer": "La patronne est responsable de la réunion.",
+          "itemId": "responsable",
+          "audio": "assets/audio/a2/u10/la_patronne_est_responsable_de_la_reunion.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je travaille dans un petit bureau.",
+          "itemId": "un-bureau",
+          "audio": "assets/audio/a2/u10/je_travaille_dans_un_petit_bureau.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e29",
+          "type": "sayIt",
+          "english": "My colleagues are nice.",
+          "answer": "Mes collègues sont sympas.",
+          "alsoCorrect": [
+            "Mes collègues sont gentils."
+          ],
+          "itemId": "un-collegue"
+        },
+        {
+          "id": "a2-u10-l5-e30",
+          "type": "sayIt",
+          "english": "I'm doing an internship.",
+          "answer": "Je fais un stage.",
+          "itemId": "un-stage"
+        },
+        {
+          "id": "a2-u10-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le salaire est bon, mais le métier est difficile.",
+          "itemId": "un-metier",
+          "audio": "assets/audio/a2/u10/le_salaire_est_bon_mais_le_metier_est_difficile.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e32",
+          "type": "sayIt",
+          "english": "I have a class tomorrow.",
+          "answer": "J'ai un cours demain.",
+          "alsoCorrect": [
+            "Demain, j'ai un cours."
+          ],
+          "itemId": "un-cours"
+        },
+        {
+          "id": "a2-u10-l5-e33",
+          "type": "sayIt",
+          "english": "Here is some advice. (one piece)",
+          "answer": "Voici un conseil.",
+          "itemId": "un-conseil"
+        },
+        {
+          "id": "a2-u10-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon entreprise est à côté de l'université.",
+          "itemId": "luniversite",
+          "audio": "assets/audio/a2/u10/mon_entreprise_est_a_cote_de_luniversite.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e35",
+          "type": "sayIt",
+          "english": "I have an interview tomorrow!",
+          "answer": "J'ai un entretien demain !",
+          "alsoCorrect": [
+            "Demain, j'ai un entretien !"
+          ],
+          "itemId": "un-entretien"
+        },
+        {
+          "id": "a2-u10-l5-e36",
+          "type": "sayIt",
+          "english": "Give Hugo your three best pieces of advice.",
+          "answer": "Tu devrais… Il faut… Je te conseille de…",
+          "itemId": "tu-devrais"
+        },
+        {
+          "id": "a2-u10-l5-e37",
+          "type": "dictation",
+          "answer": "Il a eu une bonne note à l'examen.",
+          "itemId": "une-note",
+          "audio": "assets/audio/a2/u10/il_a_eu_une_bonne_note_a_lexamen.mp3"
+        },
+        {
+          "id": "a2-u10-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Hugo smiles at last: \"Merci, tu as raison !\" What does he think?",
+          "answer": "You are right",
+          "options": [
+            "You are funny",
+            "You are right",
+            "You are kind"
+          ],
+          "itemId": "un-conseil"
+        },
+        {
+          "id": "a2-u10-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Il faut": "You have to",
+            "Il ne faut pas": "You mustn't",
+            "Une annonce": "A job advert",
+            "Sérieux": "Serious, reliable",
+            "Utile": "Useful",
+            "Important": "That matters",
+            "Au chômage": "Unemployed",
+            "À mon avis": "In my opinion"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u10-rp",
+    "title": "A friend needs advice",
+    "setting": "A bench in a park at lunchtime. Your friend Hugo hates his job and doesn't know what to do.",
+    "aiRole": "Hugo, a tired friend who says \"yes, but…\" to every idea",
+    "learnerGoal": "Ask what is wrong, give Hugo three pieces of advice, and tell him about your own work or studies.",
+    "openingLine": "Salut… Je suis fatigué. Mon travail ne me plaît plus du tout. Je ne sais pas quoi faire.",
+    "targetPhrases": [
+      "Qu'est-ce qui ne va pas ?",
+      "Tu devrais…",
+      "Il faut…",
+      "À mon avis, …",
+      "Je te conseille de…"
+    ],
+    "maxTurns": 8
+  }
+}

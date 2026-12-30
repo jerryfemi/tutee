@@ -1,0 +1,2976 @@
+{
+  "id": "a2-u01",
+  "level": "A2",
+  "number": 1,
+  "title": "Last weekend",
+  "summary": "Say what you did yesterday and last weekend, and how it was.",
+  "goals": [
+    "Talk about the past with avoir: j'ai mangé, j'ai vu",
+    "Say what you didn't do",
+    "Say when it happened: hier, il y a deux jours",
+    "Tell what you did, step by step",
+    "Say how it was, with c'était"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u01-l1",
+      "title": "I ate, I watched",
+      "topic": "Yesterday",
+      "outcome": "You can say what you did yesterday, with -er verbs.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai-mange",
+          "type": "grammar",
+          "french": "J'ai mangé",
+          "english": "I ate / I have eaten",
+          "verb": "manger",
+          "pronunciation": "zhay mahn-ZHAY",
+          "audio": "assets/audio/a2/u01/jai_mange.mp3",
+          "note": "The past is made of two parts: avoir, then the past form of the verb. For -er verbs, -er becomes -é. It sounds the same.",
+          "exampleFrench": "Hier, j'ai mangé au restaurant.",
+          "exampleEnglish": "Yesterday I ate at a restaurant."
+        },
+        {
+          "id": "jai-travaille",
+          "type": "grammar",
+          "french": "J'ai travaillé",
+          "english": "I worked",
+          "verb": "travailler",
+          "pronunciation": "zhay tra-va-YAY",
+          "audio": "assets/audio/a2/u01/jai_travaille.mp3",
+          "note": "Watch the difference: je travaille is now, j'ai travaillé is over.",
+          "exampleFrench": "J'ai travaillé samedi.",
+          "exampleEnglish": "I worked on Saturday."
+        },
+        {
+          "id": "tu-as-regarde",
+          "type": "grammar",
+          "french": "Tu as regardé",
+          "english": "You watched (to a friend)",
+          "verb": "regarder",
+          "pronunciation": "tew ah ruh-gar-DAY",
+          "audio": "assets/audio/a2/u01/tu_as_regarde.mp3",
+          "note": "Only avoir changes: j'ai, tu as, il a. The past form stays the same.",
+          "exampleFrench": "Tu as regardé le match ?",
+          "exampleEnglish": "Did you watch the match?"
+        },
+        {
+          "id": "il-a-achete",
+          "type": "grammar",
+          "french": "Il a acheté",
+          "english": "He bought",
+          "verb": "acheter",
+          "pronunciation": "eel ah ash-TAY",
+          "audio": "assets/audio/a2/u01/il_a_achete.mp3",
+          "note": "One French past for two English ones: \"he bought\" and \"he has bought\".",
+          "exampleFrench": "Il a acheté un nouveau téléphone.",
+          "exampleEnglish": "He bought a new phone."
+        },
+        {
+          "id": "nous-avons-danse",
+          "type": "grammar",
+          "french": "Nous avons dansé",
+          "english": "We danced",
+          "verb": "danser",
+          "pronunciation": "noo za-vohn dahn-SAY",
+          "audio": "assets/audio/a2/u01/nous_avons_danse.mp3",
+          "note": "When speaking, on a dansé is more common.",
+          "exampleFrench": "Nous avons dansé toute la nuit.",
+          "exampleEnglish": "We danced all night."
+        },
+        {
+          "id": "elles-ont-joue",
+          "type": "grammar",
+          "french": "Elles ont joué",
+          "english": "They played (only women)",
+          "verb": "jouer",
+          "pronunciation": "el zohn zhoo-AY",
+          "audio": "assets/audio/a2/u01/elles_ont_joue.mp3",
+          "note": "The past form has no extra s here, even for several people: with avoir it doesn't follow the person.",
+          "exampleFrench": "Elles ont joué au foot.",
+          "exampleEnglish": "They played football."
+        },
+        {
+          "id": "hier",
+          "type": "word",
+          "french": "Hier",
+          "english": "Yesterday",
+          "pronunciation": "ee-YEHR",
+          "audio": "assets/audio/a2/u01/hier.mp3",
+          "note": "You do hear the r at the end.",
+          "exampleFrench": "Hier, j'ai travaillé.",
+          "exampleEnglish": "Yesterday I worked."
+        },
+        {
+          "id": "hier-soir",
+          "type": "phrase",
+          "french": "Hier soir",
+          "english": "Last night / Yesterday evening",
+          "pronunciation": "ee-yehr SWAHR",
+          "audio": "assets/audio/a2/u01/hier_soir.mp3",
+          "note": "In the same way: hier matin, yesterday morning.",
+          "exampleFrench": "Hier soir, j'ai regardé un film.",
+          "exampleEnglish": "Last night I watched a film."
+        },
+        {
+          "id": "le-week-end-dernier",
+          "type": "phrase",
+          "french": "Le week-end dernier",
+          "english": "Last weekend",
+          "pronunciation": "luh wee-kend dehr-NYAY",
+          "audio": "assets/audio/a2/u01/le_week_end_dernier.mp3",
+          "note": "You know dernier from lundi dernier.",
+          "exampleFrench": "Le week-end dernier, j'ai joué au foot.",
+          "exampleEnglish": "Last weekend I played football."
+        },
+        {
+          "id": "tu-as-passe",
+          "type": "phrase",
+          "french": "Tu as passé un bon week-end ?",
+          "english": "Did you have a good weekend?",
+          "verb": "passer",
+          "pronunciation": "tew ah pah-say uhn bohn wee-KEND",
+          "audio": "assets/audio/a2/u01/tu_as_passe_un_bon_week_end.mp3",
+          "note": "Passer is \"to spend\" for time. For money, French has another verb, dépenser.",
+          "exampleFrench": "Salut ! Tu as passé un bon week-end ?",
+          "exampleEnglish": "Hi! Did you have a good weekend?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u01-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'apprends": "I'm learning",
+            "Depuis": "Since",
+            "Ensuite": "Then",
+            "Bientôt": "Soon",
+            "Peut-être": "Maybe",
+            "Triste": "Sad"
+          }
+        },
+        {
+          "id": "a2-u01-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he say?",
+          "french": "Désolé, je ne peux pas, je sors ce soir.",
+          "answer": "He has other plans",
+          "options": [
+            "He has other plans",
+            "He feels tired",
+            "He has to work"
+          ],
+          "itemId": "je-ne-peux-pas",
+          "audio": "assets/audio/a2/u01/desole_je_ne_peux_pas_je_sors_ce_soir.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e3",
+          "type": "fillGap",
+          "prompt": "Je ___ jouer de la guitare.",
+          "answer": "sais",
+          "options": [
+            "sais",
+            "savez",
+            "sait"
+          ],
+          "itemId": "je-sais"
+        },
+        {
+          "id": "a2-u01-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Paul says \"Hier, j'ai mangé avec mes parents.\" When was that?",
+          "answer": "Yesterday",
+          "options": [
+            "Today",
+            "Yesterday",
+            "Tomorrow"
+          ],
+          "itemId": "hier"
+        },
+        {
+          "id": "a2-u01-l1-e5",
+          "type": "wordCard",
+          "itemId": "jai-mange"
+        },
+        {
+          "id": "a2-u01-l1-e6",
+          "type": "shadowing",
+          "french": "J'ai mangé",
+          "itemId": "jai-mange",
+          "audio": "assets/audio/a2/u01/jai_mange.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e7",
+          "type": "wordCard",
+          "itemId": "jai-travaille"
+        },
+        {
+          "id": "a2-u01-l1-e8",
+          "type": "wordCard",
+          "itemId": "tu-as-regarde"
+        },
+        {
+          "id": "a2-u01-l1-e9",
+          "type": "wordCard",
+          "itemId": "il-a-achete"
+        },
+        {
+          "id": "a2-u01-l1-e10",
+          "type": "shadowing",
+          "french": "Il a acheté",
+          "itemId": "il-a-achete",
+          "audio": "assets/audio/a2/u01/il_a_achete.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e11",
+          "type": "wordCard",
+          "itemId": "nous-avons-danse"
+        },
+        {
+          "id": "a2-u01-l1-e12",
+          "type": "wordCard",
+          "itemId": "elles-ont-joue"
+        },
+        {
+          "id": "a2-u01-l1-e13",
+          "type": "wordCard",
+          "itemId": "hier"
+        },
+        {
+          "id": "a2-u01-l1-e14",
+          "type": "shadowing",
+          "french": "Hier",
+          "itemId": "hier",
+          "audio": "assets/audio/a2/u01/hier.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e15",
+          "type": "wordCard",
+          "itemId": "hier-soir"
+        },
+        {
+          "id": "a2-u01-l1-e16",
+          "type": "wordCard",
+          "itemId": "le-week-end-dernier"
+        },
+        {
+          "id": "a2-u01-l1-e17",
+          "type": "wordCard",
+          "itemId": "tu-as-passe"
+        },
+        {
+          "id": "a2-u01-l1-e18",
+          "type": "shadowing",
+          "french": "Tu as passé un bon week-end ?",
+          "itemId": "tu-as-passe",
+          "audio": "assets/audio/a2/u01/tu_as_passe_un_bon_week_end.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "Is it now, or is it over?",
+          "french": "J'ai travaillé",
+          "answer": "It's over",
+          "options": [
+            "It's now",
+            "It's over"
+          ],
+          "itemId": "jai-travaille",
+          "audio": "assets/audio/a2/u01/jai_travaille.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'ai mangé": "I ate",
+            "J'ai travaillé": "I worked",
+            "Il a acheté": "He bought",
+            "Nous avons dansé": "We danced",
+            "Elles ont joué": "They played"
+          }
+        },
+        {
+          "id": "a2-u01-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one is about the past?",
+          "answer": "Tu as regardé un film.",
+          "options": [
+            "Tu as regardé un film.",
+            "Tu regardes un film.",
+            "Tu vas regarder un film."
+          ],
+          "itemId": "tu-as-regarde"
+        },
+        {
+          "id": "a2-u01-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "When did it happen?",
+          "french": "Hier soir, nous avons dansé.",
+          "answer": "Last night",
+          "options": [
+            "This morning",
+            "Last weekend",
+            "Last night"
+          ],
+          "itemId": "hier-soir",
+          "audio": "assets/audio/a2/u01/hier_soir_nous_avons_danse.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "Which two parts make the past?",
+          "answer": "Avoir and the past form",
+          "options": [
+            "Avoir and the past form",
+            "Aller and the verb",
+            "Only a new ending"
+          ],
+          "itemId": "jai-mange"
+        },
+        {
+          "id": "a2-u01-l1-e24",
+          "type": "match",
+          "prompt": "Match each word to the rest.",
+          "pairs": {
+            "J'": "ai mangé",
+            "Il": "a mangé",
+            "Nous": "avons mangé",
+            "Vous": "avez mangé",
+            "Ils": "ont mangé"
+          },
+          "itemId": "jai-mange"
+        },
+        {
+          "id": "a2-u01-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does your colleague want to know?",
+          "french": "Tu as passé un bon week-end ?",
+          "answer": "If your weekend was good",
+          "options": [
+            "If your weekend was good",
+            "If you are free this weekend",
+            "If you work at the weekend"
+          ],
+          "itemId": "tu-as-passe",
+          "audio": "assets/audio/a2/u01/tu_as_passe_un_bon_week_end.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "On a joué",
+            "Elle a acheté",
+            "Il a dansé",
+            "Hier"
+          ],
+          "answer": "Hier",
+          "why": "The others say what someone did. Hier says when.",
+          "itemId": "il-a-achete"
+        },
+        {
+          "id": "a2-u01-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "It is Monday. Which days are \"le week-end dernier\"?",
+          "answer": "The two days that have just gone",
+          "options": [
+            "The two days that have just gone",
+            "Last Monday and Tuesday",
+            "The two days to come"
+          ],
+          "itemId": "le-week-end-dernier"
+        },
+        {
+          "id": "a2-u01-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "Who played?",
+          "french": "Elles ont joué au foot.",
+          "answer": "Several women",
+          "options": [
+            "Several women",
+            "We did",
+            "One woman"
+          ],
+          "itemId": "elles-ont-joue",
+          "audio": "assets/audio/a2/u01/elles_ont_joue_au_foot.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e29",
+          "type": "fillGap",
+          "prompt": "Hier, j'ai ___ avec Awa.",
+          "answer": "mangé",
+          "options": [
+            "manger",
+            "mangé",
+            "mange"
+          ],
+          "itemId": "jai-mange"
+        },
+        {
+          "id": "a2-u01-l1-e30",
+          "type": "buildSentence",
+          "english": "Last night, I watched a film.",
+          "tiles": [
+            "j'ai",
+            "un",
+            "hier",
+            "soir",
+            "regardé",
+            "film"
+          ],
+          "answer": "Hier soir, j'ai regardé un film.",
+          "alsoCorrect": [
+            "J'ai regardé un film hier soir."
+          ],
+          "itemId": "hier-soir"
+        },
+        {
+          "id": "a2-u01-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "Nous avons danser samedi.",
+          "answer": "Nous avons dansé samedi.",
+          "options": [
+            "dansé",
+            "dansons",
+            "danse"
+          ],
+          "why": "After avoir, use the past form: dansé, with -é. It sounds the same as danser.",
+          "itemId": "nous-avons-danse"
+        },
+        {
+          "id": "a2-u01-l1-e32",
+          "type": "fillGap",
+          "prompt": "Ma sœur ___ acheté un sac.",
+          "answer": "a",
+          "options": [
+            "ai",
+            "a",
+            "est"
+          ],
+          "itemId": "il-a-achete"
+        },
+        {
+          "id": "a2-u01-l1-e33",
+          "type": "translate",
+          "english": "Yesterday, I worked.",
+          "answer": "Hier, j'ai travaillé.",
+          "alsoCorrect": [
+            "J'ai travaillé hier."
+          ],
+          "itemId": "jai-travaille"
+        },
+        {
+          "id": "a2-u01-l1-e34",
+          "type": "buildSentence",
+          "english": "Did you watch the match, Hugo? (to a friend)",
+          "tiles": [
+            "Hugo",
+            "regardé",
+            "as",
+            "match",
+            "tu",
+            "le"
+          ],
+          "answer": "Tu as regardé le match, Hugo ?",
+          "alsoCorrect": [
+            "Hugo, tu as regardé le match ?"
+          ],
+          "itemId": "tu-as-regarde"
+        },
+        {
+          "id": "a2-u01-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "Mes sœurs a joué au foot.",
+          "answer": "Mes sœurs ont joué au foot.",
+          "options": [
+            "avons",
+            "ai",
+            "ont"
+          ],
+          "why": "Mes sœurs is several people, so avoir is ont.",
+          "itemId": "elles-ont-joue"
+        },
+        {
+          "id": "a2-u01-l1-e36",
+          "type": "fillGap",
+          "prompt": "Le week-end ___, nous avons mangé au restaurant.",
+          "answer": "dernier",
+          "options": [
+            "prochain",
+            "dernière",
+            "dernier"
+          ],
+          "itemId": "le-week-end-dernier"
+        },
+        {
+          "id": "a2-u01-l1-e37",
+          "type": "buildSentence",
+          "english": "He bought a gift for his mother.",
+          "tiles": [
+            "il",
+            "pour",
+            "cadeau",
+            "mère",
+            "acheté",
+            "a",
+            "sa",
+            "un"
+          ],
+          "answer": "Il a acheté un cadeau pour sa mère.",
+          "itemId": "il-a-achete"
+        },
+        {
+          "id": "a2-u01-l1-e38",
+          "type": "translate",
+          "english": "Did you have a good weekend? (to a friend)",
+          "answer": "Tu as passé un bon week-end ?",
+          "alsoCorrect": [
+            "Est-ce que tu as passé un bon week-end ?",
+            "T'as passé un bon week-end ?"
+          ],
+          "itemId": "tu-as-passe"
+        },
+        {
+          "id": "a2-u01-l1-e39",
+          "type": "dictation",
+          "answer": "Hier, nous avons joué au foot.",
+          "itemId": "hier",
+          "audio": "assets/audio/a2/u01/hier_nous_avons_joue_au_foot.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Hier, j'ai mangé au restaurant.",
+          "itemId": "jai-mange",
+          "audio": "assets/audio/a2/u01/hier_jai_mange_au_restaurant.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e41",
+          "type": "sayIt",
+          "english": "I worked on Saturday.",
+          "answer": "J'ai travaillé samedi.",
+          "alsoCorrect": [
+            "Samedi, j'ai travaillé."
+          ],
+          "itemId": "jai-travaille"
+        },
+        {
+          "id": "a2-u01-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu as passé un bon week-end ?",
+          "itemId": "tu-as-passe",
+          "audio": "assets/audio/a2/u01/tu_as_passe_un_bon_week_end.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e43",
+          "type": "sayIt",
+          "english": "Last night, we danced.",
+          "answer": "Hier soir, nous avons dansé.",
+          "alsoCorrect": [
+            "Hier soir, on a dansé.",
+            "Nous avons dansé hier soir."
+          ],
+          "itemId": "nous-avons-danse"
+        },
+        {
+          "id": "a2-u01-l1-e44",
+          "type": "sayIt",
+          "english": "She bought a phone.",
+          "answer": "Elle a acheté un téléphone.",
+          "itemId": "il-a-achete"
+        },
+        {
+          "id": "a2-u01-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elles ont joué au foot le week-end dernier.",
+          "itemId": "elles-ont-joue",
+          "audio": "assets/audio/a2/u01/elles_ont_joue_au_foot_le_week_end_dernier.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e46",
+          "type": "sayIt",
+          "english": "Did you watch the film? (to a friend)",
+          "answer": "Tu as regardé le film ?",
+          "alsoCorrect": [
+            "Est-ce que tu as regardé le film ?"
+          ],
+          "itemId": "tu-as-regarde"
+        },
+        {
+          "id": "a2-u01-l1-e47",
+          "type": "sayIt",
+          "english": "Yesterday, I… (say one thing you did, with an -er verb)",
+          "answer": "Hier, j'ai…",
+          "itemId": "hier"
+        },
+        {
+          "id": "a2-u01-l1-e48",
+          "type": "dictation",
+          "answer": "J'ai travaillé hier soir.",
+          "itemId": "hier-soir",
+          "audio": "assets/audio/a2/u01/jai_travaille_hier_soir.mp3"
+        },
+        {
+          "id": "a2-u01-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "Which one means \"I'm working\"?",
+          "answer": "Je travaille",
+          "options": [
+            "Je vais travailler",
+            "Je travaille",
+            "J'ai travaillé"
+          ],
+          "itemId": "jai-travaille"
+        },
+        {
+          "id": "a2-u01-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai mangé": "I ate",
+            "Tu as regardé": "You watched",
+            "Il a acheté": "He bought",
+            "Nous avons dansé": "We danced",
+            "Elles ont joué": "They played",
+            "Hier": "Yesterday",
+            "Hier soir": "Last night",
+            "Le week-end dernier": "Last weekend"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u01-l2",
+      "title": "I saw, I took",
+      "topic": "What you did",
+      "outcome": "You can use the most common verbs that don't follow the rule.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai-fait",
+          "type": "grammar",
+          "french": "J'ai fait",
+          "english": "I did / I made",
+          "verb": "faire",
+          "pronunciation": "zhay FEH",
+          "audio": "assets/audio/a2/u01/jai_fait.mp3",
+          "note": "Many common verbs have a past form of their own. Learn them with j'ai. Faire gives fait, with a silent t.",
+          "exampleFrench": "J'ai fait les courses.",
+          "exampleEnglish": "I did the shopping."
+        },
+        {
+          "id": "jai-vu",
+          "type": "grammar",
+          "french": "J'ai vu",
+          "english": "I saw",
+          "verb": "voir",
+          "pronunciation": "zhay VEW",
+          "audio": "assets/audio/a2/u01/jai_vu.mp3",
+          "note": "From voir, to see. For a film at the cinema, say j'ai vu; at home, j'ai regardé.",
+          "exampleFrench": "J'ai vu un bon film.",
+          "exampleEnglish": "I saw a good film."
+        },
+        {
+          "id": "jai-pris",
+          "type": "grammar",
+          "french": "J'ai pris",
+          "english": "I took",
+          "verb": "prendre",
+          "pronunciation": "zhay PREE",
+          "audio": "assets/audio/a2/u01/jai_pris.mp3",
+          "note": "From prendre. Appris, learned, and compris, understood, work the same way.",
+          "exampleFrench": "J'ai pris le bus.",
+          "exampleEnglish": "I took the bus."
+        },
+        {
+          "id": "jai-bu",
+          "type": "grammar",
+          "french": "J'ai bu",
+          "english": "I drank",
+          "verb": "boire",
+          "pronunciation": "zhay BEW",
+          "audio": "assets/audio/a2/u01/jai_bu.mp3",
+          "note": "From boire. Many short past forms end in u: vu, bu, lu.",
+          "exampleFrench": "J'ai bu trois cafés !",
+          "exampleEnglish": "I drank three coffees!"
+        },
+        {
+          "id": "jai-lu",
+          "type": "grammar",
+          "french": "J'ai lu",
+          "english": "I read (in the past)",
+          "verb": "lire",
+          "pronunciation": "zhay LEW",
+          "audio": "assets/audio/a2/u01/jai_lu.mp3",
+          "note": "From lire. The present is je lis, the past j'ai lu.",
+          "exampleFrench": "J'ai lu un livre intéressant.",
+          "exampleEnglish": "I read an interesting book."
+        },
+        {
+          "id": "jai-dormi",
+          "type": "grammar",
+          "french": "J'ai dormi",
+          "english": "I slept",
+          "verb": "dormir",
+          "pronunciation": "zhay dor-MEE",
+          "audio": "assets/audio/a2/u01/jai_dormi.mp3",
+          "note": "From dormir, to sleep. Many -ir verbs just lose the r: dormi, fini, sorti.",
+          "exampleFrench": "J'ai dormi dix heures.",
+          "exampleEnglish": "I slept for ten hours."
+        },
+        {
+          "id": "jai-fini",
+          "type": "grammar",
+          "french": "J'ai fini",
+          "english": "I finished / I've finished",
+          "verb": "finir",
+          "pronunciation": "zhay fee-NEE",
+          "audio": "assets/audio/a2/u01/jai_fini.mp3",
+          "note": "From finir. Handy at the table too, when your plate is empty.",
+          "exampleFrench": "J'ai fini mon travail.",
+          "exampleEnglish": "I've finished my work."
+        },
+        {
+          "id": "jai-eu",
+          "type": "grammar",
+          "french": "J'ai eu",
+          "english": "I had / I got",
+          "verb": "avoir",
+          "pronunciation": "zhay EW",
+          "audio": "assets/audio/a2/u01/jai_eu.mp3",
+          "note": "From avoir itself. It is written eu, but it is only one sound: ew.",
+          "exampleFrench": "J'ai eu un problème.",
+          "exampleEnglish": "I had a problem."
+        },
+        {
+          "id": "un-musee",
+          "type": "word",
+          "french": "Un musée",
+          "english": "A museum",
+          "pronunciation": "uhn mew-ZAY",
+          "audio": "assets/audio/a2/u01/un_musee.mp3",
+          "note": "Masculine, even though it ends in -ée.",
+          "exampleFrench": "J'ai vu un musée à Dakar.",
+          "exampleEnglish": "I saw a museum in Dakar."
+        },
+        {
+          "id": "un-concert",
+          "type": "word",
+          "french": "Un concert",
+          "english": "A concert",
+          "pronunciation": "uhn kohn-SEHR",
+          "audio": "assets/audio/a2/u01/un_concert.mp3",
+          "note": "The t is silent.",
+          "exampleFrench": "Nous avons vu un concert.",
+          "exampleEnglish": "We saw a concert."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u01-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai mangé": "I ate",
+            "J'ai travaillé": "I worked",
+            "Hier": "Yesterday",
+            "Hier soir": "Last night",
+            "Il a acheté": "He bought",
+            "Bientôt": "Soon"
+          }
+        },
+        {
+          "id": "a2-u01-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did they do?",
+          "french": "Elles ont joué au foot.",
+          "answer": "They played football",
+          "options": [
+            "They play football",
+            "They played football",
+            "They watched football"
+          ],
+          "itemId": "elles-ont-joue",
+          "audio": "assets/audio/a2/u01/elles_ont_joue_au_foot.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Tu a regardé le match ?",
+          "answer": "Tu as regardé le match ?",
+          "options": [
+            "as",
+            "ai",
+            "es"
+          ],
+          "why": "With tu, avoir is as. You don't hear the s.",
+          "itemId": "tu-as-regarde"
+        },
+        {
+          "id": "a2-u01-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Léa comes out of the cinema and says \"J'ai vu un film génial !\" What did she do?",
+          "answer": "She saw a film",
+          "options": [
+            "She saw a film",
+            "She missed a film",
+            "She made a film"
+          ],
+          "itemId": "jai-vu"
+        },
+        {
+          "id": "a2-u01-l2-e5",
+          "type": "wordCard",
+          "itemId": "jai-fait"
+        },
+        {
+          "id": "a2-u01-l2-e6",
+          "type": "shadowing",
+          "french": "J'ai fait",
+          "itemId": "jai-fait",
+          "audio": "assets/audio/a2/u01/jai_fait.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e7",
+          "type": "wordCard",
+          "itemId": "jai-vu"
+        },
+        {
+          "id": "a2-u01-l2-e8",
+          "type": "wordCard",
+          "itemId": "jai-pris"
+        },
+        {
+          "id": "a2-u01-l2-e9",
+          "type": "wordCard",
+          "itemId": "jai-bu"
+        },
+        {
+          "id": "a2-u01-l2-e10",
+          "type": "shadowing",
+          "french": "J'ai bu",
+          "itemId": "jai-bu",
+          "audio": "assets/audio/a2/u01/jai_bu.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e11",
+          "type": "wordCard",
+          "itemId": "jai-lu"
+        },
+        {
+          "id": "a2-u01-l2-e12",
+          "type": "wordCard",
+          "itemId": "jai-dormi"
+        },
+        {
+          "id": "a2-u01-l2-e13",
+          "type": "wordCard",
+          "itemId": "jai-fini"
+        },
+        {
+          "id": "a2-u01-l2-e14",
+          "type": "shadowing",
+          "french": "J'ai fini",
+          "itemId": "jai-fini",
+          "audio": "assets/audio/a2/u01/jai_fini.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e15",
+          "type": "wordCard",
+          "itemId": "jai-eu"
+        },
+        {
+          "id": "a2-u01-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-musee"
+        },
+        {
+          "id": "a2-u01-l2-e17",
+          "type": "wordCard",
+          "itemId": "un-concert"
+        },
+        {
+          "id": "a2-u01-l2-e18",
+          "type": "shadowing",
+          "french": "Un concert",
+          "itemId": "un-concert",
+          "audio": "assets/audio/a2/u01/un_concert.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What did the person do?",
+          "french": "J'ai pris le bus.",
+          "answer": "Took the bus",
+          "options": [
+            "Lost the bus",
+            "Saw the bus",
+            "Took the bus"
+          ],
+          "itemId": "jai-pris",
+          "audio": "assets/audio/a2/u01/jai_pris_le_bus.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e20",
+          "type": "match",
+          "prompt": "Match each verb to its past form.",
+          "pairs": {
+            "Faire": "fait",
+            "Voir": "vu",
+            "Prendre": "pris",
+            "Boire": "bu",
+            "Finir": "fini"
+          },
+          "itemId": "jai-fait"
+        },
+        {
+          "id": "a2-u01-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "Your plate is empty, and the waiter comes. What do you say?",
+          "answer": "J'ai fini, merci.",
+          "options": [
+            "J'ai lu, merci.",
+            "J'ai dormi, merci.",
+            "J'ai fini, merci."
+          ],
+          "itemId": "jai-fini"
+        },
+        {
+          "id": "a2-u01-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "What did he drink?",
+          "french": "J'ai bu un jus d'orange.",
+          "answer": "Orange juice",
+          "options": [
+            "Orange juice",
+            "Milk",
+            "Water"
+          ],
+          "itemId": "jai-bu",
+          "audio": "assets/audio/a2/u01/jai_bu_un_jus_dorange.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai lu un livre.\" When did Marc read the book?",
+          "answer": "Before now",
+          "options": [
+            "Before now",
+            "He will read it later",
+            "Right now"
+          ],
+          "itemId": "jai-lu"
+        },
+        {
+          "id": "a2-u01-l2-e24",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'ai vu": "I saw",
+            "J'ai lu": "I read",
+            "J'ai dormi": "I slept",
+            "J'ai eu": "I had",
+            "J'ai pris": "I took"
+          }
+        },
+        {
+          "id": "a2-u01-l2-e25",
+          "type": "listenAndChoose",
+          "prompt": "How did the person sleep?",
+          "french": "J'ai très bien dormi.",
+          "answer": "Very well",
+          "options": [
+            "Badly",
+            "Very well",
+            "Very little"
+          ],
+          "itemId": "jai-dormi",
+          "audio": "assets/audio/a2/u01/jai_tres_bien_dormi.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Lu",
+            "Un musée",
+            "Bu",
+            "Vu"
+          ],
+          "answer": "Un musée",
+          "why": "The others are past forms that end in u.",
+          "itemId": "un-musee"
+        },
+        {
+          "id": "a2-u01-l2-e27",
+          "type": "multipleChoice",
+          "prompt": "You want to hear live music. Where do you go?",
+          "answer": "À un concert",
+          "options": [
+            "À un musée",
+            "À la banque",
+            "À un concert"
+          ],
+          "itemId": "un-concert"
+        },
+        {
+          "id": "a2-u01-l2-e28",
+          "type": "listenAndChoose",
+          "prompt": "What happened?",
+          "french": "Désolé, j'ai eu un problème.",
+          "answer": "He had a problem",
+          "options": [
+            "He solved a problem",
+            "He saw a problem",
+            "He had a problem"
+          ],
+          "itemId": "jai-eu",
+          "audio": "assets/audio/a2/u01/desole_jai_eu_un_probleme.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e29",
+          "type": "fillGap",
+          "prompt": "J'ai ___ un film hier soir.",
+          "answer": "vu",
+          "options": [
+            "vu",
+            "vois",
+            "voir"
+          ],
+          "itemId": "jai-vu"
+        },
+        {
+          "id": "a2-u01-l2-e30",
+          "type": "buildSentence",
+          "english": "On Saturday, I did the shopping.",
+          "tiles": [
+            "courses",
+            "samedi",
+            "fait",
+            "les",
+            "j'ai"
+          ],
+          "answer": "Samedi, j'ai fait les courses.",
+          "alsoCorrect": [
+            "J'ai fait les courses samedi."
+          ],
+          "itemId": "jai-fait"
+        },
+        {
+          "id": "a2-u01-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "J'ai prendre le bus.",
+          "answer": "J'ai pris le bus.",
+          "options": [
+            "prenez",
+            "pris",
+            "prends"
+          ],
+          "why": "The past form of prendre is pris.",
+          "itemId": "jai-pris"
+        },
+        {
+          "id": "a2-u01-l2-e32",
+          "type": "fillGap",
+          "prompt": "Tu as ___ un café ce matin ?",
+          "answer": "bu",
+          "options": [
+            "bois",
+            "boire",
+            "bu"
+          ],
+          "itemId": "jai-bu"
+        },
+        {
+          "id": "a2-u01-l2-e33",
+          "type": "translate",
+          "english": "I've finished my work.",
+          "answer": "J'ai fini mon travail.",
+          "alsoCorrect": [
+            "J'ai terminé mon travail."
+          ],
+          "itemId": "jai-fini"
+        },
+        {
+          "id": "a2-u01-l2-e34",
+          "type": "buildSentence",
+          "english": "We saw a concert last weekend.",
+          "tiles": [
+            "un",
+            "concert",
+            "nous",
+            "vu",
+            "dernier",
+            "le",
+            "avons",
+            "week-end"
+          ],
+          "answer": "Nous avons vu un concert le week-end dernier.",
+          "alsoCorrect": [
+            "Le week-end dernier, nous avons vu un concert."
+          ],
+          "itemId": "un-concert"
+        },
+        {
+          "id": "a2-u01-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "J'ai dormir huit heures.",
+          "answer": "J'ai dormi huit heures.",
+          "options": [
+            "dors",
+            "dormi",
+            "dormez"
+          ],
+          "why": "Dormir loses its r in the past: dormi.",
+          "itemId": "jai-dormi"
+        },
+        {
+          "id": "a2-u01-l2-e36",
+          "type": "fillGap",
+          "prompt": "J'ai ___ un livre très intéressant.",
+          "answer": "lu",
+          "options": [
+            "lu",
+            "lire",
+            "lis"
+          ],
+          "itemId": "jai-lu"
+        },
+        {
+          "id": "a2-u01-l2-e37",
+          "type": "buildSentence",
+          "english": "She had a problem with her phone.",
+          "tiles": [
+            "son",
+            "un",
+            "téléphone",
+            "elle",
+            "a",
+            "avec",
+            "eu",
+            "problème"
+          ],
+          "answer": "Elle a eu un problème avec son téléphone.",
+          "itemId": "jai-eu"
+        },
+        {
+          "id": "a2-u01-l2-e38",
+          "type": "translate",
+          "english": "I saw a museum in Paris.",
+          "answer": "J'ai vu un musée à Paris.",
+          "alsoCorrect": [
+            "À Paris, j'ai vu un musée."
+          ],
+          "itemId": "un-musee"
+        },
+        {
+          "id": "a2-u01-l2-e39",
+          "type": "dictation",
+          "answer": "Hier, j'ai vu un musée.",
+          "itemId": "un-musee",
+          "audio": "assets/audio/a2/u01/hier_jai_vu_un_musee.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai fait les courses et j'ai fait la cuisine.",
+          "itemId": "jai-fait",
+          "audio": "assets/audio/a2/u01/jai_fait_les_courses_et_jai_fait_la_cuisine.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e41",
+          "type": "sayIt",
+          "english": "I saw a good film.",
+          "answer": "J'ai vu un bon film.",
+          "itemId": "jai-vu"
+        },
+        {
+          "id": "a2-u01-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai bu un thé et j'ai lu un livre.",
+          "itemId": "jai-lu",
+          "audio": "assets/audio/a2/u01/jai_bu_un_the_et_jai_lu_un_livre.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e43",
+          "type": "sayIt",
+          "english": "I slept well.",
+          "answer": "J'ai bien dormi.",
+          "itemId": "jai-dormi"
+        },
+        {
+          "id": "a2-u01-l2-e44",
+          "type": "sayIt",
+          "english": "I took the bus.",
+          "answer": "J'ai pris le bus.",
+          "itemId": "jai-pris"
+        },
+        {
+          "id": "a2-u01-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous avons vu un concert au musée.",
+          "itemId": "un-musee",
+          "audio": "assets/audio/a2/u01/nous_avons_vu_un_concert_au_musee.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e46",
+          "type": "sayIt",
+          "english": "I've finished!",
+          "answer": "J'ai fini !",
+          "alsoCorrect": [
+            "J'ai terminé !"
+          ],
+          "itemId": "jai-fini"
+        },
+        {
+          "id": "a2-u01-l2-e47",
+          "type": "sayIt",
+          "english": "Last weekend, I… (say two things you did)",
+          "answer": "Le week-end dernier, j'ai… et j'ai…",
+          "itemId": "jai-fait"
+        },
+        {
+          "id": "a2-u01-l2-e48",
+          "type": "dictation",
+          "answer": "J'ai eu un problème hier.",
+          "itemId": "jai-eu",
+          "audio": "assets/audio/a2/u01/jai_eu_un_probleme_hier.mp3"
+        },
+        {
+          "id": "a2-u01-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai compris !\" What does your friend mean?",
+          "answer": "He understood",
+          "options": [
+            "He understood",
+            "He bought it",
+            "He took it"
+          ],
+          "itemId": "jai-pris"
+        },
+        {
+          "id": "a2-u01-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai fait": "I did",
+            "J'ai vu": "I saw",
+            "J'ai pris": "I took",
+            "J'ai bu": "I drank",
+            "J'ai lu": "I read",
+            "J'ai dormi": "I slept",
+            "J'ai fini": "I finished",
+            "Un concert": "A concert"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u01-l3",
+      "title": "I didn't do anything",
+      "topic": "When it happened",
+      "outcome": "You can say what you didn't do, and how long ago something was.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-nai-pas-dormi",
+          "type": "grammar",
+          "french": "Je n'ai pas dormi",
+          "english": "I didn't sleep",
+          "verb": "dormir",
+          "pronunciation": "zhuh nay pah dor-MEE",
+          "audio": "assets/audio/a2/u01/je_nai_pas_dormi.mp3",
+          "note": "Ne and pas go around avoir, not around the past form.",
+          "exampleFrench": "Je n'ai pas dormi cette nuit.",
+          "exampleEnglish": "I didn't sleep last night."
+        },
+        {
+          "id": "je-nai-rien-fait",
+          "type": "phrase",
+          "french": "Je n'ai rien fait",
+          "english": "I didn't do anything",
+          "verb": "faire",
+          "pronunciation": "zhuh nay ryan FEH",
+          "audio": "assets/audio/a2/u01/je_nai_rien_fait.mp3",
+          "note": "Rien, nothing, takes the place of pas. Alone, it is an answer too: Rien !",
+          "exampleFrench": "Dimanche, je n'ai rien fait.",
+          "exampleEnglish": "On Sunday, I didn't do anything."
+        },
+        {
+          "id": "pas-encore",
+          "type": "phrase",
+          "french": "Pas encore",
+          "english": "Not yet",
+          "pronunciation": "pah zahn-KOR",
+          "audio": "assets/audio/a2/u01/pas_encore.mp3",
+          "note": "In a sentence it goes around avoir too: je n'ai pas encore mangé.",
+          "exampleFrench": "Tu as fini ? Pas encore.",
+          "exampleEnglish": "Have you finished? Not yet."
+        },
+        {
+          "id": "deja",
+          "type": "word",
+          "french": "Déjà",
+          "english": "Already",
+          "pronunciation": "day-ZHAH",
+          "audio": "assets/audio/a2/u01/deja.mp3",
+          "note": "It goes between avoir and the past form. In a question it can mean \"ever\".",
+          "exampleFrench": "J'ai déjà mangé.",
+          "exampleEnglish": "I've already eaten."
+        },
+        {
+          "id": "il-y-a-deux-jours",
+          "type": "phrase",
+          "french": "Il y a deux jours",
+          "english": "Two days ago",
+          "pronunciation": "eel ee ah duh ZHOOR",
+          "audio": "assets/audio/a2/u01/il_y_a_deux_jours.mp3",
+          "note": "The same il y a as \"there is\". Before an amount of time, it means \"ago\".",
+          "exampleFrench": "J'ai vu Marc il y a deux jours.",
+          "exampleEnglish": "I saw Marc two days ago."
+        },
+        {
+          "id": "la-semaine-derniere",
+          "type": "phrase",
+          "french": "La semaine dernière",
+          "english": "Last week",
+          "pronunciation": "la suh-men dehr-NYEHR",
+          "audio": "assets/audio/a2/u01/la_semaine_derniere.mp3",
+          "note": "Semaine is feminine, so it is dernière.",
+          "exampleFrench": "La semaine dernière, j'ai beaucoup travaillé.",
+          "exampleEnglish": "Last week I worked a lot."
+        },
+        {
+          "id": "quest-ce-que-tu-as-fait",
+          "type": "phrase",
+          "french": "Qu'est-ce que tu as fait ?",
+          "english": "What did you do?",
+          "verb": "faire",
+          "pronunciation": "kess kuh tew ah FEH",
+          "audio": "assets/audio/a2/u01/quest_ce_que_tu_as_fait.mp3",
+          "note": "The question everyone asks on Monday. When speaking: T'as fait quoi ?",
+          "exampleFrench": "Qu'est-ce que tu as fait samedi ?",
+          "exampleEnglish": "What did you do on Saturday?"
+        },
+        {
+          "id": "vous-avez-aime",
+          "type": "phrase",
+          "french": "Vous avez aimé ?",
+          "english": "Did you like it? (polite, or several people)",
+          "verb": "aimer",
+          "pronunciation": "voo za-vay zeh-MAY",
+          "audio": "assets/audio/a2/u01/vous_avez_aime.mp3",
+          "note": "What a waiter asks at the end. To a friend: Tu as aimé ?",
+          "exampleFrench": "Le film, vous avez aimé ?",
+          "exampleEnglish": "The film, did you like it?"
+        },
+        {
+          "id": "cette-nuit",
+          "type": "phrase",
+          "french": "Cette nuit",
+          "english": "Last night / Tonight (while you sleep)",
+          "pronunciation": "set NWEE",
+          "audio": "assets/audio/a2/u01/cette_nuit.mp3",
+          "note": "The verb tells you which one: j'ai mal dormi cette nuit is the night that has gone.",
+          "exampleFrench": "J'ai mal dormi cette nuit.",
+          "exampleEnglish": "I slept badly last night."
+        },
+        {
+          "id": "longtemps",
+          "type": "word",
+          "french": "Longtemps",
+          "english": "A long time",
+          "pronunciation": "lohn-TAHN",
+          "audio": "assets/audio/a2/u01/longtemps.mp3",
+          "note": "The g, the p and the s are all silent.",
+          "exampleFrench": "J'ai travaillé longtemps à Lyon.",
+          "exampleEnglish": "I worked in Lyon for a long time."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u01-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai fait": "I did",
+            "J'ai vu": "I saw",
+            "J'ai pris": "I took",
+            "J'ai fini": "I finished",
+            "J'ai bu": "I drank",
+            "Un musée": "A museum"
+          }
+        },
+        {
+          "id": "a2-u01-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did she do on Sunday?",
+          "french": "Dimanche, j'ai lu un livre.",
+          "answer": "She read",
+          "options": [
+            "She worked",
+            "She slept",
+            "She read"
+          ],
+          "itemId": "jai-lu",
+          "audio": "assets/audio/a2/u01/dimanche_jai_lu_un_livre.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e3",
+          "type": "fillGap",
+          "prompt": "Nous ___ dansé toute la nuit.",
+          "answer": "avons",
+          "options": [
+            "sommes",
+            "avons",
+            "allons"
+          ],
+          "itemId": "nous-avons-danse"
+        },
+        {
+          "id": "a2-u01-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Hugo looks very tired. \"Je n'ai pas dormi.\" What is wrong?",
+          "answer": "He didn't sleep",
+          "options": [
+            "He slept too much",
+            "He isn't hungry",
+            "He didn't sleep"
+          ],
+          "itemId": "je-nai-pas-dormi"
+        },
+        {
+          "id": "a2-u01-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-nai-pas-dormi"
+        },
+        {
+          "id": "a2-u01-l3-e6",
+          "type": "shadowing",
+          "french": "Je n'ai pas dormi",
+          "itemId": "je-nai-pas-dormi",
+          "audio": "assets/audio/a2/u01/je_nai_pas_dormi.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e7",
+          "type": "wordCard",
+          "itemId": "je-nai-rien-fait"
+        },
+        {
+          "id": "a2-u01-l3-e8",
+          "type": "wordCard",
+          "itemId": "pas-encore"
+        },
+        {
+          "id": "a2-u01-l3-e9",
+          "type": "wordCard",
+          "itemId": "deja"
+        },
+        {
+          "id": "a2-u01-l3-e10",
+          "type": "shadowing",
+          "french": "Déjà",
+          "itemId": "deja",
+          "audio": "assets/audio/a2/u01/deja.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e11",
+          "type": "wordCard",
+          "itemId": "il-y-a-deux-jours"
+        },
+        {
+          "id": "a2-u01-l3-e12",
+          "type": "wordCard",
+          "itemId": "la-semaine-derniere"
+        },
+        {
+          "id": "a2-u01-l3-e13",
+          "type": "wordCard",
+          "itemId": "quest-ce-que-tu-as-fait"
+        },
+        {
+          "id": "a2-u01-l3-e14",
+          "type": "shadowing",
+          "french": "Qu'est-ce que tu as fait ?",
+          "itemId": "quest-ce-que-tu-as-fait",
+          "audio": "assets/audio/a2/u01/quest_ce_que_tu_as_fait.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e15",
+          "type": "wordCard",
+          "itemId": "vous-avez-aime"
+        },
+        {
+          "id": "a2-u01-l3-e16",
+          "type": "wordCard",
+          "itemId": "cette-nuit"
+        },
+        {
+          "id": "a2-u01-l3-e17",
+          "type": "wordCard",
+          "itemId": "longtemps"
+        },
+        {
+          "id": "a2-u01-l3-e18",
+          "type": "shadowing",
+          "french": "Longtemps",
+          "itemId": "longtemps",
+          "audio": "assets/audio/a2/u01/longtemps.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "Has the person eaten?",
+          "french": "Pas encore",
+          "answer": "Not yet",
+          "options": [
+            "Yes, already",
+            "Never",
+            "Not yet"
+          ],
+          "itemId": "pas-encore",
+          "audio": "assets/audio/a2/u01/pas_encore.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Déjà": "Already",
+            "Pas encore": "Not yet",
+            "Longtemps": "A long time",
+            "La semaine dernière": "Last week",
+            "Il y a deux jours": "Two days ago"
+          }
+        },
+        {
+          "id": "a2-u01-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "Today is Friday. \"Il y a deux jours\" was which day?",
+          "answer": "Wednesday",
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Sunday"
+          ],
+          "itemId": "il-y-a-deux-jours"
+        },
+        {
+          "id": "a2-u01-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "What did he do on Sunday?",
+          "french": "Dimanche, je n'ai rien fait.",
+          "answer": "Nothing",
+          "options": [
+            "Nothing",
+            "Everything",
+            "The shopping"
+          ],
+          "itemId": "je-nai-rien-fait",
+          "audio": "assets/audio/a2/u01/dimanche_je_nai_rien_fait.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Je n'ai pas mangé.",
+          "options": [
+            "Je ne pas ai mangé.",
+            "Je n'ai pas mangé.",
+            "Je n'ai mangé pas."
+          ],
+          "itemId": "je-nai-pas-dormi"
+        },
+        {
+          "id": "a2-u01-l3-e24",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Tu as déjà mangé ?": "Non, pas encore.",
+            "Vous avez aimé ?": "Oui, beaucoup !",
+            "Qu'est-ce que tu as fait ?": "J'ai vu un film."
+          },
+          "itemId": "vous-avez-aime"
+        },
+        {
+          "id": "a2-u01-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the person ask?",
+          "french": "Qu'est-ce que tu as fait hier ?",
+          "answer": "What you did",
+          "options": [
+            "What you are doing",
+            "What you like",
+            "What you did"
+          ],
+          "itemId": "quest-ce-que-tu-as-fait",
+          "audio": "assets/audio/a2/u01/quest_ce_que_tu_as_fait_hier.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Il y a un mois",
+            "Longtemps",
+            "La semaine dernière",
+            "Hier"
+          ],
+          "answer": "Longtemps",
+          "why": "The others say when. Longtemps says how long.",
+          "itemId": "longtemps"
+        },
+        {
+          "id": "a2-u01-l3-e27",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai bien dormi cette nuit.\" Which night is it?",
+          "answer": "The one that has just gone",
+          "options": [
+            "The one to come",
+            "The one that has just gone"
+          ],
+          "itemId": "cette-nuit"
+        },
+        {
+          "id": "a2-u01-l3-e28",
+          "type": "listenAndChoose",
+          "prompt": "When did they see the concert?",
+          "french": "On a vu un concert la semaine dernière.",
+          "answer": "Last week",
+          "options": [
+            "Last week",
+            "Next week",
+            "Two weeks ago"
+          ],
+          "itemId": "la-semaine-derniere",
+          "audio": "assets/audio/a2/u01/on_a_vu_un_concert_la_semaine_derniere.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e29",
+          "type": "fillGap",
+          "prompt": "Je n'ai ___ travaillé hier.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "non",
+            "ne"
+          ],
+          "itemId": "je-nai-pas-dormi"
+        },
+        {
+          "id": "a2-u01-l3-e30",
+          "type": "buildSentence",
+          "english": "I didn't do anything last night.",
+          "tiles": [
+            "fait",
+            "rien",
+            "n'ai",
+            "hier",
+            "soir",
+            "je"
+          ],
+          "answer": "Hier soir, je n'ai rien fait.",
+          "alsoCorrect": [
+            "Je n'ai rien fait hier soir."
+          ],
+          "itemId": "je-nai-rien-fait"
+        },
+        {
+          "id": "a2-u01-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "J'ai vu Awa il y a deux jour.",
+          "answer": "J'ai vu Awa il y a deux jours.",
+          "options": [
+            "journées",
+            "journée",
+            "jours"
+          ],
+          "why": "After any number bigger than one, jours takes an s.",
+          "itemId": "il-y-a-deux-jours"
+        },
+        {
+          "id": "a2-u01-l3-e32",
+          "type": "fillGap",
+          "prompt": "J'ai ___ vu ce film. Je ne veux pas le regarder.",
+          "answer": "déjà",
+          "options": [
+            "déjà",
+            "longtemps",
+            "rien"
+          ],
+          "itemId": "deja"
+        },
+        {
+          "id": "a2-u01-l3-e33",
+          "type": "translate",
+          "english": "What did you do yesterday? (to a friend)",
+          "answer": "Qu'est-ce que tu as fait hier ?",
+          "alsoCorrect": [
+            "Tu as fait quoi hier ?",
+            "Hier, qu'est-ce que tu as fait ?",
+            "Hier, tu as fait quoi ?",
+            "Qu'as-tu fait hier ?"
+          ],
+          "itemId": "quest-ce-que-tu-as-fait"
+        },
+        {
+          "id": "a2-u01-l3-e34",
+          "type": "buildSentence",
+          "english": "I haven't finished yet.",
+          "tiles": [
+            "pas",
+            "je",
+            "fini",
+            "encore",
+            "n'ai"
+          ],
+          "answer": "Je n'ai pas encore fini.",
+          "itemId": "pas-encore"
+        },
+        {
+          "id": "a2-u01-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "La semaine dernier, j'ai pris le bus.",
+          "answer": "La semaine dernière, j'ai pris le bus.",
+          "options": [
+            "derniers",
+            "dernière",
+            "prochain"
+          ],
+          "why": "Semaine is feminine, so it is dernière.",
+          "itemId": "la-semaine-derniere"
+        },
+        {
+          "id": "a2-u01-l3-e36",
+          "type": "fillGap",
+          "prompt": "J'ai mal dormi cette ___.",
+          "answer": "nuit",
+          "options": [
+            "soir",
+            "nuit",
+            "matin"
+          ],
+          "itemId": "cette-nuit"
+        },
+        {
+          "id": "a2-u01-l3-e37",
+          "type": "buildSentence",
+          "english": "We worked in Montréal for a long time.",
+          "tiles": [
+            "avons",
+            "travaillé",
+            "Montréal",
+            "à",
+            "nous",
+            "longtemps"
+          ],
+          "answer": "Nous avons travaillé longtemps à Montréal.",
+          "alsoCorrect": [
+            "Nous avons longtemps travaillé à Montréal.",
+            "Nous avons travaillé à Montréal longtemps."
+          ],
+          "itemId": "longtemps"
+        },
+        {
+          "id": "a2-u01-l3-e38",
+          "type": "translate",
+          "english": "I haven't eaten.",
+          "answer": "Je n'ai pas mangé.",
+          "alsoCorrect": [
+            "J'ai pas mangé."
+          ],
+          "itemId": "je-nai-pas-dormi"
+        },
+        {
+          "id": "a2-u01-l3-e39",
+          "type": "dictation",
+          "answer": "Vous avez aimé le concert ?",
+          "itemId": "vous-avez-aime",
+          "audio": "assets/audio/a2/u01/vous_avez_aime_le_concert.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qu'est-ce que tu as fait hier soir ?",
+          "itemId": "quest-ce-que-tu-as-fait",
+          "audio": "assets/audio/a2/u01/quest_ce_que_tu_as_fait_hier_soir.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e41",
+          "type": "sayIt",
+          "english": "I didn't do anything.",
+          "answer": "Je n'ai rien fait.",
+          "alsoCorrect": [
+            "J'ai rien fait."
+          ],
+          "itemId": "je-nai-rien-fait"
+        },
+        {
+          "id": "a2-u01-l3-e42",
+          "type": "sayIt",
+          "english": "Not yet.",
+          "answer": "Pas encore.",
+          "itemId": "pas-encore"
+        },
+        {
+          "id": "a2-u01-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai déjà vu ce film.",
+          "itemId": "deja",
+          "audio": "assets/audio/a2/u01/jai_deja_vu_ce_film.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e44",
+          "type": "sayIt",
+          "english": "I saw Paul three days ago.",
+          "answer": "J'ai vu Paul il y a trois jours.",
+          "alsoCorrect": [
+            "Il y a trois jours, j'ai vu Paul."
+          ],
+          "itemId": "il-y-a-deux-jours"
+        },
+        {
+          "id": "a2-u01-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je n'ai pas dormi cette nuit.",
+          "itemId": "cette-nuit",
+          "audio": "assets/audio/a2/u01/je_nai_pas_dormi_cette_nuit.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e46",
+          "type": "sayIt",
+          "english": "Did you like it? (polite)",
+          "answer": "Vous avez aimé ?",
+          "alsoCorrect": [
+            "Est-ce que vous avez aimé ?"
+          ],
+          "itemId": "vous-avez-aime"
+        },
+        {
+          "id": "a2-u01-l3-e47",
+          "type": "sayIt",
+          "english": "Last week, I didn't… (say one thing you didn't do)",
+          "answer": "La semaine dernière, je n'ai pas…",
+          "itemId": "la-semaine-derniere"
+        },
+        {
+          "id": "a2-u01-l3-e48",
+          "type": "dictation",
+          "answer": "Je n'ai rien fait dimanche.",
+          "itemId": "je-nai-rien-fait",
+          "audio": "assets/audio/a2/u01/je_nai_rien_fait_dimanche.mp3"
+        },
+        {
+          "id": "a2-u01-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "Someone asks \"Tu as déjà vu la tour Eiffel ?\" What does it mean?",
+          "answer": "Have you ever seen the Eiffel Tower?",
+          "options": [
+            "Have you ever seen the Eiffel Tower?",
+            "Do you want to see the Eiffel Tower?",
+            "Where is the Eiffel Tower?"
+          ],
+          "itemId": "deja"
+        },
+        {
+          "id": "a2-u01-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Déjà": "Already",
+            "Pas encore": "Not yet",
+            "Longtemps": "A long time",
+            "Cette nuit": "Last night, while you slept",
+            "La semaine dernière": "Last week",
+            "Il y a deux jours": "Two days ago",
+            "Je n'ai rien fait": "I didn't do anything",
+            "Vous avez aimé ?": "Did you like it?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u01-l4",
+      "title": "How was it?",
+      "topic": "Telling a story",
+      "outcome": "You can tell what happened, in order, and say how it was.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "cetait",
+          "type": "phrase",
+          "french": "C'était",
+          "english": "It was",
+          "verb": "être",
+          "pronunciation": "say-TEH",
+          "audio": "assets/audio/a2/u01/cetait.mp3",
+          "note": "C'est is now, c'était is then. Use it for how something was. More of this past comes in Unit 7.",
+          "exampleFrench": "C'était très bon.",
+          "exampleEnglish": "It was very good."
+        },
+        {
+          "id": "genial",
+          "type": "word",
+          "french": "Génial",
+          "english": "Great / Brilliant",
+          "pronunciation": "zhay-NYAL",
+          "audio": "assets/audio/a2/u01/genial.mp3",
+          "note": "What people say all the time for \"great\". With a feminine word, géniale. It sounds the same.",
+          "exampleFrench": "Le concert, c'était génial !",
+          "exampleEnglish": "The concert was great!"
+        },
+        {
+          "id": "ennuyeux",
+          "type": "word",
+          "french": "Ennuyeux",
+          "english": "Boring",
+          "pronunciation": "ahn-nwee-YUH",
+          "audio": "assets/audio/a2/u01/ennuyeux.mp3",
+          "note": "With a feminine word, ennuyeuse. Je m'ennuie means \"I'm bored\".",
+          "exampleFrench": "Ce film est ennuyeux.",
+          "exampleEnglish": "This film is boring."
+        },
+        {
+          "id": "un-repas",
+          "type": "word",
+          "french": "Un repas",
+          "english": "A meal",
+          "pronunciation": "uhn ruh-PAH",
+          "audio": "assets/audio/a2/u01/un_repas.mp3",
+          "note": "It always ends in s, even for one. The s is silent.",
+          "exampleFrench": "Nous avons fait un grand repas.",
+          "exampleEnglish": "We made a big meal."
+        },
+        {
+          "id": "puis",
+          "type": "word",
+          "french": "Puis",
+          "english": "Then",
+          "pronunciation": "pwee",
+          "audio": "assets/audio/a2/u01/puis.mp3",
+          "note": "Like ensuite, but shorter. The s is silent.",
+          "exampleFrench": "J'ai mangé, puis j'ai dormi.",
+          "exampleEnglish": "I ate, then I slept."
+        },
+        {
+          "id": "a-la-fin",
+          "type": "phrase",
+          "french": "À la fin",
+          "english": "At the end",
+          "pronunciation": "ah la FAN",
+          "audio": "assets/audio/a2/u01/a_la_fin.mp3",
+          "note": "For the last part of a film, a day or a story.",
+          "exampleFrench": "À la fin, tout le monde a chanté.",
+          "exampleEnglish": "At the end, everyone sang."
+        },
+        {
+          "id": "tard",
+          "type": "word",
+          "french": "Tard",
+          "english": "Late",
+          "pronunciation": "tar",
+          "audio": "assets/audio/a2/u01/tard.mp3",
+          "note": "Late in the day. For a person who isn't on time, it is en retard.",
+          "exampleFrench": "On a mangé très tard.",
+          "exampleEnglish": "We ate very late."
+        },
+        {
+          "id": "heureusement",
+          "type": "word",
+          "french": "Heureusement",
+          "english": "Luckily",
+          "pronunciation": "uh-ruhz-MAHN",
+          "audio": "assets/audio/a2/u01/heureusement.mp3",
+          "note": "Many words in -ment say how: English has -ly for that.",
+          "exampleFrench": "Heureusement, le magasin était ouvert.",
+          "exampleEnglish": "Luckily, the shop was open."
+        },
+        {
+          "id": "malheureusement",
+          "type": "word",
+          "french": "Malheureusement",
+          "english": "Unfortunately",
+          "pronunciation": "ma-luh-ruhz-MAHN",
+          "audio": "assets/audio/a2/u01/malheureusement.mp3",
+          "note": "It is heureusement with mal, bad, in front.",
+          "exampleFrench": "Malheureusement, j'ai perdu ma clé.",
+          "exampleEnglish": "Unfortunately, I lost my key."
+        },
+        {
+          "id": "raconte",
+          "type": "phrase",
+          "french": "Raconte !",
+          "english": "Tell me all about it!",
+          "verb": "raconter",
+          "pronunciation": "ra-KOHNT",
+          "audio": "assets/audio/a2/u01/raconte.mp3",
+          "note": "The verb is raconter, to tell a story. To someone you say vous to: racontez !",
+          "exampleFrench": "Tu as vu Léa ? Raconte !",
+          "exampleEnglish": "You saw Léa? Tell me all about it!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u01-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Déjà": "Already",
+            "Pas encore": "Not yet",
+            "Longtemps": "A long time",
+            "La semaine dernière": "Last week",
+            "J'ai lu": "I read",
+            "Je n'ai rien fait": "I didn't do anything"
+          }
+        },
+        {
+          "id": "a2-u01-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Has she finished?",
+          "french": "Je n'ai pas encore fini.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "pas-encore",
+          "audio": "assets/audio/a2/u01/je_nai_pas_encore_fini.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je n'ai pas prendre le bus.",
+          "answer": "Je n'ai pas pris le bus.",
+          "options": [
+            "pris",
+            "prends",
+            "prenez"
+          ],
+          "why": "After avoir, use the past form, also with pas: je n'ai pas pris.",
+          "itemId": "jai-pris"
+        },
+        {
+          "id": "a2-u01-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you ask about the party, and Marc smiles. \"C'était génial !\" How was it?",
+          "answer": "Great",
+          "options": [
+            "Great",
+            "Terrible",
+            "Short"
+          ],
+          "itemId": "genial"
+        },
+        {
+          "id": "a2-u01-l4-e5",
+          "type": "wordCard",
+          "itemId": "cetait"
+        },
+        {
+          "id": "a2-u01-l4-e6",
+          "type": "shadowing",
+          "french": "C'était",
+          "itemId": "cetait",
+          "audio": "assets/audio/a2/u01/cetait.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e7",
+          "type": "wordCard",
+          "itemId": "genial"
+        },
+        {
+          "id": "a2-u01-l4-e8",
+          "type": "wordCard",
+          "itemId": "ennuyeux"
+        },
+        {
+          "id": "a2-u01-l4-e9",
+          "type": "wordCard",
+          "itemId": "un-repas"
+        },
+        {
+          "id": "a2-u01-l4-e10",
+          "type": "shadowing",
+          "french": "Un repas",
+          "itemId": "un-repas",
+          "audio": "assets/audio/a2/u01/un_repas.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e11",
+          "type": "wordCard",
+          "itemId": "puis"
+        },
+        {
+          "id": "a2-u01-l4-e12",
+          "type": "wordCard",
+          "itemId": "a-la-fin"
+        },
+        {
+          "id": "a2-u01-l4-e13",
+          "type": "wordCard",
+          "itemId": "tard"
+        },
+        {
+          "id": "a2-u01-l4-e14",
+          "type": "shadowing",
+          "french": "Tard",
+          "itemId": "tard",
+          "audio": "assets/audio/a2/u01/tard.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e15",
+          "type": "wordCard",
+          "itemId": "heureusement"
+        },
+        {
+          "id": "a2-u01-l4-e16",
+          "type": "wordCard",
+          "itemId": "malheureusement"
+        },
+        {
+          "id": "a2-u01-l4-e17",
+          "type": "wordCard",
+          "itemId": "raconte"
+        },
+        {
+          "id": "a2-u01-l4-e18",
+          "type": "shadowing",
+          "french": "Raconte !",
+          "itemId": "raconte",
+          "audio": "assets/audio/a2/u01/raconte.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "How was the film?",
+          "french": "C'était très ennuyeux.",
+          "answer": "Boring",
+          "options": [
+            "Funny",
+            "Boring",
+            "Sad"
+          ],
+          "itemId": "ennuyeux",
+          "audio": "assets/audio/a2/u01/cetait_tres_ennuyeux.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Puis": "Then",
+            "À la fin": "At the end",
+            "Tard": "Late",
+            "Un repas": "A meal",
+            "Heureusement": "Luckily"
+          }
+        },
+        {
+          "id": "a2-u01-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "You talk about yesterday's dinner. Which one is right?",
+          "answer": "C'était très bon.",
+          "options": [
+            "C'était très bon.",
+            "C'est très bon.",
+            "Ça va être très bon."
+          ],
+          "itemId": "cetait"
+        },
+        {
+          "id": "a2-u01-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "Is it good news or bad news?",
+          "french": "Malheureusement, le musée est fermé.",
+          "answer": "Bad news",
+          "options": [
+            "Bad news",
+            "Good news"
+          ],
+          "itemId": "malheureusement",
+          "audio": "assets/audio/a2/u01/malheureusement_le_musee_est_ferme.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "Your friend met someone famous, and you want every detail. What do you say?",
+          "answer": "Raconte !",
+          "options": [
+            "Tournez !",
+            "Bon appétit !",
+            "Raconte !"
+          ],
+          "itemId": "raconte"
+        },
+        {
+          "id": "a2-u01-l4-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Génial": "nul",
+            "Intéressant": "ennuyeux",
+            "Heureusement": "malheureusement"
+          },
+          "itemId": "heureusement"
+        },
+        {
+          "id": "a2-u01-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "What did he do after dinner?",
+          "french": "J'ai mangé, puis j'ai lu un livre.",
+          "answer": "He read",
+          "options": [
+            "He slept",
+            "He cooked",
+            "He read"
+          ],
+          "itemId": "puis",
+          "audio": "assets/audio/a2/u01/jai_mange_puis_jai_lu_un_livre.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e26",
+          "type": "oddOneOut",
+          "options": [
+            "À la fin",
+            "Un repas",
+            "D'abord",
+            "Puis"
+          ],
+          "answer": "Un repas",
+          "why": "The others put a story in order.",
+          "itemId": "a-la-fin"
+        },
+        {
+          "id": "a2-u01-l4-e27",
+          "type": "multipleChoice",
+          "prompt": "It's 1 a.m., and you are still at the party. What do you say?",
+          "answer": "Il est tard !",
+          "options": [
+            "Il est déjà midi !",
+            "Il est tard !",
+            "C'est ennuyeux !"
+          ],
+          "itemId": "tard"
+        },
+        {
+          "id": "a2-u01-l4-e28",
+          "type": "listenAndChoose",
+          "prompt": "What was good?",
+          "french": "Le repas, c'était délicieux.",
+          "answer": "The meal",
+          "options": [
+            "The music",
+            "The film",
+            "The meal"
+          ],
+          "itemId": "un-repas",
+          "audio": "assets/audio/a2/u01/le_repas_cetait_delicieux.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e29",
+          "type": "fillGap",
+          "prompt": "Hier, ___ très intéressant.",
+          "answer": "c'était",
+          "options": [
+            "c'était",
+            "c'est",
+            "il y a"
+          ],
+          "itemId": "cetait"
+        },
+        {
+          "id": "a2-u01-l4-e30",
+          "type": "buildSentence",
+          "english": "First we ate, then we danced. (casual)",
+          "tiles": [
+            "puis",
+            "on",
+            "dansé",
+            "a",
+            "mangé",
+            "a",
+            "on",
+            "d'abord"
+          ],
+          "answer": "D'abord, on a mangé, puis on a dansé.",
+          "itemId": "puis"
+        },
+        {
+          "id": "a2-u01-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "La fête était génial.",
+          "answer": "La fête était géniale.",
+          "options": [
+            "génials",
+            "géniaux",
+            "géniale"
+          ],
+          "why": "Fête is feminine, so the word takes an e: géniale.",
+          "itemId": "genial"
+        },
+        {
+          "id": "a2-u01-l4-e32",
+          "type": "fillGap",
+          "prompt": "___, j'ai eu un problème avec mon téléphone.",
+          "answer": "Malheureusement",
+          "options": [
+            "Malheureusement",
+            "Bravo",
+            "Heureusement"
+          ],
+          "itemId": "malheureusement"
+        },
+        {
+          "id": "a2-u01-l4-e33",
+          "type": "translate",
+          "english": "It was boring.",
+          "answer": "C'était ennuyeux.",
+          "alsoCorrect": [
+            "C'était très ennuyeux."
+          ],
+          "itemId": "ennuyeux"
+        },
+        {
+          "id": "a2-u01-l4-e34",
+          "type": "buildSentence",
+          "english": "We ate very late last night. (casual)",
+          "tiles": [
+            "a",
+            "mangé",
+            "soir",
+            "tard",
+            "hier",
+            "on",
+            "très"
+          ],
+          "answer": "Hier soir, on a mangé très tard.",
+          "alsoCorrect": [
+            "On a mangé très tard hier soir."
+          ],
+          "itemId": "tard"
+        },
+        {
+          "id": "a2-u01-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "C'était un bonne repas.",
+          "answer": "C'était un bon repas.",
+          "options": [
+            "bon",
+            "bien",
+            "bons"
+          ],
+          "why": "Repas is masculine, so it is bon.",
+          "itemId": "un-repas"
+        },
+        {
+          "id": "a2-u01-l4-e36",
+          "type": "fillGap",
+          "prompt": "J'ai perdu ma clé, mais ___, Paul était à la maison.",
+          "answer": "heureusement",
+          "options": [
+            "longtemps",
+            "malheureusement",
+            "heureusement"
+          ],
+          "itemId": "heureusement"
+        },
+        {
+          "id": "a2-u01-l4-e37",
+          "type": "buildSentence",
+          "english": "At the end, everyone sang.",
+          "tiles": [
+            "chanté",
+            "a",
+            "le",
+            "à",
+            "fin",
+            "tout",
+            "la",
+            "monde"
+          ],
+          "answer": "À la fin, tout le monde a chanté.",
+          "alsoCorrect": [
+            "Tout le monde a chanté à la fin."
+          ],
+          "itemId": "a-la-fin"
+        },
+        {
+          "id": "a2-u01-l4-e38",
+          "type": "translate",
+          "english": "It was great!",
+          "answer": "C'était génial !",
+          "itemId": "genial"
+        },
+        {
+          "id": "a2-u01-l4-e39",
+          "type": "dictation",
+          "answer": "C'était un très bon repas.",
+          "itemId": "cetait",
+          "audio": "assets/audio/a2/u01/cetait_un_tres_bon_repas.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le concert, c'était génial !",
+          "itemId": "genial",
+          "audio": "assets/audio/a2/u01/le_concert_cetait_genial.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e41",
+          "type": "sayIt",
+          "english": "It was very good.",
+          "answer": "C'était très bon.",
+          "alsoCorrect": [
+            "C'était très bien."
+          ],
+          "itemId": "cetait"
+        },
+        {
+          "id": "a2-u01-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'abord, j'ai mangé, puis j'ai vu un film.",
+          "itemId": "puis",
+          "audio": "assets/audio/a2/u01/dabord_jai_mange_puis_jai_vu_un_film.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e43",
+          "type": "sayIt",
+          "english": "Unfortunately, it was boring.",
+          "answer": "Malheureusement, c'était ennuyeux.",
+          "itemId": "malheureusement"
+        },
+        {
+          "id": "a2-u01-l4-e44",
+          "type": "sayIt",
+          "english": "Tell me all about it!",
+          "answer": "Raconte !",
+          "itemId": "raconte"
+        },
+        {
+          "id": "a2-u01-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Heureusement, j'ai pris le bus.",
+          "itemId": "heureusement",
+          "audio": "assets/audio/a2/u01/heureusement_jai_pris_le_bus.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e46",
+          "type": "sayIt",
+          "english": "I worked late.",
+          "answer": "J'ai travaillé tard.",
+          "itemId": "tard"
+        },
+        {
+          "id": "a2-u01-l4-e47",
+          "type": "sayIt",
+          "english": "Tell the story of your Saturday: first… then… at the end…",
+          "answer": "D'abord, j'ai… Puis… À la fin…",
+          "itemId": "a-la-fin"
+        },
+        {
+          "id": "a2-u01-l4-e48",
+          "type": "dictation",
+          "answer": "C'était ennuyeux, puis c'était drôle.",
+          "itemId": "ennuyeux",
+          "audio": "assets/audio/a2/u01/cetait_ennuyeux_puis_cetait_drole.mp3"
+        },
+        {
+          "id": "a2-u01-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "Nadia says \"Raconte !\" What does she want?",
+          "answer": "To hear your story",
+          "options": [
+            "To hear your story",
+            "To finish the story",
+            "To tell her story"
+          ],
+          "itemId": "raconte"
+        },
+        {
+          "id": "a2-u01-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "C'était": "It was",
+            "Génial": "Great",
+            "Ennuyeux": "Boring",
+            "Puis": "Then",
+            "À la fin": "At the end",
+            "Tard": "Late",
+            "Heureusement": "Luckily",
+            "Malheureusement": "Unfortunately"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u01-l5",
+      "title": "Monday at the office",
+      "outcome": "You can tell a colleague about your weekend.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u01-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai fait": "I did",
+            "J'ai vu": "I saw",
+            "J'ai pris": "I took",
+            "J'ai bu": "I drank",
+            "J'ai lu": "I read",
+            "J'ai dormi": "I slept",
+            "J'ai fini": "I finished",
+            "J'ai eu": "I had"
+          }
+        },
+        {
+          "id": "a2-u01-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Nadia is making coffee. What does she ask?",
+          "french": "Tu as passé un bon week-end ?",
+          "answer": "How your weekend was",
+          "options": [
+            "If you want a coffee",
+            "What you did yesterday evening",
+            "How your weekend was"
+          ],
+          "itemId": "tu-as-passe",
+          "audio": "assets/audio/a2/u01/tu_as_passe_un_bon_week_end.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e3",
+          "type": "buildSentence",
+          "english": "Yes! On Saturday, I saw a concert.",
+          "tiles": [
+            "un",
+            "oui",
+            "j'ai",
+            "samedi",
+            "concert",
+            "vu"
+          ],
+          "answer": "Oui ! Samedi, j'ai vu un concert.",
+          "itemId": "un-concert"
+        },
+        {
+          "id": "a2-u01-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "J'ai manger avec des amis.",
+          "answer": "J'ai mangé avec des amis.",
+          "options": [
+            "mangé",
+            "mangez",
+            "mange"
+          ],
+          "why": "After avoir, use the past form: mangé.",
+          "itemId": "jai-mange"
+        },
+        {
+          "id": "a2-u01-l5-e5",
+          "type": "fillGap",
+          "prompt": "Qu'est-ce que tu as ___ dimanche ?",
+          "answer": "fait",
+          "options": [
+            "faire",
+            "fais",
+            "fait"
+          ],
+          "itemId": "quest-ce-que-tu-as-fait"
+        },
+        {
+          "id": "a2-u01-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She asks \"C'était comment ?\" What does she want to know?",
+          "answer": "How it was",
+          "options": [
+            "When it was",
+            "How much it was",
+            "How it was"
+          ],
+          "itemId": "cetait"
+        },
+        {
+          "id": "a2-u01-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Hier": "Yesterday",
+            "Hier soir": "Last night",
+            "Le week-end dernier": "Last weekend",
+            "La semaine dernière": "Last week",
+            "Il y a deux jours": "Two days ago",
+            "Déjà": "Already",
+            "Longtemps": "A long time"
+          }
+        },
+        {
+          "id": "a2-u01-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What did Nadia do on Saturday?",
+          "french": "Samedi, j'ai travaillé, malheureusement.",
+          "answer": "She worked",
+          "options": [
+            "She danced",
+            "She worked",
+            "She slept"
+          ],
+          "itemId": "jai-travaille",
+          "audio": "assets/audio/a2/u01/samedi_jai_travaille_malheureusement.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e9",
+          "type": "fillGap",
+          "prompt": "Elle n'a ___ fait dimanche. Elle a dormi.",
+          "answer": "rien",
+          "options": [
+            "rien",
+            "jamais",
+            "pas"
+          ],
+          "itemId": "je-nai-rien-fait"
+        },
+        {
+          "id": "a2-u01-l5-e10",
+          "type": "match",
+          "prompt": "Match each word to the rest.",
+          "pairs": {
+            "Tu": "as regardé",
+            "Il": "a acheté",
+            "Nous": "avons dansé",
+            "Elles": "ont joué"
+          },
+          "itemId": "tu-as-regarde"
+        },
+        {
+          "id": "a2-u01-l5-e11",
+          "type": "buildSentence",
+          "english": "I didn't sleep last night.",
+          "tiles": [
+            "nuit",
+            "cette",
+            "dormi",
+            "je",
+            "pas",
+            "n'ai"
+          ],
+          "answer": "Je n'ai pas dormi cette nuit.",
+          "alsoCorrect": [
+            "Cette nuit, je n'ai pas dormi."
+          ],
+          "itemId": "cette-nuit"
+        },
+        {
+          "id": "a2-u01-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Nous a dansé longtemps.",
+          "answer": "Nous avons dansé longtemps.",
+          "options": [
+            "ont",
+            "avons",
+            "avez"
+          ],
+          "why": "With nous, avoir is avons.",
+          "itemId": "nous-avons-danse"
+        },
+        {
+          "id": "a2-u01-l5-e13",
+          "type": "translate",
+          "english": "Not yet!",
+          "answer": "Pas encore !",
+          "itemId": "pas-encore"
+        },
+        {
+          "id": "a2-u01-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "How was the museum?",
+          "french": "Le musée, c'était génial.",
+          "answer": "Great",
+          "options": [
+            "Boring",
+            "Closed",
+            "Great"
+          ],
+          "itemId": "un-musee",
+          "audio": "assets/audio/a2/u01/le_musee_cetait_genial.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"On a fait un grand repas.\" What did they do?",
+          "answer": "They made a big meal",
+          "options": [
+            "They had a big fight",
+            "They made a big meal",
+            "They took a long walk"
+          ],
+          "itemId": "un-repas"
+        },
+        {
+          "id": "a2-u01-l5-e16",
+          "type": "fillGap",
+          "prompt": "D'abord, j'ai lu un livre, ___ j'ai fait la cuisine.",
+          "answer": "puis",
+          "options": [
+            "hier",
+            "tard",
+            "puis"
+          ],
+          "itemId": "puis"
+        },
+        {
+          "id": "a2-u01-l5-e17",
+          "type": "buildSentence",
+          "english": "Luckily, we didn't eat late. (casual)",
+          "tiles": [
+            "on",
+            "n'a",
+            "heureusement",
+            "mangé",
+            "pas",
+            "tard"
+          ],
+          "answer": "Heureusement, on n'a pas mangé tard.",
+          "itemId": "heureusement"
+        },
+        {
+          "id": "a2-u01-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Génial": "nul",
+            "Intéressant": "ennuyeux",
+            "Déjà": "pas encore",
+            "Tard": "tôt"
+          },
+          "itemId": "ennuyeux"
+        },
+        {
+          "id": "a2-u01-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Elles a joué au foot hier.",
+          "answer": "Elles ont joué au foot hier.",
+          "options": [
+            "ont",
+            "avons",
+            "ai"
+          ],
+          "why": "Elles is several people, so avoir is ont.",
+          "itemId": "elles-ont-joue"
+        },
+        {
+          "id": "a2-u01-l5-e20",
+          "type": "translate",
+          "english": "At the end, it was very funny.",
+          "answer": "À la fin, c'était très drôle.",
+          "itemId": "a-la-fin"
+        },
+        {
+          "id": "a2-u01-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What did Hugo buy?",
+          "french": "Hugo a acheté un vieux livre.",
+          "answer": "An old book",
+          "options": [
+            "A new phone",
+            "An old book",
+            "A new book"
+          ],
+          "itemId": "il-a-achete",
+          "audio": "assets/audio/a2/u01/hugo_a_achete_un_vieux_livre.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e22",
+          "type": "match",
+          "prompt": "Match each question to its answer.",
+          "pairs": {
+            "Vous avez aimé le film ?": "Non, c'était nul.",
+            "Tu as déjà mangé ?": "Pas encore.",
+            "Tu as fait quoi hier ?": "Rien !",
+            "Tu as vu Marc quand ?": "Il y a un mois."
+          },
+          "itemId": "vous-avez-aime"
+        },
+        {
+          "id": "a2-u01-l5-e23",
+          "type": "fillGap",
+          "prompt": "J'ai vu Awa ___ trois jours.",
+          "answer": "il y a",
+          "options": [
+            "dans",
+            "il y a",
+            "depuis"
+          ],
+          "itemId": "il-y-a-deux-jours"
+        },
+        {
+          "id": "a2-u01-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Rien",
+            "Hier soir",
+            "Cette nuit",
+            "La semaine dernière"
+          ],
+          "answer": "Rien",
+          "why": "The others say when.",
+          "itemId": "hier-soir"
+        },
+        {
+          "id": "a2-u01-l5-e25",
+          "type": "buildSentence",
+          "english": "I've already finished my coffee.",
+          "tiles": [
+            "mon",
+            "fini",
+            "café",
+            "déjà",
+            "j'ai"
+          ],
+          "answer": "J'ai déjà fini mon café.",
+          "itemId": "deja"
+        },
+        {
+          "id": "a2-u01-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "Nadia says \"Je n'ai pas compris.\" What happened?",
+          "answer": "She didn't understand",
+          "options": [
+            "She didn't understand",
+            "She didn't take it",
+            "She didn't come"
+          ],
+          "itemId": "jai-pris"
+        },
+        {
+          "id": "a2-u01-l5-e27",
+          "type": "dictation",
+          "answer": "Raconte, c'était comment ?",
+          "itemId": "raconte",
+          "audio": "assets/audio/a2/u01/raconte_cetait_comment.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le week-end dernier, j'ai vu un concert.",
+          "itemId": "le-week-end-dernier",
+          "audio": "assets/audio/a2/u01/le_week_end_dernier_jai_vu_un_concert.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e29",
+          "type": "sayIt",
+          "english": "What did you do on Saturday? (to a friend)",
+          "answer": "Qu'est-ce que tu as fait samedi ?",
+          "alsoCorrect": [
+            "Tu as fait quoi samedi ?"
+          ],
+          "itemId": "quest-ce-que-tu-as-fait"
+        },
+        {
+          "id": "a2-u01-l5-e30",
+          "type": "sayIt",
+          "english": "I took the bus, then I had a problem.",
+          "answer": "J'ai pris le bus, puis j'ai eu un problème.",
+          "itemId": "jai-eu"
+        },
+        {
+          "id": "a2-u01-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai lu un livre et j'ai bu un thé.",
+          "itemId": "jai-lu",
+          "audio": "assets/audio/a2/u01/jai_lu_un_livre_et_jai_bu_un_the.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e32",
+          "type": "sayIt",
+          "english": "I slept a lot.",
+          "answer": "J'ai beaucoup dormi.",
+          "itemId": "jai-dormi"
+        },
+        {
+          "id": "a2-u01-l5-e33",
+          "type": "sayIt",
+          "english": "It was great!",
+          "answer": "C'était génial !",
+          "itemId": "genial"
+        },
+        {
+          "id": "a2-u01-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La semaine dernière, j'ai beaucoup travaillé.",
+          "itemId": "la-semaine-derniere",
+          "audio": "assets/audio/a2/u01/la_semaine_derniere_jai_beaucoup_travaille.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e35",
+          "type": "sayIt",
+          "english": "Unfortunately, I didn't see the film.",
+          "answer": "Malheureusement, je n'ai pas vu le film.",
+          "itemId": "malheureusement"
+        },
+        {
+          "id": "a2-u01-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Nadia about your real weekend, in three sentences.",
+          "answer": "Le week-end dernier, j'ai…",
+          "itemId": "le-week-end-dernier"
+        },
+        {
+          "id": "a2-u01-l5-e37",
+          "type": "dictation",
+          "answer": "Hier soir, j'ai fini tard.",
+          "itemId": "tard",
+          "audio": "assets/audio/a2/u01/hier_soir_jai_fini_tard.mp3"
+        },
+        {
+          "id": "a2-u01-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Nadia has to go back to work. She says \"À plus tard !\" What does it mean?",
+          "answer": "See you later",
+          "options": [
+            "See you tomorrow",
+            "You are late",
+            "See you later"
+          ],
+          "itemId": "tard"
+        },
+        {
+          "id": "a2-u01-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "C'était": "It was",
+            "Puis": "Then",
+            "Un repas": "A meal",
+            "Un musée": "A museum",
+            "Un concert": "A concert",
+            "Ennuyeux": "Boring",
+            "J'ai mangé": "I ate",
+            "Raconte !": "Tell me all about it!"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u01-rp",
+    "title": "Monday morning",
+    "setting": "The office kitchen on Monday morning. A colleague is making coffee and wants to hear about your weekend.",
+    "aiRole": "Nadia, a curious colleague who had a very quiet weekend",
+    "learnerGoal": "Tell Nadia two or three things you did last weekend, say how they were, say one thing you didn't do, and ask about her weekend.",
+    "openingLine": "Salut ! Alors, tu as passé un bon week-end ?",
+    "targetPhrases": [
+      "Samedi, j'ai vu…",
+      "J'ai mangé avec…",
+      "Je n'ai pas travaillé",
+      "C'était génial !",
+      "Et toi, qu'est-ce que tu as fait ?"
+    ],
+    "maxTurns": 8
+  }
+}

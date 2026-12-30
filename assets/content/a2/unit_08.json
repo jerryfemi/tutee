@@ -1,0 +1,2983 @@
+{
+  "id": "a2-u08",
+  "level": "A2",
+  "number": 8,
+  "title": "Clothes",
+  "summary": "Shop for clothes, and say it, them, to him and to her without repeating names.",
+  "goals": [
+    "Name the clothes you wear",
+    "Ask to try something on, and talk about sizes",
+    "Use le, la, les: je la prends",
+    "Use lui and leur: je lui donne un cadeau",
+    "Give your opinion about clothes"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u08-l1",
+      "title": "What are you wearing?",
+      "topic": "Clothes",
+      "outcome": "You can say what you wear and what you put on.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-porte",
+          "type": "grammar",
+          "french": "Je porte",
+          "english": "I'm wearing",
+          "verb": "porter",
+          "pronunciation": "zhuh PORT",
+          "audio": "assets/audio/a2/u08/je_porte.mp3",
+          "note": "From porter, which also means \"to carry\".",
+          "exampleFrench": "Je porte un manteau en hiver.",
+          "exampleEnglish": "I wear a coat in winter."
+        },
+        {
+          "id": "je-mets",
+          "type": "grammar",
+          "french": "Je mets",
+          "english": "I put on",
+          "verb": "mettre",
+          "pronunciation": "zhuh MEH",
+          "audio": "assets/audio/a2/u08/je_mets.mp3",
+          "note": "From mettre, to put. For clothes: to put on. The t and the s are silent.",
+          "exampleFrench": "Je mets une veste, il fait froid.",
+          "exampleEnglish": "I'm putting on a jacket, it's cold."
+        },
+        {
+          "id": "les-vetements",
+          "type": "word",
+          "french": "Les vêtements",
+          "english": "Clothes",
+          "pronunciation": "lay vet-MAHN",
+          "audio": "assets/audio/a2/u08/les_vetements.mp3",
+          "note": "One piece is un vêtement.",
+          "exampleFrench": "Mes vêtements sont dans la valise.",
+          "exampleEnglish": "My clothes are in the suitcase."
+        },
+        {
+          "id": "une-chemise",
+          "type": "word",
+          "french": "Une chemise",
+          "english": "A shirt",
+          "pronunciation": "ewn shuh-MEEZ",
+          "audio": "assets/audio/a2/u08/une_chemise.mp3",
+          "note": "A T-shirt is un tee-shirt.",
+          "exampleFrench": "Il porte une chemise blanche.",
+          "exampleEnglish": "He's wearing a white shirt."
+        },
+        {
+          "id": "un-pantalon",
+          "type": "word",
+          "french": "Un pantalon",
+          "english": "Trousers",
+          "pronunciation": "uhn pahn-ta-LOHN",
+          "audio": "assets/audio/a2/u08/un_pantalon.mp3",
+          "note": "One pair is singular in French: un pantalon.",
+          "exampleFrench": "Ce pantalon est trop long.",
+          "exampleEnglish": "These trousers are too long."
+        },
+        {
+          "id": "une-robe",
+          "type": "word",
+          "french": "Une robe",
+          "english": "A dress",
+          "pronunciation": "ewn ROB",
+          "audio": "assets/audio/a2/u08/une_robe.mp3",
+          "note": "Not a bathrobe: that is un peignoir.",
+          "exampleFrench": "Elle porte une robe rouge.",
+          "exampleEnglish": "She's wearing a red dress."
+        },
+        {
+          "id": "une-veste",
+          "type": "word",
+          "french": "Une veste",
+          "english": "A jacket",
+          "pronunciation": "ewn VEST",
+          "audio": "assets/audio/a2/u08/une_veste.mp3",
+          "note": "Not a vest! A vest is un gilet, or un débardeur.",
+          "exampleFrench": "Où est ma veste ?",
+          "exampleEnglish": "Where is my jacket?"
+        },
+        {
+          "id": "un-manteau",
+          "type": "word",
+          "french": "Un manteau",
+          "english": "A coat",
+          "pronunciation": "uhn mahn-TOH",
+          "audio": "assets/audio/a2/u08/un_manteau.mp3",
+          "note": "Several: des manteaux, with an x you don't hear.",
+          "exampleFrench": "Mets ton manteau, il neige !",
+          "exampleEnglish": "Put your coat on, it's snowing!"
+        },
+        {
+          "id": "des-chaussures",
+          "type": "word",
+          "french": "Des chaussures",
+          "english": "Shoes",
+          "pronunciation": "day shoh-SEWR",
+          "audio": "assets/audio/a2/u08/des_chaussures.mp3",
+          "note": "One shoe is une chaussure.",
+          "exampleFrench": "J'ai acheté des chaussures noires.",
+          "exampleEnglish": "I bought black shoes."
+        },
+        {
+          "id": "un-chapeau",
+          "type": "word",
+          "french": "Un chapeau",
+          "english": "A hat",
+          "pronunciation": "uhn sha-POH",
+          "audio": "assets/audio/a2/u08/un_chapeau.mp3",
+          "note": "In the street, Chapeau ! also means \"Well done!\"",
+          "exampleFrench": "Prends un chapeau, il y a du soleil.",
+          "exampleEnglish": "Take a hat, it's sunny."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u08-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'étais": "I was",
+            "Il y avait": "There was",
+            "Heureux": "Happy",
+            "L'école": "School",
+            "Une histoire": "A story",
+            "Un rêve": "A dream"
+          }
+        },
+        {
+          "id": "a2-u08-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where did he grow up?",
+          "french": "J'ai grandi dans un village.",
+          "answer": "In a village",
+          "options": [
+            "In a town",
+            "By the sea",
+            "In a village"
+          ],
+          "itemId": "jai-grandi",
+          "audio": "assets/audio/a2/u08/jai_grandi_dans_un_village.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e3",
+          "type": "fillGap",
+          "prompt": "Quand j'___ petite, j'avais un chat.",
+          "answer": "étais",
+          "options": [
+            "avais",
+            "étais",
+            "était"
+          ],
+          "itemId": "quand-jetais-petit"
+        },
+        {
+          "id": "a2-u08-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: it's snowing. \"Mets ton manteau !\" says your mother. What does she want?",
+          "answer": "She wants you to put your coat on",
+          "options": [
+            "She wants you to eat",
+            "She wants you to put your coat on",
+            "She wants you to come home"
+          ],
+          "itemId": "un-manteau"
+        },
+        {
+          "id": "a2-u08-l1-e5",
+          "type": "wordCard",
+          "itemId": "je-porte"
+        },
+        {
+          "id": "a2-u08-l1-e6",
+          "type": "shadowing",
+          "french": "Je porte",
+          "itemId": "je-porte",
+          "audio": "assets/audio/a2/u08/je_porte.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e7",
+          "type": "wordCard",
+          "itemId": "je-mets"
+        },
+        {
+          "id": "a2-u08-l1-e8",
+          "type": "shadowing",
+          "french": "Je mets",
+          "itemId": "je-mets",
+          "audio": "assets/audio/a2/u08/je_mets.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e9",
+          "type": "wordCard",
+          "itemId": "les-vetements"
+        },
+        {
+          "id": "a2-u08-l1-e10",
+          "type": "wordCard",
+          "itemId": "une-chemise"
+        },
+        {
+          "id": "a2-u08-l1-e11",
+          "type": "shadowing",
+          "french": "Une chemise",
+          "itemId": "une-chemise",
+          "audio": "assets/audio/a2/u08/une_chemise.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e12",
+          "type": "wordCard",
+          "itemId": "un-pantalon"
+        },
+        {
+          "id": "a2-u08-l1-e13",
+          "type": "wordCard",
+          "itemId": "une-robe"
+        },
+        {
+          "id": "a2-u08-l1-e14",
+          "type": "shadowing",
+          "french": "Une robe",
+          "itemId": "une-robe",
+          "audio": "assets/audio/a2/u08/une_robe.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e15",
+          "type": "wordCard",
+          "itemId": "une-veste"
+        },
+        {
+          "id": "a2-u08-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-manteau"
+        },
+        {
+          "id": "a2-u08-l1-e17",
+          "type": "shadowing",
+          "french": "Un manteau",
+          "itemId": "un-manteau",
+          "audio": "assets/audio/a2/u08/un_manteau.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e18",
+          "type": "wordCard",
+          "itemId": "des-chaussures"
+        },
+        {
+          "id": "a2-u08-l1-e19",
+          "type": "wordCard",
+          "itemId": "un-chapeau"
+        },
+        {
+          "id": "a2-u08-l1-e20",
+          "type": "shadowing",
+          "french": "Un chapeau",
+          "itemId": "un-chapeau",
+          "audio": "assets/audio/a2/u08/un_chapeau.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e21",
+          "type": "listenAndChoose",
+          "prompt": "What is she wearing?",
+          "french": "Aujourd'hui, je porte une robe bleue.",
+          "answer": "A dress",
+          "options": [
+            "A jacket",
+            "A shirt",
+            "A dress"
+          ],
+          "itemId": "une-robe",
+          "audio": "assets/audio/a2/u08/aujourdhui_je_porte_une_robe_bleue.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une chemise": "A shirt",
+            "Un pantalon": "Trousers",
+            "Un manteau": "A coat",
+            "Des chaussures": "Shoes",
+            "Un chapeau": "A hat"
+          }
+        },
+        {
+          "id": "a2-u08-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "What do you put on your feet?",
+          "answer": "Des chaussures",
+          "options": [
+            "Une chemise",
+            "Des chaussures",
+            "Un chapeau"
+          ],
+          "itemId": "des-chaussures"
+        },
+        {
+          "id": "a2-u08-l1-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does he do before he goes out?",
+          "french": "Je mets ma veste et je sors.",
+          "answer": "Puts on his jacket",
+          "options": [
+            "Puts on his shoes",
+            "Puts on his jacket",
+            "Looks for his jacket"
+          ],
+          "itemId": "je-mets",
+          "audio": "assets/audio/a2/u08/je_mets_ma_veste_et_je_sors.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e25",
+          "type": "multipleChoice",
+          "prompt": "It's very sunny. What do you put on your head?",
+          "answer": "Un chapeau",
+          "options": [
+            "Un chapeau",
+            "Un pantalon",
+            "Une veste"
+          ],
+          "itemId": "un-chapeau"
+        },
+        {
+          "id": "a2-u08-l1-e26",
+          "type": "match",
+          "prompt": "Match each one to when you wear it.",
+          "pairs": {
+            "Un manteau": "il fait froid",
+            "Un chapeau": "il y a du soleil",
+            "Une belle robe": "c'est la fête"
+          },
+          "itemId": "une-robe"
+        },
+        {
+          "id": "a2-u08-l1-e27",
+          "type": "listenAndChoose",
+          "prompt": "What did she forget?",
+          "french": "J'ai oublié ma veste au restaurant.",
+          "answer": "Her jacket",
+          "options": [
+            "Her jacket",
+            "Her hat",
+            "Her coat"
+          ],
+          "itemId": "une-veste",
+          "audio": "assets/audio/a2/u08/jai_oublie_ma_veste_au_restaurant.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Une veste",
+            "Les vêtements",
+            "Un pantalon",
+            "Une chemise"
+          ],
+          "answer": "Les vêtements",
+          "why": "The others are each one piece. Les vêtements is all of them.",
+          "itemId": "les-vetements"
+        },
+        {
+          "id": "a2-u08-l1-e29",
+          "type": "multipleChoice",
+          "prompt": "\"Je porte une chemise blanche.\" When is this?",
+          "answer": "Now",
+          "options": [
+            "Now",
+            "Later, maybe"
+          ],
+          "itemId": "je-porte"
+        },
+        {
+          "id": "a2-u08-l1-e30",
+          "type": "listenAndChoose",
+          "prompt": "What is too big?",
+          "french": "Ce pantalon est trop grand.",
+          "answer": "The trousers",
+          "options": [
+            "The shirt",
+            "The trousers",
+            "The coat"
+          ],
+          "itemId": "un-pantalon",
+          "audio": "assets/audio/a2/u08/ce_pantalon_est_trop_grand.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e31",
+          "type": "fillGap",
+          "prompt": "Je ___ mon manteau, il fait froid.",
+          "answer": "mets",
+          "options": [
+            "mets",
+            "met",
+            "mettre"
+          ],
+          "itemId": "je-mets"
+        },
+        {
+          "id": "a2-u08-l1-e32",
+          "type": "buildSentence",
+          "english": "He's wearing a white shirt today.",
+          "tiles": [
+            "blanche",
+            "une",
+            "aujourd'hui",
+            "il",
+            "chemise",
+            "porte"
+          ],
+          "answer": "Il porte une chemise blanche aujourd'hui.",
+          "alsoCorrect": [
+            "Aujourd'hui, il porte une chemise blanche."
+          ],
+          "itemId": "une-chemise"
+        },
+        {
+          "id": "a2-u08-l1-e33",
+          "type": "fixTheMistake",
+          "wrong": "Ma sœur porte un robe noire.",
+          "answer": "Ma sœur porte une robe noire.",
+          "options": [
+            "le",
+            "des",
+            "une"
+          ],
+          "why": "Robe is feminine: une robe.",
+          "itemId": "une-robe"
+        },
+        {
+          "id": "a2-u08-l1-e34",
+          "type": "fillGap",
+          "prompt": "Ces ___ sont trop petites, j'ai mal aux pieds.",
+          "answer": "chaussures",
+          "options": [
+            "chaussures",
+            "chemises",
+            "chapeaux"
+          ],
+          "itemId": "des-chaussures"
+        },
+        {
+          "id": "a2-u08-l1-e35",
+          "type": "translate",
+          "english": "I'm looking for my jacket.",
+          "answer": "Je cherche ma veste.",
+          "itemId": "une-veste"
+        },
+        {
+          "id": "a2-u08-l1-e36",
+          "type": "buildSentence",
+          "english": "My clothes are in the suitcase.",
+          "tiles": [
+            "vêtements",
+            "valise",
+            "sont",
+            "dans",
+            "la",
+            "mes"
+          ],
+          "answer": "Mes vêtements sont dans la valise.",
+          "itemId": "les-vetements"
+        },
+        {
+          "id": "a2-u08-l1-e37",
+          "type": "fixTheMistake",
+          "wrong": "Je porter un pantalon noir.",
+          "answer": "Je porte un pantalon noir.",
+          "options": [
+            "porte",
+            "portez",
+            "portes"
+          ],
+          "why": "With je, the verb ends in -e: je porte.",
+          "itemId": "je-porte"
+        },
+        {
+          "id": "a2-u08-l1-e38",
+          "type": "fillGap",
+          "prompt": "En hiver, je porte un ___.",
+          "answer": "manteau",
+          "options": [
+            "chemise",
+            "manteau",
+            "robe"
+          ],
+          "itemId": "un-manteau"
+        },
+        {
+          "id": "a2-u08-l1-e39",
+          "type": "buildSentence",
+          "english": "These trousers are very expensive.",
+          "tiles": [
+            "très",
+            "cher",
+            "ce",
+            "pantalon",
+            "est"
+          ],
+          "answer": "Ce pantalon est très cher.",
+          "itemId": "un-pantalon"
+        },
+        {
+          "id": "a2-u08-l1-e40",
+          "type": "translate",
+          "english": "I like your hat. (to a friend)",
+          "answer": "J'aime ton chapeau.",
+          "alsoCorrect": [
+            "J'aime bien ton chapeau."
+          ],
+          "itemId": "un-chapeau"
+        },
+        {
+          "id": "a2-u08-l1-e41",
+          "type": "dictation",
+          "answer": "Je mets des chaussures noires.",
+          "itemId": "des-chaussures",
+          "audio": "assets/audio/a2/u08/je_mets_des_chaussures_noires.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je porte un pantalon noir et une chemise blanche.",
+          "itemId": "je-porte",
+          "audio": "assets/audio/a2/u08/je_porte_un_pantalon_noir_et_une_chemise_blanche.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e43",
+          "type": "sayIt",
+          "english": "I'm putting on my coat.",
+          "answer": "Je mets mon manteau.",
+          "itemId": "je-mets"
+        },
+        {
+          "id": "a2-u08-l1-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Où sont mes chaussures ?",
+          "itemId": "des-chaussures",
+          "audio": "assets/audio/a2/u08/ou_sont_mes_chaussures.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e45",
+          "type": "sayIt",
+          "english": "It's a beautiful dress.",
+          "answer": "C'est une belle robe.",
+          "itemId": "une-robe"
+        },
+        {
+          "id": "a2-u08-l1-e46",
+          "type": "sayIt",
+          "english": "I'm wearing a jacket.",
+          "answer": "Je porte une veste.",
+          "itemId": "une-veste"
+        },
+        {
+          "id": "a2-u08-l1-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai lavé tous mes vêtements.",
+          "itemId": "les-vetements",
+          "audio": "assets/audio/a2/u08/jai_lave_tous_mes_vetements.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e48",
+          "type": "sayIt",
+          "english": "I bought a shirt.",
+          "answer": "J'ai acheté une chemise.",
+          "itemId": "une-chemise"
+        },
+        {
+          "id": "a2-u08-l1-e49",
+          "type": "sayIt",
+          "english": "What are you wearing today? Say three things.",
+          "answer": "Je porte…",
+          "itemId": "je-porte"
+        },
+        {
+          "id": "a2-u08-l1-e50",
+          "type": "dictation",
+          "answer": "Elle a un chapeau et un manteau rouge.",
+          "itemId": "un-chapeau",
+          "audio": "assets/audio/a2/u08/elle_a_un_chapeau_et_un_manteau_rouge.mp3"
+        },
+        {
+          "id": "a2-u08-l1-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne sais pas quoi mettre !\" What is the person looking for?",
+          "answer": "Clothes",
+          "options": [
+            "A seat",
+            "Food",
+            "Clothes"
+          ],
+          "itemId": "les-vetements"
+        },
+        {
+          "id": "a2-u08-l1-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Une chemise": "A shirt",
+            "Un pantalon": "Trousers",
+            "Une robe": "A dress",
+            "Une veste": "A jacket",
+            "Un manteau": "A coat",
+            "Des chaussures": "Shoes",
+            "Un chapeau": "A hat",
+            "Je mets": "I put on"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u08-l2",
+      "title": "Can I try it on?",
+      "topic": "In the clothes shop",
+      "outcome": "You can talk about sizes, try something on and say if it fits.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-peux-essayer",
+          "type": "phrase",
+          "french": "Je peux essayer ?",
+          "english": "Can I try it on?",
+          "verb": "essayer",
+          "pronunciation": "zhuh puh eh-say-YAY",
+          "audio": "assets/audio/a2/u08/je_peux_essayer.mp3",
+          "note": "Essayer is \"to try\", for clothes and for everything else.",
+          "exampleFrench": "Je peux essayer cette robe ?",
+          "exampleEnglish": "Can I try on this dress?"
+        },
+        {
+          "id": "la-taille",
+          "type": "word",
+          "french": "La taille",
+          "english": "The size",
+          "pronunciation": "la TIE",
+          "audio": "assets/audio/a2/u08/la_taille.mp3",
+          "note": "For clothes. For shoes, ask for la pointure.",
+          "exampleFrench": "Vous avez ma taille ?",
+          "exampleEnglish": "Do you have my size?"
+        },
+        {
+          "id": "quelle-taille",
+          "type": "phrase",
+          "french": "Vous faites quelle taille ?",
+          "english": "What size are you?",
+          "verb": "faire",
+          "pronunciation": "voo fet kel TIE",
+          "audio": "assets/audio/a2/u08/vous_faites_quelle_taille.mp3",
+          "note": "The answer uses faire too: je fais du quarante.",
+          "exampleFrench": "Vous faites quelle taille ? Du trente-huit ?",
+          "exampleEnglish": "What size are you? A 38?"
+        },
+        {
+          "id": "long",
+          "type": "word",
+          "french": "Long",
+          "english": "Long",
+          "pronunciation": "lohn",
+          "audio": "assets/audio/a2/u08/long.mp3",
+          "note": "With a feminine word: longue, with a hard g.",
+          "exampleFrench": "Ce manteau est trop long.",
+          "exampleEnglish": "This coat is too long."
+        },
+        {
+          "id": "court",
+          "type": "word",
+          "french": "Court",
+          "english": "Short (for a thing)",
+          "pronunciation": "koor",
+          "audio": "assets/audio/a2/u08/court.mp3",
+          "note": "For a person, petit. The t is silent, but you hear it in courte.",
+          "exampleFrench": "La robe est trop courte.",
+          "exampleEnglish": "The dress is too short."
+        },
+        {
+          "id": "joli",
+          "type": "word",
+          "french": "Joli",
+          "english": "Pretty / Nice",
+          "pronunciation": "zhoh-LEE",
+          "audio": "assets/audio/a2/u08/joli.mp3",
+          "note": "For a thing, a place or a child. A little less strong than beau.",
+          "exampleFrench": "C'est un joli chapeau.",
+          "exampleEnglish": "It's a nice hat."
+        },
+        {
+          "id": "ca-me-va",
+          "type": "phrase",
+          "french": "Ça me va ?",
+          "english": "Does it suit me? / Does it fit?",
+          "verb": "aller",
+          "pronunciation": "sah muh VAH",
+          "audio": "assets/audio/a2/u08/ca_me_va.mp3",
+          "note": "To say yes to a friend: Ça te va très bien !",
+          "exampleFrench": "Ce pantalon, ça me va ?",
+          "exampleEnglish": "These trousers, do they suit me?"
+        },
+        {
+          "id": "la-cabine",
+          "type": "word",
+          "french": "La cabine",
+          "english": "The fitting room",
+          "pronunciation": "la ka-BEEN",
+          "audio": "assets/audio/a2/u08/la_cabine.mp3",
+          "note": "Short for cabine d'essayage.",
+          "exampleFrench": "Les cabines sont au fond.",
+          "exampleEnglish": "The fitting rooms are at the back."
+        },
+        {
+          "id": "en-solde",
+          "type": "phrase",
+          "french": "En solde",
+          "english": "On sale (at a lower price)",
+          "pronunciation": "ahn SOLD",
+          "audio": "assets/audio/a2/u08/en_solde.mp3",
+          "note": "In France, les soldes happen twice a year, in winter and in summer.",
+          "exampleFrench": "Cette veste est en solde.",
+          "exampleEnglish": "This jacket is on sale."
+        },
+        {
+          "id": "la-mode",
+          "type": "word",
+          "french": "La mode",
+          "english": "Fashion",
+          "pronunciation": "la MOD",
+          "audio": "assets/audio/a2/u08/la_mode.mp3",
+          "note": "In fashion: à la mode.",
+          "exampleFrench": "Ce chapeau est à la mode.",
+          "exampleEnglish": "This hat is in fashion."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u08-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une robe": "A dress",
+            "Une veste": "A jacket",
+            "Des chaussures": "Shoes",
+            "Un pantalon": "Trousers",
+            "Je mets": "I put on",
+            "Un manteau": "A coat"
+          }
+        },
+        {
+          "id": "a2-u08-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is he wearing?",
+          "french": "Je porte une chemise et un chapeau.",
+          "answer": "A shirt and a hat",
+          "options": [
+            "A coat and a hat",
+            "A shirt and a hat",
+            "A shirt and a jacket"
+          ],
+          "itemId": "une-chemise",
+          "audio": "assets/audio/a2/u08/je_porte_une_chemise_et_un_chapeau.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je porte une chaussures noires.",
+          "answer": "Je porte des chaussures noires.",
+          "options": [
+            "la",
+            "des",
+            "un"
+          ],
+          "why": "Several shoes: des chaussures.",
+          "itemId": "des-chaussures"
+        },
+        {
+          "id": "a2-u08-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you hold a jacket and ask the shop assistant \"Je peux essayer ?\" What do you want?",
+          "answer": "To try it on",
+          "options": [
+            "To give it back",
+            "To pay for it",
+            "To try it on"
+          ],
+          "itemId": "je-peux-essayer"
+        },
+        {
+          "id": "a2-u08-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-peux-essayer"
+        },
+        {
+          "id": "a2-u08-l2-e6",
+          "type": "shadowing",
+          "french": "Je peux essayer ?",
+          "itemId": "je-peux-essayer",
+          "audio": "assets/audio/a2/u08/je_peux_essayer.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e7",
+          "type": "wordCard",
+          "itemId": "la-taille"
+        },
+        {
+          "id": "a2-u08-l2-e8",
+          "type": "wordCard",
+          "itemId": "quelle-taille"
+        },
+        {
+          "id": "a2-u08-l2-e9",
+          "type": "shadowing",
+          "french": "Vous faites quelle taille ?",
+          "itemId": "quelle-taille",
+          "audio": "assets/audio/a2/u08/vous_faites_quelle_taille.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e10",
+          "type": "wordCard",
+          "itemId": "long"
+        },
+        {
+          "id": "a2-u08-l2-e11",
+          "type": "wordCard",
+          "itemId": "court"
+        },
+        {
+          "id": "a2-u08-l2-e12",
+          "type": "shadowing",
+          "french": "Court",
+          "itemId": "court",
+          "audio": "assets/audio/a2/u08/court.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e13",
+          "type": "wordCard",
+          "itemId": "joli"
+        },
+        {
+          "id": "a2-u08-l2-e14",
+          "type": "wordCard",
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l2-e15",
+          "type": "shadowing",
+          "french": "Ça me va ?",
+          "itemId": "ca-me-va",
+          "audio": "assets/audio/a2/u08/ca_me_va.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e16",
+          "type": "wordCard",
+          "itemId": "la-cabine"
+        },
+        {
+          "id": "a2-u08-l2-e17",
+          "type": "wordCard",
+          "itemId": "en-solde"
+        },
+        {
+          "id": "a2-u08-l2-e18",
+          "type": "shadowing",
+          "french": "En solde",
+          "itemId": "en-solde",
+          "audio": "assets/audio/a2/u08/en_solde.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e19",
+          "type": "wordCard",
+          "itemId": "la-mode"
+        },
+        {
+          "id": "a2-u08-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the shop assistant ask?",
+          "french": "Vous faites quelle taille ?",
+          "answer": "Your size",
+          "options": [
+            "Your favourite colour",
+            "Your size",
+            "Your name"
+          ],
+          "itemId": "quelle-taille",
+          "audio": "assets/audio/a2/u08/vous_faites_quelle_taille.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La taille": "The size",
+            "La cabine": "The fitting room",
+            "Court": "Short",
+            "En solde": "On sale",
+            "Je peux essayer ?": "Can I try it on?"
+          }
+        },
+        {
+          "id": "a2-u08-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "The trousers cost 60 euros last week, and now they cost 30. Why?",
+          "answer": "Il est en solde.",
+          "options": [
+            "Il est à la mode.",
+            "Il est trop court.",
+            "Il est en solde."
+          ],
+          "itemId": "en-solde"
+        },
+        {
+          "id": "a2-u08-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with the dress?",
+          "french": "Elle est jolie, mais trop longue.",
+          "answer": "It's too long",
+          "options": [
+            "It's too expensive",
+            "It's too long",
+            "It's too short"
+          ],
+          "itemId": "long",
+          "audio": "assets/audio/a2/u08/elle_est_jolie_mais_trop_longue.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Your friend comes out of the fitting room and asks \"Ça me va ?\" What do you say?",
+          "answer": "Oui, ça te va très bien !",
+          "options": [
+            "Oui, je vais très bien !",
+            "Oui, on y va !",
+            "Oui, ça te va très bien !"
+          ],
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l2-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Long": "court",
+            "Joli": "pas beau",
+            "Cher": "en solde"
+          },
+          "itemId": "court"
+        },
+        {
+          "id": "a2-u08-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Where can you try the clothes on?",
+          "french": "Les cabines sont à gauche.",
+          "answer": "On the left",
+          "options": [
+            "On the right",
+            "Upstairs",
+            "On the left"
+          ],
+          "itemId": "la-cabine",
+          "audio": "assets/audio/a2/u08/les_cabines_sont_a_gauche.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Joli",
+            "La mode",
+            "Long",
+            "Court"
+          ],
+          "answer": "La mode",
+          "why": "The others describe a thing.",
+          "itemId": "joli"
+        },
+        {
+          "id": "a2-u08-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Everyone wears this hat this year. What is it?",
+          "answer": "À la mode",
+          "options": [
+            "En retard",
+            "À la mode",
+            "En solde"
+          ],
+          "itemId": "la-mode"
+        },
+        {
+          "id": "a2-u08-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Do they have her size?",
+          "french": "Désolée, je n'ai pas votre taille.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "la-taille",
+          "audio": "assets/audio/a2/u08/desolee_je_nai_pas_votre_taille.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e30",
+          "type": "fillGap",
+          "prompt": "Je peux ___ cette veste ?",
+          "answer": "essayer",
+          "options": [
+            "essayez",
+            "essaie",
+            "essayer"
+          ],
+          "itemId": "je-peux-essayer"
+        },
+        {
+          "id": "a2-u08-l2-e31",
+          "type": "buildSentence",
+          "english": "What size are you, Madame?",
+          "tiles": [
+            "faites",
+            "taille",
+            "vous",
+            "quelle",
+            "madame"
+          ],
+          "answer": "Vous faites quelle taille, Madame ?",
+          "alsoCorrect": [
+            "Madame, vous faites quelle taille ?"
+          ],
+          "itemId": "quelle-taille"
+        },
+        {
+          "id": "a2-u08-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Cette robe est trop court.",
+          "answer": "Cette robe est trop courte.",
+          "options": [
+            "courte",
+            "court",
+            "courts"
+          ],
+          "why": "Robe is feminine: courte, and you hear the t.",
+          "itemId": "court"
+        },
+        {
+          "id": "a2-u08-l2-e33",
+          "type": "fillGap",
+          "prompt": "Ce pantalon est trop ___, je voudrais un autre pantalon.",
+          "answer": "long",
+          "options": [
+            "long",
+            "longue",
+            "joli"
+          ],
+          "itemId": "long"
+        },
+        {
+          "id": "a2-u08-l2-e34",
+          "type": "translate",
+          "english": "It's a pretty dress.",
+          "answer": "C'est une jolie robe.",
+          "itemId": "joli"
+        },
+        {
+          "id": "a2-u08-l2-e35",
+          "type": "buildSentence",
+          "english": "This coat suits you very well. (to a friend)",
+          "tiles": [
+            "manteau",
+            "ce",
+            "bien",
+            "très",
+            "te",
+            "va"
+          ],
+          "answer": "Ce manteau te va très bien.",
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ces chaussures sont en soldes.",
+          "answer": "Ces chaussures sont en solde.",
+          "options": [
+            "solder",
+            "soldé",
+            "solde"
+          ],
+          "why": "The phrase en solde never changes.",
+          "itemId": "en-solde"
+        },
+        {
+          "id": "a2-u08-l2-e37",
+          "type": "fillGap",
+          "prompt": "Vous pouvez essayer dans la ___.",
+          "answer": "cabine",
+          "options": [
+            "taille",
+            "mode",
+            "cabine"
+          ],
+          "itemId": "la-cabine"
+        },
+        {
+          "id": "a2-u08-l2-e38",
+          "type": "buildSentence",
+          "english": "Do you have this shirt in my size?",
+          "tiles": [
+            "avez",
+            "taille",
+            "chemise",
+            "cette",
+            "à",
+            "vous",
+            "ma"
+          ],
+          "answer": "Vous avez cette chemise à ma taille ?",
+          "itemId": "la-taille"
+        },
+        {
+          "id": "a2-u08-l2-e39",
+          "type": "translate",
+          "english": "I don't like fashion.",
+          "answer": "Je n'aime pas la mode.",
+          "itemId": "la-mode"
+        },
+        {
+          "id": "a2-u08-l2-e40",
+          "type": "dictation",
+          "answer": "Je peux essayer ce joli chapeau ?",
+          "itemId": "joli",
+          "audio": "assets/audio/a2/u08/je_peux_essayer_ce_joli_chapeau.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je peux essayer cette veste, s'il vous plaît ?",
+          "itemId": "je-peux-essayer",
+          "audio": "assets/audio/a2/u08/je_peux_essayer_cette_veste_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e42",
+          "type": "sayIt",
+          "english": "It's too short.",
+          "answer": "C'est trop court.",
+          "itemId": "court"
+        },
+        {
+          "id": "a2-u08-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez ma taille en bleu ?",
+          "itemId": "la-taille",
+          "audio": "assets/audio/a2/u08/vous_avez_ma_taille_en_bleu.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e44",
+          "type": "sayIt",
+          "english": "Does it suit me?",
+          "answer": "Ça me va ?",
+          "alsoCorrect": [
+            "Est-ce que ça me va ?"
+          ],
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l2-e45",
+          "type": "sayIt",
+          "english": "It's too long.",
+          "answer": "C'est trop long.",
+          "itemId": "long"
+        },
+        {
+          "id": "a2-u08-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les cabines sont près de la caisse.",
+          "itemId": "la-cabine",
+          "audio": "assets/audio/a2/u08/les_cabines_sont_pres_de_la_caisse.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e47",
+          "type": "sayIt",
+          "english": "Is it on sale?",
+          "answer": "C'est en solde ?",
+          "alsoCorrect": [
+            "Est-ce que c'est en solde ?"
+          ],
+          "itemId": "en-solde"
+        },
+        {
+          "id": "a2-u08-l2-e48",
+          "type": "sayIt",
+          "english": "Look at what you are wearing. Is it long, short, pretty, in fashion?",
+          "answer": "… est… et…",
+          "itemId": "la-mode"
+        },
+        {
+          "id": "a2-u08-l2-e49",
+          "type": "dictation",
+          "answer": "Vous faites quelle taille ?",
+          "itemId": "quelle-taille",
+          "audio": "assets/audio/a2/u08/vous_faites_quelle_taille.mp3"
+        },
+        {
+          "id": "a2-u08-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Je fais du quarante-deux.\" What is the person talking about?",
+          "answer": "Their size",
+          "options": [
+            "Their size",
+            "Their age",
+            "Their number of shoes"
+          ],
+          "itemId": "quelle-taille"
+        },
+        {
+          "id": "a2-u08-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "La taille": "The size",
+            "La cabine": "The fitting room",
+            "Long": "Not short",
+            "Court": "Short",
+            "Joli": "Pretty",
+            "En solde": "On sale",
+            "La mode": "Fashion",
+            "Ça me va ?": "Does it suit me?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u08-l3",
+      "title": "I'll take it",
+      "topic": "It and them",
+      "outcome": "You can say it and them instead of repeating the thing.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-le-prends",
+          "type": "grammar",
+          "french": "Je le prends",
+          "english": "I'll take it (for a masculine thing)",
+          "verb": "prendre",
+          "pronunciation": "zhuh luh PRAHN",
+          "audio": "assets/audio/a2/u08/je_le_prends.mp3",
+          "note": "Le chapeau becomes le. It goes before the verb, not after as in English.",
+          "exampleFrench": "Ce chapeau est beau, je le prends.",
+          "exampleEnglish": "This hat is lovely, I'll take it."
+        },
+        {
+          "id": "je-la-prends",
+          "type": "grammar",
+          "french": "Je la prends",
+          "english": "I'll take it (for a feminine thing)",
+          "verb": "prendre",
+          "pronunciation": "zhuh la PRAHN",
+          "audio": "assets/audio/a2/u08/je_la_prends.mp3",
+          "note": "La robe becomes la.",
+          "exampleFrench": "La robe rouge ? Je la prends.",
+          "exampleEnglish": "The red dress? I'll take it."
+        },
+        {
+          "id": "je-les-aime",
+          "type": "grammar",
+          "french": "Je les aime",
+          "english": "I like them / I love them",
+          "verb": "aimer",
+          "pronunciation": "zhuh lay ZEM",
+          "audio": "assets/audio/a2/u08/je_les_aime.mp3",
+          "note": "Several things or people become les. The s links to aime.",
+          "exampleFrench": "Tes chaussures ? Je les aime beaucoup !",
+          "exampleEnglish": "Your shoes? I like them a lot!"
+        },
+        {
+          "id": "je-lachete",
+          "type": "grammar",
+          "french": "Je l'achète",
+          "english": "I'm buying it",
+          "verb": "acheter",
+          "pronunciation": "zhuh la-SHET",
+          "audio": "assets/audio/a2/u08/je_lachete.mp3",
+          "note": "Before a vowel, le and la both become l'.",
+          "exampleFrench": "La veste est en solde, je l'achète.",
+          "exampleEnglish": "The jacket is on sale, I'm buying it."
+        },
+        {
+          "id": "je-ne-le-veux-pas",
+          "type": "grammar",
+          "french": "Je ne le veux pas",
+          "english": "I don't want it",
+          "verb": "vouloir",
+          "pronunciation": "zhuh nuh luh vuh PAH",
+          "audio": "assets/audio/a2/u08/je_ne_le_veux_pas.mp3",
+          "note": "Ne goes before le, and pas after the verb.",
+          "exampleFrench": "Ce pull ? Je ne le veux pas.",
+          "exampleEnglish": "This jumper? I don't want it."
+        },
+        {
+          "id": "tu-la-connais",
+          "type": "grammar",
+          "french": "Tu la connais ?",
+          "english": "Do you know her?",
+          "verb": "connaître",
+          "pronunciation": "tew la ko-NEH",
+          "audio": "assets/audio/a2/u08/tu_la_connais.mp3",
+          "note": "For people too: le is \"him\", la is \"her\". Connaître is to know a person or a place.",
+          "exampleFrench": "C'est Léa. Tu la connais ?",
+          "exampleEnglish": "That's Léa. Do you know her?"
+        },
+        {
+          "id": "je-tappelle",
+          "type": "grammar",
+          "french": "Je t'appelle",
+          "english": "I'll call you (to a friend)",
+          "verb": "appeler",
+          "pronunciation": "zhuh ta-PEL",
+          "audio": "assets/audio/a2/u08/je_tappelle.mp3",
+          "note": "Me, te, nous and vous go in the same place: before the verb.",
+          "exampleFrench": "Je t'appelle ce soir.",
+          "exampleEnglish": "I'll call you tonight."
+        },
+        {
+          "id": "un-pull",
+          "type": "word",
+          "french": "Un pull",
+          "english": "A jumper",
+          "pronunciation": "uhn PEWL",
+          "audio": "assets/audio/a2/u08/un_pull.mp3",
+          "note": "Short for pull-over.",
+          "exampleFrench": "Ce pull est très chaud.",
+          "exampleEnglish": "This jumper is very warm."
+        },
+        {
+          "id": "une-jupe",
+          "type": "word",
+          "french": "Une jupe",
+          "english": "A skirt",
+          "pronunciation": "ewn ZHEWP",
+          "audio": "assets/audio/a2/u08/une_jupe.mp3",
+          "note": "Not to be confused with une robe.",
+          "exampleFrench": "Elle préfère les jupes longues.",
+          "exampleEnglish": "She prefers long skirts."
+        },
+        {
+          "id": "lequel",
+          "type": "word",
+          "french": "Lequel ?",
+          "english": "Which one?",
+          "pronunciation": "luh-KEL",
+          "audio": "assets/audio/a2/u08/lequel.mp3",
+          "note": "For a feminine thing: laquelle ? For several: lesquels ?",
+          "exampleFrench": "Il y a deux pulls. Lequel tu veux ?",
+          "exampleEnglish": "There are two jumpers. Which one do you want?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u08-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "La taille": "The size",
+            "La cabine": "The fitting room",
+            "En solde": "On sale",
+            "Joli": "Pretty",
+            "Court": "Short",
+            "La mode": "Fashion"
+          }
+        },
+        {
+          "id": "a2-u08-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she want to do?",
+          "french": "Je peux essayer ce pantalon ?",
+          "answer": "Try on the trousers",
+          "options": [
+            "Change the trousers",
+            "Buy the trousers",
+            "Try on the trousers"
+          ],
+          "itemId": "je-peux-essayer",
+          "audio": "assets/audio/a2/u08/je_peux_essayer_ce_pantalon.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e3",
+          "type": "fillGap",
+          "prompt": "Cette robe te ___ très bien !",
+          "answer": "va",
+          "options": [
+            "va",
+            "est",
+            "fait"
+          ],
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you hold a hat and tell the shop assistant \"Je le prends.\" What are you doing?",
+          "answer": "Buying it",
+          "options": [
+            "Giving it back",
+            "Buying it",
+            "Trying it on"
+          ],
+          "itemId": "je-le-prends"
+        },
+        {
+          "id": "a2-u08-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-le-prends"
+        },
+        {
+          "id": "a2-u08-l3-e6",
+          "type": "shadowing",
+          "french": "Je le prends",
+          "itemId": "je-le-prends",
+          "audio": "assets/audio/a2/u08/je_le_prends.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e7",
+          "type": "wordCard",
+          "itemId": "je-la-prends"
+        },
+        {
+          "id": "a2-u08-l3-e8",
+          "type": "wordCard",
+          "itemId": "je-les-aime"
+        },
+        {
+          "id": "a2-u08-l3-e9",
+          "type": "shadowing",
+          "french": "Je les aime",
+          "itemId": "je-les-aime",
+          "audio": "assets/audio/a2/u08/je_les_aime.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e10",
+          "type": "wordCard",
+          "itemId": "je-lachete"
+        },
+        {
+          "id": "a2-u08-l3-e11",
+          "type": "wordCard",
+          "itemId": "je-ne-le-veux-pas"
+        },
+        {
+          "id": "a2-u08-l3-e12",
+          "type": "shadowing",
+          "french": "Je ne le veux pas",
+          "itemId": "je-ne-le-veux-pas",
+          "audio": "assets/audio/a2/u08/je_ne_le_veux_pas.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e13",
+          "type": "wordCard",
+          "itemId": "tu-la-connais"
+        },
+        {
+          "id": "a2-u08-l3-e14",
+          "type": "wordCard",
+          "itemId": "je-tappelle"
+        },
+        {
+          "id": "a2-u08-l3-e15",
+          "type": "shadowing",
+          "french": "Je t'appelle",
+          "itemId": "je-tappelle",
+          "audio": "assets/audio/a2/u08/je_tappelle.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e16",
+          "type": "wordCard",
+          "itemId": "un-pull"
+        },
+        {
+          "id": "a2-u08-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-jupe"
+        },
+        {
+          "id": "a2-u08-l3-e18",
+          "type": "shadowing",
+          "french": "Une jupe",
+          "itemId": "une-jupe",
+          "audio": "assets/audio/a2/u08/une_jupe.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e19",
+          "type": "wordCard",
+          "itemId": "lequel"
+        },
+        {
+          "id": "a2-u08-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Does he like the shoes?",
+          "french": "Ces chaussures ? Je les adore !",
+          "answer": "Yes",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "je-les-aime",
+          "audio": "assets/audio/a2/u08/ces_chaussures_je_les_adore.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e21",
+          "type": "match",
+          "prompt": "Match the question to its answer.",
+          "pairs": {
+            "Le pull ?": "Je le prends.",
+            "La jupe ?": "Je la prends.",
+            "Les chaussures ?": "Je les prends."
+          },
+          "itemId": "je-la-prends"
+        },
+        {
+          "id": "a2-u08-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"La veste ? Je l'achète.\" What is l'?",
+          "answer": "The jacket",
+          "options": [
+            "The shop",
+            "The jacket",
+            "The price"
+          ],
+          "itemId": "je-lachete"
+        },
+        {
+          "id": "a2-u08-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What will your friend do tonight?",
+          "french": "Je t'appelle ce soir.",
+          "answer": "Call you",
+          "options": [
+            "Call you",
+            "Wait for you",
+            "See you"
+          ],
+          "itemId": "je-tappelle",
+          "audio": "assets/audio/a2/u08/je_tappelle_ce_soir.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "There are two jumpers, a blue one and a black one. What does the assistant ask?",
+          "answer": "Lequel vous voulez ?",
+          "options": [
+            "Combien vous voulez ?",
+            "Lequel vous voulez ?",
+            "Où vous voulez ?"
+          ],
+          "itemId": "lequel"
+        },
+        {
+          "id": "a2-u08-l3-e25",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je le prends": "I'll take it",
+            "Un pull": "A jumper",
+            "Une jupe": "A skirt",
+            "Lequel ?": "Which one?",
+            "Je t'appelle": "I'll call you"
+          }
+        },
+        {
+          "id": "a2-u08-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Does she want the coat?",
+          "french": "Ce manteau ? Non, je ne le veux pas.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "je-ne-le-veux-pas",
+          "audio": "assets/audio/a2/u08/ce_manteau_non_je_ne_le_veux_pas.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Lequel ?",
+            "Une robe",
+            "Une jupe",
+            "Un pull"
+          ],
+          "answer": "Lequel ?",
+          "why": "The others are clothes.",
+          "itemId": "une-jupe"
+        },
+        {
+          "id": "a2-u08-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "You point at a woman at a party. You want to know who she is. What do you ask?",
+          "answer": "Tu la connais ?",
+          "options": [
+            "Tu la prends ?",
+            "Tu la mets ?",
+            "Tu la connais ?"
+          ],
+          "itemId": "tu-la-connais"
+        },
+        {
+          "id": "a2-u08-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is she wearing?",
+          "french": "Je porte une jupe et un pull noir.",
+          "answer": "A skirt and a jumper",
+          "options": [
+            "A dress and a jacket",
+            "A skirt and a jumper",
+            "Trousers and a jumper"
+          ],
+          "itemId": "un-pull",
+          "audio": "assets/audio/a2/u08/je_porte_une_jupe_et_un_pull_noir.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e30",
+          "type": "fillGap",
+          "prompt": "Cette jupe est belle, je ___ prends.",
+          "answer": "la",
+          "options": [
+            "les",
+            "le",
+            "la"
+          ],
+          "itemId": "je-la-prends"
+        },
+        {
+          "id": "a2-u08-l3-e31",
+          "type": "buildSentence",
+          "english": "This hat? I'll take it.",
+          "tiles": [
+            "ce",
+            "prends",
+            "chapeau",
+            "le",
+            "je"
+          ],
+          "answer": "Ce chapeau ? Je le prends.",
+          "alsoCorrect": [
+            "Je le prends, ce chapeau."
+          ],
+          "itemId": "je-le-prends"
+        },
+        {
+          "id": "a2-u08-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Tes chaussures ? Je la aime !",
+          "answer": "Tes chaussures ? Je les aime !",
+          "options": [
+            "lui",
+            "les",
+            "le"
+          ],
+          "why": "Several things: les.",
+          "itemId": "je-les-aime"
+        },
+        {
+          "id": "a2-u08-l3-e33",
+          "type": "fillGap",
+          "prompt": "C'est mon oncle. Tu ___ connais ?",
+          "answer": "le",
+          "options": [
+            "les",
+            "la",
+            "le"
+          ],
+          "itemId": "tu-la-connais"
+        },
+        {
+          "id": "a2-u08-l3-e34",
+          "type": "translate",
+          "english": "I don't want it. (the jumper)",
+          "answer": "Je ne le veux pas.",
+          "alsoCorrect": [
+            "Je le veux pas."
+          ],
+          "itemId": "je-ne-le-veux-pas"
+        },
+        {
+          "id": "a2-u08-l3-e35",
+          "type": "buildSentence",
+          "english": "The skirt is on sale, I'm buying it.",
+          "tiles": [
+            "est",
+            "solde",
+            "je",
+            "l'achète",
+            "jupe",
+            "la",
+            "en"
+          ],
+          "answer": "La jupe est en solde, je l'achète.",
+          "itemId": "je-lachete"
+        },
+        {
+          "id": "a2-u08-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mon ami, je s'appelle demain.",
+          "answer": "Mon ami, je t'appelle demain.",
+          "options": [
+            "te appelle",
+            "s'appelle",
+            "t'appelle"
+          ],
+          "why": "You call him, so say te. Before a vowel it is t'.",
+          "itemId": "je-tappelle"
+        },
+        {
+          "id": "a2-u08-l3-e37",
+          "type": "fillGap",
+          "prompt": "J'ai deux chemises. ___ tu préfères ?",
+          "answer": "Laquelle",
+          "options": [
+            "Laquelle",
+            "Lequel",
+            "Lesquels"
+          ],
+          "itemId": "lequel"
+        },
+        {
+          "id": "a2-u08-l3-e38",
+          "type": "buildSentence",
+          "english": "This jumper is too warm for summer.",
+          "tiles": [
+            "chaud",
+            "ce",
+            "pull",
+            "l'été",
+            "est",
+            "pour",
+            "trop"
+          ],
+          "answer": "Ce pull est trop chaud pour l'été.",
+          "itemId": "un-pull"
+        },
+        {
+          "id": "a2-u08-l3-e39",
+          "type": "translate",
+          "english": "I'm looking for a black skirt.",
+          "answer": "Je cherche une jupe noire.",
+          "itemId": "une-jupe"
+        },
+        {
+          "id": "a2-u08-l3-e40",
+          "type": "dictation",
+          "answer": "Je ne le veux pas, il est trop cher.",
+          "itemId": "je-ne-le-veux-pas",
+          "audio": "assets/audio/a2/u08/je_ne_le_veux_pas_il_est_trop_cher.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La robe bleue ? Je la prends.",
+          "itemId": "je-la-prends",
+          "audio": "assets/audio/a2/u08/la_robe_bleue_je_la_prends.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e42",
+          "type": "sayIt",
+          "english": "I'll take it. (the hat)",
+          "answer": "Je le prends.",
+          "itemId": "je-le-prends"
+        },
+        {
+          "id": "a2-u08-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mes cousins ? Je les aime beaucoup.",
+          "itemId": "je-les-aime",
+          "audio": "assets/audio/a2/u08/mes_cousins_je_les_aime_beaucoup.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e44",
+          "type": "sayIt",
+          "english": "I'll call you tomorrow. (to a friend)",
+          "answer": "Je t'appelle demain.",
+          "alsoCorrect": [
+            "Demain, je t'appelle."
+          ],
+          "itemId": "je-tappelle"
+        },
+        {
+          "id": "a2-u08-l3-e45",
+          "type": "sayIt",
+          "english": "Do you know her? (to a friend)",
+          "answer": "Tu la connais ?",
+          "alsoCorrect": [
+            "Est-ce que tu la connais ?"
+          ],
+          "itemId": "tu-la-connais"
+        },
+        {
+          "id": "a2-u08-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est en solde, je l'achète !",
+          "itemId": "je-lachete",
+          "audio": "assets/audio/a2/u08/cest_en_solde_je_lachete.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e47",
+          "type": "sayIt",
+          "english": "Which one? (for a masculine thing)",
+          "answer": "Lequel ?",
+          "itemId": "lequel"
+        },
+        {
+          "id": "a2-u08-l3-e48",
+          "type": "sayIt",
+          "english": "You see a nice jumper and a skirt. Say which one you take, and why.",
+          "answer": "Le pull, je… La jupe, je…",
+          "itemId": "une-jupe"
+        },
+        {
+          "id": "a2-u08-l3-e49",
+          "type": "dictation",
+          "answer": "Ce pull, je l'adore.",
+          "itemId": "un-pull",
+          "audio": "assets/audio/a2/u08/ce_pull_je_ladore.mp3"
+        },
+        {
+          "id": "a2-u08-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tu m'appelles ce soir ?\" What does your friend want?",
+          "answer": "A call from you",
+          "options": [
+            "Your number",
+            "Your name",
+            "A call from you"
+          ],
+          "itemId": "je-tappelle"
+        },
+        {
+          "id": "a2-u08-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je le prends": "I'll take it (the hat)",
+            "Je la prends": "I'll take it (the dress)",
+            "Je les aime": "I like them",
+            "Je l'achète": "I'm buying it",
+            "Je ne le veux pas": "I don't want it",
+            "Tu la connais ?": "Do you know her?",
+            "Une jupe": "A skirt",
+            "Lequel ?": "Which one?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u08-l4",
+      "title": "I give her a present",
+      "topic": "To him, to her, to them",
+      "outcome": "You can say who you give things to, and give your opinion.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-lui-donne",
+          "type": "grammar",
+          "french": "Je lui donne",
+          "english": "I give him / I give her",
+          "verb": "donner",
+          "pronunciation": "zhuh lwee DON",
+          "audio": "assets/audio/a2/u08/je_lui_donne.mp3",
+          "note": "Lui is \"to him\" and \"to her\", both.",
+          "exampleFrench": "Je lui donne un pull.",
+          "exampleEnglish": "I'm giving him a jumper."
+        },
+        {
+          "id": "je-leur-parle",
+          "type": "grammar",
+          "french": "Je leur parle",
+          "english": "I talk to them",
+          "verb": "parler",
+          "pronunciation": "zhuh luhr PARL",
+          "audio": "assets/audio/a2/u08/je_leur_parle.mp3",
+          "note": "Leur is \"to them\". It never takes an s here.",
+          "exampleFrench": "Je leur parle tous les jours.",
+          "exampleEnglish": "I talk to them every day."
+        },
+        {
+          "id": "il-me-dit",
+          "type": "grammar",
+          "french": "Il me dit",
+          "english": "He tells me",
+          "verb": "dire",
+          "pronunciation": "eel muh DEE",
+          "audio": "assets/audio/a2/u08/il_me_dit.mp3",
+          "note": "From dire, to say. Me is \"to me\", and te is \"to you\".",
+          "exampleFrench": "Il me dit toujours merci.",
+          "exampleEnglish": "He always says thank you to me."
+        },
+        {
+          "id": "je-lui-offre",
+          "type": "grammar",
+          "french": "Je lui offre",
+          "english": "I give him / her (as a present)",
+          "verb": "offrir",
+          "pronunciation": "zhuh lwee OFR",
+          "audio": "assets/audio/a2/u08/je_lui_offre.mp3",
+          "note": "From offrir, for presents. Donner is for anything.",
+          "exampleFrench": "Je lui offre des fleurs.",
+          "exampleEnglish": "I'm giving her flowers."
+        },
+        {
+          "id": "ca-te-plait",
+          "type": "phrase",
+          "french": "Ça te plaît ?",
+          "english": "Do you like it? (to a friend)",
+          "verb": "plaire",
+          "pronunciation": "sah tuh PLEH",
+          "audio": "assets/audio/a2/u08/ca_te_plait.mp3",
+          "note": "The same verb as in s'il te plaît. The answer: Oui, ça me plaît beaucoup.",
+          "exampleFrench": "Regarde cette veste, ça te plaît ?",
+          "exampleEnglish": "Look at this jacket, do you like it?"
+        },
+        {
+          "id": "je-pense-que",
+          "type": "phrase",
+          "french": "Je pense que…",
+          "english": "I think that…",
+          "verb": "penser",
+          "pronunciation": "zhuh PAHNSS kuh",
+          "audio": "assets/audio/a2/u08/je_pense_que.mp3",
+          "note": "You can't leave que out, as English does with \"that\".",
+          "exampleFrench": "Je pense que c'est trop court.",
+          "exampleEnglish": "I think it's too short."
+        },
+        {
+          "id": "un-bijou",
+          "type": "word",
+          "french": "Un bijou",
+          "english": "A piece of jewellery",
+          "pronunciation": "uhn bee-ZHOO",
+          "audio": "assets/audio/a2/u08/un_bijou.mp3",
+          "note": "Several: des bijoux, with an x.",
+          "exampleFrench": "Ma mère aime les bijoux.",
+          "exampleEnglish": "My mother likes jewellery."
+        },
+        {
+          "id": "une-montre",
+          "type": "word",
+          "french": "Une montre",
+          "english": "A watch",
+          "pronunciation": "ewn MOHN-truh",
+          "audio": "assets/audio/a2/u08/une_montre.mp3",
+          "note": "On the wrist. For a clock on the wall, say une horloge.",
+          "exampleFrench": "Cette montre est à mon père.",
+          "exampleEnglish": "This watch belongs to my father."
+        },
+        {
+          "id": "des-lunettes",
+          "type": "word",
+          "french": "Des lunettes",
+          "english": "Glasses",
+          "pronunciation": "day lew-NET",
+          "audio": "assets/audio/a2/u08/des_lunettes.mp3",
+          "note": "Sunglasses: des lunettes de soleil.",
+          "exampleFrench": "Je ne vois rien sans mes lunettes.",
+          "exampleEnglish": "I can't see anything without my glasses."
+        },
+        {
+          "id": "un-mariage",
+          "type": "word",
+          "french": "Un mariage",
+          "english": "A wedding",
+          "pronunciation": "uhn ma-RYAZH",
+          "audio": "assets/audio/a2/u08/un_mariage.mp3",
+          "note": "You know marié, married.",
+          "exampleFrench": "Le mariage de ma cousine est samedi.",
+          "exampleEnglish": "My cousin's wedding is on Saturday."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u08-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je le prends": "I'll take it",
+            "Un pull": "A jumper",
+            "Une jupe": "A skirt",
+            "Je t'appelle": "I'll call you",
+            "Lequel ?": "Which one?",
+            "La taille": "The size"
+          }
+        },
+        {
+          "id": "a2-u08-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Does she want the shoes?",
+          "french": "Non, je ne les prends pas.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "je-les-aime",
+          "audio": "assets/audio/a2/u08/non_je_ne_les_prends_pas.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Cette veste ? Je le prends.",
+          "answer": "Cette veste ? Je la prends.",
+          "options": [
+            "la",
+            "les",
+            "lui"
+          ],
+          "why": "Veste is feminine: je la prends.",
+          "itemId": "je-la-prends"
+        },
+        {
+          "id": "a2-u08-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: it's your mother's birthday. \"Je lui offre un bijou.\" What is this about?",
+          "answer": "A present",
+          "options": [
+            "A meal",
+            "A phone call",
+            "A present"
+          ],
+          "itemId": "je-lui-offre"
+        },
+        {
+          "id": "a2-u08-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-lui-donne"
+        },
+        {
+          "id": "a2-u08-l4-e6",
+          "type": "shadowing",
+          "french": "Je lui donne",
+          "itemId": "je-lui-donne",
+          "audio": "assets/audio/a2/u08/je_lui_donne.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e7",
+          "type": "wordCard",
+          "itemId": "je-leur-parle"
+        },
+        {
+          "id": "a2-u08-l4-e8",
+          "type": "wordCard",
+          "itemId": "il-me-dit"
+        },
+        {
+          "id": "a2-u08-l4-e9",
+          "type": "shadowing",
+          "french": "Il me dit",
+          "itemId": "il-me-dit",
+          "audio": "assets/audio/a2/u08/il_me_dit.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e10",
+          "type": "wordCard",
+          "itemId": "je-lui-offre"
+        },
+        {
+          "id": "a2-u08-l4-e11",
+          "type": "wordCard",
+          "itemId": "ca-te-plait"
+        },
+        {
+          "id": "a2-u08-l4-e12",
+          "type": "shadowing",
+          "french": "Ça te plaît ?",
+          "itemId": "ca-te-plait",
+          "audio": "assets/audio/a2/u08/ca_te_plait.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e13",
+          "type": "wordCard",
+          "itemId": "je-pense-que"
+        },
+        {
+          "id": "a2-u08-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-bijou"
+        },
+        {
+          "id": "a2-u08-l4-e15",
+          "type": "shadowing",
+          "french": "Un bijou",
+          "itemId": "un-bijou",
+          "audio": "assets/audio/a2/u08/un_bijou.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e16",
+          "type": "wordCard",
+          "itemId": "une-montre"
+        },
+        {
+          "id": "a2-u08-l4-e17",
+          "type": "wordCard",
+          "itemId": "des-lunettes"
+        },
+        {
+          "id": "a2-u08-l4-e18",
+          "type": "shadowing",
+          "french": "Des lunettes",
+          "itemId": "des-lunettes",
+          "audio": "assets/audio/a2/u08/des_lunettes.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e19",
+          "type": "wordCard",
+          "itemId": "un-mariage"
+        },
+        {
+          "id": "a2-u08-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does he give his brother?",
+          "french": "C'est l'anniversaire de mon frère, je lui donne une montre.",
+          "answer": "A watch",
+          "options": [
+            "A jumper",
+            "Glasses",
+            "A watch"
+          ],
+          "itemId": "une-montre",
+          "audio": "assets/audio/a2/u08/cest_lanniversaire_de_mon_frere_je_lui_donne_une_montre.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je lui offre": "I give her, as a present",
+            "Il me dit": "He tells me",
+            "Je pense que…": "I think that…",
+            "Un mariage": "A wedding",
+            "Des lunettes": "Glasses"
+          }
+        },
+        {
+          "id": "a2-u08-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je leur parle le dimanche.\" Who can leur be?",
+          "answer": "My parents",
+          "options": [
+            "My father",
+            "My parents",
+            "My sister"
+          ],
+          "itemId": "je-leur-parle"
+        },
+        {
+          "id": "a2-u08-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the friend ask?",
+          "french": "Regarde ma robe, ça te plaît ?",
+          "answer": "If you like it",
+          "options": [
+            "If it's too long",
+            "If it's yours",
+            "If you like it"
+          ],
+          "itemId": "ca-te-plait",
+          "audio": "assets/audio/a2/u08/regarde_ma_robe_ca_te_plait.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You can't read the small words. What do you need?",
+          "answer": "Mes lunettes",
+          "options": [
+            "Mes bijoux",
+            "Ma montre",
+            "Mes lunettes"
+          ],
+          "itemId": "des-lunettes"
+        },
+        {
+          "id": "a2-u08-l4-e25",
+          "type": "match",
+          "prompt": "Match the person to the little word.",
+          "pairs": {
+            "À ma mère": "je lui parle",
+            "À mes parents": "je leur parle",
+            "À toi": "je te parle"
+          },
+          "itemId": "je-lui-donne"
+        },
+        {
+          "id": "a2-u08-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she think?",
+          "french": "Je pense que c'est trop cher.",
+          "answer": "It's too expensive",
+          "options": [
+            "It's very pretty",
+            "It's too expensive",
+            "It's too small"
+          ],
+          "itemId": "je-pense-que",
+          "audio": "assets/audio/a2/u08/je_pense_que_cest_trop_cher.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Des lunettes",
+            "Un mariage",
+            "Une montre",
+            "Un bijou"
+          ],
+          "answer": "Un mariage",
+          "why": "The others are things you wear.",
+          "itemId": "un-bijou"
+        },
+        {
+          "id": "a2-u08-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "Two people get married. What do you go to?",
+          "answer": "Un mariage",
+          "options": [
+            "Un mariage",
+            "Une cabine",
+            "Un rendez-vous"
+          ],
+          "itemId": "un-mariage"
+        },
+        {
+          "id": "a2-u08-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does his grandmother always tell him?",
+          "french": "Elle me dit toujours : « Mange ! »",
+          "answer": "To eat",
+          "options": [
+            "To eat",
+            "To sleep",
+            "To hurry"
+          ],
+          "itemId": "il-me-dit",
+          "audio": "assets/audio/a2/u08/elle_me_dit_toujours_mange.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'appelle ma sœur et je ___ parle une heure.",
+          "answer": "lui",
+          "options": [
+            "leur",
+            "lui",
+            "la"
+          ],
+          "itemId": "je-lui-donne"
+        },
+        {
+          "id": "a2-u08-l4-e31",
+          "type": "buildSentence",
+          "english": "I give them a present every year.",
+          "tiles": [
+            "chaque",
+            "leur",
+            "année",
+            "je",
+            "donne",
+            "cadeau",
+            "un"
+          ],
+          "answer": "Je leur donne un cadeau chaque année.",
+          "alsoCorrect": [
+            "Chaque année, je leur donne un cadeau."
+          ],
+          "itemId": "je-leur-parle"
+        },
+        {
+          "id": "a2-u08-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mes parents habitent loin, mais je lui parle souvent.",
+          "answer": "Mes parents habitent loin, mais je leur parle souvent.",
+          "options": [
+            "leur",
+            "leurs",
+            "les"
+          ],
+          "why": "Several people: leur.",
+          "itemId": "je-leur-parle"
+        },
+        {
+          "id": "a2-u08-l4-e33",
+          "type": "fillGap",
+          "prompt": "Je ___ que cette robe te va bien.",
+          "answer": "pense",
+          "options": [
+            "pense",
+            "dis",
+            "penses"
+          ],
+          "itemId": "je-pense-que"
+        },
+        {
+          "id": "a2-u08-l4-e34",
+          "type": "translate",
+          "english": "Do you like it? (to a friend, with plaire)",
+          "answer": "Ça te plaît ?",
+          "alsoCorrect": [
+            "Est-ce que ça te plaît ?"
+          ],
+          "itemId": "ca-te-plait"
+        },
+        {
+          "id": "a2-u08-l4-e35",
+          "type": "buildSentence",
+          "english": "I'm giving her a watch for her birthday.",
+          "tiles": [
+            "montre",
+            "je",
+            "son",
+            "lui",
+            "offre",
+            "anniversaire",
+            "pour",
+            "une"
+          ],
+          "answer": "Je lui offre une montre pour son anniversaire.",
+          "alsoCorrect": [
+            "Pour son anniversaire, je lui offre une montre."
+          ],
+          "itemId": "je-lui-offre"
+        },
+        {
+          "id": "a2-u08-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mon père me dis toujours bonjour.",
+          "answer": "Mon père me dit toujours bonjour.",
+          "options": [
+            "dire",
+            "dit",
+            "dites"
+          ],
+          "why": "With il, it is dit. It sounds the same.",
+          "itemId": "il-me-dit"
+        },
+        {
+          "id": "a2-u08-l4-e37",
+          "type": "fillGap",
+          "prompt": "J'ai perdu mes ___, je ne vois rien.",
+          "answer": "lunettes",
+          "options": [
+            "bijoux",
+            "montres",
+            "lunettes"
+          ],
+          "itemId": "des-lunettes"
+        },
+        {
+          "id": "a2-u08-l4-e38",
+          "type": "buildSentence",
+          "english": "My brother's wedding is in June.",
+          "tiles": [
+            "mon",
+            "frère",
+            "en",
+            "le",
+            "juin",
+            "est",
+            "mariage",
+            "de"
+          ],
+          "answer": "Le mariage de mon frère est en juin.",
+          "itemId": "un-mariage"
+        },
+        {
+          "id": "a2-u08-l4-e39",
+          "type": "translate",
+          "english": "She likes jewellery.",
+          "answer": "Elle aime les bijoux.",
+          "alsoCorrect": [
+            "Elle aime bien les bijoux."
+          ],
+          "itemId": "un-bijou"
+        },
+        {
+          "id": "a2-u08-l4-e40",
+          "type": "dictation",
+          "answer": "Je lui donne ma montre.",
+          "itemId": "une-montre",
+          "audio": "assets/audio/a2/u08/je_lui_donne_ma_montre.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je lui donne un cadeau pour Noël.",
+          "itemId": "je-lui-donne",
+          "audio": "assets/audio/a2/u08/je_lui_donne_un_cadeau_pour_noel.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e42",
+          "type": "sayIt",
+          "english": "I think that it's pretty.",
+          "answer": "Je pense que c'est joli.",
+          "alsoCorrect": [
+            "Je pense que c'est beau."
+          ],
+          "itemId": "je-pense-que"
+        },
+        {
+          "id": "a2-u08-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je leur parle au téléphone.",
+          "itemId": "je-leur-parle",
+          "audio": "assets/audio/a2/u08/je_leur_parle_au_telephone.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e44",
+          "type": "sayIt",
+          "english": "Do you like it? (to a friend, with plaire)",
+          "answer": "Ça te plaît ?",
+          "alsoCorrect": [
+            "Est-ce que ça te plaît ?"
+          ],
+          "itemId": "ca-te-plait"
+        },
+        {
+          "id": "a2-u08-l4-e45",
+          "type": "sayIt",
+          "english": "Where are my glasses?",
+          "answer": "Où sont mes lunettes ?",
+          "alsoCorrect": [
+            "Elles sont où, mes lunettes ?"
+          ],
+          "itemId": "des-lunettes"
+        },
+        {
+          "id": "a2-u08-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il me dit que c'est trop cher.",
+          "itemId": "il-me-dit",
+          "audio": "assets/audio/a2/u08/il_me_dit_que_cest_trop_cher.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e47",
+          "type": "sayIt",
+          "english": "I'm going to a wedding.",
+          "answer": "Je vais à un mariage.",
+          "itemId": "un-mariage"
+        },
+        {
+          "id": "a2-u08-l4-e48",
+          "type": "sayIt",
+          "english": "What do you give your best friend for their birthday, and why?",
+          "answer": "Je lui offre… parce que…",
+          "itemId": "je-lui-offre"
+        },
+        {
+          "id": "a2-u08-l4-e49",
+          "type": "dictation",
+          "answer": "Je lui offre un bijou.",
+          "itemId": "un-bijou",
+          "audio": "assets/audio/a2/u08/je_lui_offre_un_bijou.mp3"
+        },
+        {
+          "id": "a2-u08-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Cette montre ne me plaît pas.\" What does the person think?",
+          "answer": "They don't like it",
+          "options": [
+            "They can't find it",
+            "They don't like it",
+            "It doesn't work"
+          ],
+          "itemId": "une-montre"
+        },
+        {
+          "id": "a2-u08-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je lui donne": "I give him, I give her",
+            "Je leur parle": "I talk to them",
+            "Il me dit": "He tells me",
+            "Ça te plaît ?": "Do you like it?",
+            "Je pense que…": "I think that…",
+            "Un bijou": "A piece of jewellery",
+            "Une montre": "A watch",
+            "Un mariage": "A wedding"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u08-l5",
+      "title": "Something for a wedding",
+      "outcome": "You can shop for clothes, decide, and choose a present.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u08-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une chemise": "A shirt",
+            "Un pantalon": "Trousers",
+            "Une robe": "A dress",
+            "Une veste": "A jacket",
+            "Des chaussures": "Shoes",
+            "Un manteau": "A coat",
+            "Un chapeau": "A hat",
+            "Une jupe": "A skirt"
+          }
+        },
+        {
+          "id": "a2-u08-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Inès comes to you. What does she ask?",
+          "french": "Vous faites quelle taille ?",
+          "answer": "Your size",
+          "options": [
+            "The day of the wedding",
+            "Your size",
+            "Your colour"
+          ],
+          "itemId": "quelle-taille",
+          "audio": "assets/audio/a2/u08/vous_faites_quelle_taille.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e3",
+          "type": "buildSentence",
+          "english": "I'm looking for clothes for a wedding.",
+          "tiles": [
+            "mariage",
+            "cherche",
+            "je",
+            "pour",
+            "un",
+            "vêtements",
+            "des"
+          ],
+          "answer": "Je cherche des vêtements pour un mariage.",
+          "itemId": "un-mariage"
+        },
+        {
+          "id": "a2-u08-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Cette robe est belle, je le prends.",
+          "answer": "Cette robe est belle, je la prends.",
+          "options": [
+            "leur",
+            "les",
+            "la"
+          ],
+          "why": "Robe is feminine: la.",
+          "itemId": "je-la-prends"
+        },
+        {
+          "id": "a2-u08-l5-e5",
+          "type": "fillGap",
+          "prompt": "Je peux ___ ce pantalon ?",
+          "answer": "essayer",
+          "options": [
+            "essayer",
+            "essayé",
+            "essaie"
+          ],
+          "itemId": "je-peux-essayer"
+        },
+        {
+          "id": "a2-u08-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She says \"Les cabines sont à droite.\" Where do you go?",
+          "answer": "To the fitting room",
+          "options": [
+            "To the cash desk",
+            "Out of the shop",
+            "To the fitting room"
+          ],
+          "itemId": "la-cabine"
+        },
+        {
+          "id": "a2-u08-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Long": "Not short",
+            "Court": "Short",
+            "Joli": "Pretty",
+            "En solde": "On sale",
+            "La taille": "The size",
+            "La mode": "Fashion",
+            "Lequel ?": "Which one?"
+          }
+        },
+        {
+          "id": "a2-u08-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong with the jacket?",
+          "french": "Cette veste est trop courte.",
+          "answer": "It's too short",
+          "options": [
+            "It's too expensive",
+            "It's too long",
+            "It's too short"
+          ],
+          "itemId": "une-veste",
+          "audio": "assets/audio/a2/u08/cette_veste_est_trop_courte.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e9",
+          "type": "fillGap",
+          "prompt": "Ces chaussures ? Je ___ adore !",
+          "answer": "les",
+          "options": [
+            "les",
+            "la",
+            "leur"
+          ],
+          "itemId": "je-les-aime"
+        },
+        {
+          "id": "a2-u08-l5-e10",
+          "type": "match",
+          "prompt": "Match the question to its answer.",
+          "pairs": {
+            "Le chapeau ?": "Je ne le veux pas.",
+            "La veste ?": "Je la prends.",
+            "Les lunettes ?": "Je les aime bien."
+          },
+          "itemId": "je-ne-le-veux-pas"
+        },
+        {
+          "id": "a2-u08-l5-e11",
+          "type": "buildSentence",
+          "english": "I think this shirt is too big.",
+          "tiles": [
+            "je",
+            "que",
+            "trop",
+            "est",
+            "cette",
+            "grande",
+            "pense",
+            "chemise"
+          ],
+          "answer": "Je pense que cette chemise est trop grande.",
+          "itemId": "je-pense-que"
+        },
+        {
+          "id": "a2-u08-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Je met un pull, il fait froid.",
+          "answer": "Je mets un pull, il fait froid.",
+          "options": [
+            "mettez",
+            "mets",
+            "mettre"
+          ],
+          "why": "With je, it is mets. It sounds the same.",
+          "itemId": "je-mets"
+        },
+        {
+          "id": "a2-u08-l5-e13",
+          "type": "translate",
+          "english": "Does it suit me?",
+          "answer": "Ça me va ?",
+          "alsoCorrect": [
+            "Est-ce que ça me va ?"
+          ],
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does she give her cousin?",
+          "french": "Je lui offre une montre.",
+          "answer": "A watch",
+          "options": [
+            "A dress",
+            "A watch",
+            "A hat"
+          ],
+          "itemId": "je-lui-offre",
+          "audio": "assets/audio/a2/u08/je_lui_offre_une_montre.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Mes parents ? Je leur parle le soir.\" When does this person talk to their parents?",
+          "answer": "In the evening",
+          "options": [
+            "In the evening",
+            "In the morning",
+            "Never"
+          ],
+          "itemId": "je-leur-parle"
+        },
+        {
+          "id": "a2-u08-l5-e16",
+          "type": "fillGap",
+          "prompt": "C'est Paul. Tu ___ connais ?",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "les"
+          ],
+          "itemId": "tu-la-connais"
+        },
+        {
+          "id": "a2-u08-l5-e17",
+          "type": "buildSentence",
+          "english": "My brother? I'm giving him a jumper.",
+          "tiles": [
+            "frère",
+            "un",
+            "mon",
+            "donne",
+            "pull",
+            "lui",
+            "je"
+          ],
+          "answer": "Mon frère ? Je lui donne un pull.",
+          "alsoCorrect": [
+            "Je lui donne un pull, mon frère."
+          ],
+          "itemId": "je-lui-donne"
+        },
+        {
+          "id": "a2-u08-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Des lunettes": "les yeux",
+            "Des chaussures": "les pieds",
+            "Un chapeau": "la tête"
+          },
+          "itemId": "un-chapeau"
+        },
+        {
+          "id": "a2-u08-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Ma tante me dis que je suis beau.",
+          "answer": "Ma tante me dit que je suis beau.",
+          "options": [
+            "dire",
+            "dit",
+            "dites"
+          ],
+          "why": "With elle, it is dit.",
+          "itemId": "il-me-dit"
+        },
+        {
+          "id": "a2-u08-l5-e20",
+          "type": "translate",
+          "english": "I'm wearing black trousers.",
+          "answer": "Je porte un pantalon noir.",
+          "itemId": "un-pantalon"
+        },
+        {
+          "id": "a2-u08-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does he say about the skirt?",
+          "french": "Cette jupe est très jolie.",
+          "answer": "It's pretty",
+          "options": [
+            "It's pretty",
+            "It's in fashion",
+            "It's on sale"
+          ],
+          "itemId": "une-jupe",
+          "audio": "assets/audio/a2/u08/cette_jupe_est_tres_jolie.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Long": "court",
+            "Cher": "en solde",
+            "Joli": "pas beau",
+            "J'aime": "ça ne me plaît pas"
+          },
+          "itemId": "ca-te-plait"
+        },
+        {
+          "id": "a2-u08-l5-e23",
+          "type": "fillGap",
+          "prompt": "Il fait zéro degré, mets ton ___ !",
+          "answer": "manteau",
+          "options": [
+            "manteau",
+            "plan",
+            "bijou"
+          ],
+          "itemId": "un-manteau"
+        },
+        {
+          "id": "a2-u08-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Une chemise",
+            "Un bijou",
+            "Une jupe",
+            "Un pull"
+          ],
+          "answer": "Un bijou",
+          "why": "The others are clothes.",
+          "itemId": "un-bijou"
+        },
+        {
+          "id": "a2-u08-l5-e25",
+          "type": "buildSentence",
+          "english": "The coat is on sale, I'm buying it.",
+          "tiles": [
+            "en",
+            "je",
+            "est",
+            "l'achète",
+            "solde",
+            "le",
+            "manteau"
+          ],
+          "answer": "Le manteau est en solde, je l'achète.",
+          "itemId": "je-lachete"
+        },
+        {
+          "id": "a2-u08-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Laquelle ?\" asks Inès. What is she talking about?",
+          "answer": "Une robe",
+          "options": [
+            "Un pull",
+            "Un pantalon",
+            "Une robe"
+          ],
+          "itemId": "lequel"
+        },
+        {
+          "id": "a2-u08-l5-e27",
+          "type": "dictation",
+          "answer": "Tous mes vêtements sont trop petits.",
+          "itemId": "les-vetements",
+          "audio": "assets/audio/a2/u08/tous_mes_vetements_sont_trop_petits.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je porte une robe rouge au mariage.",
+          "itemId": "une-robe",
+          "audio": "assets/audio/a2/u08/je_porte_une_robe_rouge_au_mariage.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e29",
+          "type": "sayIt",
+          "english": "I'll take it. (the hat)",
+          "answer": "Je le prends.",
+          "itemId": "je-le-prends"
+        },
+        {
+          "id": "a2-u08-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez cette chemise à ma taille ?",
+          "itemId": "la-taille",
+          "audio": "assets/audio/a2/u08/vous_avez_cette_chemise_a_ma_taille.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e31",
+          "type": "sayIt",
+          "english": "I'll call you tonight. (to a friend)",
+          "answer": "Je t'appelle ce soir.",
+          "alsoCorrect": [
+            "Ce soir, je t'appelle."
+          ],
+          "itemId": "je-tappelle"
+        },
+        {
+          "id": "a2-u08-l5-e32",
+          "type": "sayIt",
+          "english": "Is it on sale?",
+          "answer": "C'est en solde ?",
+          "alsoCorrect": [
+            "Est-ce que c'est en solde ?"
+          ],
+          "itemId": "en-solde"
+        },
+        {
+          "id": "a2-u08-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je cherche des chaussures noires.",
+          "itemId": "des-chaussures",
+          "audio": "assets/audio/a2/u08/je_cherche_des_chaussures_noires.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e34",
+          "type": "sayIt",
+          "english": "It's too long.",
+          "answer": "C'est trop long.",
+          "itemId": "long"
+        },
+        {
+          "id": "a2-u08-l5-e35",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cette montre est à la mode.",
+          "itemId": "la-mode",
+          "audio": "assets/audio/a2/u08/cette_montre_est_a_la_mode.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Inès what you take, and why.",
+          "answer": "Je prends… parce que…",
+          "itemId": "je-porte"
+        },
+        {
+          "id": "a2-u08-l5-e37",
+          "type": "dictation",
+          "answer": "J'ai oublié mes lunettes dans la cabine.",
+          "itemId": "des-lunettes",
+          "audio": "assets/audio/a2/u08/jai_oublie_mes_lunettes_dans_la_cabine.mp3"
+        },
+        {
+          "id": "a2-u08-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"Ça te va très bien !\" says Inès. What does she think?",
+          "answer": "You look good",
+          "options": [
+            "You feel good",
+            "You are right",
+            "You look good"
+          ],
+          "itemId": "ca-me-va"
+        },
+        {
+          "id": "a2-u08-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Je lui donne": "I give him, I give her",
+            "Je leur parle": "I talk to them",
+            "Ça te plaît ?": "Do you like it?",
+            "Tu la connais ?": "Do you know her?",
+            "Un pull": "A jumper",
+            "Une montre": "A watch",
+            "Des lunettes": "Glasses",
+            "Un bijou": "A piece of jewellery"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u08-rp",
+    "title": "Something for a wedding",
+    "setting": "A clothes shop on a Saturday afternoon. Your cousin's wedding is next week, and you have nothing to wear.",
+    "aiRole": "Inès, a shop assistant who is honest about what suits you",
+    "learnerGoal": "Say what you are looking for, give your size and a colour, try something on, and decide: say if you take it or not, and why.",
+    "openingLine": "Bonjour ! Je peux vous aider ? Vous cherchez quelque chose pour une fête ?",
+    "targetPhrases": [
+      "Je cherche une robe / un costume",
+      "Je fais du 40",
+      "Je peux l'essayer ?",
+      "C'est trop grand",
+      "Je le prends"
+    ],
+    "maxTurns": 8
+  }
+}

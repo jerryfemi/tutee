@@ -1,0 +1,3005 @@
+{
+  "id": "a2-u03",
+  "level": "A2",
+  "number": 3,
+  "title": "Daily habits",
+  "summary": "Talk about your habits, from the alarm clock to bedtime.",
+  "goals": [
+    "Use verbs with me, te, se: je me lève, il se couche",
+    "Describe how you get ready in the morning",
+    "Say what you usually do, and how often",
+    "Say who you get on with",
+    "Say what went differently this morning"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u03-l1",
+      "title": "I get up at seven",
+      "topic": "Getting up",
+      "outcome": "You can say when you wake up, get up and go to bed.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-me-leve",
+          "type": "grammar",
+          "french": "Je me lève",
+          "english": "I get up",
+          "verb": "se lever",
+          "pronunciation": "zhuh muh LEV",
+          "audio": "assets/audio/a2/u03/je_me_leve.mp3",
+          "note": "Some verbs carry a little word for \"myself\": je me lève is \"I raise myself\". The verb is se lever.",
+          "exampleFrench": "Je me lève à sept heures.",
+          "exampleEnglish": "I get up at seven."
+        },
+        {
+          "id": "tu-te-leves",
+          "type": "grammar",
+          "french": "Tu te lèves",
+          "english": "You get up (to a friend)",
+          "verb": "se lever",
+          "pronunciation": "tew tuh LEV",
+          "audio": "assets/audio/a2/u03/tu_te_leves.mp3",
+          "note": "The little word follows the person: je me, tu te, il se.",
+          "exampleFrench": "Tu te lèves à quelle heure ?",
+          "exampleEnglish": "What time do you get up?"
+        },
+        {
+          "id": "il-se-leve",
+          "type": "grammar",
+          "french": "Il se lève",
+          "english": "He gets up",
+          "verb": "se lever",
+          "pronunciation": "eel suh LEV",
+          "audio": "assets/audio/a2/u03/il_se_leve.mp3",
+          "note": "Se works for il, elle, on, ils and elles.",
+          "exampleFrench": "Il se lève à midi le dimanche.",
+          "exampleEnglish": "He gets up at noon on Sundays."
+        },
+        {
+          "id": "nous-nous-levons",
+          "type": "grammar",
+          "french": "Nous nous levons",
+          "english": "We get up",
+          "verb": "se lever",
+          "pronunciation": "noo noo luh-VOHN",
+          "audio": "assets/audio/a2/u03/nous_nous_levons.mp3",
+          "note": "Two times nous: the person, then the little word. When speaking: on se lève.",
+          "exampleFrench": "Nous nous levons ensemble.",
+          "exampleEnglish": "We get up together."
+        },
+        {
+          "id": "vous-vous-levez",
+          "type": "grammar",
+          "french": "Vous vous levez",
+          "english": "You get up (polite, or several people)",
+          "verb": "se lever",
+          "pronunciation": "voo voo luh-VAY",
+          "audio": "assets/audio/a2/u03/vous_vous_levez.mp3",
+          "note": "Two times vous, in the same way.",
+          "exampleFrench": "Vous vous levez tôt ?",
+          "exampleEnglish": "Do you get up early?"
+        },
+        {
+          "id": "je-me-couche",
+          "type": "grammar",
+          "french": "Je me couche",
+          "english": "I go to bed",
+          "verb": "se coucher",
+          "pronunciation": "zhuh muh KOOSH",
+          "audio": "assets/audio/a2/u03/je_me_couche.mp3",
+          "note": "The opposite of je me lève. The verb is se coucher.",
+          "exampleFrench": "Je me couche à minuit.",
+          "exampleEnglish": "I go to bed at midnight."
+        },
+        {
+          "id": "je-me-reveille",
+          "type": "grammar",
+          "french": "Je me réveille",
+          "english": "I wake up",
+          "verb": "se réveiller",
+          "pronunciation": "zhuh muh ray-VAY",
+          "audio": "assets/audio/a2/u03/je_me_reveille.mp3",
+          "note": "You open your eyes: je me réveille. You leave the bed: je me lève.",
+          "exampleFrench": "Je me réveille à six heures.",
+          "exampleEnglish": "I wake up at six."
+        },
+        {
+          "id": "tot",
+          "type": "word",
+          "french": "Tôt",
+          "english": "Early",
+          "pronunciation": "toh",
+          "audio": "assets/audio/a2/u03/tot.mp3",
+          "note": "The opposite of tard. The last t is silent.",
+          "exampleFrench": "Il est trop tôt !",
+          "exampleEnglish": "It's too early!"
+        },
+        {
+          "id": "dhabitude",
+          "type": "phrase",
+          "french": "D'habitude",
+          "english": "Usually",
+          "pronunciation": "da-bee-TEWD",
+          "audio": "assets/audio/a2/u03/dhabitude.mp3",
+          "note": "Put it at the start of the sentence. The h is silent.",
+          "exampleFrench": "D'habitude, je dîne à huit heures.",
+          "exampleEnglish": "I usually have dinner at eight."
+        },
+        {
+          "id": "le-reveil",
+          "type": "word",
+          "french": "Le réveil",
+          "english": "The alarm clock",
+          "pronunciation": "luh ray-VAY",
+          "audio": "assets/audio/a2/u03/le_reveil.mp3",
+          "note": "It sounds like the end of je me réveille. It also means \"waking up\".",
+          "exampleFrench": "Le réveil sonne à six heures.",
+          "exampleEnglish": "The alarm rings at six."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u03-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je suis allé": "I went",
+            "Je suis rentré": "I came home",
+            "Tard": "Late",
+            "Longtemps": "A long time",
+            "Souvent": "Often",
+            "Toujours": "Always"
+          }
+        },
+        {
+          "id": "a2-u03-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did she forget?",
+          "french": "J'ai oublié ma valise à l'hôtel.",
+          "answer": "Her suitcase",
+          "options": [
+            "Her key",
+            "Her phone",
+            "Her suitcase"
+          ],
+          "itemId": "une-valise",
+          "audio": "assets/audio/a2/u03/jai_oublie_ma_valise_a_lhotel.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e3",
+          "type": "fillGap",
+          "prompt": "Nous ___ restés à la maison hier.",
+          "answer": "sommes",
+          "options": [
+            "sommes",
+            "avons",
+            "êtes"
+          ],
+          "itemId": "nous-sommes-restes"
+        },
+        {
+          "id": "a2-u03-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Fatou says \"Je me lève à six heures.\" What does she do at six?",
+          "answer": "She gets up",
+          "options": [
+            "She comes home",
+            "She goes to bed",
+            "She gets up"
+          ],
+          "itemId": "je-me-leve"
+        },
+        {
+          "id": "a2-u03-l1-e5",
+          "type": "wordCard",
+          "itemId": "je-me-leve"
+        },
+        {
+          "id": "a2-u03-l1-e6",
+          "type": "shadowing",
+          "french": "Je me lève",
+          "itemId": "je-me-leve",
+          "audio": "assets/audio/a2/u03/je_me_leve.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e7",
+          "type": "wordCard",
+          "itemId": "tu-te-leves"
+        },
+        {
+          "id": "a2-u03-l1-e8",
+          "type": "wordCard",
+          "itemId": "il-se-leve"
+        },
+        {
+          "id": "a2-u03-l1-e9",
+          "type": "shadowing",
+          "french": "Il se lève",
+          "itemId": "il-se-leve",
+          "audio": "assets/audio/a2/u03/il_se_leve.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e10",
+          "type": "wordCard",
+          "itemId": "nous-nous-levons"
+        },
+        {
+          "id": "a2-u03-l1-e11",
+          "type": "wordCard",
+          "itemId": "vous-vous-levez"
+        },
+        {
+          "id": "a2-u03-l1-e12",
+          "type": "wordCard",
+          "itemId": "je-me-couche"
+        },
+        {
+          "id": "a2-u03-l1-e13",
+          "type": "shadowing",
+          "french": "Je me couche",
+          "itemId": "je-me-couche",
+          "audio": "assets/audio/a2/u03/je_me_couche.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e14",
+          "type": "wordCard",
+          "itemId": "je-me-reveille"
+        },
+        {
+          "id": "a2-u03-l1-e15",
+          "type": "wordCard",
+          "itemId": "tot"
+        },
+        {
+          "id": "a2-u03-l1-e16",
+          "type": "wordCard",
+          "itemId": "dhabitude"
+        },
+        {
+          "id": "a2-u03-l1-e17",
+          "type": "shadowing",
+          "french": "D'habitude",
+          "itemId": "dhabitude",
+          "audio": "assets/audio/a2/u03/dhabitude.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e18",
+          "type": "wordCard",
+          "itemId": "le-reveil"
+        },
+        {
+          "id": "a2-u03-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does he do at midnight?",
+          "french": "Je me couche à minuit.",
+          "answer": "He goes to bed",
+          "options": [
+            "He goes to bed",
+            "He comes home",
+            "He gets up"
+          ],
+          "itemId": "je-me-couche",
+          "audio": "assets/audio/a2/u03/je_me_couche_a_minuit.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e20",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Je": "me lève",
+            "Il": "se lève",
+            "Nous": "nous levons",
+            "Vous": "vous levez"
+          },
+          "itemId": "nous-nous-levons"
+        },
+        {
+          "id": "a2-u03-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one comes first in the morning?",
+          "answer": "Je me réveille",
+          "options": [
+            "Je me couche",
+            "Je me lève",
+            "Je me réveille"
+          ],
+          "itemId": "je-me-reveille"
+        },
+        {
+          "id": "a2-u03-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "Is it early or late?",
+          "french": "Il est cinq heures, c'est très tôt !",
+          "answer": "Early",
+          "options": [
+            "Late",
+            "Early"
+          ],
+          "itemId": "tot",
+          "audio": "assets/audio/a2/u03/il_est_cinq_heures_cest_tres_tot.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "What wakes you up at six?",
+          "answer": "Le réveil",
+          "options": [
+            "Le repas",
+            "Le ménage",
+            "Le réveil"
+          ],
+          "itemId": "le-reveil"
+        },
+        {
+          "id": "a2-u03-l1-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Tôt": "tard",
+            "Je me lève": "je me couche",
+            "Toujours": "jamais"
+          },
+          "itemId": "tot"
+        },
+        {
+          "id": "a2-u03-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "Who is the question for?",
+          "french": "Vous vous levez à quelle heure ?",
+          "answer": "Someone you say vous to",
+          "options": [
+            "Your best friend",
+            "Someone you say vous to"
+          ],
+          "itemId": "vous-vous-levez",
+          "audio": "assets/audio/a2/u03/vous_vous_levez_a_quelle_heure.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Je me couche",
+            "D'habitude",
+            "Je me lève",
+            "Je me réveille"
+          ],
+          "answer": "D'habitude",
+          "why": "The others say what you do. D'habitude says how often.",
+          "itemId": "dhabitude"
+        },
+        {
+          "id": "a2-u03-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "You ask a friend when they get up. Which one?",
+          "answer": "Tu te lèves à quelle heure ?",
+          "options": [
+            "Tu te lèves à quelle heure ?",
+            "Tu te couches à quelle heure ?",
+            "Tu rentres à quelle heure ?"
+          ],
+          "itemId": "tu-te-leves"
+        },
+        {
+          "id": "a2-u03-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "Who gets up at eight?",
+          "french": "Mon frère se lève à huit heures.",
+          "answer": "My brother",
+          "options": [
+            "My brother",
+            "I do",
+            "We do"
+          ],
+          "itemId": "il-se-leve",
+          "audio": "assets/audio/a2/u03/mon_frere_se_leve_a_huit_heures.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e29",
+          "type": "fillGap",
+          "prompt": "Je ___ lève à sept heures.",
+          "answer": "me",
+          "options": [
+            "te",
+            "me",
+            "se"
+          ],
+          "itemId": "je-me-leve"
+        },
+        {
+          "id": "a2-u03-l1-e30",
+          "type": "buildSentence",
+          "english": "Usually, I go to bed late.",
+          "tiles": [
+            "je",
+            "tard",
+            "couche",
+            "me",
+            "d'habitude"
+          ],
+          "answer": "D'habitude, je me couche tard.",
+          "alsoCorrect": [
+            "Je me couche tard d'habitude."
+          ],
+          "itemId": "dhabitude"
+        },
+        {
+          "id": "a2-u03-l1-e31",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère me lève à cinq heures.",
+          "answer": "Ma mère se lève à cinq heures.",
+          "options": [
+            "vous",
+            "te",
+            "se"
+          ],
+          "why": "With elle, the little word is se.",
+          "itemId": "il-se-leve"
+        },
+        {
+          "id": "a2-u03-l1-e32",
+          "type": "fillGap",
+          "prompt": "Tu ___ lèves tôt demain ?",
+          "answer": "te",
+          "options": [
+            "se",
+            "te",
+            "me"
+          ],
+          "itemId": "tu-te-leves"
+        },
+        {
+          "id": "a2-u03-l1-e33",
+          "type": "translate",
+          "english": "I wake up early.",
+          "answer": "Je me réveille tôt.",
+          "itemId": "je-me-reveille"
+        },
+        {
+          "id": "a2-u03-l1-e34",
+          "type": "buildSentence",
+          "english": "We get up at six on Mondays.",
+          "tiles": [
+            "le",
+            "levons",
+            "nous",
+            "heures",
+            "à",
+            "nous",
+            "lundi",
+            "six"
+          ],
+          "answer": "Nous nous levons à six heures le lundi.",
+          "alsoCorrect": [
+            "Le lundi, nous nous levons à six heures."
+          ],
+          "itemId": "nous-nous-levons"
+        },
+        {
+          "id": "a2-u03-l1-e35",
+          "type": "fixTheMistake",
+          "wrong": "D'habitude, je me couches à minuit.",
+          "answer": "D'habitude, je me couche à minuit.",
+          "options": [
+            "couche",
+            "couchez",
+            "coucher"
+          ],
+          "why": "With je, the verb ends in -e: je me couche.",
+          "itemId": "je-me-couche"
+        },
+        {
+          "id": "a2-u03-l1-e36",
+          "type": "fillGap",
+          "prompt": "Vous vous ___ à quelle heure ?",
+          "answer": "levez",
+          "options": [
+            "levez",
+            "levons",
+            "lève"
+          ],
+          "itemId": "vous-vous-levez"
+        },
+        {
+          "id": "a2-u03-l1-e37",
+          "type": "buildSentence",
+          "english": "The alarm rings too early!",
+          "tiles": [
+            "le",
+            "tôt",
+            "trop",
+            "sonne",
+            "réveil"
+          ],
+          "answer": "Le réveil sonne trop tôt !",
+          "itemId": "le-reveil"
+        },
+        {
+          "id": "a2-u03-l1-e38",
+          "type": "translate",
+          "english": "I get up at seven.",
+          "answer": "Je me lève à sept heures.",
+          "alsoCorrect": [
+            "Je me lève à 7 heures."
+          ],
+          "itemId": "je-me-leve"
+        },
+        {
+          "id": "a2-u03-l1-e39",
+          "type": "dictation",
+          "answer": "Il se lève tôt le samedi.",
+          "itemId": "tot",
+          "audio": "assets/audio/a2/u03/il_se_leve_tot_le_samedi.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me lève à six heures et demie.",
+          "itemId": "je-me-leve",
+          "audio": "assets/audio/a2/u03/je_me_leve_a_six_heures_et_demie.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e41",
+          "type": "sayIt",
+          "english": "I go to bed at eleven.",
+          "answer": "Je me couche à onze heures.",
+          "itemId": "je-me-couche"
+        },
+        {
+          "id": "a2-u03-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'habitude, on se lève tôt.",
+          "itemId": "dhabitude",
+          "audio": "assets/audio/a2/u03/dhabitude_on_se_leve_tot.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e43",
+          "type": "sayIt",
+          "english": "What time do you get up? (to a friend)",
+          "answer": "Tu te lèves à quelle heure ?",
+          "alsoCorrect": [
+            "À quelle heure tu te lèves ?",
+            "À quelle heure est-ce que tu te lèves ?"
+          ],
+          "itemId": "tu-te-leves"
+        },
+        {
+          "id": "a2-u03-l1-e44",
+          "type": "sayIt",
+          "english": "It's too early!",
+          "answer": "C'est trop tôt !",
+          "alsoCorrect": [
+            "Il est trop tôt !"
+          ],
+          "itemId": "tot"
+        },
+        {
+          "id": "a2-u03-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous nous levons ensemble.",
+          "itemId": "nous-nous-levons",
+          "audio": "assets/audio/a2/u03/nous_nous_levons_ensemble.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e46",
+          "type": "sayIt",
+          "english": "What time do you get up? (polite)",
+          "answer": "Vous vous levez à quelle heure ?",
+          "alsoCorrect": [
+            "À quelle heure vous vous levez ?",
+            "À quelle heure est-ce que vous vous levez ?"
+          ],
+          "itemId": "vous-vous-levez"
+        },
+        {
+          "id": "a2-u03-l1-e47",
+          "type": "sayIt",
+          "english": "When do you get up, and when do you go to bed? Say both.",
+          "answer": "Je me lève à… et je me couche à…",
+          "itemId": "je-me-couche"
+        },
+        {
+          "id": "a2-u03-l1-e48",
+          "type": "dictation",
+          "answer": "Je me réveille à cinq heures.",
+          "itemId": "je-me-reveille",
+          "audio": "assets/audio/a2/u03/je_me_reveille_a_cinq_heures.mp3"
+        },
+        {
+          "id": "a2-u03-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Je n'écoute jamais le réveil.\" What does Yao mean?",
+          "answer": "He doesn't listen to the alarm",
+          "options": [
+            "He gets up before the alarm",
+            "He has no alarm clock",
+            "He doesn't listen to the alarm"
+          ],
+          "itemId": "le-reveil"
+        },
+        {
+          "id": "a2-u03-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je me lève": "I get up",
+            "Je me réveille": "I wake up",
+            "Il se lève": "He gets up",
+            "Tu te lèves": "You get up (to a friend)",
+            "Nous nous levons": "We get up",
+            "Vous vous levez": "You get up (polite)",
+            "D'habitude": "Usually",
+            "Le réveil": "The alarm clock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u03-l2",
+      "title": "Hurry up!",
+      "topic": "Getting ready",
+      "outcome": "You can describe your morning, and say you are in a hurry.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-me-douche",
+          "type": "grammar",
+          "french": "Je me douche",
+          "english": "I have a shower",
+          "verb": "se doucher",
+          "pronunciation": "zhuh muh DOOSH",
+          "audio": "assets/audio/a2/u03/je_me_douche.mp3",
+          "note": "The verb is se doucher. Prendre une douche means the same.",
+          "exampleFrench": "Je me douche le matin.",
+          "exampleEnglish": "I have a shower in the morning."
+        },
+        {
+          "id": "je-me-lave-les-mains",
+          "type": "phrase",
+          "french": "Je me lave les mains",
+          "english": "I wash my hands",
+          "verb": "se laver",
+          "pronunciation": "zhuh muh lav lay MAN",
+          "audio": "assets/audio/a2/u03/je_me_lave_les_mains.mp3",
+          "note": "For parts of your body, French says \"I wash myself the hands\": les, not mes.",
+          "exampleFrench": "Je me lave les mains avant le repas.",
+          "exampleEnglish": "I wash my hands before the meal."
+        },
+        {
+          "id": "je-mhabille",
+          "type": "grammar",
+          "french": "Je m'habille",
+          "english": "I get dressed",
+          "verb": "s'habiller",
+          "pronunciation": "zhuh ma-BEE-yuh",
+          "audio": "assets/audio/a2/u03/je_mhabille.mp3",
+          "note": "Before a vowel or a silent h, me becomes m', te becomes t' and se becomes s'.",
+          "exampleFrench": "Je m'habille dans ma chambre.",
+          "exampleEnglish": "I get dressed in my room."
+        },
+        {
+          "id": "je-me-brosse-les-dents",
+          "type": "phrase",
+          "french": "Je me brosse les dents",
+          "english": "I brush my teeth",
+          "verb": "se brosser",
+          "pronunciation": "zhuh muh bross lay DAHN",
+          "audio": "assets/audio/a2/u03/je_me_brosse_les_dents.mp3",
+          "note": "Again les, not mes. The t and s of dents are silent.",
+          "exampleFrench": "Je me brosse les dents deux fois.",
+          "exampleEnglish": "I brush my teeth twice."
+        },
+        {
+          "id": "elle-se-prepare",
+          "type": "grammar",
+          "french": "Elle se prépare",
+          "english": "She gets ready",
+          "verb": "se préparer",
+          "pronunciation": "el suh pray-PAR",
+          "audio": "assets/audio/a2/u03/elle_se_prepare.mp3",
+          "note": "For everything you do before going out.",
+          "exampleFrench": "Elle se prépare en dix minutes.",
+          "exampleEnglish": "She gets ready in ten minutes."
+        },
+        {
+          "id": "ils-se-depechent",
+          "type": "grammar",
+          "french": "Ils se dépêchent",
+          "english": "They hurry",
+          "verb": "se dépêcher",
+          "pronunciation": "eel suh day-PESH",
+          "audio": "assets/audio/a2/u03/ils_se_depechent.mp3",
+          "note": "You don't hear the -ent.",
+          "exampleFrench": "Ils se dépêchent le matin.",
+          "exampleEnglish": "They hurry in the morning."
+        },
+        {
+          "id": "depeche-toi",
+          "type": "phrase",
+          "french": "Dépêche-toi !",
+          "english": "Hurry up! (to a friend)",
+          "verb": "se dépêcher",
+          "pronunciation": "day-pesh TWAH",
+          "audio": "assets/audio/a2/u03/depeche_toi.mp3",
+          "note": "In an order, the little word goes to the end, and te becomes toi. With vous: dépêchez-vous !",
+          "exampleFrench": "Dépêche-toi, il est tard !",
+          "exampleEnglish": "Hurry up, it's late!"
+        },
+        {
+          "id": "presse",
+          "type": "word",
+          "french": "Pressé",
+          "english": "In a hurry",
+          "pronunciation": "preh-SAY",
+          "audio": "assets/audio/a2/u03/presse.mp3",
+          "note": "A person can be pressé, and so can an orange: un jus d'orange pressé.",
+          "exampleFrench": "Désolé, je suis pressé.",
+          "exampleEnglish": "Sorry, I'm in a hurry."
+        },
+        {
+          "id": "en-retard",
+          "type": "phrase",
+          "french": "En retard",
+          "english": "Late (after the right time)",
+          "pronunciation": "ahn ruh-TAR",
+          "audio": "assets/audio/a2/u03/en_retard.mp3",
+          "note": "En retard is for people and trains. Tard is for the time of day.",
+          "exampleFrench": "Je suis en retard !",
+          "exampleEnglish": "I'm late!"
+        },
+        {
+          "id": "vite",
+          "type": "word",
+          "french": "Vite",
+          "english": "Quickly / Fast",
+          "pronunciation": "veet",
+          "audio": "assets/audio/a2/u03/vite.mp3",
+          "note": "It never changes. As an order: Vite !",
+          "exampleFrench": "Tu manges trop vite.",
+          "exampleEnglish": "You eat too fast."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u03-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je me lève": "I get up",
+            "Je me couche": "I go to bed",
+            "Je me réveille": "I wake up",
+            "Tôt": "Early",
+            "D'habitude": "Usually",
+            "Tard": "Late"
+          }
+        },
+        {
+          "id": "a2-u03-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "When does she get up?",
+          "french": "D'habitude, je me lève à cinq heures.",
+          "answer": "At five",
+          "options": [
+            "At nine",
+            "At six",
+            "At five"
+          ],
+          "itemId": "je-me-leve",
+          "audio": "assets/audio/a2/u03/dhabitude_je_me_leve_a_cinq_heures.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Tu se lèves tôt ?",
+          "answer": "Tu te lèves tôt ?",
+          "options": [
+            "vous",
+            "te",
+            "me"
+          ],
+          "why": "With tu, the little word is te.",
+          "itemId": "tu-te-leves"
+        },
+        {
+          "id": "a2-u03-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: it's 8:55, and work starts at 9. Your brother is still in bed. What do you shout?",
+          "answer": "Dépêche-toi !",
+          "options": [
+            "Dépêche-toi !",
+            "Bon appétit !",
+            "Bonne nuit !"
+          ],
+          "itemId": "depeche-toi"
+        },
+        {
+          "id": "a2-u03-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-me-douche"
+        },
+        {
+          "id": "a2-u03-l2-e6",
+          "type": "shadowing",
+          "french": "Je me douche",
+          "itemId": "je-me-douche",
+          "audio": "assets/audio/a2/u03/je_me_douche.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e7",
+          "type": "wordCard",
+          "itemId": "je-me-lave-les-mains"
+        },
+        {
+          "id": "a2-u03-l2-e8",
+          "type": "wordCard",
+          "itemId": "je-mhabille"
+        },
+        {
+          "id": "a2-u03-l2-e9",
+          "type": "shadowing",
+          "french": "Je m'habille",
+          "itemId": "je-mhabille",
+          "audio": "assets/audio/a2/u03/je_mhabille.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e10",
+          "type": "wordCard",
+          "itemId": "je-me-brosse-les-dents"
+        },
+        {
+          "id": "a2-u03-l2-e11",
+          "type": "wordCard",
+          "itemId": "elle-se-prepare"
+        },
+        {
+          "id": "a2-u03-l2-e12",
+          "type": "wordCard",
+          "itemId": "ils-se-depechent"
+        },
+        {
+          "id": "a2-u03-l2-e13",
+          "type": "shadowing",
+          "french": "Ils se dépêchent",
+          "itemId": "ils-se-depechent",
+          "audio": "assets/audio/a2/u03/ils_se_depechent.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e14",
+          "type": "wordCard",
+          "itemId": "depeche-toi"
+        },
+        {
+          "id": "a2-u03-l2-e15",
+          "type": "wordCard",
+          "itemId": "presse"
+        },
+        {
+          "id": "a2-u03-l2-e16",
+          "type": "shadowing",
+          "french": "Pressé",
+          "itemId": "presse",
+          "audio": "assets/audio/a2/u03/presse.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e17",
+          "type": "wordCard",
+          "itemId": "en-retard"
+        },
+        {
+          "id": "a2-u03-l2-e18",
+          "type": "wordCard",
+          "itemId": "vite"
+        },
+        {
+          "id": "a2-u03-l2-e19",
+          "type": "shadowing",
+          "french": "Vite",
+          "itemId": "vite",
+          "audio": "assets/audio/a2/u03/vite.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where is the person?",
+          "french": "Je me douche",
+          "answer": "In the bathroom",
+          "options": [
+            "In the car",
+            "In the bathroom",
+            "In the kitchen"
+          ],
+          "itemId": "je-me-douche",
+          "audio": "assets/audio/a2/u03/je_me_douche.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je me douche": "I have a shower",
+            "Je m'habille": "I get dressed",
+            "Je me brosse les dents": "I brush my teeth",
+            "Je me lave les mains": "I wash my hands",
+            "Dépêche-toi !": "Hurry up!"
+          }
+        },
+        {
+          "id": "a2-u03-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "The train leaves at 8:00. It's 8:05. You are…",
+          "answer": "en retard",
+          "options": [
+            "en voiture",
+            "en retard",
+            "en vacances"
+          ],
+          "itemId": "en-retard"
+        },
+        {
+          "id": "a2-u03-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the person say?",
+          "french": "Désolé, je suis pressé !",
+          "answer": "He's in a hurry",
+          "options": [
+            "He's tired",
+            "He's hungry",
+            "He's in a hurry"
+          ],
+          "itemId": "presse",
+          "audio": "assets/audio/a2/u03/desole_je_suis_presse.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "What do you do before you eat?",
+          "answer": "Je me lave les mains.",
+          "options": [
+            "Je me lave les mains.",
+            "Je me réveille.",
+            "Je me couche."
+          ],
+          "itemId": "je-me-lave-les-mains"
+        },
+        {
+          "id": "a2-u03-l2-e25",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Je": "m'habille",
+            "Tu": "te dépêches",
+            "Elle": "se prépare",
+            "Ils": "se dépêchent"
+          },
+          "itemId": "elle-se-prepare"
+        },
+        {
+          "id": "a2-u03-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Do they have a lot of time?",
+          "french": "Ils se dépêchent, le bus arrive.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "ils-se-depechent",
+          "audio": "assets/audio/a2/u03/ils_se_depechent_le_bus_arrive.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Je me prépare",
+            "Vite",
+            "Je m'habille",
+            "Je me douche"
+          ],
+          "answer": "Vite",
+          "why": "The others are things you do in the morning.",
+          "itemId": "vite"
+        },
+        {
+          "id": "a2-u03-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "After a meal, what do you do?",
+          "answer": "Je me brosse les dents.",
+          "options": [
+            "Je m'habille.",
+            "Je me brosse les dents.",
+            "Je me réveille."
+          ],
+          "itemId": "je-me-brosse-les-dents"
+        },
+        {
+          "id": "a2-u03-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is wrong?",
+          "french": "Tu parles trop vite !",
+          "answer": "You speak too fast",
+          "options": [
+            "You eat too fast",
+            "You speak too much",
+            "You speak too fast"
+          ],
+          "itemId": "vite",
+          "audio": "assets/audio/a2/u03/tu_parles_trop_vite.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e30",
+          "type": "fillGap",
+          "prompt": "Je ___ dans ma chambre.",
+          "answer": "m'habille",
+          "options": [
+            "s'habille",
+            "m'habille",
+            "me habille"
+          ],
+          "itemId": "je-mhabille"
+        },
+        {
+          "id": "a2-u03-l2-e31",
+          "type": "buildSentence",
+          "english": "I have a shower, then I get dressed.",
+          "tiles": [
+            "puis",
+            "je",
+            "je",
+            "me",
+            "douche",
+            "m'habille"
+          ],
+          "answer": "Je me douche, puis je m'habille.",
+          "itemId": "je-me-douche"
+        },
+        {
+          "id": "a2-u03-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ma sœur se prépares vite.",
+          "answer": "Ma sœur se prépare vite.",
+          "options": [
+            "prépares",
+            "préparez",
+            "prépare"
+          ],
+          "why": "With elle, the verb ends in -e: elle se prépare.",
+          "itemId": "elle-se-prepare"
+        },
+        {
+          "id": "a2-u03-l2-e33",
+          "type": "fillGap",
+          "prompt": "Je me brosse ___ dents.",
+          "answer": "les",
+          "options": [
+            "mes",
+            "les",
+            "des"
+          ],
+          "itemId": "je-me-brosse-les-dents"
+        },
+        {
+          "id": "a2-u03-l2-e34",
+          "type": "translate",
+          "english": "Hurry up! (to a friend)",
+          "answer": "Dépêche-toi !",
+          "itemId": "depeche-toi"
+        },
+        {
+          "id": "a2-u03-l2-e35",
+          "type": "buildSentence",
+          "english": "We are late, quickly!",
+          "tiles": [
+            "sommes",
+            "nous",
+            "retard",
+            "vite",
+            "en"
+          ],
+          "answer": "Nous sommes en retard, vite !",
+          "alsoCorrect": [
+            "Vite, nous sommes en retard !"
+          ],
+          "itemId": "en-retard"
+        },
+        {
+          "id": "a2-u03-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mes frères se dépêche toujours.",
+          "answer": "Mes frères se dépêchent toujours.",
+          "options": [
+            "dépêchent",
+            "dépêchez",
+            "dépêches"
+          ],
+          "why": "Mes frères is several people: ils se dépêchent.",
+          "itemId": "ils-se-depechent"
+        },
+        {
+          "id": "a2-u03-l2-e37",
+          "type": "fillGap",
+          "prompt": "Awa est ___ : elle n'a pas le temps.",
+          "answer": "pressée",
+          "options": [
+            "pressée",
+            "pressé",
+            "seule"
+          ],
+          "itemId": "presse"
+        },
+        {
+          "id": "a2-u03-l2-e38",
+          "type": "buildSentence",
+          "english": "I wash my hands before the meal.",
+          "tiles": [
+            "les",
+            "avant",
+            "repas",
+            "lave",
+            "je",
+            "mains",
+            "le",
+            "me"
+          ],
+          "answer": "Je me lave les mains avant le repas.",
+          "alsoCorrect": [
+            "Avant le repas, je me lave les mains."
+          ],
+          "itemId": "je-me-lave-les-mains"
+        },
+        {
+          "id": "a2-u03-l2-e39",
+          "type": "translate",
+          "english": "I'm late.",
+          "answer": "Je suis en retard.",
+          "itemId": "en-retard"
+        },
+        {
+          "id": "a2-u03-l2-e40",
+          "type": "dictation",
+          "answer": "Elle se prépare vite le matin.",
+          "itemId": "vite",
+          "audio": "assets/audio/a2/u03/elle_se_prepare_vite_le_matin.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me lave les mains",
+          "itemId": "je-me-lave-les-mains",
+          "audio": "assets/audio/a2/u03/je_me_lave_les_mains.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e42",
+          "type": "sayIt",
+          "english": "I get dressed.",
+          "answer": "Je m'habille.",
+          "itemId": "je-mhabille"
+        },
+        {
+          "id": "a2-u03-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Dépêche-toi, on est en retard !",
+          "itemId": "depeche-toi",
+          "audio": "assets/audio/a2/u03/depeche_toi_on_est_en_retard.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e44",
+          "type": "sayIt",
+          "english": "I'm in a hurry.",
+          "answer": "Je suis pressé.",
+          "alsoCorrect": [
+            "Je suis pressée."
+          ],
+          "itemId": "presse"
+        },
+        {
+          "id": "a2-u03-l2-e45",
+          "type": "sayIt",
+          "english": "I brush my teeth.",
+          "answer": "Je me brosse les dents.",
+          "itemId": "je-me-brosse-les-dents"
+        },
+        {
+          "id": "a2-u03-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils se dépêchent, ils sont en retard.",
+          "itemId": "ils-se-depechent",
+          "audio": "assets/audio/a2/u03/ils_se_depechent_ils_sont_en_retard.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e47",
+          "type": "sayIt",
+          "english": "I have a shower in the evening.",
+          "answer": "Je me douche le soir.",
+          "alsoCorrect": [
+            "Le soir, je me douche."
+          ],
+          "itemId": "je-me-douche"
+        },
+        {
+          "id": "a2-u03-l2-e48",
+          "type": "sayIt",
+          "english": "Describe your morning in three steps.",
+          "answer": "D'abord, je… Puis je… Ensuite, je…",
+          "itemId": "elle-se-prepare"
+        },
+        {
+          "id": "a2-u03-l2-e49",
+          "type": "dictation",
+          "answer": "Je m'habille vite, je suis pressé.",
+          "itemId": "je-mhabille",
+          "audio": "assets/audio/a2/u03/je_mhabille_vite_je_suis_presse.mp3"
+        },
+        {
+          "id": "a2-u03-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Dépêchez-vous !\" Who is it for?",
+          "answer": "Several people",
+          "options": [
+            "Your little brother",
+            "Several people"
+          ],
+          "itemId": "depeche-toi"
+        },
+        {
+          "id": "a2-u03-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je me douche": "I have a shower",
+            "Je m'habille": "I get dressed",
+            "Elle se prépare": "She gets ready",
+            "Ils se dépêchent": "They hurry",
+            "Pressé": "In a hurry",
+            "En retard": "Late",
+            "Vite": "Quickly",
+            "Dépêche-toi !": "Hurry up!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u03-l3",
+      "title": "We have fun",
+      "topic": "Habits and people",
+      "outcome": "You can say what you don't do, what you are going to do, and who you get on with.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-ne-me-leve-pas",
+          "type": "grammar",
+          "french": "Je ne me lève pas",
+          "english": "I don't get up",
+          "verb": "se lever",
+          "pronunciation": "zhuh nuh muh lev PAH",
+          "audio": "assets/audio/a2/u03/je_ne_me_leve_pas.mp3",
+          "note": "Ne and pas go around both words: ne me lève pas.",
+          "exampleFrench": "Je ne me lève pas tôt le dimanche.",
+          "exampleEnglish": "I don't get up early on Sundays."
+        },
+        {
+          "id": "je-vais-me-coucher",
+          "type": "grammar",
+          "french": "Je vais me coucher",
+          "english": "I'm going to bed",
+          "verb": "se coucher",
+          "pronunciation": "zhuh vay muh koo-SHAY",
+          "audio": "assets/audio/a2/u03/je_vais_me_coucher.mp3",
+          "note": "After another verb, me stays just before the second one.",
+          "exampleFrench": "Bonne nuit, je vais me coucher.",
+          "exampleEnglish": "Good night, I'm going to bed."
+        },
+        {
+          "id": "je-me-repose",
+          "type": "grammar",
+          "french": "Je me repose",
+          "english": "I rest",
+          "verb": "se reposer",
+          "pronunciation": "zhuh muh ruh-POHZ",
+          "audio": "assets/audio/a2/u03/je_me_repose.mp3",
+          "note": "From se reposer. Remember: rester is to stay.",
+          "exampleFrench": "Le dimanche, je me repose.",
+          "exampleEnglish": "On Sundays, I rest."
+        },
+        {
+          "id": "je-mennuie",
+          "type": "grammar",
+          "french": "Je m'ennuie",
+          "english": "I'm bored",
+          "verb": "s'ennuyer",
+          "pronunciation": "zhuh mahn-NWEE",
+          "audio": "assets/audio/a2/u03/je_mennuie.mp3",
+          "note": "You know its cousin: ennuyeux, boring.",
+          "exampleFrench": "Je m'ennuie sans toi.",
+          "exampleEnglish": "I'm bored without you."
+        },
+        {
+          "id": "on-samuse",
+          "type": "grammar",
+          "french": "On s'amuse",
+          "english": "We're having fun",
+          "verb": "s'amuser",
+          "pronunciation": "ohn sa-MEWZ",
+          "audio": "assets/audio/a2/u03/on_samuse.mp3",
+          "note": "From s'amuser. As a wish: Amuse-toi bien !",
+          "exampleFrench": "On s'amuse bien ici !",
+          "exampleEnglish": "We're having a lot of fun here!"
+        },
+        {
+          "id": "je-moccupe-de",
+          "type": "phrase",
+          "french": "Je m'occupe de…",
+          "english": "I look after… / I take care of…",
+          "verb": "s'occuper",
+          "pronunciation": "zhuh mo-kewp DUH",
+          "audio": "assets/audio/a2/u03/je_moccupe_de.mp3",
+          "note": "For children, for the cooking, for a problem.",
+          "exampleFrench": "Je m'occupe de ma petite sœur.",
+          "exampleEnglish": "I look after my little sister."
+        },
+        {
+          "id": "tu-tentends-bien-avec",
+          "type": "phrase",
+          "french": "Tu t'entends bien avec… ?",
+          "english": "Do you get on well with…?",
+          "verb": "s'entendre",
+          "pronunciation": "tew tahn-tahn byan ah-VEK",
+          "audio": "assets/audio/a2/u03/tu_tentends_bien_avec.mp3",
+          "note": "From s'entendre.",
+          "exampleFrench": "Tu t'entends bien avec tes parents ?",
+          "exampleEnglish": "Do you get on well with your parents?"
+        },
+        {
+          "id": "parfois",
+          "type": "word",
+          "french": "Parfois",
+          "english": "Sometimes",
+          "pronunciation": "par-FWAH",
+          "audio": "assets/audio/a2/u03/parfois.mp3",
+          "note": "Quelquefois means the same. In between souvent and jamais.",
+          "exampleFrench": "Parfois, je mange au restaurant.",
+          "exampleEnglish": "Sometimes I eat at a restaurant."
+        },
+        {
+          "id": "chaque",
+          "type": "word",
+          "french": "Chaque",
+          "english": "Each / Every",
+          "pronunciation": "shak",
+          "audio": "assets/audio/a2/u03/chaque.mp3",
+          "note": "Always with one thing: chaque jour, but tous les jours.",
+          "exampleFrench": "Chaque soir, je lis un peu.",
+          "exampleEnglish": "Every evening, I read a little."
+        },
+        {
+          "id": "rarement",
+          "type": "word",
+          "french": "Rarement",
+          "english": "Rarely",
+          "pronunciation": "rar-MAHN",
+          "audio": "assets/audio/a2/u03/rarement.mp3",
+          "note": "It goes after the verb, like souvent.",
+          "exampleFrench": "Je sors rarement le lundi.",
+          "exampleEnglish": "I rarely go out on Mondays."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u03-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je m'habille": "I get dressed",
+            "Je me douche": "I have a shower",
+            "En retard": "Late",
+            "Vite": "Quickly",
+            "Pressé": "In a hurry",
+            "Tôt": "Early"
+          }
+        },
+        {
+          "id": "a2-u03-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What do they do?",
+          "french": "Ils se dépêchent",
+          "answer": "They hurry",
+          "options": [
+            "They hurry",
+            "They sleep",
+            "They get dressed"
+          ],
+          "itemId": "ils-se-depechent",
+          "audio": "assets/audio/a2/u03/ils_se_depechent.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e3",
+          "type": "fillGap",
+          "prompt": "Je ___ lave les mains avant de manger.",
+          "answer": "me",
+          "options": [
+            "ma",
+            "mes",
+            "me"
+          ],
+          "itemId": "je-me-lave-les-mains"
+        },
+        {
+          "id": "a2-u03-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: at a great party, someone says \"On s'amuse bien !\" How is it going?",
+          "answer": "They are having fun",
+          "options": [
+            "They want to go home",
+            "They are having fun",
+            "They are bored"
+          ],
+          "itemId": "on-samuse"
+        },
+        {
+          "id": "a2-u03-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-ne-me-leve-pas"
+        },
+        {
+          "id": "a2-u03-l3-e6",
+          "type": "shadowing",
+          "french": "Je ne me lève pas",
+          "itemId": "je-ne-me-leve-pas",
+          "audio": "assets/audio/a2/u03/je_ne_me_leve_pas.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e7",
+          "type": "wordCard",
+          "itemId": "je-vais-me-coucher"
+        },
+        {
+          "id": "a2-u03-l3-e8",
+          "type": "wordCard",
+          "itemId": "je-me-repose"
+        },
+        {
+          "id": "a2-u03-l3-e9",
+          "type": "shadowing",
+          "french": "Je me repose",
+          "itemId": "je-me-repose",
+          "audio": "assets/audio/a2/u03/je_me_repose.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e10",
+          "type": "wordCard",
+          "itemId": "je-mennuie"
+        },
+        {
+          "id": "a2-u03-l3-e11",
+          "type": "wordCard",
+          "itemId": "on-samuse"
+        },
+        {
+          "id": "a2-u03-l3-e12",
+          "type": "wordCard",
+          "itemId": "je-moccupe-de"
+        },
+        {
+          "id": "a2-u03-l3-e13",
+          "type": "shadowing",
+          "french": "Je m'occupe de…",
+          "itemId": "je-moccupe-de",
+          "audio": "assets/audio/a2/u03/je_moccupe_de.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e14",
+          "type": "wordCard",
+          "itemId": "tu-tentends-bien-avec"
+        },
+        {
+          "id": "a2-u03-l3-e15",
+          "type": "wordCard",
+          "itemId": "parfois"
+        },
+        {
+          "id": "a2-u03-l3-e16",
+          "type": "wordCard",
+          "itemId": "chaque"
+        },
+        {
+          "id": "a2-u03-l3-e17",
+          "type": "shadowing",
+          "french": "Chaque",
+          "itemId": "chaque",
+          "audio": "assets/audio/a2/u03/chaque.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e18",
+          "type": "wordCard",
+          "itemId": "rarement"
+        },
+        {
+          "id": "a2-u03-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the person do on Sundays?",
+          "french": "Le dimanche, je me repose.",
+          "answer": "Rests",
+          "options": [
+            "Rests",
+            "Works",
+            "Goes out"
+          ],
+          "itemId": "je-me-repose",
+          "audio": "assets/audio/a2/u03/le_dimanche_je_me_repose.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Parfois": "Sometimes",
+            "Chaque": "Every",
+            "Rarement": "Rarely",
+            "Je m'ennuie": "I'm bored",
+            "On s'amuse": "We're having fun"
+          }
+        },
+        {
+          "id": "a2-u03-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "Je ne me lève pas tôt.",
+          "options": [
+            "Je me ne lève pas tôt.",
+            "Je ne lève me pas tôt.",
+            "Je ne me lève pas tôt."
+          ],
+          "itemId": "je-ne-me-leve-pas"
+        },
+        {
+          "id": "a2-u03-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does he say?",
+          "french": "Bonne nuit, je vais me coucher.",
+          "answer": "He's going to bed",
+          "options": [
+            "He's going out",
+            "He's getting up",
+            "He's going to bed"
+          ],
+          "itemId": "je-vais-me-coucher",
+          "audio": "assets/audio/a2/u03/bonne_nuit_je_vais_me_coucher.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "The film is long, and nothing happens. What do you say?",
+          "answer": "Je m'ennuie.",
+          "options": [
+            "Je m'habille.",
+            "Je m'ennuie.",
+            "Je m'amuse."
+          ],
+          "itemId": "je-mennuie"
+        },
+        {
+          "id": "a2-u03-l3-e24",
+          "type": "match",
+          "prompt": "From often to never: match the French to the English.",
+          "pairs": {
+            "Souvent": "often",
+            "Parfois": "sometimes",
+            "Rarement": "rarely",
+            "Jamais": "never"
+          },
+          "itemId": "rarement"
+        },
+        {
+          "id": "a2-u03-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does Léa do?",
+          "french": "Léa s'occupe des enfants.",
+          "answer": "She looks after the children",
+          "options": [
+            "She looks after the children",
+            "She looks for the children",
+            "She plays with the children"
+          ],
+          "itemId": "je-moccupe-de",
+          "audio": "assets/audio/a2/u03/lea_soccupe_des_enfants.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e26",
+          "type": "oddOneOut",
+          "options": [
+            "On s'amuse",
+            "Chaque semaine",
+            "Je m'ennuie",
+            "Je me repose"
+          ],
+          "answer": "Chaque semaine",
+          "why": "The others say what people do. Chaque semaine says how often.",
+          "itemId": "chaque"
+        },
+        {
+          "id": "a2-u03-l3-e27",
+          "type": "multipleChoice",
+          "prompt": "\"Je m'entends bien avec Paul.\" What do you think of Paul?",
+          "answer": "I like him",
+          "options": [
+            "I like him",
+            "I don't know him",
+            "I don't like him"
+          ],
+          "itemId": "tu-tentends-bien-avec"
+        },
+        {
+          "id": "a2-u03-l3-e28",
+          "type": "listenAndChoose",
+          "prompt": "How often does he cook?",
+          "french": "Je fais parfois la cuisine.",
+          "answer": "Sometimes",
+          "options": [
+            "Never",
+            "Sometimes",
+            "Every day"
+          ],
+          "itemId": "parfois",
+          "audio": "assets/audio/a2/u03/je_fais_parfois_la_cuisine.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e29",
+          "type": "fillGap",
+          "prompt": "Je ne ___ couche pas tard.",
+          "answer": "me",
+          "options": [
+            "te",
+            "se",
+            "me"
+          ],
+          "itemId": "je-ne-me-leve-pas"
+        },
+        {
+          "id": "a2-u03-l3-e30",
+          "type": "buildSentence",
+          "english": "I'm going to rest this evening.",
+          "tiles": [
+            "je",
+            "me",
+            "reposer",
+            "ce",
+            "soir",
+            "vais"
+          ],
+          "answer": "Je vais me reposer ce soir.",
+          "alsoCorrect": [
+            "Ce soir, je vais me reposer."
+          ],
+          "itemId": "je-me-repose"
+        },
+        {
+          "id": "a2-u03-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Je vais se coucher.",
+          "answer": "Je vais me coucher.",
+          "options": [
+            "vous",
+            "te",
+            "me"
+          ],
+          "why": "The person is je, so it is me, also after vais.",
+          "itemId": "je-vais-me-coucher"
+        },
+        {
+          "id": "a2-u03-l3-e32",
+          "type": "fillGap",
+          "prompt": "Tu t'entends bien ___ ta sœur ?",
+          "answer": "avec",
+          "options": [
+            "avec",
+            "sans",
+            "à"
+          ],
+          "itemId": "tu-tentends-bien-avec"
+        },
+        {
+          "id": "a2-u03-l3-e33",
+          "type": "translate",
+          "english": "I look after my brother.",
+          "answer": "Je m'occupe de mon frère.",
+          "itemId": "je-moccupe-de"
+        },
+        {
+          "id": "a2-u03-l3-e34",
+          "type": "buildSentence",
+          "english": "We always have fun together. (casual)",
+          "tiles": [
+            "toujours",
+            "s'amuse",
+            "on",
+            "ensemble"
+          ],
+          "answer": "On s'amuse toujours ensemble.",
+          "itemId": "on-samuse"
+        },
+        {
+          "id": "a2-u03-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "Chaque jours, je prends le bus.",
+          "answer": "Chaque jour, je prends le bus.",
+          "options": [
+            "jour",
+            "journées",
+            "semaines"
+          ],
+          "why": "Chaque goes with one thing only: chaque jour.",
+          "itemId": "chaque"
+        },
+        {
+          "id": "a2-u03-l3-e36",
+          "type": "fillGap",
+          "prompt": "Je sors ___ : une ou deux fois par an.",
+          "answer": "rarement",
+          "options": [
+            "souvent",
+            "toujours",
+            "rarement"
+          ],
+          "itemId": "rarement"
+        },
+        {
+          "id": "a2-u03-l3-e37",
+          "type": "buildSentence",
+          "english": "Sometimes, I'm bored at work.",
+          "tiles": [
+            "parfois",
+            "je",
+            "travail",
+            "m'ennuie",
+            "au"
+          ],
+          "answer": "Parfois, je m'ennuie au travail.",
+          "alsoCorrect": [
+            "Je m'ennuie parfois au travail.",
+            "Je m'ennuie au travail parfois."
+          ],
+          "itemId": "je-mennuie"
+        },
+        {
+          "id": "a2-u03-l3-e38",
+          "type": "translate",
+          "english": "I don't get up early.",
+          "answer": "Je ne me lève pas tôt.",
+          "itemId": "je-ne-me-leve-pas"
+        },
+        {
+          "id": "a2-u03-l3-e39",
+          "type": "dictation",
+          "answer": "Chaque soir, je me couche tôt.",
+          "itemId": "chaque",
+          "audio": "assets/audio/a2/u03/chaque_soir_je_me_couche_tot.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne me lève pas tôt le week-end.",
+          "itemId": "je-ne-me-leve-pas",
+          "audio": "assets/audio/a2/u03/je_ne_me_leve_pas_tot_le_week_end.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e41",
+          "type": "sayIt",
+          "english": "I'm going to bed.",
+          "answer": "Je vais me coucher.",
+          "itemId": "je-vais-me-coucher"
+        },
+        {
+          "id": "a2-u03-l3-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je m'occupe de la cuisine.",
+          "itemId": "je-moccupe-de",
+          "audio": "assets/audio/a2/u03/je_moccupe_de_la_cuisine.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e43",
+          "type": "sayIt",
+          "english": "I'm bored!",
+          "answer": "Je m'ennuie !",
+          "itemId": "je-mennuie"
+        },
+        {
+          "id": "a2-u03-l3-e44",
+          "type": "sayIt",
+          "english": "We're having a lot of fun! (casual)",
+          "answer": "On s'amuse bien !",
+          "alsoCorrect": [
+            "On s'amuse beaucoup !"
+          ],
+          "itemId": "on-samuse"
+        },
+        {
+          "id": "a2-u03-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Parfois, je me repose l'après-midi.",
+          "itemId": "parfois",
+          "audio": "assets/audio/a2/u03/parfois_je_me_repose_lapres_midi.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e46",
+          "type": "sayIt",
+          "english": "Do you get on well with your brother? (to a friend)",
+          "answer": "Tu t'entends bien avec ton frère ?",
+          "alsoCorrect": [
+            "Est-ce que tu t'entends bien avec ton frère ?"
+          ],
+          "itemId": "tu-tentends-bien-avec"
+        },
+        {
+          "id": "a2-u03-l3-e47",
+          "type": "sayIt",
+          "english": "What do you rarely do? Say one thing.",
+          "answer": "Je… rarement…",
+          "itemId": "rarement"
+        },
+        {
+          "id": "a2-u03-l3-e48",
+          "type": "dictation",
+          "answer": "Je me repose parfois au jardin.",
+          "itemId": "parfois",
+          "audio": "assets/audio/a2/u03/je_me_repose_parfois_au_jardin.mp3"
+        },
+        {
+          "id": "a2-u03-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Amuse-toi bien !\" When do you say it?",
+          "answer": "Before a friend goes to a party",
+          "options": [
+            "Before a friend goes to a party",
+            "When a friend is late",
+            "When a friend goes to bed"
+          ],
+          "itemId": "on-samuse"
+        },
+        {
+          "id": "a2-u03-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je me repose": "I rest",
+            "Je m'ennuie": "I'm bored",
+            "On s'amuse": "We're having fun",
+            "Je m'occupe de…": "I look after…",
+            "Parfois": "Sometimes",
+            "Rarement": "Rarely",
+            "Tu t'entends bien avec… ?": "Do you get on well with…?",
+            "Je vais me coucher": "I'm going to bed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u03-l4",
+      "title": "What happened this morning?",
+      "topic": "A bad morning",
+      "outcome": "You can tell what went wrong this morning.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-me-suis-leve",
+          "type": "grammar",
+          "french": "Je me suis levé",
+          "english": "I got up (said by a man)",
+          "verb": "se lever",
+          "pronunciation": "zhuh muh swee luh-VAY",
+          "audio": "assets/audio/a2/u03/je_me_suis_leve.mp3",
+          "note": "Verbs with me, te, se always use être in the past. A woman writes levée.",
+          "exampleFrench": "Je me suis levé à cinq heures.",
+          "exampleEnglish": "I got up at five."
+        },
+        {
+          "id": "tu-tes-couche",
+          "type": "grammar",
+          "french": "Tu t'es couché",
+          "english": "You went to bed (to a man)",
+          "verb": "se coucher",
+          "pronunciation": "tew tay koo-SHAY",
+          "audio": "assets/audio/a2/u03/tu_tes_couche.mp3",
+          "note": "Te becomes t' before es. To a woman: couchée.",
+          "exampleFrench": "Tu t'es couché à quelle heure ?",
+          "exampleEnglish": "What time did you go to bed?"
+        },
+        {
+          "id": "elle-sest-depechee",
+          "type": "grammar",
+          "french": "Elle s'est dépêchée",
+          "english": "She hurried",
+          "verb": "se dépêcher",
+          "pronunciation": "el say day-peh-SHAY",
+          "audio": "assets/audio/a2/u03/elle_sest_depechee.mp3",
+          "note": "Se becomes s' before est. For a woman, add an e.",
+          "exampleFrench": "Elle s'est dépêchée pour prendre le bus.",
+          "exampleEnglish": "She hurried to catch the bus."
+        },
+        {
+          "id": "on-sest-amuses",
+          "type": "grammar",
+          "french": "On s'est amusés",
+          "english": "We had fun",
+          "verb": "s'amuser",
+          "pronunciation": "ohn say ta-mew-ZAY",
+          "audio": "assets/audio/a2/u03/on_sest_amuses.mp3",
+          "note": "With on for \"we\", add an s: amusés. You don't hear it.",
+          "exampleFrench": "On s'est bien amusés à la fête.",
+          "exampleEnglish": "We had a lot of fun at the party."
+        },
+        {
+          "id": "nous-nous-sommes-reposes",
+          "type": "grammar",
+          "french": "Nous nous sommes reposés",
+          "english": "We rested",
+          "verb": "se reposer",
+          "pronunciation": "noo noo som ruh-poh-ZAY",
+          "audio": "assets/audio/a2/u03/nous_nous_sommes_reposes.mp3",
+          "note": "The whole pattern: person, little word, être, past form.",
+          "exampleFrench": "Nous nous sommes reposés à la plage.",
+          "exampleEnglish": "We rested at the beach."
+        },
+        {
+          "id": "je-ne-me-suis-pas-reveille",
+          "type": "grammar",
+          "french": "Je ne me suis pas réveillé",
+          "english": "I didn't wake up (said by a man)",
+          "verb": "se réveiller",
+          "pronunciation": "zhuh nuh muh swee pah ray-vay-YAY",
+          "audio": "assets/audio/a2/u03/je_ne_me_suis_pas_reveille.mp3",
+          "note": "Ne and pas go around me suis.",
+          "exampleFrench": "Désolé, je ne me suis pas réveillé.",
+          "exampleEnglish": "Sorry, I didn't wake up."
+        },
+        {
+          "id": "quest-ce-qui-sest-passe",
+          "type": "phrase",
+          "french": "Qu'est-ce qui s'est passé ?",
+          "english": "What happened?",
+          "verb": "se passer",
+          "pronunciation": "kess kee say pah-SAY",
+          "audio": "assets/audio/a2/u03/quest_ce_qui_sest_passe.mp3",
+          "note": "Learn it as one piece. For now: Qu'est-ce qui se passe ?",
+          "exampleFrench": "Tu es triste ? Qu'est-ce qui s'est passé ?",
+          "exampleEnglish": "Are you sad? What happened?"
+        },
+        {
+          "id": "ce-matin",
+          "type": "phrase",
+          "french": "Ce matin",
+          "english": "This morning",
+          "pronunciation": "suh ma-TAN",
+          "audio": "assets/audio/a2/u03/ce_matin.mp3",
+          "note": "Like ce soir. It can be for now or for a morning that is over.",
+          "exampleFrench": "Ce matin, je me suis levé tôt.",
+          "exampleEnglish": "This morning, I got up early."
+        },
+        {
+          "id": "avant",
+          "type": "word",
+          "french": "Avant",
+          "english": "Before",
+          "pronunciation": "ah-VAHN",
+          "audio": "assets/audio/a2/u03/avant.mp3",
+          "note": "The opposite of après. Before a verb: avant de manger.",
+          "exampleFrench": "Je me douche avant le petit-déjeuner.",
+          "exampleEnglish": "I have a shower before breakfast."
+        },
+        {
+          "id": "le-bruit",
+          "type": "word",
+          "french": "Le bruit",
+          "english": "Noise",
+          "pronunciation": "luh BRWEE",
+          "audio": "assets/audio/a2/u03/le_bruit.mp3",
+          "note": "The t is silent. For a noise you make: faire du bruit.",
+          "exampleFrench": "Il y a trop de bruit ici.",
+          "exampleEnglish": "There is too much noise here."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u03-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "On s'amuse": "We're having fun",
+            "Je m'ennuie": "I'm bored",
+            "Parfois": "Sometimes",
+            "Chaque": "Every",
+            "Je me repose": "I rest",
+            "Dépêche-toi !": "Hurry up!"
+          }
+        },
+        {
+          "id": "a2-u03-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he do in the evening?",
+          "french": "Le soir, je m'occupe des enfants.",
+          "answer": "Looks after the children",
+          "options": [
+            "Goes out with friends",
+            "Looks after the children",
+            "Goes to bed early"
+          ],
+          "itemId": "je-moccupe-de",
+          "audio": "assets/audio/a2/u03/le_soir_je_moccupe_des_enfants.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je ne se lève pas tôt.",
+          "answer": "Je ne me lève pas tôt.",
+          "options": [
+            "me",
+            "vous",
+            "te"
+          ],
+          "why": "With je, the little word is me.",
+          "itemId": "je-ne-me-leve-pas"
+        },
+        {
+          "id": "a2-u03-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Je me suis levé à midi.\" Is it today's plan, or is it over?",
+          "answer": "It's over",
+          "options": [
+            "It's over",
+            "It's a plan"
+          ],
+          "itemId": "je-me-suis-leve"
+        },
+        {
+          "id": "a2-u03-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-me-suis-leve"
+        },
+        {
+          "id": "a2-u03-l4-e6",
+          "type": "shadowing",
+          "french": "Je me suis levé",
+          "itemId": "je-me-suis-leve",
+          "audio": "assets/audio/a2/u03/je_me_suis_leve.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e7",
+          "type": "wordCard",
+          "itemId": "tu-tes-couche"
+        },
+        {
+          "id": "a2-u03-l4-e8",
+          "type": "wordCard",
+          "itemId": "elle-sest-depechee"
+        },
+        {
+          "id": "a2-u03-l4-e9",
+          "type": "shadowing",
+          "french": "Elle s'est dépêchée",
+          "itemId": "elle-sest-depechee",
+          "audio": "assets/audio/a2/u03/elle_sest_depechee.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e10",
+          "type": "wordCard",
+          "itemId": "on-sest-amuses"
+        },
+        {
+          "id": "a2-u03-l4-e11",
+          "type": "wordCard",
+          "itemId": "nous-nous-sommes-reposes"
+        },
+        {
+          "id": "a2-u03-l4-e12",
+          "type": "wordCard",
+          "itemId": "je-ne-me-suis-pas-reveille"
+        },
+        {
+          "id": "a2-u03-l4-e13",
+          "type": "shadowing",
+          "french": "Je ne me suis pas réveillé",
+          "itemId": "je-ne-me-suis-pas-reveille",
+          "audio": "assets/audio/a2/u03/je_ne_me_suis_pas_reveille.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e14",
+          "type": "wordCard",
+          "itemId": "quest-ce-qui-sest-passe"
+        },
+        {
+          "id": "a2-u03-l4-e15",
+          "type": "wordCard",
+          "itemId": "ce-matin"
+        },
+        {
+          "id": "a2-u03-l4-e16",
+          "type": "wordCard",
+          "itemId": "avant"
+        },
+        {
+          "id": "a2-u03-l4-e17",
+          "type": "shadowing",
+          "french": "Avant",
+          "itemId": "avant",
+          "audio": "assets/audio/a2/u03/avant.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e18",
+          "type": "wordCard",
+          "itemId": "le-bruit"
+        },
+        {
+          "id": "a2-u03-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "Why is he late?",
+          "french": "Désolé, je ne me suis pas réveillé.",
+          "answer": "He didn't wake up",
+          "options": [
+            "He lost his key",
+            "He missed the bus",
+            "He didn't wake up"
+          ],
+          "itemId": "je-ne-me-suis-pas-reveille",
+          "audio": "assets/audio/a2/u03/desole_je_ne_me_suis_pas_reveille.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e20",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Je": "me suis levé",
+            "Tu": "t'es couché",
+            "Elle": "s'est dépêchée",
+            "Nous": "nous sommes reposés"
+          },
+          "itemId": "nous-nous-sommes-reposes"
+        },
+        {
+          "id": "a2-u03-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "You find your friend crying. What do you ask?",
+          "answer": "Qu'est-ce qui s'est passé ?",
+          "options": [
+            "Qu'est-ce qui s'est passé ?",
+            "Tu t'es levé à quelle heure ?",
+            "On s'est bien amusés ?"
+          ],
+          "itemId": "quest-ce-qui-sest-passe"
+        },
+        {
+          "id": "a2-u03-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "How was the party?",
+          "french": "On s'est bien amusés !",
+          "answer": "Fun",
+          "options": [
+            "Short",
+            "Boring",
+            "Fun"
+          ],
+          "itemId": "on-sest-amuses",
+          "audio": "assets/audio/a2/u03/on_sest_bien_amuses.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "The past of se lever, se coucher and se reposer uses…",
+          "answer": "être",
+          "options": [
+            "aller",
+            "être",
+            "avoir"
+          ],
+          "itemId": "nous-nous-sommes-reposes"
+        },
+        {
+          "id": "a2-u03-l4-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Avant": "après",
+            "Ce matin": "ce soir",
+            "Le bruit": "le calme",
+            "Je me suis levé": "je me suis couché"
+          },
+          "itemId": "avant"
+        },
+        {
+          "id": "a2-u03-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the question ask?",
+          "french": "Tu t'es couché tard ?",
+          "answer": "If you went to bed late",
+          "options": [
+            "If you got up late",
+            "If you went to bed late",
+            "If you slept badly"
+          ],
+          "itemId": "tu-tes-couche",
+          "audio": "assets/audio/a2/u03/tu_tes_couche_tard.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Ce matin",
+            "Hier",
+            "Avant",
+            "Le bruit"
+          ],
+          "answer": "Le bruit",
+          "why": "The others say when.",
+          "itemId": "le-bruit"
+        },
+        {
+          "id": "a2-u03-l4-e27",
+          "type": "multipleChoice",
+          "prompt": "What did Zoé do? \"Zoé s'est dépêchée.\"",
+          "answer": "She hurried",
+          "options": [
+            "She rested",
+            "She hurried",
+            "She got lost"
+          ],
+          "itemId": "elle-sest-depechee"
+        },
+        {
+          "id": "a2-u03-l4-e28",
+          "type": "listenAndChoose",
+          "prompt": "When did he leave?",
+          "french": "Il est parti ce matin.",
+          "answer": "This morning",
+          "options": [
+            "Yesterday morning",
+            "This morning",
+            "This evening"
+          ],
+          "itemId": "ce-matin",
+          "audio": "assets/audio/a2/u03/il_est_parti_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e29",
+          "type": "fillGap",
+          "prompt": "Je me ___ levé à six heures.",
+          "answer": "suis",
+          "options": [
+            "es",
+            "ai",
+            "suis"
+          ],
+          "itemId": "je-me-suis-leve"
+        },
+        {
+          "id": "a2-u03-l4-e30",
+          "type": "buildSentence",
+          "english": "This morning, I got up very late.",
+          "tiles": [
+            "très",
+            "tard",
+            "ce",
+            "suis",
+            "levé",
+            "je",
+            "me",
+            "matin"
+          ],
+          "answer": "Ce matin, je me suis levé très tard.",
+          "alsoCorrect": [
+            "Je me suis levé très tard ce matin."
+          ],
+          "itemId": "ce-matin"
+        },
+        {
+          "id": "a2-u03-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "Elle s'a dépêchée.",
+          "answer": "Elle s'est dépêchée.",
+          "options": [
+            "s'es",
+            "s'ai",
+            "s'est"
+          ],
+          "why": "With se, use être: elle s'est dépêchée.",
+          "itemId": "elle-sest-depechee"
+        },
+        {
+          "id": "a2-u03-l4-e32",
+          "type": "fillGap",
+          "prompt": "Tu ___ couché à quelle heure ?",
+          "answer": "t'es",
+          "options": [
+            "te",
+            "t'es",
+            "t'as"
+          ],
+          "itemId": "tu-tes-couche"
+        },
+        {
+          "id": "a2-u03-l4-e33",
+          "type": "translate",
+          "english": "What happened?",
+          "answer": "Qu'est-ce qui s'est passé ?",
+          "alsoCorrect": [
+            "Il s'est passé quoi ?",
+            "Que s'est-il passé ?"
+          ],
+          "itemId": "quest-ce-qui-sest-passe"
+        },
+        {
+          "id": "a2-u03-l4-e34",
+          "type": "buildSentence",
+          "english": "There is too much noise.",
+          "tiles": [
+            "a",
+            "de",
+            "il",
+            "y",
+            "trop",
+            "bruit"
+          ],
+          "answer": "Il y a trop de bruit.",
+          "itemId": "le-bruit"
+        },
+        {
+          "id": "a2-u03-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "Nous nous avons reposés hier.",
+          "answer": "Nous nous sommes reposés hier.",
+          "options": [
+            "sommes",
+            "sont",
+            "êtes"
+          ],
+          "why": "These verbs use être: nous nous sommes reposés.",
+          "itemId": "nous-nous-sommes-reposes"
+        },
+        {
+          "id": "a2-u03-l4-e36",
+          "type": "fillGap",
+          "prompt": "On ___ bien amusés hier soir.",
+          "answer": "s'est",
+          "options": [
+            "s'est",
+            "se",
+            "s'a"
+          ],
+          "itemId": "on-sest-amuses"
+        },
+        {
+          "id": "a2-u03-l4-e37",
+          "type": "buildSentence",
+          "english": "I have a shower before breakfast.",
+          "tiles": [
+            "le",
+            "petit-déjeuner",
+            "je",
+            "me",
+            "avant",
+            "douche"
+          ],
+          "answer": "Je me douche avant le petit-déjeuner.",
+          "alsoCorrect": [
+            "Avant le petit-déjeuner, je me douche."
+          ],
+          "itemId": "avant"
+        },
+        {
+          "id": "a2-u03-l4-e38",
+          "type": "translate",
+          "english": "I didn't wake up.",
+          "answer": "Je ne me suis pas réveillé.",
+          "alsoCorrect": [
+            "Je ne me suis pas réveillée."
+          ],
+          "itemId": "je-ne-me-suis-pas-reveille"
+        },
+        {
+          "id": "a2-u03-l4-e39",
+          "type": "dictation",
+          "answer": "Elle s'est couchée avant minuit.",
+          "itemId": "avant",
+          "audio": "assets/audio/a2/u03/elle_sest_couchee_avant_minuit.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me suis levé à sept heures.",
+          "itemId": "je-me-suis-leve",
+          "audio": "assets/audio/a2/u03/je_me_suis_leve_a_sept_heures.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e41",
+          "type": "sayIt",
+          "english": "We had a lot of fun! (casual)",
+          "answer": "On s'est bien amusés !",
+          "alsoCorrect": [
+            "On s'est beaucoup amusés !"
+          ],
+          "itemId": "on-sest-amuses"
+        },
+        {
+          "id": "a2-u03-l4-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Qu'est-ce qui s'est passé ce matin ?",
+          "itemId": "quest-ce-qui-sest-passe",
+          "audio": "assets/audio/a2/u03/quest_ce_qui_sest_passe_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e43",
+          "type": "sayIt",
+          "english": "Sorry, I didn't wake up.",
+          "answer": "Désolé, je ne me suis pas réveillé.",
+          "alsoCorrect": [
+            "Désolée, je ne me suis pas réveillée."
+          ],
+          "itemId": "je-ne-me-suis-pas-reveille"
+        },
+        {
+          "id": "a2-u03-l4-e44",
+          "type": "sayIt",
+          "english": "What time did you go to bed? (to a friend)",
+          "answer": "Tu t'es couché à quelle heure ?",
+          "alsoCorrect": [
+            "Tu t'es couchée à quelle heure ?",
+            "À quelle heure tu t'es couché ?"
+          ],
+          "itemId": "tu-tes-couche"
+        },
+        {
+          "id": "a2-u03-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous nous sommes reposés pendant une heure.",
+          "itemId": "nous-nous-sommes-reposes",
+          "audio": "assets/audio/a2/u03/nous_nous_sommes_reposes_pendant_une_heure.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e46",
+          "type": "sayIt",
+          "english": "She hurried.",
+          "answer": "Elle s'est dépêchée.",
+          "itemId": "elle-sest-depechee"
+        },
+        {
+          "id": "a2-u03-l4-e47",
+          "type": "sayIt",
+          "english": "What did you do this morning? Say two things, with me.",
+          "answer": "Ce matin, je me suis… et je me suis…",
+          "itemId": "ce-matin"
+        },
+        {
+          "id": "a2-u03-l4-e48",
+          "type": "dictation",
+          "answer": "Le bruit est dans la rue.",
+          "itemId": "le-bruit",
+          "audio": "assets/audio/a2/u03/le_bruit_est_dans_la_rue.mp3"
+        },
+        {
+          "id": "a2-u03-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "\"Je me suis réveillé avant le réveil.\" When did he wake up?",
+          "answer": "Before the alarm",
+          "options": [
+            "After the alarm",
+            "With the alarm",
+            "Before the alarm"
+          ],
+          "itemId": "avant"
+        },
+        {
+          "id": "a2-u03-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je me suis levé": "I got up",
+            "Tu t'es couché": "You went to bed",
+            "Elle s'est dépêchée": "She hurried",
+            "On s'est amusés": "We had fun",
+            "Ce matin": "This morning",
+            "Avant": "Before",
+            "Le bruit": "Noise",
+            "Qu'est-ce qui s'est passé ?": "What happened?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u03-l5",
+      "title": "Late again",
+      "outcome": "You can explain why you are late, and talk about your habits.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u03-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je me réveille": "I wake up",
+            "Je me lève": "I get up",
+            "Je me douche": "I have a shower",
+            "Je m'habille": "I get dressed",
+            "Je me brosse les dents": "I brush my teeth",
+            "Je me couche": "I go to bed",
+            "Je me repose": "I rest"
+          }
+        },
+        {
+          "id": "a2-u03-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Your manager is waiting. What does she ask?",
+          "french": "Qu'est-ce qui s'est passé ce matin ?",
+          "answer": "What happened",
+          "options": [
+            "What happened",
+            "What you want",
+            "What time it is"
+          ],
+          "itemId": "quest-ce-qui-sest-passe",
+          "audio": "assets/audio/a2/u03/quest_ce_qui_sest_passe_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e3",
+          "type": "fillGap",
+          "prompt": "Désolé, je suis en ___.",
+          "answer": "retard",
+          "options": [
+            "retard",
+            "tard",
+            "voiture"
+          ],
+          "itemId": "en-retard"
+        },
+        {
+          "id": "a2-u03-l5-e4",
+          "type": "buildSentence",
+          "english": "I didn't wake up this morning.",
+          "tiles": [
+            "matin",
+            "je",
+            "me",
+            "ne",
+            "réveillé",
+            "suis",
+            "pas",
+            "ce"
+          ],
+          "answer": "Je ne me suis pas réveillé ce matin.",
+          "alsoCorrect": [
+            "Ce matin, je ne me suis pas réveillé."
+          ],
+          "itemId": "je-ne-me-suis-pas-reveille"
+        },
+        {
+          "id": "a2-u03-l5-e5",
+          "type": "fixTheMistake",
+          "wrong": "Je me ai levé trop tard.",
+          "answer": "Je me suis levé trop tard.",
+          "options": [
+            "es",
+            "suis",
+            "vais"
+          ],
+          "why": "These verbs use être: je me suis levé.",
+          "itemId": "je-me-suis-leve"
+        },
+        {
+          "id": "a2-u03-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She asks \"Et le réveil ?\" What does she mean?",
+          "answer": "Your alarm clock",
+          "options": [
+            "Your bus",
+            "Your alarm clock",
+            "Your breakfast"
+          ],
+          "itemId": "le-reveil"
+        },
+        {
+          "id": "a2-u03-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "D'habitude": "Usually",
+            "Souvent": "Often",
+            "Parfois": "Sometimes",
+            "Rarement": "Rarely",
+            "Jamais": "Never",
+            "Chaque": "Every",
+            "Tôt": "Early"
+          }
+        },
+        {
+          "id": "a2-u03-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "When does he usually get up?",
+          "french": "D'habitude, je me lève à six heures.",
+          "answer": "At six",
+          "options": [
+            "At six",
+            "At ten",
+            "At seven"
+          ],
+          "itemId": "dhabitude",
+          "audio": "assets/audio/a2/u03/dhabitude_je_me_leve_a_six_heures.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e9",
+          "type": "fillGap",
+          "prompt": "Tu te ___ à quelle heure le lundi ?",
+          "answer": "lèves",
+          "options": [
+            "levez",
+            "lève",
+            "lèves"
+          ],
+          "itemId": "tu-te-leves"
+        },
+        {
+          "id": "a2-u03-l5-e10",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Il": "se lève",
+            "Nous": "nous levons",
+            "Vous": "vous levez",
+            "Tu": "t'es couché"
+          },
+          "itemId": "vous-vous-levez"
+        },
+        {
+          "id": "a2-u03-l5-e11",
+          "type": "buildSentence",
+          "english": "We get up early every morning.",
+          "tiles": [
+            "nous",
+            "matin",
+            "nous",
+            "chaque",
+            "tôt",
+            "levons"
+          ],
+          "answer": "Nous nous levons tôt chaque matin.",
+          "alsoCorrect": [
+            "Chaque matin, nous nous levons tôt."
+          ],
+          "itemId": "nous-nous-levons"
+        },
+        {
+          "id": "a2-u03-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Mon père me lève à quatre heures.",
+          "answer": "Mon père se lève à quatre heures.",
+          "options": [
+            "se",
+            "nous",
+            "te"
+          ],
+          "why": "With il, the little word is se.",
+          "itemId": "il-se-leve"
+        },
+        {
+          "id": "a2-u03-l5-e13",
+          "type": "translate",
+          "english": "Hurry up! (to a friend)",
+          "answer": "Dépêche-toi !",
+          "itemId": "depeche-toi"
+        },
+        {
+          "id": "a2-u03-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Do they get on well?",
+          "french": "Je m'entends très bien avec mon frère.",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "tu-tentends-bien-avec",
+          "audio": "assets/audio/a2/u03/je_mentends_tres_bien_avec_mon_frere.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "Who looks after the children?",
+          "answer": "Je m'occupe des enfants.",
+          "options": [
+            "Je m'occupe des enfants.",
+            "Je m'amuse beaucoup.",
+            "Je m'ennuie parfois."
+          ],
+          "itemId": "je-moccupe-de"
+        },
+        {
+          "id": "a2-u03-l5-e16",
+          "type": "fillGap",
+          "prompt": "Je ne ___ lève jamais avant sept heures.",
+          "answer": "me",
+          "options": [
+            "me",
+            "se",
+            "nous"
+          ],
+          "itemId": "je-ne-me-leve-pas"
+        },
+        {
+          "id": "a2-u03-l5-e17",
+          "type": "buildSentence",
+          "english": "I'm going to rest, there is too much noise here.",
+          "tiles": [
+            "ici",
+            "a",
+            "je",
+            "bruit",
+            "y",
+            "vais",
+            "trop",
+            "il",
+            "de",
+            "reposer",
+            "me"
+          ],
+          "answer": "Je vais me reposer, il y a trop de bruit ici.",
+          "itemId": "le-bruit"
+        },
+        {
+          "id": "a2-u03-l5-e18",
+          "type": "match",
+          "prompt": "Match each moment to what you do.",
+          "pairs": {
+            "Avant le repas": "je me lave les mains",
+            "Après le repas": "je me brosse les dents",
+            "Le soir": "je me couche"
+          },
+          "itemId": "je-me-lave-les-mains"
+        },
+        {
+          "id": "a2-u03-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Mes sœurs se prépare vite.",
+          "answer": "Mes sœurs se préparent vite.",
+          "options": [
+            "prépares",
+            "préparez",
+            "préparent"
+          ],
+          "why": "Several people: elles se préparent.",
+          "itemId": "elle-se-prepare"
+        },
+        {
+          "id": "a2-u03-l5-e20",
+          "type": "translate",
+          "english": "I'm in a hurry.",
+          "answer": "Je suis pressé.",
+          "alsoCorrect": [
+            "Je suis pressée."
+          ],
+          "itemId": "presse"
+        },
+        {
+          "id": "a2-u03-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How was their evening?",
+          "french": "On s'est bien amusés chez Awa.",
+          "answer": "Fun",
+          "options": [
+            "Fun",
+            "Quiet",
+            "Boring"
+          ],
+          "itemId": "on-sest-amuses",
+          "audio": "assets/audio/a2/u03/on_sest_bien_amuses_chez_awa.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e22",
+          "type": "match",
+          "prompt": "Match the question to its answer.",
+          "pairs": {
+            "Tu t'es couché tard ?": "Non, avant minuit.",
+            "Tu t'ennuies ?": "Non, je m'amuse bien.",
+            "Tu te douches quand ?": "Le matin.",
+            "Tu sors souvent ?": "Non, rarement."
+          },
+          "itemId": "rarement"
+        },
+        {
+          "id": "a2-u03-l5-e23",
+          "type": "fillGap",
+          "prompt": "Elle s'est ___ pour prendre le train.",
+          "answer": "dépêchée",
+          "options": [
+            "dépêché",
+            "dépêcher",
+            "dépêchée"
+          ],
+          "itemId": "elle-sest-depechee"
+        },
+        {
+          "id": "a2-u03-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Rarement",
+            "Vite",
+            "Souvent",
+            "Parfois"
+          ],
+          "answer": "Vite",
+          "why": "The others say how often.",
+          "itemId": "vite"
+        },
+        {
+          "id": "a2-u03-l5-e25",
+          "type": "buildSentence",
+          "english": "We rested at the beach all day.",
+          "tiles": [
+            "nous",
+            "sommes",
+            "plage",
+            "nous",
+            "à",
+            "reposés",
+            "la",
+            "toute",
+            "journée",
+            "la"
+          ],
+          "answer": "Nous nous sommes reposés à la plage toute la journée.",
+          "alsoCorrect": [
+            "Nous nous sommes reposés toute la journée à la plage."
+          ],
+          "itemId": "nous-nous-sommes-reposes"
+        },
+        {
+          "id": "a2-u03-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Je vais me coucher.\" What time is it, more or less?",
+          "answer": "Late in the evening",
+          "options": [
+            "Late in the evening",
+            "Early in the morning",
+            "Noon"
+          ],
+          "itemId": "je-vais-me-coucher"
+        },
+        {
+          "id": "a2-u03-l5-e27",
+          "type": "dictation",
+          "answer": "Tu t'es couché avant minuit ?",
+          "itemId": "tu-tes-couche",
+          "audio": "assets/audio/a2/u03/tu_tes_couche_avant_minuit.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me douche et je m'habille vite.",
+          "itemId": "je-me-douche",
+          "audio": "assets/audio/a2/u03/je_me_douche_et_je_mhabille_vite.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e29",
+          "type": "sayIt",
+          "english": "I got up at five this morning.",
+          "answer": "Je me suis levé à cinq heures ce matin.",
+          "alsoCorrect": [
+            "Je me suis levée à cinq heures ce matin.",
+            "Ce matin, je me suis levé à cinq heures."
+          ],
+          "itemId": "ce-matin"
+        },
+        {
+          "id": "a2-u03-l5-e30",
+          "type": "sayIt",
+          "english": "They hurry.",
+          "answer": "Ils se dépêchent.",
+          "alsoCorrect": [
+            "Elles se dépêchent."
+          ],
+          "itemId": "ils-se-depechent"
+        },
+        {
+          "id": "a2-u03-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me réveille parfois avant le réveil.",
+          "itemId": "je-me-reveille",
+          "audio": "assets/audio/a2/u03/je_me_reveille_parfois_avant_le_reveil.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e32",
+          "type": "sayIt",
+          "english": "I'm bored at home.",
+          "answer": "Je m'ennuie à la maison.",
+          "itemId": "je-mennuie"
+        },
+        {
+          "id": "a2-u03-l5-e33",
+          "type": "sayIt",
+          "english": "I go to bed early every evening.",
+          "answer": "Je me couche tôt chaque soir.",
+          "alsoCorrect": [
+            "Chaque soir, je me couche tôt.",
+            "Je me couche tôt tous les soirs.",
+            "Tous les soirs, je me couche tôt."
+          ],
+          "itemId": "chaque"
+        },
+        {
+          "id": "a2-u03-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On s'amuse bien ensemble.",
+          "itemId": "on-samuse",
+          "audio": "assets/audio/a2/u03/on_samuse_bien_ensemble.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e35",
+          "type": "sayIt",
+          "english": "I rest on Sundays.",
+          "answer": "Je me repose le dimanche.",
+          "alsoCorrect": [
+            "Le dimanche, je me repose."
+          ],
+          "itemId": "je-me-repose"
+        },
+        {
+          "id": "a2-u03-l5-e36",
+          "type": "sayIt",
+          "english": "Say sorry to Madame Sarr, and say what happened this morning.",
+          "answer": "Désolé, je suis en retard. Ce matin…",
+          "alsoCorrect": [
+            "Désolée, je suis en retard. Ce matin…"
+          ],
+          "itemId": "en-retard"
+        },
+        {
+          "id": "a2-u03-l5-e37",
+          "type": "dictation",
+          "answer": "Je me brosse les dents avant de sortir.",
+          "itemId": "je-me-brosse-les-dents",
+          "audio": "assets/audio/a2/u03/je_me_brosse_les_dents_avant_de_sortir.mp3"
+        },
+        {
+          "id": "a2-u03-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"Demain, je vais me lever tôt.\" What do you promise?",
+          "answer": "To get up early",
+          "options": [
+            "To get up early",
+            "To hurry",
+            "To go to bed early"
+          ],
+          "itemId": "tot"
+        },
+        {
+          "id": "a2-u03-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Pressé": "In a hurry",
+            "En retard": "Late",
+            "Ce matin": "This morning",
+            "Avant": "Before",
+            "Le bruit": "Noise",
+            "Je m'habille": "I get dressed",
+            "Je me couche": "I go to bed",
+            "Parfois": "Sometimes"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u03-rp",
+    "title": "Late again",
+    "setting": "It's 9:30 at the office. You were supposed to start at 9, and your manager is waiting by the door with a small smile.",
+    "aiRole": "Madame Sarr, your manager, who is strict but fair",
+    "learnerGoal": "Say sorry for being late, explain what happened this morning, step by step, and say what you usually do. Promise to get up earlier.",
+    "openingLine": "Bonjour ! Il est neuf heures et demie. Qu'est-ce qui s'est passé ce matin ?",
+    "targetPhrases": [
+      "Désolé, je suis en retard",
+      "Je ne me suis pas réveillé",
+      "D'habitude, je me lève à…",
+      "Je me suis dépêché",
+      "Demain, je vais me lever tôt"
+    ],
+    "maxTurns": 8
+  }
+}

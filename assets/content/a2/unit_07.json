@@ -1,0 +1,2988 @@
+{
+  "id": "a2-u07",
+  "level": "A2",
+  "number": 7,
+  "title": "Childhood",
+  "summary": "Talk about when you were little, and how things have changed.",
+  "goals": [
+    "Say how things used to be: j'étais, j'avais",
+    "Say what you used to do: je jouais, on allait",
+    "Talk about your grandparents, aunts and uncles",
+    "Share a memory",
+    "Compare before and now"
+  ],
+  "lessons": [
+    {
+      "id": "a2-u07-l1",
+      "title": "When I was little",
+      "topic": "How you were",
+      "outcome": "You can say what you were like as a child.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jetais",
+          "type": "grammar",
+          "french": "J'étais",
+          "english": "I was",
+          "verb": "être",
+          "pronunciation": "zhay-TEH",
+          "audio": "assets/audio/a2/u07/jetais.mp3",
+          "note": "The past for how things were, not for what happened once. You know c'était. It is the same verb.",
+          "exampleFrench": "J'étais très fatigué.",
+          "exampleEnglish": "I was very tired."
+        },
+        {
+          "id": "tu-etais",
+          "type": "grammar",
+          "french": "Tu étais",
+          "english": "You were (to a friend)",
+          "verb": "être",
+          "pronunciation": "tew ay-TEH",
+          "audio": "assets/audio/a2/u07/tu_etais.mp3",
+          "note": "It sounds like j'étais: the last s is silent.",
+          "exampleFrench": "Tu étais où hier ?",
+          "exampleEnglish": "Where were you yesterday?"
+        },
+        {
+          "id": "il-etait",
+          "type": "grammar",
+          "french": "Il était",
+          "english": "He was",
+          "verb": "être",
+          "pronunciation": "eel ay-TEH",
+          "audio": "assets/audio/a2/u07/il_etait.mp3",
+          "note": "The ending changes on paper, -ais or -ait, but not in the mouth.",
+          "exampleFrench": "Il était professeur.",
+          "exampleEnglish": "He was a teacher."
+        },
+        {
+          "id": "nous-etions",
+          "type": "grammar",
+          "french": "Nous étions",
+          "english": "We were",
+          "verb": "être",
+          "pronunciation": "noo zay-TYOHN",
+          "audio": "assets/audio/a2/u07/nous_etions.mp3",
+          "note": "The ending for nous is -ions.",
+          "exampleFrench": "Nous étions cinq enfants.",
+          "exampleEnglish": "There were five of us children."
+        },
+        {
+          "id": "ils-etaient",
+          "type": "grammar",
+          "french": "Ils étaient",
+          "english": "They were",
+          "verb": "être",
+          "pronunciation": "eel zay-TEH",
+          "audio": "assets/audio/a2/u07/ils_etaient.mp3",
+          "note": "The -aient sounds just like -ais. The person before the verb tells you who.",
+          "exampleFrench": "Ils étaient très gentils.",
+          "exampleEnglish": "They were very kind."
+        },
+        {
+          "id": "javais",
+          "type": "grammar",
+          "french": "J'avais",
+          "english": "I had",
+          "verb": "avoir",
+          "pronunciation": "zha-VEH",
+          "audio": "assets/audio/a2/u07/javais.mp3",
+          "note": "For your age too: j'avais dix ans, I was ten.",
+          "exampleFrench": "J'avais dix ans.",
+          "exampleEnglish": "I was ten."
+        },
+        {
+          "id": "quand-jetais-petit",
+          "type": "phrase",
+          "french": "Quand j'étais petit",
+          "english": "When I was little (said by a man)",
+          "verb": "être",
+          "pronunciation": "kahn zhay-teh puh-TEE",
+          "audio": "assets/audio/a2/u07/quand_jetais_petit.mp3",
+          "note": "A woman says petite, and you hear the t.",
+          "exampleFrench": "Quand j'étais petit, j'avais un chien.",
+          "exampleEnglish": "When I was little, I had a dog."
+        },
+        {
+          "id": "timide",
+          "type": "word",
+          "french": "Timide",
+          "english": "Shy",
+          "pronunciation": "tee-MEED",
+          "audio": "assets/audio/a2/u07/timide.mp3",
+          "note": "The same for a man and a woman.",
+          "exampleFrench": "J'étais un enfant timide.",
+          "exampleEnglish": "I was a shy child."
+        },
+        {
+          "id": "sage",
+          "type": "word",
+          "french": "Sage",
+          "english": "Well-behaved",
+          "pronunciation": "sazh",
+          "audio": "assets/audio/a2/u07/sage.mp3",
+          "note": "For a child: good and quiet. For an old person: wise.",
+          "exampleFrench": "Sois sage à l'école !",
+          "exampleEnglish": "Be good at school!"
+        },
+        {
+          "id": "lenfance",
+          "type": "word",
+          "french": "L'enfance",
+          "english": "Childhood",
+          "pronunciation": "lahn-FAHNSS",
+          "audio": "assets/audio/a2/u07/lenfance.mp3",
+          "note": "From enfant. Mon enfance: my childhood.",
+          "exampleFrench": "J'ai eu une enfance heureuse.",
+          "exampleEnglish": "I had a happy childhood."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u07-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Meilleur": "Better",
+            "Pareil": "The same",
+            "Le monde": "The world",
+            "L'été": "Summer",
+            "Il pleut": "It's raining",
+            "Un arbre": "A tree"
+          }
+        },
+        {
+          "id": "a2-u07-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "How was yesterday's film?",
+          "french": "C'était le pire film de l'année !",
+          "answer": "Terrible",
+          "options": [
+            "Long",
+            "Great",
+            "Terrible"
+          ],
+          "itemId": "le-pire",
+          "audio": "assets/audio/a2/u07/cetait_le_pire_film_de_lannee.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "C'est le plus belle ville du pays.",
+          "answer": "C'est la plus belle ville du pays.",
+          "options": [
+            "les",
+            "une",
+            "la"
+          ],
+          "why": "Ville is feminine: la plus belle ville.",
+          "itemId": "le-plus-beau"
+        },
+        {
+          "id": "a2-u07-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Quand j'étais petite, j'habitais à Dakar.\" When was that?",
+          "answer": "When she was a child",
+          "options": [
+            "When she was a child",
+            "Last week",
+            "Now"
+          ],
+          "itemId": "quand-jetais-petit"
+        },
+        {
+          "id": "a2-u07-l1-e5",
+          "type": "wordCard",
+          "itemId": "jetais"
+        },
+        {
+          "id": "a2-u07-l1-e6",
+          "type": "shadowing",
+          "french": "J'étais",
+          "itemId": "jetais",
+          "audio": "assets/audio/a2/u07/jetais.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e7",
+          "type": "wordCard",
+          "itemId": "tu-etais"
+        },
+        {
+          "id": "a2-u07-l1-e8",
+          "type": "wordCard",
+          "itemId": "il-etait"
+        },
+        {
+          "id": "a2-u07-l1-e9",
+          "type": "shadowing",
+          "french": "Il était",
+          "itemId": "il-etait",
+          "audio": "assets/audio/a2/u07/il_etait.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e10",
+          "type": "wordCard",
+          "itemId": "nous-etions"
+        },
+        {
+          "id": "a2-u07-l1-e11",
+          "type": "wordCard",
+          "itemId": "ils-etaient"
+        },
+        {
+          "id": "a2-u07-l1-e12",
+          "type": "shadowing",
+          "french": "Ils étaient",
+          "itemId": "ils-etaient",
+          "audio": "assets/audio/a2/u07/ils_etaient.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e13",
+          "type": "wordCard",
+          "itemId": "javais"
+        },
+        {
+          "id": "a2-u07-l1-e14",
+          "type": "wordCard",
+          "itemId": "quand-jetais-petit"
+        },
+        {
+          "id": "a2-u07-l1-e15",
+          "type": "shadowing",
+          "french": "Quand j'étais petit",
+          "itemId": "quand-jetais-petit",
+          "audio": "assets/audio/a2/u07/quand_jetais_petit.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e16",
+          "type": "wordCard",
+          "itemId": "timide"
+        },
+        {
+          "id": "a2-u07-l1-e17",
+          "type": "wordCard",
+          "itemId": "sage"
+        },
+        {
+          "id": "a2-u07-l1-e18",
+          "type": "wordCard",
+          "itemId": "lenfance"
+        },
+        {
+          "id": "a2-u07-l1-e19",
+          "type": "shadowing",
+          "french": "L'enfance",
+          "itemId": "lenfance",
+          "audio": "assets/audio/a2/u07/lenfance.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "How old was he?",
+          "french": "J'avais douze ans.",
+          "answer": "Twelve",
+          "options": [
+            "Two",
+            "Ten",
+            "Twelve"
+          ],
+          "itemId": "javais",
+          "audio": "assets/audio/a2/u07/javais_douze_ans.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "J'étais": "I was",
+            "Nous étions": "We were",
+            "J'avais": "I had",
+            "Timide": "Shy",
+            "Quand j'étais petit": "When I was little"
+          }
+        },
+        {
+          "id": "a2-u07-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "A child never speaks to people they don't know. What is this child like?",
+          "answer": "Timide",
+          "options": [
+            "Drôle",
+            "Sage",
+            "Timide"
+          ],
+          "itemId": "timide"
+        },
+        {
+          "id": "a2-u07-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What was his father's job?",
+          "french": "Mon père était cuisinier.",
+          "answer": "A cook",
+          "options": [
+            "A teacher",
+            "A cook",
+            "A nurse"
+          ],
+          "itemId": "il-etait",
+          "audio": "assets/audio/a2/u07/mon_pere_etait_cuisinier.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "Which one is about long ago?",
+          "answer": "Ils étaient jeunes.",
+          "options": [
+            "Ils étaient jeunes.",
+            "Ils vont être jeunes.",
+            "Ils sont jeunes."
+          ],
+          "itemId": "ils-etaient"
+        },
+        {
+          "id": "a2-u07-l1-e25",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Tu": "étais",
+            "Il": "était",
+            "Nous": "étions",
+            "Ils": "étaient"
+          },
+          "itemId": "tu-etais"
+        },
+        {
+          "id": "a2-u07-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want to know?",
+          "french": "Tu étais où ce matin ?",
+          "answer": "Where you were",
+          "options": [
+            "Where you are",
+            "Where you were",
+            "Where you are going"
+          ],
+          "itemId": "tu-etais",
+          "audio": "assets/audio/a2/u07/tu_etais_ou_ce_matin.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Sage",
+            "Timide",
+            "Gentil",
+            "L'enfance"
+          ],
+          "answer": "L'enfance",
+          "why": "The others say what someone is like.",
+          "itemId": "lenfance"
+        },
+        {
+          "id": "a2-u07-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "Paul never shouts, eats well and goes to bed at eight. What does his grandmother say?",
+          "answer": "Il est très sage.",
+          "options": [
+            "Il est très fatigué.",
+            "Il est très pressé.",
+            "Il est très sage."
+          ],
+          "itemId": "sage"
+        },
+        {
+          "id": "a2-u07-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "How many children were there?",
+          "french": "Nous étions quatre enfants à la maison.",
+          "answer": "Four",
+          "options": [
+            "Four",
+            "Five",
+            "Fourteen"
+          ],
+          "itemId": "nous-etions",
+          "audio": "assets/audio/a2/u07/nous_etions_quatre_enfants_a_la_maison.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e30",
+          "type": "fillGap",
+          "prompt": "Quand j'___ petit, j'habitais à Lagos.",
+          "answer": "étais",
+          "options": [
+            "était",
+            "étais",
+            "suis"
+          ],
+          "itemId": "jetais"
+        },
+        {
+          "id": "a2-u07-l1-e31",
+          "type": "buildSentence",
+          "english": "My parents were very young.",
+          "tiles": [
+            "jeunes",
+            "étaient",
+            "parents",
+            "mes",
+            "très"
+          ],
+          "answer": "Mes parents étaient très jeunes.",
+          "itemId": "ils-etaient"
+        },
+        {
+          "id": "a2-u07-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Nous étaient cinq à table.",
+          "answer": "Nous étions cinq à table.",
+          "options": [
+            "était",
+            "étions",
+            "étais"
+          ],
+          "why": "With nous, the ending is -ions: nous étions.",
+          "itemId": "nous-etions"
+        },
+        {
+          "id": "a2-u07-l1-e33",
+          "type": "fillGap",
+          "prompt": "J'___ sept ans sur cette photo.",
+          "answer": "avais",
+          "options": [
+            "ai",
+            "étais",
+            "avais"
+          ],
+          "itemId": "javais"
+        },
+        {
+          "id": "a2-u07-l1-e34",
+          "type": "translate",
+          "english": "He was very shy.",
+          "answer": "Il était très timide.",
+          "itemId": "timide"
+        },
+        {
+          "id": "a2-u07-l1-e35",
+          "type": "buildSentence",
+          "english": "When I was little, I had a red bag.",
+          "tiles": [
+            "j'avais",
+            "rouge",
+            "quand",
+            "petit",
+            "sac",
+            "j'étais",
+            "un"
+          ],
+          "answer": "Quand j'étais petit, j'avais un sac rouge.",
+          "alsoCorrect": [
+            "J'avais un sac rouge quand j'étais petit."
+          ],
+          "itemId": "quand-jetais-petit"
+        },
+        {
+          "id": "a2-u07-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère étais professeur.",
+          "answer": "Ma mère était professeur.",
+          "options": [
+            "était",
+            "étions",
+            "étaient"
+          ],
+          "why": "With elle, write était. It sounds the same.",
+          "itemId": "il-etait"
+        },
+        {
+          "id": "a2-u07-l1-e37",
+          "type": "fillGap",
+          "prompt": "Tu ___ sage à l'école ?",
+          "answer": "étais",
+          "options": [
+            "était",
+            "étais",
+            "étions"
+          ],
+          "itemId": "tu-etais"
+        },
+        {
+          "id": "a2-u07-l1-e38",
+          "type": "buildSentence",
+          "english": "I had a very happy childhood.",
+          "tiles": [
+            "très",
+            "enfance",
+            "une",
+            "heureuse",
+            "eu",
+            "j'ai"
+          ],
+          "answer": "J'ai eu une enfance très heureuse.",
+          "itemId": "lenfance"
+        },
+        {
+          "id": "a2-u07-l1-e39",
+          "type": "translate",
+          "english": "I was tired yesterday.",
+          "answer": "J'étais fatigué hier.",
+          "alsoCorrect": [
+            "J'étais fatiguée hier.",
+            "Hier, j'étais fatigué.",
+            "Hier, j'étais fatiguée."
+          ],
+          "itemId": "jetais"
+        },
+        {
+          "id": "a2-u07-l1-e40",
+          "type": "dictation",
+          "answer": "Mon frère et moi, nous étions très sages.",
+          "itemId": "sage",
+          "audio": "assets/audio/a2/u07/mon_frere_et_moi_nous_etions_tres_sages.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quand j'étais petit, j'étais timide.",
+          "itemId": "quand-jetais-petit",
+          "audio": "assets/audio/a2/u07/quand_jetais_petit_jetais_timide.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e42",
+          "type": "sayIt",
+          "english": "I was ten.",
+          "answer": "J'avais dix ans.",
+          "itemId": "javais"
+        },
+        {
+          "id": "a2-u07-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mes parents étaient jeunes et beaux.",
+          "itemId": "ils-etaient",
+          "audio": "assets/audio/a2/u07/mes_parents_etaient_jeunes_et_beaux.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e44",
+          "type": "sayIt",
+          "english": "Where were you yesterday? (to a friend)",
+          "answer": "Tu étais où hier ?",
+          "alsoCorrect": [
+            "Où est-ce que tu étais hier ?",
+            "Où étais-tu hier ?",
+            "Où tu étais hier ?"
+          ],
+          "itemId": "tu-etais"
+        },
+        {
+          "id": "a2-u07-l1-e45",
+          "type": "sayIt",
+          "english": "We were tired.",
+          "answer": "Nous étions fatigués.",
+          "alsoCorrect": [
+            "On était fatigués.",
+            "Nous étions fatiguées."
+          ],
+          "itemId": "nous-etions"
+        },
+        {
+          "id": "a2-u07-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il était infirmier à l'hôpital.",
+          "itemId": "il-etait",
+          "audio": "assets/audio/a2/u07/il_etait_infirmier_a_lhopital.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e47",
+          "type": "sayIt",
+          "english": "I was well-behaved.",
+          "answer": "J'étais sage.",
+          "itemId": "sage"
+        },
+        {
+          "id": "a2-u07-l1-e48",
+          "type": "sayIt",
+          "english": "What were you like when you were little? Say two things.",
+          "answer": "Quand j'étais petit, j'étais…",
+          "alsoCorrect": [
+            "Quand j'étais petite, j'étais…"
+          ],
+          "itemId": "jetais"
+        },
+        {
+          "id": "a2-u07-l1-e49",
+          "type": "dictation",
+          "answer": "C'était mon enfance.",
+          "itemId": "lenfance",
+          "audio": "assets/audio/a2/u07/cetait_mon_enfance.mp3"
+        },
+        {
+          "id": "a2-u07-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'étais timide, maintenant ça va.\" Is this person shy today?",
+          "answer": "Not really",
+          "options": [
+            "Not really",
+            "Yes, very"
+          ],
+          "itemId": "timide"
+        },
+        {
+          "id": "a2-u07-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "J'étais": "I was",
+            "Tu étais": "You were",
+            "Il était": "He was",
+            "Sage": "Well-behaved",
+            "Ils étaient": "They were",
+            "J'avais": "I had",
+            "Timide": "Shy",
+            "L'enfance": "Childhood"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u07-l2",
+      "title": "I used to play",
+      "topic": "What you used to do",
+      "outcome": "You can say what you used to do again and again.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-jouais",
+          "type": "grammar",
+          "french": "Je jouais",
+          "english": "I used to play",
+          "verb": "jouer",
+          "pronunciation": "zhuh zhoo-EH",
+          "audio": "assets/audio/a2/u07/je_jouais.mp3",
+          "note": "Take the nous form, drop -ons, add -ais: nous jouons, je jouais.",
+          "exampleFrench": "Je jouais dans la rue.",
+          "exampleEnglish": "I used to play in the street."
+        },
+        {
+          "id": "tu-habitais",
+          "type": "grammar",
+          "french": "Tu habitais",
+          "english": "You used to live (to a friend)",
+          "verb": "habiter",
+          "pronunciation": "tew a-bee-TEH",
+          "audio": "assets/audio/a2/u07/tu_habitais.mp3",
+          "note": "English needs \"used to\". French does it with the ending.",
+          "exampleFrench": "Tu habitais où avant ?",
+          "exampleEnglish": "Where did you use to live?"
+        },
+        {
+          "id": "il-allait",
+          "type": "grammar",
+          "french": "Il allait",
+          "english": "He used to go",
+          "verb": "aller",
+          "pronunciation": "eel a-LEH",
+          "audio": "assets/audio/a2/u07/il_allait.mp3",
+          "note": "Even aller is regular here: nous allons, il allait.",
+          "exampleFrench": "Il allait à l'école à pied.",
+          "exampleEnglish": "He used to walk to school."
+        },
+        {
+          "id": "on-mangeait",
+          "type": "grammar",
+          "french": "On mangeait",
+          "english": "We used to eat",
+          "verb": "manger",
+          "pronunciation": "ohn mahn-ZHEH",
+          "audio": "assets/audio/a2/u07/on_mangeait.mp3",
+          "note": "It keeps the e from nous mangeons, so that g stays soft.",
+          "exampleFrench": "On mangeait du poisson le vendredi.",
+          "exampleEnglish": "We used to eat fish on Fridays."
+        },
+        {
+          "id": "nous-faisions",
+          "type": "grammar",
+          "french": "Nous faisions",
+          "english": "We used to do / make",
+          "verb": "faire",
+          "pronunciation": "noo fuh-ZYOHN",
+          "audio": "assets/audio/a2/u07/nous_faisions.mp3",
+          "note": "Say \"fuh\", not \"fay\", as in nous faisons.",
+          "exampleFrench": "Nous faisions la cuisine ensemble.",
+          "exampleEnglish": "We used to cook together."
+        },
+        {
+          "id": "vous-regardiez",
+          "type": "grammar",
+          "french": "Vous regardiez",
+          "english": "You used to watch (polite, or several)",
+          "verb": "regarder",
+          "pronunciation": "voo ruh-gar-DYAY",
+          "audio": "assets/audio/a2/u07/vous_regardiez.mp3",
+          "note": "The ending for vous is -iez.",
+          "exampleFrench": "Vous regardiez la télé le soir ?",
+          "exampleEnglish": "Did you use to watch TV in the evening?"
+        },
+        {
+          "id": "ils-travaillaient",
+          "type": "grammar",
+          "french": "Ils travaillaient",
+          "english": "They used to work",
+          "verb": "travailler",
+          "pronunciation": "eel tra-va-YEH",
+          "audio": "assets/audio/a2/u07/ils_travaillaient.mp3",
+          "note": "The -aient ending sounds like -ais.",
+          "exampleFrench": "Mes parents travaillaient beaucoup.",
+          "exampleEnglish": "My parents used to work a lot."
+        },
+        {
+          "id": "un-village",
+          "type": "word",
+          "french": "Un village",
+          "english": "A village",
+          "pronunciation": "uhn vee-LAZH",
+          "audio": "assets/audio/a2/u07/un_village.mp3",
+          "note": "The two l sound like one l here, not like fille.",
+          "exampleFrench": "J'habitais dans un petit village.",
+          "exampleEnglish": "I used to live in a small village."
+        },
+        {
+          "id": "un-jouet",
+          "type": "word",
+          "french": "Un jouet",
+          "english": "A toy",
+          "pronunciation": "uhn zhoo-EH",
+          "audio": "assets/audio/a2/u07/un_jouet.mp3",
+          "note": "From jouer. The t is silent.",
+          "exampleFrench": "Je n'avais pas beaucoup de jouets.",
+          "exampleEnglish": "I didn't have many toys."
+        },
+        {
+          "id": "un-velo",
+          "type": "word",
+          "french": "Un vélo",
+          "english": "A bike",
+          "pronunciation": "uhn vay-LOH",
+          "audio": "assets/audio/a2/u07/un_velo.mp3",
+          "note": "By bike: à vélo. To cycle: faire du vélo.",
+          "exampleFrench": "J'allais à l'école à vélo.",
+          "exampleEnglish": "I used to cycle to school."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u07-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'étais": "I was",
+            "J'avais": "I had",
+            "Nous étions": "We were",
+            "Timide": "Shy",
+            "Sage": "Well-behaved",
+            "Ils étaient": "They were"
+          }
+        },
+        {
+          "id": "a2-u07-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What was she like?",
+          "french": "J'étais une enfant très timide.",
+          "answer": "Shy",
+          "options": [
+            "Funny",
+            "Shy",
+            "Tired"
+          ],
+          "itemId": "timide",
+          "audio": "assets/audio/a2/u07/jetais_une_enfant_tres_timide.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e3",
+          "type": "fillGap",
+          "prompt": "Mes amis ___ gentils.",
+          "answer": "étaient",
+          "options": [
+            "étaient",
+            "étions",
+            "était"
+          ],
+          "itemId": "ils-etaient"
+        },
+        {
+          "id": "a2-u07-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Le dimanche, je jouais au foot avec mon père.\" How often did they play?",
+          "answer": "Every Sunday, for a time",
+          "options": [
+            "Every Sunday, for a time",
+            "Never",
+            "One time only"
+          ],
+          "itemId": "je-jouais"
+        },
+        {
+          "id": "a2-u07-l2-e5",
+          "type": "wordCard",
+          "itemId": "je-jouais"
+        },
+        {
+          "id": "a2-u07-l2-e6",
+          "type": "shadowing",
+          "french": "Je jouais",
+          "itemId": "je-jouais",
+          "audio": "assets/audio/a2/u07/je_jouais.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e7",
+          "type": "wordCard",
+          "itemId": "tu-habitais"
+        },
+        {
+          "id": "a2-u07-l2-e8",
+          "type": "wordCard",
+          "itemId": "il-allait"
+        },
+        {
+          "id": "a2-u07-l2-e9",
+          "type": "shadowing",
+          "french": "Il allait",
+          "itemId": "il-allait",
+          "audio": "assets/audio/a2/u07/il_allait.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e10",
+          "type": "wordCard",
+          "itemId": "on-mangeait"
+        },
+        {
+          "id": "a2-u07-l2-e11",
+          "type": "wordCard",
+          "itemId": "nous-faisions"
+        },
+        {
+          "id": "a2-u07-l2-e12",
+          "type": "shadowing",
+          "french": "Nous faisions",
+          "itemId": "nous-faisions",
+          "audio": "assets/audio/a2/u07/nous_faisions.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e13",
+          "type": "wordCard",
+          "itemId": "vous-regardiez"
+        },
+        {
+          "id": "a2-u07-l2-e14",
+          "type": "wordCard",
+          "itemId": "ils-travaillaient"
+        },
+        {
+          "id": "a2-u07-l2-e15",
+          "type": "shadowing",
+          "french": "Ils travaillaient",
+          "itemId": "ils-travaillaient",
+          "audio": "assets/audio/a2/u07/ils_travaillaient.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-village"
+        },
+        {
+          "id": "a2-u07-l2-e17",
+          "type": "wordCard",
+          "itemId": "un-jouet"
+        },
+        {
+          "id": "a2-u07-l2-e18",
+          "type": "shadowing",
+          "french": "Un jouet",
+          "itemId": "un-jouet",
+          "audio": "assets/audio/a2/u07/un_jouet.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-velo"
+        },
+        {
+          "id": "a2-u07-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where did he use to live?",
+          "french": "J'habitais dans un petit village.",
+          "answer": "In a village",
+          "options": [
+            "In a big town",
+            "By the sea",
+            "In a village"
+          ],
+          "itemId": "un-village",
+          "audio": "assets/audio/a2/u07/jhabitais_dans_un_petit_village.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e21",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Je": "jouais",
+            "Il": "allait",
+            "Nous": "faisions",
+            "Vous": "regardiez",
+            "Ils": "travaillaient"
+          },
+          "itemId": "il-allait"
+        },
+        {
+          "id": "a2-u07-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "It was once only: which one is it?",
+          "answer": "Hier, j'ai mangé du poisson.",
+          "options": [
+            "Hier, j'ai mangé du poisson.",
+            "Le vendredi, on mangeait du poisson."
+          ],
+          "itemId": "on-mangeait"
+        },
+        {
+          "id": "a2-u07-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did they do together?",
+          "french": "Nous faisions la cuisine ensemble.",
+          "answer": "They used to cook",
+          "options": [
+            "They used to clean",
+            "They used to shop",
+            "They used to cook"
+          ],
+          "itemId": "nous-faisions",
+          "audio": "assets/audio/a2/u07/nous_faisions_la_cuisine_ensemble.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "A child wants something to play with. What do you give?",
+          "answer": "Un jouet",
+          "options": [
+            "Un médicament",
+            "Un billet",
+            "Un jouet"
+          ],
+          "itemId": "un-jouet"
+        },
+        {
+          "id": "a2-u07-l2-e25",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un village": "A village",
+            "Un jouet": "A toy",
+            "Un vélo": "A bike",
+            "Je jouais": "I used to play",
+            "Ils travaillaient": "They used to work"
+          }
+        },
+        {
+          "id": "a2-u07-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the person ask?",
+          "french": "Tu habitais où avant ?",
+          "answer": "Where you used to live",
+          "options": [
+            "Where you used to live",
+            "Where you want to live",
+            "Where you live now"
+          ],
+          "itemId": "tu-habitais",
+          "audio": "assets/audio/a2/u07/tu_habitais_ou_avant.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un vélo",
+            "Je jouais",
+            "Il allait",
+            "On mangeait"
+          ],
+          "answer": "Un vélo",
+          "why": "The others are verbs in the past.",
+          "itemId": "un-velo"
+        },
+        {
+          "id": "a2-u07-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Vous regardiez beaucoup la télé ?\" What is the question about?",
+          "answer": "What you used to do",
+          "options": [
+            "What you are doing now",
+            "What you will do",
+            "What you used to do"
+          ],
+          "itemId": "vous-regardiez"
+        },
+        {
+          "id": "a2-u07-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "How did he go to school?",
+          "french": "Il allait à l'école à vélo.",
+          "answer": "By bike",
+          "options": [
+            "By bike",
+            "On foot",
+            "By bus"
+          ],
+          "itemId": "un-velo",
+          "audio": "assets/audio/a2/u07/il_allait_a_lecole_a_velo.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e30",
+          "type": "fillGap",
+          "prompt": "Quand j'étais petit, je ___ dans la rue.",
+          "answer": "jouais",
+          "options": [
+            "jouait",
+            "joue",
+            "jouais"
+          ],
+          "itemId": "je-jouais"
+        },
+        {
+          "id": "a2-u07-l2-e31",
+          "type": "buildSentence",
+          "english": "My parents used to work a lot.",
+          "tiles": [
+            "beaucoup",
+            "mes",
+            "travaillaient",
+            "parents"
+          ],
+          "answer": "Mes parents travaillaient beaucoup.",
+          "itemId": "ils-travaillaient"
+        },
+        {
+          "id": "a2-u07-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mon frère allais à l'école à pied.",
+          "answer": "Mon frère allait à l'école à pied.",
+          "options": [
+            "aller",
+            "allions",
+            "allait"
+          ],
+          "why": "With il, write allait. It sounds the same.",
+          "itemId": "il-allait"
+        },
+        {
+          "id": "a2-u07-l2-e33",
+          "type": "fillGap",
+          "prompt": "On ___ ensemble tous les soirs.",
+          "answer": "mangeait",
+          "options": [
+            "mangeait",
+            "mangeais",
+            "mangé"
+          ],
+          "itemId": "on-mangeait"
+        },
+        {
+          "id": "a2-u07-l2-e34",
+          "type": "translate",
+          "english": "I used to live in a village.",
+          "answer": "J'habitais dans un village.",
+          "alsoCorrect": [
+            "J'habitais un village."
+          ],
+          "itemId": "un-village"
+        },
+        {
+          "id": "a2-u07-l2-e35",
+          "type": "buildSentence",
+          "english": "We used to do sport every Saturday.",
+          "tiles": [
+            "faisions",
+            "nous",
+            "samedis",
+            "sport",
+            "du",
+            "tous",
+            "les"
+          ],
+          "answer": "Nous faisions du sport tous les samedis.",
+          "alsoCorrect": [
+            "Tous les samedis, nous faisions du sport."
+          ],
+          "itemId": "nous-faisions"
+        },
+        {
+          "id": "a2-u07-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Vous regardez la télé quand vous étiez petits ?",
+          "answer": "Vous regardiez la télé quand vous étiez petits ?",
+          "options": [
+            "regarder",
+            "regardiez",
+            "regardé"
+          ],
+          "why": "When you were little is the past: vous regardiez.",
+          "itemId": "vous-regardiez"
+        },
+        {
+          "id": "a2-u07-l2-e37",
+          "type": "fillGap",
+          "prompt": "Tu ___ où avant ?",
+          "answer": "habitais",
+          "options": [
+            "habiter",
+            "habitais",
+            "habitait"
+          ],
+          "itemId": "tu-habitais"
+        },
+        {
+          "id": "a2-u07-l2-e38",
+          "type": "buildSentence",
+          "english": "I had a blue bike and a lot of toys.",
+          "tiles": [
+            "beaucoup",
+            "et",
+            "de",
+            "jouets",
+            "bleu",
+            "vélo",
+            "un",
+            "j'avais"
+          ],
+          "answer": "J'avais un vélo bleu et beaucoup de jouets.",
+          "alsoCorrect": [
+            "J'avais beaucoup de jouets et un vélo bleu."
+          ],
+          "itemId": "un-jouet"
+        },
+        {
+          "id": "a2-u07-l2-e39",
+          "type": "translate",
+          "english": "I used to play football.",
+          "answer": "Je jouais au foot.",
+          "itemId": "je-jouais"
+        },
+        {
+          "id": "a2-u07-l2-e40",
+          "type": "dictation",
+          "answer": "On allait au village à vélo.",
+          "itemId": "un-velo",
+          "audio": "assets/audio/a2/u07/on_allait_au_village_a_velo.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je jouais dans la rue avec mes amis.",
+          "itemId": "je-jouais",
+          "audio": "assets/audio/a2/u07/je_jouais_dans_la_rue_avec_mes_amis.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e42",
+          "type": "sayIt",
+          "english": "Where did you use to live? (to a friend)",
+          "answer": "Tu habitais où ?",
+          "alsoCorrect": [
+            "Où est-ce que tu habitais ?",
+            "Tu habitais où avant ?",
+            "Où tu habitais ?"
+          ],
+          "itemId": "tu-habitais"
+        },
+        {
+          "id": "a2-u07-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous faisions du vélo le dimanche.",
+          "itemId": "nous-faisions",
+          "audio": "assets/audio/a2/u07/nous_faisions_du_velo_le_dimanche.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e44",
+          "type": "sayIt",
+          "english": "He used to go to the market.",
+          "answer": "Il allait au marché.",
+          "itemId": "il-allait"
+        },
+        {
+          "id": "a2-u07-l2-e45",
+          "type": "sayIt",
+          "english": "We used to eat together. (casual)",
+          "answer": "On mangeait ensemble.",
+          "itemId": "on-mangeait"
+        },
+        {
+          "id": "a2-u07-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous regardiez des films le samedi soir ?",
+          "itemId": "vous-regardiez",
+          "audio": "assets/audio/a2/u07/vous_regardiez_des_films_le_samedi_soir.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e47",
+          "type": "sayIt",
+          "english": "They used to work a lot.",
+          "answer": "Ils travaillaient beaucoup.",
+          "alsoCorrect": [
+            "Elles travaillaient beaucoup."
+          ],
+          "itemId": "ils-travaillaient"
+        },
+        {
+          "id": "a2-u07-l2-e48",
+          "type": "sayIt",
+          "english": "What did you use to do after school? Say two things.",
+          "answer": "Je jouais… et je…",
+          "itemId": "je-jouais"
+        },
+        {
+          "id": "a2-u07-l2-e49",
+          "type": "dictation",
+          "answer": "Je n'avais pas de jouets, mais j'avais un vélo.",
+          "itemId": "un-jouet",
+          "audio": "assets/audio/a2/u07/je_navais_pas_de_jouets_mais_javais_un_velo.mp3"
+        },
+        {
+          "id": "a2-u07-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Avant, j'allais au travail en voiture.\" How does this person go now?",
+          "answer": "Another way",
+          "options": [
+            "Another way",
+            "By car"
+          ],
+          "itemId": "il-allait"
+        },
+        {
+          "id": "a2-u07-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Je jouais": "I used to play",
+            "Tu habitais": "You used to live",
+            "Il allait": "He used to go",
+            "On mangeait": "We used to eat",
+            "Nous faisions": "We used to do",
+            "Un village": "A village",
+            "Un jouet": "A toy",
+            "Vous regardiez": "You used to watch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u07-l3",
+      "title": "My grandmother's stories",
+      "topic": "Family memories",
+      "outcome": "You can talk about your family long ago, and share a memory.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "mon-grand-pere",
+          "type": "word",
+          "french": "Mon grand-père",
+          "english": "My grandfather",
+          "pronunciation": "mohn grahn-PEHR",
+          "audio": "assets/audio/a2/u07/mon_grand_pere.mp3",
+          "note": "Children say papi or pépé.",
+          "exampleFrench": "Mon grand-père était médecin.",
+          "exampleEnglish": "My grandfather was a doctor."
+        },
+        {
+          "id": "ma-grand-mere",
+          "type": "word",
+          "french": "Ma grand-mère",
+          "english": "My grandmother",
+          "pronunciation": "ma grahn-MEHR",
+          "audio": "assets/audio/a2/u07/ma_grand_mere.mp3",
+          "note": "Grand has no e here. Children say mamie or mémé.",
+          "exampleFrench": "Ma grand-mère chantait bien.",
+          "exampleEnglish": "My grandmother used to sing well."
+        },
+        {
+          "id": "un-oncle",
+          "type": "word",
+          "french": "Un oncle",
+          "english": "An uncle",
+          "pronunciation": "uhn NOHN-kluh",
+          "audio": "assets/audio/a2/u07/un_oncle.mp3",
+          "note": "Children say tonton, and so do many adults.",
+          "exampleFrench": "Mon oncle avait un magasin.",
+          "exampleEnglish": "My uncle had a shop."
+        },
+        {
+          "id": "une-tante",
+          "type": "word",
+          "french": "Une tante",
+          "english": "An aunt",
+          "pronunciation": "ewn TAHNT",
+          "audio": "assets/audio/a2/u07/une_tante.mp3",
+          "note": "Children say tata or tatie.",
+          "exampleFrench": "Ma tante habite au village.",
+          "exampleEnglish": "My aunt lives in the village."
+        },
+        {
+          "id": "un-cousin",
+          "type": "word",
+          "french": "Un cousin",
+          "english": "A cousin (a boy)",
+          "pronunciation": "uhn koo-ZAN",
+          "audio": "assets/audio/a2/u07/un_cousin.mp3",
+          "note": "A girl is une cousine.",
+          "exampleFrench": "Je jouais avec mes cousins.",
+          "exampleEnglish": "I used to play with my cousins."
+        },
+        {
+          "id": "un-chien",
+          "type": "word",
+          "french": "Un chien",
+          "english": "A dog",
+          "pronunciation": "uhn SHYAN",
+          "audio": "assets/audio/a2/u07/un_chien.mp3",
+          "note": "On a gate, you may read Attention au chien.",
+          "exampleFrench": "Nous avions un gros chien.",
+          "exampleEnglish": "We had a big dog."
+        },
+        {
+          "id": "un-chat",
+          "type": "word",
+          "french": "Un chat",
+          "english": "A cat",
+          "pronunciation": "uhn SHAH",
+          "audio": "assets/audio/a2/u07/un_chat.mp3",
+          "note": "The t is silent. A female cat is une chatte.",
+          "exampleFrench": "Le chat dormait sur mon lit.",
+          "exampleEnglish": "The cat used to sleep on my bed."
+        },
+        {
+          "id": "une-histoire",
+          "type": "word",
+          "french": "Une histoire",
+          "english": "A story",
+          "pronunciation": "ewn eess-TWAR",
+          "audio": "assets/audio/a2/u07/une_histoire.mp3",
+          "note": "History at school is the same word: l'histoire.",
+          "exampleFrench": "Elle racontait des histoires le soir.",
+          "exampleEnglish": "She used to tell stories in the evening."
+        },
+        {
+          "id": "je-me-souviens-de",
+          "type": "phrase",
+          "french": "Je me souviens de…",
+          "english": "I remember…",
+          "verb": "se souvenir",
+          "pronunciation": "zhuh muh soo-VYAN duh",
+          "audio": "assets/audio/a2/u07/je_me_souviens_de.mp3",
+          "note": "From se souvenir. You know un souvenir, a memory.",
+          "exampleFrench": "Je me souviens de sa maison.",
+          "exampleEnglish": "I remember her house."
+        },
+        {
+          "id": "un-reve",
+          "type": "word",
+          "french": "Un rêve",
+          "english": "A dream",
+          "pronunciation": "uhn REHV",
+          "audio": "assets/audio/a2/u07/un_reve.mp3",
+          "note": "Both kinds: at night, and for your life. The verb is rêver.",
+          "exampleFrench": "Mon rêve, c'était de voyager.",
+          "exampleEnglish": "My dream was to travel."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u07-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je jouais": "I used to play",
+            "Il allait": "He used to go",
+            "Un village": "A village",
+            "Un jouet": "A toy",
+            "J'étais": "I was",
+            "J'avais": "I had"
+          }
+        },
+        {
+          "id": "a2-u07-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "How did she go to work?",
+          "french": "Ma mère allait au travail à vélo.",
+          "answer": "By bike",
+          "options": [
+            "By bike",
+            "By car",
+            "On foot"
+          ],
+          "itemId": "un-velo",
+          "audio": "assets/audio/a2/u07/ma_mere_allait_au_travail_a_velo.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Nous faisiez du sport le lundi.",
+          "answer": "Nous faisions du sport le lundi.",
+          "options": [
+            "faisait",
+            "faisions",
+            "faisaient"
+          ],
+          "why": "With nous, the ending is -ions.",
+          "itemId": "nous-faisions"
+        },
+        {
+          "id": "a2-u07-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"C'est la mère de ma mère.\" Who is she?",
+          "answer": "Ma grand-mère",
+          "options": [
+            "Ma grand-mère",
+            "Ma sœur",
+            "Ma tante"
+          ],
+          "itemId": "ma-grand-mere"
+        },
+        {
+          "id": "a2-u07-l3-e5",
+          "type": "wordCard",
+          "itemId": "mon-grand-pere"
+        },
+        {
+          "id": "a2-u07-l3-e6",
+          "type": "shadowing",
+          "french": "Mon grand-père",
+          "itemId": "mon-grand-pere",
+          "audio": "assets/audio/a2/u07/mon_grand_pere.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e7",
+          "type": "wordCard",
+          "itemId": "ma-grand-mere"
+        },
+        {
+          "id": "a2-u07-l3-e8",
+          "type": "wordCard",
+          "itemId": "un-oncle"
+        },
+        {
+          "id": "a2-u07-l3-e9",
+          "type": "shadowing",
+          "french": "Un oncle",
+          "itemId": "un-oncle",
+          "audio": "assets/audio/a2/u07/un_oncle.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e10",
+          "type": "wordCard",
+          "itemId": "une-tante"
+        },
+        {
+          "id": "a2-u07-l3-e11",
+          "type": "wordCard",
+          "itemId": "un-cousin"
+        },
+        {
+          "id": "a2-u07-l3-e12",
+          "type": "shadowing",
+          "french": "Un cousin",
+          "itemId": "un-cousin",
+          "audio": "assets/audio/a2/u07/un_cousin.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e13",
+          "type": "wordCard",
+          "itemId": "un-chien"
+        },
+        {
+          "id": "a2-u07-l3-e14",
+          "type": "wordCard",
+          "itemId": "un-chat"
+        },
+        {
+          "id": "a2-u07-l3-e15",
+          "type": "shadowing",
+          "french": "Un chat",
+          "itemId": "un-chat",
+          "audio": "assets/audio/a2/u07/un_chat.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e16",
+          "type": "wordCard",
+          "itemId": "une-histoire"
+        },
+        {
+          "id": "a2-u07-l3-e17",
+          "type": "wordCard",
+          "itemId": "je-me-souviens-de"
+        },
+        {
+          "id": "a2-u07-l3-e18",
+          "type": "shadowing",
+          "french": "Je me souviens de…",
+          "itemId": "je-me-souviens-de",
+          "audio": "assets/audio/a2/u07/je_me_souviens_de.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-reve"
+        },
+        {
+          "id": "a2-u07-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Who had a shop?",
+          "french": "Mon oncle avait un magasin au village.",
+          "answer": "The uncle",
+          "options": [
+            "The cousin",
+            "The grandfather",
+            "The uncle"
+          ],
+          "itemId": "un-oncle",
+          "audio": "assets/audio/a2/u07/mon_oncle_avait_un_magasin_au_village.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Mon grand-père": "My grandfather",
+            "Une tante": "An aunt",
+            "Ma grand-mère": "My grandmother",
+            "Un chien": "A dog",
+            "Un chat": "A cat"
+          }
+        },
+        {
+          "id": "a2-u07-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "The sister of your father is…",
+          "answer": "ma tante",
+          "options": [
+            "ma tante",
+            "ma cousine",
+            "ma grand-mère"
+          ],
+          "itemId": "une-tante"
+        },
+        {
+          "id": "a2-u07-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the person remember?",
+          "french": "Je me souviens de ton chien !",
+          "answer": "Your dog",
+          "options": [
+            "Your dog",
+            "Your house",
+            "Your aunt"
+          ],
+          "itemId": "je-me-souviens-de",
+          "audio": "assets/audio/a2/u07/je_me_souviens_de_ton_chien.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Raconte-moi une histoire !\" What does the child want?",
+          "answer": "A story",
+          "options": [
+            "A drink",
+            "A toy",
+            "A story"
+          ],
+          "itemId": "une-histoire"
+        },
+        {
+          "id": "a2-u07-l3-e25",
+          "type": "match",
+          "prompt": "Match each one to what they used to do.",
+          "pairs": {
+            "Le chat": "dormait",
+            "Grand-mère": "racontait des histoires",
+            "Les enfants": "jouaient"
+          },
+          "itemId": "un-chat"
+        },
+        {
+          "id": "a2-u07-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What was his dream?",
+          "french": "Mon rêve, c'était d'être médecin.",
+          "answer": "To be a doctor",
+          "options": [
+            "To be a teacher",
+            "To be a doctor",
+            "To be a cook"
+          ],
+          "itemId": "un-reve",
+          "audio": "assets/audio/a2/u07/mon_reve_cetait_detre_medecin.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un cousin",
+            "Un chien",
+            "Un grand-père",
+            "Un oncle"
+          ],
+          "answer": "Un chien",
+          "why": "The others are people in your family.",
+          "itemId": "un-cousin"
+        },
+        {
+          "id": "a2-u07-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "He is old, and he is your mother's father. Who is he?",
+          "answer": "Mon grand-père",
+          "options": [
+            "Mon grand-père",
+            "Mon cousin",
+            "Mon oncle"
+          ],
+          "itemId": "mon-grand-pere"
+        },
+        {
+          "id": "a2-u07-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Which animal was there?",
+          "french": "Nous avions un vieux chien.",
+          "answer": "A dog",
+          "options": [
+            "A dog",
+            "A cat"
+          ],
+          "itemId": "un-chien",
+          "audio": "assets/audio/a2/u07/nous_avions_un_vieux_chien.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e30",
+          "type": "fillGap",
+          "prompt": "Ma ___ racontait des histoires.",
+          "answer": "grand-mère",
+          "options": [
+            "grand-père",
+            "grand-mère",
+            "oncle"
+          ],
+          "itemId": "ma-grand-mere"
+        },
+        {
+          "id": "a2-u07-l3-e31",
+          "type": "buildSentence",
+          "english": "I remember my childhood.",
+          "tiles": [
+            "je",
+            "me",
+            "souviens",
+            "mon",
+            "de",
+            "enfance"
+          ],
+          "answer": "Je me souviens de mon enfance.",
+          "itemId": "je-me-souviens-de"
+        },
+        {
+          "id": "a2-u07-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Je se souviens de cette fête.",
+          "answer": "Je me souviens de cette fête.",
+          "options": [
+            "te",
+            "me",
+            "nous"
+          ],
+          "why": "With je, the little word is me.",
+          "itemId": "je-me-souviens-de"
+        },
+        {
+          "id": "a2-u07-l3-e33",
+          "type": "fillGap",
+          "prompt": "Mon ___ était cuisinier. C'est le frère de ma mère.",
+          "answer": "oncle",
+          "options": [
+            "tante",
+            "cousin",
+            "oncle"
+          ],
+          "itemId": "un-oncle"
+        },
+        {
+          "id": "a2-u07-l3-e34",
+          "type": "translate",
+          "english": "My grandfather was very funny.",
+          "answer": "Mon grand-père était très drôle.",
+          "itemId": "mon-grand-pere"
+        },
+        {
+          "id": "a2-u07-l3-e35",
+          "type": "buildSentence",
+          "english": "My cousins used to live near here.",
+          "tiles": [
+            "d'ici",
+            "habitaient",
+            "mes",
+            "cousins",
+            "près"
+          ],
+          "answer": "Mes cousins habitaient près d'ici.",
+          "itemId": "un-cousin"
+        },
+        {
+          "id": "a2-u07-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mon tante était infirmière.",
+          "answer": "Ma tante était infirmière.",
+          "options": [
+            "mes",
+            "ton",
+            "ma"
+          ],
+          "why": "Tante is feminine: ma tante.",
+          "itemId": "une-tante"
+        },
+        {
+          "id": "a2-u07-l3-e37",
+          "type": "fillGap",
+          "prompt": "Le ___ dormait devant la porte.",
+          "answer": "chien",
+          "options": [
+            "chien",
+            "vélo",
+            "rêve"
+          ],
+          "itemId": "un-chien"
+        },
+        {
+          "id": "a2-u07-l3-e38",
+          "type": "buildSentence",
+          "english": "The cat used to sleep under my bed.",
+          "tiles": [
+            "sous",
+            "le",
+            "lit",
+            "mon",
+            "chat",
+            "dormait"
+          ],
+          "answer": "Le chat dormait sous mon lit.",
+          "itemId": "un-chat"
+        },
+        {
+          "id": "a2-u07-l3-e39",
+          "type": "translate",
+          "english": "It's a long story.",
+          "answer": "C'est une longue histoire.",
+          "itemId": "une-histoire"
+        },
+        {
+          "id": "a2-u07-l3-e40",
+          "type": "dictation",
+          "answer": "Mon rêve, c'était d'avoir un chat.",
+          "itemId": "un-reve",
+          "audio": "assets/audio/a2/u07/mon_reve_cetait_davoir_un_chat.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ma grand-mère racontait des histoires.",
+          "itemId": "ma-grand-mere",
+          "audio": "assets/audio/a2/u07/ma_grand_mere_racontait_des_histoires.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e42",
+          "type": "sayIt",
+          "english": "I remember her house.",
+          "answer": "Je me souviens de sa maison.",
+          "itemId": "je-me-souviens-de"
+        },
+        {
+          "id": "a2-u07-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon oncle et ma tante avaient cinq enfants.",
+          "itemId": "une-tante",
+          "audio": "assets/audio/a2/u07/mon_oncle_et_ma_tante_avaient_cinq_enfants.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e44",
+          "type": "sayIt",
+          "english": "I had a dog.",
+          "answer": "J'avais un chien.",
+          "itemId": "un-chien"
+        },
+        {
+          "id": "a2-u07-l3-e45",
+          "type": "sayIt",
+          "english": "It was my dream.",
+          "answer": "C'était mon rêve.",
+          "itemId": "un-reve"
+        },
+        {
+          "id": "a2-u07-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je jouais avec mon cousin et son chat.",
+          "itemId": "un-cousin",
+          "audio": "assets/audio/a2/u07/je_jouais_avec_mon_cousin_et_son_chat.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e47",
+          "type": "sayIt",
+          "english": "My grandfather had a bike.",
+          "answer": "Mon grand-père avait un vélo.",
+          "itemId": "mon-grand-pere"
+        },
+        {
+          "id": "a2-u07-l3-e48",
+          "type": "sayIt",
+          "english": "Share a memory of someone in your family.",
+          "answer": "Je me souviens de… Il était…",
+          "alsoCorrect": [
+            "Je me souviens de… Elle était…"
+          ],
+          "itemId": "une-histoire"
+        },
+        {
+          "id": "a2-u07-l3-e49",
+          "type": "dictation",
+          "answer": "Mon oncle avait deux chats.",
+          "itemId": "un-oncle",
+          "audio": "assets/audio/a2/u07/mon_oncle_avait_deux_chats.mp3"
+        },
+        {
+          "id": "a2-u07-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Fais de beaux rêves !\" When do people say it?",
+          "answer": "At bedtime",
+          "options": [
+            "At the station",
+            "At lunch",
+            "At bedtime"
+          ],
+          "itemId": "un-reve"
+        },
+        {
+          "id": "a2-u07-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Mon grand-père": "My grandfather",
+            "Ma grand-mère": "My grandmother",
+            "Un oncle": "An uncle",
+            "Une tante": "An aunt",
+            "Un cousin": "A cousin",
+            "Une histoire": "A story",
+            "Un rêve": "A dream",
+            "Je me souviens de…": "I remember…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u07-l4",
+      "title": "Before and now",
+      "topic": "How things have changed",
+      "outcome": "You can say how life was before, and how it is now.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-y-avait",
+          "type": "grammar",
+          "french": "Il y avait",
+          "english": "There was / There were",
+          "verb": "avoir",
+          "pronunciation": "eel ya-VEH",
+          "audio": "assets/audio/a2/u07/il_y_avait.mp3",
+          "note": "The past of il y a.",
+          "exampleFrench": "Il y avait un grand arbre ici.",
+          "exampleEnglish": "There used to be a big tree here."
+        },
+        {
+          "id": "il-ny-avait-pas-de",
+          "type": "grammar",
+          "french": "Il n'y avait pas de…",
+          "english": "There was no… / There were no…",
+          "verb": "avoir",
+          "pronunciation": "eel nya-veh pah DUH",
+          "audio": "assets/audio/a2/u07/il_ny_avait_pas_de.mp3",
+          "note": "As always after no: de, or d' before a vowel.",
+          "exampleFrench": "Il n'y avait pas de télé.",
+          "exampleEnglish": "There was no TV."
+        },
+        {
+          "id": "jai-grandi",
+          "type": "grammar",
+          "french": "J'ai grandi",
+          "english": "I grew up",
+          "verb": "grandir",
+          "pronunciation": "zhay grahn-DEE",
+          "audio": "assets/audio/a2/u07/jai_grandi.mp3",
+          "note": "From grandir, \"to get tall\". You did it once, so it is j'ai grandi.",
+          "exampleFrench": "J'ai grandi à Abidjan.",
+          "exampleEnglish": "I grew up in Abidjan."
+        },
+        {
+          "id": "lecole",
+          "type": "word",
+          "french": "L'école",
+          "english": "School",
+          "pronunciation": "lay-KOL",
+          "audio": "assets/audio/a2/u07/lecole.mp3",
+          "note": "For small children. Then come le collège and le lycée.",
+          "exampleFrench": "J'aimais bien l'école.",
+          "exampleEnglish": "I quite liked school."
+        },
+        {
+          "id": "je-suis-devenu",
+          "type": "grammar",
+          "french": "Je suis devenu",
+          "english": "I became (said by a man)",
+          "verb": "devenir",
+          "pronunciation": "zhuh swee duh-vuh-NEW",
+          "audio": "assets/audio/a2/u07/je_suis_devenu.mp3",
+          "note": "From devenir, built like venir. A woman writes devenue.",
+          "exampleFrench": "Je suis devenu professeur.",
+          "exampleEnglish": "I became a teacher."
+        },
+        {
+          "id": "cetait-mieux-avant",
+          "type": "phrase",
+          "french": "C'était mieux avant",
+          "english": "It was better before",
+          "pronunciation": "say-teh myuh ah-VAHN",
+          "audio": "assets/audio/a2/u07/cetait_mieux_avant.mp3",
+          "note": "What people of every age say about everything.",
+          "exampleFrench": "Pour mon père, c'était mieux avant.",
+          "exampleEnglish": "For my father, it was better before."
+        },
+        {
+          "id": "un-ordinateur",
+          "type": "word",
+          "french": "Un ordinateur",
+          "english": "A computer",
+          "pronunciation": "uhn nor-dee-na-TUHR",
+          "audio": "assets/audio/a2/u07/un_ordinateur.mp3",
+          "note": "A laptop is un ordinateur portable, and un portable alone is a mobile phone.",
+          "exampleFrench": "Nous n'avions pas d'ordinateur.",
+          "exampleEnglish": "We didn't have a computer."
+        },
+        {
+          "id": "moderne",
+          "type": "word",
+          "french": "Moderne",
+          "english": "Modern",
+          "pronunciation": "mo-DEHRN",
+          "audio": "assets/audio/a2/u07/moderne.mp3",
+          "note": "The same for masculine and feminine.",
+          "exampleFrench": "Cette ville est très moderne maintenant.",
+          "exampleEnglish": "This town is very modern now."
+        },
+        {
+          "id": "la-vie",
+          "type": "word",
+          "french": "La vie",
+          "english": "Life",
+          "pronunciation": "la VEE",
+          "audio": "assets/audio/a2/u07/la_vie.mp3",
+          "note": "C'est la vie: that's life. People do say it.",
+          "exampleFrench": "La vie était plus calme.",
+          "exampleEnglish": "Life was calmer."
+        },
+        {
+          "id": "heureux",
+          "type": "word",
+          "french": "Heureux",
+          "english": "Happy",
+          "pronunciation": "uh-RUH",
+          "audio": "assets/audio/a2/u07/heureux.mp3",
+          "note": "Deeper than content. With a feminine word: heureuse.",
+          "exampleFrench": "Nous étions pauvres, mais heureux.",
+          "exampleEnglish": "We were poor, but happy."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u07-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une histoire": "A story",
+            "Un rêve": "A dream",
+            "Une tante": "An aunt",
+            "Un chien": "A dog",
+            "Je jouais": "I used to play",
+            "J'avais": "I had"
+          }
+        },
+        {
+          "id": "a2-u07-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "Who used to cook?",
+          "french": "Mon grand-père faisait la cuisine le dimanche.",
+          "answer": "The grandfather",
+          "options": [
+            "The grandfather",
+            "The uncle",
+            "The grandmother"
+          ],
+          "itemId": "mon-grand-pere",
+          "audio": "assets/audio/a2/u07/mon_grand_pere_faisait_la_cuisine_le_dimanche.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je me souviens ___ mon premier vélo.",
+          "answer": "de",
+          "options": [
+            "du",
+            "à",
+            "de"
+          ],
+          "itemId": "je-me-souviens-de"
+        },
+        {
+          "id": "a2-u07-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'ai grandi à Bamako.\" What do you know about this person?",
+          "answer": "They were a child there",
+          "options": [
+            "They want to go there",
+            "They were a child there",
+            "They work there now"
+          ],
+          "itemId": "jai-grandi"
+        },
+        {
+          "id": "a2-u07-l4-e5",
+          "type": "wordCard",
+          "itemId": "il-y-avait"
+        },
+        {
+          "id": "a2-u07-l4-e6",
+          "type": "shadowing",
+          "french": "Il y avait",
+          "itemId": "il-y-avait",
+          "audio": "assets/audio/a2/u07/il_y_avait.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e7",
+          "type": "wordCard",
+          "itemId": "il-ny-avait-pas-de"
+        },
+        {
+          "id": "a2-u07-l4-e8",
+          "type": "wordCard",
+          "itemId": "jai-grandi"
+        },
+        {
+          "id": "a2-u07-l4-e9",
+          "type": "shadowing",
+          "french": "J'ai grandi",
+          "itemId": "jai-grandi",
+          "audio": "assets/audio/a2/u07/jai_grandi.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e10",
+          "type": "wordCard",
+          "itemId": "lecole"
+        },
+        {
+          "id": "a2-u07-l4-e11",
+          "type": "wordCard",
+          "itemId": "je-suis-devenu"
+        },
+        {
+          "id": "a2-u07-l4-e12",
+          "type": "shadowing",
+          "french": "Je suis devenu",
+          "itemId": "je-suis-devenu",
+          "audio": "assets/audio/a2/u07/je_suis_devenu.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e13",
+          "type": "wordCard",
+          "itemId": "cetait-mieux-avant"
+        },
+        {
+          "id": "a2-u07-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-ordinateur"
+        },
+        {
+          "id": "a2-u07-l4-e15",
+          "type": "shadowing",
+          "french": "Un ordinateur",
+          "itemId": "un-ordinateur",
+          "audio": "assets/audio/a2/u07/un_ordinateur.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e16",
+          "type": "wordCard",
+          "itemId": "moderne"
+        },
+        {
+          "id": "a2-u07-l4-e17",
+          "type": "wordCard",
+          "itemId": "la-vie"
+        },
+        {
+          "id": "a2-u07-l4-e18",
+          "type": "shadowing",
+          "french": "La vie",
+          "itemId": "la-vie",
+          "audio": "assets/audio/a2/u07/la_vie.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e19",
+          "type": "wordCard",
+          "itemId": "heureux"
+        },
+        {
+          "id": "a2-u07-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What was there in this street before?",
+          "french": "Il y avait un cinéma dans cette rue.",
+          "answer": "A cinema",
+          "options": [
+            "A school",
+            "A cinema",
+            "A market"
+          ],
+          "itemId": "il-y-avait",
+          "audio": "assets/audio/a2/u07/il_y_avait_un_cinema_dans_cette_rue.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "L'école": "School",
+            "Un ordinateur": "A computer",
+            "La vie": "Life",
+            "Heureux": "Happy",
+            "Moderne": "Modern"
+          }
+        },
+        {
+          "id": "a2-u07-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Your grandfather doesn't like the new music. What does he say?",
+          "answer": "C'était mieux avant !",
+          "options": [
+            "C'était pire avant !",
+            "C'est mieux maintenant !",
+            "C'était mieux avant !"
+          ],
+          "itemId": "cetait-mieux-avant"
+        },
+        {
+          "id": "a2-u07-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is her job now?",
+          "french": "Je suis devenue médecin.",
+          "answer": "She became a doctor",
+          "options": [
+            "She became a doctor",
+            "She was a doctor",
+            "She wants to be a doctor"
+          ],
+          "itemId": "je-suis-devenu",
+          "audio": "assets/audio/a2/u07/je_suis_devenue_medecin.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Which of these didn't exist 200 years ago?",
+          "answer": "L'ordinateur",
+          "options": [
+            "L'école",
+            "Le vent",
+            "L'ordinateur"
+          ],
+          "itemId": "un-ordinateur"
+        },
+        {
+          "id": "a2-u07-l4-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Heureux": "triste",
+            "Moderne": "vieux",
+            "Avant": "maintenant"
+          },
+          "itemId": "heureux"
+        },
+        {
+          "id": "a2-u07-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Was there a television?",
+          "french": "Il n'y avait pas de télé chez nous.",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "il-ny-avait-pas-de",
+          "audio": "assets/audio/a2/u07/il_ny_avait_pas_de_tele_chez_nous.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Moderne",
+            "La vie",
+            "L'enfance",
+            "L'école"
+          ],
+          "answer": "Moderne",
+          "why": "The others are things. Moderne describes something.",
+          "itemId": "moderne"
+        },
+        {
+          "id": "a2-u07-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"C'est la vie !\" Your friend missed the bus. What do they mean?",
+          "answer": "It happens",
+          "options": [
+            "It's great",
+            "It's my life story",
+            "It happens"
+          ],
+          "itemId": "la-vie"
+        },
+        {
+          "id": "a2-u07-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where did he grow up?",
+          "french": "J'ai grandi à la campagne.",
+          "answer": "In the countryside",
+          "options": [
+            "In a big town",
+            "In the countryside",
+            "By the sea"
+          ],
+          "itemId": "jai-grandi",
+          "audio": "assets/audio/a2/u07/jai_grandi_a_la_campagne.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e30",
+          "type": "fillGap",
+          "prompt": "Il y ___ une école près de chez nous.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "avais",
+            "avoir"
+          ],
+          "itemId": "il-y-avait"
+        },
+        {
+          "id": "a2-u07-l4-e31",
+          "type": "buildSentence",
+          "english": "There were no cars in the village.",
+          "tiles": [
+            "avait",
+            "de",
+            "pas",
+            "dans",
+            "il",
+            "le",
+            "voitures",
+            "n'y",
+            "village"
+          ],
+          "answer": "Il n'y avait pas de voitures dans le village.",
+          "alsoCorrect": [
+            "Dans le village, il n'y avait pas de voitures."
+          ],
+          "itemId": "il-ny-avait-pas-de"
+        },
+        {
+          "id": "a2-u07-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il a devenu professeur.",
+          "answer": "Il est devenu professeur.",
+          "options": [
+            "va",
+            "es",
+            "est"
+          ],
+          "why": "Devenir uses être, like venir: il est devenu.",
+          "itemId": "je-suis-devenu"
+        },
+        {
+          "id": "a2-u07-l4-e33",
+          "type": "fillGap",
+          "prompt": "J'ai ___ à la campagne.",
+          "answer": "grandi",
+          "options": [
+            "grandi",
+            "devenu",
+            "grand"
+          ],
+          "itemId": "jai-grandi"
+        },
+        {
+          "id": "a2-u07-l4-e34",
+          "type": "translate",
+          "english": "It was better before.",
+          "answer": "C'était mieux avant.",
+          "alsoCorrect": [
+            "Avant, c'était mieux."
+          ],
+          "itemId": "cetait-mieux-avant"
+        },
+        {
+          "id": "a2-u07-l4-e35",
+          "type": "buildSentence",
+          "english": "Life was calmer, and we were happy. (casual)",
+          "tiles": [
+            "était",
+            "et",
+            "heureux",
+            "on",
+            "plus",
+            "calme",
+            "la",
+            "vie",
+            "était"
+          ],
+          "answer": "La vie était plus calme, et on était heureux.",
+          "alsoCorrect": [
+            "On était heureux, et la vie était plus calme."
+          ],
+          "itemId": "la-vie"
+        },
+        {
+          "id": "a2-u07-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère était heureux à l'école.",
+          "answer": "Ma mère était heureuse à l'école.",
+          "options": [
+            "heureuse",
+            "heureuses",
+            "heureusement"
+          ],
+          "why": "For a woman: heureuse.",
+          "itemId": "heureux"
+        },
+        {
+          "id": "a2-u07-l4-e37",
+          "type": "fillGap",
+          "prompt": "Mon ___ ne marche pas, je ne peux pas travailler.",
+          "answer": "ordinateur",
+          "options": [
+            "école",
+            "ordinateur",
+            "village"
+          ],
+          "itemId": "un-ordinateur"
+        },
+        {
+          "id": "a2-u07-l4-e38",
+          "type": "buildSentence",
+          "english": "The town is more modern than before.",
+          "tiles": [
+            "est",
+            "la",
+            "ville",
+            "plus",
+            "qu'avant",
+            "moderne"
+          ],
+          "answer": "La ville est plus moderne qu'avant.",
+          "itemId": "moderne"
+        },
+        {
+          "id": "a2-u07-l4-e39",
+          "type": "translate",
+          "english": "I used to like school.",
+          "answer": "J'aimais l'école.",
+          "alsoCorrect": [
+            "J'aimais bien l'école."
+          ],
+          "itemId": "lecole"
+        },
+        {
+          "id": "a2-u07-l4-e40",
+          "type": "dictation",
+          "answer": "Il n'y avait pas d'école au village.",
+          "itemId": "lecole",
+          "audio": "assets/audio/a2/u07/il_ny_avait_pas_decole_au_village.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai grandi dans une grande famille.",
+          "itemId": "jai-grandi",
+          "audio": "assets/audio/a2/u07/jai_grandi_dans_une_grande_famille.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e42",
+          "type": "sayIt",
+          "english": "There was a garden behind the house.",
+          "answer": "Il y avait un jardin derrière la maison.",
+          "alsoCorrect": [
+            "Derrière la maison, il y avait un jardin."
+          ],
+          "itemId": "il-y-avait"
+        },
+        {
+          "id": "a2-u07-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il n'y avait pas d'ordinateur à la maison.",
+          "itemId": "un-ordinateur",
+          "audio": "assets/audio/a2/u07/il_ny_avait_pas_dordinateur_a_la_maison.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e44",
+          "type": "sayIt",
+          "english": "It was better before!",
+          "answer": "C'était mieux avant !",
+          "alsoCorrect": [
+            "Avant, c'était mieux !"
+          ],
+          "itemId": "cetait-mieux-avant"
+        },
+        {
+          "id": "a2-u07-l4-e45",
+          "type": "sayIt",
+          "english": "We were happy.",
+          "answer": "Nous étions heureux.",
+          "alsoCorrect": [
+            "On était heureux.",
+            "Nous étions heureuses."
+          ],
+          "itemId": "heureux"
+        },
+        {
+          "id": "a2-u07-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je suis devenu infirmier.",
+          "itemId": "je-suis-devenu",
+          "audio": "assets/audio/a2/u07/je_suis_devenu_infirmier.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e47",
+          "type": "sayIt",
+          "english": "That's life!",
+          "answer": "C'est la vie !",
+          "itemId": "la-vie"
+        },
+        {
+          "id": "a2-u07-l4-e48",
+          "type": "sayIt",
+          "english": "How was your town before, and how is it now?",
+          "answer": "Avant, il y avait… Maintenant, il y a…",
+          "itemId": "moderne"
+        },
+        {
+          "id": "a2-u07-l4-e49",
+          "type": "dictation",
+          "answer": "Il n'y avait pas de bus dans ma rue.",
+          "itemId": "il-ny-avait-pas-de",
+          "audio": "assets/audio/a2/u07/il_ny_avait_pas_de_bus_dans_ma_rue.mp3"
+        },
+        {
+          "id": "a2-u07-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"L'école commence à huit heures.\" Who needs to know that?",
+          "answer": "Parents and children",
+          "options": [
+            "People who fly",
+            "People who are ill",
+            "Parents and children"
+          ],
+          "itemId": "lecole"
+        },
+        {
+          "id": "a2-u07-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il y avait": "There was",
+            "J'ai grandi": "I grew up",
+            "Je suis devenu": "I became",
+            "C'était mieux avant": "It was better before",
+            "Un ordinateur": "A computer",
+            "La vie": "Life",
+            "Heureux": "Happy",
+            "Il n'y avait pas de…": "There was no…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2-u07-l5",
+      "title": "The old photo",
+      "outcome": "You can talk about your childhood and listen to someone else's.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u07-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'étais": "I was",
+            "J'avais": "I had",
+            "Je jouais": "I used to play",
+            "Il allait": "He used to go",
+            "On mangeait": "We used to eat",
+            "Il y avait": "There was",
+            "J'ai grandi": "I grew up"
+          }
+        },
+        {
+          "id": "a2-u07-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Mamie Louise finds a photo. What does she ask?",
+          "french": "Tu avais quel âge ?",
+          "answer": "How old you were",
+          "options": [
+            "Where you were",
+            "Who you were with",
+            "How old you were"
+          ],
+          "itemId": "javais",
+          "audio": "assets/audio/a2/u07/tu_avais_quel_age.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e3",
+          "type": "buildSentence",
+          "english": "When I was little, I was very shy.",
+          "tiles": [
+            "petit",
+            "j'étais",
+            "quand",
+            "timide",
+            "j'étais",
+            "très"
+          ],
+          "answer": "Quand j'étais petit, j'étais très timide.",
+          "alsoCorrect": [
+            "J'étais très timide quand j'étais petit."
+          ],
+          "itemId": "timide"
+        },
+        {
+          "id": "a2-u07-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "J'étais cinq ans sur la photo.",
+          "answer": "J'avais cinq ans sur la photo.",
+          "options": [
+            "J'avais",
+            "J'ai",
+            "J'allais"
+          ],
+          "why": "French \"has\" an age: j'avais cinq ans.",
+          "itemId": "quand-jetais-petit"
+        },
+        {
+          "id": "a2-u07-l5-e5",
+          "type": "fillGap",
+          "prompt": "Tu ___ sage ?",
+          "answer": "étais",
+          "options": [
+            "était",
+            "étais",
+            "avais"
+          ],
+          "itemId": "tu-etais"
+        },
+        {
+          "id": "a2-u07-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She says \"Tu étais sage !\" What were you like?",
+          "answer": "Good and quiet",
+          "options": [
+            "Tall and strong",
+            "Good and quiet",
+            "Loud and funny"
+          ],
+          "itemId": "sage"
+        },
+        {
+          "id": "a2-u07-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Mon grand-père": "My grandfather",
+            "Ma grand-mère": "My grandmother",
+            "Un oncle": "An uncle",
+            "Une tante": "An aunt",
+            "Un cousin": "A cousin",
+            "Un chien": "A dog",
+            "Un chat": "A cat"
+          }
+        },
+        {
+          "id": "a2-u07-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "Where did the family live?",
+          "french": "Nous habitions dans un petit village.",
+          "answer": "In a small village",
+          "options": [
+            "In a big town",
+            "In a flat",
+            "In a small village"
+          ],
+          "itemId": "un-village",
+          "audio": "assets/audio/a2/u07/nous_habitions_dans_un_petit_village.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e9",
+          "type": "fillGap",
+          "prompt": "Mes parents ___ tous les jours.",
+          "answer": "travaillaient",
+          "options": [
+            "travaillé",
+            "travaillaient",
+            "travaillait"
+          ],
+          "itemId": "ils-travaillaient"
+        },
+        {
+          "id": "a2-u07-l5-e10",
+          "type": "match",
+          "prompt": "Match the person to the rest.",
+          "pairs": {
+            "Nous": "étions",
+            "Vous": "regardiez",
+            "Tu": "habitais",
+            "Ils": "étaient"
+          },
+          "itemId": "vous-regardiez"
+        },
+        {
+          "id": "a2-u07-l5-e11",
+          "type": "buildSentence",
+          "english": "We used to cycle to school.",
+          "tiles": [
+            "allions",
+            "vélo",
+            "à",
+            "à",
+            "l'école",
+            "nous"
+          ],
+          "answer": "Nous allions à l'école à vélo.",
+          "itemId": "un-velo"
+        },
+        {
+          "id": "a2-u07-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Mon grand-père avais un chien.",
+          "answer": "Mon grand-père avait un chien.",
+          "options": [
+            "avait",
+            "avions",
+            "avoir"
+          ],
+          "why": "With il, write avait. It sounds the same.",
+          "itemId": "mon-grand-pere"
+        },
+        {
+          "id": "a2-u07-l5-e13",
+          "type": "translate",
+          "english": "I remember my aunt.",
+          "answer": "Je me souviens de ma tante.",
+          "itemId": "je-me-souviens-de"
+        },
+        {
+          "id": "a2-u07-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Mamie Louise tell you?",
+          "french": "Il n'y avait pas d'ordinateur, on jouait dans la rue.",
+          "answer": "Children played outside",
+          "options": [
+            "Children had computers",
+            "Children played outside",
+            "Children stayed in"
+          ],
+          "itemId": "il-ny-avait-pas-de",
+          "audio": "assets/audio/a2/u07/il_ny_avait_pas_dordinateur_on_jouait_dans_la_rue.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Nous étions huit à table.\" What was her family like?",
+          "answer": "Big",
+          "options": [
+            "Rich",
+            "Big",
+            "Small"
+          ],
+          "itemId": "nous-etions"
+        },
+        {
+          "id": "a2-u07-l5-e16",
+          "type": "fillGap",
+          "prompt": "Le soir, ma mère racontait une ___.",
+          "answer": "histoire",
+          "options": [
+            "école",
+            "tante",
+            "histoire"
+          ],
+          "itemId": "une-histoire"
+        },
+        {
+          "id": "a2-u07-l5-e17",
+          "type": "buildSentence",
+          "english": "My uncle became a teacher.",
+          "tiles": [
+            "professeur",
+            "est",
+            "devenu",
+            "mon",
+            "oncle"
+          ],
+          "answer": "Mon oncle est devenu professeur.",
+          "itemId": "je-suis-devenu"
+        },
+        {
+          "id": "a2-u07-l5-e18",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Avant": "maintenant",
+            "Heureux": "triste",
+            "Petit": "grand",
+            "Moderne": "vieux"
+          },
+          "itemId": "moderne"
+        },
+        {
+          "id": "a2-u07-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Quand elle étais jeune, elle dansait.",
+          "answer": "Quand elle était jeune, elle dansait.",
+          "options": [
+            "était",
+            "êtes",
+            "étaient"
+          ],
+          "why": "With elle, write était.",
+          "itemId": "il-etait"
+        },
+        {
+          "id": "a2-u07-l5-e20",
+          "type": "translate",
+          "english": "It was my dream.",
+          "answer": "C'était mon rêve.",
+          "itemId": "un-reve"
+        },
+        {
+          "id": "a2-u07-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What did they do on Sundays?",
+          "french": "Le dimanche, nous faisions un grand repas.",
+          "answer": "They made a big meal",
+          "options": [
+            "They did the housework",
+            "They did sport",
+            "They made a big meal"
+          ],
+          "itemId": "nous-faisions",
+          "audio": "assets/audio/a2/u07/le_dimanche_nous_faisions_un_grand_repas.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e22",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Raconter": "une histoire",
+            "Jouer": "avec un jouet",
+            "Dormir": "dans un lit",
+            "Aller": "à l'école"
+          },
+          "itemId": "un-jouet"
+        },
+        {
+          "id": "a2-u07-l5-e23",
+          "type": "fillGap",
+          "prompt": "La ___ était difficile, mais on était heureux.",
+          "answer": "vie",
+          "options": [
+            "école",
+            "tante",
+            "vie"
+          ],
+          "itemId": "la-vie"
+        },
+        {
+          "id": "a2-u07-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un jouet",
+            "Un ordinateur",
+            "Un vélo",
+            "L'enfance"
+          ],
+          "answer": "L'enfance",
+          "why": "The others are things you can touch.",
+          "itemId": "lenfance"
+        },
+        {
+          "id": "a2-u07-l5-e25",
+          "type": "buildSentence",
+          "english": "It was better before, in the village.",
+          "tiles": [
+            "avant",
+            "c'était",
+            "village",
+            "au",
+            "mieux"
+          ],
+          "answer": "C'était mieux avant, au village.",
+          "alsoCorrect": [
+            "Au village, c'était mieux avant."
+          ],
+          "itemId": "cetait-mieux-avant"
+        },
+        {
+          "id": "a2-u07-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Tu habitais où ?\" What do you answer?",
+          "answer": "À Dakar, près de la mer.",
+          "options": [
+            "À huit heures, le matin.",
+            "À vélo, avec ma sœur.",
+            "À Dakar, près de la mer."
+          ],
+          "itemId": "tu-habitais"
+        },
+        {
+          "id": "a2-u07-l5-e27",
+          "type": "dictation",
+          "answer": "Ma tante avait un vieux chat.",
+          "itemId": "un-chat",
+          "audio": "assets/audio/a2/u07/ma_tante_avait_un_vieux_chat.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quand j'étais petite, j'habitais à la campagne.",
+          "itemId": "jetais",
+          "audio": "assets/audio/a2/u07/quand_jetais_petite_jhabitais_a_la_campagne.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e29",
+          "type": "sayIt",
+          "english": "I grew up in Dakar.",
+          "answer": "J'ai grandi à Dakar.",
+          "itemId": "jai-grandi"
+        },
+        {
+          "id": "a2-u07-l5-e30",
+          "type": "sayIt",
+          "english": "We used to eat together every evening. (casual)",
+          "answer": "On mangeait ensemble tous les soirs.",
+          "alsoCorrect": [
+            "Tous les soirs, on mangeait ensemble."
+          ],
+          "itemId": "on-mangeait"
+        },
+        {
+          "id": "a2-u07-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils étaient jeunes et heureux.",
+          "itemId": "ils-etaient",
+          "audio": "assets/audio/a2/u07/ils_etaient_jeunes_et_heureux.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e32",
+          "type": "sayIt",
+          "english": "He used to go to school on foot.",
+          "answer": "Il allait à l'école à pied.",
+          "alsoCorrect": [
+            "Il allait à pied à l'école."
+          ],
+          "itemId": "il-allait"
+        },
+        {
+          "id": "a2-u07-l5-e33",
+          "type": "sayIt",
+          "english": "There was a big tree.",
+          "answer": "Il y avait un grand arbre.",
+          "itemId": "il-y-avait"
+        },
+        {
+          "id": "a2-u07-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je jouais avec mon cousin.",
+          "itemId": "un-cousin",
+          "audio": "assets/audio/a2/u07/je_jouais_avec_mon_cousin.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e35",
+          "type": "sayIt",
+          "english": "I had a dog.",
+          "answer": "J'avais un chien.",
+          "itemId": "un-chien"
+        },
+        {
+          "id": "a2-u07-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Mamie Louise about you at seven: where, with whom, what you used to do.",
+          "answer": "Quand j'avais sept ans, …",
+          "itemId": "je-jouais"
+        },
+        {
+          "id": "a2-u07-l5-e37",
+          "type": "dictation",
+          "answer": "Mon oncle était très heureux.",
+          "itemId": "heureux",
+          "audio": "assets/audio/a2/u07/mon_oncle_etait_tres_heureux.mp3"
+        },
+        {
+          "id": "a2-u07-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Mamie Louise says \"Ma grand-mère ne savait pas lire.\" What does it mean?",
+          "answer": "Her grandmother couldn't read",
+          "options": [
+            "Her grandmother taught reading",
+            "Her grandmother loved reading",
+            "Her grandmother couldn't read"
+          ],
+          "itemId": "ma-grand-mere"
+        },
+        {
+          "id": "a2-u07-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Timide": "Shy",
+            "Sage": "Well-behaved",
+            "L'enfance": "Childhood",
+            "L'école": "School",
+            "Un ordinateur": "A computer",
+            "Un rêve": "A dream",
+            "Une histoire": "A story",
+            "Heureux": "Happy"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a2-u07-rp",
+    "title": "The old photo",
+    "setting": "You are looking at old family photos with a friend's grandmother. She stops at a photo of you, aged seven.",
+    "aiRole": "Mamie Louise, a warm grandmother who loves old stories",
+    "learnerGoal": "Say where you lived, what you were like and what you used to do. Then ask her what life was like when she was a child.",
+    "openingLine": "Oh, regarde cette photo ! C'est toi ? Tu avais quel âge ?",
+    "targetPhrases": [
+      "Quand j'étais petit…",
+      "J'avais sept ans",
+      "On habitait à…",
+      "Je jouais avec…",
+      "C'était mieux avant !"
+    ],
+    "maxTurns": 8
+  }
+}

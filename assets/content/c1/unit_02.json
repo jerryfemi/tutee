@@ -1,0 +1,3028 @@
+{
+  "id": "c1-u02",
+  "level": "C1",
+  "number": 2,
+  "title": "Idioms",
+  "summary": "Rabbits, onions, hair cut in four: forty expressions French people use every day, and when to use them.",
+  "goals": [
+    "Understand idioms with animals, food and the body",
+    "Guess an idiom from the situation around it",
+    "Use a few idioms naturally, without overdoing it",
+    "Explain where an idiom comes from",
+    "Know which ones to keep for friends"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u02-l1",
+      "title": "The zoo",
+      "topic": "Idioms with animals",
+      "outcome": "You can follow and use everyday idioms with animals.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "poser-un-lapin",
+          "type": "phrase",
+          "french": "Poser un lapin",
+          "english": "To stand somebody up",
+          "verb": "poser",
+          "pronunciation": "poh-zay uhn la-PAN",
+          "audio": "assets/audio/c1/u02/poser_un_lapin.mp3",
+          "note": "Literally: to put down a rabbit. You just don't turn up.",
+          "exampleFrench": "Il m'a posé un lapin.",
+          "exampleEnglish": "He stood me up."
+        },
+        {
+          "id": "avoir-le-cafard",
+          "type": "phrase",
+          "french": "Avoir le cafard",
+          "english": "To feel down",
+          "pronunciation": "a-vwar luh ka-FAR",
+          "audio": "assets/audio/c1/u02/avoir_le_cafard.mp3",
+          "note": "Un cafard is a cockroach. Le dimanche soir, often!",
+          "exampleFrench": "J'ai le cafard aujourd'hui.",
+          "exampleEnglish": "I feel down today."
+        },
+        {
+          "id": "dautres-chats",
+          "type": "phrase",
+          "french": "Avoir d'autres chats à fouetter",
+          "english": "To have other fish to fry",
+          "pronunciation": "a-vwar dohtr SHAH ah fweh-TAY",
+          "audio": "assets/audio/c1/u02/avoir_dautres_chats_a_fouetter.mp3",
+          "note": "Literally: other cats to whip. No cat is harmed.",
+          "exampleFrench": "J'ai d'autres chats à fouetter.",
+          "exampleEnglish": "I've got other fish to fry."
+        },
+        {
+          "id": "quand-les-poules",
+          "type": "phrase",
+          "french": "Quand les poules auront des dents",
+          "english": "When pigs fly / Never",
+          "pronunciation": "kahn lay POOL oh-rohn day DAHN",
+          "audio": "assets/audio/c1/u02/quand_les_poules_auront_des_dents.mp3",
+          "note": "Literally: when hens have teeth.",
+          "exampleFrench": "Il paiera quand les poules auront des dents.",
+          "exampleEnglish": "He'll pay when pigs fly."
+        },
+        {
+          "id": "un-froid-de-canard",
+          "type": "phrase",
+          "french": "Un froid de canard",
+          "english": "Bitter cold",
+          "pronunciation": "uhn frwah duh ka-NAR",
+          "audio": "assets/audio/c1/u02/un_froid_de_canard.mp3",
+          "note": "From hunting ducks in winter, it is said.",
+          "exampleFrench": "Il fait un froid de canard !",
+          "exampleEnglish": "It's freezing cold!"
+        },
+        {
+          "id": "un-chat-dans-la-gorge",
+          "type": "phrase",
+          "french": "Avoir un chat dans la gorge",
+          "english": "To have a frog in one's throat",
+          "pronunciation": "a-vwar uhn SHAH dahn la GORZH",
+          "audio": "assets/audio/c1/u02/avoir_un_chat_dans_la_gorge.mp3",
+          "note": "A cat for the French, a frog for the English.",
+          "exampleFrench": "Pardon, j'ai un chat dans la gorge.",
+          "exampleEnglish": "Sorry, I've got a frog in my throat."
+        },
+        {
+          "id": "du-coq-a-lane",
+          "type": "phrase",
+          "french": "Passer du coq à l'âne",
+          "english": "To jump from one subject to another",
+          "verb": "passer",
+          "pronunciation": "pah-say dew kok ah LAHN",
+          "audio": "assets/audio/c1/u02/passer_du_coq_a_lane.mp3",
+          "note": "Literally: from the rooster to the donkey.",
+          "exampleFrench": "Elle passe du coq à l'âne.",
+          "exampleEnglish": "She jumps from one subject to another."
+        },
+        {
+          "id": "une-poule-mouillee",
+          "type": "phrase",
+          "french": "Une poule mouillée",
+          "english": "A coward / A chicken",
+          "pronunciation": "ewn pool moo-YAY",
+          "audio": "assets/audio/c1/u02/une_poule_mouillee.mp3",
+          "note": "Literally: a wet hen. For men too. Children love it.",
+          "exampleFrench": "Saute, poule mouillée !",
+          "exampleEnglish": "Jump, chicken!"
+        },
+        {
+          "id": "le-taureau",
+          "type": "phrase",
+          "french": "Prendre le taureau par les cornes",
+          "english": "To take the bull by the horns",
+          "verb": "prendre",
+          "pronunciation": "prahndr luh toh-ROH par lay KORN",
+          "audio": "assets/audio/c1/u02/prendre_le_taureau_par_les_cornes.mp3",
+          "note": "The same picture in both languages.",
+          "exampleFrench": "Prenons le taureau par les cornes.",
+          "exampleEnglish": "Let's take the bull by the horns."
+        },
+        {
+          "id": "un-ours",
+          "type": "word",
+          "french": "Un ours",
+          "english": "A bear / A loner",
+          "pronunciation": "uhn NOORSS",
+          "audio": "assets/audio/c1/u02/un_ours.mp3",
+          "note": "You hear the final s. Un ours mal léché: a grump.",
+          "exampleFrench": "Mon oncle est un ours.",
+          "exampleEnglish": "My uncle keeps to himself."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u02-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Le ton": "The tone",
+            "Un interlocuteur": "The person you're speaking to",
+            "Déplacé": "Out of place",
+            "Solliciter": "To request",
+            "Crevé": "Knackered",
+            "Avoir la flemme": "Can't be bothered"
+          }
+        },
+        {
+          "id": "c1-u02-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the caller want?",
+          "french": "Je me permets de vous appeler, car je souhaite solliciter une audience.",
+          "answer": "A formal meeting",
+          "options": [
+            "A lift",
+            "A formal meeting",
+            "A refund"
+          ],
+          "itemId": "solliciter",
+          "audio": "assets/audio/c1/u02/je_me_permets_de_vous_appeler_car_je_souhaite_solliciter_une_audience.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e3",
+          "type": "fillGap",
+          "prompt": "Dans une lettre au ministre, il faut un registre ___.",
+          "answer": "soutenu",
+          "options": [
+            "familier",
+            "soutenu",
+            "grossier"
+          ],
+          "itemId": "soutenu"
+        },
+        {
+          "id": "c1-u02-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"J'ai attendu une heure au café. Il m'a posé un lapin.\" What did he do?",
+          "answer": "Not turn up",
+          "options": [
+            "Bring a pet",
+            "Pay the bill",
+            "Not turn up"
+          ],
+          "itemId": "poser-un-lapin"
+        },
+        {
+          "id": "c1-u02-l1-e5",
+          "type": "wordCard",
+          "itemId": "poser-un-lapin"
+        },
+        {
+          "id": "c1-u02-l1-e6",
+          "type": "shadowing",
+          "french": "Poser un lapin",
+          "itemId": "poser-un-lapin",
+          "audio": "assets/audio/c1/u02/poser_un_lapin.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e7",
+          "type": "wordCard",
+          "itemId": "avoir-le-cafard"
+        },
+        {
+          "id": "c1-u02-l1-e8",
+          "type": "wordCard",
+          "itemId": "dautres-chats"
+        },
+        {
+          "id": "c1-u02-l1-e9",
+          "type": "shadowing",
+          "french": "Avoir d'autres chats à fouetter",
+          "itemId": "dautres-chats",
+          "audio": "assets/audio/c1/u02/avoir_dautres_chats_a_fouetter.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e10",
+          "type": "wordCard",
+          "itemId": "quand-les-poules"
+        },
+        {
+          "id": "c1-u02-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-froid-de-canard"
+        },
+        {
+          "id": "c1-u02-l1-e12",
+          "type": "shadowing",
+          "french": "Un froid de canard",
+          "itemId": "un-froid-de-canard",
+          "audio": "assets/audio/c1/u02/un_froid_de_canard.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e13",
+          "type": "wordCard",
+          "itemId": "un-chat-dans-la-gorge"
+        },
+        {
+          "id": "c1-u02-l1-e14",
+          "type": "wordCard",
+          "itemId": "du-coq-a-lane"
+        },
+        {
+          "id": "c1-u02-l1-e15",
+          "type": "shadowing",
+          "french": "Passer du coq à l'âne",
+          "itemId": "du-coq-a-lane",
+          "audio": "assets/audio/c1/u02/passer_du_coq_a_lane.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e16",
+          "type": "wordCard",
+          "itemId": "une-poule-mouillee"
+        },
+        {
+          "id": "c1-u02-l1-e17",
+          "type": "wordCard",
+          "itemId": "le-taureau"
+        },
+        {
+          "id": "c1-u02-l1-e18",
+          "type": "shadowing",
+          "french": "Prendre le taureau par les cornes",
+          "itemId": "le-taureau",
+          "audio": "assets/audio/c1/u02/prendre_le_taureau_par_les_cornes.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e19",
+          "type": "wordCard",
+          "itemId": "un-ours"
+        },
+        {
+          "id": "c1-u02-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why won't she take part in the argument?",
+          "french": "Vos histoires de parking, ça ne m'intéresse pas. J'ai d'autres chats à fouetter !",
+          "answer": "She has more important things to do",
+          "options": [
+            "She's afraid",
+            "She loves cats",
+            "She has more important things to do"
+          ],
+          "itemId": "dautres-chats",
+          "audio": "assets/audio/c1/u02/vos_histoires_de_parking_ca_ne_minteresse_pas_jai_dautres_chats_a.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e21",
+          "type": "match",
+          "prompt": "Match the idiom to the meaning.",
+          "pairs": {
+            "Poser un lapin": "To stand somebody up",
+            "Avoir le cafard": "To feel down",
+            "Un froid de canard": "Bitter cold",
+            "Une poule mouillée": "A coward",
+            "Un ours": "A loner"
+          }
+        },
+        {
+          "id": "c1-u02-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Mon fils rangera sa chambre quand les poules auront des dents.\" When will the room be tidy?",
+          "answer": "Never",
+          "options": [
+            "Never",
+            "Tomorrow",
+            "Every Sunday"
+          ],
+          "itemId": "quand-les-poules"
+        },
+        {
+          "id": "c1-u02-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What's the weather like?",
+          "french": "Mets ton bonnet et tes gants, il fait un froid de canard dehors !",
+          "answer": "Very cold",
+          "options": [
+            "Rainy",
+            "Very cold",
+            "Windy and warm"
+          ],
+          "itemId": "un-froid-de-canard",
+          "audio": "assets/audio/c1/u02/mets_ton_bonnet_et_tes_gants_il_fait_un_froid_de_canard_dehors.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "A singer coughs before the concert: \"J'ai un chat dans la gorge.\" What is the problem?",
+          "answer": "Her voice",
+          "options": [
+            "Her microphone",
+            "Her voice",
+            "Her cat"
+          ],
+          "itemId": "un-chat-dans-la-gorge"
+        },
+        {
+          "id": "c1-u02-l1-e25",
+          "type": "match",
+          "prompt": "Match the French animal to the English one.",
+          "pairs": {
+            "Un chat dans la gorge": "a frog",
+            "Une poule mouillée": "a chicken",
+            "D'autres chats à fouetter": "fish"
+          },
+          "itemId": "une-poule-mouillee"
+        },
+        {
+          "id": "c1-u02-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why is Granny hard to follow?",
+          "french": "Avec Mamie, on parle du jardin, puis de la guerre, puis du chat. Elle passe du coq à l'âne !",
+          "answer": "She keeps changing the subject",
+          "options": [
+            "She keeps changing the subject",
+            "She speaks too fast",
+            "She whispers"
+          ],
+          "itemId": "du-coq-a-lane",
+          "audio": "assets/audio/c1/u02/avec_mamie_on_parle_du_jardin_puis_de_la_guerre_puis_du_chat_elle.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Être heureux",
+            "Se marrer",
+            "Avoir le sourire",
+            "Avoir le cafard"
+          ],
+          "answer": "Avoir le cafard",
+          "why": "The others are happy.",
+          "itemId": "avoir-le-cafard"
+        },
+        {
+          "id": "c1-u02-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "You've been avoiding a hard talk for weeks. Today you go and have it. What are you doing?",
+          "answer": "Je prends le taureau par les cornes.",
+          "options": [
+            "Je pose un lapin.",
+            "Je passe du coq à l'âne.",
+            "Je prends le taureau par les cornes."
+          ],
+          "itemId": "le-taureau"
+        },
+        {
+          "id": "c1-u02-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the new neighbour like?",
+          "french": "Le voisin ? Un ours ! Il vit seul, il ne dit jamais bonjour, et il déteste le bruit.",
+          "answer": "He avoids people",
+          "options": [
+            "He's very friendly",
+            "He's very big",
+            "He avoids people"
+          ],
+          "itemId": "un-ours",
+          "audio": "assets/audio/c1/u02/le_voisin_un_ours_il_vit_seul_il_ne_dit_jamais_bonjour_et_il_deteste.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e30",
+          "type": "fillGap",
+          "prompt": "J'ai attendu deux heures : elle m'a ___ un lapin.",
+          "answer": "posé",
+          "options": [
+            "posé",
+            "passé",
+            "pris"
+          ],
+          "itemId": "poser-un-lapin"
+        },
+        {
+          "id": "c1-u02-l1-e31",
+          "type": "buildSentence",
+          "english": "I've got other fish to fry this morning.",
+          "tiles": [
+            "j'ai",
+            "ce",
+            "chats",
+            "matin",
+            "fouetter",
+            "à",
+            "d'autres"
+          ],
+          "answer": "J'ai d'autres chats à fouetter ce matin.",
+          "alsoCorrect": [
+            "Ce matin, j'ai d'autres chats à fouetter."
+          ],
+          "itemId": "dautres-chats"
+        },
+        {
+          "id": "c1-u02-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il nous remboursera quand les poules auront des dent.",
+          "answer": "Il nous remboursera quand les poules auront des dents.",
+          "options": [
+            "dents",
+            "d'en",
+            "dans"
+          ],
+          "why": "Several teeth: des dents. It sounds the same.",
+          "itemId": "quand-les-poules"
+        },
+        {
+          "id": "c1-u02-l1-e33",
+          "type": "fillGap",
+          "prompt": "Depuis son départ, j'ai le ___.",
+          "answer": "cafard",
+          "options": [
+            "taureau",
+            "cafard",
+            "canard"
+          ],
+          "itemId": "avoir-le-cafard"
+        },
+        {
+          "id": "c1-u02-l1-e34",
+          "type": "translate",
+          "english": "It's freezing cold! (use the duck)",
+          "answer": "Il fait un froid de canard !",
+          "itemId": "un-froid-de-canard"
+        },
+        {
+          "id": "c1-u02-l1-e35",
+          "type": "buildSentence",
+          "english": "He never finishes a story: he jumps from one subject to another.",
+          "tiles": [
+            "histoire",
+            "coq",
+            "l'âne",
+            "ne",
+            "il",
+            "du",
+            "passe",
+            "jamais",
+            "finit",
+            "une",
+            "à",
+            "il"
+          ],
+          "answer": "Il ne finit jamais une histoire : il passe du coq à l'âne.",
+          "itemId": "du-coq-a-lane"
+        },
+        {
+          "id": "c1-u02-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il faut prendre le taureau par les corne.",
+          "answer": "Il faut prendre le taureau par les cornes.",
+          "options": [
+            "corps",
+            "corner",
+            "cornes"
+          ],
+          "why": "A bull has two: les cornes. It sounds the same.",
+          "itemId": "le-taureau"
+        },
+        {
+          "id": "c1-u02-l1-e37",
+          "type": "fillGap",
+          "prompt": "Tu n'oses pas sauter ? ___ mouillée !",
+          "answer": "Poule",
+          "options": [
+            "Vache",
+            "Chat",
+            "Poule"
+          ],
+          "itemId": "une-poule-mouillee"
+        },
+        {
+          "id": "c1-u02-l1-e38",
+          "type": "buildSentence",
+          "english": "Excuse me, I have a frog in my throat.",
+          "tiles": [
+            "gorge",
+            "dans",
+            "j'ai",
+            "excusez-moi",
+            "un",
+            "la",
+            "chat"
+          ],
+          "answer": "Excusez-moi, j'ai un chat dans la gorge.",
+          "itemId": "un-chat-dans-la-gorge"
+        },
+        {
+          "id": "c1-u02-l1-e39",
+          "type": "translate",
+          "english": "My uncle keeps to himself. (use ours)",
+          "answer": "Mon oncle est un ours.",
+          "itemId": "un-ours"
+        },
+        {
+          "id": "c1-u02-l1-e40",
+          "type": "dictation",
+          "answer": "On m'a encore posé un lapin !",
+          "itemId": "poser-un-lapin",
+          "audio": "assets/audio/c1/u02/on_ma_encore_pose_un_lapin.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il fait un froid de canard ce matin.",
+          "itemId": "un-froid-de-canard",
+          "audio": "assets/audio/c1/u02/il_fait_un_froid_de_canard_ce_matin.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e42",
+          "type": "sayIt",
+          "english": "He stood me up.",
+          "answer": "Il m'a posé un lapin.",
+          "itemId": "poser-un-lapin"
+        },
+        {
+          "id": "c1-u02-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Prenons le taureau par les cornes.",
+          "itemId": "le-taureau",
+          "audio": "assets/audio/c1/u02/prenons_le_taureau_par_les_cornes.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e44",
+          "type": "sayIt",
+          "english": "I feel down today.",
+          "answer": "J'ai le cafard aujourd'hui.",
+          "alsoCorrect": [
+            "Aujourd'hui, j'ai le cafard."
+          ],
+          "itemId": "avoir-le-cafard"
+        },
+        {
+          "id": "c1-u02-l1-e45",
+          "type": "sayIt",
+          "english": "He'll pay when pigs fly.",
+          "answer": "Il paiera quand les poules auront des dents.",
+          "alsoCorrect": [
+            "Il payera quand les poules auront des dents."
+          ],
+          "itemId": "quand-les-poules"
+        },
+        {
+          "id": "c1-u02-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Pardon, j'ai un chat dans la gorge.",
+          "itemId": "un-chat-dans-la-gorge",
+          "audio": "assets/audio/c1/u02/pardon_jai_un_chat_dans_la_gorge.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e47",
+          "type": "sayIt",
+          "english": "I've got other fish to fry.",
+          "answer": "J'ai d'autres chats à fouetter.",
+          "itemId": "dautres-chats"
+        },
+        {
+          "id": "c1-u02-l1-e48",
+          "type": "sayIt",
+          "english": "Someone didn't turn up. Tell a friend what happened and how you feel, with two animal idioms.",
+          "answer": "Il m'a posé un lapin… J'ai le cafard…",
+          "itemId": "un-ours"
+        },
+        {
+          "id": "c1-u02-l1-e49",
+          "type": "dictation",
+          "answer": "Tu passes toujours du coq à l'âne.",
+          "itemId": "du-coq-a-lane",
+          "audio": "assets/audio/c1/u02/tu_passes_toujours_du_coq_a_lane.mp3"
+        },
+        {
+          "id": "c1-u02-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Quelle poule mouillée, ce Marc !\" Is it a compliment?",
+          "answer": "No",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "itemId": "une-poule-mouillee"
+        },
+        {
+          "id": "c1-u02-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Poser un lapin": "To stand somebody up",
+            "Avoir d'autres chats à fouetter": "To have other fish to fry",
+            "Quand les poules auront des dents": "When pigs fly",
+            "Avoir un chat dans la gorge": "To have a frog in one's throat",
+            "Passer du coq à l'âne": "To jump from one subject to another",
+            "Une poule mouillée": "A coward",
+            "Prendre le taureau par les cornes": "To take the bull by the horns",
+            "Un ours": "A loner"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u02-l2",
+      "title": "In the kitchen",
+      "topic": "Idioms with food",
+      "outcome": "You can follow and use everyday idioms with food.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "tomber-dans-les-pommes",
+          "type": "phrase",
+          "french": "Tomber dans les pommes",
+          "english": "To faint",
+          "verb": "tomber",
+          "pronunciation": "tohn-bay dahn lay POM",
+          "audio": "assets/audio/c1/u02/tomber_dans_les_pommes.mp3",
+          "note": "Literally: to fall into the apples.",
+          "exampleFrench": "Elle est tombée dans les pommes.",
+          "exampleEnglish": "She fainted."
+        },
+        {
+          "id": "raconter-des-salades",
+          "type": "phrase",
+          "french": "Raconter des salades",
+          "english": "To tell tall stories",
+          "verb": "raconter",
+          "pronunciation": "ra-kohn-tay day sa-LAD",
+          "audio": "assets/audio/c1/u02/raconter_des_salades.mp3",
+          "note": "Small lies, all mixed together.",
+          "exampleFrench": "Arrête de raconter des salades !",
+          "exampleEnglish": "Stop telling stories!"
+        },
+        {
+          "id": "tout-un-fromage",
+          "type": "phrase",
+          "french": "En faire tout un fromage",
+          "english": "To make a big fuss about it",
+          "verb": "faire",
+          "pronunciation": "ahn fehr too tuhn fro-MAZH",
+          "audio": "assets/audio/c1/u02/en_faire_tout_un_fromage.mp3",
+          "note": "Out of a drop of milk, a whole cheese!",
+          "exampleFrench": "N'en fais pas tout un fromage !",
+          "exampleEnglish": "Don't make such a fuss!"
+        },
+        {
+          "id": "pas-tes-oignons",
+          "type": "phrase",
+          "french": "C'est pas tes oignons",
+          "english": "It's none of your business",
+          "pronunciation": "seh pah tay zo-NYOHN",
+          "audio": "assets/audio/c1/u02/cest_pas_tes_oignons.mp3",
+          "note": "Familiar, and not kind. The i of oignon is silent.",
+          "exampleFrench": "Mon salaire, c'est pas tes oignons !",
+          "exampleEnglish": "My salary is none of your business!"
+        },
+        {
+          "id": "la-cerise",
+          "type": "phrase",
+          "french": "La cerise sur le gâteau",
+          "english": "The icing on the cake",
+          "pronunciation": "la suh-REEZ sewr luh ga-TOH",
+          "audio": "assets/audio/c1/u02/la_cerise_sur_le_gateau.mp3",
+          "note": "A cherry for the French. Also said of one problem too many.",
+          "exampleFrench": "Et cerise sur le gâteau, c'est gratuit !",
+          "exampleEnglish": "And the icing on the cake: it's free!"
+        },
+        {
+          "id": "du-pain-sur-la-planche",
+          "type": "phrase",
+          "french": "Avoir du pain sur la planche",
+          "english": "To have a lot on one's plate",
+          "pronunciation": "a-vwar dew PAN sewr la PLAHNSH",
+          "audio": "assets/audio/c1/u02/avoir_du_pain_sur_la_planche.mp3",
+          "note": "Literally: bread on the board.",
+          "exampleFrench": "On a du pain sur la planche.",
+          "exampleEnglish": "We've got a lot on our plate."
+        },
+        {
+          "id": "soupe-au-lait",
+          "type": "phrase",
+          "french": "Être soupe au lait",
+          "english": "To be quick-tempered",
+          "pronunciation": "ehtr soop oh LEH",
+          "audio": "assets/audio/c1/u02/etre_soupe_au_lait.mp3",
+          "note": "Milk soup boils over in a second.",
+          "exampleFrench": "Ma sœur est très soupe au lait.",
+          "exampleEnglish": "My sister is very quick-tempered."
+        },
+        {
+          "id": "le-beurre-dans-les-epinards",
+          "type": "phrase",
+          "french": "Mettre du beurre dans les épinards",
+          "english": "To earn a bit extra",
+          "verb": "mettre",
+          "pronunciation": "mehtr dew BUHR dahn lay zay-pee-NAR",
+          "audio": "assets/audio/c1/u02/mettre_du_beurre_dans_les_epinards.mp3",
+          "note": "Literally: butter in the spinach.",
+          "exampleFrench": "Ça met du beurre dans les épinards.",
+          "exampleEnglish": "It brings in a bit extra."
+        },
+        {
+          "id": "les-carottes-sont-cuites",
+          "type": "phrase",
+          "french": "Les carottes sont cuites",
+          "english": "It's all over / The game is up",
+          "pronunciation": "lay ka-ROT sohn KWEET",
+          "audio": "assets/audio/c1/u02/les_carottes_sont_cuites.mp3",
+          "note": "Nothing more can be done. Used on the radio as a code in 1944.",
+          "exampleFrench": "Trois à zéro : les carottes sont cuites.",
+          "exampleEnglish": "Three nil: it's all over."
+        },
+        {
+          "id": "un-coeur-dartichaut",
+          "type": "phrase",
+          "french": "Avoir un cœur d'artichaut",
+          "english": "To fall in love easily",
+          "pronunciation": "a-vwar uhn kuhr dar-tee-SHOH",
+          "audio": "assets/audio/c1/u02/avoir_un_coeur_dartichaut.mp3",
+          "note": "A leaf for everybody!",
+          "exampleFrench": "Il a un cœur d'artichaut.",
+          "exampleEnglish": "He falls in love easily."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u02-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Poser un lapin": "To stand somebody up",
+            "Avoir le cafard": "To feel down",
+            "Un ours": "A loner",
+            "Une poule mouillée": "A coward",
+            "Relou": "Annoying",
+            "Un froid de canard": "Bitter cold"
+          }
+        },
+        {
+          "id": "c1-u02-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is she going to answer now?",
+          "french": "Je répondrai plus tard à cette lettre. J'ai d'autres chats à fouetter, crois-moi !",
+          "answer": "No, she's busy",
+          "options": [
+            "Yes, at once",
+            "She has answered",
+            "No, she's busy"
+          ],
+          "itemId": "dautres-chats",
+          "audio": "assets/audio/c1/u02/je_repondrai_plus_tard_a_cette_lettre_jai_dautres_chats_a_fouetter.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Depuis lundi, elle a le cafards.",
+          "answer": "Depuis lundi, elle a le cafard.",
+          "options": [
+            "canard",
+            "cafard",
+            "cafarde"
+          ],
+          "why": "Le cafard stays singular. It sounds the same.",
+          "itemId": "avoir-le-cafard"
+        },
+        {
+          "id": "c1-u02-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: it was forty degrees in the train, and a man fell to the floor. \"Il est tombé dans les pommes.\" What happened?",
+          "answer": "He fainted",
+          "options": [
+            "He ate",
+            "He slept",
+            "He fainted"
+          ],
+          "itemId": "tomber-dans-les-pommes"
+        },
+        {
+          "id": "c1-u02-l2-e5",
+          "type": "wordCard",
+          "itemId": "tomber-dans-les-pommes"
+        },
+        {
+          "id": "c1-u02-l2-e6",
+          "type": "shadowing",
+          "french": "Tomber dans les pommes",
+          "itemId": "tomber-dans-les-pommes",
+          "audio": "assets/audio/c1/u02/tomber_dans_les_pommes.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e7",
+          "type": "wordCard",
+          "itemId": "raconter-des-salades"
+        },
+        {
+          "id": "c1-u02-l2-e8",
+          "type": "wordCard",
+          "itemId": "tout-un-fromage"
+        },
+        {
+          "id": "c1-u02-l2-e9",
+          "type": "shadowing",
+          "french": "En faire tout un fromage",
+          "itemId": "tout-un-fromage",
+          "audio": "assets/audio/c1/u02/en_faire_tout_un_fromage.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e10",
+          "type": "wordCard",
+          "itemId": "pas-tes-oignons"
+        },
+        {
+          "id": "c1-u02-l2-e11",
+          "type": "wordCard",
+          "itemId": "la-cerise"
+        },
+        {
+          "id": "c1-u02-l2-e12",
+          "type": "shadowing",
+          "french": "La cerise sur le gâteau",
+          "itemId": "la-cerise",
+          "audio": "assets/audio/c1/u02/la_cerise_sur_le_gateau.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e13",
+          "type": "wordCard",
+          "itemId": "du-pain-sur-la-planche"
+        },
+        {
+          "id": "c1-u02-l2-e14",
+          "type": "wordCard",
+          "itemId": "soupe-au-lait"
+        },
+        {
+          "id": "c1-u02-l2-e15",
+          "type": "shadowing",
+          "french": "Être soupe au lait",
+          "itemId": "soupe-au-lait",
+          "audio": "assets/audio/c1/u02/etre_soupe_au_lait.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e16",
+          "type": "wordCard",
+          "itemId": "le-beurre-dans-les-epinards"
+        },
+        {
+          "id": "c1-u02-l2-e17",
+          "type": "wordCard",
+          "itemId": "les-carottes-sont-cuites"
+        },
+        {
+          "id": "c1-u02-l2-e18",
+          "type": "shadowing",
+          "french": "Les carottes sont cuites",
+          "itemId": "les-carottes-sont-cuites",
+          "audio": "assets/audio/c1/u02/les_carottes_sont_cuites.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-coeur-dartichaut"
+        },
+        {
+          "id": "c1-u02-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Is Hugo telling the truth?",
+          "french": "Hugo dit qu'il a joué avec Mbappé quand il était petit. Il raconte des salades !",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "raconter-des-salades",
+          "audio": "assets/audio/c1/u02/hugo_dit_quil_a_joue_avec_mbappe_quand_il_etait_petit_il_raconte_des.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e21",
+          "type": "match",
+          "prompt": "Match the idiom to the meaning.",
+          "pairs": {
+            "Tomber dans les pommes": "To faint",
+            "Raconter des salades": "To tell tall stories",
+            "Être soupe au lait": "To be quick-tempered",
+            "La cerise sur le gâteau": "The icing on the cake",
+            "Les carottes sont cuites": "It's all over"
+          }
+        },
+        {
+          "id": "c1-u02-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Tu gagnes combien ?\" \"C'est pas tes oignons !\" What does the answer mean?",
+          "answer": "Mind your own business",
+          "options": [
+            "Mind your own business",
+            "Not much",
+            "I sell onions"
+          ],
+          "itemId": "pas-tes-oignons"
+        },
+        {
+          "id": "c1-u02-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is a problem with the boss?",
+          "french": "Attention à ce que tu dis à Paul : il est très soupe au lait aujourd'hui !",
+          "answer": "He gets angry fast",
+          "options": [
+            "He's sad",
+            "He gets angry fast",
+            "He's eating"
+          ],
+          "itemId": "soupe-au-lait",
+          "audio": "assets/audio/c1/u02/attention_a_ce_que_tu_dis_a_paul_il_est_tres_soupe_au_lait_aujourdhui.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Fifty letters to write before noon. What do you say?",
+          "answer": "J'ai du pain sur la planche.",
+          "options": [
+            "J'ai du pain sur la planche.",
+            "Je suis tombé dans les pommes.",
+            "J'ai un cœur d'artichaut."
+          ],
+          "itemId": "du-pain-sur-la-planche"
+        },
+        {
+          "id": "c1-u02-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Mettre du beurre": "dans les épinards.",
+            "La cerise": "sur le gâteau.",
+            "Tomber": "dans les pommes.",
+            "Avoir un cœur": "d'artichaut."
+          },
+          "itemId": "le-beurre-dans-les-epinards"
+        },
+        {
+          "id": "c1-u02-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of her brother?",
+          "french": "J'ai oublié son anniversaire, d'accord. Mais il en fait tout un fromage !",
+          "answer": "He's overreacting",
+          "options": [
+            "He's right",
+            "He's overreacting",
+            "He's a good cook"
+          ],
+          "itemId": "tout-un-fromage",
+          "audio": "assets/audio/c1/u02/jai_oublie_son_anniversaire_daccord_mais_il_en_fait_tout_un_fromage.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Avouer",
+            "Dire la vérité",
+            "Raconter des salades",
+            "Être franc"
+          ],
+          "answer": "Raconter des salades",
+          "why": "The others are honest.",
+          "itemId": "raconter-des-salades"
+        },
+        {
+          "id": "c1-u02-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Chaque semaine, il est amoureux d'une autre.\" What does he have?",
+          "answer": "Un cœur d'artichaut",
+          "options": [
+            "Un chat dans la gorge",
+            "Du pain sur la planche",
+            "Un cœur d'artichaut"
+          ],
+          "itemId": "un-coeur-dartichaut"
+        },
+        {
+          "id": "c1-u02-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is the extra bit of luck?",
+          "french": "L'appartement est grand, clair, pas cher. Et cerise sur le gâteau, il y a une terrasse !",
+          "answer": "A terrace",
+          "options": [
+            "A terrace",
+            "A low price",
+            "A cake"
+          ],
+          "itemId": "la-cerise",
+          "audio": "assets/audio/c1/u02/lappartement_est_grand_clair_pas_cher_et_cerise_sur_le_gateau_il_y_a.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e30",
+          "type": "fillGap",
+          "prompt": "Elle a vu le sang, et elle est tombée dans les ___.",
+          "answer": "pommes",
+          "options": [
+            "pommes",
+            "carottes",
+            "salades"
+          ],
+          "itemId": "tomber-dans-les-pommes"
+        },
+        {
+          "id": "c1-u02-l2-e31",
+          "type": "buildSentence",
+          "english": "She gives lessons in the evening, it brings in a bit extra. (use beurre)",
+          "tiles": [
+            "elle",
+            "les",
+            "beurre",
+            "des",
+            "soir",
+            "met",
+            "donne",
+            "dans",
+            "du",
+            "le",
+            "cours",
+            "épinards",
+            "ça"
+          ],
+          "answer": "Elle donne des cours le soir, ça met du beurre dans les épinards.",
+          "alsoCorrect": [
+            "Le soir, elle donne des cours, ça met du beurre dans les épinards."
+          ],
+          "itemId": "le-beurre-dans-les-epinards"
+        },
+        {
+          "id": "c1-u02-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les carottes sont cuite, on a perdu.",
+          "answer": "Les carottes sont cuites, on a perdu.",
+          "options": [
+            "cuits",
+            "cuites",
+            "cuire"
+          ],
+          "why": "Les carottes: cuites. It sounds the same.",
+          "itemId": "les-carottes-sont-cuites"
+        },
+        {
+          "id": "c1-u02-l2-e33",
+          "type": "fillGap",
+          "prompt": "Il casse un verre, et sa mère en fait tout un ___ !",
+          "answer": "fromage",
+          "options": [
+            "lapin",
+            "gâteau",
+            "fromage"
+          ],
+          "itemId": "tout-un-fromage"
+        },
+        {
+          "id": "c1-u02-l2-e34",
+          "type": "translate",
+          "english": "We've got a lot on our plate. (use on and pain)",
+          "answer": "On a du pain sur la planche.",
+          "itemId": "du-pain-sur-la-planche"
+        },
+        {
+          "id": "c1-u02-l2-e35",
+          "type": "buildSentence",
+          "english": "It's a small mistake, don't make such a fuss about it! (to a friend)",
+          "tiles": [
+            "pas",
+            "n'en",
+            "erreur",
+            "petite",
+            "c'est",
+            "fais",
+            "tout",
+            "fromage",
+            "une",
+            "un"
+          ],
+          "answer": "C'est une petite erreur, n'en fais pas tout un fromage !",
+          "itemId": "tout-un-fromage"
+        },
+        {
+          "id": "c1-u02-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Mêle-toi de tes oignon !",
+          "answer": "Mêle-toi de tes oignons !",
+          "options": [
+            "oignez",
+            "opinions",
+            "oignons"
+          ],
+          "why": "Always plural: tes oignons. It sounds the same.",
+          "itemId": "pas-tes-oignons"
+        },
+        {
+          "id": "c1-u02-l2-e37",
+          "type": "fillGap",
+          "prompt": "Mon père est ___ au lait : il crie, puis il rit.",
+          "answer": "soupe",
+          "options": [
+            "soupe",
+            "café",
+            "pain"
+          ],
+          "itemId": "soupe-au-lait"
+        },
+        {
+          "id": "c1-u02-l2-e38",
+          "type": "buildSentence",
+          "english": "He falls in love easily, and he suffers a lot.",
+          "tiles": [
+            "un",
+            "d'artichaut",
+            "a",
+            "il",
+            "il",
+            "et",
+            "beaucoup",
+            "cœur",
+            "souffre"
+          ],
+          "answer": "Il a un cœur d'artichaut, et il souffre beaucoup.",
+          "itemId": "un-coeur-dartichaut"
+        },
+        {
+          "id": "c1-u02-l2-e39",
+          "type": "translate",
+          "english": "And the icing on the cake: it's free! (use cerise)",
+          "answer": "Et cerise sur le gâteau, c'est gratuit !",
+          "alsoCorrect": [
+            "Et la cerise sur le gâteau, c'est gratuit !",
+            "Et la cerise sur le gâteau : c'est gratuit !"
+          ],
+          "itemId": "la-cerise"
+        },
+        {
+          "id": "c1-u02-l2-e40",
+          "type": "dictation",
+          "answer": "Il est tard, les carottes sont cuites.",
+          "itemId": "les-carottes-sont-cuites",
+          "audio": "assets/audio/c1/u02/il_est_tard_les_carottes_sont_cuites.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On a du pain sur la planche.",
+          "itemId": "du-pain-sur-la-planche",
+          "audio": "assets/audio/c1/u02/on_a_du_pain_sur_la_planche.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e42",
+          "type": "sayIt",
+          "english": "Stop telling stories! (to a friend, use salades)",
+          "answer": "Arrête de raconter des salades !",
+          "itemId": "raconter-des-salades"
+        },
+        {
+          "id": "c1-u02-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "N'en fais pas tout un fromage !",
+          "itemId": "tout-un-fromage",
+          "audio": "assets/audio/c1/u02/nen_fais_pas_tout_un_fromage.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e44",
+          "type": "sayIt",
+          "english": "She fainted. (use pommes)",
+          "answer": "Elle est tombée dans les pommes.",
+          "itemId": "tomber-dans-les-pommes"
+        },
+        {
+          "id": "c1-u02-l2-e45",
+          "type": "sayIt",
+          "english": "My sister is very quick-tempered. (use soupe)",
+          "answer": "Ma sœur est très soupe au lait.",
+          "alsoCorrect": [
+            "Ma sœur est soupe au lait."
+          ],
+          "itemId": "soupe-au-lait"
+        },
+        {
+          "id": "c1-u02-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est pas tes oignons",
+          "itemId": "pas-tes-oignons",
+          "audio": "assets/audio/c1/u02/cest_pas_tes_oignons.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e47",
+          "type": "sayIt",
+          "english": "It's all over! (use carottes)",
+          "answer": "Les carottes sont cuites !",
+          "itemId": "les-carottes-sont-cuites"
+        },
+        {
+          "id": "c1-u02-l2-e48",
+          "type": "sayIt",
+          "english": "Describe somebody you know with one food idiom, and give the story behind it.",
+          "answer": "Il est soupe au lait… Un jour, …",
+          "itemId": "un-coeur-dartichaut"
+        },
+        {
+          "id": "c1-u02-l2-e49",
+          "type": "dictation",
+          "answer": "Les heures supplémentaires mettent du beurre dans les épinards.",
+          "itemId": "le-beurre-dans-les-epinards",
+          "audio": "assets/audio/c1/u02/les_heures_supplementaires_mettent_du_beurre_dans_les_epinards.mp3"
+        },
+        {
+          "id": "c1-u02-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Mon train est annulé, il pleut, et cerise sur le gâteau, j'ai perdu mes clés.\" Is the person happy?",
+          "answer": "No, it's ironic",
+          "options": [
+            "Yes, very",
+            "No, it's ironic"
+          ],
+          "itemId": "la-cerise"
+        },
+        {
+          "id": "c1-u02-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Raconter des salades": "To tell tall stories",
+            "En faire tout un fromage": "To make a fuss about it",
+            "C'est pas tes oignons": "It's none of your business",
+            "La cerise sur le gâteau": "The icing on the cake",
+            "Avoir du pain sur la planche": "To have a lot on one's plate",
+            "Mettre du beurre dans les épinards": "To earn a bit extra",
+            "Les carottes sont cuites": "It's all over",
+            "Avoir un cœur d'artichaut": "To fall in love easily"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u02-l3",
+      "title": "From head to foot",
+      "topic": "Idioms with the body",
+      "outcome": "You can describe people with idioms about the body.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "les-yeux-de-la-tete",
+          "type": "phrase",
+          "french": "Coûter les yeux de la tête",
+          "english": "To cost an arm and a leg",
+          "verb": "coûter",
+          "pronunciation": "koo-tay lay ZYUH duh la TEHT",
+          "audio": "assets/audio/c1/u02/couter_les_yeux_de_la_tete.mp3",
+          "note": "Also coûter un bras.",
+          "exampleFrench": "Ce sac coûte les yeux de la tête.",
+          "exampleEnglish": "This bag costs an arm and a leg."
+        },
+        {
+          "id": "le-coeur-sur-la-main",
+          "type": "phrase",
+          "french": "Avoir le cœur sur la main",
+          "english": "To be very generous",
+          "pronunciation": "a-vwar luh KUHR sewr la MAN",
+          "audio": "assets/audio/c1/u02/avoir_le_coeur_sur_la_main.mp3",
+          "note": "Not \"to wear your heart on your sleeve\"!",
+          "exampleFrench": "Ma tante a le cœur sur la main.",
+          "exampleEnglish": "My aunt is very generous."
+        },
+        {
+          "id": "un-poil-dans-la-main",
+          "type": "phrase",
+          "french": "Avoir un poil dans la main",
+          "english": "To be bone idle",
+          "pronunciation": "a-vwar uhn PWAL dahn la MAN",
+          "audio": "assets/audio/c1/u02/avoir_un_poil_dans_la_main.mp3",
+          "note": "A hand so unused that hair grows in it.",
+          "exampleFrench": "Il a un poil dans la main.",
+          "exampleEnglish": "He's bone idle."
+        },
+        {
+          "id": "casser-les-pieds",
+          "type": "phrase",
+          "french": "Casser les pieds",
+          "english": "To get on somebody's nerves",
+          "verb": "casser",
+          "pronunciation": "kah-say lay PYAY",
+          "audio": "assets/audio/c1/u02/casser_les_pieds.mp3",
+          "note": "Familiar. Un casse-pieds: a pest.",
+          "exampleFrench": "Tu me casses les pieds !",
+          "exampleEnglish": "You're getting on my nerves!"
+        },
+        {
+          "id": "son-sang-froid",
+          "type": "phrase",
+          "french": "Garder son sang-froid",
+          "english": "To keep one's cool",
+          "verb": "garder",
+          "pronunciation": "gar-day sohn sahn FRWAH",
+          "audio": "assets/audio/c1/u02/garder_son_sang_froid.mp3",
+          "note": "Le sang is blood. The g is silent.",
+          "exampleFrench": "Elle a gardé son sang-froid.",
+          "exampleEnglish": "She kept her cool."
+        },
+        {
+          "id": "donner-sa-langue-au-chat",
+          "type": "phrase",
+          "french": "Donner sa langue au chat",
+          "english": "To give up (on a riddle)",
+          "verb": "donner",
+          "pronunciation": "do-nay sa LAHNG oh SHAH",
+          "audio": "assets/audio/c1/u02/donner_sa_langue_au_chat.mp3",
+          "note": "Not \"has the cat got your tongue?\"",
+          "exampleFrench": "Je donne ma langue au chat.",
+          "exampleEnglish": "I give up, tell me."
+        },
+        {
+          "id": "le-bras-long",
+          "type": "phrase",
+          "french": "Avoir le bras long",
+          "english": "To have influence",
+          "pronunciation": "a-vwar luh brah LOHN",
+          "audio": "assets/audio/c1/u02/avoir_le_bras_long.mp3",
+          "note": "He knows the right people.",
+          "exampleFrench": "Son oncle a le bras long.",
+          "exampleEnglish": "His uncle has friends in high places."
+        },
+        {
+          "id": "les-pieds-dans-le-plat",
+          "type": "phrase",
+          "french": "Mettre les pieds dans le plat",
+          "english": "To put one's foot in it",
+          "verb": "mettre",
+          "pronunciation": "mehtr lay PYAY dahn luh PLAH",
+          "audio": "assets/audio/c1/u02/mettre_les_pieds_dans_le_plat.mp3",
+          "note": "To bring up exactly what nobody wanted to hear.",
+          "exampleFrench": "J'ai mis les pieds dans le plat.",
+          "exampleEnglish": "I put my foot in it."
+        },
+        {
+          "id": "plein-le-dos",
+          "type": "phrase",
+          "french": "En avoir plein le dos",
+          "english": "To be fed up",
+          "pronunciation": "ahn na-vwar plan luh DOH",
+          "audio": "assets/audio/c1/u02/en_avoir_plein_le_dos.mp3",
+          "note": "Le dos: the back. A cousin of en avoir marre.",
+          "exampleFrench": "J'en ai plein le dos !",
+          "exampleEnglish": "I'm fed up!"
+        },
+        {
+          "id": "faire-la-tete",
+          "type": "phrase",
+          "french": "Faire la tête",
+          "english": "To sulk",
+          "verb": "faire",
+          "pronunciation": "fehr la TEHT",
+          "audio": "assets/audio/c1/u02/faire_la_tete.mp3",
+          "note": "Also bouder, for children.",
+          "exampleFrench": "Il fait la tête depuis hier.",
+          "exampleEnglish": "He's been sulking since yesterday."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u02-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Tomber dans les pommes": "To faint",
+            "Avoir du pain sur la planche": "To have a lot on one's plate",
+            "Les carottes sont cuites": "It's all over",
+            "Être soupe au lait": "To be quick-tempered",
+            "Passer du coq à l'âne": "To jump from one subject to another",
+            "Raconter des salades": "To tell tall stories"
+          }
+        },
+        {
+          "id": "c1-u02-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker think?",
+          "french": "Il te promet la lune ? Méfie-toi, il raconte toujours des salades.",
+          "answer": "He isn't honest",
+          "options": [
+            "He's a cook",
+            "He's generous",
+            "He isn't honest"
+          ],
+          "itemId": "raconter-des-salades",
+          "audio": "assets/audio/c1/u02/il_te_promet_la_lune_mefie_toi_il_raconte_toujours_des_salades.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e3",
+          "type": "fillGap",
+          "prompt": "Il est si ___ au lait que personne n'ose lui parler.",
+          "answer": "soupe",
+          "options": [
+            "fromage",
+            "soupe",
+            "salade"
+          ],
+          "itemId": "soupe-au-lait"
+        },
+        {
+          "id": "c1-u02-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Un café à douze euros ? Ça coûte les yeux de la tête !\" What is the coffee?",
+          "answer": "Very expensive",
+          "options": [
+            "Very strong",
+            "Very cheap",
+            "Very expensive"
+          ],
+          "itemId": "les-yeux-de-la-tete"
+        },
+        {
+          "id": "c1-u02-l3-e5",
+          "type": "wordCard",
+          "itemId": "les-yeux-de-la-tete"
+        },
+        {
+          "id": "c1-u02-l3-e6",
+          "type": "shadowing",
+          "french": "Coûter les yeux de la tête",
+          "itemId": "les-yeux-de-la-tete",
+          "audio": "assets/audio/c1/u02/couter_les_yeux_de_la_tete.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e7",
+          "type": "wordCard",
+          "itemId": "le-coeur-sur-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e8",
+          "type": "wordCard",
+          "itemId": "un-poil-dans-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e9",
+          "type": "shadowing",
+          "french": "Avoir un poil dans la main",
+          "itemId": "un-poil-dans-la-main",
+          "audio": "assets/audio/c1/u02/avoir_un_poil_dans_la_main.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e10",
+          "type": "wordCard",
+          "itemId": "casser-les-pieds"
+        },
+        {
+          "id": "c1-u02-l3-e11",
+          "type": "wordCard",
+          "itemId": "son-sang-froid"
+        },
+        {
+          "id": "c1-u02-l3-e12",
+          "type": "shadowing",
+          "french": "Garder son sang-froid",
+          "itemId": "son-sang-froid",
+          "audio": "assets/audio/c1/u02/garder_son_sang_froid.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e13",
+          "type": "wordCard",
+          "itemId": "donner-sa-langue-au-chat"
+        },
+        {
+          "id": "c1-u02-l3-e14",
+          "type": "wordCard",
+          "itemId": "le-bras-long"
+        },
+        {
+          "id": "c1-u02-l3-e15",
+          "type": "shadowing",
+          "french": "Avoir le bras long",
+          "itemId": "le-bras-long",
+          "audio": "assets/audio/c1/u02/avoir_le_bras_long.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e16",
+          "type": "wordCard",
+          "itemId": "les-pieds-dans-le-plat"
+        },
+        {
+          "id": "c1-u02-l3-e17",
+          "type": "wordCard",
+          "itemId": "plein-le-dos"
+        },
+        {
+          "id": "c1-u02-l3-e18",
+          "type": "shadowing",
+          "french": "En avoir plein le dos",
+          "itemId": "plein-le-dos",
+          "audio": "assets/audio/c1/u02/en_avoir_plein_le_dos.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e19",
+          "type": "wordCard",
+          "itemId": "faire-la-tete"
+        },
+        {
+          "id": "c1-u02-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the neighbour like?",
+          "french": "Notre voisine a le cœur sur la main : elle nous prête sa voiture et elle garde les enfants.",
+          "answer": "Generous",
+          "options": [
+            "Rich",
+            "Ill",
+            "Generous"
+          ],
+          "itemId": "le-coeur-sur-la-main",
+          "audio": "assets/audio/c1/u02/notre_voisine_a_le_coeur_sur_la_main_elle_nous_prete_sa_voiture_et.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e21",
+          "type": "match",
+          "prompt": "Match the idiom to the meaning.",
+          "pairs": {
+            "Coûter les yeux de la tête": "To cost an arm and a leg",
+            "Garder son sang-froid": "To keep one's cool",
+            "Faire la tête": "To sulk",
+            "Avoir le bras long": "To have influence",
+            "En avoir plein le dos": "To be fed up"
+          }
+        },
+        {
+          "id": "c1-u02-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Qu'est-ce qui a des dents et ne mange pas ?\" You have no idea. What do you say?",
+          "answer": "Je donne ma langue au chat.",
+          "options": [
+            "J'ai le bras long.",
+            "Je donne ma langue au chat.",
+            "Je fais la tête."
+          ],
+          "itemId": "donner-sa-langue-au-chat"
+        },
+        {
+          "id": "c1-u02-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why did her cousin get the job?",
+          "french": "Il n'a même pas passé d'entretien. Son père a le bras long, tu sais.",
+          "answer": "His father knows people",
+          "options": [
+            "He's very tall",
+            "His father knows people",
+            "He was the best"
+          ],
+          "itemId": "le-bras-long",
+          "audio": "assets/audio/c1/u02/il_na_meme_pas_passe_dentretien_son_pere_a_le_bras_long_tu_sais.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Mon fils ne fait rien de la journée, il a un poil dans la main !\" What is the son?",
+          "answer": "Lazy",
+          "options": [
+            "Ill",
+            "Hairy",
+            "Lazy"
+          ],
+          "itemId": "un-poil-dans-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e25",
+          "type": "match",
+          "prompt": "Match the situation to the idiom.",
+          "pairs": {
+            "Un peu trop de bruit": "tu me casses les pieds !",
+            "Une question gênante": "j'ai mis les pieds dans le plat",
+            "Un incendie, et du calme": "elle a gardé son sang-froid"
+          },
+          "itemId": "casser-les-pieds"
+        },
+        {
+          "id": "c1-u02-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What did he do at dinner?",
+          "french": "Il a demandé à Julie des nouvelles de son mari. Ils ont divorcé en mars ! Il a mis les pieds dans le plat.",
+          "answer": "He said the wrong thing",
+          "options": [
+            "He arrived late",
+            "He said the wrong thing",
+            "He broke a plate"
+          ],
+          "itemId": "les-pieds-dans-le-plat",
+          "audio": "assets/audio/c1/u02/il_a_demande_a_julie_des_nouvelles_de_son_mari_ils_ont_divorce_en.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Crier",
+            "Garder son sang-froid",
+            "S'énerver",
+            "Paniquer"
+          ],
+          "answer": "Garder son sang-froid",
+          "why": "The others lose control.",
+          "itemId": "son-sang-froid"
+        },
+        {
+          "id": "c1-u02-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"J'en ai plein le dos de ce travail.\" How does the person feel?",
+          "answer": "Fed up",
+          "options": [
+            "Strong",
+            "Proud",
+            "Fed up"
+          ],
+          "itemId": "plein-le-dos"
+        },
+        {
+          "id": "c1-u02-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is Léa so quiet?",
+          "french": "Léa fait la tête parce qu'on ne l'a pas invitée. Elle n'a pas dit un mot de la soirée.",
+          "answer": "She's sulking",
+          "options": [
+            "She has a headache",
+            "She's sulking",
+            "She's tired"
+          ],
+          "itemId": "faire-la-tete",
+          "audio": "assets/audio/c1/u02/lea_fait_la_tete_parce_quon_ne_la_pas_invitee_elle_na_pas_dit_un_mot.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e30",
+          "type": "fillGap",
+          "prompt": "Une chambre à Paris, ça coûte les ___ de la tête.",
+          "answer": "yeux",
+          "options": [
+            "yeux",
+            "bras",
+            "pieds"
+          ],
+          "itemId": "les-yeux-de-la-tete"
+        },
+        {
+          "id": "c1-u02-l3-e31",
+          "type": "buildSentence",
+          "english": "He would give you his shirt, he's so generous. (use cœur)",
+          "tiles": [
+            "donnerait",
+            "a",
+            "le",
+            "main",
+            "cœur",
+            "il",
+            "te",
+            "la",
+            "sa",
+            "chemise",
+            "sur",
+            "il"
+          ],
+          "answer": "Il te donnerait sa chemise, il a le cœur sur la main.",
+          "alsoCorrect": [
+            "Il a le cœur sur la main, il te donnerait sa chemise."
+          ],
+          "itemId": "le-coeur-sur-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mes voisins me casse les pieds avec leur musique.",
+          "answer": "Mes voisins me cassent les pieds avec leur musique.",
+          "options": [
+            "cassent",
+            "casses",
+            "casser"
+          ],
+          "why": "Several neighbours: ils cassent. It sounds the same.",
+          "itemId": "casser-les-pieds"
+        },
+        {
+          "id": "c1-u02-l3-e33",
+          "type": "fillGap",
+          "prompt": "Trop difficile, ta question ! Je donne ma ___ au chat.",
+          "answer": "langue",
+          "options": [
+            "main",
+            "langue",
+            "tête"
+          ],
+          "itemId": "donner-sa-langue-au-chat"
+        },
+        {
+          "id": "c1-u02-l3-e34",
+          "type": "translate",
+          "english": "She kept her cool. (use sang-froid)",
+          "answer": "Elle a gardé son sang-froid.",
+          "itemId": "son-sang-froid"
+        },
+        {
+          "id": "c1-u02-l3-e35",
+          "type": "buildSentence",
+          "english": "I put my foot in it when I talked about the wedding.",
+          "tiles": [
+            "mariage",
+            "parlé",
+            "mis",
+            "plat",
+            "dans",
+            "j'ai",
+            "quand",
+            "pieds",
+            "du",
+            "les",
+            "j'ai",
+            "le"
+          ],
+          "answer": "J'ai mis les pieds dans le plat quand j'ai parlé du mariage.",
+          "alsoCorrect": [
+            "Quand j'ai parlé du mariage, j'ai mis les pieds dans le plat."
+          ],
+          "itemId": "les-pieds-dans-le-plat"
+        },
+        {
+          "id": "c1-u02-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "J'en ai plein le dot de tes mensonges.",
+          "answer": "J'en ai plein le dos de tes mensonges.",
+          "options": [
+            "deux",
+            "dos",
+            "doigt"
+          ],
+          "why": "Le dos, the back, with a silent s.",
+          "itemId": "plein-le-dos"
+        },
+        {
+          "id": "c1-u02-l3-e37",
+          "type": "fillGap",
+          "prompt": "Il ne range rien, il a un ___ dans la main.",
+          "answer": "poil",
+          "options": [
+            "poil",
+            "bras",
+            "chat"
+          ],
+          "itemId": "un-poil-dans-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e38",
+          "type": "buildSentence",
+          "english": "Ask the mayor's wife, she has friends in high places. (to a friend, use bras)",
+          "tiles": [
+            "maire",
+            "femme",
+            "long",
+            "à",
+            "le",
+            "la",
+            "du",
+            "a",
+            "elle",
+            "bras",
+            "demande"
+          ],
+          "answer": "Demande à la femme du maire, elle a le bras long.",
+          "itemId": "le-bras-long"
+        },
+        {
+          "id": "c1-u02-l3-e39",
+          "type": "translate",
+          "english": "He's been sulking since yesterday.",
+          "answer": "Il fait la tête depuis hier.",
+          "alsoCorrect": [
+            "Depuis hier, il fait la tête."
+          ],
+          "itemId": "faire-la-tete"
+        },
+        {
+          "id": "c1-u02-l3-e40",
+          "type": "dictation",
+          "answer": "Arrête, tu me casses les pieds !",
+          "itemId": "casser-les-pieds",
+          "audio": "assets/audio/c1/u02/arrete_tu_me_casses_les_pieds.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça coûte les yeux de la tête !",
+          "itemId": "les-yeux-de-la-tete",
+          "audio": "assets/audio/c1/u02/ca_coute_les_yeux_de_la_tete.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e42",
+          "type": "sayIt",
+          "english": "I give up, tell me! (a riddle)",
+          "answer": "Je donne ma langue au chat !",
+          "itemId": "donner-sa-langue-au-chat"
+        },
+        {
+          "id": "c1-u02-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Gardez votre sang-froid.",
+          "itemId": "son-sang-froid",
+          "audio": "assets/audio/c1/u02/gardez_votre_sang_froid.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e44",
+          "type": "sayIt",
+          "english": "My aunt is very generous. (use cœur)",
+          "answer": "Ma tante a le cœur sur la main.",
+          "itemId": "le-coeur-sur-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e45",
+          "type": "sayIt",
+          "english": "I'm fed up! (use dos)",
+          "answer": "J'en ai plein le dos !",
+          "itemId": "plein-le-dos"
+        },
+        {
+          "id": "c1-u02-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ne fais pas la tête, je plaisantais.",
+          "itemId": "faire-la-tete",
+          "audio": "assets/audio/c1/u02/ne_fais_pas_la_tete_je_plaisantais.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e47",
+          "type": "sayIt",
+          "english": "He's bone idle.",
+          "answer": "Il a un poil dans la main.",
+          "itemId": "un-poil-dans-la-main"
+        },
+        {
+          "id": "c1-u02-l3-e48",
+          "type": "sayIt",
+          "english": "Tell a story where someone puts their foot in it. What did they say, and what happened next?",
+          "answer": "Il a mis les pieds dans le plat quand… Tout le monde…",
+          "itemId": "les-pieds-dans-le-plat"
+        },
+        {
+          "id": "c1-u02-l3-e49",
+          "type": "dictation",
+          "answer": "Son patron a le bras long.",
+          "itemId": "le-bras-long",
+          "audio": "assets/audio/c1/u02/son_patron_a_le_bras_long.mp3"
+        },
+        {
+          "id": "c1-u02-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Quel casse-pieds !\" What do people think of him?",
+          "answer": "He's a pest",
+          "options": [
+            "He's a pest",
+            "He's a doctor",
+            "He's a dancer"
+          ],
+          "itemId": "casser-les-pieds"
+        },
+        {
+          "id": "c1-u02-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Coûter les yeux de la tête": "To cost an arm and a leg",
+            "Avoir le cœur sur la main": "To be very generous",
+            "Avoir un poil dans la main": "To be bone idle",
+            "Donner sa langue au chat": "To give up on a riddle",
+            "Avoir le bras long": "To have influence",
+            "Mettre les pieds dans le plat": "To put one's foot in it",
+            "En avoir plein le dos": "To be fed up",
+            "Faire la tête": "To sulk"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u02-l4",
+      "title": "Hair cut in four",
+      "topic": "Idioms for how we act",
+      "outcome": "You can say how people think and act, in pictures.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "les-cheveux-en-quatre",
+          "type": "phrase",
+          "french": "Couper les cheveux en quatre",
+          "english": "To split hairs",
+          "verb": "couper",
+          "pronunciation": "koo-pay lay shuh-VUH ahn KATR",
+          "audio": "assets/audio/c1/u02/couper_les_cheveux_en_quatre.mp3",
+          "note": "Two for the English, four for the French!",
+          "exampleFrench": "Ne coupons pas les cheveux en quatre.",
+          "exampleEnglish": "Let's not split hairs."
+        },
+        {
+          "id": "pleuvoir-des-cordes",
+          "type": "phrase",
+          "french": "Il pleut des cordes",
+          "english": "It's pouring down",
+          "pronunciation": "eel pluh day KORD",
+          "audio": "assets/audio/c1/u02/il_pleut_des_cordes.mp3",
+          "note": "Une corde is a rope.",
+          "exampleFrench": "Prends ton parapluie, il pleut des cordes !",
+          "exampleEnglish": "Take your umbrella, it's pouring!"
+        },
+        {
+          "id": "dans-la-lune",
+          "type": "phrase",
+          "french": "Être dans la lune",
+          "english": "To be daydreaming",
+          "pronunciation": "ehtr dahn la LEWN",
+          "audio": "assets/audio/c1/u02/etre_dans_la_lune.mp3",
+          "note": "Avoir la tête dans les nuages is the same idea.",
+          "exampleFrench": "Pardon, j'étais dans la lune.",
+          "exampleEnglish": "Sorry, I was miles away."
+        },
+        {
+          "id": "autour-du-pot",
+          "type": "phrase",
+          "french": "Tourner autour du pot",
+          "english": "To beat about the bush",
+          "verb": "tourner",
+          "pronunciation": "toor-nay oh-toor dew POH",
+          "audio": "assets/audio/c1/u02/tourner_autour_du_pot.mp3",
+          "note": "Going round and round the pot without opening it.",
+          "exampleFrench": "Arrête de tourner autour du pot.",
+          "exampleEnglish": "Stop beating about the bush."
+        },
+        {
+          "id": "jeter-leponge",
+          "type": "phrase",
+          "french": "Jeter l'éponge",
+          "english": "To throw in the towel",
+          "verb": "jeter",
+          "pronunciation": "zhuh-tay lay-POHNZH",
+          "audio": "assets/audio/c1/u02/jeter_leponge.mp3",
+          "note": "From boxing. Une éponge is a sponge.",
+          "exampleFrench": "Je ne jetterai pas l'éponge.",
+          "exampleEnglish": "I won't throw in the towel."
+        },
+        {
+          "id": "ciel-et-terre",
+          "type": "phrase",
+          "french": "Remuer ciel et terre",
+          "english": "To move heaven and earth",
+          "verb": "remuer",
+          "pronunciation": "ruh-mew-ay SYEL ay TEHR",
+          "audio": "assets/audio/c1/u02/remuer_ciel_et_terre.mp3",
+          "note": "Remuer: to stir, to move about.",
+          "exampleFrench": "Elle a remué ciel et terre.",
+          "exampleEnglish": "She moved heaven and earth."
+        },
+        {
+          "id": "dune-pierre-deux-coups",
+          "type": "phrase",
+          "french": "Faire d'une pierre deux coups",
+          "english": "To kill two birds with one stone",
+          "verb": "faire",
+          "pronunciation": "fehr dewn PYEHR duh KOO",
+          "audio": "assets/audio/c1/u02/faire_dune_pierre_deux_coups.mp3",
+          "note": "One stone, two blows. The birds aren't mentioned.",
+          "exampleFrench": "On fera d'une pierre deux coups.",
+          "exampleEnglish": "We'll kill two birds with one stone."
+        },
+        {
+          "id": "une-nuit-blanche",
+          "type": "phrase",
+          "french": "Passer une nuit blanche",
+          "english": "To have a sleepless night",
+          "verb": "passer",
+          "pronunciation": "pah-say ewn nwee BLAHNSH",
+          "audio": "assets/audio/c1/u02/passer_une_nuit_blanche.mp3",
+          "note": "Also the name of an all-night art festival in Paris.",
+          "exampleFrench": "J'ai passé une nuit blanche.",
+          "exampleEnglish": "I didn't sleep a wink."
+        },
+        {
+          "id": "la-charrue",
+          "type": "phrase",
+          "french": "Mettre la charrue avant les bœufs",
+          "english": "To put the cart before the horse",
+          "verb": "mettre",
+          "pronunciation": "mehtr la sha-REW a-vahn lay BUH",
+          "audio": "assets/audio/c1/u02/mettre_la_charrue_avant_les_boeufs.mp3",
+          "note": "One bœuf: you hear the f. Two bœufs: you don't.",
+          "exampleFrench": "Ne mets pas la charrue avant les bœufs.",
+          "exampleEnglish": "Don't put the cart before the horse."
+        },
+        {
+          "id": "midi-a-quatorze-heures",
+          "type": "phrase",
+          "french": "Chercher midi à quatorze heures",
+          "english": "To make things needlessly complicated",
+          "verb": "chercher",
+          "pronunciation": "shehr-shay mee-DEE ah ka-torz UHR",
+          "audio": "assets/audio/c1/u02/chercher_midi_a_quatorze_heures.mp3",
+          "note": "Looking for noon at two o'clock.",
+          "exampleFrench": "Ne cherche pas midi à quatorze heures.",
+          "exampleEnglish": "Don't make it complicated."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u02-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Faire la tête": "To sulk",
+            "Avoir le bras long": "To have influence",
+            "Garder son sang-froid": "To keep one's cool",
+            "Casser les pieds": "To get on somebody's nerves",
+            "Donner sa langue au chat": "To give up on a riddle",
+            "La cerise sur le gâteau": "The icing on the cake"
+          }
+        },
+        {
+          "id": "c1-u02-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he think of the restaurant?",
+          "french": "C'était très bon, mais j'ai payé les yeux de la tête pour deux feuilles de salade !",
+          "answer": "Good, but too expensive",
+          "options": [
+            "Bad and cheap",
+            "Too far",
+            "Good, but too expensive"
+          ],
+          "itemId": "les-yeux-de-la-tete",
+          "audio": "assets/audio/c1/u02/cetait_tres_bon_mais_jai_paye_les_yeux_de_la_tete_pour_deux_feuilles.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Elle a gardée son sang-froid.",
+          "answer": "Elle a gardé son sang-froid.",
+          "options": [
+            "garder",
+            "gardait",
+            "gardé"
+          ],
+          "why": "With avoir, the past form doesn't agree with elle. It sounds the same.",
+          "itemId": "son-sang-froid"
+        },
+        {
+          "id": "c1-u02-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il cherche une faute dans chaque virgule. Il coupe les cheveux en quatre.\" What is he?",
+          "answer": "Too fussy",
+          "options": [
+            "Too quick",
+            "Too fussy",
+            "A hairdresser"
+          ],
+          "itemId": "les-cheveux-en-quatre"
+        },
+        {
+          "id": "c1-u02-l4-e5",
+          "type": "wordCard",
+          "itemId": "les-cheveux-en-quatre"
+        },
+        {
+          "id": "c1-u02-l4-e6",
+          "type": "shadowing",
+          "french": "Couper les cheveux en quatre",
+          "itemId": "les-cheveux-en-quatre",
+          "audio": "assets/audio/c1/u02/couper_les_cheveux_en_quatre.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e7",
+          "type": "wordCard",
+          "itemId": "pleuvoir-des-cordes"
+        },
+        {
+          "id": "c1-u02-l4-e8",
+          "type": "wordCard",
+          "itemId": "dans-la-lune"
+        },
+        {
+          "id": "c1-u02-l4-e9",
+          "type": "shadowing",
+          "french": "Être dans la lune",
+          "itemId": "dans-la-lune",
+          "audio": "assets/audio/c1/u02/etre_dans_la_lune.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e10",
+          "type": "wordCard",
+          "itemId": "autour-du-pot"
+        },
+        {
+          "id": "c1-u02-l4-e11",
+          "type": "wordCard",
+          "itemId": "jeter-leponge"
+        },
+        {
+          "id": "c1-u02-l4-e12",
+          "type": "shadowing",
+          "french": "Jeter l'éponge",
+          "itemId": "jeter-leponge",
+          "audio": "assets/audio/c1/u02/jeter_leponge.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e13",
+          "type": "wordCard",
+          "itemId": "ciel-et-terre"
+        },
+        {
+          "id": "c1-u02-l4-e14",
+          "type": "wordCard",
+          "itemId": "dune-pierre-deux-coups"
+        },
+        {
+          "id": "c1-u02-l4-e15",
+          "type": "shadowing",
+          "french": "Faire d'une pierre deux coups",
+          "itemId": "dune-pierre-deux-coups",
+          "audio": "assets/audio/c1/u02/faire_dune_pierre_deux_coups.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e16",
+          "type": "wordCard",
+          "itemId": "une-nuit-blanche"
+        },
+        {
+          "id": "c1-u02-l4-e17",
+          "type": "wordCard",
+          "itemId": "la-charrue"
+        },
+        {
+          "id": "c1-u02-l4-e18",
+          "type": "shadowing",
+          "french": "Mettre la charrue avant les bœufs",
+          "itemId": "la-charrue",
+          "audio": "assets/audio/c1/u02/mettre_la_charrue_avant_les_boeufs.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e19",
+          "type": "wordCard",
+          "itemId": "midi-a-quatorze-heures"
+        },
+        {
+          "id": "c1-u02-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why can't they go out?",
+          "french": "Tu as vu dehors ? Il pleut des cordes, on va finir dans l'eau jusqu'aux genoux !",
+          "answer": "The rain",
+          "options": [
+            "The snow",
+            "The rain",
+            "The noise"
+          ],
+          "itemId": "pleuvoir-des-cordes",
+          "audio": "assets/audio/c1/u02/tu_as_vu_dehors_il_pleut_des_cordes_on_va_finir_dans_leau_jusquaux.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e21",
+          "type": "match",
+          "prompt": "Match the idiom to the meaning.",
+          "pairs": {
+            "Couper les cheveux en quatre": "To split hairs",
+            "Être dans la lune": "To be daydreaming",
+            "Jeter l'éponge": "To throw in the towel",
+            "Remuer ciel et terre": "To move heaven and earth",
+            "Passer une nuit blanche": "To have a sleepless night"
+          }
+        },
+        {
+          "id": "c1-u02-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Bon, … euh… tu sais… enfin, c'est délicat…\" Your friend won't get to the point. What is he doing?",
+          "answer": "Il tourne autour du pot.",
+          "options": [
+            "Il tourne autour du pot.",
+            "Il jette l'éponge.",
+            "Il pleut des cordes."
+          ],
+          "itemId": "autour-du-pot"
+        },
+        {
+          "id": "c1-u02-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the mother do to find the doll?",
+          "french": "Elle avait perdu sa poupée au parc. Sa mère a remué ciel et terre, et elle l'a retrouvée !",
+          "answer": "Everything she could",
+          "options": [
+            "She bought another",
+            "Nothing",
+            "Everything she could"
+          ],
+          "itemId": "ciel-et-terre",
+          "audio": "assets/audio/c1/u02/elle_avait_perdu_sa_poupee_au_parc_sa_mere_a_remue_ciel_et_terre_et.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "You visit your aunt, and buy her famous cheese on the way. What are you doing?",
+          "answer": "Je fais d'une pierre deux coups.",
+          "options": [
+            "Je cherche midi à quatorze heures.",
+            "Je fais d'une pierre deux coups.",
+            "Je passe une nuit blanche."
+          ],
+          "itemId": "dune-pierre-deux-coups"
+        },
+        {
+          "id": "c1-u02-l4-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Mettre la charrue": "avant les bœufs.",
+            "Chercher midi": "à quatorze heures.",
+            "Remuer": "ciel et terre.",
+            "Faire d'une pierre": "deux coups."
+          },
+          "itemId": "la-charrue"
+        },
+        {
+          "id": "c1-u02-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why does the pupil answer wrongly?",
+          "french": "Pardon, Madame, vous pouvez répéter ? J'étais dans la lune.",
+          "answer": "He wasn't listening",
+          "options": [
+            "He wasn't listening",
+            "He was ill",
+            "He was late"
+          ],
+          "itemId": "dans-la-lune",
+          "audio": "assets/audio/c1/u02/pardon_madame_vous_pouvez_repeter_jetais_dans_la_lune.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "S'accrocher",
+            "Jeter l'éponge",
+            "Insister",
+            "Continuer"
+          ],
+          "answer": "Jeter l'éponge",
+          "why": "The others don't give up.",
+          "itemId": "jeter-leponge"
+        },
+        {
+          "id": "c1-u02-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "The answer is simple, but he looks for a hidden meaning. What do you tell him?",
+          "answer": "Ne cherche pas midi à quatorze heures.",
+          "options": [
+            "Ne cherche pas midi à quatorze heures.",
+            "Ne jette pas l'éponge.",
+            "Ne passe pas une nuit blanche."
+          ],
+          "itemId": "midi-a-quatorze-heures"
+        },
+        {
+          "id": "c1-u02-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "How does she look this morning?",
+          "french": "Le bébé a pleuré jusqu'à l'aube. J'ai encore passé une nuit blanche.",
+          "answer": "Very tired",
+          "options": [
+            "Pale with cold",
+            "Very tired",
+            "Rested"
+          ],
+          "itemId": "une-nuit-blanche",
+          "audio": "assets/audio/c1/u02/le_bebe_a_pleure_jusqua_laube_jai_encore_passe_une_nuit_blanche.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e30",
+          "type": "fillGap",
+          "prompt": "Après dix échecs, il a fini par jeter l'___.",
+          "answer": "éponge",
+          "options": [
+            "argent",
+            "œil",
+            "éponge"
+          ],
+          "itemId": "jeter-leponge"
+        },
+        {
+          "id": "c1-u02-l4-e31",
+          "type": "buildSentence",
+          "english": "It's pouring down, wait for me under the bridge. (to a friend)",
+          "tiles": [
+            "il",
+            "des",
+            "pont",
+            "cordes",
+            "sous",
+            "le",
+            "pleut",
+            "attends-moi"
+          ],
+          "answer": "Il pleut des cordes, attends-moi sous le pont.",
+          "itemId": "pleuvoir-des-cordes"
+        },
+        {
+          "id": "c1-u02-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Arrêtez de tourner autour du peau !",
+          "answer": "Arrêtez de tourner autour du pot !",
+          "options": [
+            "pot",
+            "pont",
+            "point"
+          ],
+          "why": "Le pot, with a silent t. La peau is the skin!",
+          "itemId": "autour-du-pot"
+        },
+        {
+          "id": "c1-u02-l4-e33",
+          "type": "fillGap",
+          "prompt": "Choisir la couleur avant d'acheter la maison ? Tu mets la ___ avant les bœufs !",
+          "answer": "charrue",
+          "options": [
+            "charrue",
+            "cerise",
+            "planche"
+          ],
+          "itemId": "la-charrue"
+        },
+        {
+          "id": "c1-u02-l4-e34",
+          "type": "translate",
+          "english": "I didn't sleep a wink. (use nuit)",
+          "answer": "J'ai passé une nuit blanche.",
+          "alsoCorrect": [
+            "J'ai fait une nuit blanche."
+          ],
+          "itemId": "une-nuit-blanche"
+        },
+        {
+          "id": "c1-u02-l4-e35",
+          "type": "buildSentence",
+          "english": "They moved heaven and earth to save this small school.",
+          "tiles": [
+            "école",
+            "ils",
+            "pour",
+            "sauver",
+            "cette",
+            "petite",
+            "et",
+            "terre",
+            "ont",
+            "remué",
+            "ciel"
+          ],
+          "answer": "Ils ont remué ciel et terre pour sauver cette petite école.",
+          "alsoCorrect": [
+            "Pour sauver cette petite école, ils ont remué ciel et terre."
+          ],
+          "itemId": "ciel-et-terre"
+        },
+        {
+          "id": "c1-u02-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Vous coupez les cheveu en quatre.",
+          "answer": "Vous coupez les cheveux en quatre.",
+          "options": [
+            "chevaux",
+            "chèvres",
+            "cheveux"
+          ],
+          "why": "Several hairs: les cheveux. It sounds the same.",
+          "itemId": "les-cheveux-en-quatre"
+        },
+        {
+          "id": "c1-u02-l4-e37",
+          "type": "fillGap",
+          "prompt": "Je passe à la banque et à la poste : d'une ___ deux coups !",
+          "answer": "pierre",
+          "options": [
+            "corde",
+            "pierre",
+            "main"
+          ],
+          "itemId": "dune-pierre-deux-coups"
+        },
+        {
+          "id": "c1-u02-l4-e38",
+          "type": "buildSentence",
+          "english": "Don't make it complicated: say yes. (to a friend, use midi)",
+          "tiles": [
+            "heures",
+            "dis",
+            "pas",
+            "oui",
+            "quatorze",
+            "cherche",
+            "ne",
+            "à",
+            "midi"
+          ],
+          "answer": "Ne cherche pas midi à quatorze heures : dis oui.",
+          "itemId": "midi-a-quatorze-heures"
+        },
+        {
+          "id": "c1-u02-l4-e39",
+          "type": "translate",
+          "english": "Sorry, I was miles away. (use lune)",
+          "answer": "Pardon, j'étais dans la lune.",
+          "alsoCorrect": [
+            "Désolé, j'étais dans la lune.",
+            "Désolée, j'étais dans la lune."
+          ],
+          "itemId": "dans-la-lune"
+        },
+        {
+          "id": "c1-u02-l4-e40",
+          "type": "dictation",
+          "answer": "Elle n'est pas du genre à jeter l'éponge.",
+          "itemId": "jeter-leponge",
+          "audio": "assets/audio/c1/u02/elle_nest_pas_du_genre_a_jeter_leponge.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il pleut des cordes depuis ce matin.",
+          "itemId": "pleuvoir-des-cordes",
+          "audio": "assets/audio/c1/u02/il_pleut_des_cordes_depuis_ce_matin.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e42",
+          "type": "sayIt",
+          "english": "Stop beating about the bush. (to a friend)",
+          "answer": "Arrête de tourner autour du pot.",
+          "itemId": "autour-du-pot"
+        },
+        {
+          "id": "c1-u02-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ne mets pas la charrue avant les bœufs.",
+          "itemId": "la-charrue",
+          "audio": "assets/audio/c1/u02/ne_mets_pas_la_charrue_avant_les_boeufs.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e44",
+          "type": "sayIt",
+          "english": "She moved heaven and earth.",
+          "answer": "Elle a remué ciel et terre.",
+          "itemId": "ciel-et-terre"
+        },
+        {
+          "id": "c1-u02-l4-e45",
+          "type": "sayIt",
+          "english": "Let's not split hairs.",
+          "answer": "Ne coupons pas les cheveux en quatre.",
+          "itemId": "les-cheveux-en-quatre"
+        },
+        {
+          "id": "c1-u02-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On fait d'une pierre deux coups.",
+          "itemId": "dune-pierre-deux-coups",
+          "audio": "assets/audio/c1/u02/on_fait_dune_pierre_deux_coups.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e47",
+          "type": "sayIt",
+          "english": "I won't throw in the towel.",
+          "answer": "Je ne jetterai pas l'éponge.",
+          "itemId": "jeter-leponge"
+        },
+        {
+          "id": "c1-u02-l4-e48",
+          "type": "sayIt",
+          "english": "Explain an idiom from your own language in French. What does it say, and what does it mean?",
+          "answer": "Chez nous, on dit… Ça veut dire…",
+          "itemId": "midi-a-quatorze-heures"
+        },
+        {
+          "id": "c1-u02-l4-e49",
+          "type": "dictation",
+          "answer": "Tu es encore dans la lune !",
+          "itemId": "dans-la-lune",
+          "audio": "assets/audio/c1/u02/tu_es_encore_dans_la_lune.mp3"
+        },
+        {
+          "id": "c1-u02-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'était une nuit blanche.\" What colour was it?",
+          "answer": "No colour: nobody slept",
+          "options": [
+            "No colour: nobody slept",
+            "Bright",
+            "White with snow"
+          ],
+          "itemId": "une-nuit-blanche"
+        },
+        {
+          "id": "c1-u02-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Couper les cheveux en quatre": "To split hairs",
+            "Il pleut des cordes": "It's pouring down",
+            "Tourner autour du pot": "To beat about the bush",
+            "Jeter l'éponge": "To throw in the towel",
+            "Faire d'une pierre deux coups": "To kill two birds with one stone",
+            "Mettre la charrue avant les bœufs": "To put the cart before the horse",
+            "Chercher midi à quatorze heures": "To make things too complicated",
+            "Être dans la lune": "To be daydreaming"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u02-l5",
+      "title": "The family lunch",
+      "outcome": "You can follow a table full of idioms and add your own.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u02-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Avoir le cafard": "To feel down",
+            "Une poule mouillée": "A coward",
+            "Un ours": "A loner",
+            "Tomber dans les pommes": "To faint",
+            "Avoir du pain sur la planche": "To have a lot on one's plate",
+            "Avoir un poil dans la main": "To be bone idle",
+            "Il pleut des cordes": "It's pouring down"
+          }
+        },
+        {
+          "id": "c1-u02-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is the weather in Lyon?",
+          "french": "Entre, entre ! Il fait un froid de canard, tu vas attraper la mort !",
+          "answer": "Freezing",
+          "options": [
+            "Hot",
+            "Rainy",
+            "Freezing"
+          ],
+          "itemId": "un-froid-de-canard",
+          "audio": "assets/audio/c1/u02/entre_entre_il_fait_un_froid_de_canard_tu_vas_attraper_la_mort.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e3",
+          "type": "buildSentence",
+          "english": "I had a sleepless night because of the neighbours.",
+          "tiles": [
+            "j'ai",
+            "cause",
+            "à",
+            "nuit",
+            "une",
+            "des",
+            "blanche",
+            "voisins",
+            "passé"
+          ],
+          "answer": "J'ai passé une nuit blanche à cause des voisins.",
+          "alsoCorrect": [
+            "À cause des voisins, j'ai passé une nuit blanche."
+          ],
+          "itemId": "une-nuit-blanche"
+        },
+        {
+          "id": "c1-u02-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Mon ami m'a posée un lapin samedi.",
+          "answer": "Mon ami m'a posé un lapin samedi.",
+          "options": [
+            "poser",
+            "posait",
+            "posé"
+          ],
+          "why": "The rabbit comes after the verb: no agreement. It sounds the same.",
+          "itemId": "poser-un-lapin"
+        },
+        {
+          "id": "c1-u02-l5-e5",
+          "type": "fillGap",
+          "prompt": "Ne pleure pas, tu n'es pas une ___ mouillée !",
+          "answer": "poule",
+          "options": [
+            "poule",
+            "pomme",
+            "vache"
+          ],
+          "itemId": "une-poule-mouillee"
+        },
+        {
+          "id": "c1-u02-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Papi says \"Mange, on a du pain sur la planche !\" What does he mean?",
+          "answer": "There's a lot to get through",
+          "options": [
+            "Lunch is over",
+            "There's a lot to get through",
+            "There's only bread"
+          ],
+          "itemId": "du-pain-sur-la-planche"
+        },
+        {
+          "id": "c1-u02-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Raconter des salades": "To tell tall stories",
+            "Être soupe au lait": "To be quick-tempered",
+            "Faire la tête": "To sulk",
+            "Avoir le cœur sur la main": "To be very generous",
+            "Casser les pieds": "To get on somebody's nerves",
+            "Garder son sang-froid": "To keep one's cool",
+            "Avoir un cœur d'artichaut": "To fall in love easily"
+          }
+        },
+        {
+          "id": "c1-u02-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does Papi say about cousin Rémi?",
+          "french": "Rémi ? Encore une nouvelle fiancée ! Ce garçon a un cœur d'artichaut.",
+          "answer": "He falls in love easily",
+          "options": [
+            "He's a gardener",
+            "He falls in love easily",
+            "He's ill"
+          ],
+          "itemId": "un-coeur-dartichaut",
+          "audio": "assets/audio/c1/u02/remi_encore_une_nouvelle_fiancee_ce_garcon_a_un_coeur_dartichaut.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e9",
+          "type": "fillGap",
+          "prompt": "Il nous casse les ___ avec son drone !",
+          "answer": "pieds",
+          "options": [
+            "bras",
+            "yeux",
+            "pieds"
+          ],
+          "itemId": "casser-les-pieds"
+        },
+        {
+          "id": "c1-u02-l5-e10",
+          "type": "match",
+          "prompt": "Match the person to the idiom.",
+          "pairs": {
+            "Elle donne tout": "le cœur sur la main",
+            "Il ne fait rien": "un poil dans la main",
+            "Il connaît le ministre": "le bras long",
+            "Il ne voit personne": "un ours"
+          },
+          "itemId": "le-coeur-sur-la-main"
+        },
+        {
+          "id": "c1-u02-l5-e11",
+          "type": "buildSentence",
+          "english": "She's quick-tempered, but she never sulks for long.",
+          "tiles": [
+            "longtemps",
+            "soupe",
+            "au",
+            "fait",
+            "jamais",
+            "ne",
+            "elle",
+            "mais",
+            "est",
+            "la",
+            "tête",
+            "lait",
+            "elle"
+          ],
+          "answer": "Elle est soupe au lait, mais elle ne fait jamais la tête longtemps.",
+          "itemId": "soupe-au-lait"
+        },
+        {
+          "id": "c1-u02-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Ils racontent des salade à tout le monde.",
+          "answer": "Ils racontent des salades à tout le monde.",
+          "options": [
+            "salades",
+            "malades",
+            "saladier"
+          ],
+          "why": "Des salades, plural. It sounds the same.",
+          "itemId": "raconter-des-salades"
+        },
+        {
+          "id": "c1-u02-l5-e13",
+          "type": "translate",
+          "english": "He's bone idle.",
+          "answer": "Il a un poil dans la main.",
+          "itemId": "un-poil-dans-la-main"
+        },
+        {
+          "id": "c1-u02-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What is Papi's riddle?",
+          "french": "Je suis à toi, mais les autres s'en servent plus que toi. Qui suis-je ? Alors, tu donnes ta langue au chat ?",
+          "answer": "He asks if you give up",
+          "options": [
+            "He asks if you give up",
+            "He wants to eat",
+            "He has lost his cat"
+          ],
+          "itemId": "donner-sa-langue-au-chat",
+          "audio": "assets/audio/c1/u02/je_suis_a_toi_mais_les_autres_sen_servent_plus_que_toi_qui_suis_je.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "The answer is \"ton nom\", your name. Your partner's mother asks \"Et le mariage, c'est pour quand ?\" The table goes quiet. What has she done?",
+          "answer": "Elle a mis les pieds dans le plat.",
+          "options": [
+            "Elle a jeté l'éponge.",
+            "Elle a donné sa langue au chat.",
+            "Elle a mis les pieds dans le plat."
+          ],
+          "itemId": "les-pieds-dans-le-plat"
+        },
+        {
+          "id": "c1-u02-l5-e16",
+          "type": "fillGap",
+          "prompt": "Tu réponds : « Quand les ___ auront des dents ! »",
+          "answer": "poules",
+          "options": [
+            "poules",
+            "lapins",
+            "canards"
+          ],
+          "itemId": "quand-les-poules"
+        },
+        {
+          "id": "c1-u02-l5-e17",
+          "type": "buildSentence",
+          "english": "It's none of your business, Mum! (use oignons)",
+          "tiles": [
+            "tes",
+            "c'est",
+            "pas",
+            "maman",
+            "oignons"
+          ],
+          "answer": "C'est pas tes oignons, maman !",
+          "alsoCorrect": [
+            "Maman, c'est pas tes oignons !"
+          ],
+          "itemId": "pas-tes-oignons"
+        },
+        {
+          "id": "c1-u02-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "N'en faisons pas": "tout un fromage.",
+            "Arrêtons de tourner": "autour du pot.",
+            "Prenons le taureau": "par les cornes.",
+            "J'ai d'autres chats": "à fouetter."
+          },
+          "itemId": "tout-un-fromage"
+        },
+        {
+          "id": "c1-u02-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Tu mets la charrue avant les bœuf.",
+          "answer": "Tu mets la charrue avant les bœufs.",
+          "options": [
+            "bœufs",
+            "bols",
+            "beurre"
+          ],
+          "why": "Les bœufs, plural: written fs, and neither is heard.",
+          "itemId": "la-charrue"
+        },
+        {
+          "id": "c1-u02-l5-e20",
+          "type": "translate",
+          "english": "Stop beating about the bush. (to a friend)",
+          "answer": "Arrête de tourner autour du pot.",
+          "itemId": "autour-du-pot"
+        },
+        {
+          "id": "c1-u02-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "Why does the aunt sell cakes?",
+          "french": "Je vends mes gâteaux au marché, le samedi. Ça met du beurre dans les épinards.",
+          "answer": "To earn a bit extra",
+          "options": [
+            "Because she's bored",
+            "For her health",
+            "To earn a bit extra"
+          ],
+          "itemId": "le-beurre-dans-les-epinards",
+          "audio": "assets/audio/c1/u02/je_vends_mes_gateaux_au_marche_le_samedi_ca_met_du_beurre_dans_les.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e22",
+          "type": "match",
+          "prompt": "Match the French picture to the English one.",
+          "pairs": {
+            "Les yeux de la tête": "an arm and a leg",
+            "L'éponge": "the towel",
+            "La charrue et les bœufs": "the cart and the horse",
+            "La cerise": "the icing"
+          },
+          "itemId": "la-cerise"
+        },
+        {
+          "id": "c1-u02-l5-e23",
+          "type": "fillGap",
+          "prompt": "Le dîner nous a coûté les yeux de la ___.",
+          "answer": "tête",
+          "options": [
+            "gorge",
+            "tête",
+            "lune"
+          ],
+          "itemId": "les-yeux-de-la-tete"
+        },
+        {
+          "id": "c1-u02-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Laisser tomber",
+            "Remuer ciel et terre",
+            "Abandonner",
+            "Jeter l'éponge"
+          ],
+          "answer": "Remuer ciel et terre",
+          "why": "The others give up.",
+          "itemId": "ciel-et-terre"
+        },
+        {
+          "id": "c1-u02-l5-e25",
+          "type": "buildSentence",
+          "english": "Your uncle has friends in high places, he could help us. (use bras)",
+          "tiles": [
+            "oncle",
+            "nous",
+            "bras",
+            "pourrait",
+            "il",
+            "a",
+            "long",
+            "aider",
+            "le",
+            "ton"
+          ],
+          "answer": "Ton oncle a le bras long, il pourrait nous aider.",
+          "itemId": "le-bras-long"
+        },
+        {
+          "id": "c1-u02-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Papi passe du coq à l'âne\", whispers your partner. What is hard?",
+          "answer": "Following him",
+          "options": [
+            "Feeding him",
+            "Hearing him",
+            "Following him"
+          ],
+          "itemId": "du-coq-a-lane"
+        },
+        {
+          "id": "c1-u02-l5-e27",
+          "type": "dictation",
+          "answer": "On ne va pas couper les cheveux en quatre.",
+          "itemId": "les-cheveux-en-quatre",
+          "audio": "assets/audio/c1/u02/on_ne_va_pas_couper_les_cheveux_en_quatre.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai eu le cafard toute la semaine.",
+          "itemId": "avoir-le-cafard",
+          "audio": "assets/audio/c1/u02/jai_eu_le_cafard_toute_la_semaine.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e29",
+          "type": "sayIt",
+          "english": "I'm fed up with this job! (use dos)",
+          "answer": "J'en ai plein le dos de ce travail !",
+          "alsoCorrect": [
+            "J'en ai plein le dos, de ce travail !"
+          ],
+          "itemId": "plein-le-dos"
+        },
+        {
+          "id": "c1-u02-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai gardé mon sang-froid jusqu'au bout.",
+          "itemId": "son-sang-froid",
+          "audio": "assets/audio/c1/u02/jai_garde_mon_sang_froid_jusquau_bout.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e31",
+          "type": "sayIt",
+          "english": "I've got other fish to fry.",
+          "answer": "J'ai d'autres chats à fouetter.",
+          "itemId": "dautres-chats"
+        },
+        {
+          "id": "c1-u02-l5-e32",
+          "type": "sayIt",
+          "english": "We'll kill two birds with one stone. (use on)",
+          "answer": "On fera d'une pierre deux coups.",
+          "alsoCorrect": [
+            "On va faire d'une pierre deux coups."
+          ],
+          "itemId": "dune-pierre-deux-coups"
+        },
+        {
+          "id": "c1-u02-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Prenons le taureau par les cornes.",
+          "itemId": "le-taureau",
+          "audio": "assets/audio/c1/u02/prenons_le_taureau_par_les_cornes.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e34",
+          "type": "sayIt",
+          "english": "Don't sulk! (to a friend)",
+          "answer": "Ne fais pas la tête !",
+          "alsoCorrect": [
+            "Fais pas la tête !"
+          ],
+          "itemId": "faire-la-tete"
+        },
+        {
+          "id": "c1-u02-l5-e35",
+          "type": "sayIt",
+          "english": "I won't throw in the towel.",
+          "answer": "Je ne jetterai pas l'éponge.",
+          "itemId": "jeter-leponge"
+        },
+        {
+          "id": "c1-u02-l5-e36",
+          "type": "sayIt",
+          "english": "Your turn: tell Papi about your worst week, with three idioms.",
+          "answer": "Lundi, on m'a posé un lapin… Il pleuvait des cordes… J'ai fini par…",
+          "itemId": "pleuvoir-des-cordes"
+        },
+        {
+          "id": "c1-u02-l5-e37",
+          "type": "dictation",
+          "answer": "Pardon, j'ai un chat dans la gorge.",
+          "itemId": "un-chat-dans-la-gorge",
+          "audio": "assets/audio/c1/u02/pardon_jai_un_chat_dans_la_gorge.mp3"
+        },
+        {
+          "id": "c1-u02-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Papi laughs: \"Trois à zéro pour toi, les carottes sont cuites !\" Who has won?",
+          "answer": "You",
+          "options": [
+            "Nobody",
+            "You",
+            "Papi"
+          ],
+          "itemId": "les-carottes-sont-cuites"
+        },
+        {
+          "id": "c1-u02-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Être dans la lune": "To be daydreaming",
+            "Chercher midi à quatorze heures": "To make things too complicated",
+            "Tomber dans les pommes": "To faint",
+            "Un ours": "A loner",
+            "Remuer ciel et terre": "To move heaven and earth",
+            "Passer une nuit blanche": "To have a sleepless night",
+            "La cerise sur le gâteau": "The icing on the cake",
+            "Quand les poules auront des dents": "When pigs fly"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u02-rp",
+    "title": "The family lunch",
+    "setting": "Sunday lunch in Lyon with your partner's family. Everybody speaks in idioms, and grandfather is watching you.",
+    "aiRole": "Papi Marcel, the grandfather, who puts one idiom in every sentence and tests the guest",
+    "learnerGoal": "Tell a story about a bad week, use at least three idioms, and ask Papi to explain one you don't know.",
+    "openingLine": "Ah, te voilà ! On a failli attendre. Assieds-toi, on a du pain sur la planche : il y a trois plats, et deux desserts.",
+    "targetPhrases": [
+      "J'ai le cafard.",
+      "On m'a posé un lapin.",
+      "Je donne ma langue au chat.",
+      "Ça veut dire quoi, … ?",
+      "Il pleut des cordes !"
+    ],
+    "maxTurns": 8
+  }
+}
