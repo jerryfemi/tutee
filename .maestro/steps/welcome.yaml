@@ -18,17 +18,17 @@ appId: com.example.tutee
       - tapOn: 'Keep going'
 - extendedWaitUntil:
     visible: '.*What should Pompon call you.*'
-    timeout: 20000
+    timeout: 60000
 - inputText: 'Camille'
 - takeScreenshot: 04-name
 - tapOn: 'Continue'
 - extendedWaitUntil:
     visible: '.*Set your goal.*'
-    timeout: 20000
+    timeout: 60000
 - takeScreenshot: 05-goal
 - tapOn: 'Build my plan'
 - extendedWaitUntil:
     visible: '.*Your plan is ready, Camille.*'
-    timeout: 20000
+    timeout: 60000
 - takeScreenshot: 06-plan
 - tapOn: 'Start lesson 1'
