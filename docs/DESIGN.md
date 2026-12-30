@@ -38,7 +38,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - New words and listening drills play by themselves, and can be played slower.
 
 ## Main screens
-- **`AppPage`** scrolls and uses the room it has: its side cards stand beside the main part, or below it. **`PhonePage`** keeps a phone's shape, for screens without a wide design yet.
+- **`AppPage`** scrolls and uses the room it has: its side cards stand beside the main part, or below it. **`PhonePage`** keeps a phone's shape, for screens without a wide design yet. A page that opens scrolled, like the Road, keeps its title in place (`headerStays`), so it never ends up under a phone's camera.
 - **`PinnedPage`** is for a list that belongs to one thing, such as a level and its units. On a wide screen that thing and its main button stay on the left while the list scrolls on the right. On a phone and an upright tablet it is one column. Levels, units and Practice use it.
 - **Sizes** come from `ScreenSize`: phone, tablet or desktop. Only big pieces ask for it. Smaller ones use a `LayoutBuilder`.
 - **`AppSideBar`** replaces the tab bar from tablet up: slim with labels under the icons, or full on a desktop. Lessons and the welcome hide both.
