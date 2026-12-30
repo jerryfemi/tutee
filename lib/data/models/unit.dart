@@ -35,17 +35,30 @@ abstract class Unit with _$Unit {
       [for (final lesson in lessons) ...lesson.items];
 }
 
-/// One lesson (12-15 minutes, 30-60 exercises; see docs/CURRICULUM.md).
+enum LessonKind {
+  /// Teaches or reviews words: 12-15 minutes, 30-60 exercises.
+  words,
+
+  /// A sound stop: about 5 minutes on one sound, between two lessons. It has
+  /// no items, so its words don't become review cards.
+  sound,
+}
+
+/// One lesson (see docs/CURRICULUM.md, and section 5 for sound stops).
 @freezed
 abstract class Lesson with _$Lesson {
+  const Lesson._();
+
   const factory Lesson({
     required String id,
     required String title,
+    @Default(LessonKind.words) LessonKind kind,
     required List<LessonItem> items,
     required List<Exercise> exercises,
 
     /// How many exercises each phase has, in order (warm-up, meet, recognise,
-    /// use, speak, wrap-up). Empty until a lesson is fully written.
+    /// use, speak, wrap-up; for a sound stop hear, see, say, use). Empty until
+    /// a lesson is fully written.
     @Default(<int>[]) List<int> phaseSizes,
 
     /// What its words are about, in a word or two, e.g. "Greetings". Lessons
@@ -58,4 +71,6 @@ abstract class Lesson with _$Lesson {
   }) = _Lesson;
 
   factory Lesson.fromJson(Map<String, dynamic> json) => _$LessonFromJson(json);
+
+  bool get isSoundStop => kind == LessonKind.sound;
 }
