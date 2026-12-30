@@ -254,7 +254,7 @@ Proves the lesson format before writing 50 more units in it.
   - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
   - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
   - [x] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
-  - [ ] **Batch 5:** Pompon runs from tab to tab.
+  - [x] **Batch 5:** Pompon runs from tab to tab.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
@@ -472,3 +472,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 2: the next question slides in while Pompon stays, and new words and reviews are a deck of cards. New words are now white cards on blue |
 | 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
+| 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
