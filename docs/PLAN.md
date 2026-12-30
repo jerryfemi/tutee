@@ -22,11 +22,47 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool`, `visemes` and `reaction`). `tool/pompon/` adds the reactions to the file and makes his mouth quick enough for speech, without the Rive editor. His orb rings show his state; no status text pills |
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
+| App size | At most 100 MB to download from the store. A1's audio ships in the app, and A2's too if it fits. From B1, audio downloads one unit ahead and stays on the phone. See "App size and downloads" below |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
 | Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
 | Cost control | Live-minute limits for each user, a day and a month, set by tier (free / paid), enforced by the backend. See 7.0 |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
+
+### App size and downloads
+
+Agreed with Oyindamola on 2026-12-30. Nothing here is built yet: the building is step 6.6.
+
+**The target is 100 MB to download from the store.** Earlier limits were 90 MB on Android and 150 MB on iPhone. *To confirm: does 100 MB replace both? Until then, stay under 90 MB on Android and 100 MB on iPhone.*
+
+| What | In the app | Downloaded |
+|---|---|---|
+| Lesson text, every level | Yes, as today | |
+| A1 audio | Yes, so A1 always works offline | |
+| A2 audio | Yes, if it fits. Oyindamola said "maybe"; Claude recommends it. *Not recorded yet* | |
+| B1 to C2 audio | | One unit ahead of the learner, on Wi-Fi where possible. It stays on the phone |
+| Story text | Yes | |
+| Story audio | Two or three A1 stories (*Claude's suggestion*) | When the learner opens the story. It stays on the phone |
+| Our own podcast episodes | | Once, then it stays on the phone |
+| Other people's podcasts | | Never. They stream from the show's own servers, so they need internet. Ask each show for permission first |
+
+- **Where the files live:** cheap file storage. Serverpod only tells the app which files to get, and doesn't send the audio itself.
+- **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
+- **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
+
+**Sizes**
+
+| Part | Size | How we know |
+|---|---|---|
+| A1 audio | 8.2 MB | Measured, 2026-12-30 |
+| Android download for one phone, with all of A1 | about 24 MB | Measured from the Android build of 2026-12-30 |
+| Serverpod, sign-in and payments | 2 to 5 MB | Estimate |
+| Live calls | 3 to 10 MB | Estimate |
+| Android download with A1, A2 and the two rows above | 40 to 50 MB | Estimate |
+| iPhone download | 40 to 60 MB with half of A1, so more with A1 and A2 | Rough guess: no iPhone build has been measured |
+| Audio for one short story | 1 to 2 MB | Estimate |
+
+The test APK is much bigger (96 MB) because it carries three phone types in one file. The Play Store sends each phone only its own.
 
 ---
 
@@ -316,6 +352,11 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
+- [ ] **6.6 Audio downloads.** The rules are in section 1, "App size and downloads". *Done when: a B1 unit downloads ahead on Wi-Fi, then plays with the phone offline.*
+  - **Download each unit's `mouths.json` with its recordings,** or Pompon's mouth goes back to guessing.
+  - **When a unit isn't on the phone yet,** the lesson still opens and uses the phone's French voice, as it does today for lines without a recording. *Claude's suggestion.*
+  - **Ask Oyindamola first:** which file storage to use, because it may cost money, and any new package for downloading.
+  - **Until this is built,** don't add B1 or later recordings to the app.
 
 ### Phase 7: Live conversation with Pompon
 
@@ -350,6 +391,7 @@ Proves the lesson format before writing 50 more units in it.
 
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
+- [ ] Measure the real store download on Android and iPhone against the 100 MB target
 - [ ] App icons, splash screen, store screenshots, descriptions
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
@@ -461,3 +503,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | The tour comes right after the welcome and ends at the first lesson, "Start here". Lesson 1 no longer stops after the new words |
 | 2026-12-30 | Pompon shows in the Android films: they start the app from `tool/simulator/main.dart`, where Flutter draws him, because Rive's own renderer draws nothing on the emulator. Phones are unchanged. Films are only recorded by hand, with "Run workflow" |
 | 2026-12-30 | A1 Units 6 to 10 have Pompon's voice (5.2), so all of A1 is recorded. Every clip was checked for noise before the first word and after the last one, and five earlier clips lost a tiny sound before the word. The 23 lines of the first two nasal sound stops (5.7b) are recorded too |
+| 2026-12-30 | Planned the app's size: at most 100 MB from the store, A1 audio in the app (A2 too if it fits), and later units downloaded ahead. New step 6.6. Nothing is built yet |
