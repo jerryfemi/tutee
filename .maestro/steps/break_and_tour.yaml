@@ -1,0 +1,25 @@
+# The break in the first lesson, and Pompon's tour of the four tabs.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: 'Take a tour of the app'
+    timeout: 20000
+- takeScreenshot: 13-break
+- tapOn: 'Take a tour of the app'
+- extendedWaitUntil:
+    visible: '.*This is Home.*'
+    timeout: 20000
+- takeScreenshot: 14-tour
+- tapOn: 'Next'
+- extendedWaitUntil:
+    visible: '.*This is your Road.*'
+    timeout: 20000
+- tapOn: 'Next'
+- extendedWaitUntil:
+    visible: '.*Practise any time.*'
+    timeout: 20000
+- tapOn: 'Next'
+- extendedWaitUntil:
+    visible: '.*Me is for you.*'
+    timeout: 20000
+- tapOn: 'Back to my lesson'
