@@ -4,6 +4,7 @@ import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/services/sound.dart';
 import '../../core/text/french_text.dart';
+import '../../core/widgets/motion/flight.dart';
 import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/waveform.dart';
@@ -66,7 +67,8 @@ class DrillQuestion extends StatelessWidget {
   }
 }
 
-/// A sentence with an empty box where "___" is, or the word that fills it.
+/// A sentence with an empty box where "___" is, or the word that fills it,
+/// which flies over from the answers.
 class _GapSentence extends StatelessWidget {
   const _GapSentence(this.sentence, {this.filling});
 
@@ -82,9 +84,18 @@ class _GapSentence extends StatelessWidget {
           for (final (i, part) in parts.indexed) ...[
             if (i > 0)
               if (filling case final word?)
-                TextSpan(
-                  text: word,
-                  style: const TextStyle(color: AppColors.successText),
+                WidgetSpan(
+                  alignment: PlaceholderAlignment.baseline,
+                  baseline: TextBaseline.alphabetic,
+                  child: Flight(
+                    id: word,
+                    child: Text(
+                      word.withFrenchSpacing,
+                      style: AppText.frenchSmall.copyWith(
+                        color: AppColors.successText,
+                      ),
+                    ),
+                  ),
                 )
               else
                 WidgetSpan(

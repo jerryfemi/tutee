@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../icons/app_icons.dart';
 import '../text/french_text.dart';
+import 'motion/nudge.dart';
 import 'pop_in.dart';
 import 'squishy_button.dart';
 
@@ -88,7 +89,7 @@ class OptionTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = state.colors;
 
-    return SquishyPressable(
+    final tile = SquishyPressable(
       onPressed: onPressed,
       face: colors.face,
       edgeColor: colors.edge,
@@ -133,5 +134,6 @@ class OptionTile extends StatelessWidget {
         ),
       ),
     );
+    return Nudge(when: state == OptionTileState.retry, child: tile);
   }
 }

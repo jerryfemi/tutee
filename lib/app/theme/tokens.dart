@@ -98,6 +98,13 @@ abstract final class AppMotion {
   static const spring = Cubic(0.34, 1.4, 0.64, 1);
   static const progress = Duration(milliseconds: 400);
 
+  /// Something travelling to its new place, such as a word into a sentence.
+  static const fly = Duration(milliseconds: 340);
+  static const settle = Cubic(0.3, 0.1, 0.2, 1);
+  /// Pompon's jump at a right answer, and the shake of one that isn't.
+  static const hop = Duration(milliseconds: 520);
+  static const nudge = Duration(milliseconds: 260);
+
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
   /// How long Pompon waves hello.

@@ -64,6 +64,7 @@ lib/
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
     widgets/pompon/standing_pompon.dart  Pompon without his orb, standing on a sheet
     widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
+    widgets/motion/               Things that move: Flight (and FlightArea), Hop, Nudge
     widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SoundBuilder, SpeakerButton, ListenButton, SoundLink,
@@ -248,6 +249,13 @@ Proves the lesson format before writing 50 more units in it.
   - **Left out of the design:** "Next badge" (there are no badges) and dates on the road.
   - **Next:** wide designs for the other screens, approved first. Until then Me, streak, review, account, and the name and goal questions keep one column of at most 560. Level and unit pages cover the sidebar.
 
+- [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
+  - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
+  - [ ] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
+  - [ ] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
+  - [ ] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
+  - [ ] **Batch 5:** Pompon runs from tab to tab.
+
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
@@ -385,7 +393,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Premium: at what price, and lower in which countries? See 7.0 and Phase 8.
 - Is detailed speech scoring for premium only? See 5.4.
-- More playful movement, such as how cards and words come in. Oyindamola will send animations they like.
 
 ## 6. Change log
 
@@ -461,3 +468,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | The tour comes right after the welcome and ends at the first lesson, "Start here". Lesson 1 no longer stops after the new words |
 | 2026-12-30 | Pompon shows in the Android films: they start the app from `tool/simulator/main.dart`, where Flutter draws him, because Rive's own renderer draws nothing on the emulator. Phones are unchanged. Films are only recorded by hand, with "Run workflow" |
 | 2026-12-30 | A1 Units 6 to 10 have Pompon's voice (5.2), so all of A1 is recorded. Every clip was checked for noise before the first word and after the last one, and five earlier clips lost a tiny sound before the word. The 23 lines of the first two nasal sound stops (5.7b) are recorded too |
+| 2026-12-30 | Step 4.9 started, livelier movement: words fly into the sentence and into the gap, Pompon hops at a right answer, and a miss gets a small nudge. The shared pieces are in `core/widgets/motion/`, with no new package |

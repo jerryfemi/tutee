@@ -9,6 +9,7 @@ import '../../app/theme.dart';
 import '../../core/services/sound.dart';
 import '../../core/widgets/confirm_sheet.dart';
 import '../../core/widgets/feedback_panel.dart';
+import '../../core/widgets/pompon/pompon.dart';
 import '../../data/models/models.dart';
 import 'drill_answers.dart';
 import 'drill_layout.dart';
@@ -180,6 +181,10 @@ class DrillPlayer extends HookConsumerWidget {
           tag: tag,
           question: DrillQuestion(exercise, answered: answered, sound: sound),
           compact: answered || exercise.isTyped,
+          // Never sad about a miss.
+          reaction: grade.value?.passes ?? false
+              ? PomponReaction.happy
+              : PomponReaction.none,
           feedback: feedback,
           answers: DrillAnswers(
             key: drillKey,

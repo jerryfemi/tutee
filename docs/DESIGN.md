@@ -68,7 +68,7 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 | Reaction | When |
 |---|---|
 | Wave | Hello: Home, the start of a call, coming back after a break |
-| Happy | A finished lesson, the streak, a good choice |
+| Happy | A right answer, a finished lesson, the streak, a good choice |
 | Sad | The learner may leave: a lesson, a call, their account. Never for a wrong answer |
 | Oops | Something failed on our side |
 | Offline | No connection |
@@ -87,6 +87,11 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 
 ## Motion
 Motion explains what happened. With "reduce motion" on, use a fade or no movement.
+- **Use the pieces in `core/widgets/motion/`** before writing an animation. Their speeds are in `AppMotion`.
+- **`Flight`:** something that goes to a new place travels there, inside a `FlightArea`. Word tiles fly into the sentence and back, and a right answer flies into the gap. `FlightStart` marks where a copy leaves from.
+- **`Hop`:** Pompon jumps at a right answer, once it is in its place. **`Nudge`:** the small shake of an answer that isn't the one. Pompon never reacts to a miss.
+- **Nobody waits for motion.** A tap counts at once, and the movement follows it. Most take about a third of a second.
+- **One thing leads,** and the details come a moment later. No long spins, no text that writes itself.
 
 ## Avoid
 Red Xs, gradients, glass effects, grey boxes in a grid, stock Material widgets showing through.
