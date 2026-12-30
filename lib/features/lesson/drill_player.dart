@@ -163,6 +163,7 @@ class DrillPlayer extends HookConsumerWidget {
         key: drillKey,
         exercise: exercise,
         item: item,
+        audio: recordings?[spelledOut],
         onDone: () => answer(AnswerGrade.correct),
         onSkip: skip,
       ),
