@@ -24,6 +24,9 @@ class ReviewSession {
   /// Null when the review is finished.
   VocabCard? get current => _queue.firstOrNull;
 
+  /// How many cards come after [current].
+  int get waiting => _queue.isEmpty ? 0 : _queue.length - 1;
+
   /// From 0 to 1.
   double get progress => total == 0 ? 1 : (total - _queue.length) / total;
 
