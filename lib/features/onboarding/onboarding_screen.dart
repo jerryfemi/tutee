@@ -3,9 +3,9 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
-import '../../app/course_providers.dart';
 import '../../app/providers.dart';
 import '../../data/models/models.dart';
+import '../tour/tour.dart';
 import 'first_word_step.dart';
 import 'goal_step.dart';
 import 'name_step.dart';
@@ -39,7 +39,6 @@ class OnboardingScreen extends HookConsumerWidget {
     final step = useState(_Step.welcome);
     final plan = useState(const LearnerPlan());
     final recording = ref.watch(recordingServiceProvider);
-    final next = ref.watch(nextLessonProvider).value;
 
     void go(_Step to) => step.value = to;
     void back() => go(step.value.before!);
@@ -47,6 +46,11 @@ class OnboardingScreen extends HookConsumerWidget {
     Future<void> save() async {
       await ref.read(progressProvider.notifier).setPlan(plan.value);
       if (context.mounted) go(_Step.ready);
+    }
+
+    void lookAround() {
+      ref.read(tourProvider.notifier).start();
+      context.go('/');
     }
 
     return PopScope(
@@ -82,7 +86,7 @@ class OnboardingScreen extends HookConsumerWidget {
           ),
           _Step.ready => PlanReady(
             plan: plan.value,
-            onStart: () => context.go(next?.path ?? '/'),
+            onStart: lookAround,
             onChange: () => go(_Step.goal),
           ),
         },

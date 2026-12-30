@@ -25,7 +25,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
 | Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
-| Cost control | Per-user daily live-minute limits, set by tier (free / paid), enforced by the backend |
+| Cost control | Live-minute limits for each user, a day and a month, set by tier (free / paid), enforced by the backend. See 7.0 |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
 
 ---
@@ -182,10 +182,11 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
 - [x] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
 - [x] **Streak screen.** After the first finished lesson of a day, between lesson complete and wherever the learner goes next. First day, ordinary day, milestones (3, 7, 14, 30, 50, 100, 365) and back after a break. Finished lessons and reviews count; live calls join when they are built. *When Home shows the streak, use `streakOn(now)`: `streakDays` keeps its old number after a missed day.*
-- [x] **First break and tour.** Once, in the first lesson, after the second bar: the words they met, then go on or look around.
-  - **Only while no lesson was ever finished,** so everyone who comes from the welcome sees it once. All other bars run straight on (`LessonRun.isBreakAfter`).
-  - **Coming back goes straight on** with the next exercise. The place was saved already.
-  - **The tour** (`tourProvider`) goes over Home and points at the tab bar, or at the sidebar on a wide screen. Its last button opens the lesson again.
+- [x] **The tour.** Once, right after the welcome: "Let's go" on the plan opens Home, and Pompon shows Home, Road, Practice and Me, then the first lesson.
+  - **It never interrupts a lesson.** Lesson 1 runs straight through like every other one. An earlier version stopped after the second bar and started the tour there.
+  - **The last step** lights up the lesson card on Home, "Start here", and waits for a tap on its own Start button. Every step can be skipped, which leaves the learner on Home.
+  - **It is not saved** (`tourProvider`). Closing the app during the tour ends it.
+  - It points at the tab bar, or at the sidebar on a wide screen.
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
@@ -250,7 +251,7 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Lessons 1 to 3 of Unit 1 are recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 Units 1 to 5 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -269,10 +270,29 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
   - **Written:** Lessons 2-5. A French speaker must check them, like Lesson 1.
-  - **Still to do:** the games in Lesson 5 (`chatFill` after 5.5, `guessGame` and `detective` in 5.7), the unit check, and the recordings (5.2).
+  - **Still to do:** the games in Lesson 5 (`chatFill` after 5.5, `guessGame` and `detective` in 5.7), and the unit check.
 - [ ] **5.6b Unit 2.** Alphabet, numbers to 20, *avoir* and ages, following the new A1 order in CURRICULUM.md.
   - **Written:** Lessons 1-5. A French speaker must check them.
-  - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
+  - **Still to do:** the games in Lesson 5, and the unit check.
+- [ ] **5.6c The rest of A1.** Units 3 to 10, in the order of CURRICULUM.md.
+  - **Written:** Units 3 to 10. A French speaker must check them.
+  - **Still to do:** for each unit the games in Lesson 5, the unit check, and the recordings of Units 6 to 10 (5.2). Then the practice exam (Unit 11), which needs its own design.
+  - **Tests go through every unit in `syllabus.json`** (`test/support/written_units.dart`), so a new unit is checked and played once it is listed.
+- [ ] **5.6d A2.** In the order of CURRICULUM.md.
+  - **Written:** every teaching unit. A French speaker must check them.
+  - **Still to do:** the same as for A1 in 5.6c.
+- [ ] **5.6e B1.** In the order of CURRICULUM.md.
+  - **Written:** every teaching unit. A French speaker must check them.
+  - **Still to do:** the same as for A1 in 5.6c.
+- [ ] **5.6f B2.** In the order of CURRICULUM.md.
+  - **Written:** every teaching unit. A French speaker must check them.
+  - **Still to do:** the same as for A1 in 5.6c.
+- [ ] **5.6g C1.** In the order of CURRICULUM.md.
+  - **Written:** every teaching unit. A French speaker must check them.
+  - **Still to do:** the same as for A1 in 5.6c.
+- [ ] **5.6h C2.** In the order of CURRICULUM.md.
+  - **Written:** every teaching unit. A French speaker must check them.
+  - **Still to do:** the same as for A1 in 5.6c.
 - [ ] **5.7 Remaining drill screens** as those lessons need them.
 - [ ] **5.7b Nasal sound stops.** Five short lessons on *on*, *in* and *an*, one in each of Units 1 to 5. What they teach is in CURRICULUM.md, section 5. *Done when: stops 1 and 2 can be played, and a French speaker has checked their pairs and recordings.*
   - **Built:** stops 1 (*on*) and 2 (*in*), the `soundAlike` drill and the `soundCard`. A lesson with `"kind": "sound"` has four parts and its own rules in `test/lesson_rules_test.dart`.
@@ -294,14 +314,14 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.1 Set up** `tutee_server` and `tutee_client`, running locally.
 - [ ] **6.2 Accounts.** Email and Google, plus Apple on iOS; connect the screens from 4.7.
 - [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
-- [ ] **6.4 Tiers and daily live-minute limits** per user. *Ask Oyindamola for the limits first: see 7.0.*
+- [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 
 ### Phase 7: Live conversation with Pompon
 
 > **Stop and tell Oyindamola first.** Before starting this phase, or setting limits in 6.4, remind them of the cost plan in 7.0 and ask for the choices still open there. They asked to be reminded.
 
-- [ ] **7.0 Test the model and its cost,** before building calls. *Done when: a real 10-minute call has been measured with and without the savings below, and Oyindamola has chosen the limits.*
+- [ ] **7.0 Test the model and its cost,** before building calls. *Done when: a real 10-minute call has been measured with and without the savings below, and Oyindamola has confirmed the limits and price with the real cost in hand.*
   - **First choice: `gemini-live-1`,** instead of `gemini-4-live`. The [list prices](https://aistudio.google.com/docs/pricing) are the same: $0.005 a minute in, $0.018 a minute out. But each reply re-reads the whole call, and [this model](https://aistudio.google.com/docs/models/gemini-live-1) charges 95% less for what it has cached. Caching is automatic and can't be forced.
   - **Test three things:** how good its French sounds, whether it catches pronunciation mistakes (the hearing test in 7.4), and what 10 minutes really cost.
   - **Ways to save, none tested yet:**
@@ -311,10 +331,11 @@ Proves the lesson format before writing 50 more units in it.
     - Lower-quality audio. *May save nothing, because audio is priced by the minute. Check that he still hears mistakes.*
     - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not Fabieng's.*
   - **Free, decided:** one taste of a live call per person, 3 minutes, one time only.
-  - **Premium, not decided:** 20 minutes a day, suggested by Claude. Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
-    - $1,199 a month, less 15% for the stores, leaves about $1,019 before tax and servers.
-    - If everyone used all 20 minutes every day, calls would cost $600-900, leaving about $120-420.
-    - If they used a third of that, about $720-820 would be left.
+  - **Premium, decided:** up to 20 minutes a day, and no more than 300 minutes a month. That is 15 full days, or 10 minutes every day.
+  - **Price, not decided:** Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
+    - $1,199 a month, less 15% for the stores and $5 for the server, leaves about $1,014 before tax.
+    - If everyone used all 300 minutes, calls would cost $300-450, leaving about $565-715. Without the monthly cap they could cost $600-900.
+    - This assumes 1 to 1.5 cents a minute, so check it again after the real call.
   - **Costs are estimates until measured:** about $0.15 for 10 minutes on `gemini-live-1`, against about $0.50 on `gemini-4-live`. The savings might bring it to $0.08-0.10.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
@@ -362,7 +383,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 ## 5. Open questions
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
-- Premium: how many live minutes, at what price, and lower in which countries? See 7.0 and Phase 8. Ask before 6.4.
+- Premium: at what price, and lower in which countries? See 7.0 and Phase 8.
 - Is detailed speech scoring for premium only? See 5.4.
 - More playful movement, such as how cards and words come in. Oyindamola will send animations they like.
 
@@ -418,9 +439,23 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Live calls: Pompon's personality, the quiz (7.4b) and a hearing test before he comments on pronunciation are decided. Not built |
 | 2026-12-29 | Live calls: `gemini-live-1` is the first choice, after a test of its French, its hearing and its real cost (7.0). Ways to save are listed to test. Free learners get one 3-minute taste, one time only. The premium limit is still open |
 | 2026-12-29 | Written down from a talk with Oyindamola, not decided: premium at $11.99, lower prices in some countries, RevenueCat, and detailed speech scoring for premium only. Also what to learn before the backend |
+| 2026-12-30 | Premium live calls are capped at 20 minutes a day and 300 minutes a month (6.4 and 7.0). The price is still open |
 | 2026-12-29 | Step 4.8: lessons, lesson complete and the welcome are laid out for tablets and desktops |
 | 2026-12-29 | The first lesson has one break, after the new words, with a tour of the four tabs. Home no longer greets someone halfway through Lesson 1 as if they had not started |
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
 | 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
 | 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
 | 2026-12-30 | Step 5.7b started: the first two sound stops, *on* and *in*, with a sound card and the sound-alikes drill. Not recorded yet |
+| 2026-12-29 | Step 5.6c: A1 Units 3 to 5 are written and open. The lesson tests find the written units by themselves |
+| 2026-12-29 | Step 5.6c: A1 Units 6 to 10 are written and open |
+| 2026-12-29 | Step 5.6d: A2 is written and open, except its practice exam |
+| 2026-12-29 | Step 5.6e: B1 is written and open, except its practice exam |
+| 2026-12-30 | The Road's title stays in place while the road scrolls, so it no longer opens under a phone's camera |
+| 2026-12-29 | Step 5.6f: B2 is written and open, except its practice exam |
+| 2026-12-29 | Step 5.6g: C1 is written and open, except its practice exam |
+| 2026-12-30 | Finishing a level opens the next one on the Road, though its practice exam isn't written yet. The exam says "Soon" and doesn't count as a unit still to do |
+| 2026-12-30 | Step 5.6h: C2 is written and open, except its practice exam |
+| 2026-12-29 | Lessons 4 and 5 of Unit 1 and all of Unit 2 have Pompon's voice (5.2). The recorder now takes out the rumble under his voice and the breath after words, and warns when there is a clank after the last word. Lessons 1 to 3 are cleaned too. A unit takes about half a megabyte to a megabyte |
+| 2026-12-30 | A1 Units 3 to 5 have Pompon's voice (5.2). Every clip was checked for noise before the first word and after the last one |
+| 2026-12-30 | GitHub can film the app: it taps through the welcome, part of Lesson 1 and the four tabs on an iPhone simulator and an Android emulator (`.github/workflows/simulators.yml`, `.maestro/`). When those screens change their words, the steps change too |
+| 2026-12-30 | The tour comes right after the welcome and ends at the first lesson, "Start here". Lesson 1 no longer stops after the new words |

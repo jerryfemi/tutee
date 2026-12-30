@@ -6,6 +6,7 @@ import '../../app/theme.dart';
 class TourArrow extends StatelessWidget {
   const TourArrow.down({super.key}) : _turns = 0;
   const TourArrow.left({super.key}) : _turns = 1;
+  const TourArrow.up({super.key}) : _turns = 2;
 
   final int _turns;
 

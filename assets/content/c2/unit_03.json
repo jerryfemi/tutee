@@ -1,0 +1,3008 @@
+{
+  "id": "c2-u03",
+  "level": "C2",
+  "number": 3,
+  "title": "Accents of the French-speaking world",
+  "summary": "Montreal, Brussels, Geneva, Marseille, Abidjan, Dakar: one language, many voices.",
+  "goals": [
+    "Follow a chat with a speaker from Quebec",
+    "Count and make plans the Belgian and Swiss way",
+    "Enjoy the words of the south of France",
+    "Recognise well-loved words from West and Central Africa",
+    "Adapt your French to the person in front of you"
+  ],
+  "lessons": [
+    {
+      "id": "c2-u03-l1",
+      "title": "A morning in Montreal",
+      "topic": "Quebec",
+      "outcome": "You can follow a friendly chat in Montreal.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "magasiner",
+          "type": "word",
+          "french": "Magasiner",
+          "english": "To go shopping (Quebec)",
+          "verb": "magasiner",
+          "pronunciation": "ma-ga-zee-NAY",
+          "audio": "assets/audio/c2/u03/magasiner.mp3",
+          "note": "From magasin. In France: faire les magasins, or du shopping.",
+          "exampleFrench": "On va magasiner demain.",
+          "exampleEnglish": "We're going shopping tomorrow."
+        },
+        {
+          "id": "jaser",
+          "type": "word",
+          "french": "Jaser",
+          "english": "To chat (Quebec)",
+          "verb": "jaser",
+          "pronunciation": "zha-ZAY",
+          "audio": "assets/audio/c2/u03/jaser.mp3",
+          "note": "In France, jaser is to gossip: ça fait jaser.",
+          "exampleFrench": "On a jasé toute la soirée.",
+          "exampleEnglish": "We chatted all evening."
+        },
+        {
+          "id": "un-chum",
+          "type": "word",
+          "french": "Un chum",
+          "english": "A boyfriend / A mate (Quebec)",
+          "pronunciation": "uhn CHUHM",
+          "audio": "assets/audio/c2/u03/un_chum.mp3",
+          "note": "Said with the ch of \"church\". A girlfriend is une blonde, whatever her hair!",
+          "exampleFrench": "Mon chum est cuisinier.",
+          "exampleEnglish": "My boyfriend is a cook."
+        },
+        {
+          "id": "un-depanneur",
+          "type": "word",
+          "french": "Un dépanneur",
+          "english": "A corner shop (Quebec)",
+          "pronunciation": "uhn day-pa-NUHR",
+          "audio": "assets/audio/c2/u03/un_depanneur.mp3",
+          "note": "In France, un dépanneur comes to repair your car.",
+          "exampleFrench": "Le dépanneur ferme à minuit.",
+          "exampleEnglish": "The corner shop closes at midnight."
+        },
+        {
+          "id": "la-fin-de-semaine",
+          "type": "phrase",
+          "french": "La fin de semaine",
+          "english": "The weekend (Quebec)",
+          "pronunciation": "la fan duh suh-MEN",
+          "audio": "assets/audio/c2/u03/la_fin_de_semaine.mp3",
+          "note": "Quebec avoids le week-end, which France loves.",
+          "exampleFrench": "Que fais-tu la fin de semaine ?",
+          "exampleEnglish": "What do you do at the weekend?"
+        },
+        {
+          "id": "cest-le-fun",
+          "type": "phrase",
+          "french": "C'est le fun !",
+          "english": "It's fun! (Quebec)",
+          "pronunciation": "seh luh FUHN",
+          "audio": "assets/audio/c2/u03/cest_le_fun.mp3",
+          "note": "English inside, but very much from Quebec.",
+          "exampleFrench": "C'est le fun, ici !",
+          "exampleEnglish": "It's fun here!"
+        },
+        {
+          "id": "niaiser",
+          "type": "word",
+          "french": "Niaiser",
+          "english": "To kid / To mess about (Quebec)",
+          "verb": "niaiser",
+          "pronunciation": "nyeh-ZAY",
+          "audio": "assets/audio/c2/u03/niaiser.mp3",
+          "note": "From niais, silly. Tu me niaises: you're kidding me.",
+          "exampleFrench": "Arrête de me niaiser !",
+          "exampleEnglish": "Stop kidding me!"
+        },
+        {
+          "id": "avoir-de-la-misere",
+          "type": "phrase",
+          "french": "Avoir de la misère",
+          "english": "To have trouble (Quebec)",
+          "verb": "avoir",
+          "pronunciation": "a-vwar duh la mee-ZEHR",
+          "audio": "assets/audio/c2/u03/avoir_de_la_misere.mp3",
+          "note": "In France, la misère is extreme poverty.",
+          "exampleFrench": "J'ai de la misère à dormir.",
+          "exampleEnglish": "I have trouble sleeping."
+        },
+        {
+          "id": "un-char",
+          "type": "word",
+          "french": "Un char",
+          "english": "A car (Quebec)",
+          "pronunciation": "uhn SHAR",
+          "audio": "assets/audio/c2/u03/un_char.mp3",
+          "note": "In France, un char is a tank, or a carnival float!",
+          "exampleFrench": "Mon char est en panne.",
+          "exampleEnglish": "My car has broken down."
+        },
+        {
+          "id": "frette",
+          "type": "word",
+          "french": "Frette",
+          "english": "Freezing (Quebec)",
+          "pronunciation": "FREHT",
+          "audio": "assets/audio/c2/u03/frette.mp3",
+          "note": "Colder than froid. Il fait frette: at minus thirty, you understand.",
+          "exampleFrench": "Il fait frette à matin !",
+          "exampleEnglish": "It's freezing this morning!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u03-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un cliché": "A cliché",
+            "Manier": "To handle",
+            "Une rime": "A rhyme",
+            "Mordant": "Biting",
+            "Évoquer": "To evoke",
+            "Un euphémisme": "A euphemism"
+          }
+        },
+        {
+          "id": "c2-u03-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the speech do to the players?",
+          "french": "Trois phrases du capitaine, et toute l'équipe était galvanisée.",
+          "answer": "It fired them up",
+          "options": [
+            "It fired them up",
+            "It bored them",
+            "It made them cry"
+          ],
+          "itemId": "galvaniser",
+          "audio": "assets/audio/c2/u03/trois_phrases_du_capitaine_et_toute_lequipe_etait_galvanisee.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e3",
+          "type": "fillGap",
+          "prompt": "La foule ___ le nom du chanteur depuis une heure.",
+          "answer": "scande",
+          "options": [
+            "scande",
+            "feint",
+            "file"
+          ],
+          "itemId": "scander"
+        },
+        {
+          "id": "c2-u03-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: in Montreal, a friend says \"On va magasiner ?\" Where are you going?",
+          "answer": "Dans les magasins",
+          "options": [
+            "Au lit",
+            "Au travail",
+            "Dans les magasins"
+          ],
+          "itemId": "magasiner"
+        },
+        {
+          "id": "c2-u03-l1-e5",
+          "type": "wordCard",
+          "itemId": "magasiner"
+        },
+        {
+          "id": "c2-u03-l1-e6",
+          "type": "shadowing",
+          "french": "Magasiner",
+          "itemId": "magasiner",
+          "audio": "assets/audio/c2/u03/magasiner.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e7",
+          "type": "wordCard",
+          "itemId": "jaser"
+        },
+        {
+          "id": "c2-u03-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-chum"
+        },
+        {
+          "id": "c2-u03-l1-e9",
+          "type": "shadowing",
+          "french": "Un chum",
+          "itemId": "un-chum",
+          "audio": "assets/audio/c2/u03/un_chum.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-depanneur"
+        },
+        {
+          "id": "c2-u03-l1-e11",
+          "type": "wordCard",
+          "itemId": "la-fin-de-semaine"
+        },
+        {
+          "id": "c2-u03-l1-e12",
+          "type": "shadowing",
+          "french": "La fin de semaine",
+          "itemId": "la-fin-de-semaine",
+          "audio": "assets/audio/c2/u03/la_fin_de_semaine.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e13",
+          "type": "wordCard",
+          "itemId": "cest-le-fun"
+        },
+        {
+          "id": "c2-u03-l1-e14",
+          "type": "wordCard",
+          "itemId": "niaiser"
+        },
+        {
+          "id": "c2-u03-l1-e15",
+          "type": "shadowing",
+          "french": "Niaiser",
+          "itemId": "niaiser",
+          "audio": "assets/audio/c2/u03/niaiser.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e16",
+          "type": "wordCard",
+          "itemId": "avoir-de-la-misere"
+        },
+        {
+          "id": "c2-u03-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-char"
+        },
+        {
+          "id": "c2-u03-l1-e18",
+          "type": "shadowing",
+          "french": "Un char",
+          "itemId": "un-char",
+          "audio": "assets/audio/c2/u03/un_char.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e19",
+          "type": "wordCard",
+          "itemId": "frette"
+        },
+        {
+          "id": "c2-u03-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did they do last night?",
+          "french": "On a pris un café, puis un autre, et on a jasé jusqu'à la fermeture.",
+          "answer": "Chatted",
+          "options": [
+            "Danced",
+            "Argued",
+            "Chatted"
+          ],
+          "itemId": "jaser",
+          "audio": "assets/audio/c2/u03/on_a_pris_un_cafe_puis_un_autre_et_on_a_jase_jusqua_la_fermeture.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Magasiner": "To go shopping",
+            "Un chum": "A boyfriend",
+            "La fin de semaine": "The weekend",
+            "Un char": "A car",
+            "Frette": "Freezing"
+          }
+        },
+        {
+          "id": "c2-u03-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "In Quebec, you've run out of milk at 11 p.m. Where do you go?",
+          "answer": "Au dépanneur",
+          "options": [
+            "Au garage",
+            "Au dépanneur",
+            "À la banque"
+          ],
+          "itemId": "un-depanneur"
+        },
+        {
+          "id": "c2-u03-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "How does Zoé find the festival?",
+          "french": "Il y a de la musique partout, des camions de crêpes, des jongleurs… C'est le fun !",
+          "answer": "Fun",
+          "options": [
+            "Boring",
+            "Fun",
+            "Expensive"
+          ],
+          "itemId": "cest-le-fun",
+          "audio": "assets/audio/c2/u03/il_y_a_de_la_musique_partout_des_camions_de_crepes_des_jongleurs_cest.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Tu as gagné un voyage ? Tu me niaises !\" What does your friend think?",
+          "answer": "That you're joking",
+          "options": [
+            "That you're ill",
+            "That you're rich",
+            "That you're joking"
+          ],
+          "itemId": "niaiser"
+        },
+        {
+          "id": "c2-u03-l1-e25",
+          "type": "match",
+          "prompt": "Match Quebec to France.",
+          "pairs": {
+            "Le char": "la voiture",
+            "Le chum": "le petit ami",
+            "La fin de semaine": "le week-end",
+            "Jaser": "bavarder"
+          },
+          "itemId": "un-char"
+        },
+        {
+          "id": "c2-u03-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is hard for Marc?",
+          "french": "J'ai de la misère avec les noms. Je connais les visages, mais les noms, jamais !",
+          "answer": "Remembering names",
+          "options": [
+            "Paying",
+            "Seeing faces",
+            "Remembering names"
+          ],
+          "itemId": "avoir-de-la-misere",
+          "audio": "assets/audio/c2/u03/jai_de_la_misere_avec_les_noms_je_connais_les_visages_mais_les_noms.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Tiède",
+            "Chaud",
+            "Doux",
+            "Frette"
+          ],
+          "answer": "Frette",
+          "why": "The others aren't cold.",
+          "itemId": "frette"
+        },
+        {
+          "id": "c2-u03-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Ma blonde est brune\", says a man in Montreal. What does he mean?",
+          "answer": "His girlfriend has dark hair",
+          "options": [
+            "He's confused",
+            "His beer is dark",
+            "His girlfriend has dark hair"
+          ],
+          "itemId": "un-chum"
+        },
+        {
+          "id": "c2-u03-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "When is the cottage free?",
+          "french": "Le chalet est loué toute la semaine, mais il est libre la fin de semaine.",
+          "answer": "At the weekend",
+          "options": [
+            "On Monday",
+            "At the weekend",
+            "Never"
+          ],
+          "itemId": "la-fin-de-semaine",
+          "audio": "assets/audio/c2/u03/le_chalet_est_loue_toute_la_semaine_mais_il_est_libre_la_fin_de.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e30",
+          "type": "fillGap",
+          "prompt": "Mets ta tuque, il fait ___ dehors !",
+          "answer": "frette",
+          "options": [
+            "frette",
+            "doux",
+            "chaud"
+          ],
+          "itemId": "frette"
+        },
+        {
+          "id": "c2-u03-l1-e31",
+          "type": "buildSentence",
+          "english": "My boyfriend and I go shopping every Saturday. (use magasiner)",
+          "tiles": [
+            "magasiner",
+            "les",
+            "tous",
+            "chum",
+            "va",
+            "mon",
+            "samedis",
+            "moi",
+            "et",
+            "on"
+          ],
+          "answer": "Mon chum et moi, on va magasiner tous les samedis.",
+          "alsoCorrect": [
+            "Tous les samedis, mon chum et moi, on va magasiner."
+          ],
+          "itemId": "magasiner"
+        },
+        {
+          "id": "c2-u03-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mes voisines jase sur le balcon.",
+          "answer": "Mes voisines jasent sur le balcon.",
+          "options": [
+            "jasent",
+            "jases",
+            "jaser"
+          ],
+          "why": "Several neighbours: elles jasent. It sounds the same.",
+          "itemId": "jaser"
+        },
+        {
+          "id": "c2-u03-l1-e33",
+          "type": "fillGap",
+          "prompt": "J'ai de la ___ à comprendre ce papier.",
+          "answer": "misère",
+          "options": [
+            "panne",
+            "fin",
+            "misère"
+          ],
+          "itemId": "avoir-de-la-misere"
+        },
+        {
+          "id": "c2-u03-l1-e34",
+          "type": "translate",
+          "english": "Stop kidding me! (use niaiser)",
+          "answer": "Arrête de me niaiser !",
+          "itemId": "niaiser"
+        },
+        {
+          "id": "c2-u03-l1-e35",
+          "type": "buildSentence",
+          "english": "The corner shop is open all night at the weekend.",
+          "tiles": [
+            "le",
+            "toute",
+            "de",
+            "fin",
+            "nuit",
+            "ouvert",
+            "semaine",
+            "dépanneur",
+            "la",
+            "est",
+            "la"
+          ],
+          "answer": "Le dépanneur est ouvert toute la nuit la fin de semaine.",
+          "alsoCorrect": [
+            "La fin de semaine, le dépanneur est ouvert toute la nuit."
+          ],
+          "itemId": "un-depanneur"
+        },
+        {
+          "id": "c2-u03-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ton chars est mal garé.",
+          "answer": "Ton char est mal garé.",
+          "options": [
+            "chair",
+            "char",
+            "chère"
+          ],
+          "why": "One car: ton char.",
+          "itemId": "un-char"
+        },
+        {
+          "id": "c2-u03-l1-e37",
+          "type": "fillGap",
+          "prompt": "Présente-moi ton ___ : il est gentil ?",
+          "answer": "chum",
+          "options": [
+            "chum",
+            "dépanneur",
+            "char"
+          ],
+          "itemId": "un-chum"
+        },
+        {
+          "id": "c2-u03-l1-e38",
+          "type": "buildSentence",
+          "english": "It's fun here, there's always somebody to laugh with. (use quelqu'un avec qui)",
+          "tiles": [
+            "le",
+            "c'est",
+            "il",
+            "fun",
+            "avec",
+            "qui",
+            "y",
+            "rire",
+            "ici",
+            "a",
+            "quelqu'un",
+            "toujours"
+          ],
+          "answer": "C'est le fun ici, il y a toujours quelqu'un avec qui rire.",
+          "itemId": "cest-le-fun"
+        },
+        {
+          "id": "c2-u03-l1-e39",
+          "type": "translate",
+          "english": "What do you do at the weekend? (to a friend, use que)",
+          "answer": "Que fais-tu la fin de semaine ?",
+          "itemId": "la-fin-de-semaine"
+        },
+        {
+          "id": "c2-u03-l1-e40",
+          "type": "dictation",
+          "answer": "On a jasé dans son char.",
+          "itemId": "jaser",
+          "audio": "assets/audio/c2/u03/on_a_jase_dans_son_char.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il fait frette à matin !",
+          "itemId": "frette",
+          "audio": "assets/audio/c2/u03/il_fait_frette_a_matin.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e42",
+          "type": "sayIt",
+          "english": "We're going shopping tomorrow. (use on)",
+          "answer": "On va magasiner demain.",
+          "alsoCorrect": [
+            "Demain, on va magasiner."
+          ],
+          "itemId": "magasiner"
+        },
+        {
+          "id": "c2-u03-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu me niaises, là ?",
+          "itemId": "niaiser",
+          "audio": "assets/audio/c2/u03/tu_me_niaises_la.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e44",
+          "type": "sayIt",
+          "english": "My car has broken down.",
+          "answer": "Mon char est en panne.",
+          "itemId": "un-char"
+        },
+        {
+          "id": "c2-u03-l1-e45",
+          "type": "sayIt",
+          "english": "I have trouble sleeping.",
+          "answer": "J'ai de la misère à dormir.",
+          "itemId": "avoir-de-la-misere"
+        },
+        {
+          "id": "c2-u03-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le dépanneur ferme à minuit.",
+          "itemId": "un-depanneur",
+          "audio": "assets/audio/c2/u03/le_depanneur_ferme_a_minuit.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e47",
+          "type": "sayIt",
+          "english": "It's fun here!",
+          "answer": "C'est le fun, ici !",
+          "alsoCorrect": [
+            "C'est le fun ici !"
+          ],
+          "itemId": "cest-le-fun"
+        },
+        {
+          "id": "c2-u03-l1-e48",
+          "type": "sayIt",
+          "english": "Tell a friend in Montreal about your weekend: the shops, the cold, a good chat.",
+          "answer": "La fin de semaine, je suis allé… Il faisait… On a…",
+          "itemId": "la-fin-de-semaine"
+        },
+        {
+          "id": "c2-u03-l1-e49",
+          "type": "dictation",
+          "answer": "Mon chum adore l'hiver.",
+          "itemId": "un-chum",
+          "audio": "assets/audio/c2/u03/mon_chum_adore_lhiver.mp3"
+        },
+        {
+          "id": "c2-u03-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "In Paris, someone says \"J'ai vu un char dans la rue.\" What did they see?",
+          "answer": "A tank or a carnival float",
+          "options": [
+            "A cat",
+            "A car",
+            "A tank or a carnival float"
+          ],
+          "itemId": "un-char"
+        },
+        {
+          "id": "c2-u03-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Magasiner": "To go shopping",
+            "Jaser": "To chat",
+            "Un dépanneur": "A corner shop",
+            "La fin de semaine": "The weekend",
+            "C'est le fun !": "It's fun!",
+            "Niaiser": "To kid",
+            "Avoir de la misère": "To have trouble",
+            "Frette": "Freezing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u03-l2",
+      "title": "Seventy in Brussels, eighty in Lausanne",
+      "topic": "Belgium and Switzerland",
+      "outcome": "You can count, shop and say goodbye the Belgian and Swiss way.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "septante",
+          "type": "word",
+          "french": "Septante",
+          "english": "Seventy (Belgium, Switzerland)",
+          "pronunciation": "sep-TAHNT",
+          "audio": "assets/audio/c2/u03/septante.mp3",
+          "note": "Simpler than soixante-dix, and older too.",
+          "exampleFrench": "Mon père a septante ans.",
+          "exampleEnglish": "My father is seventy."
+        },
+        {
+          "id": "huitante",
+          "type": "word",
+          "french": "Huitante",
+          "english": "Eighty (parts of Switzerland)",
+          "pronunciation": "wee-TAHNT",
+          "audio": "assets/audio/c2/u03/huitante.mp3",
+          "note": "In Lausanne, for instance. In Geneva and in Belgium: quatre-vingts.",
+          "exampleFrench": "Ça fait huitante francs.",
+          "exampleEnglish": "That's eighty francs."
+        },
+        {
+          "id": "nonante",
+          "type": "word",
+          "french": "Nonante",
+          "english": "Ninety (Belgium, Switzerland)",
+          "pronunciation": "no-NAHNT",
+          "audio": "assets/audio/c2/u03/nonante.mp3",
+          "note": "Nonante-neuf, not quatre-vingt-dix-neuf. Thank you, Belgium!",
+          "exampleFrench": "Il reste nonante places.",
+          "exampleEnglish": "There are ninety seats left."
+        },
+        {
+          "id": "a-tantot",
+          "type": "phrase",
+          "french": "À tantôt !",
+          "english": "See you later!",
+          "pronunciation": "a tahn-TOH",
+          "audio": "assets/audio/c2/u03/a_tantot.mp3",
+          "note": "In Belgium and in Quebec: later today.",
+          "exampleFrench": "Je file, à tantôt !",
+          "exampleEnglish": "I'm off, see you later!"
+        },
+        {
+          "id": "une-drache",
+          "type": "word",
+          "french": "Une drache",
+          "english": "A downpour (Belgium)",
+          "pronunciation": "ewn DRASH",
+          "audio": "assets/audio/c2/u03/une_drache.mp3",
+          "note": "Il drache: it's pouring. A national speciality.",
+          "exampleFrench": "Quelle drache, ce matin !",
+          "exampleEnglish": "What a downpour this morning!"
+        },
+        {
+          "id": "un-essuie",
+          "type": "word",
+          "french": "Un essuie",
+          "english": "A towel (Belgium)",
+          "pronunciation": "uhn neh-SWEE",
+          "audio": "assets/audio/c2/u03/un_essuie.mp3",
+          "note": "From essuyer, to wipe. For your hands, a bath or the dishes.",
+          "exampleFrench": "L'essuie est encore mouillé.",
+          "exampleEnglish": "The towel is still wet."
+        },
+        {
+          "id": "sencoubler",
+          "type": "word",
+          "french": "S'encoubler",
+          "english": "To trip (Switzerland)",
+          "verb": "s'encoubler",
+          "pronunciation": "sahn-koo-BLAY",
+          "audio": "assets/audio/c2/u03/sencoubler.mp3",
+          "note": "In France: trébucher.",
+          "exampleFrench": "Il s'est encoublé dans le tapis.",
+          "exampleEnglish": "He tripped on the rug."
+        },
+        {
+          "id": "un-cornet",
+          "type": "word",
+          "french": "Un cornet",
+          "english": "A carrier bag (Switzerland)",
+          "pronunciation": "uhn kor-NEH",
+          "audio": "assets/audio/c2/u03/un_cornet.mp3",
+          "note": "In France, un cornet holds ice cream or chips.",
+          "exampleFrench": "Vous voulez un cornet ?",
+          "exampleEnglish": "Would you like a bag?"
+        },
+        {
+          "id": "ca-joue",
+          "type": "phrase",
+          "french": "Ça joue",
+          "english": "That's fine (Switzerland)",
+          "pronunciation": "sa ZHOO",
+          "audio": "assets/audio/c2/u03/ca_joue.mp3",
+          "note": "Ça joue ? Ça joue ! It works as a question and an answer.",
+          "exampleFrench": "Huit heures, ça joue ?",
+          "exampleEnglish": "Eight o'clock, is that fine?"
+        },
+        {
+          "id": "tout-de-bon",
+          "type": "phrase",
+          "french": "Tout de bon !",
+          "english": "All the best! (Switzerland)",
+          "pronunciation": "too duh BOHN",
+          "audio": "assets/audio/c2/u03/tout_de_bon.mp3",
+          "note": "Said when parting. Everything good, all at once.",
+          "exampleFrench": "Merci, et tout de bon !",
+          "exampleEnglish": "Thanks, and all the best!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u03-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Magasiner": "To go shopping",
+            "Un char": "A car",
+            "Frette": "Freezing",
+            "Jaser": "To chat",
+            "Un procédé": "A device",
+            "Une strophe": "A verse"
+          }
+        },
+        {
+          "id": "c2-u03-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Does he believe the news?",
+          "french": "Une piscine en plein centre-ville ? Gratuite ? Tu me niaises !",
+          "answer": "No, he thinks it's a joke",
+          "options": [
+            "No, he thinks it's a joke",
+            "Yes, completely",
+            "He didn't hear"
+          ],
+          "itemId": "niaiser",
+          "audio": "assets/audio/c2/u03/une_piscine_en_plein_centre_ville_gratuite_tu_me_niaises.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "J'ai de la misères à lire sans lunettes.",
+          "answer": "J'ai de la misère à lire sans lunettes.",
+          "options": [
+            "mystère",
+            "misère",
+            "misérable"
+          ],
+          "why": "A fixed phrase, singular: de la misère. It sounds the same.",
+          "itemId": "avoir-de-la-misere"
+        },
+        {
+          "id": "c2-u03-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: in Liège, the baker says \"Septante cents, s'il vous plaît.\" How much is it?",
+          "answer": "70 cents",
+          "options": [
+            "60 cents",
+            "7 euros",
+            "70 cents"
+          ],
+          "itemId": "septante"
+        },
+        {
+          "id": "c2-u03-l2-e5",
+          "type": "wordCard",
+          "itemId": "septante"
+        },
+        {
+          "id": "c2-u03-l2-e6",
+          "type": "shadowing",
+          "french": "Septante",
+          "itemId": "septante",
+          "audio": "assets/audio/c2/u03/septante.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e7",
+          "type": "wordCard",
+          "itemId": "huitante"
+        },
+        {
+          "id": "c2-u03-l2-e8",
+          "type": "wordCard",
+          "itemId": "nonante"
+        },
+        {
+          "id": "c2-u03-l2-e9",
+          "type": "shadowing",
+          "french": "Nonante",
+          "itemId": "nonante",
+          "audio": "assets/audio/c2/u03/nonante.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e10",
+          "type": "wordCard",
+          "itemId": "a-tantot"
+        },
+        {
+          "id": "c2-u03-l2-e11",
+          "type": "wordCard",
+          "itemId": "une-drache"
+        },
+        {
+          "id": "c2-u03-l2-e12",
+          "type": "shadowing",
+          "french": "Une drache",
+          "itemId": "une-drache",
+          "audio": "assets/audio/c2/u03/une_drache.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e13",
+          "type": "wordCard",
+          "itemId": "un-essuie"
+        },
+        {
+          "id": "c2-u03-l2-e14",
+          "type": "wordCard",
+          "itemId": "sencoubler"
+        },
+        {
+          "id": "c2-u03-l2-e15",
+          "type": "shadowing",
+          "french": "S'encoubler",
+          "itemId": "sencoubler",
+          "audio": "assets/audio/c2/u03/sencoubler.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-cornet"
+        },
+        {
+          "id": "c2-u03-l2-e17",
+          "type": "wordCard",
+          "itemId": "ca-joue"
+        },
+        {
+          "id": "c2-u03-l2-e18",
+          "type": "shadowing",
+          "french": "Ça joue",
+          "itemId": "ca-joue",
+          "audio": "assets/audio/c2/u03/ca_joue.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e19",
+          "type": "wordCard",
+          "itemId": "tout-de-bon"
+        },
+        {
+          "id": "c2-u03-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the weather like?",
+          "french": "N'oublie pas ton imperméable : il drache depuis ce matin, et ce n'est pas fini.",
+          "answer": "Pouring rain",
+          "options": [
+            "Sunshine",
+            "Snow",
+            "Pouring rain"
+          ],
+          "itemId": "une-drache",
+          "audio": "assets/audio/c2/u03/noublie_pas_ton_impermeable_il_drache_depuis_ce_matin_et_ce_nest_pas.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Septante": "Seventy",
+            "Huitante": "Eighty",
+            "Nonante": "Ninety",
+            "Un essuie": "A towel",
+            "Un cornet": "A carrier bag"
+          }
+        },
+        {
+          "id": "c2-u03-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"On se voit au bureau à trois heures, à tantôt !\" When will you meet?",
+          "answer": "Later today",
+          "options": [
+            "Later today",
+            "Next week",
+            "Never"
+          ],
+          "itemId": "a-tantot"
+        },
+        {
+          "id": "c2-u03-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What happened to the waiter?",
+          "french": "Le garçon s'est encoublé, et tous les verres ont volé !",
+          "answer": "He tripped",
+          "options": [
+            "He sang",
+            "He tripped",
+            "He resigned"
+          ],
+          "itemId": "sencoubler",
+          "audio": "assets/audio/c2/u03/le_garcon_sest_encouble_et_tous_les_verres_ont_vole.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "In a shop in Lausanne: \"Avec ou sans cornet ?\" What do you answer?",
+          "answer": "Sans, j'ai mon sac.",
+          "options": [
+            "Vanille, s'il vous plaît.",
+            "Sans, j'ai mon sac.",
+            "Avec des frites."
+          ],
+          "itemId": "un-cornet"
+        },
+        {
+          "id": "c2-u03-l2-e25",
+          "type": "match",
+          "prompt": "Match the number to how it's said.",
+          "pairs": {
+            "70": "septante",
+            "90": "nonante",
+            "80": "huitante",
+            "95": "nonante-cinq",
+            "77": "septante-sept"
+          },
+          "itemId": "nonante"
+        },
+        {
+          "id": "c2-u03-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Is the plan all right?",
+          "french": "On se retrouve devant la gare à midi, ça joue ? — Ça joue !",
+          "answer": "Yes, for both of them",
+          "options": [
+            "They don't know",
+            "No",
+            "Yes, for both of them"
+          ],
+          "itemId": "ca-joue",
+          "audio": "assets/audio/c2/u03/on_se_retrouve_devant_la_gare_a_midi_ca_joue_ca_joue.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Nonante",
+            "Septante",
+            "Huitante",
+            "À tantôt"
+          ],
+          "answer": "À tantôt",
+          "why": "The others are numbers.",
+          "itemId": "huitante"
+        },
+        {
+          "id": "c2-u03-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "In a Brussels hotel, you ask for \"un essuie\". What do you get?",
+          "answer": "A towel",
+          "options": [
+            "An egg",
+            "A towel",
+            "A bus ticket"
+          ],
+          "itemId": "un-essuie"
+        },
+        {
+          "id": "c2-u03-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the shopkeeper wish her?",
+          "french": "Voilà votre monnaie, Madame. Merci, au revoir, et tout de bon !",
+          "answer": "All the best",
+          "options": [
+            "A quick recovery",
+            "A safe flight",
+            "All the best"
+          ],
+          "itemId": "tout-de-bon",
+          "audio": "assets/audio/c2/u03/voila_votre_monnaie_madame_merci_au_revoir_et_tout_de_bon.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e30",
+          "type": "fillGap",
+          "prompt": "Soixante-neuf, ___, septante et un.",
+          "answer": "septante",
+          "options": [
+            "nonante",
+            "huitante",
+            "septante"
+          ],
+          "itemId": "septante"
+        },
+        {
+          "id": "c2-u03-l2-e31",
+          "type": "buildSentence",
+          "english": "Take an umbrella, there's going to be a downpour. (use on va avoir)",
+          "tiles": [
+            "parapluie",
+            "on",
+            "avoir",
+            "une",
+            "va",
+            "prends",
+            "drache",
+            "un"
+          ],
+          "answer": "Prends un parapluie, on va avoir une drache.",
+          "itemId": "une-drache"
+        },
+        {
+          "id": "c2-u03-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elle s'est encoublé dans l'escalier.",
+          "answer": "Elle s'est encoublée dans l'escalier.",
+          "options": [
+            "encoublés",
+            "encoublée",
+            "encoubler"
+          ],
+          "why": "Elle: encoublée, with -ée. It sounds the same.",
+          "itemId": "sencoubler"
+        },
+        {
+          "id": "c2-u03-l2-e33",
+          "type": "fillGap",
+          "prompt": "Je n'ai pas de sac, je peux avoir un ___ ?",
+          "answer": "cornet",
+          "options": [
+            "cornet",
+            "char",
+            "essuie"
+          ],
+          "itemId": "un-cornet"
+        },
+        {
+          "id": "c2-u03-l2-e34",
+          "type": "translate",
+          "english": "I'm off, see you later! (use filer)",
+          "answer": "Je file, à tantôt !",
+          "itemId": "a-tantot"
+        },
+        {
+          "id": "c2-u03-l2-e35",
+          "type": "buildSentence",
+          "english": "My grandmother is ninety and still rides a bike. (use fait encore)",
+          "tiles": [
+            "ma",
+            "fait",
+            "nonante",
+            "encore",
+            "a",
+            "vélo",
+            "ans",
+            "et",
+            "du",
+            "grand-mère"
+          ],
+          "answer": "Ma grand-mère a nonante ans et fait encore du vélo.",
+          "itemId": "nonante"
+        },
+        {
+          "id": "c2-u03-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les essuie sont dans l'armoire.",
+          "answer": "Les essuies sont dans l'armoire.",
+          "options": [
+            "essuyé",
+            "essuies",
+            "essuyer"
+          ],
+          "why": "Several: les essuies. It sounds the same.",
+          "itemId": "un-essuie"
+        },
+        {
+          "id": "c2-u03-l2-e37",
+          "type": "fillGap",
+          "prompt": "Demain, neuf heures, ça ___ pour toi ?",
+          "answer": "joue",
+          "options": [
+            "file",
+            "drache",
+            "joue"
+          ],
+          "itemId": "ca-joue"
+        },
+        {
+          "id": "c2-u03-l2-e38",
+          "type": "buildSentence",
+          "english": "Eighty francs for a pizza? That's expensive!",
+          "tiles": [
+            "huitante",
+            "pizza",
+            "une",
+            "cher",
+            "c'est",
+            "pour",
+            "francs"
+          ],
+          "answer": "Huitante francs pour une pizza ? C'est cher !",
+          "itemId": "huitante"
+        },
+        {
+          "id": "c2-u03-l2-e39",
+          "type": "translate",
+          "english": "Thanks, and all the best!",
+          "answer": "Merci, et tout de bon !",
+          "alsoCorrect": [
+            "Merci et tout de bon !"
+          ],
+          "itemId": "tout-de-bon"
+        },
+        {
+          "id": "c2-u03-l2-e40",
+          "type": "dictation",
+          "answer": "Il reste nonante places.",
+          "itemId": "nonante",
+          "audio": "assets/audio/c2/u03/il_reste_nonante_places.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quelle drache, ce matin !",
+          "itemId": "une-drache",
+          "audio": "assets/audio/c2/u03/quelle_drache_ce_matin.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e42",
+          "type": "sayIt",
+          "english": "My father is seventy. (in Belgium)",
+          "answer": "Mon père a septante ans.",
+          "itemId": "septante"
+        },
+        {
+          "id": "c2-u03-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je me suis encoublé dans le tapis.",
+          "itemId": "sencoubler",
+          "audio": "assets/audio/c2/u03/je_me_suis_encouble_dans_le_tapis.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e44",
+          "type": "sayIt",
+          "english": "The towel is still wet.",
+          "answer": "L'essuie est encore mouillé.",
+          "itemId": "un-essuie"
+        },
+        {
+          "id": "c2-u03-l2-e45",
+          "type": "sayIt",
+          "english": "Eight o'clock, is that fine? (in Switzerland)",
+          "answer": "Huit heures, ça joue ?",
+          "alsoCorrect": [
+            "Ça joue, huit heures ?"
+          ],
+          "itemId": "ca-joue"
+        },
+        {
+          "id": "c2-u03-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ça fait huitante francs, avec le cornet.",
+          "itemId": "huitante",
+          "audio": "assets/audio/c2/u03/ca_fait_huitante_francs_avec_le_cornet.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e47",
+          "type": "sayIt",
+          "english": "See you later!",
+          "answer": "À tantôt !",
+          "itemId": "a-tantot"
+        },
+        {
+          "id": "c2-u03-l2-e48",
+          "type": "sayIt",
+          "english": "You're leaving a shop in Lausanne: pay eighty francs, refuse the bag, say goodbye.",
+          "answer": "Voici… Sans…, merci. Et…",
+          "itemId": "tout-de-bon"
+        },
+        {
+          "id": "c2-u03-l2-e49",
+          "type": "dictation",
+          "answer": "Septante-cinq francs, ça joue ?",
+          "itemId": "ca-joue",
+          "audio": "assets/audio/c2/u03/septante_cinq_francs_ca_joue.mp3"
+        },
+        {
+          "id": "c2-u03-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "In Paris, how do you say \"nonante-deux\"?",
+          "answer": "Quatre-vingt-douze",
+          "options": [
+            "Soixante-douze",
+            "Quatre-vingt-deux",
+            "Quatre-vingt-douze"
+          ],
+          "itemId": "nonante"
+        },
+        {
+          "id": "c2-u03-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Septante": "Seventy",
+            "Nonante": "Ninety",
+            "À tantôt !": "See you later!",
+            "Une drache": "A downpour",
+            "S'encoubler": "To trip",
+            "Un cornet": "A carrier bag",
+            "Ça joue": "That's fine",
+            "Tout de bon !": "All the best!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u03-l3",
+      "title": "Words with sunshine in them",
+      "topic": "The south of France",
+      "outcome": "You can enjoy the words of Marseille and Toulouse.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-chocolatine",
+          "type": "word",
+          "french": "Une chocolatine",
+          "english": "A chocolate pastry (south-west)",
+          "pronunciation": "ewn sho-ko-la-TEEN",
+          "audio": "assets/audio/c2/u03/une_chocolatine.mp3",
+          "note": "Un pain au chocolat elsewhere. Families have fallen out over it.",
+          "exampleFrench": "Deux chocolatines, s'il vous plaît !",
+          "exampleEnglish": "Two chocolate pastries, please!"
+        },
+        {
+          "id": "le-cagnard",
+          "type": "word",
+          "french": "Le cagnard",
+          "english": "The blazing sun (south)",
+          "pronunciation": "luh ka-NYAR",
+          "audio": "assets/audio/c2/u03/le_cagnard.mp3",
+          "note": "En plein cagnard: right under it, without a hat.",
+          "exampleFrench": "Reste pas en plein cagnard !",
+          "exampleEnglish": "Don't stay in the blazing sun!"
+        },
+        {
+          "id": "fada",
+          "type": "word",
+          "french": "Fada",
+          "english": "Crazy (Provence)",
+          "pronunciation": "fa-DA",
+          "audio": "assets/audio/c2/u03/fada.mp3",
+          "note": "Once, someone touched by the fairies. Tender or not, it depends on the voice.",
+          "exampleFrench": "Il est fada, ce garçon !",
+          "exampleEnglish": "That boy is crazy!"
+        },
+        {
+          "id": "peuchere",
+          "type": "word",
+          "french": "Peuchère !",
+          "english": "Poor thing! (Provence)",
+          "pronunciation": "puh-SHEHR",
+          "audio": "assets/audio/c2/u03/peuchere.mp3",
+          "note": "Pity, tenderness, or a little irony.",
+          "exampleFrench": "Peuchère, il est tout trempé !",
+          "exampleEnglish": "Poor thing, he's soaked!"
+        },
+        {
+          "id": "degun",
+          "type": "word",
+          "french": "Dégun",
+          "english": "Nobody (Marseille)",
+          "pronunciation": "day-GUHN",
+          "audio": "assets/audio/c2/u03/degun.mp3",
+          "note": "On craint dégun: we fear nobody, the motto of Marseille's football fans.",
+          "exampleFrench": "Il y a dégun dans la rue.",
+          "exampleEnglish": "There's nobody in the street."
+        },
+        {
+          "id": "un-pitchoun",
+          "type": "word",
+          "french": "Un pitchoun",
+          "english": "A little one / A kid (south)",
+          "pronunciation": "uhn peet-CHOON",
+          "audio": "assets/audio/c2/u03/un_pitchoun.mp3",
+          "note": "For a girl: une pitchoune.",
+          "exampleFrench": "Le pitchoun dort déjà.",
+          "exampleEnglish": "The little one is already asleep."
+        },
+        {
+          "id": "une-poche",
+          "type": "word",
+          "french": "Une poche",
+          "english": "A bag (south-west) / A pocket",
+          "pronunciation": "ewn POSH",
+          "audio": "assets/audio/c2/u03/une_poche.mp3",
+          "note": "Everywhere: a pocket. In Bordeaux and Toulouse: a carrier bag too.",
+          "exampleFrench": "Je vous mets une poche ?",
+          "exampleEnglish": "Shall I give you a bag?"
+        },
+        {
+          "id": "peguer",
+          "type": "word",
+          "french": "Péguer",
+          "english": "To be sticky (south)",
+          "verb": "péguer",
+          "pronunciation": "pay-GAY",
+          "audio": "assets/audio/c2/u03/peguer.mp3",
+          "note": "From an old word for glue. In the north: coller.",
+          "exampleFrench": "La table pègue !",
+          "exampleEnglish": "The table is sticky!"
+        },
+        {
+          "id": "un-accent-chantant",
+          "type": "phrase",
+          "french": "Un accent chantant",
+          "english": "A singing accent",
+          "pronunciation": "uhn nak-sahn shahn-TAHN",
+          "audio": "assets/audio/c2/u03/un_accent_chantant.mp3",
+          "note": "In the south, you hear the e at the end of words.",
+          "exampleFrench": "J'adore son accent chantant.",
+          "exampleEnglish": "I love his singing accent."
+        },
+        {
+          "id": "un-patois",
+          "type": "word",
+          "french": "Un patois",
+          "english": "A local dialect",
+          "pronunciation": "uhn pa-TWA",
+          "audio": "assets/audio/c2/u03/un_patois.mp3",
+          "note": "Often said with scorn. Breton, Occitan or Basque are languages, langues régionales.",
+          "exampleFrench": "Mon grand-père parlait patois.",
+          "exampleEnglish": "My grandfather spoke the local dialect."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u03-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Septante": "Seventy",
+            "Une drache": "A downpour",
+            "Un essuie": "A towel",
+            "Un dépanneur": "A corner shop",
+            "Un auditoire": "An audience",
+            "L'ironie": "Irony"
+          }
+        },
+        {
+          "id": "c2-u03-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the customer nearly do?",
+          "french": "Attention à la marche, Madame ! Vous avez failli vous encoubler.",
+          "answer": "Trip",
+          "options": [
+            "Trip",
+            "Forget her bag",
+            "Pay twice"
+          ],
+          "itemId": "sencoubler",
+          "audio": "assets/audio/c2/u03/attention_a_la_marche_madame_vous_avez_failli_vous_encoubler.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e3",
+          "type": "fillGap",
+          "prompt": "Ça fait ___ francs : quatre-vingts, pour vous, les Français !",
+          "answer": "huitante",
+          "options": [
+            "huitante",
+            "septante",
+            "nonante"
+          ],
+          "itemId": "huitante"
+        },
+        {
+          "id": "c2-u03-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: in Toulouse, a child asks for \"une chocolatine\". What does he want?",
+          "answer": "Un pain au chocolat",
+          "options": [
+            "Une poupée",
+            "Un pain au chocolat",
+            "Une boisson chaude"
+          ],
+          "itemId": "une-chocolatine"
+        },
+        {
+          "id": "c2-u03-l3-e5",
+          "type": "wordCard",
+          "itemId": "une-chocolatine"
+        },
+        {
+          "id": "c2-u03-l3-e6",
+          "type": "shadowing",
+          "french": "Une chocolatine",
+          "itemId": "une-chocolatine",
+          "audio": "assets/audio/c2/u03/une_chocolatine.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e7",
+          "type": "wordCard",
+          "itemId": "le-cagnard"
+        },
+        {
+          "id": "c2-u03-l3-e8",
+          "type": "wordCard",
+          "itemId": "fada"
+        },
+        {
+          "id": "c2-u03-l3-e9",
+          "type": "shadowing",
+          "french": "Fada",
+          "itemId": "fada",
+          "audio": "assets/audio/c2/u03/fada.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e10",
+          "type": "wordCard",
+          "itemId": "peuchere"
+        },
+        {
+          "id": "c2-u03-l3-e11",
+          "type": "wordCard",
+          "itemId": "degun"
+        },
+        {
+          "id": "c2-u03-l3-e12",
+          "type": "shadowing",
+          "french": "Dégun",
+          "itemId": "degun",
+          "audio": "assets/audio/c2/u03/degun.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e13",
+          "type": "wordCard",
+          "itemId": "un-pitchoun"
+        },
+        {
+          "id": "c2-u03-l3-e14",
+          "type": "wordCard",
+          "itemId": "une-poche"
+        },
+        {
+          "id": "c2-u03-l3-e15",
+          "type": "shadowing",
+          "french": "Une poche",
+          "itemId": "une-poche",
+          "audio": "assets/audio/c2/u03/une_poche.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e16",
+          "type": "wordCard",
+          "itemId": "peguer"
+        },
+        {
+          "id": "c2-u03-l3-e17",
+          "type": "wordCard",
+          "itemId": "un-accent-chantant"
+        },
+        {
+          "id": "c2-u03-l3-e18",
+          "type": "shadowing",
+          "french": "Un accent chantant",
+          "itemId": "un-accent-chantant",
+          "audio": "assets/audio/c2/u03/un_accent_chantant.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e19",
+          "type": "wordCard",
+          "itemId": "un-patois"
+        },
+        {
+          "id": "c2-u03-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why is she worried about the baby?",
+          "french": "Il est midi, on est en plein cagnard, et le petit n'a pas de chapeau !",
+          "answer": "The sun is too strong",
+          "options": [
+            "It's late",
+            "It's raining",
+            "The sun is too strong"
+          ],
+          "itemId": "le-cagnard",
+          "audio": "assets/audio/c2/u03/il_est_midi_on_est_en_plein_cagnard_et_le_petit_na_pas_de_chapeau.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une chocolatine": "A chocolate pastry",
+            "Fada": "Crazy",
+            "Dégun": "Nobody",
+            "Un pitchoun": "A little one",
+            "Péguer": "To be sticky"
+          }
+        },
+        {
+          "id": "c2-u03-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Peuchère, elle a perdu son chien.\" What does the speaker feel?",
+          "answer": "Pity",
+          "options": [
+            "Joy",
+            "Anger",
+            "Pity"
+          ],
+          "itemId": "peuchere"
+        },
+        {
+          "id": "c2-u03-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who was at the match?",
+          "french": "Avec cette chaleur, au stade, il y avait dégun. Même pas l'arbitre !",
+          "answer": "Nobody",
+          "options": [
+            "Nobody",
+            "Only the referee",
+            "Everybody"
+          ],
+          "itemId": "degun",
+          "audio": "assets/audio/c2/u03/avec_cette_chaleur_au_stade_il_y_avait_degun_meme_pas_larbitre.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "In a shop in Bordeaux: \"Je vous mets une poche ?\" What are you offered?",
+          "answer": "A bag",
+          "options": [
+            "A pocket",
+            "A discount",
+            "A bag"
+          ],
+          "itemId": "une-poche"
+        },
+        {
+          "id": "c2-u03-l3-e25",
+          "type": "match",
+          "prompt": "Match the south to the rest of France.",
+          "pairs": {
+            "Le pitchoun": "le petit",
+            "Fada": "fou",
+            "Péguer": "coller",
+            "Le cagnard": "le soleil"
+          },
+          "itemId": "un-pitchoun"
+        },
+        {
+          "id": "c2-u03-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why must they clean the table?",
+          "french": "Les enfants ont mangé du miel, et maintenant tout pègue !",
+          "answer": "It's sticky",
+          "options": [
+            "It's sticky",
+            "It's broken",
+            "It's cold"
+          ],
+          "itemId": "peguer",
+          "audio": "assets/audio/c2/u03/les_enfants_ont_mange_du_miel_et_maintenant_tout_pegue.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Prudent",
+            "Fada",
+            "Raisonnable",
+            "Sage"
+          ],
+          "answer": "Fada",
+          "why": "The others keep their heads.",
+          "itemId": "fada"
+        },
+        {
+          "id": "c2-u03-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Il chante quand il parle\", people say of a man from Marseille. What does he have?",
+          "answer": "Un accent chantant",
+          "options": [
+            "Une chocolatine",
+            "Un beau char",
+            "Un accent chantant"
+          ],
+          "itemId": "un-accent-chantant"
+        },
+        {
+          "id": "c2-u03-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "How was the word used?",
+          "french": "À l'école, on punissait mon arrière-grand-père quand il parlait « patois ». C'était de l'occitan !",
+          "answer": "For a language people looked down on",
+          "options": [
+            "For a language people looked down on",
+            "For a song",
+            "For a game"
+          ],
+          "itemId": "un-patois",
+          "audio": "assets/audio/c2/u03/a_lecole_on_punissait_mon_arriere_grand_pere_quand_il_parlait_patois.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e30",
+          "type": "fillGap",
+          "prompt": "Il se baigne en décembre : il est ___ !",
+          "answer": "fada",
+          "options": [
+            "fada",
+            "chantant",
+            "dégun"
+          ],
+          "itemId": "fada"
+        },
+        {
+          "id": "c2-u03-l3-e31",
+          "type": "buildSentence",
+          "english": "The little one ate three chocolate pastries before lunch.",
+          "tiles": [
+            "avant",
+            "trois",
+            "a",
+            "chocolatines",
+            "mangé",
+            "pitchoun",
+            "déjeuner",
+            "le",
+            "le"
+          ],
+          "answer": "Le pitchoun a mangé trois chocolatines avant le déjeuner.",
+          "alsoCorrect": [
+            "Avant le déjeuner, le pitchoun a mangé trois chocolatines."
+          ],
+          "itemId": "un-pitchoun"
+        },
+        {
+          "id": "c2-u03-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Mes doigts pègue à cause du miel.",
+          "answer": "Mes doigts pèguent à cause du miel.",
+          "options": [
+            "péguer",
+            "pègues",
+            "pèguent"
+          ],
+          "why": "Several fingers: ils pèguent. It sounds the same.",
+          "itemId": "peguer"
+        },
+        {
+          "id": "c2-u03-l3-e33",
+          "type": "fillGap",
+          "prompt": "___, il a encore raté son bus !",
+          "answer": "Peuchère",
+          "options": [
+            "Pitchoun",
+            "Dégun",
+            "Peuchère"
+          ],
+          "itemId": "peuchere"
+        },
+        {
+          "id": "c2-u03-l3-e34",
+          "type": "translate",
+          "english": "There's nobody in the street. (in Marseille)",
+          "answer": "Il y a dégun dans la rue.",
+          "alsoCorrect": [
+            "Dans la rue, il y a dégun."
+          ],
+          "itemId": "degun"
+        },
+        {
+          "id": "c2-u03-l3-e35",
+          "type": "buildSentence",
+          "english": "She has lost everything except her singing accent.",
+          "tiles": [
+            "a",
+            "sauf",
+            "chantant",
+            "perdu",
+            "tout",
+            "son",
+            "accent",
+            "elle"
+          ],
+          "answer": "Elle a tout perdu, sauf son accent chantant.",
+          "itemId": "un-accent-chantant"
+        },
+        {
+          "id": "c2-u03-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Deux chocolatine et un café, merci.",
+          "answer": "Deux chocolatines et un café, merci.",
+          "options": [
+            "chocolatier",
+            "chocolatines",
+            "chocolat"
+          ],
+          "why": "Two: chocolatines. It sounds the same.",
+          "itemId": "une-chocolatine"
+        },
+        {
+          "id": "c2-u03-l3-e37",
+          "type": "fillGap",
+          "prompt": "On ne court pas en plein ___ : attends ce soir.",
+          "answer": "cagnard",
+          "options": [
+            "patois",
+            "cagnard",
+            "accent"
+          ],
+          "itemId": "le-cagnard"
+        },
+        {
+          "id": "c2-u03-l3-e38",
+          "type": "buildSentence",
+          "english": "This local dialect is in fact a language with its own poets. (use en fait)",
+          "tiles": [
+            "en",
+            "avec",
+            "langue",
+            "propres",
+            "est",
+            "ce",
+            "poètes",
+            "ses",
+            "fait",
+            "patois",
+            "une"
+          ],
+          "answer": "Ce patois est en fait une langue avec ses propres poètes.",
+          "alsoCorrect": [
+            "En fait, ce patois est une langue avec ses propres poètes."
+          ],
+          "itemId": "un-patois"
+        },
+        {
+          "id": "c2-u03-l3-e39",
+          "type": "translate",
+          "english": "Shall I give you a bag? (use vous mets)",
+          "answer": "Je vous mets une poche ?",
+          "itemId": "une-poche"
+        },
+        {
+          "id": "c2-u03-l3-e40",
+          "type": "dictation",
+          "answer": "Le pitchoun joue en plein cagnard.",
+          "itemId": "le-cagnard",
+          "audio": "assets/audio/c2/u03/le_pitchoun_joue_en_plein_cagnard.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Peuchère, il est tout trempé !",
+          "itemId": "peuchere",
+          "audio": "assets/audio/c2/u03/peuchere_il_est_tout_trempe.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e42",
+          "type": "sayIt",
+          "english": "Two chocolate pastries, please!",
+          "answer": "Deux chocolatines, s'il vous plaît !",
+          "itemId": "une-chocolatine"
+        },
+        {
+          "id": "c2-u03-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On craint dégun !",
+          "itemId": "degun",
+          "audio": "assets/audio/c2/u03/on_craint_degun.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e44",
+          "type": "sayIt",
+          "english": "That boy is crazy!",
+          "answer": "Il est fada, ce garçon !",
+          "alsoCorrect": [
+            "Ce garçon est fada !"
+          ],
+          "itemId": "fada"
+        },
+        {
+          "id": "c2-u03-l3-e45",
+          "type": "sayIt",
+          "english": "I love his singing accent.",
+          "answer": "J'adore son accent chantant.",
+          "itemId": "un-accent-chantant"
+        },
+        {
+          "id": "c2-u03-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La table pègue, passe-moi une éponge.",
+          "itemId": "peguer",
+          "audio": "assets/audio/c2/u03/la_table_pegue_passe_moi_une_eponge.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e47",
+          "type": "sayIt",
+          "english": "The little one is already asleep.",
+          "answer": "Le pitchoun dort déjà.",
+          "itemId": "un-pitchoun"
+        },
+        {
+          "id": "c2-u03-l3-e48",
+          "type": "sayIt",
+          "english": "You're at a bakery in Toulouse: order, ask for a bag, complain about the sun.",
+          "answer": "Bonjour ! Deux…, dans une… Et ce…, dehors !",
+          "itemId": "une-poche"
+        },
+        {
+          "id": "c2-u03-l3-e49",
+          "type": "dictation",
+          "answer": "Il parlait patois avec sa mère.",
+          "itemId": "un-patois",
+          "audio": "assets/audio/c2/u03/il_parlait_patois_avec_sa_mere.mp3"
+        },
+        {
+          "id": "c2-u03-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "In Paris, you ask for \"une poche\" at the till. The cashier looks at you strangely. What did she hear?",
+          "answer": "A pocket",
+          "options": [
+            "A pocket",
+            "A bag",
+            "A coin"
+          ],
+          "itemId": "une-poche"
+        },
+        {
+          "id": "c2-u03-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une chocolatine": "A chocolate pastry",
+            "Le cagnard": "The blazing sun",
+            "Peuchère !": "Poor thing!",
+            "Dégun": "Nobody",
+            "Une poche": "A bag, a pocket",
+            "Péguer": "To be sticky",
+            "Un accent chantant": "A singing accent",
+            "Un patois": "A local dialect"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u03-l4",
+      "title": "From Abidjan to Kinshasa",
+      "topic": "West and Central Africa",
+      "outcome": "You can recognise well-loved words from African French.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "senjailler",
+          "type": "word",
+          "french": "S'enjailler",
+          "english": "To have a great time (Ivory Coast)",
+          "verb": "s'enjailler",
+          "pronunciation": "sahn-zha-YAY",
+          "audio": "assets/audio/c2/u03/senjailler.mp3",
+          "note": "Born in Abidjan, now in French dictionaries and in Paris clubs.",
+          "exampleFrench": "On s'est enjaillés toute la nuit !",
+          "exampleEnglish": "We had a great time all night!"
+        },
+        {
+          "id": "un-maquis",
+          "type": "word",
+          "french": "Un maquis",
+          "english": "An open-air restaurant (Ivory Coast)",
+          "pronunciation": "uhn ma-KEE",
+          "audio": "assets/audio/c2/u03/un_maquis.mp3",
+          "note": "In France: wild bush, and the wartime Resistance that hid in it.",
+          "exampleFrench": "On mange au maquis ce soir.",
+          "exampleEnglish": "We're eating at the maquis tonight."
+        },
+        {
+          "id": "ambiancer",
+          "type": "word",
+          "french": "Ambiancer",
+          "english": "To liven up",
+          "verb": "ambiancer",
+          "pronunciation": "ahm-byahn-SAY",
+          "audio": "assets/audio/c2/u03/ambiancer.mp3",
+          "note": "From ambiance. Un ambianceur makes the party.",
+          "exampleFrench": "Il sait ambiancer une salle.",
+          "exampleEnglish": "He knows how to liven up a room."
+        },
+        {
+          "id": "une-essencerie",
+          "type": "word",
+          "french": "Une essencerie",
+          "english": "A petrol station (Senegal)",
+          "pronunciation": "ewn eh-sahnss-REE",
+          "audio": "assets/audio/c2/u03/une_essencerie.mp3",
+          "note": "Logical: boulanger, boulangerie; essence, essencerie.",
+          "exampleFrench": "Tourne après l'essencerie.",
+          "exampleEnglish": "Turn after the petrol station."
+        },
+        {
+          "id": "la-teranga",
+          "type": "word",
+          "french": "La teranga",
+          "english": "Hospitality (Senegal)",
+          "pronunciation": "la tay-RAHN-ga",
+          "audio": "assets/audio/c2/u03/la_teranga.mp3",
+          "note": "A Wolof word, and the pride of a country. The footballers are les Lions de la Teranga.",
+          "exampleFrench": "La teranga n'est pas une légende.",
+          "exampleEnglish": "Senegalese hospitality is no legend."
+        },
+        {
+          "id": "un-griot",
+          "type": "word",
+          "french": "Un griot",
+          "english": "A storyteller and keeper of memory",
+          "pronunciation": "uhn gree-YOH",
+          "audio": "assets/audio/c2/u03/un_griot.mp3",
+          "note": "Une griotte for a woman. Families of poets and musicians.",
+          "exampleFrench": "Le griot connaît l'histoire de ma famille.",
+          "exampleEnglish": "The griot knows my family's story."
+        },
+        {
+          "id": "yako",
+          "type": "word",
+          "french": "Yako !",
+          "english": "I'm sorry for you! (Ivory Coast)",
+          "pronunciation": "ya-KOH",
+          "audio": "assets/audio/c2/u03/yako.mp3",
+          "note": "From Baoulé. For an illness, a loss, or a bumped knee.",
+          "exampleFrench": "Yako, ça va passer.",
+          "exampleEnglish": "I'm sorry, it'll pass."
+        },
+        {
+          "id": "on-est-ensemble",
+          "type": "phrase",
+          "french": "On est ensemble !",
+          "english": "We're in this together!",
+          "pronunciation": "ohn neh tahn-SAHNBL",
+          "audio": "assets/audio/c2/u03/on_est_ensemble.mp3",
+          "note": "A warm goodbye, from Dakar to Yaoundé.",
+          "exampleFrench": "Merci, mon frère, on est ensemble !",
+          "exampleEnglish": "Thanks, brother, we're in this together!"
+        },
+        {
+          "id": "la-sape",
+          "type": "word",
+          "french": "La sape",
+          "english": "The art of dressing well (Congo)",
+          "pronunciation": "la SAP",
+          "audio": "assets/audio/c2/u03/la_sape.mp3",
+          "note": "From les sapes, clothes. Un sapeur: in Paris, a firefighter; in Brazzaville, a dandy!",
+          "exampleFrench": "À Brazzaville, la sape est un art.",
+          "exampleEnglish": "In Brazzaville, dressing well is an art."
+        },
+        {
+          "id": "un-taxi-brousse",
+          "type": "phrase",
+          "french": "Un taxi-brousse",
+          "english": "A bush taxi",
+          "pronunciation": "uhn tak-see BROOSS",
+          "audio": "assets/audio/c2/u03/un_taxi_brousse.mp3",
+          "note": "It leaves when it's full. La brousse: the bush.",
+          "exampleFrench": "Le taxi-brousse part quand il est plein.",
+          "exampleEnglish": "The bush taxi leaves when it's full."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u03-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Fada": "Crazy",
+            "Péguer": "To be sticky",
+            "Un pitchoun": "A little one",
+            "Dégun": "Nobody",
+            "Nonante": "Ninety",
+            "Un cornet": "A carrier bag"
+          }
+        },
+        {
+          "id": "c2-u03-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the old lady think of the boy?",
+          "french": "Peuchère, si petit, et déjà avec un cartable plus gros que lui !",
+          "answer": "She feels sorry for him",
+          "options": [
+            "She's angry",
+            "She's afraid",
+            "She feels sorry for him"
+          ],
+          "itemId": "peuchere",
+          "audio": "assets/audio/c2/u03/peuchere_si_petit_et_deja_avec_un_cartable_plus_gros_que_lui.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Ces patoit se perdent peu à peu.",
+          "answer": "Ces patois se perdent peu à peu.",
+          "options": [
+            "pâtes",
+            "patois",
+            "pattes"
+          ],
+          "why": "Un patois, des patois: always with s. It sounds the same.",
+          "itemId": "un-patois"
+        },
+        {
+          "id": "c2-u03-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"On s'est enjaillés au mariage, on a dansé jusqu'à six heures !\" How was it?",
+          "answer": "Une fête formidable",
+          "options": [
+            "Une fête formidable",
+            "Une soirée triste",
+            "Une dispute"
+          ],
+          "itemId": "senjailler"
+        },
+        {
+          "id": "c2-u03-l4-e5",
+          "type": "wordCard",
+          "itemId": "senjailler"
+        },
+        {
+          "id": "c2-u03-l4-e6",
+          "type": "shadowing",
+          "french": "S'enjailler",
+          "itemId": "senjailler",
+          "audio": "assets/audio/c2/u03/senjailler.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-maquis"
+        },
+        {
+          "id": "c2-u03-l4-e8",
+          "type": "wordCard",
+          "itemId": "ambiancer"
+        },
+        {
+          "id": "c2-u03-l4-e9",
+          "type": "shadowing",
+          "french": "Ambiancer",
+          "itemId": "ambiancer",
+          "audio": "assets/audio/c2/u03/ambiancer.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e10",
+          "type": "wordCard",
+          "itemId": "une-essencerie"
+        },
+        {
+          "id": "c2-u03-l4-e11",
+          "type": "wordCard",
+          "itemId": "la-teranga"
+        },
+        {
+          "id": "c2-u03-l4-e12",
+          "type": "shadowing",
+          "french": "La teranga",
+          "itemId": "la-teranga",
+          "audio": "assets/audio/c2/u03/la_teranga.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-griot"
+        },
+        {
+          "id": "c2-u03-l4-e14",
+          "type": "wordCard",
+          "itemId": "yako"
+        },
+        {
+          "id": "c2-u03-l4-e15",
+          "type": "shadowing",
+          "french": "Yako !",
+          "itemId": "yako",
+          "audio": "assets/audio/c2/u03/yako.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e16",
+          "type": "wordCard",
+          "itemId": "on-est-ensemble"
+        },
+        {
+          "id": "c2-u03-l4-e17",
+          "type": "wordCard",
+          "itemId": "la-sape"
+        },
+        {
+          "id": "c2-u03-l4-e18",
+          "type": "shadowing",
+          "french": "La sape",
+          "itemId": "la-sape",
+          "audio": "assets/audio/c2/u03/la_sape.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e19",
+          "type": "wordCard",
+          "itemId": "un-taxi-brousse"
+        },
+        {
+          "id": "c2-u03-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Where are they having dinner?",
+          "french": "Allons au maquis ! Le poisson braisé y est délicieux, et on mange dehors, en musique.",
+          "answer": "In an open-air restaurant",
+          "options": [
+            "In a forest",
+            "In an open-air restaurant",
+            "At home"
+          ],
+          "itemId": "un-maquis",
+          "audio": "assets/audio/c2/u03/allons_au_maquis_le_poisson_braise_y_est_delicieux_et_on_mange_dehors.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "S'enjailler": "To have a great time",
+            "Ambiancer": "To liven up",
+            "Une essencerie": "A petrol station",
+            "La teranga": "Senegalese hospitality",
+            "Un griot": "A keeper of memory"
+          }
+        },
+        {
+          "id": "c2-u03-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You've just hurt your foot. Your Ivorian friend says \"Yako !\" What does she mean?",
+          "answer": "I'm sorry for you",
+          "options": [
+            "I'm sorry for you",
+            "Hurry up",
+            "Well done"
+          ],
+          "itemId": "yako"
+        },
+        {
+          "id": "c2-u03-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why do they stop?",
+          "french": "On n'a presque plus de carburant. Arrête-toi à la prochaine essencerie.",
+          "answer": "To fill up",
+          "options": [
+            "To sleep",
+            "To fill up",
+            "To eat"
+          ],
+          "itemId": "une-essencerie",
+          "audio": "assets/audio/c2/u03/on_na_presque_plus_de_carburant_arrete_toi_a_la_prochaine_essencerie.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "In Dakar, a stranger invites you to share his family's lunch. What is it an example of?",
+          "answer": "La teranga",
+          "options": [
+            "La teranga",
+            "La sape",
+            "Un maquis"
+          ],
+          "itemId": "la-teranga"
+        },
+        {
+          "id": "c2-u03-l4-e25",
+          "type": "match",
+          "prompt": "Match the word to the place where it's best known.",
+          "pairs": {
+            "La sape": "le Congo",
+            "La teranga": "le Sénégal",
+            "Yako": "la Côte d'Ivoire"
+          },
+          "itemId": "la-sape"
+        },
+        {
+          "id": "c2-u03-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "When will the taxi leave?",
+          "french": "Il manque encore deux passagers. Le taxi-brousse partira quand il sera plein.",
+          "answer": "When it's full",
+          "options": [
+            "It has left",
+            "When it's full",
+            "At noon"
+          ],
+          "itemId": "un-taxi-brousse",
+          "audio": "assets/audio/c2/u03/il_manque_encore_deux_passagers_le_taxi_brousse_partira_quand_il_sera.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Ambiancer",
+            "S'enjailler",
+            "Danser",
+            "Un griot"
+          ],
+          "answer": "Un griot",
+          "why": "The others are things you do at a party.",
+          "itemId": "ambiancer"
+        },
+        {
+          "id": "c2-u03-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "He sings your ancestors' names at your wedding, back to the tenth generation. Who is he?",
+          "answer": "Un griot",
+          "options": [
+            "Un sapeur",
+            "Un notaire",
+            "Un griot"
+          ],
+          "itemId": "un-griot"
+        },
+        {
+          "id": "c2-u03-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "How does the friend say goodbye?",
+          "french": "Bon voyage, grand frère. Appelle quand tu arrives. On est ensemble !",
+          "answer": "With warm support",
+          "options": [
+            "With a warning",
+            "Coldly",
+            "With warm support"
+          ],
+          "itemId": "on-est-ensemble",
+          "audio": "assets/audio/c2/u03/bon_voyage_grand_frere_appelle_quand_tu_arrives_on_est_ensemble.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e30",
+          "type": "fillGap",
+          "prompt": "Ce DJ sait ___ une salle vide !",
+          "answer": "ambiancer",
+          "options": [
+            "péguer",
+            "ambiancer",
+            "niaiser"
+          ],
+          "itemId": "ambiancer"
+        },
+        {
+          "id": "c2-u03-l4-e31",
+          "type": "buildSentence",
+          "english": "Hospitality is a duty before being a pleasure. (use teranga, avant d'être)",
+          "tiles": [
+            "teranga",
+            "d'être",
+            "un",
+            "plaisir",
+            "avant",
+            "est",
+            "devoir",
+            "la",
+            "un"
+          ],
+          "answer": "La teranga est un devoir avant d'être un plaisir.",
+          "alsoCorrect": [
+            "Avant d'être un plaisir, la teranga est un devoir."
+          ],
+          "itemId": "la-teranga"
+        },
+        {
+          "id": "c2-u03-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Elles se sont enjaillé hier soir.",
+          "answer": "Elles se sont enjaillées hier soir.",
+          "options": [
+            "enjaillez",
+            "enjaillées",
+            "enjailler"
+          ],
+          "why": "Elles: enjaillées, with -ées. It sounds the same.",
+          "itemId": "senjailler"
+        },
+        {
+          "id": "c2-u03-l4-e33",
+          "type": "fillGap",
+          "prompt": "Tourne à droite, juste après l'___.",
+          "answer": "essencerie",
+          "options": [
+            "maquis",
+            "griot",
+            "essencerie"
+          ],
+          "itemId": "une-essencerie"
+        },
+        {
+          "id": "c2-u03-l4-e34",
+          "type": "translate",
+          "english": "I'm sorry, it'll pass. (in Abidjan)",
+          "answer": "Yako, ça va passer.",
+          "itemId": "yako"
+        },
+        {
+          "id": "c2-u03-l4-e35",
+          "type": "buildSentence",
+          "english": "In Kinshasa, some spend their whole salary on the art of dressing well. (use certains)",
+          "tiles": [
+            "salaire",
+            "certains",
+            "dépensent",
+            "pour",
+            "leur",
+            "la",
+            "sape",
+            "tout",
+            "à",
+            "Kinshasa"
+          ],
+          "answer": "À Kinshasa, certains dépensent tout leur salaire pour la sape.",
+          "alsoCorrect": [
+            "Certains, à Kinshasa, dépensent tout leur salaire pour la sape."
+          ],
+          "itemId": "la-sape"
+        },
+        {
+          "id": "c2-u03-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les taxis-brousse part à l'aube.",
+          "answer": "Les taxis-brousse partent à l'aube.",
+          "options": [
+            "partir",
+            "partent",
+            "pars"
+          ],
+          "why": "Several taxis: ils partent, and you hear the second t.",
+          "itemId": "un-taxi-brousse"
+        },
+        {
+          "id": "c2-u03-l4-e37",
+          "type": "fillGap",
+          "prompt": "Le ___ chante l'histoire des anciens rois.",
+          "answer": "griot",
+          "options": [
+            "maquis",
+            "taxi-brousse",
+            "griot"
+          ],
+          "itemId": "un-griot"
+        },
+        {
+          "id": "c2-u03-l4-e38",
+          "type": "buildSentence",
+          "english": "The best maquis is hidden behind the station.",
+          "tiles": [
+            "maquis",
+            "meilleur",
+            "gare",
+            "derrière",
+            "est",
+            "caché",
+            "le",
+            "la"
+          ],
+          "answer": "Le meilleur maquis est caché derrière la gare.",
+          "itemId": "un-maquis"
+        },
+        {
+          "id": "c2-u03-l4-e39",
+          "type": "translate",
+          "english": "Thanks, brother, we're in this together!",
+          "answer": "Merci, mon frère, on est ensemble !",
+          "alsoCorrect": [
+            "Merci mon frère, on est ensemble !"
+          ],
+          "itemId": "on-est-ensemble"
+        },
+        {
+          "id": "c2-u03-l4-e40",
+          "type": "dictation",
+          "answer": "On s'est enjaillés au maquis.",
+          "itemId": "un-maquis",
+          "audio": "assets/audio/c2/u03/on_sest_enjailles_au_maquis.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Yako, ça va passer.",
+          "itemId": "yako",
+          "audio": "assets/audio/c2/u03/yako_ca_va_passer.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e42",
+          "type": "sayIt",
+          "english": "He knows how to liven up a room.",
+          "answer": "Il sait ambiancer une salle.",
+          "itemId": "ambiancer"
+        },
+        {
+          "id": "c2-u03-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le griot connaît l'histoire de ma famille.",
+          "itemId": "un-griot",
+          "audio": "assets/audio/c2/u03/le_griot_connait_lhistoire_de_ma_famille.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e44",
+          "type": "sayIt",
+          "english": "Turn after the petrol station. (to a friend, in Senegal)",
+          "answer": "Tourne après l'essencerie.",
+          "itemId": "une-essencerie"
+        },
+        {
+          "id": "c2-u03-l4-e45",
+          "type": "sayIt",
+          "english": "The bush taxi leaves when it's full.",
+          "answer": "Le taxi-brousse part quand il est plein.",
+          "itemId": "un-taxi-brousse"
+        },
+        {
+          "id": "c2-u03-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À Brazzaville, la sape est un art.",
+          "itemId": "la-sape",
+          "audio": "assets/audio/c2/u03/a_brazzaville_la_sape_est_un_art.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e47",
+          "type": "sayIt",
+          "english": "Senegalese hospitality is no legend.",
+          "answer": "La teranga n'est pas une légende.",
+          "itemId": "la-teranga"
+        },
+        {
+          "id": "c2-u03-l4-e48",
+          "type": "sayIt",
+          "english": "Invite a friend to a maquis in Abidjan: the food, the music, a warm last word.",
+          "answer": "Ce soir, on va… On va… On est…",
+          "itemId": "senjailler"
+        },
+        {
+          "id": "c2-u03-l4-e49",
+          "type": "dictation",
+          "answer": "On est ensemble, ma sœur !",
+          "itemId": "on-est-ensemble",
+          "audio": "assets/audio/c2/u03/on_est_ensemble_ma_soeur.mp3"
+        },
+        {
+          "id": "c2-u03-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "In Brazzaville you meet \"un sapeur\" in a pink suit. What does he do?",
+          "answer": "He dresses with great style",
+          "options": [
+            "He digs tunnels",
+            "He puts out fires",
+            "He dresses with great style"
+          ],
+          "itemId": "la-sape"
+        },
+        {
+          "id": "c2-u03-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "S'enjailler": "To have a great time",
+            "Un maquis": "An open-air restaurant",
+            "Une essencerie": "A petrol station",
+            "Un griot": "A keeper of memory",
+            "Yako !": "I'm sorry for you!",
+            "On est ensemble !": "We're in this together!",
+            "La sape": "The art of dressing well",
+            "Un taxi-brousse": "A bush taxi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u03-l5",
+      "title": "The world on the phone",
+      "outcome": "You can host a radio show with callers from four continents.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c2-u03-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Magasiner": "To go shopping",
+            "Un essuie": "A towel",
+            "Une chocolatine": "A chocolate pastry",
+            "Une essencerie": "A petrol station",
+            "La fin de semaine": "The weekend",
+            "Une poche": "A bag, a pocket",
+            "Septante": "Seventy",
+            "Un maquis": "An open-air restaurant"
+          }
+        },
+        {
+          "id": "c2-u03-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does Luc, in Quebec City, complain about?",
+          "french": "Bonsoir ! Ici, il fait frette, mon char ne part plus, et le dépanneur est fermé.",
+          "answer": "The cold, his car and the shop",
+          "options": [
+            "The radio",
+            "The cold, his car and the shop",
+            "His job"
+          ],
+          "itemId": "frette",
+          "audio": "assets/audio/c2/u03/bonsoir_ici_il_fait_frette_mon_char_ne_part_plus_et_le_depanneur_est.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e3",
+          "type": "buildSentence",
+          "english": "We chat every evening in front of the corner shop. (use on)",
+          "tiles": [
+            "dépanneur",
+            "soirs",
+            "le",
+            "jase",
+            "tous",
+            "on",
+            "les",
+            "devant"
+          ],
+          "answer": "On jase tous les soirs devant le dépanneur.",
+          "alsoCorrect": [
+            "Tous les soirs, on jase devant le dépanneur."
+          ],
+          "itemId": "jaser"
+        },
+        {
+          "id": "c2-u03-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les pitchoun sont couchés.",
+          "answer": "Les pitchouns sont couchés.",
+          "options": [
+            "pitch",
+            "pitchounes",
+            "pitchouns"
+          ],
+          "why": "Several, with couchés: les pitchouns. It sounds the same.",
+          "itemId": "un-pitchoun"
+        },
+        {
+          "id": "c2-u03-l5-e5",
+          "type": "fillGap",
+          "prompt": "Allô, Liège ? Il pleut ? — Il pleut ? C'est une vraie ___ !",
+          "answer": "drache",
+          "options": [
+            "sape",
+            "drache",
+            "poche"
+          ],
+          "itemId": "une-drache"
+        },
+        {
+          "id": "c2-u03-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "Luc's friend shouts: \"Il niaise, ne l'écoutez pas !\" What is Luc doing?",
+          "answer": "Joking",
+          "options": [
+            "Crying",
+            "Joking",
+            "Shopping"
+          ],
+          "itemId": "niaiser"
+        },
+        {
+          "id": "c2-u03-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Un char": "A car",
+            "Fada": "Crazy",
+            "Nonante": "Ninety",
+            "Un griot": "A keeper of memory",
+            "À tantôt !": "See you later!",
+            "Yako !": "I'm sorry for you!",
+            "Un cornet": "A carrier bag"
+          }
+        },
+        {
+          "id": "c2-u03-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "How old is the caller from Belgium?",
+          "french": "Bonsoir, ici Jeanne, de Namur. J'ai nonante-deux ans, et je n'ai jamais raté une émission !",
+          "answer": "92",
+          "options": [
+            "92",
+            "72",
+            "82"
+          ],
+          "itemId": "nonante",
+          "audio": "assets/audio/c2/u03/bonsoir_ici_jeanne_de_namur_jai_nonante_deux_ans_et_je_nai_jamais.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e9",
+          "type": "fillGap",
+          "prompt": "Jeanne, vous êtes ___ : écouter la radio à minuit, à votre âge !",
+          "answer": "fada",
+          "options": [
+            "frette",
+            "fada",
+            "septante"
+          ],
+          "itemId": "fada"
+        },
+        {
+          "id": "c2-u03-l5-e10",
+          "type": "match",
+          "prompt": "Match the caller's word to its place.",
+          "pairs": {
+            "Septante": "la Belgique",
+            "Une chocolatine": "Toulouse",
+            "Magasiner": "le Québec",
+            "La teranga": "le Sénégal"
+          },
+          "itemId": "septante"
+        },
+        {
+          "id": "c2-u03-l5-e11",
+          "type": "buildSentence",
+          "english": "In Marseille, there's nobody in the streets: the sun is too strong. (use dégun, cagnard)",
+          "tiles": [
+            "dans",
+            "cagnard",
+            "a",
+            "est",
+            "rues",
+            "il",
+            "à",
+            "les",
+            "Marseille",
+            "y",
+            "fort",
+            "dégun",
+            "trop",
+            "le"
+          ],
+          "answer": "À Marseille, il y a dégun dans les rues : le cagnard est trop fort.",
+          "itemId": "degun"
+        },
+        {
+          "id": "c2-u03-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Je me suis encoubler en courant au téléphone !",
+          "answer": "Je me suis encoublé en courant au téléphone !",
+          "options": [
+            "encoublé",
+            "encoublez",
+            "encoublait"
+          ],
+          "why": "After être: encoublé. It sounds the same.",
+          "itemId": "sencoubler"
+        },
+        {
+          "id": "c2-u03-l5-e13",
+          "type": "translate",
+          "english": "The table is sticky! (in the south)",
+          "answer": "La table pègue !",
+          "itemId": "peguer"
+        },
+        {
+          "id": "c2-u03-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "Where does Kouamé work?",
+          "french": "Moi, c'est Kouamé. Je tiens un maquis à Abidjan. Le samedi, on s'enjaille jusqu'au matin !",
+          "answer": "In a restaurant",
+          "options": [
+            "In a restaurant",
+            "In a forest",
+            "In an airport"
+          ],
+          "itemId": "un-maquis",
+          "audio": "assets/audio/c2/u03/moi_cest_kouame_je_tiens_un_maquis_a_abidjan_le_samedi_on_senjaille.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "A Swiss listener says: \"Tout de bon à toute l'équipe !\" What does he mean?",
+          "answer": "All the best",
+          "options": [
+            "Everything is expensive",
+            "It's all good food",
+            "All the best"
+          ],
+          "itemId": "tout-de-bon"
+        },
+        {
+          "id": "c2-u03-l5-e16",
+          "type": "fillGap",
+          "prompt": "C'est lui qui ___ toute la rue avec sa guitare !",
+          "answer": "ambiance",
+          "options": [
+            "magasine",
+            "ambiance",
+            "encouble"
+          ],
+          "itemId": "ambiancer"
+        },
+        {
+          "id": "c2-u03-l5-e17",
+          "type": "buildSentence",
+          "english": "I have trouble following, but it's fun! (use misère)",
+          "tiles": [
+            "le",
+            "mais",
+            "à",
+            "misère",
+            "fun",
+            "c'est",
+            "suivre",
+            "j'ai",
+            "la",
+            "de"
+          ],
+          "answer": "J'ai de la misère à suivre, mais c'est le fun !",
+          "itemId": "avoir-de-la-misere"
+        },
+        {
+          "id": "c2-u03-l5-e18",
+          "type": "match",
+          "prompt": "Match the question to its answer.",
+          "pairs": {
+            "Huit heures, ça joue ?": "Ça joue !",
+            "Je vous mets une poche ?": "Non merci, j'ai un sac.",
+            "Il part quand, le taxi-brousse ?": "Quand il sera plein."
+          },
+          "itemId": "ca-joue"
+        },
+        {
+          "id": "c2-u03-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Peuchère, elles a tout perdu.",
+          "answer": "Peuchère, elles ont tout perdu.",
+          "options": [
+            "ont",
+            "as",
+            "on"
+          ],
+          "why": "Elles, several: elles ont.",
+          "itemId": "peuchere"
+        },
+        {
+          "id": "c2-u03-l5-e20",
+          "type": "translate",
+          "english": "I love his singing accent.",
+          "answer": "J'adore son accent chantant.",
+          "itemId": "un-accent-chantant"
+        },
+        {
+          "id": "c2-u03-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does the last caller defend?",
+          "french": "On nous disait : « Ne parle pas patois ! » Aujourd'hui, ma fille l'apprend à l'école.",
+          "answer": "His family's language",
+          "options": [
+            "His family's language",
+            "A recipe",
+            "A football team"
+          ],
+          "itemId": "un-patois",
+          "audio": "assets/audio/c2/u03/on_nous_disait_ne_parle_pas_patois_aujourdhui_ma_fille_lapprend_a.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it gives you.",
+          "pairs": {
+            "Une essencerie": "du carburant",
+            "Un essuie": "des mains sèches",
+            "Un dépanneur": "du lait à minuit",
+            "Une chocolatine": "le sourire"
+          },
+          "itemId": "un-essuie"
+        },
+        {
+          "id": "c2-u03-l5-e23",
+          "type": "fillGap",
+          "prompt": "Les Lions de la ___ ont gagné le match !",
+          "answer": "Teranga",
+          "options": [
+            "Sape",
+            "Poche",
+            "Teranga"
+          ],
+          "itemId": "la-teranga"
+        },
+        {
+          "id": "c2-u03-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Septante",
+            "Huitante",
+            "Nonante",
+            "Un taxi-brousse"
+          ],
+          "answer": "Un taxi-brousse",
+          "why": "The others are numbers.",
+          "itemId": "huitante"
+        },
+        {
+          "id": "c2-u03-l5-e25",
+          "type": "buildSentence",
+          "english": "My boyfriend carries a pink suit in a bag. (use chum, cornet)",
+          "tiles": [
+            "chum",
+            "costume",
+            "rose",
+            "un",
+            "un",
+            "porte",
+            "cornet",
+            "dans",
+            "mon"
+          ],
+          "answer": "Mon chum porte un costume rose dans un cornet.",
+          "itemId": "un-chum"
+        },
+        {
+          "id": "c2-u03-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"La sape, c'est ma religion !\" says a caller from Kinshasa. What does he love?",
+          "answer": "Fine clothes",
+          "options": [
+            "Fire engines",
+            "Fine clothes",
+            "Soup"
+          ],
+          "itemId": "la-sape"
+        },
+        {
+          "id": "c2-u03-l5-e27",
+          "type": "dictation",
+          "answer": "Le taxi-brousse passe devant l'essencerie.",
+          "itemId": "un-taxi-brousse",
+          "audio": "assets/audio/c2/u03/le_taxi_brousse_passe_devant_lessencerie.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il fait un cagnard, peuchère !",
+          "itemId": "le-cagnard",
+          "audio": "assets/audio/c2/u03/il_fait_un_cagnard_peuchere.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e29",
+          "type": "sayIt",
+          "english": "What do you do at the weekend? (to a friend, in Quebec, use que)",
+          "answer": "Que fais-tu la fin de semaine ?",
+          "itemId": "la-fin-de-semaine"
+        },
+        {
+          "id": "c2-u03-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On s'est enjaillés toute la nuit !",
+          "itemId": "senjailler",
+          "audio": "assets/audio/c2/u03/on_sest_enjailles_toute_la_nuit.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e31",
+          "type": "sayIt",
+          "english": "Would you like a bag? (in Lausanne)",
+          "answer": "Vous voulez un cornet ?",
+          "itemId": "un-cornet"
+        },
+        {
+          "id": "c2-u03-l5-e32",
+          "type": "sayIt",
+          "english": "I'm sorry, it'll pass. (in Abidjan)",
+          "answer": "Yako, ça va passer.",
+          "itemId": "yako"
+        },
+        {
+          "id": "c2-u03-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le griot connaît l'histoire de ma famille.",
+          "itemId": "un-griot",
+          "audio": "assets/audio/c2/u03/le_griot_connait_lhistoire_de_ma_famille.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e34",
+          "type": "sayIt",
+          "english": "We're going shopping tomorrow. (in Montreal, use on)",
+          "answer": "On va magasiner demain.",
+          "alsoCorrect": [
+            "Demain, on va magasiner."
+          ],
+          "itemId": "magasiner"
+        },
+        {
+          "id": "c2-u03-l5-e35",
+          "type": "sayIt",
+          "english": "Shall I give you a bag? (in Bordeaux)",
+          "answer": "Je vous mets une poche ?",
+          "itemId": "une-poche"
+        },
+        {
+          "id": "c2-u03-l5-e36",
+          "type": "sayIt",
+          "english": "Close the show: your favourite word tonight, where it comes from, and goodbye to three countries in their own way.",
+          "answer": "Mon mot préféré, ce soir… À tantôt… Tout de bon… On est…",
+          "itemId": "on-est-ensemble"
+        },
+        {
+          "id": "c2-u03-l5-e37",
+          "type": "dictation",
+          "answer": "Alors, à tantôt et tout de bon !",
+          "itemId": "a-tantot",
+          "audio": "assets/audio/c2/u03/alors_a_tantot_et_tout_de_bon.mp3"
+        },
+        {
+          "id": "c2-u03-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "The show is over. Aminata takes off her headphones: \"C'était le fun, ce soir. Peuchère, déjà minuit… Allez, on est ensemble !\" What has happened to her French?",
+          "answer": "It has picked up words from everywhere",
+          "options": [
+            "She has forgotten it",
+            "It's bad French",
+            "It has picked up words from everywhere"
+          ],
+          "itemId": "cest-le-fun"
+        },
+        {
+          "id": "c2-u03-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Jaser": "To chat",
+            "Avoir de la misère": "To have trouble",
+            "Une drache": "A downpour",
+            "Dégun": "Nobody",
+            "Péguer": "To be sticky",
+            "Un pitchoun": "A little one",
+            "Ça joue": "That's fine",
+            "Ambiancer": "To liven up"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c2-u03-rp",
+    "title": "The world on the phone",
+    "setting": "A live radio show, « Le français dans tous ses états ». Listeners call from four continents.",
+    "aiRole": "Aminata, the show's lively host, from Dakar, who teases anyone who thinks there is only one good French",
+    "learnerGoal": "Greet the callers, explain three regional words, ask where one comes from, and say which accent you love and why.",
+    "openingLine": "Bienvenue à l'antenne ! Ce soir, on voyage sans quitter sa chaise. Alors, dites-moi : quel mot d'ailleurs vous a fait sourire ?",
+    "targetPhrases": [
+      "Chez nous, on dit…",
+      "Ça veut dire quoi, exactement ?",
+      "D'où vient ce mot ?",
+      "Tu me niaises ?",
+      "On est ensemble !"
+    ],
+    "maxTurns": 8
+  }
+}

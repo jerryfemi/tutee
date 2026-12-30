@@ -1,0 +1,2992 @@
+{
+  "id": "a1-u07",
+  "level": "A1",
+  "number": 7,
+  "title": "At the café",
+  "summary": "Order food and drinks politely, say you are hungry or thirsty, and pay.",
+  "goals": [
+    "Order politely with je voudrais",
+    "Say you are hungry or thirsty",
+    "Use du, de la and des for food and drinks",
+    "Use vouloir, prendre and boire",
+    "Say what you don't eat or drink, with pas de",
+    "Ask for the bill"
+  ],
+  "lessons": [
+    {
+      "id": "a1-u07-l1",
+      "title": "A coffee, please",
+      "topic": "Ordering",
+      "outcome": "You can order a drink and something to eat.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-voudrais",
+          "type": "phrase",
+          "french": "Je voudrais",
+          "english": "I would like",
+          "verb": "vouloir",
+          "pronunciation": "zhuh voo-DREH",
+          "audio": "assets/audio/a1/u07/je_voudrais.mp3",
+          "note": "The polite way to ask for anything. It comes from vouloir, to want. The ending is silent.",
+          "exampleFrench": "Je voudrais un café, s'il vous plaît.",
+          "exampleEnglish": "I'd like a coffee, please."
+        },
+        {
+          "id": "un-the",
+          "type": "word",
+          "french": "Un thé",
+          "english": "A tea",
+          "pronunciation": "uhn TAY",
+          "audio": "assets/audio/a1/u07/un_the.mp3",
+          "note": "The h is silent. At a café, people say un thé, just like un café.",
+          "exampleFrench": "Un thé, s'il vous plaît.",
+          "exampleEnglish": "A tea, please."
+        },
+        {
+          "id": "un-jus-dorange",
+          "type": "phrase",
+          "french": "Un jus d'orange",
+          "english": "An orange juice",
+          "pronunciation": "uhn zhew doh-RAHNZH",
+          "audio": "assets/audio/a1/u07/un_jus_dorange.mp3",
+          "note": "The s of jus is silent. Of becomes d' before a vowel.",
+          "exampleFrench": "Je voudrais un jus d'orange.",
+          "exampleEnglish": "I'd like an orange juice."
+        },
+        {
+          "id": "de-leau",
+          "type": "phrase",
+          "french": "De l'eau",
+          "english": "Some water",
+          "pronunciation": "duh LOH",
+          "audio": "assets/audio/a1/u07/de_leau.mp3",
+          "note": "Eau is one sound: oh. When you can't count something, French says \"some\": de l' before a vowel.",
+          "exampleFrench": "Je voudrais de l'eau.",
+          "exampleEnglish": "I'd like some water."
+        },
+        {
+          "id": "du-lait",
+          "type": "phrase",
+          "french": "Du lait",
+          "english": "Some milk",
+          "pronunciation": "dew LEH",
+          "audio": "assets/audio/a1/u07/du_lait.mp3",
+          "note": "Du is \"some\" for a masculine word. The t is silent.",
+          "exampleFrench": "Un café avec du lait.",
+          "exampleEnglish": "A coffee with milk."
+        },
+        {
+          "id": "un-croissant",
+          "type": "word",
+          "french": "Un croissant",
+          "english": "A croissant",
+          "pronunciation": "uhn krwah-SAHN",
+          "audio": "assets/audio/a1/u07/un_croissant.mp3",
+          "note": "The t is silent, and the r is at the back of the throat.",
+          "exampleFrench": "Je mange un croissant.",
+          "exampleEnglish": "I'm eating a croissant."
+        },
+        {
+          "id": "du-pain",
+          "type": "phrase",
+          "french": "Du pain",
+          "english": "Some bread",
+          "pronunciation": "dew PAN",
+          "audio": "assets/audio/a1/u07/du_pain.mp3",
+          "note": "Through your nose, with no full n. At a restaurant in France, bread comes free.",
+          "exampleFrench": "Je voudrais du pain, s'il vous plaît.",
+          "exampleEnglish": "I'd like some bread, please."
+        },
+        {
+          "id": "sans",
+          "type": "word",
+          "french": "Sans",
+          "english": "Without",
+          "pronunciation": "sahn",
+          "audio": "assets/audio/a1/u07/sans.mp3",
+          "note": "The opposite of avec. The s at the end is silent.",
+          "exampleFrench": "Un thé sans sucre.",
+          "exampleEnglish": "A tea without sugar."
+        },
+        {
+          "id": "cest-tout",
+          "type": "phrase",
+          "french": "C'est tout",
+          "english": "That's all",
+          "pronunciation": "seh TOO",
+          "audio": "assets/audio/a1/u07/cest_tout.mp3",
+          "note": "When you have finished ordering. The last t is silent.",
+          "exampleFrench": "C'est tout, merci.",
+          "exampleEnglish": "That's all, thank you."
+        },
+        {
+          "id": "laddition",
+          "type": "phrase",
+          "french": "L'addition, s'il vous plaît",
+          "english": "The bill, please",
+          "pronunciation": "la-dee-SYOHN seel voo PLEH",
+          "audio": "assets/audio/a1/u07/laddition_sil_vous_plait.mp3",
+          "note": "In most places the bill only comes when you ask for it.",
+          "exampleFrench": "Madame ! L'addition, s'il vous plaît.",
+          "exampleEnglish": "Excuse me! The bill, please."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u07-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je fais": "I do",
+            "D'abord": "First",
+            "Après": "Then",
+            "Pourquoi ?": "Why?",
+            "Souvent": "Often",
+            "Libre": "Free"
+          }
+        },
+        {
+          "id": "a1-u07-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she do on Saturdays?",
+          "french": "Elle fait les courses le samedi.",
+          "answer": "The shopping",
+          "options": [
+            "The shopping",
+            "The cooking",
+            "The cleaning"
+          ],
+          "itemId": "faire-les-courses",
+          "audio": "assets/audio/a1/u07/elle_fait_les_courses_le_samedi.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e3",
+          "type": "fillGap",
+          "prompt": "Nous ___ la cuisine ensemble.",
+          "answer": "faisons",
+          "options": [
+            "faisons",
+            "faites",
+            "font"
+          ],
+          "itemId": "nous-faisons"
+        },
+        {
+          "id": "a1-u07-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: you sit down in a café and say \"Je voudrais un café.\" What are you doing?",
+          "answer": "Ordering a coffee",
+          "options": [
+            "Making a coffee",
+            "Paying for a coffee",
+            "Ordering a coffee"
+          ],
+          "itemId": "je-voudrais"
+        },
+        {
+          "id": "a1-u07-l1-e5",
+          "type": "wordCard",
+          "itemId": "je-voudrais"
+        },
+        {
+          "id": "a1-u07-l1-e6",
+          "type": "shadowing",
+          "french": "Je voudrais",
+          "itemId": "je-voudrais",
+          "audio": "assets/audio/a1/u07/je_voudrais.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-the"
+        },
+        {
+          "id": "a1-u07-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-jus-dorange"
+        },
+        {
+          "id": "a1-u07-l1-e9",
+          "type": "wordCard",
+          "itemId": "de-leau"
+        },
+        {
+          "id": "a1-u07-l1-e10",
+          "type": "shadowing",
+          "french": "De l'eau",
+          "itemId": "de-leau",
+          "audio": "assets/audio/a1/u07/de_leau.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e11",
+          "type": "wordCard",
+          "itemId": "du-lait"
+        },
+        {
+          "id": "a1-u07-l1-e12",
+          "type": "wordCard",
+          "itemId": "un-croissant"
+        },
+        {
+          "id": "a1-u07-l1-e13",
+          "type": "wordCard",
+          "itemId": "du-pain"
+        },
+        {
+          "id": "a1-u07-l1-e14",
+          "type": "shadowing",
+          "french": "Du pain",
+          "itemId": "du-pain",
+          "audio": "assets/audio/a1/u07/du_pain.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e15",
+          "type": "wordCard",
+          "itemId": "sans"
+        },
+        {
+          "id": "a1-u07-l1-e16",
+          "type": "wordCard",
+          "itemId": "cest-tout"
+        },
+        {
+          "id": "a1-u07-l1-e17",
+          "type": "wordCard",
+          "itemId": "laddition"
+        },
+        {
+          "id": "a1-u07-l1-e18",
+          "type": "shadowing",
+          "french": "L'addition, s'il vous plaît",
+          "itemId": "laddition",
+          "audio": "assets/audio/a1/u07/laddition_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the person want?",
+          "french": "Je voudrais un thé.",
+          "answer": "A tea",
+          "options": [
+            "A tea",
+            "Some milk",
+            "A coffee"
+          ],
+          "itemId": "un-the",
+          "audio": "assets/audio/a1/u07/je_voudrais_un_the.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "De l'eau": "Some water",
+            "Du lait": "Some milk",
+            "Du pain": "Some bread",
+            "Un croissant": "A croissant",
+            "Un jus d'orange": "An orange juice"
+          }
+        },
+        {
+          "id": "a1-u07-l1-e21",
+          "type": "multipleChoice",
+          "prompt": "You have finished eating and want to pay. What do you say?",
+          "answer": "L'addition, s'il vous plaît.",
+          "options": [
+            "Je voudrais du pain.",
+            "Bonne nuit !",
+            "L'addition, s'il vous plaît."
+          ],
+          "itemId": "laddition"
+        },
+        {
+          "id": "a1-u07-l1-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does he want?",
+          "french": "Du pain, s'il vous plaît.",
+          "answer": "Bread",
+          "options": [
+            "Wine",
+            "Milk",
+            "Bread"
+          ],
+          "itemId": "du-pain",
+          "audio": "assets/audio/a1/u07/du_pain_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e23",
+          "type": "multipleChoice",
+          "prompt": "\"Un café sans sucre\" is a coffee…",
+          "answer": "without sugar",
+          "options": [
+            "with milk",
+            "without sugar",
+            "with sugar"
+          ],
+          "itemId": "sans"
+        },
+        {
+          "id": "a1-u07-l1-e24",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Avec": "sans",
+            "Toujours": "jamais",
+            "Oui": "non"
+          },
+          "itemId": "sans"
+        },
+        {
+          "id": "a1-u07-l1-e25",
+          "type": "listenAndChoose",
+          "prompt": "Has the person finished ordering?",
+          "french": "C'est tout, merci.",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "cest-tout",
+          "audio": "assets/audio/a1/u07/cest_tout_merci.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e26",
+          "type": "oddOneOut",
+          "options": [
+            "De l'eau",
+            "Un thé",
+            "Du pain",
+            "Du lait"
+          ],
+          "answer": "Du pain",
+          "why": "The others are drinks.",
+          "itemId": "du-lait"
+        },
+        {
+          "id": "a1-u07-l1-e27",
+          "type": "multipleChoice",
+          "prompt": "Which one is the politest?",
+          "answer": "Je voudrais un café, s'il vous plaît.",
+          "options": [
+            "Je voudrais un café, s'il vous plaît.",
+            "Un café !",
+            "Je mange un café."
+          ],
+          "itemId": "je-voudrais"
+        },
+        {
+          "id": "a1-u07-l1-e28",
+          "type": "listenAndChoose",
+          "prompt": "Which drink did you hear?",
+          "french": "Un jus d'orange",
+          "answer": "Orange juice",
+          "options": [
+            "Milk",
+            "Water",
+            "Orange juice"
+          ],
+          "itemId": "un-jus-dorange",
+          "audio": "assets/audio/a1/u07/un_jus_dorange.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e29",
+          "type": "fillGap",
+          "prompt": "Je ___ un croissant, s'il vous plaît.",
+          "answer": "voudrais",
+          "options": [
+            "fais",
+            "voudrais",
+            "vais"
+          ],
+          "itemId": "je-voudrais"
+        },
+        {
+          "id": "a1-u07-l1-e30",
+          "type": "buildSentence",
+          "english": "I'd like some water, please.",
+          "tiles": [
+            "l'eau",
+            "de",
+            "s'il",
+            "plaît",
+            "vous",
+            "je",
+            "voudrais"
+          ],
+          "answer": "Je voudrais de l'eau, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, je voudrais de l'eau."
+          ],
+          "itemId": "de-leau"
+        },
+        {
+          "id": "a1-u07-l1-e31",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ pain.",
+          "answer": "du",
+          "options": [
+            "des",
+            "de la",
+            "du"
+          ],
+          "itemId": "du-pain"
+        },
+        {
+          "id": "a1-u07-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Un café avec de lait, s'il vous plaît.",
+          "answer": "Un café avec du lait, s'il vous plaît.",
+          "options": [
+            "le",
+            "des",
+            "du"
+          ],
+          "why": "Lait is masculine, so \"some\" is du.",
+          "itemId": "du-lait"
+        },
+        {
+          "id": "a1-u07-l1-e33",
+          "type": "translate",
+          "english": "That's all, thank you.",
+          "answer": "C'est tout, merci.",
+          "alsoCorrect": [
+            "Merci, c'est tout.",
+            "Ce sera tout, merci."
+          ],
+          "itemId": "cest-tout"
+        },
+        {
+          "id": "a1-u07-l1-e34",
+          "type": "buildSentence",
+          "english": "A coffee without milk, please.",
+          "tiles": [
+            "s'il",
+            "lait",
+            "un",
+            "sans",
+            "vous",
+            "café",
+            "plaît"
+          ],
+          "answer": "Un café sans lait, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, un café sans lait."
+          ],
+          "itemId": "sans"
+        },
+        {
+          "id": "a1-u07-l1-e35",
+          "type": "fillGap",
+          "prompt": "Un thé avec ___ lait, s'il vous plaît.",
+          "answer": "du",
+          "options": [
+            "du",
+            "une",
+            "de l'"
+          ],
+          "itemId": "du-lait"
+        },
+        {
+          "id": "a1-u07-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais une croissant.",
+          "answer": "Je voudrais un croissant.",
+          "options": [
+            "un",
+            "du",
+            "des"
+          ],
+          "why": "Croissant is masculine, so it takes un.",
+          "itemId": "un-croissant"
+        },
+        {
+          "id": "a1-u07-l1-e37",
+          "type": "translate",
+          "english": "The bill, please.",
+          "answer": "L'addition, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, l'addition.",
+            "La note, s'il vous plaît."
+          ],
+          "itemId": "laddition"
+        },
+        {
+          "id": "a1-u07-l1-e38",
+          "type": "buildSentence",
+          "english": "I'd like a tea and an orange juice.",
+          "tiles": [
+            "voudrais",
+            "jus",
+            "un",
+            "thé",
+            "je",
+            "un",
+            "d'orange",
+            "et"
+          ],
+          "answer": "Je voudrais un thé et un jus d'orange.",
+          "alsoCorrect": [
+            "Je voudrais un jus d'orange et un thé."
+          ],
+          "itemId": "un-jus-dorange"
+        },
+        {
+          "id": "a1-u07-l1-e39",
+          "type": "dictation",
+          "answer": "Je voudrais un thé.",
+          "itemId": "un-the",
+          "audio": "assets/audio/a1/u07/je_voudrais_un_the.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais un café, s'il vous plaît.",
+          "itemId": "je-voudrais",
+          "audio": "assets/audio/a1/u07/je_voudrais_un_cafe_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e41",
+          "type": "sayIt",
+          "english": "I'd like some water.",
+          "answer": "Je voudrais de l'eau.",
+          "itemId": "de-leau"
+        },
+        {
+          "id": "a1-u07-l1-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un croissant et un jus d'orange, s'il vous plaît.",
+          "itemId": "un-croissant",
+          "audio": "assets/audio/a1/u07/un_croissant_et_un_jus_dorange_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e43",
+          "type": "sayIt",
+          "english": "A tea without sugar, please.",
+          "answer": "Un thé sans sucre, s'il vous plaît.",
+          "itemId": "un-the"
+        },
+        {
+          "id": "a1-u07-l1-e44",
+          "type": "sayIt",
+          "english": "I'd like some bread, please.",
+          "answer": "Je voudrais du pain, s'il vous plaît.",
+          "itemId": "du-pain"
+        },
+        {
+          "id": "a1-u07-l1-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est tout, merci.",
+          "itemId": "cest-tout",
+          "audio": "assets/audio/a1/u07/cest_tout_merci.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e46",
+          "type": "sayIt",
+          "english": "The bill, please.",
+          "answer": "L'addition, s'il vous plaît.",
+          "itemId": "laddition"
+        },
+        {
+          "id": "a1-u07-l1-e47",
+          "type": "sayIt",
+          "english": "I'd like… (order what you really want)",
+          "answer": "Je voudrais…",
+          "itemId": "je-voudrais"
+        },
+        {
+          "id": "a1-u07-l1-e48",
+          "type": "dictation",
+          "answer": "Un café avec du lait.",
+          "itemId": "du-lait",
+          "audio": "assets/audio/a1/u07/un_cafe_avec_du_lait.mp3"
+        },
+        {
+          "id": "a1-u07-l1-e49",
+          "type": "multipleChoice",
+          "prompt": "The waiter says \"C'est tout ?\" What is he asking?",
+          "answer": "If you want anything else",
+          "options": [
+            "If it was good",
+            "How much it is",
+            "If you want anything else"
+          ],
+          "itemId": "cest-tout"
+        },
+        {
+          "id": "a1-u07-l1-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je voudrais": "I would like",
+            "De l'eau": "Some water",
+            "Du pain": "Some bread",
+            "Du lait": "Some milk",
+            "Un thé": "A tea",
+            "Sans": "Without",
+            "C'est tout": "That's all",
+            "Un croissant": "A croissant"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-l2",
+      "title": "I'm hungry",
+      "topic": "Food",
+      "outcome": "You can say you are hungry or thirsty, and name what you eat.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "jai-faim",
+          "type": "phrase",
+          "french": "J'ai faim",
+          "english": "I'm hungry",
+          "verb": "avoir",
+          "pronunciation": "zhay FAN",
+          "audio": "assets/audio/a1/u07/jai_faim.mp3",
+          "note": "French has hunger: \"I have hunger\". So the verb is avoir, as for your age.",
+          "exampleFrench": "J'ai faim ! On mange ?",
+          "exampleEnglish": "I'm hungry! Shall we eat?"
+        },
+        {
+          "id": "jai-soif",
+          "type": "phrase",
+          "french": "J'ai soif",
+          "english": "I'm thirsty",
+          "verb": "avoir",
+          "pronunciation": "zhay SWAHF",
+          "audio": "assets/audio/a1/u07/jai_soif.mp3",
+          "note": "It works the same way: \"I have thirst\".",
+          "exampleFrench": "J'ai soif. Je voudrais de l'eau.",
+          "exampleEnglish": "I'm thirsty. I'd like some water."
+        },
+        {
+          "id": "chaud",
+          "type": "word",
+          "french": "Chaud",
+          "english": "Hot",
+          "pronunciation": "shoh",
+          "audio": "assets/audio/a1/u07/chaud.mp3",
+          "note": "The d is silent. With a feminine word, chaude: there you hear it. If you feel hot yourself, say j'ai chaud.",
+          "exampleFrench": "Le café est chaud.",
+          "exampleEnglish": "The coffee is hot."
+        },
+        {
+          "id": "froid",
+          "type": "word",
+          "french": "Froid",
+          "english": "Cold",
+          "pronunciation": "frwah",
+          "audio": "assets/audio/a1/u07/froid.mp3",
+          "note": "The d is silent. With a feminine word, froide: there you hear it.",
+          "exampleFrench": "Le thé est froid.",
+          "exampleEnglish": "The tea is cold."
+        },
+        {
+          "id": "bon",
+          "type": "word",
+          "french": "Bon",
+          "english": "Good",
+          "pronunciation": "bohn",
+          "audio": "assets/audio/a1/u07/bon.mp3",
+          "note": "For things that taste good. With a feminine word, bonne, as in bonne journée. It goes before the noun: un bon café.",
+          "exampleFrench": "C'est bon !",
+          "exampleEnglish": "It's good!"
+        },
+        {
+          "id": "du-poulet",
+          "type": "phrase",
+          "french": "Du poulet",
+          "english": "Some chicken",
+          "pronunciation": "dew poo-LEH",
+          "audio": "assets/audio/a1/u07/du_poulet.mp3",
+          "note": "Du, because poulet is masculine.",
+          "exampleFrench": "Je mange du poulet.",
+          "exampleEnglish": "I'm eating chicken."
+        },
+        {
+          "id": "du-riz",
+          "type": "phrase",
+          "french": "Du riz",
+          "english": "Some rice",
+          "pronunciation": "dew REE",
+          "audio": "assets/audio/a1/u07/du_riz.mp3",
+          "note": "The z is silent. English often leaves out \"some\", but French never does.",
+          "exampleFrench": "Du poulet avec du riz.",
+          "exampleEnglish": "Chicken with rice."
+        },
+        {
+          "id": "de-la-viande",
+          "type": "phrase",
+          "french": "De la viande",
+          "english": "Some meat",
+          "pronunciation": "duh la VYAHND",
+          "audio": "assets/audio/a1/u07/de_la_viande.mp3",
+          "note": "De la is \"some\" for a feminine word.",
+          "exampleFrench": "Il mange souvent de la viande.",
+          "exampleEnglish": "He often eats meat."
+        },
+        {
+          "id": "des-legumes",
+          "type": "phrase",
+          "french": "Des légumes",
+          "english": "Some vegetables",
+          "pronunciation": "day lay-GEWM",
+          "audio": "assets/audio/a1/u07/des_legumes.mp3",
+          "note": "Des is \"some\" for more than one.",
+          "exampleFrench": "Je voudrais des légumes.",
+          "exampleEnglish": "I'd like some vegetables."
+        },
+        {
+          "id": "des-fruits",
+          "type": "phrase",
+          "french": "Des fruits",
+          "english": "Some fruit",
+          "pronunciation": "day FRWEE",
+          "audio": "assets/audio/a1/u07/des_fruits.mp3",
+          "note": "The t and the s are silent. French says fruits, with an s, where English says \"fruit\".",
+          "exampleFrench": "Le matin, je mange des fruits.",
+          "exampleEnglish": "In the morning, I eat fruit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u07-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je voudrais": "I would like",
+            "De l'eau": "Some water",
+            "Du pain": "Some bread",
+            "Sans": "Without",
+            "C'est tout": "That's all",
+            "Un thé": "A tea"
+          }
+        },
+        {
+          "id": "a1-u07-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she want?",
+          "french": "Je voudrais un jus d'orange.",
+          "answer": "A drink",
+          "options": [
+            "The bill",
+            "A drink",
+            "A croissant"
+          ],
+          "itemId": "un-jus-dorange",
+          "audio": "assets/audio/a1/u07/je_voudrais_un_jus_dorange.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e3",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ lait.",
+          "answer": "du",
+          "options": [
+            "de la",
+            "des",
+            "du"
+          ],
+          "itemId": "du-lait"
+        },
+        {
+          "id": "a1-u07-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: it is one o'clock, and Kofi hasn't eaten. \"J'ai faim !\" What does he need?",
+          "answer": "Food",
+          "options": [
+            "Sleep",
+            "A drink",
+            "Food"
+          ],
+          "itemId": "jai-faim"
+        },
+        {
+          "id": "a1-u07-l2-e5",
+          "type": "wordCard",
+          "itemId": "jai-faim"
+        },
+        {
+          "id": "a1-u07-l2-e6",
+          "type": "shadowing",
+          "french": "J'ai faim",
+          "itemId": "jai-faim",
+          "audio": "assets/audio/a1/u07/jai_faim.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e7",
+          "type": "wordCard",
+          "itemId": "jai-soif"
+        },
+        {
+          "id": "a1-u07-l2-e8",
+          "type": "wordCard",
+          "itemId": "chaud"
+        },
+        {
+          "id": "a1-u07-l2-e9",
+          "type": "wordCard",
+          "itemId": "froid"
+        },
+        {
+          "id": "a1-u07-l2-e10",
+          "type": "shadowing",
+          "french": "Froid",
+          "itemId": "froid",
+          "audio": "assets/audio/a1/u07/froid.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e11",
+          "type": "wordCard",
+          "itemId": "bon"
+        },
+        {
+          "id": "a1-u07-l2-e12",
+          "type": "wordCard",
+          "itemId": "du-poulet"
+        },
+        {
+          "id": "a1-u07-l2-e13",
+          "type": "wordCard",
+          "itemId": "du-riz"
+        },
+        {
+          "id": "a1-u07-l2-e14",
+          "type": "shadowing",
+          "french": "Du riz",
+          "itemId": "du-riz",
+          "audio": "assets/audio/a1/u07/du_riz.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e15",
+          "type": "wordCard",
+          "itemId": "de-la-viande"
+        },
+        {
+          "id": "a1-u07-l2-e16",
+          "type": "wordCard",
+          "itemId": "des-legumes"
+        },
+        {
+          "id": "a1-u07-l2-e17",
+          "type": "wordCard",
+          "itemId": "des-fruits"
+        },
+        {
+          "id": "a1-u07-l2-e18",
+          "type": "shadowing",
+          "french": "Des fruits",
+          "itemId": "des-fruits",
+          "audio": "assets/audio/a1/u07/des_fruits.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e19",
+          "type": "listenAndChoose",
+          "prompt": "What is the problem?",
+          "french": "J'ai soif",
+          "answer": "He is thirsty",
+          "options": [
+            "He is hungry",
+            "He is thirsty",
+            "He is tired"
+          ],
+          "itemId": "jai-soif",
+          "audio": "assets/audio/a1/u07/jai_soif.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Du poulet": "Some chicken",
+            "Du riz": "Some rice",
+            "De la viande": "Some meat",
+            "Des légumes": "Some vegetables",
+            "Des fruits": "Some fruit"
+          }
+        },
+        {
+          "id": "a1-u07-l2-e21",
+          "type": "multipleChoice",
+          "prompt": "You drink your coffee and burn your tongue. What do you say?",
+          "answer": "C'est chaud !",
+          "options": [
+            "C'est chaud !",
+            "C'est froid !",
+            "C'est facile !"
+          ],
+          "itemId": "chaud"
+        },
+        {
+          "id": "a1-u07-l2-e22",
+          "type": "listenAndChoose",
+          "prompt": "Does the person like it?",
+          "french": "Oh, c'est bon !",
+          "answer": "Yes",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "bon",
+          "audio": "assets/audio/a1/u07/oh_cest_bon.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is right?",
+          "answer": "J'ai faim.",
+          "options": [
+            "Je suis faim.",
+            "J'ai faim.",
+            "Je fais faim."
+          ],
+          "itemId": "jai-faim"
+        },
+        {
+          "id": "a1-u07-l2-e24",
+          "type": "match",
+          "prompt": "Match each word to its small word.",
+          "pairs": {
+            "du": "poulet",
+            "de la": "viande",
+            "des": "fruits",
+            "de l'": "eau"
+          },
+          "itemId": "de-la-viande"
+        },
+        {
+          "id": "a1-u07-l2-e25",
+          "type": "listenAndChoose",
+          "prompt": "How is the tea?",
+          "french": "Le thé est froid.",
+          "answer": "Cold",
+          "options": [
+            "Cold",
+            "Hot",
+            "Good"
+          ],
+          "itemId": "froid",
+          "audio": "assets/audio/a1/u07/le_the_est_froid.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e26",
+          "type": "oddOneOut",
+          "options": [
+            "Bon",
+            "Des fruits",
+            "Froid",
+            "Chaud"
+          ],
+          "answer": "Des fruits",
+          "why": "The others say what something is like.",
+          "itemId": "des-fruits"
+        },
+        {
+          "id": "a1-u07-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "What is he eating?",
+          "french": "Il mange du riz avec des légumes.",
+          "answer": "Rice and vegetables",
+          "options": [
+            "Rice and chicken",
+            "Meat and vegetables",
+            "Rice and vegetables"
+          ],
+          "itemId": "des-legumes",
+          "audio": "assets/audio/a1/u07/il_mange_du_riz_avec_des_legumes.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Bananas and oranges are…",
+          "answer": "des fruits",
+          "options": [
+            "des légumes",
+            "des fruits",
+            "de la viande"
+          ],
+          "itemId": "des-fruits"
+        },
+        {
+          "id": "a1-u07-l2-e29",
+          "type": "fillGap",
+          "prompt": "Je mange ___ viande.",
+          "answer": "de la",
+          "options": [
+            "du",
+            "des",
+            "de la"
+          ],
+          "itemId": "de-la-viande"
+        },
+        {
+          "id": "a1-u07-l2-e30",
+          "type": "buildSentence",
+          "english": "I'm hungry. I'd like some chicken.",
+          "tiles": [
+            "je",
+            "du",
+            "voudrais",
+            "faim",
+            "poulet",
+            "j'ai"
+          ],
+          "answer": "J'ai faim. Je voudrais du poulet.",
+          "itemId": "du-poulet"
+        },
+        {
+          "id": "a1-u07-l2-e31",
+          "type": "fixTheMistake",
+          "wrong": "Awa est très soif.",
+          "answer": "Awa a très soif.",
+          "options": [
+            "a",
+            "fait",
+            "as"
+          ],
+          "why": "In French you have thirst, so use avoir: elle a soif.",
+          "itemId": "jai-soif"
+        },
+        {
+          "id": "a1-u07-l2-e32",
+          "type": "fillGap",
+          "prompt": "Elle mange ___ fruits le matin.",
+          "answer": "des",
+          "options": [
+            "de la",
+            "des",
+            "du"
+          ],
+          "itemId": "des-fruits"
+        },
+        {
+          "id": "a1-u07-l2-e33",
+          "type": "translate",
+          "english": "It's good!",
+          "answer": "C'est bon !",
+          "alsoCorrect": [
+            "C'est très bon !"
+          ],
+          "itemId": "bon"
+        },
+        {
+          "id": "a1-u07-l2-e34",
+          "type": "buildSentence",
+          "english": "The coffee is hot, but the milk is cold.",
+          "tiles": [
+            "chaud",
+            "le",
+            "café",
+            "est",
+            "froid",
+            "lait",
+            "est",
+            "mais",
+            "le"
+          ],
+          "answer": "Le café est chaud, mais le lait est froid.",
+          "alsoCorrect": [
+            "Le lait est froid, mais le café est chaud."
+          ],
+          "itemId": "froid"
+        },
+        {
+          "id": "a1-u07-l2-e35",
+          "type": "fixTheMistake",
+          "wrong": "Je mange de poulet avec du pain.",
+          "answer": "Je mange du poulet avec du pain.",
+          "options": [
+            "des",
+            "du",
+            "le"
+          ],
+          "why": "Poulet is masculine, so \"some\" is du.",
+          "itemId": "du-poulet"
+        },
+        {
+          "id": "a1-u07-l2-e36",
+          "type": "fillGap",
+          "prompt": "J'___ soif.",
+          "answer": "ai",
+          "options": [
+            "suis",
+            "es",
+            "ai"
+          ],
+          "itemId": "jai-soif"
+        },
+        {
+          "id": "a1-u07-l2-e37",
+          "type": "translate",
+          "english": "I'm hungry.",
+          "answer": "J'ai faim.",
+          "alsoCorrect": [
+            "Moi, j'ai faim."
+          ],
+          "itemId": "jai-faim"
+        },
+        {
+          "id": "a1-u07-l2-e38",
+          "type": "buildSentence",
+          "english": "I'd like some vegetables with the rice.",
+          "tiles": [
+            "je",
+            "voudrais",
+            "riz",
+            "avec",
+            "des",
+            "légumes",
+            "le"
+          ],
+          "answer": "Je voudrais des légumes avec le riz.",
+          "itemId": "des-legumes"
+        },
+        {
+          "id": "a1-u07-l2-e39",
+          "type": "dictation",
+          "answer": "Je voudrais du riz.",
+          "itemId": "du-riz",
+          "audio": "assets/audio/a1/u07/je_voudrais_du_riz.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai faim",
+          "itemId": "jai-faim",
+          "audio": "assets/audio/a1/u07/jai_faim.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e41",
+          "type": "sayIt",
+          "english": "I'm thirsty.",
+          "answer": "J'ai soif.",
+          "itemId": "jai-soif"
+        },
+        {
+          "id": "a1-u07-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Du poulet avec du riz, s'il vous plaît.",
+          "itemId": "du-poulet",
+          "audio": "assets/audio/a1/u07/du_poulet_avec_du_riz_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e43",
+          "type": "sayIt",
+          "english": "It's very hot.",
+          "answer": "C'est très chaud.",
+          "itemId": "chaud"
+        },
+        {
+          "id": "a1-u07-l2-e44",
+          "type": "sayIt",
+          "english": "I eat meat.",
+          "answer": "Je mange de la viande.",
+          "itemId": "de-la-viande"
+        },
+        {
+          "id": "a1-u07-l2-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais des légumes, s'il vous plaît.",
+          "itemId": "des-legumes",
+          "audio": "assets/audio/a1/u07/je_voudrais_des_legumes_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e46",
+          "type": "sayIt",
+          "english": "The tea is cold.",
+          "answer": "Le thé est froid.",
+          "itemId": "froid"
+        },
+        {
+          "id": "a1-u07-l2-e47",
+          "type": "sayIt",
+          "english": "In the morning, I eat… (say what you eat)",
+          "answer": "Le matin, je mange…",
+          "itemId": "des-fruits"
+        },
+        {
+          "id": "a1-u07-l2-e48",
+          "type": "dictation",
+          "answer": "C'est très bon !",
+          "itemId": "bon",
+          "audio": "assets/audio/a1/u07/cest_tres_bon.mp3"
+        },
+        {
+          "id": "a1-u07-l2-e49",
+          "type": "multipleChoice",
+          "prompt": "Which one says \"a good coffee\"?",
+          "answer": "Un bon café",
+          "options": [
+            "Un beau café",
+            "Un bon café",
+            "Un café bien"
+          ],
+          "itemId": "bon"
+        },
+        {
+          "id": "a1-u07-l2-e50",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai faim": "I'm hungry",
+            "J'ai soif": "I'm thirsty",
+            "Chaud": "Hot",
+            "Froid": "Cold",
+            "Du riz": "Some rice",
+            "De la viande": "Some meat",
+            "Des légumes": "Some vegetables",
+            "Du poulet": "Some chicken"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-l3",
+      "title": "What would you like?",
+      "topic": "At the restaurant",
+      "outcome": "You can choose from a menu and ask others what they want.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-veux",
+          "type": "grammar",
+          "french": "Je veux",
+          "english": "I want",
+          "verb": "vouloir",
+          "pronunciation": "zhuh VUH",
+          "audio": "assets/audio/a1/u07/je_veux.mp3",
+          "note": "The verb is vouloir. To a waiter it can sound rude, so order with je voudrais.",
+          "exampleFrench": "Je veux manger maintenant.",
+          "exampleEnglish": "I want to eat now."
+        },
+        {
+          "id": "tu-veux",
+          "type": "grammar",
+          "french": "Tu veux",
+          "english": "You want (to a friend)",
+          "verb": "vouloir",
+          "pronunciation": "tew VUH",
+          "audio": "assets/audio/a1/u07/tu_veux.mp3",
+          "note": "To offer something, just ask: Tu veux un café ? He wants is il veut. It sounds the same.",
+          "exampleFrench": "Tu veux un thé ?",
+          "exampleEnglish": "Do you want a tea?"
+        },
+        {
+          "id": "vous-voulez",
+          "type": "grammar",
+          "french": "Vous voulez",
+          "english": "You want (polite, or several people)",
+          "verb": "vouloir",
+          "pronunciation": "voo voo-LAY",
+          "audio": "assets/audio/a1/u07/vous_voulez.mp3",
+          "note": "What waiters and hosts ask you.",
+          "exampleFrench": "Vous voulez du pain ?",
+          "exampleEnglish": "Would you like some bread?"
+        },
+        {
+          "id": "je-prends",
+          "type": "grammar",
+          "french": "Je prends",
+          "english": "I'll have / I take",
+          "verb": "prendre",
+          "pronunciation": "zhuh PRAHN",
+          "audio": "assets/audio/a1/u07/je_prends.mp3",
+          "note": "The verb is prendre, to take. It is what most people say when they order.",
+          "exampleFrench": "Je prends le poulet.",
+          "exampleEnglish": "I'll have the chicken."
+        },
+        {
+          "id": "tu-prends",
+          "type": "grammar",
+          "french": "Tu prends",
+          "english": "You're having / You take (to a friend)",
+          "verb": "prendre",
+          "pronunciation": "tew PRAHN",
+          "audio": "assets/audio/a1/u07/tu_prends.mp3",
+          "note": "It sounds just like je prends. He takes is il prend.",
+          "exampleFrench": "Tu prends un dessert ?",
+          "exampleEnglish": "Are you having a dessert?"
+        },
+        {
+          "id": "vous-prenez",
+          "type": "grammar",
+          "french": "Vous prenez",
+          "english": "You're having / You take (polite, or several people)",
+          "verb": "prendre",
+          "pronunciation": "voo pruh-NAY",
+          "audio": "assets/audio/a1/u07/vous_prenez.mp3",
+          "note": "The d goes away: nous prenons, vous prenez.",
+          "exampleFrench": "Vous prenez un café ?",
+          "exampleEnglish": "Are you having a coffee?"
+        },
+        {
+          "id": "la-carte",
+          "type": "word",
+          "french": "La carte",
+          "english": "The menu",
+          "pronunciation": "la KART",
+          "audio": "assets/audio/a1/u07/la_carte.mp3",
+          "note": "Le menu in French is a full meal at a set price. To see all the dishes, ask for la carte.",
+          "exampleFrench": "La carte, s'il vous plaît.",
+          "exampleEnglish": "The menu, please."
+        },
+        {
+          "id": "le-plat-du-jour",
+          "type": "phrase",
+          "french": "Le plat du jour",
+          "english": "The dish of the day",
+          "pronunciation": "luh pla dew ZHOOR",
+          "audio": "assets/audio/a1/u07/le_plat_du_jour.mp3",
+          "note": "It changes every day, and is often the best price.",
+          "exampleFrench": "Le plat du jour, c'est quoi ?",
+          "exampleEnglish": "What is the dish of the day?"
+        },
+        {
+          "id": "le-dessert",
+          "type": "word",
+          "french": "Le dessert",
+          "english": "Dessert",
+          "pronunciation": "luh deh-SEHR",
+          "audio": "assets/audio/a1/u07/le_dessert.mp3",
+          "note": "The double s sounds like ss, and the t is silent.",
+          "exampleFrench": "Le dessert, c'est une tarte.",
+          "exampleEnglish": "Dessert is a tart."
+        },
+        {
+          "id": "pour-moi",
+          "type": "phrase",
+          "french": "Pour moi",
+          "english": "For me",
+          "pronunciation": "poor MWAH",
+          "audio": "assets/audio/a1/u07/pour_moi.mp3",
+          "note": "Handy when several people order. Pour is \"for\".",
+          "exampleFrench": "Pour moi, un café, s'il vous plaît.",
+          "exampleEnglish": "A coffee for me, please."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u07-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai faim": "I'm hungry",
+            "J'ai soif": "I'm thirsty",
+            "Chaud": "Hot",
+            "Bon": "Good",
+            "Des légumes": "Some vegetables",
+            "Du riz": "Some rice"
+          }
+        },
+        {
+          "id": "a1-u07-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does he eat?",
+          "french": "Il mange de la viande.",
+          "answer": "Meat",
+          "options": [
+            "Meat",
+            "Bread",
+            "Vegetables"
+          ],
+          "itemId": "de-la-viande",
+          "audio": "assets/audio/a1/u07/il_mange_de_la_viande.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais du légumes.",
+          "answer": "Je voudrais des légumes.",
+          "options": [
+            "un",
+            "de",
+            "des"
+          ],
+          "why": "Légumes is plural, so \"some\" is des.",
+          "itemId": "des-legumes"
+        },
+        {
+          "id": "a1-u07-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: your friend holds up a cup and says \"Tu veux un thé ?\" What does it mean?",
+          "answer": "Do you want a tea?",
+          "options": [
+            "Is this your tea?",
+            "Do you want a tea?",
+            "Do you like tea?"
+          ],
+          "itemId": "tu-veux"
+        },
+        {
+          "id": "a1-u07-l3-e5",
+          "type": "wordCard",
+          "itemId": "je-veux"
+        },
+        {
+          "id": "a1-u07-l3-e6",
+          "type": "shadowing",
+          "french": "Je veux",
+          "itemId": "je-veux",
+          "audio": "assets/audio/a1/u07/je_veux.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e7",
+          "type": "wordCard",
+          "itemId": "tu-veux"
+        },
+        {
+          "id": "a1-u07-l3-e8",
+          "type": "wordCard",
+          "itemId": "vous-voulez"
+        },
+        {
+          "id": "a1-u07-l3-e9",
+          "type": "wordCard",
+          "itemId": "je-prends"
+        },
+        {
+          "id": "a1-u07-l3-e10",
+          "type": "shadowing",
+          "french": "Je prends",
+          "itemId": "je-prends",
+          "audio": "assets/audio/a1/u07/je_prends.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e11",
+          "type": "wordCard",
+          "itemId": "tu-prends"
+        },
+        {
+          "id": "a1-u07-l3-e12",
+          "type": "wordCard",
+          "itemId": "vous-prenez"
+        },
+        {
+          "id": "a1-u07-l3-e13",
+          "type": "wordCard",
+          "itemId": "la-carte"
+        },
+        {
+          "id": "a1-u07-l3-e14",
+          "type": "shadowing",
+          "french": "La carte",
+          "itemId": "la-carte",
+          "audio": "assets/audio/a1/u07/la_carte.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e15",
+          "type": "wordCard",
+          "itemId": "le-plat-du-jour"
+        },
+        {
+          "id": "a1-u07-l3-e16",
+          "type": "wordCard",
+          "itemId": "le-dessert"
+        },
+        {
+          "id": "a1-u07-l3-e17",
+          "type": "wordCard",
+          "itemId": "pour-moi"
+        },
+        {
+          "id": "a1-u07-l3-e18",
+          "type": "shadowing",
+          "french": "Pour moi",
+          "itemId": "pour-moi",
+          "audio": "assets/audio/a1/u07/pour_moi.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does the waiter ask?",
+          "french": "Vous prenez un dessert ?",
+          "answer": "If you're having dessert",
+          "options": [
+            "If you're having dessert",
+            "If it was good",
+            "If you want the bill"
+          ],
+          "itemId": "vous-prenez",
+          "audio": "assets/audio/a1/u07/vous_prenez_un_dessert.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La carte": "The menu",
+            "Le plat du jour": "The dish of the day",
+            "Tu veux": "You want",
+            "Pour moi": "For me",
+            "Je prends": "I'll have"
+          }
+        },
+        {
+          "id": "a1-u07-l3-e21",
+          "type": "multipleChoice",
+          "prompt": "You want to see all the dishes. What do you ask for?",
+          "answer": "La carte",
+          "options": [
+            "La carte",
+            "Le dessert",
+            "L'addition"
+          ],
+          "itemId": "la-carte"
+        },
+        {
+          "id": "a1-u07-l3-e22",
+          "type": "listenAndChoose",
+          "prompt": "What does the person order?",
+          "french": "Je prends le plat du jour.",
+          "answer": "The dish of the day",
+          "options": [
+            "The dessert",
+            "The menu",
+            "The dish of the day"
+          ],
+          "itemId": "le-plat-du-jour",
+          "audio": "assets/audio/a1/u07/je_prends_le_plat_du_jour.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e23",
+          "type": "multipleChoice",
+          "prompt": "Which one is better for ordering politely?",
+          "answer": "Je voudrais un café.",
+          "options": [
+            "Je veux un café.",
+            "Je voudrais un café."
+          ],
+          "itemId": "je-veux"
+        },
+        {
+          "id": "a1-u07-l3-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of vouloir.",
+          "pairs": {
+            "Je": "veux",
+            "Il": "veut",
+            "Vous": "voulez"
+          },
+          "itemId": "vous-voulez"
+        },
+        {
+          "id": "a1-u07-l3-e25",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Tu prends quoi ?",
+          "answer": "Tu prends quoi ?",
+          "options": [
+            "Tu fais quoi ?",
+            "Tu prends quoi ?",
+            "Tu veux quoi ?"
+          ],
+          "itemId": "tu-prends",
+          "audio": "assets/audio/a1/u07/tu_prends_quoi.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e26",
+          "type": "multipleChoice",
+          "prompt": "The waiter asks who the tea is for. It is yours. What do you say?",
+          "answer": "C'est pour moi.",
+          "options": [
+            "Encore, merci.",
+            "C'est tout.",
+            "C'est pour moi."
+          ],
+          "itemId": "pour-moi"
+        },
+        {
+          "id": "a1-u07-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Je veux",
+            "Le plat du jour",
+            "Je voudrais",
+            "Je prends"
+          ],
+          "answer": "Le plat du jour",
+          "why": "The others start an order. Le plat du jour is something you order.",
+          "itemId": "je-prends"
+        },
+        {
+          "id": "a1-u07-l3-e28",
+          "type": "listenAndChoose",
+          "prompt": "When does it come?",
+          "french": "Et après, le dessert !",
+          "answer": "At the end",
+          "options": [
+            "At the end",
+            "At the start"
+          ],
+          "itemId": "le-dessert",
+          "audio": "assets/audio/a1/u07/et_apres_le_dessert.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e29",
+          "type": "fillGap",
+          "prompt": "Tu ___ un café ?",
+          "answer": "veux",
+          "options": [
+            "voulez",
+            "veut",
+            "veux"
+          ],
+          "itemId": "tu-veux"
+        },
+        {
+          "id": "a1-u07-l3-e30",
+          "type": "buildSentence",
+          "english": "I'll have the chicken with rice.",
+          "tiles": [
+            "poulet",
+            "prends",
+            "du",
+            "riz",
+            "avec",
+            "je",
+            "le"
+          ],
+          "answer": "Je prends le poulet avec du riz.",
+          "itemId": "je-prends"
+        },
+        {
+          "id": "a1-u07-l3-e31",
+          "type": "fixTheMistake",
+          "wrong": "Vous veux du pain ?",
+          "answer": "Vous voulez du pain ?",
+          "options": [
+            "voulez",
+            "voudrais",
+            "veut"
+          ],
+          "why": "With vous, the form is voulez.",
+          "itemId": "vous-voulez"
+        },
+        {
+          "id": "a1-u07-l3-e32",
+          "type": "fillGap",
+          "prompt": "Vous ___ le plat du jour ?",
+          "answer": "prenez",
+          "options": [
+            "prends",
+            "prenez",
+            "prend"
+          ],
+          "itemId": "vous-prenez"
+        },
+        {
+          "id": "a1-u07-l3-e33",
+          "type": "translate",
+          "english": "The menu, please.",
+          "answer": "La carte, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, la carte."
+          ],
+          "itemId": "la-carte"
+        },
+        {
+          "id": "a1-u07-l3-e34",
+          "type": "buildSentence",
+          "english": "What are you having for dessert? (to a friend)",
+          "tiles": [
+            "prends",
+            "quoi",
+            "pour",
+            "tu",
+            "dessert",
+            "le"
+          ],
+          "answer": "Tu prends quoi pour le dessert ?",
+          "itemId": "le-dessert"
+        },
+        {
+          "id": "a1-u07-l3-e35",
+          "type": "fixTheMistake",
+          "wrong": "Je prend un thé.",
+          "answer": "Je prends un thé.",
+          "options": [
+            "prends",
+            "prendre",
+            "prenez"
+          ],
+          "why": "With je, prendre ends in -ds: je prends. You don't hear the end.",
+          "itemId": "je-prends"
+        },
+        {
+          "id": "a1-u07-l3-e36",
+          "type": "fillGap",
+          "prompt": "___ moi, un jus d'orange, s'il vous plaît.",
+          "answer": "Pour",
+          "options": [
+            "Par",
+            "Pour",
+            "Et"
+          ],
+          "itemId": "pour-moi"
+        },
+        {
+          "id": "a1-u07-l3-e37",
+          "type": "buildSentence",
+          "english": "I want to eat now.",
+          "tiles": [
+            "manger",
+            "veux",
+            "je",
+            "maintenant"
+          ],
+          "answer": "Je veux manger maintenant.",
+          "alsoCorrect": [
+            "Maintenant, je veux manger."
+          ],
+          "itemId": "je-veux"
+        },
+        {
+          "id": "a1-u07-l3-e38",
+          "type": "translate",
+          "english": "Do you want some water? (to a friend)",
+          "answer": "Tu veux de l'eau ?",
+          "alsoCorrect": [
+            "Est-ce que tu veux de l'eau ?",
+            "Veux-tu de l'eau ?"
+          ],
+          "itemId": "tu-veux"
+        },
+        {
+          "id": "a1-u07-l3-e39",
+          "type": "dictation",
+          "answer": "Vous voulez un dessert ?",
+          "itemId": "vous-voulez",
+          "audio": "assets/audio/a1/u07/vous_voulez_un_dessert.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je prends le plat du jour, s'il vous plaît.",
+          "itemId": "le-plat-du-jour",
+          "audio": "assets/audio/a1/u07/je_prends_le_plat_du_jour_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e41",
+          "type": "sayIt",
+          "english": "Do you want a coffee? (to a friend)",
+          "answer": "Tu veux un café ?",
+          "alsoCorrect": [
+            "Est-ce que tu veux un café ?",
+            "Veux-tu un café ?"
+          ],
+          "itemId": "tu-veux"
+        },
+        {
+          "id": "a1-u07-l3-e42",
+          "type": "sayIt",
+          "english": "For me, a tea, please.",
+          "answer": "Pour moi, un thé, s'il vous plaît.",
+          "alsoCorrect": [
+            "Un thé pour moi, s'il vous plaît."
+          ],
+          "itemId": "pour-moi"
+        },
+        {
+          "id": "a1-u07-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La carte, s'il vous plaît.",
+          "itemId": "la-carte",
+          "audio": "assets/audio/a1/u07/la_carte_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e44",
+          "type": "sayIt",
+          "english": "What are you having? (to a friend)",
+          "answer": "Tu prends quoi ?",
+          "alsoCorrect": [
+            "Qu'est-ce que tu prends ?",
+            "Que prends-tu ?"
+          ],
+          "itemId": "tu-prends"
+        },
+        {
+          "id": "a1-u07-l3-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je veux aller au restaurant.",
+          "itemId": "je-veux",
+          "audio": "assets/audio/a1/u07/je_veux_aller_au_restaurant.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e46",
+          "type": "sayIt",
+          "english": "Are you having a dessert? (polite)",
+          "answer": "Vous prenez un dessert ?",
+          "alsoCorrect": [
+            "Est-ce que vous prenez un dessert ?",
+            "Prenez-vous un dessert ?"
+          ],
+          "itemId": "vous-prenez"
+        },
+        {
+          "id": "a1-u07-l3-e47",
+          "type": "sayIt",
+          "english": "I'll have… (order a full meal)",
+          "answer": "Je prends…",
+          "itemId": "je-prends"
+        },
+        {
+          "id": "a1-u07-l3-e48",
+          "type": "dictation",
+          "answer": "Je prends le dessert.",
+          "itemId": "le-dessert",
+          "audio": "assets/audio/a1/u07/je_prends_le_dessert.mp3"
+        },
+        {
+          "id": "a1-u07-l3-e49",
+          "type": "multipleChoice",
+          "prompt": "Your friend asks \"Tu prends quoi ?\" at a restaurant. What does it mean?",
+          "answer": "What are you having?",
+          "options": [
+            "What are you looking for?",
+            "What are you doing?",
+            "What are you having?"
+          ],
+          "itemId": "tu-prends"
+        },
+        {
+          "id": "a1-u07-l3-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je veux": "I want",
+            "Tu veux": "You want",
+            "Je prends": "I'll have",
+            "La carte": "The menu",
+            "Vous voulez": "You want (polite, or several)",
+            "Le plat du jour": "The dish of the day",
+            "Le dessert": "Dessert",
+            "Vous prenez": "You're having (polite, or several)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-l4",
+      "title": "Enjoy your meal!",
+      "topic": "At the table",
+      "outcome": "You can talk about what you drink, say what you don't eat, and ask for more.",
+      "phaseSizes": [4, 14, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "je-bois",
+          "type": "grammar",
+          "french": "Je bois",
+          "english": "I drink",
+          "verb": "boire",
+          "pronunciation": "zhuh BWAH",
+          "audio": "assets/audio/a1/u07/je_bois.mp3",
+          "note": "The verb is boire. Oi sounds like \"wah\", as in moi and trois.",
+          "exampleFrench": "Je bois un café le matin.",
+          "exampleEnglish": "I drink a coffee in the morning."
+        },
+        {
+          "id": "tu-bois",
+          "type": "grammar",
+          "french": "Tu bois",
+          "english": "You drink (to a friend)",
+          "verb": "boire",
+          "pronunciation": "tew BWAH",
+          "audio": "assets/audio/a1/u07/tu_bois.mp3",
+          "note": "He drinks is il boit. All three sound the same.",
+          "exampleFrench": "Tu bois quoi ?",
+          "exampleEnglish": "What are you drinking?"
+        },
+        {
+          "id": "vous-buvez",
+          "type": "grammar",
+          "french": "Vous buvez",
+          "english": "You drink (polite, or several people)",
+          "verb": "boire",
+          "pronunciation": "voo bew-VAY",
+          "audio": "assets/audio/a1/u07/vous_buvez.mp3",
+          "note": "The oi changes to u: nous buvons, vous buvez.",
+          "exampleFrench": "Vous buvez du thé ?",
+          "exampleEnglish": "Do you drink tea?"
+        },
+        {
+          "id": "pas-de",
+          "type": "grammar",
+          "french": "Pas de…",
+          "english": "No / Not any…",
+          "pronunciation": "pah DUH",
+          "audio": "assets/audio/a1/u07/pas_de.mp3",
+          "note": "After ne… pas, du, de la, des and un all become de: je ne mange pas de viande.",
+          "exampleFrench": "Je ne mange pas de viande.",
+          "exampleEnglish": "I don't eat meat."
+        },
+        {
+          "id": "encore",
+          "type": "word",
+          "french": "Encore",
+          "english": "More / Again",
+          "pronunciation": "ahn-KOR",
+          "audio": "assets/audio/a1/u07/encore.mp3",
+          "note": "To ask for more of something: encore du pain. It also means \"again\".",
+          "exampleFrench": "Encore du pain, s'il vous plaît.",
+          "exampleEnglish": "More bread, please."
+        },
+        {
+          "id": "un-verre",
+          "type": "word",
+          "french": "Un verre",
+          "english": "A glass",
+          "pronunciation": "uhn VEHR",
+          "audio": "assets/audio/a1/u07/un_verre.mp3",
+          "note": "Add de and the drink: un verre d'eau is a glass of water.",
+          "exampleFrench": "Un verre d'eau, s'il vous plaît.",
+          "exampleEnglish": "A glass of water, please."
+        },
+        {
+          "id": "une-bouteille",
+          "type": "word",
+          "french": "Une bouteille",
+          "english": "A bottle",
+          "pronunciation": "ewn boo-TAY",
+          "audio": "assets/audio/a1/u07/une_bouteille.mp3",
+          "note": "It ends with a soft y, like famille. For free tap water, ask for une carafe d'eau.",
+          "exampleFrench": "Une bouteille d'eau pour la table.",
+          "exampleEnglish": "A bottle of water for the table."
+        },
+        {
+          "id": "une-table",
+          "type": "word",
+          "french": "Une table",
+          "english": "A table",
+          "pronunciation": "ewn TABL",
+          "audio": "assets/audio/a1/u07/une_table.mp3",
+          "note": "To get one, say for how many: une table pour deux.",
+          "exampleFrench": "Une table pour deux, s'il vous plaît.",
+          "exampleEnglish": "A table for two, please."
+        },
+        {
+          "id": "cest-delicieux",
+          "type": "phrase",
+          "french": "C'est délicieux",
+          "english": "It's delicious",
+          "pronunciation": "seh day-lee-SYUH",
+          "audio": "assets/audio/a1/u07/cest_delicieux.mp3",
+          "note": "Stronger than c'est bon. The x is silent.",
+          "exampleFrench": "Le poulet, c'est délicieux !",
+          "exampleEnglish": "The chicken is delicious!"
+        },
+        {
+          "id": "bon-appetit",
+          "type": "phrase",
+          "french": "Bon appétit !",
+          "english": "Enjoy your meal!",
+          "pronunciation": "boh na-pay-TEE",
+          "audio": "assets/audio/a1/u07/bon_appetit.mp3",
+          "note": "Say it before people start to eat, also to strangers. The last t is silent.",
+          "exampleFrench": "Voici le poulet. Bon appétit !",
+          "exampleEnglish": "Here is the chicken. Enjoy your meal!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u07-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Je veux": "I want",
+            "Je prends": "I'll have",
+            "La carte": "The menu",
+            "Le dessert": "Dessert",
+            "Du poulet": "Some chicken",
+            "Froid": "Cold"
+          }
+        },
+        {
+          "id": "a1-u07-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does your friend offer you?",
+          "french": "Tu veux un jus d'orange ?",
+          "answer": "A drink",
+          "options": [
+            "A drink",
+            "A table",
+            "A dessert"
+          ],
+          "itemId": "tu-veux",
+          "audio": "assets/audio/a1/u07/tu_veux_un_jus_dorange.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e3",
+          "type": "fillGap",
+          "prompt": "Pour moi, le plat ___ jour.",
+          "answer": "du",
+          "options": [
+            "de",
+            "le",
+            "du"
+          ],
+          "itemId": "le-plat-du-jour"
+        },
+        {
+          "id": "a1-u07-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: everyone has their plate, and Awa says \"Bon appétit !\" What does she mean?",
+          "answer": "Enjoy your meal",
+          "options": [
+            "The food is ready",
+            "Enjoy your meal",
+            "I'm not hungry"
+          ],
+          "itemId": "bon-appetit"
+        },
+        {
+          "id": "a1-u07-l4-e5",
+          "type": "wordCard",
+          "itemId": "je-bois"
+        },
+        {
+          "id": "a1-u07-l4-e6",
+          "type": "shadowing",
+          "french": "Je bois",
+          "itemId": "je-bois",
+          "audio": "assets/audio/a1/u07/je_bois.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e7",
+          "type": "wordCard",
+          "itemId": "tu-bois"
+        },
+        {
+          "id": "a1-u07-l4-e8",
+          "type": "wordCard",
+          "itemId": "vous-buvez"
+        },
+        {
+          "id": "a1-u07-l4-e9",
+          "type": "wordCard",
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u07-l4-e10",
+          "type": "shadowing",
+          "french": "Je ne mange pas de viande.",
+          "itemId": "pas-de",
+          "audio": "assets/audio/a1/u07/je_ne_mange_pas_de_viande.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e11",
+          "type": "wordCard",
+          "itemId": "encore"
+        },
+        {
+          "id": "a1-u07-l4-e12",
+          "type": "wordCard",
+          "itemId": "un-verre"
+        },
+        {
+          "id": "a1-u07-l4-e13",
+          "type": "wordCard",
+          "itemId": "une-bouteille"
+        },
+        {
+          "id": "a1-u07-l4-e14",
+          "type": "shadowing",
+          "french": "Une bouteille",
+          "itemId": "une-bouteille",
+          "audio": "assets/audio/a1/u07/une_bouteille.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e15",
+          "type": "wordCard",
+          "itemId": "une-table"
+        },
+        {
+          "id": "a1-u07-l4-e16",
+          "type": "wordCard",
+          "itemId": "cest-delicieux"
+        },
+        {
+          "id": "a1-u07-l4-e17",
+          "type": "wordCard",
+          "itemId": "bon-appetit"
+        },
+        {
+          "id": "a1-u07-l4-e18",
+          "type": "shadowing",
+          "french": "Bon appétit !",
+          "itemId": "bon-appetit",
+          "audio": "assets/audio/a1/u07/bon_appetit.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e19",
+          "type": "listenAndChoose",
+          "prompt": "What does she drink?",
+          "french": "Elle boit de l'eau.",
+          "answer": "Water",
+          "options": [
+            "Tea",
+            "Milk",
+            "Water"
+          ],
+          "itemId": "je-bois",
+          "audio": "assets/audio/a1/u07/elle_boit_de_leau.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e20",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un verre": "A glass",
+            "Une bouteille": "A bottle",
+            "Une table": "A table",
+            "Encore": "More",
+            "C'est délicieux": "It's delicious"
+          }
+        },
+        {
+          "id": "a1-u07-l4-e21",
+          "type": "multipleChoice",
+          "prompt": "You are two people, and you arrive at a restaurant. What do you say?",
+          "answer": "Une table pour deux, s'il vous plaît.",
+          "options": [
+            "Deux bouteilles, s'il vous plaît.",
+            "Une table pour deux, s'il vous plaît.",
+            "L'addition, s'il vous plaît."
+          ],
+          "itemId": "une-table"
+        },
+        {
+          "id": "a1-u07-l4-e22",
+          "type": "listenAndChoose",
+          "prompt": "Does he eat meat?",
+          "french": "Je ne mange pas de viande.",
+          "answer": "No",
+          "options": [
+            "Yes, often",
+            "Yes, a little",
+            "No"
+          ],
+          "itemId": "pas-de",
+          "audio": "assets/audio/a1/u07/je_ne_mange_pas_de_viande.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e23",
+          "type": "multipleChoice",
+          "prompt": "Your plate of rice was good, and you want more. What do you say?",
+          "answer": "Encore du riz, s'il vous plaît.",
+          "options": [
+            "Pas de riz, merci.",
+            "Sans riz, s'il vous plaît.",
+            "Encore du riz, s'il vous plaît."
+          ],
+          "itemId": "encore"
+        },
+        {
+          "id": "a1-u07-l4-e24",
+          "type": "match",
+          "prompt": "Match each word to its form of boire.",
+          "pairs": {
+            "Je": "bois",
+            "Il": "boit",
+            "Nous": "buvons",
+            "Vous": "buvez",
+            "Ils": "boivent"
+          },
+          "itemId": "vous-buvez"
+        },
+        {
+          "id": "a1-u07-l4-e25",
+          "type": "listenAndChoose",
+          "prompt": "What does the person order?",
+          "french": "Un verre d'eau, s'il vous plaît.",
+          "answer": "A glass of water",
+          "options": [
+            "A cold tea",
+            "A glass of water",
+            "A bottle of water"
+          ],
+          "itemId": "un-verre",
+          "audio": "assets/audio/a1/u07/un_verre_deau_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e26",
+          "type": "multipleChoice",
+          "prompt": "Which one is stronger than \"C'est bon\" ?",
+          "answer": "C'est délicieux",
+          "options": [
+            "C'est chaud",
+            "C'est délicieux",
+            "C'est tout"
+          ],
+          "itemId": "cest-delicieux"
+        },
+        {
+          "id": "a1-u07-l4-e27",
+          "type": "listenAndChoose",
+          "prompt": "Which one did you hear?",
+          "french": "Tu bois quoi ?",
+          "answer": "Tu bois quoi ?",
+          "options": [
+            "Tu bois quoi ?",
+            "Tu veux quoi ?",
+            "Tu vois quoi ?"
+          ],
+          "itemId": "tu-bois",
+          "audio": "assets/audio/a1/u07/tu_bois_quoi.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Bon appétit !",
+            "Un verre",
+            "Une table",
+            "Une bouteille"
+          ],
+          "answer": "Bon appétit !",
+          "why": "The others are things in a restaurant.",
+          "itemId": "une-bouteille"
+        },
+        {
+          "id": "a1-u07-l4-e29",
+          "type": "fillGap",
+          "prompt": "Je ___ du thé le matin.",
+          "answer": "bois",
+          "options": [
+            "buvez",
+            "bois",
+            "boit"
+          ],
+          "itemId": "je-bois"
+        },
+        {
+          "id": "a1-u07-l4-e30",
+          "type": "buildSentence",
+          "english": "I don't drink coffee, but I drink tea.",
+          "tiles": [
+            "bois",
+            "bois",
+            "café",
+            "pas",
+            "je",
+            "du",
+            "thé",
+            "de",
+            "mais",
+            "ne",
+            "je"
+          ],
+          "answer": "Je ne bois pas de café, mais je bois du thé.",
+          "alsoCorrect": [
+            "Je bois du thé, mais je ne bois pas de café."
+          ],
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u07-l4-e31",
+          "type": "fixTheMistake",
+          "wrong": "Je ne bois pas du lait.",
+          "answer": "Je ne bois pas de lait.",
+          "options": [
+            "des",
+            "le",
+            "de"
+          ],
+          "why": "After ne… pas, \"some\" is always de.",
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u07-l4-e32",
+          "type": "fillGap",
+          "prompt": "Vous ___ de l'eau ?",
+          "answer": "buvez",
+          "options": [
+            "buvez",
+            "boivent",
+            "bois"
+          ],
+          "itemId": "vous-buvez"
+        },
+        {
+          "id": "a1-u07-l4-e33",
+          "type": "translate",
+          "english": "Enjoy your meal!",
+          "answer": "Bon appétit !",
+          "alsoCorrect": [
+            "Bon app !"
+          ],
+          "itemId": "bon-appetit"
+        },
+        {
+          "id": "a1-u07-l4-e34",
+          "type": "buildSentence",
+          "english": "A table for four, please.",
+          "tiles": [
+            "vous",
+            "table",
+            "quatre",
+            "pour",
+            "plaît",
+            "une",
+            "s'il"
+          ],
+          "answer": "Une table pour quatre, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, une table pour quatre."
+          ],
+          "itemId": "une-table"
+        },
+        {
+          "id": "a1-u07-l4-e35",
+          "type": "fixTheMistake",
+          "wrong": "Un bouteille d'eau, s'il vous plaît.",
+          "answer": "Une bouteille d'eau, s'il vous plaît.",
+          "options": [
+            "une",
+            "des",
+            "du"
+          ],
+          "why": "Bouteille is feminine, so it takes une.",
+          "itemId": "une-bouteille"
+        },
+        {
+          "id": "a1-u07-l4-e36",
+          "type": "fillGap",
+          "prompt": "___ un peu de poulet ? — Oui, c'est délicieux !",
+          "answer": "Encore",
+          "options": [
+            "Jamais",
+            "Encore",
+            "Sans"
+          ],
+          "itemId": "encore"
+        },
+        {
+          "id": "a1-u07-l4-e37",
+          "type": "buildSentence",
+          "english": "What are you drinking, Léa? (to a friend)",
+          "tiles": [
+            "tu",
+            "bois",
+            "Léa",
+            "quoi"
+          ],
+          "answer": "Tu bois quoi, Léa ?",
+          "alsoCorrect": [
+            "Léa, tu bois quoi ?"
+          ],
+          "itemId": "tu-bois"
+        },
+        {
+          "id": "a1-u07-l4-e38",
+          "type": "translate",
+          "english": "It's delicious!",
+          "answer": "C'est délicieux !",
+          "alsoCorrect": [
+            "C'est très bon !"
+          ],
+          "itemId": "cest-delicieux"
+        },
+        {
+          "id": "a1-u07-l4-e39",
+          "type": "dictation",
+          "answer": "Un verre de lait.",
+          "itemId": "un-verre",
+          "audio": "assets/audio/a1/u07/un_verre_de_lait.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e40",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Une table pour deux, s'il vous plaît.",
+          "itemId": "une-table",
+          "audio": "assets/audio/a1/u07/une_table_pour_deux_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e41",
+          "type": "sayIt",
+          "english": "I don't eat meat.",
+          "answer": "Je ne mange pas de viande.",
+          "alsoCorrect": [
+            "Je mange pas de viande."
+          ],
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u07-l4-e42",
+          "type": "sayIt",
+          "english": "What are you drinking? (to a friend)",
+          "answer": "Tu bois quoi ?",
+          "alsoCorrect": [
+            "Qu'est-ce que tu bois ?",
+            "Que bois-tu ?"
+          ],
+          "itemId": "tu-bois"
+        },
+        {
+          "id": "a1-u07-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Encore un verre d'eau, s'il vous plaît.",
+          "itemId": "encore",
+          "audio": "assets/audio/a1/u07/encore_un_verre_deau_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e44",
+          "type": "sayIt",
+          "english": "I drink a coffee in the morning.",
+          "answer": "Je bois un café le matin.",
+          "alsoCorrect": [
+            "Le matin, je bois un café."
+          ],
+          "itemId": "je-bois"
+        },
+        {
+          "id": "a1-u07-l4-e45",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous buvez du thé ou du café ?",
+          "itemId": "vous-buvez",
+          "audio": "assets/audio/a1/u07/vous_buvez_du_the_ou_du_cafe.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e46",
+          "type": "sayIt",
+          "english": "It's delicious!",
+          "answer": "C'est délicieux !",
+          "itemId": "cest-delicieux"
+        },
+        {
+          "id": "a1-u07-l4-e47",
+          "type": "sayIt",
+          "english": "I don't eat… (say something you never eat)",
+          "answer": "Je ne mange pas de…",
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u07-l4-e48",
+          "type": "dictation",
+          "answer": "Une bouteille d'eau, s'il vous plaît.",
+          "itemId": "une-bouteille",
+          "audio": "assets/audio/a1/u07/une_bouteille_deau_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l4-e49",
+          "type": "multipleChoice",
+          "prompt": "The waiter puts down your plate. What will he probably say?",
+          "answer": "Bon appétit !",
+          "options": [
+            "Bon appétit !",
+            "Bonne nuit !",
+            "Au revoir !"
+          ],
+          "itemId": "bon-appetit"
+        },
+        {
+          "id": "a1-u07-l4-e50",
+          "type": "speedRound",
+          "pairs": {
+            "Je bois": "I drink",
+            "Un verre": "A glass",
+            "Une bouteille": "A bottle",
+            "Encore": "More",
+            "Tu bois": "You drink (to a friend)",
+            "C'est délicieux": "It's delicious",
+            "Vous buvez": "You drink (polite, or several)",
+            "Bon appétit !": "Enjoy your meal!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-l5",
+      "title": "Lunch in Abidjan",
+      "outcome": "You can have a whole meal at a restaurant in French.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u07-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une table": "A table",
+            "La carte": "The menu",
+            "Un verre": "A glass",
+            "Une bouteille": "A bottle",
+            "Du pain": "Some bread",
+            "De l'eau": "Some water",
+            "Le plat du jour": "The dish of the day"
+          }
+        },
+        {
+          "id": "a1-u07-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Moussa meets you at the door. What does he ask?",
+          "french": "Bonjour ! Une table pour deux ?",
+          "answer": "If you are two people",
+          "options": [
+            "If you are two people",
+            "If it is two o'clock",
+            "If you have two tables"
+          ],
+          "itemId": "une-table",
+          "audio": "assets/audio/a1/u07/bonjour_une_table_pour_deux.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e3",
+          "type": "multipleChoice",
+          "prompt": "You want to see the dishes. What do you say?",
+          "answer": "La carte, s'il vous plaît.",
+          "options": [
+            "C'est tout, merci.",
+            "L'addition, s'il vous plaît.",
+            "La carte, s'il vous plaît."
+          ],
+          "itemId": "la-carte"
+        },
+        {
+          "id": "a1-u07-l5-e4",
+          "type": "buildSentence",
+          "english": "I'm hungry and I'm thirsty.",
+          "tiles": [
+            "faim",
+            "soif",
+            "j'ai",
+            "et",
+            "j'ai"
+          ],
+          "answer": "J'ai faim et j'ai soif.",
+          "alsoCorrect": [
+            "J'ai soif et j'ai faim."
+          ],
+          "itemId": "jai-faim"
+        },
+        {
+          "id": "a1-u07-l5-e5",
+          "type": "fixTheMistake",
+          "wrong": "Nous sommes faim.",
+          "answer": "Nous avons faim.",
+          "options": [
+            "allons",
+            "avez",
+            "avons"
+          ],
+          "why": "In French you have hunger, so use avoir: nous avons faim.",
+          "itemId": "jai-faim"
+        },
+        {
+          "id": "a1-u07-l5-e6",
+          "type": "fillGap",
+          "prompt": "D'abord, je voudrais une ___ d'eau.",
+          "answer": "bouteille",
+          "options": [
+            "table",
+            "bouteille",
+            "verre"
+          ],
+          "itemId": "une-bouteille"
+        },
+        {
+          "id": "a1-u07-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Du poulet": "Some chicken",
+            "Du riz": "Some rice",
+            "De la viande": "Some meat",
+            "Des légumes": "Some vegetables",
+            "Des fruits": "Some fruit",
+            "Du lait": "Some milk",
+            "Un croissant": "A croissant",
+            "Un thé": "A tea"
+          }
+        },
+        {
+          "id": "a1-u07-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does Moussa ask?",
+          "french": "Vous voulez du pain ?",
+          "answer": "If you want bread",
+          "options": [
+            "If you like chicken",
+            "If you want water",
+            "If you want bread"
+          ],
+          "itemId": "vous-voulez",
+          "audio": "assets/audio/a1/u07/vous_voulez_du_pain.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e9",
+          "type": "match",
+          "prompt": "Match each word to its small word.",
+          "pairs": {
+            "du": "riz",
+            "de la": "viande",
+            "des": "légumes",
+            "de l'": "eau"
+          },
+          "itemId": "du-riz"
+        },
+        {
+          "id": "a1-u07-l5-e10",
+          "type": "fillGap",
+          "prompt": "Je ___ le poulet, s'il vous plaît.",
+          "answer": "prends",
+          "options": [
+            "prenez",
+            "prends",
+            "prend"
+          ],
+          "itemId": "je-prends"
+        },
+        {
+          "id": "a1-u07-l5-e11",
+          "type": "fixTheMistake",
+          "wrong": "Je ne mange pas des viande.",
+          "answer": "Je ne mange pas de viande.",
+          "options": [
+            "la",
+            "de",
+            "du"
+          ],
+          "why": "After ne… pas, \"some\" is always de.",
+          "itemId": "pas-de"
+        },
+        {
+          "id": "a1-u07-l5-e12",
+          "type": "buildSentence",
+          "english": "For me, chicken with vegetables, please.",
+          "tiles": [
+            "plaît",
+            "s'il",
+            "moi",
+            "du",
+            "vous",
+            "pour",
+            "poulet",
+            "légumes",
+            "avec",
+            "des"
+          ],
+          "answer": "Pour moi, du poulet avec des légumes, s'il vous plaît.",
+          "itemId": "pour-moi"
+        },
+        {
+          "id": "a1-u07-l5-e13",
+          "type": "translate",
+          "english": "What are you having? (to a friend)",
+          "answer": "Tu prends quoi ?",
+          "alsoCorrect": [
+            "Qu'est-ce que tu prends ?",
+            "Que prends-tu ?"
+          ],
+          "itemId": "tu-prends"
+        },
+        {
+          "id": "a1-u07-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Moussa want to know?",
+          "french": "Et vous buvez quoi ?",
+          "answer": "What you want to drink",
+          "options": [
+            "What you want to drink",
+            "Where you want to sit",
+            "What you want to eat"
+          ],
+          "itemId": "vous-buvez",
+          "audio": "assets/audio/a1/u07/et_vous_buvez_quoi.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "You want a cold drink. What do you say?",
+          "answer": "Un jus d'orange froid, s'il vous plaît.",
+          "options": [
+            "Un jus d'orange chaud, s'il vous plaît.",
+            "Un jus d'orange froid, s'il vous plaît.",
+            "Un thé chaud, s'il vous plaît."
+          ],
+          "itemId": "froid"
+        },
+        {
+          "id": "a1-u07-l5-e16",
+          "type": "fillGap",
+          "prompt": "Je ne ___ pas de café.",
+          "answer": "bois",
+          "options": [
+            "boit",
+            "buvez",
+            "bois"
+          ],
+          "itemId": "je-bois"
+        },
+        {
+          "id": "a1-u07-l5-e17",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Chaud": "froid",
+            "Avec": "sans",
+            "Encore": "c'est tout"
+          },
+          "itemId": "chaud"
+        },
+        {
+          "id": "a1-u07-l5-e18",
+          "type": "fixTheMistake",
+          "wrong": "Tu veut un thé ?",
+          "answer": "Tu veux un thé ?",
+          "options": [
+            "voudrais",
+            "veux",
+            "voulez"
+          ],
+          "why": "With tu, the form is veux. It sounds the same as veut.",
+          "itemId": "tu-veux"
+        },
+        {
+          "id": "a1-u07-l5-e19",
+          "type": "buildSentence",
+          "english": "I drink tea without sugar.",
+          "tiles": [
+            "bois",
+            "du",
+            "je",
+            "sans",
+            "sucre",
+            "thé"
+          ],
+          "answer": "Je bois du thé sans sucre.",
+          "itemId": "sans"
+        },
+        {
+          "id": "a1-u07-l5-e20",
+          "type": "dictation",
+          "answer": "Tu bois du lait ?",
+          "itemId": "tu-bois",
+          "audio": "assets/audio/a1/u07/tu_bois_du_lait.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Moussa say?",
+          "french": "Voici le plat du jour. Bon appétit !",
+          "answer": "Enjoy your meal",
+          "options": [
+            "Here is the bill",
+            "Would you like dessert?",
+            "Enjoy your meal"
+          ],
+          "itemId": "bon-appetit",
+          "audio": "assets/audio/a1/u07/voici_le_plat_du_jour_bon_appetit.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e22",
+          "type": "multipleChoice",
+          "prompt": "You love the food. What do you tell Moussa?",
+          "answer": "C'est délicieux !",
+          "options": [
+            "C'est délicieux !",
+            "C'est froid !",
+            "C'est tout !"
+          ],
+          "itemId": "cest-delicieux"
+        },
+        {
+          "id": "a1-u07-l5-e23",
+          "type": "fillGap",
+          "prompt": "Encore ___ riz, s'il vous plaît.",
+          "answer": "du",
+          "options": [
+            "de la",
+            "du",
+            "des"
+          ],
+          "itemId": "encore"
+        },
+        {
+          "id": "a1-u07-l5-e24",
+          "type": "listenAndChoose",
+          "prompt": "What does Moussa ask at the end?",
+          "french": "Vous prenez un dessert ?",
+          "answer": "If you're having dessert",
+          "options": [
+            "If you're still hungry",
+            "If you're paying",
+            "If you're having dessert"
+          ],
+          "itemId": "vous-prenez",
+          "audio": "assets/audio/a1/u07/vous_prenez_un_dessert.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e25",
+          "type": "buildSentence",
+          "english": "I'd like some fruit for dessert.",
+          "tiles": [
+            "je",
+            "dessert",
+            "le",
+            "voudrais",
+            "pour",
+            "des",
+            "fruits"
+          ],
+          "answer": "Je voudrais des fruits pour le dessert.",
+          "alsoCorrect": [
+            "Pour le dessert, je voudrais des fruits."
+          ],
+          "itemId": "le-dessert"
+        },
+        {
+          "id": "a1-u07-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "Your friend tells Moussa \"Je veux un café.\" What is more polite?",
+          "answer": "Je voudrais un café, s'il vous plaît.",
+          "options": [
+            "Je voudrais un café, s'il vous plaît.",
+            "Je veux un café maintenant.",
+            "Un café !"
+          ],
+          "itemId": "je-veux"
+        },
+        {
+          "id": "a1-u07-l5-e27",
+          "type": "translate",
+          "english": "That's all, thank you.",
+          "answer": "C'est tout, merci.",
+          "alsoCorrect": [
+            "Merci, c'est tout.",
+            "Ce sera tout, merci."
+          ],
+          "itemId": "cest-tout"
+        },
+        {
+          "id": "a1-u07-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Une table pour deux, s'il vous plaît.",
+          "itemId": "une-table",
+          "audio": "assets/audio/a1/u07/une_table_pour_deux_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e29",
+          "type": "sayIt",
+          "english": "I'd like the dish of the day.",
+          "answer": "Je voudrais le plat du jour.",
+          "alsoCorrect": [
+            "Je prends le plat du jour."
+          ],
+          "itemId": "le-plat-du-jour"
+        },
+        {
+          "id": "a1-u07-l5-e30",
+          "type": "sayIt",
+          "english": "I'm thirsty.",
+          "answer": "J'ai soif.",
+          "itemId": "jai-soif"
+        },
+        {
+          "id": "a1-u07-l5-e31",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais un verre d'eau et du pain.",
+          "itemId": "un-verre",
+          "audio": "assets/audio/a1/u07/je_voudrais_un_verre_deau_et_du_pain.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e32",
+          "type": "sayIt",
+          "english": "I don't eat meat.",
+          "answer": "Je ne mange pas de viande.",
+          "alsoCorrect": [
+            "Je mange pas de viande."
+          ],
+          "itemId": "de-la-viande"
+        },
+        {
+          "id": "a1-u07-l5-e33",
+          "type": "sayIt",
+          "english": "It's very good!",
+          "answer": "C'est très bon !",
+          "alsoCorrect": [
+            "C'est délicieux !"
+          ],
+          "itemId": "bon"
+        },
+        {
+          "id": "a1-u07-l5-e34",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un jus d'orange pour moi, s'il vous plaît.",
+          "itemId": "un-jus-dorange",
+          "audio": "assets/audio/a1/u07/un_jus_dorange_pour_moi_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e35",
+          "type": "sayIt",
+          "english": "The bill, please.",
+          "answer": "L'addition, s'il vous plaît.",
+          "itemId": "laddition"
+        },
+        {
+          "id": "a1-u07-l5-e36",
+          "type": "sayIt",
+          "english": "Order your favourite meal: I'd like…",
+          "answer": "Je voudrais…",
+          "itemId": "je-voudrais"
+        },
+        {
+          "id": "a1-u07-l5-e37",
+          "type": "dictation",
+          "answer": "L'addition, s'il vous plaît",
+          "itemId": "laddition",
+          "audio": "assets/audio/a1/u07/laddition_sil_vous_plait.mp3"
+        },
+        {
+          "id": "a1-u07-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Moussa says \"Merci, bonne journée !\" What do you answer?",
+          "answer": "Merci, au revoir !",
+          "options": [
+            "Merci, au revoir !",
+            "Oui, je veux bien.",
+            "Bon appétit !"
+          ],
+          "itemId": "au-revoir"
+        },
+        {
+          "id": "a1-u07-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "J'ai faim": "I'm hungry",
+            "J'ai soif": "I'm thirsty",
+            "Je voudrais": "I would like",
+            "Je prends": "I'll have",
+            "Chaud": "Hot",
+            "Encore": "More",
+            "Sans": "Without",
+            "Pour moi": "For me"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "a1-u07-rp",
+    "title": "Lunch in Abidjan",
+    "setting": "A small restaurant in Abidjan at lunchtime. The waiter comes to your table.",
+    "aiRole": "Moussa, a cheerful waiter who recommends the dish of the day",
+    "learnerGoal": "Order a main dish and a drink, say one thing you don't eat, ask for something more, and ask for the bill.",
+    "openingLine": "Bonjour ! Une table pour une personne ?",
+    "targetPhrases": [
+      "Je voudrais…",
+      "Je prends…",
+      "Je ne mange pas de…",
+      "Encore un peu de…",
+      "C'est délicieux !",
+      "L'addition, s'il vous plaît"
+    ],
+    "maxTurns": 8
+  }
+}

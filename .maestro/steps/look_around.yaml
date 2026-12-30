@@ -1,0 +1,43 @@
+# The four tabs, and a page or two behind them.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: 'Continue'
+    timeout: 60000
+- takeScreenshot: 22-home
+- tapOn: 'Road'
+- extendedWaitUntil:
+    visible: '.*you are here.*'
+    timeout: 60000
+- takeScreenshot: 23-road
+- tapOn: '.*you are here.*'
+- extendedWaitUntil:
+    visible: '.*Back.*'
+    timeout: 60000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 24-level
+- tapOn: '.*Back.*'
+- extendedWaitUntil:
+    visible: '.*you are here.*'
+    timeout: 60000
+- tapOn: 'Practice'
+- extendedWaitUntil:
+    visible: '.*Go to your lessons.*'
+    timeout: 60000
+- takeScreenshot: 25-practice
+- tapOn: 'Me'
+- extendedWaitUntil:
+    visible: '.*Speaking speed.*'
+    timeout: 60000
+- takeScreenshot: 26-me
+- tapOn: '.*Speaking speed.*'
+- extendedWaitUntil:
+    visible: 'Done'
+    timeout: 60000
+- takeScreenshot: 27-speed
+- tapOn: 'Done'
+- tapOn: 'Home'
+- extendedWaitUntil:
+    visible: 'Continue'
+    timeout: 60000

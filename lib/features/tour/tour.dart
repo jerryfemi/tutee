@@ -1,27 +1,36 @@
+import 'package:flutter/widgets.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 part 'tour.g.dart';
 
-/// What Pompon says about each tab, in the order of the tabs.
+/// What Pompon says about each tab, in the order of the tabs, and then about
+/// the first lesson.
 enum TourStep {
   home('This is Home', 'Your next lesson and a small plan for today.'),
-  road('This is your Road', 'Every unit on the way, and how far you have come.'),
+  road('This is your Road', 'Every unit on the way, in order.'),
   practice(
     'Practise any time',
-    'Finish the lesson and its words come here to stay fresh.',
+    'Words you learn come here, so you keep them.',
   ),
-  me('Me is for you', 'Your plan, how fast I speak, and help.');
+  me('Me is for you', 'Your plan, how fast I speak, and help.'),
+  start(
+    'Start here',
+    'Your next lesson is always on Home. This is your first one.',
+  );
 
   const TourStep(this.title, this.message);
 
   final String title;
   final String message;
 
+  /// The tab that is lit. The first lesson is on Home.
+  int get tab => this == start ? home.index : index;
+
   bool get isLast => this == values.last;
 }
 
-/// The first look around the app, from the break in the first lesson. Null when
-/// nobody is on it.
+/// The first look around the app, right after the welcome. Null when nobody is
+/// on it.
 @Riverpod(keepAlive: true)
 class Tour extends _$Tour {
   @override
@@ -37,3 +46,7 @@ class Tour extends _$Tour {
 
   void end() => state = null;
 }
+
+/// On the lesson card of Home, so that the tour's last step can point at it.
+@Riverpod(keepAlive: true)
+GlobalKey lessonCardAnchor(Ref ref) => GlobalKey();

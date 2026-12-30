@@ -1,0 +1,3020 @@
+{
+  "id": "c2-u04",
+  "level": "C2",
+  "number": 4,
+  "title": "Specialised fields",
+  "summary": "Follow lawyers, doctors and engineers, and put their words into plain French.",
+  "goals": [
+    "Follow a court case in the news",
+    "Read the small print of a contract",
+    "Understand a doctor who speaks fast",
+    "Follow a technical meeting about software",
+    "Explain a hard word simply to someone who needs it"
+  ],
+  "lessons": [
+    {
+      "id": "c2-u04-l1",
+      "title": "In the dock",
+      "topic": "Law: a trial",
+      "outcome": "You can follow a court case in the news.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "plaider-coupable",
+          "type": "phrase",
+          "french": "Plaider coupable",
+          "english": "To plead guilty",
+          "verb": "plaider",
+          "pronunciation": "pleh-DAY koo-PAHBL",
+          "audio": "assets/audio/c2/u04/plaider_coupable.mp3",
+          "note": "In France this exists since 2004, for lesser offences.",
+          "exampleFrench": "Il a décidé de plaider coupable.",
+          "exampleEnglish": "He decided to plead guilty."
+        },
+        {
+          "id": "un-prevenu",
+          "type": "word",
+          "french": "Un prévenu",
+          "english": "A defendant",
+          "pronunciation": "uhn pray-VNEW",
+          "audio": "assets/audio/c2/u04/un_prevenu.mp3",
+          "note": "For lesser offences. For the most serious crimes: un accusé.",
+          "exampleFrench": "Le prévenu nie les faits.",
+          "exampleEnglish": "The defendant denies the charges."
+        },
+        {
+          "id": "un-procureur",
+          "type": "word",
+          "french": "Un procureur",
+          "english": "A public prosecutor",
+          "pronunciation": "uhn pro-kew-RUHR",
+          "audio": "assets/audio/c2/u04/un_procureur.mp3",
+          "note": "He or she speaks for society, and asks for a sentence.",
+          "exampleFrench": "La procureure demande un an de prison.",
+          "exampleEnglish": "The prosecutor is asking for a year in prison."
+        },
+        {
+          "id": "un-alibi",
+          "type": "word",
+          "french": "Un alibi",
+          "english": "An alibi",
+          "pronunciation": "uhn na-lee-BEE",
+          "audio": "assets/audio/c2/u04/un_alibi.mp3",
+          "note": "Latin for \"elsewhere\".",
+          "exampleFrench": "Son alibi est solide.",
+          "exampleEnglish": "His alibi is solid."
+        },
+        {
+          "id": "un-jure",
+          "type": "word",
+          "french": "Un juré",
+          "english": "A juror",
+          "pronunciation": "uhn zhew-RAY",
+          "audio": "assets/audio/c2/u04/un_jure.mp3",
+          "note": "French jurors are picked by lot from the voters' list.",
+          "exampleFrench": "Les jurés ont délibéré six heures.",
+          "exampleEnglish": "The jurors deliberated for six hours."
+        },
+        {
+          "id": "un-verdict",
+          "type": "word",
+          "french": "Un verdict",
+          "english": "A verdict",
+          "pronunciation": "uhn vehr-DEEKT",
+          "audio": "assets/audio/c2/u04/un_verdict.mp3",
+          "note": "Both the c and the t are heard.",
+          "exampleFrench": "Le verdict est tombé hier soir.",
+          "exampleEnglish": "The verdict came last night."
+        },
+        {
+          "id": "acquitter",
+          "type": "word",
+          "french": "Acquitter",
+          "english": "To acquit",
+          "verb": "acquitter",
+          "pronunciation": "a-kee-TAY",
+          "audio": "assets/audio/c2/u04/acquitter.mp3",
+          "note": "With de, s'acquitter de: to pay or to carry out.",
+          "exampleFrench": "Le tribunal l'a acquitté.",
+          "exampleEnglish": "The court acquitted him."
+        },
+        {
+          "id": "un-casier-judiciaire",
+          "type": "phrase",
+          "french": "Un casier judiciaire",
+          "english": "A criminal record",
+          "pronunciation": "uhn ka-ZYAY zhew-dee-SYEHR",
+          "audio": "assets/audio/c2/u04/un_casier_judiciaire.mp3",
+          "note": "Un casier vierge: a clean record.",
+          "exampleFrench": "Son casier judiciaire est vierge.",
+          "exampleEnglish": "Her criminal record is clean."
+        },
+        {
+          "id": "purger-une-peine",
+          "type": "phrase",
+          "french": "Purger une peine",
+          "english": "To serve a sentence",
+          "verb": "purger",
+          "pronunciation": "pewr-ZHAY ewn PEN",
+          "audio": "assets/audio/c2/u04/purger_une_peine.mp3",
+          "note": "Une peine is a sentence here, not sorrow.",
+          "exampleFrench": "Il purge une peine de deux ans.",
+          "exampleEnglish": "He's serving a two-year sentence."
+        },
+        {
+          "id": "une-caution",
+          "type": "word",
+          "french": "Une caution",
+          "english": "Bail / A deposit",
+          "pronunciation": "ewn koh-SYOHN",
+          "audio": "assets/audio/c2/u04/une_caution.mp3",
+          "note": "For freedom, or for a flat. \"Caution\" on a sign is Attention!",
+          "exampleFrench": "Elle a été libérée sous caution.",
+          "exampleEnglish": "She was released on bail."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u04-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une drache": "A downpour",
+            "Dégun": "Nobody",
+            "S'enjailler": "To have a great time",
+            "Septante": "Seventy",
+            "La sape": "The art of dressing well",
+            "Un témoin": "A witness"
+          }
+        },
+        {
+          "id": "c2-u04-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the caller from Quebec want to do?",
+          "french": "C'est la fin de semaine, il fait beau : on pourrait jaser sur ton balcon, non ?",
+          "answer": "Chat on the balcony",
+          "options": [
+            "Go shopping",
+            "Chat on the balcony",
+            "Repair the balcony"
+          ],
+          "itemId": "jaser",
+          "audio": "assets/audio/c2/u04/cest_la_fin_de_semaine_il_fait_beau_on_pourrait_jaser_sur_ton_balcon.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "Je me suis encouble sur le trottoir.",
+          "answer": "Je me suis encoublé sur le trottoir.",
+          "options": [
+            "encoubles",
+            "encoublé",
+            "encoublait"
+          ],
+          "why": "After être: encoublé, and you hear the é.",
+          "itemId": "sencoubler"
+        },
+        {
+          "id": "c2-u04-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: in court, he says \"Oui, c'est moi, je regrette.\" What is he doing?",
+          "answer": "Il plaide coupable",
+          "options": [
+            "Il ment",
+            "Il porte plainte",
+            "Il plaide coupable"
+          ],
+          "itemId": "plaider-coupable"
+        },
+        {
+          "id": "c2-u04-l1-e5",
+          "type": "wordCard",
+          "itemId": "plaider-coupable"
+        },
+        {
+          "id": "c2-u04-l1-e6",
+          "type": "shadowing",
+          "french": "Plaider coupable",
+          "itemId": "plaider-coupable",
+          "audio": "assets/audio/c2/u04/plaider_coupable.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-prevenu"
+        },
+        {
+          "id": "c2-u04-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-procureur"
+        },
+        {
+          "id": "c2-u04-l1-e9",
+          "type": "shadowing",
+          "french": "Un procureur",
+          "itemId": "un-procureur",
+          "audio": "assets/audio/c2/u04/un_procureur.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-alibi"
+        },
+        {
+          "id": "c2-u04-l1-e11",
+          "type": "wordCard",
+          "itemId": "un-jure"
+        },
+        {
+          "id": "c2-u04-l1-e12",
+          "type": "shadowing",
+          "french": "Un juré",
+          "itemId": "un-jure",
+          "audio": "assets/audio/c2/u04/un_jure.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e13",
+          "type": "wordCard",
+          "itemId": "un-verdict"
+        },
+        {
+          "id": "c2-u04-l1-e14",
+          "type": "wordCard",
+          "itemId": "acquitter"
+        },
+        {
+          "id": "c2-u04-l1-e15",
+          "type": "shadowing",
+          "french": "Acquitter",
+          "itemId": "acquitter",
+          "audio": "assets/audio/c2/u04/acquitter.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e16",
+          "type": "wordCard",
+          "itemId": "un-casier-judiciaire"
+        },
+        {
+          "id": "c2-u04-l1-e17",
+          "type": "wordCard",
+          "itemId": "purger-une-peine"
+        },
+        {
+          "id": "c2-u04-l1-e18",
+          "type": "shadowing",
+          "french": "Purger une peine",
+          "itemId": "purger-une-peine",
+          "audio": "assets/audio/c2/u04/purger_une_peine.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e19",
+          "type": "wordCard",
+          "itemId": "une-caution"
+        },
+        {
+          "id": "c2-u04-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the man say about the charges?",
+          "french": "Le prévenu, un comptable de quarante ans, nie tout : il n'aurait jamais touché à la caisse.",
+          "answer": "He denies them",
+          "options": [
+            "He says nothing",
+            "He denies them",
+            "He admits them"
+          ],
+          "itemId": "un-prevenu",
+          "audio": "assets/audio/c2/u04/le_prevenu_un_comptable_de_quarante_ans_nie_tout_il_naurait_jamais.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Plaider coupable": "To plead guilty",
+            "Un procureur": "A public prosecutor",
+            "Un juré": "A juror",
+            "Acquitter": "To acquit",
+            "Une caution": "Bail"
+          }
+        },
+        {
+          "id": "c2-u04-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"À vingt heures, j'étais au théâtre avec huit collègues.\" What does the suspect have?",
+          "answer": "Un alibi",
+          "options": [
+            "Un casier",
+            "Un alibi",
+            "Un verdict"
+          ],
+          "itemId": "un-alibi"
+        },
+        {
+          "id": "c2-u04-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did the judges decide?",
+          "french": "Faute de preuves, le tribunal a acquitté la jeune femme. Elle est sortie en larmes, libre.",
+          "answer": "She's not guilty",
+          "options": [
+            "She's not guilty",
+            "To wait",
+            "Two years in prison"
+          ],
+          "itemId": "acquitter",
+          "audio": "assets/audio/c2/u04/faute_de_preuves_le_tribunal_a_acquitte_la_jeune_femme_elle_est.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You've been chosen by lot to judge a murder case with the judges. What are you?",
+          "answer": "Un juré",
+          "options": [
+            "Un prévenu",
+            "Un procureur",
+            "Un juré"
+          ],
+          "itemId": "un-jure"
+        },
+        {
+          "id": "c2-u04-l1-e25",
+          "type": "match",
+          "prompt": "Match the person to the job.",
+          "pairs": {
+            "Le procureur": "demande une peine",
+            "L'avocat": "défend son client",
+            "Le juré": "vote le verdict",
+            "Le témoin": "raconte ce qu'il a vu"
+          },
+          "itemId": "un-procureur"
+        },
+        {
+          "id": "c2-u04-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "When will we know the result?",
+          "french": "Les débats sont terminés. Le verdict est attendu vendredi, en fin de matinée.",
+          "answer": "On Friday",
+          "options": [
+            "In a year",
+            "On Friday",
+            "Tonight"
+          ],
+          "itemId": "un-verdict",
+          "audio": "assets/audio/c2/u04/les_debats_sont_termines_le_verdict_est_attendu_vendredi_en_fin_de.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un procureur",
+            "Un juré",
+            "Un prévenu",
+            "Un verdict"
+          ],
+          "answer": "Un verdict",
+          "why": "The others are people.",
+          "itemId": "un-prevenu"
+        },
+        {
+          "id": "c2-u04-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "A job advert says \"casier judiciaire vierge exigé\". What must you not have?",
+          "answer": "A conviction",
+          "options": [
+            "A conviction",
+            "A car",
+            "Children"
+          ],
+          "itemId": "un-casier-judiciaire"
+        },
+        {
+          "id": "c2-u04-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where is the former mayor?",
+          "french": "L'ancien maire purge sa peine chez lui, avec un bracelet électronique.",
+          "answer": "At home, with a tag",
+          "options": [
+            "Abroad",
+            "At home, with a tag",
+            "In prison"
+          ],
+          "itemId": "purger-une-peine",
+          "audio": "assets/audio/c2/u04/lancien_maire_purge_sa_peine_chez_lui_avec_un_bracelet_electronique.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e30",
+          "type": "fillGap",
+          "prompt": "Pour louer ce studio, il faut verser une ___ d'un mois de loyer.",
+          "answer": "caution",
+          "options": [
+            "caution",
+            "clause",
+            "peine"
+          ],
+          "itemId": "une-caution"
+        },
+        {
+          "id": "c2-u04-l1-e31",
+          "type": "buildSentence",
+          "english": "The prosecutor is asking for a two-year sentence, one of them in prison. (use dont un)",
+          "tiles": [
+            "deux",
+            "dont",
+            "une",
+            "prison",
+            "demande",
+            "en",
+            "procureure",
+            "ans",
+            "de",
+            "la",
+            "peine",
+            "un"
+          ],
+          "answer": "La procureure demande une peine de deux ans, dont un en prison.",
+          "itemId": "un-procureur"
+        },
+        {
+          "id": "c2-u04-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les jurés a voté à l'unanimité.",
+          "answer": "Les jurés ont voté à l'unanimité.",
+          "options": [
+            "on",
+            "ont",
+            "as"
+          ],
+          "why": "Several jurors: ils ont.",
+          "itemId": "un-jure"
+        },
+        {
+          "id": "c2-u04-l1-e33",
+          "type": "fillGap",
+          "prompt": "Son ___ ne tient pas : le cinéma était fermé ce soir-là.",
+          "answer": "alibi",
+          "options": [
+            "casier",
+            "verdict",
+            "alibi"
+          ],
+          "itemId": "un-alibi"
+        },
+        {
+          "id": "c2-u04-l1-e34",
+          "type": "translate",
+          "english": "He decided to plead guilty.",
+          "answer": "Il a décidé de plaider coupable.",
+          "itemId": "plaider-coupable"
+        },
+        {
+          "id": "c2-u04-l1-e35",
+          "type": "buildSentence",
+          "english": "The defendant listened to the verdict without a word.",
+          "tiles": [
+            "le",
+            "mot",
+            "sans",
+            "a",
+            "écouté",
+            "un",
+            "le",
+            "prévenu",
+            "verdict"
+          ],
+          "answer": "Le prévenu a écouté le verdict sans un mot.",
+          "alsoCorrect": [
+            "Sans un mot, le prévenu a écouté le verdict."
+          ],
+          "itemId": "un-prevenu"
+        },
+        {
+          "id": "c2-u04-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Elle a été acquitté en appel.",
+          "answer": "Elle a été acquittée en appel.",
+          "options": [
+            "acquitter",
+            "acquittée",
+            "acquittés"
+          ],
+          "why": "Elle: acquittée, with -ée. It sounds the same.",
+          "itemId": "acquitter"
+        },
+        {
+          "id": "c2-u04-l1-e37",
+          "type": "fillGap",
+          "prompt": "Il ___ une peine de six mois.",
+          "answer": "purge",
+          "options": [
+            "acquitte",
+            "purge",
+            "plaide"
+          ],
+          "itemId": "purger-une-peine"
+        },
+        {
+          "id": "c2-u04-l1-e38",
+          "type": "buildSentence",
+          "english": "With a criminal record, finding a job becomes harder. (use trouver)",
+          "tiles": [
+            "judiciaire",
+            "emploi",
+            "un",
+            "difficile",
+            "avec",
+            "plus",
+            "un",
+            "devient",
+            "casier",
+            "trouver"
+          ],
+          "answer": "Avec un casier judiciaire, trouver un emploi devient plus difficile.",
+          "alsoCorrect": [
+            "Trouver un emploi devient plus difficile avec un casier judiciaire."
+          ],
+          "itemId": "un-casier-judiciaire"
+        },
+        {
+          "id": "c2-u04-l1-e39",
+          "type": "translate",
+          "english": "The verdict came last night. (use tomber)",
+          "answer": "Le verdict est tombé hier soir.",
+          "alsoCorrect": [
+            "Hier soir, le verdict est tombé."
+          ],
+          "itemId": "un-verdict"
+        },
+        {
+          "id": "c2-u04-l1-e40",
+          "type": "dictation",
+          "answer": "Le prévenu plaide coupable.",
+          "itemId": "plaider-coupable",
+          "audio": "assets/audio/c2/u04/le_prevenu_plaide_coupable.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle a été libérée sous caution.",
+          "itemId": "une-caution",
+          "audio": "assets/audio/c2/u04/elle_a_ete_liberee_sous_caution.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e42",
+          "type": "sayIt",
+          "english": "His alibi is solid.",
+          "answer": "Son alibi est solide.",
+          "itemId": "un-alibi"
+        },
+        {
+          "id": "c2-u04-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La procureure demande un an de prison.",
+          "itemId": "un-procureur",
+          "audio": "assets/audio/c2/u04/la_procureure_demande_un_an_de_prison.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e44",
+          "type": "sayIt",
+          "english": "Her criminal record is clean.",
+          "answer": "Son casier judiciaire est vierge.",
+          "alsoCorrect": [
+            "Elle a un casier judiciaire vierge."
+          ],
+          "itemId": "un-casier-judiciaire"
+        },
+        {
+          "id": "c2-u04-l1-e45",
+          "type": "sayIt",
+          "english": "He's serving a two-year sentence.",
+          "answer": "Il purge une peine de deux ans.",
+          "itemId": "purger-une-peine"
+        },
+        {
+          "id": "c2-u04-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les jurés ont délibéré six heures.",
+          "itemId": "un-jure",
+          "audio": "assets/audio/c2/u04/les_jures_ont_delibere_six_heures.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e47",
+          "type": "sayIt",
+          "english": "The court acquitted him.",
+          "answer": "Le tribunal l'a acquitté.",
+          "itemId": "acquitter"
+        },
+        {
+          "id": "c2-u04-l1-e48",
+          "type": "sayIt",
+          "english": "Tell a friend about a trial in the news: who, what for, what each side said, and the end.",
+          "answer": "Le prévenu était accusé de… La procureure… Le verdict…",
+          "itemId": "un-verdict"
+        },
+        {
+          "id": "c2-u04-l1-e49",
+          "type": "dictation",
+          "answer": "Le procureur n'a pas de preuve.",
+          "itemId": "un-procureur",
+          "audio": "assets/audio/c2/u04/le_procureur_na_pas_de_preuve.mp3"
+        },
+        {
+          "id": "c2-u04-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "You see \"la caution\" in a rental contract. Can you get it back?",
+          "answer": "Yes, it's a deposit",
+          "options": [
+            "Yes, it's a deposit",
+            "It's a warning",
+            "No, it's a tax"
+          ],
+          "itemId": "une-caution"
+        },
+        {
+          "id": "c2-u04-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Plaider coupable": "To plead guilty",
+            "Un prévenu": "A defendant",
+            "Un alibi": "An alibi",
+            "Un juré": "A juror",
+            "Un verdict": "A verdict",
+            "Acquitter": "To acquit",
+            "Un casier judiciaire": "A criminal record",
+            "Purger une peine": "To serve a sentence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u04-l2",
+      "title": "Read before you sign",
+      "topic": "Law: contracts",
+      "outcome": "You can read the small print of a contract.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-vertu-de",
+          "type": "phrase",
+          "french": "En vertu de",
+          "english": "Under / By virtue of",
+          "pronunciation": "ahn vehr-TEW duh",
+          "audio": "assets/audio/c2/u04/en_vertu_de.mp3",
+          "note": "Names the rule that gives the right.",
+          "exampleFrench": "En vertu de la loi, c'est gratuit.",
+          "exampleEnglish": "Under the law, it's free."
+        },
+        {
+          "id": "sous-reserve-de",
+          "type": "phrase",
+          "french": "Sous réserve de",
+          "english": "Subject to",
+          "pronunciation": "soo ray-ZEHRV duh",
+          "audio": "assets/audio/c2/u04/sous_reserve_de.mp3",
+          "note": "Yes, but only if. The three words to look for before you sign.",
+          "exampleFrench": "Offre valable sous réserve de stock.",
+          "exampleEnglish": "Offer subject to stock."
+        },
+        {
+          "id": "une-clause",
+          "type": "word",
+          "french": "Une clause",
+          "english": "A clause",
+          "pronunciation": "ewn KLOHZ",
+          "audio": "assets/audio/c2/u04/une_clause.mp3",
+          "note": "The small ones matter most.",
+          "exampleFrench": "Cette clause est illégale.",
+          "exampleEnglish": "This clause is illegal."
+        },
+        {
+          "id": "stipuler",
+          "type": "word",
+          "french": "Stipuler",
+          "english": "To stipulate / To state",
+          "verb": "stipuler",
+          "pronunciation": "stee-pew-LAY",
+          "audio": "assets/audio/c2/u04/stipuler.mp3",
+          "note": "For a contract. A law, in careful French: dispose.",
+          "exampleFrench": "Le contrat stipule un délai de dix jours.",
+          "exampleEnglish": "The contract stipulates a ten-day period."
+        },
+        {
+          "id": "resilier",
+          "type": "word",
+          "french": "Résilier",
+          "english": "To cancel (a contract)",
+          "verb": "résilier",
+          "pronunciation": "ray-zee-LYAY",
+          "audio": "assets/audio/c2/u04/resilier.mp3",
+          "note": "For a lease, a phone or a gym. A meeting: annuler.",
+          "exampleFrench": "Je veux résilier mon abonnement.",
+          "exampleEnglish": "I want to cancel my subscription."
+        },
+        {
+          "id": "caduc",
+          "type": "word",
+          "french": "Caduc",
+          "english": "Null / Lapsed",
+          "pronunciation": "ka-DEWK",
+          "audio": "assets/audio/c2/u04/caduc.mp3",
+          "note": "Feminine: caduque. For a tree: the one that loses its leaves.",
+          "exampleFrench": "L'accord est devenu caduc.",
+          "exampleEnglish": "The agreement has lapsed."
+        },
+        {
+          "id": "un-litige",
+          "type": "word",
+          "french": "Un litige",
+          "english": "A dispute (legal)",
+          "pronunciation": "uhn lee-TEEZH",
+          "audio": "assets/audio/c2/u04/un_litige.mp3",
+          "note": "En cas de litige… opens many last paragraphs.",
+          "exampleFrench": "Le litige dure depuis dix ans.",
+          "exampleEnglish": "The dispute has lasted ten years."
+        },
+        {
+          "id": "un-prejudice",
+          "type": "word",
+          "french": "Un préjudice",
+          "english": "Harm / Damage",
+          "pronunciation": "uhn pray-zhew-DEES",
+          "audio": "assets/audio/c2/u04/un_prejudice.mp3",
+          "note": "A false friend: \"a prejudice\" is un préjugé.",
+          "exampleFrench": "Il demande réparation du préjudice.",
+          "exampleEnglish": "He's seeking compensation for the harm."
+        },
+        {
+          "id": "nonobstant",
+          "type": "word",
+          "french": "Nonobstant",
+          "english": "Notwithstanding",
+          "pronunciation": "no-nop-STAHN",
+          "audio": "assets/audio/c2/u04/nonobstant.mp3",
+          "note": "Lawyers love it; everyone else says malgré.",
+          "exampleFrench": "Nonobstant ce retard, le contrat reste valable.",
+          "exampleEnglish": "Notwithstanding this delay, the contract remains valid."
+        },
+        {
+          "id": "faire-foi",
+          "type": "phrase",
+          "french": "Faire foi",
+          "english": "To be the proof / To be binding",
+          "verb": "faire",
+          "pronunciation": "fehr FWA",
+          "audio": "assets/audio/c2/u04/faire_foi.mp3",
+          "note": "Le cachet de la poste faisant foi: the postmark counts as proof.",
+          "exampleFrench": "Seule la version française fait foi.",
+          "exampleEnglish": "Only the French version is binding."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u04-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un prévenu": "A defendant",
+            "Un juré": "A juror",
+            "Un alibi": "An alibi",
+            "Une essencerie": "A petrol station",
+            "Frette": "Freezing",
+            "Acquitter": "To acquit"
+          }
+        },
+        {
+          "id": "c2-u04-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the lawyer advise?",
+          "french": "Les preuves sont accablantes. À votre place, je plaiderais coupable et je présenterais mes excuses.",
+          "answer": "To admit it",
+          "options": [
+            "To run away",
+            "To deny everything",
+            "To admit it"
+          ],
+          "itemId": "plaider-coupable",
+          "audio": "assets/audio/c2/u04/les_preuves_sont_accablantes_a_votre_place_je_plaiderais_coupable_et.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e3",
+          "type": "fillGap",
+          "prompt": "Les jurés ont rendu leur ___ à minuit.",
+          "answer": "verdict",
+          "options": [
+            "verdict",
+            "alibi",
+            "casier"
+          ],
+          "itemId": "un-verdict"
+        },
+        {
+          "id": "c2-u04-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"En vertu de l'article 9, chacun a droit au respect de sa vie privée.\" What does the article do?",
+          "answer": "It gives a right",
+          "options": [
+            "It tells a story",
+            "It gives a right",
+            "It forbids a right"
+          ],
+          "itemId": "en-vertu-de"
+        },
+        {
+          "id": "c2-u04-l2-e5",
+          "type": "wordCard",
+          "itemId": "en-vertu-de"
+        },
+        {
+          "id": "c2-u04-l2-e6",
+          "type": "shadowing",
+          "french": "En vertu de",
+          "itemId": "en-vertu-de",
+          "audio": "assets/audio/c2/u04/en_vertu_de.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e7",
+          "type": "wordCard",
+          "itemId": "sous-reserve-de"
+        },
+        {
+          "id": "c2-u04-l2-e8",
+          "type": "wordCard",
+          "itemId": "une-clause"
+        },
+        {
+          "id": "c2-u04-l2-e9",
+          "type": "shadowing",
+          "french": "Une clause",
+          "itemId": "une-clause",
+          "audio": "assets/audio/c2/u04/une_clause.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e10",
+          "type": "wordCard",
+          "itemId": "stipuler"
+        },
+        {
+          "id": "c2-u04-l2-e11",
+          "type": "wordCard",
+          "itemId": "resilier"
+        },
+        {
+          "id": "c2-u04-l2-e12",
+          "type": "shadowing",
+          "french": "Résilier",
+          "itemId": "resilier",
+          "audio": "assets/audio/c2/u04/resilier.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e13",
+          "type": "wordCard",
+          "itemId": "caduc"
+        },
+        {
+          "id": "c2-u04-l2-e14",
+          "type": "wordCard",
+          "itemId": "un-litige"
+        },
+        {
+          "id": "c2-u04-l2-e15",
+          "type": "shadowing",
+          "french": "Un litige",
+          "itemId": "un-litige",
+          "audio": "assets/audio/c2/u04/un_litige.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e16",
+          "type": "wordCard",
+          "itemId": "un-prejudice"
+        },
+        {
+          "id": "c2-u04-l2-e17",
+          "type": "wordCard",
+          "itemId": "nonobstant"
+        },
+        {
+          "id": "c2-u04-l2-e18",
+          "type": "shadowing",
+          "french": "Nonobstant",
+          "itemId": "nonobstant",
+          "audio": "assets/audio/c2/u04/nonobstant.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e19",
+          "type": "wordCard",
+          "itemId": "faire-foi"
+        },
+        {
+          "id": "c2-u04-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "Will the concert take place outside?",
+          "french": "Le concert aura lieu dans le parc, sous réserve de beau temps. Sinon, ce sera à l'église.",
+          "answer": "Only if the weather is good",
+          "options": [
+            "Yes, for sure",
+            "Only if the weather is good",
+            "No, never"
+          ],
+          "itemId": "sous-reserve-de",
+          "audio": "assets/audio/c2/u04/le_concert_aura_lieu_dans_le_parc_sous_reserve_de_beau_temps_sinon_ce.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "En vertu de": "Under, by virtue of",
+            "Résilier": "To cancel",
+            "Un litige": "A legal dispute",
+            "Un préjudice": "Harm",
+            "Caduc": "Lapsed"
+          }
+        },
+        {
+          "id": "c2-u04-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "You signed for a gym, but you're moving to another country. What do you do?",
+          "answer": "Je résilie le contrat.",
+          "options": [
+            "Je purge le contrat.",
+            "Je stipule le contrat.",
+            "Je résilie le contrat."
+          ],
+          "itemId": "resilier"
+        },
+        {
+          "id": "c2-u04-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the contract say about pets?",
+          "french": "Relisez la page quatre : une clause interdit les animaux dans l'immeuble. Même un poisson rouge !",
+          "answer": "They aren't allowed",
+          "options": [
+            "They're welcome",
+            "Only fish",
+            "They aren't allowed"
+          ],
+          "itemId": "une-clause",
+          "audio": "assets/audio/c2/u04/relisez_la_page_quatre_une_clause_interdit_les_animaux_dans_limmeuble.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "An old treaty was replaced by a new one. The old one is…",
+          "answer": "caduc",
+          "options": [
+            "vierge",
+            "caduc",
+            "bénin"
+          ],
+          "itemId": "caduc"
+        },
+        {
+          "id": "c2-u04-l2-e25",
+          "type": "match",
+          "prompt": "Match the lawyer's word to everyday French.",
+          "pairs": {
+            "Nonobstant": "malgré",
+            "Stipuler": "dire",
+            "Un litige": "un désaccord",
+            "Un préjudice": "un tort"
+          },
+          "itemId": "nonobstant"
+        },
+        {
+          "id": "c2-u04-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Which date counts?",
+          "french": "Envoyez votre dossier avant le 3 mars, le cachet de la poste faisant foi.",
+          "answer": "The one on the postmark",
+          "options": [
+            "The one on the postmark",
+            "The day it arrives",
+            "The birthday"
+          ],
+          "itemId": "faire-foi",
+          "audio": "assets/audio/c2/u04/envoyez_votre_dossier_avant_le_3_mars_le_cachet_de_la_poste_faisant.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Signer",
+            "Résilier",
+            "Accepter",
+            "Conclure"
+          ],
+          "answer": "Résilier",
+          "why": "The others say yes to a contract.",
+          "itemId": "stipuler"
+        },
+        {
+          "id": "c2-u04-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Two neighbours have been in court over a wall since 2012. What do they have?",
+          "answer": "Un litige",
+          "options": [
+            "Un préjugé",
+            "Une caution",
+            "Un litige"
+          ],
+          "itemId": "un-litige"
+        },
+        {
+          "id": "c2-u04-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is the company paying?",
+          "french": "L'usine a pollué la rivière. Elle devra réparer le préjudice subi par les pêcheurs.",
+          "answer": "For the harm to the fishermen",
+          "options": [
+            "For the harm to the fishermen",
+            "For new boats",
+            "For advertising"
+          ],
+          "itemId": "un-prejudice",
+          "audio": "assets/audio/c2/u04/lusine_a_pollue_la_riviere_elle_devra_reparer_le_prejudice_subi_par.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e30",
+          "type": "fillGap",
+          "prompt": "Le bail ___ que le locataire paie l'eau.",
+          "answer": "stipule",
+          "options": [
+            "stipule",
+            "acquitte",
+            "résilie"
+          ],
+          "itemId": "stipuler"
+        },
+        {
+          "id": "c2-u04-l2-e31",
+          "type": "buildSentence",
+          "english": "In the event of a dispute, only the French version is binding. (use en cas de)",
+          "tiles": [
+            "de",
+            "française",
+            "litige",
+            "la",
+            "version",
+            "seule",
+            "cas",
+            "en",
+            "fait",
+            "foi"
+          ],
+          "answer": "En cas de litige, seule la version française fait foi.",
+          "alsoCorrect": [
+            "Seule la version française fait foi en cas de litige."
+          ],
+          "itemId": "faire-foi"
+        },
+        {
+          "id": "c2-u04-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "La promesse est caduc.",
+          "answer": "La promesse est caduque.",
+          "options": [
+            "cadrée",
+            "caduque",
+            "cadeau"
+          ],
+          "why": "Promesse is feminine: caduque. It sounds the same.",
+          "itemId": "caduc"
+        },
+        {
+          "id": "c2-u04-l2-e33",
+          "type": "fillGap",
+          "prompt": "J'accepte, sous ___ de l'accord de ma femme.",
+          "answer": "réserve",
+          "options": [
+            "clause",
+            "vertu",
+            "réserve"
+          ],
+          "itemId": "sous-reserve-de"
+        },
+        {
+          "id": "c2-u04-l2-e34",
+          "type": "translate",
+          "english": "I want to cancel my subscription.",
+          "answer": "Je veux résilier mon abonnement.",
+          "itemId": "resilier"
+        },
+        {
+          "id": "c2-u04-l2-e35",
+          "type": "buildSentence",
+          "english": "Under this clause, the tenant can leave after a month. (use cette clause)",
+          "tiles": [
+            "cette",
+            "de",
+            "partir",
+            "mois",
+            "en",
+            "clause",
+            "bout",
+            "d'un",
+            "le",
+            "vertu",
+            "peut",
+            "locataire",
+            "au"
+          ],
+          "answer": "En vertu de cette clause, le locataire peut partir au bout d'un mois.",
+          "alsoCorrect": [
+            "Le locataire peut partir au bout d'un mois en vertu de cette clause."
+          ],
+          "itemId": "en-vertu-de"
+        },
+        {
+          "id": "c2-u04-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les clause abusives sont interdites.",
+          "answer": "Les clauses abusives sont interdites.",
+          "options": [
+            "closes",
+            "clauses",
+            "causes"
+          ],
+          "why": "Several: les clauses. It sounds the same.",
+          "itemId": "une-clause"
+        },
+        {
+          "id": "c2-u04-l2-e37",
+          "type": "fillGap",
+          "prompt": "___ la grève, la réunion est maintenue.",
+          "answer": "Nonobstant",
+          "options": [
+            "Sous réserve",
+            "Nonobstant",
+            "En vertu"
+          ],
+          "itemId": "nonobstant"
+        },
+        {
+          "id": "c2-u04-l2-e38",
+          "type": "buildSentence",
+          "english": "The harm is hard to measure, but it's real.",
+          "tiles": [
+            "préjudice",
+            "difficile",
+            "est",
+            "le",
+            "mais",
+            "mesurer",
+            "est",
+            "à",
+            "réel",
+            "il"
+          ],
+          "answer": "Le préjudice est difficile à mesurer, mais il est réel.",
+          "itemId": "un-prejudice"
+        },
+        {
+          "id": "c2-u04-l2-e39",
+          "type": "translate",
+          "english": "The dispute has lasted ten years. (use depuis)",
+          "answer": "Le litige dure depuis dix ans.",
+          "alsoCorrect": [
+            "Ce litige dure depuis dix ans."
+          ],
+          "itemId": "un-litige"
+        },
+        {
+          "id": "c2-u04-l2-e40",
+          "type": "dictation",
+          "answer": "Le contrat stipule un préavis d'un mois.",
+          "itemId": "stipuler",
+          "audio": "assets/audio/c2/u04/le_contrat_stipule_un_preavis_dun_mois.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Seule la version française fait foi.",
+          "itemId": "faire-foi",
+          "audio": "assets/audio/c2/u04/seule_la_version_francaise_fait_foi.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e42",
+          "type": "sayIt",
+          "english": "Under the law, it's free.",
+          "answer": "En vertu de la loi, c'est gratuit.",
+          "alsoCorrect": [
+            "C'est gratuit en vertu de la loi."
+          ],
+          "itemId": "en-vertu-de"
+        },
+        {
+          "id": "c2-u04-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Offre valable sous réserve de stock.",
+          "itemId": "sous-reserve-de",
+          "audio": "assets/audio/c2/u04/offre_valable_sous_reserve_de_stock.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e44",
+          "type": "sayIt",
+          "english": "This clause is illegal.",
+          "answer": "Cette clause est illégale.",
+          "itemId": "une-clause"
+        },
+        {
+          "id": "c2-u04-l2-e45",
+          "type": "sayIt",
+          "english": "The agreement has lapsed.",
+          "answer": "L'accord est devenu caduc.",
+          "alsoCorrect": [
+            "L'accord est caduc."
+          ],
+          "itemId": "caduc"
+        },
+        {
+          "id": "c2-u04-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nonobstant ce retard, le contrat reste valable.",
+          "itemId": "nonobstant",
+          "audio": "assets/audio/c2/u04/nonobstant_ce_retard_le_contrat_reste_valable.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e47",
+          "type": "sayIt",
+          "english": "He's seeking compensation for the harm. (use réparation)",
+          "answer": "Il demande réparation du préjudice.",
+          "itemId": "un-prejudice"
+        },
+        {
+          "id": "c2-u04-l2-e48",
+          "type": "sayIt",
+          "english": "Phone your internet company: you want to leave, they quote the contract, you quote the law.",
+          "answer": "Je souhaite résilier… Votre contrat stipule… En vertu de…",
+          "itemId": "resilier"
+        },
+        {
+          "id": "c2-u04-l2-e49",
+          "type": "dictation",
+          "answer": "En cas de litige, relisez la clause.",
+          "itemId": "un-litige",
+          "audio": "assets/audio/c2/u04/en_cas_de_litige_relisez_la_clause.mp3"
+        },
+        {
+          "id": "c2-u04-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "Someone has \"des préjugés\". Someone else has suffered \"un préjudice\". Who can ask for money in court?",
+          "answer": "The second",
+          "options": [
+            "The second",
+            "The first",
+            "Both"
+          ],
+          "itemId": "un-prejudice"
+        },
+        {
+          "id": "c2-u04-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "En vertu de": "Under, by virtue of",
+            "Sous réserve de": "Subject to",
+            "Une clause": "A clause",
+            "Stipuler": "To stipulate",
+            "Résilier": "To cancel a contract",
+            "Caduc": "Lapsed",
+            "Nonobstant": "Notwithstanding",
+            "Faire foi": "To be binding"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u04-l3",
+      "title": "On the ward",
+      "topic": "Medicine",
+      "outcome": "You can understand a doctor who speaks fast.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-symptome",
+          "type": "word",
+          "french": "Un symptôme",
+          "english": "A symptom",
+          "pronunciation": "uhn sanp-TOHM",
+          "audio": "assets/audio/c2/u04/un_symptome.mp3",
+          "note": "The p is heard, softly.",
+          "exampleFrench": "Quels sont vos symptômes ?",
+          "exampleEnglish": "What are your symptoms?"
+        },
+        {
+          "id": "diagnostiquer",
+          "type": "word",
+          "french": "Diagnostiquer",
+          "english": "To diagnose",
+          "verb": "diagnostiquer",
+          "pronunciation": "dyag-nos-tee-KAY",
+          "audio": "assets/audio/c2/u04/diagnostiquer.mp3",
+          "note": "The noun has a c: un diagnostic. The verb has -qu-.",
+          "exampleFrench": "On lui a diagnostiqué un diabète.",
+          "exampleEnglish": "She was diagnosed with diabetes."
+        },
+        {
+          "id": "prescrire",
+          "type": "word",
+          "french": "Prescrire",
+          "english": "To prescribe",
+          "verb": "prescrire",
+          "pronunciation": "prehs-KREER",
+          "audio": "assets/audio/c2/u04/prescrire.mp3",
+          "note": "Like écrire: je prescris, nous prescrivons, j'ai prescrit.",
+          "exampleFrench": "Le médecin m'a prescrit du repos.",
+          "exampleEnglish": "The doctor prescribed me rest."
+        },
+        {
+          "id": "benin",
+          "type": "word",
+          "french": "Bénin",
+          "english": "Benign / Harmless",
+          "pronunciation": "bay-NAN",
+          "audio": "assets/audio/c2/u04/benin.mp3",
+          "note": "Feminine: bénigne. Also a country: le Bénin!",
+          "exampleFrench": "C'est une maladie bénigne.",
+          "exampleEnglish": "It's a harmless illness."
+        },
+        {
+          "id": "un-depistage",
+          "type": "word",
+          "french": "Un dépistage",
+          "english": "A screening / A test",
+          "pronunciation": "uhn day-pees-TAHZH",
+          "audio": "assets/audio/c2/u04/un_depistage.mp3",
+          "note": "From la piste, the trail: looking before there are signs.",
+          "exampleFrench": "Le dépistage sauve des vies.",
+          "exampleEnglish": "Screening saves lives."
+        },
+        {
+          "id": "une-greffe",
+          "type": "word",
+          "french": "Une greffe",
+          "english": "A transplant",
+          "pronunciation": "ewn GREHF",
+          "audio": "assets/audio/c2/u04/une_greffe.mp3",
+          "note": "For a heart, for skin, and for apple trees.",
+          "exampleFrench": "La greffe a réussi.",
+          "exampleEnglish": "The transplant was a success."
+        },
+        {
+          "id": "les-antecedents",
+          "type": "word",
+          "french": "Les antécédents",
+          "english": "Medical history",
+          "pronunciation": "lay zahn-tay-say-DAHN",
+          "audio": "assets/audio/c2/u04/les_antecedents.mp3",
+          "note": "What you, or your family, have already had.",
+          "exampleFrench": "Avez-vous des antécédents familiaux ?",
+          "exampleEnglish": "Is there any family history?"
+        },
+        {
+          "id": "une-anesthesie",
+          "type": "word",
+          "french": "Une anesthésie",
+          "english": "An anaesthetic",
+          "pronunciation": "ewn a-nehs-tay-ZEE",
+          "audio": "assets/audio/c2/u04/une_anesthesie.mp3",
+          "note": "Locale or générale: awake or asleep.",
+          "exampleFrench": "C'est une anesthésie locale.",
+          "exampleEnglish": "It's a local anaesthetic."
+        },
+        {
+          "id": "un-effet-secondaire",
+          "type": "phrase",
+          "french": "Un effet secondaire",
+          "english": "A side effect",
+          "pronunciation": "uhn nay-feh suh-gohn-DEHR",
+          "audio": "assets/audio/c2/u04/un_effet_secondaire.mp3",
+          "note": "The c of secondaire sounds like g!",
+          "exampleFrench": "Il y a peu d'effets secondaires.",
+          "exampleEnglish": "There are few side effects."
+        },
+        {
+          "id": "la-posologie",
+          "type": "word",
+          "french": "La posologie",
+          "english": "The dosage",
+          "pronunciation": "la po-zo-lo-ZHEE",
+          "audio": "assets/audio/c2/u04/la_posologie.mp3",
+          "note": "How much, when, how long. It's on the leaflet, la notice.",
+          "exampleFrench": "Respectez la posologie.",
+          "exampleEnglish": "Follow the dosage."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u04-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une clause": "A clause",
+            "Résilier": "To cancel a contract",
+            "Un litige": "A legal dispute",
+            "En vertu de": "Under, by virtue of",
+            "Un casier judiciaire": "A criminal record",
+            "Un griot": "A keeper of memory"
+          }
+        },
+        {
+          "id": "c2-u04-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Is the sale certain?",
+          "french": "La maison est vendue, sous réserve de l'accord de la banque. On croise les doigts !",
+          "answer": "Not until the bank agrees",
+          "options": [
+            "No, it's cancelled",
+            "Not until the bank agrees",
+            "Yes, it's done"
+          ],
+          "itemId": "sous-reserve-de",
+          "audio": "assets/audio/c2/u04/la_maison_est_vendue_sous_reserve_de_laccord_de_la_banque_on_croise.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Ces deux accords sont devenus caduc.",
+          "answer": "Ces deux accords sont devenus caducs.",
+          "options": [
+            "cadeaux",
+            "caduque",
+            "caducs"
+          ],
+          "why": "Several accords: caducs. It sounds the same.",
+          "itemId": "caduc"
+        },
+        {
+          "id": "c2-u04-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Fièvre, toux, mal de tête : ce sont les symptômes de la grippe.\" What are they?",
+          "answer": "Signs of illness",
+          "options": [
+            "Medicines",
+            "Doctors",
+            "Signs of illness"
+          ],
+          "itemId": "un-symptome"
+        },
+        {
+          "id": "c2-u04-l3-e5",
+          "type": "wordCard",
+          "itemId": "un-symptome"
+        },
+        {
+          "id": "c2-u04-l3-e6",
+          "type": "shadowing",
+          "french": "Un symptôme",
+          "itemId": "un-symptome",
+          "audio": "assets/audio/c2/u04/un_symptome.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e7",
+          "type": "wordCard",
+          "itemId": "diagnostiquer"
+        },
+        {
+          "id": "c2-u04-l3-e8",
+          "type": "wordCard",
+          "itemId": "prescrire"
+        },
+        {
+          "id": "c2-u04-l3-e9",
+          "type": "shadowing",
+          "french": "Prescrire",
+          "itemId": "prescrire",
+          "audio": "assets/audio/c2/u04/prescrire.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e10",
+          "type": "wordCard",
+          "itemId": "benin"
+        },
+        {
+          "id": "c2-u04-l3-e11",
+          "type": "wordCard",
+          "itemId": "un-depistage"
+        },
+        {
+          "id": "c2-u04-l3-e12",
+          "type": "shadowing",
+          "french": "Un dépistage",
+          "itemId": "un-depistage",
+          "audio": "assets/audio/c2/u04/un_depistage.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e13",
+          "type": "wordCard",
+          "itemId": "une-greffe"
+        },
+        {
+          "id": "c2-u04-l3-e14",
+          "type": "wordCard",
+          "itemId": "les-antecedents"
+        },
+        {
+          "id": "c2-u04-l3-e15",
+          "type": "shadowing",
+          "french": "Les antécédents",
+          "itemId": "les-antecedents",
+          "audio": "assets/audio/c2/u04/les_antecedents.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e16",
+          "type": "wordCard",
+          "itemId": "une-anesthesie"
+        },
+        {
+          "id": "c2-u04-l3-e17",
+          "type": "wordCard",
+          "itemId": "un-effet-secondaire"
+        },
+        {
+          "id": "c2-u04-l3-e18",
+          "type": "shadowing",
+          "french": "Un effet secondaire",
+          "itemId": "un-effet-secondaire",
+          "audio": "assets/audio/c2/u04/un_effet_secondaire.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e19",
+          "type": "wordCard",
+          "itemId": "la-posologie"
+        },
+        {
+          "id": "c2-u04-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the doctor say about the lump?",
+          "french": "Rassurez-vous, Madame : les analyses sont bonnes. C'est tout à fait bénin.",
+          "answer": "It's harmless",
+          "options": [
+            "It's infectious",
+            "It's harmless",
+            "It's serious"
+          ],
+          "itemId": "benin",
+          "audio": "assets/audio/c2/u04/rassurez_vous_madame_les_analyses_sont_bonnes_cest_tout_a_fait_benin.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un symptôme": "A symptom",
+            "Diagnostiquer": "To diagnose",
+            "Une greffe": "A transplant",
+            "Une anesthésie": "An anaesthetic",
+            "La posologie": "The dosage"
+          }
+        },
+        {
+          "id": "c2-u04-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Mon père et mon oncle ont eu une crise cardiaque.\" What are you telling the doctor?",
+          "answer": "Mes antécédents familiaux",
+          "options": [
+            "Mes effets secondaires",
+            "Ma posologie",
+            "Mes antécédents familiaux"
+          ],
+          "itemId": "les-antecedents"
+        },
+        {
+          "id": "c2-u04-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did she leave with?",
+          "french": "Le médecin ne m'a prescrit aucun médicament : juste du sommeil, et moins de café !",
+          "answer": "Advice to sleep more",
+          "options": [
+            "An operation",
+            "Three medicines",
+            "Advice to sleep more"
+          ],
+          "itemId": "prescrire",
+          "audio": "assets/audio/c2/u04/le_medecin_ne_ma_prescrit_aucun_medicament_juste_du_sommeil_et_moins.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "The leaflet says: \"Un comprimé matin et soir pendant sept jours.\" What is it?",
+          "answer": "La posologie",
+          "options": [
+            "Une greffe",
+            "La posologie",
+            "Un symptôme"
+          ],
+          "itemId": "la-posologie"
+        },
+        {
+          "id": "c2-u04-l3-e25",
+          "type": "match",
+          "prompt": "Match the word to what you hear.",
+          "pairs": {
+            "Un dépistage": "« On vérifie, par prudence. »",
+            "Une anesthésie": "« Vous ne sentirez rien. »",
+            "Une greffe": "« Nous avons trouvé un donneur. »"
+          },
+          "itemId": "un-depistage"
+        },
+        {
+          "id": "c2-u04-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why is he so sleepy?",
+          "french": "Ce médicament marche bien, mais il fait dormir. C'est un effet secondaire connu.",
+          "answer": "Because of the medicine",
+          "options": [
+            "He's bored",
+            "Because of the medicine",
+            "He works at night"
+          ],
+          "itemId": "un-effet-secondaire",
+          "audio": "assets/audio/c2/u04/ce_medicament_marche_bien_mais_il_fait_dormir_cest_un_effet.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Grave",
+            "Mortel",
+            "Bénin",
+            "Dangereux"
+          ],
+          "answer": "Bénin",
+          "why": "The others are bad news.",
+          "itemId": "benin"
+        },
+        {
+          "id": "c2-u04-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "You're awake at the dentist's, but your mouth feels nothing. What have you had?",
+          "answer": "Une anesthésie locale",
+          "options": [
+            "Une anesthésie locale",
+            "Une anesthésie générale",
+            "Une greffe"
+          ],
+          "itemId": "une-anesthesie"
+        },
+        {
+          "id": "c2-u04-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "What was found, and when?",
+          "french": "On m'a diagnostiqué une allergie aux noix à trente ans. Avant, je croyais ne pas aimer ça !",
+          "answer": "A nut allergy, at thirty",
+          "options": [
+            "A cold, at three",
+            "Nothing",
+            "A nut allergy, at thirty"
+          ],
+          "itemId": "diagnostiquer",
+          "audio": "assets/audio/c2/u04/on_ma_diagnostique_une_allergie_aux_noix_a_trente_ans_avant_je.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e30",
+          "type": "fillGap",
+          "prompt": "Il a reçu une ___ du cœur l'an dernier.",
+          "answer": "greffe",
+          "options": [
+            "anesthésie",
+            "posologie",
+            "greffe"
+          ],
+          "itemId": "une-greffe"
+        },
+        {
+          "id": "c2-u04-l3-e31",
+          "type": "buildSentence",
+          "english": "Screening is free from the age of fifty. (use dès)",
+          "tiles": [
+            "est",
+            "le",
+            "ans",
+            "cinquante",
+            "de",
+            "dépistage",
+            "l'âge",
+            "gratuit",
+            "dès"
+          ],
+          "answer": "Le dépistage est gratuit dès l'âge de cinquante ans.",
+          "alsoCorrect": [
+            "Dès l'âge de cinquante ans, le dépistage est gratuit."
+          ],
+          "itemId": "un-depistage"
+        },
+        {
+          "id": "c2-u04-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est une tumeur bénin.",
+          "answer": "C'est une tumeur bénigne.",
+          "options": [
+            "bénir",
+            "bénigne",
+            "bénins"
+          ],
+          "why": "Tumeur is feminine: bénigne, and you hear the gn.",
+          "itemId": "benin"
+        },
+        {
+          "id": "c2-u04-l3-e33",
+          "type": "fillGap",
+          "prompt": "Avez-vous des ___ : allergies, opérations, maladies dans la famille ?",
+          "answer": "antécédents",
+          "options": [
+            "comprimés",
+            "antécédents",
+            "symptôme"
+          ],
+          "itemId": "les-antecedents"
+        },
+        {
+          "id": "c2-u04-l3-e34",
+          "type": "translate",
+          "english": "Follow the dosage. (to a patient)",
+          "answer": "Respectez la posologie.",
+          "itemId": "la-posologie"
+        },
+        {
+          "id": "c2-u04-l3-e35",
+          "type": "buildSentence",
+          "english": "The symptoms disappeared before the doctor arrived. (use l'arrivée)",
+          "tiles": [
+            "l'arrivée",
+            "disparu",
+            "symptômes",
+            "avant",
+            "les",
+            "du",
+            "médecin",
+            "ont"
+          ],
+          "answer": "Les symptômes ont disparu avant l'arrivée du médecin.",
+          "alsoCorrect": [
+            "Avant l'arrivée du médecin, les symptômes ont disparu."
+          ],
+          "itemId": "un-symptome"
+        },
+        {
+          "id": "c2-u04-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Le docteur m'a prescris du sirop.",
+          "answer": "Le docteur m'a prescrit du sirop.",
+          "options": [
+            "prescrire",
+            "prescrits",
+            "prescrit"
+          ],
+          "why": "After avoir: prescrit, with -t. It sounds the same.",
+          "itemId": "prescrire"
+        },
+        {
+          "id": "c2-u04-l3-e37",
+          "type": "fillGap",
+          "prompt": "Les ___ secondaires sont rares, mais possibles.",
+          "answer": "effets",
+          "options": [
+            "efforts",
+            "effets",
+            "objets"
+          ],
+          "itemId": "un-effet-secondaire"
+        },
+        {
+          "id": "c2-u04-l3-e38",
+          "type": "buildSentence",
+          "english": "It took two years to diagnose this rare disease. (use il a fallu)",
+          "tiles": [
+            "rare",
+            "maladie",
+            "cette",
+            "pour",
+            "diagnostiquer",
+            "il",
+            "ans",
+            "fallu",
+            "a",
+            "deux"
+          ],
+          "answer": "Il a fallu deux ans pour diagnostiquer cette maladie rare.",
+          "itemId": "diagnostiquer"
+        },
+        {
+          "id": "c2-u04-l3-e39",
+          "type": "translate",
+          "english": "It's a local anaesthetic.",
+          "answer": "C'est une anesthésie locale.",
+          "itemId": "une-anesthesie"
+        },
+        {
+          "id": "c2-u04-l3-e40",
+          "type": "dictation",
+          "answer": "La greffe a réussi, sans effet secondaire.",
+          "itemId": "une-greffe",
+          "audio": "assets/audio/c2/u04/la_greffe_a_reussi_sans_effet_secondaire.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Quels sont vos symptômes ?",
+          "itemId": "un-symptome",
+          "audio": "assets/audio/c2/u04/quels_sont_vos_symptomes.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e42",
+          "type": "sayIt",
+          "english": "The doctor prescribed me rest.",
+          "answer": "Le médecin m'a prescrit du repos.",
+          "alsoCorrect": [
+            "Le docteur m'a prescrit du repos."
+          ],
+          "itemId": "prescrire"
+        },
+        {
+          "id": "c2-u04-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Avez-vous des antécédents familiaux ?",
+          "itemId": "les-antecedents",
+          "audio": "assets/audio/c2/u04/avez_vous_des_antecedents_familiaux.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e44",
+          "type": "sayIt",
+          "english": "There are few side effects.",
+          "answer": "Il y a peu d'effets secondaires.",
+          "itemId": "un-effet-secondaire"
+        },
+        {
+          "id": "c2-u04-l3-e45",
+          "type": "sayIt",
+          "english": "It's a harmless illness.",
+          "answer": "C'est une maladie bénigne.",
+          "itemId": "benin"
+        },
+        {
+          "id": "c2-u04-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On lui a diagnostiqué un diabète.",
+          "itemId": "diagnostiquer",
+          "audio": "assets/audio/c2/u04/on_lui_a_diagnostique_un_diabete.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e47",
+          "type": "sayIt",
+          "english": "Screening saves lives.",
+          "answer": "Le dépistage sauve des vies.",
+          "itemId": "un-depistage"
+        },
+        {
+          "id": "c2-u04-l3-e48",
+          "type": "sayIt",
+          "english": "You're the doctor: ask for the symptoms, reassure the patient, prescribe something, explain how to take it.",
+          "answer": "Quels sont… Rassurez-vous, … Je vous prescris… Un comprimé…",
+          "itemId": "la-posologie"
+        },
+        {
+          "id": "c2-u04-l3-e49",
+          "type": "dictation",
+          "answer": "L'anesthésie dure deux heures.",
+          "itemId": "une-anesthesie",
+          "audio": "assets/audio/c2/u04/lanesthesie_dure_deux_heures.mp3"
+        },
+        {
+          "id": "c2-u04-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Le docteur Sossa est né au Bénin.\" With a capital letter, what is it?",
+          "answer": "A country",
+          "options": [
+            "A mild illness",
+            "A hospital",
+            "A country"
+          ],
+          "itemId": "benin"
+        },
+        {
+          "id": "c2-u04-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un symptôme": "A symptom",
+            "Diagnostiquer": "To diagnose",
+            "Prescrire": "To prescribe",
+            "Un dépistage": "A screening",
+            "Une greffe": "A transplant",
+            "Les antécédents": "Medical history",
+            "Un effet secondaire": "A side effect",
+            "La posologie": "The dosage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u04-l4",
+      "title": "When the site goes down",
+      "topic": "Technology",
+      "outcome": "You can follow a technical meeting.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "deployer",
+          "type": "word",
+          "french": "Déployer",
+          "english": "To deploy",
+          "verb": "déployer",
+          "pronunciation": "day-plwa-YAY",
+          "audio": "assets/audio/c2/u04/deployer.mp3",
+          "note": "Je déploie, like employer. Wings, soldiers or an app.",
+          "exampleFrench": "On déploie la nouvelle version ce soir.",
+          "exampleEnglish": "We're deploying the new version tonight."
+        },
+        {
+          "id": "un-serveur",
+          "type": "word",
+          "french": "Un serveur",
+          "english": "A server / A waiter",
+          "pronunciation": "uhn sehr-VUHR",
+          "audio": "assets/audio/c2/u04/un_serveur.mp3",
+          "note": "One brings pages, the other brings coffee.",
+          "exampleFrench": "Le serveur est en panne.",
+          "exampleEnglish": "The server is down."
+        },
+        {
+          "id": "heberger",
+          "type": "word",
+          "french": "Héberger",
+          "english": "To host / To put up",
+          "verb": "héberger",
+          "pronunciation": "ay-behr-ZHAY",
+          "audio": "assets/audio/c2/u04/heberger.mp3",
+          "note": "A website, or a friend for the night.",
+          "exampleFrench": "Qui héberge votre site ?",
+          "exampleEnglish": "Who hosts your site?"
+        },
+        {
+          "id": "un-bug",
+          "type": "word",
+          "french": "Un bug",
+          "english": "A bug",
+          "pronunciation": "uhn BUHG",
+          "audio": "assets/audio/c2/u04/un_bug.mp3",
+          "note": "Also written bogue, above all in Quebec.",
+          "exampleFrench": "On a corrigé le bug.",
+          "exampleEnglish": "We've fixed the bug."
+        },
+        {
+          "id": "une-faille",
+          "type": "word",
+          "french": "Une faille",
+          "english": "A flaw / A security hole",
+          "pronunciation": "ewn FAHY",
+          "audio": "assets/audio/c2/u04/une_faille.mp3",
+          "note": "A crack in the earth, in an argument or in a program.",
+          "exampleFrench": "Ils ont trouvé une faille de sécurité.",
+          "exampleEnglish": "They've found a security flaw."
+        },
+        {
+          "id": "un-pirate",
+          "type": "word",
+          "french": "Un pirate",
+          "english": "A hacker / A pirate",
+          "pronunciation": "uhn pee-RAT",
+          "audio": "assets/audio/c2/u04/un_pirate.mp3",
+          "note": "Un pirate informatique, without a parrot.",
+          "exampleFrench": "Un pirate a volé les mots de passe.",
+          "exampleEnglish": "A hacker stole the passwords."
+        },
+        {
+          "id": "une-sauvegarde",
+          "type": "word",
+          "french": "Une sauvegarde",
+          "english": "A backup",
+          "pronunciation": "ewn sohv-GARD",
+          "audio": "assets/audio/c2/u04/une_sauvegarde.mp3",
+          "note": "Faites des sauvegardes! The advice everyone follows too late.",
+          "exampleFrench": "La dernière sauvegarde date d'hier.",
+          "exampleEnglish": "The last backup is from yesterday."
+        },
+        {
+          "id": "chiffrer",
+          "type": "word",
+          "french": "Chiffrer",
+          "english": "To encrypt / To put a figure on",
+          "verb": "chiffrer",
+          "pronunciation": "shee-FRAY",
+          "audio": "assets/audio/c2/u04/chiffrer.mp3",
+          "note": "Un message chiffré can't be read without the key.",
+          "exampleFrench": "Les messages sont chiffrés.",
+          "exampleEnglish": "The messages are encrypted."
+        },
+        {
+          "id": "une-mise-a-jour",
+          "type": "phrase",
+          "french": "Une mise à jour",
+          "english": "An update",
+          "pronunciation": "ewn meez a ZHOOR",
+          "audio": "assets/audio/c2/u04/une_mise_a_jour.mp3",
+          "note": "From mettre à jour, to bring up to date.",
+          "exampleFrench": "Installez la mise à jour.",
+          "exampleEnglish": "Install the update."
+        },
+        {
+          "id": "un-algorithme",
+          "type": "word",
+          "french": "Un algorithme",
+          "english": "An algorithm",
+          "pronunciation": "uhn nal-go-REETM",
+          "audio": "assets/audio/c2/u04/un_algorithme.mp3",
+          "note": "From al-Khwarizmi, a scholar in ninth-century Baghdad.",
+          "exampleFrench": "L'algorithme choisit pour vous.",
+          "exampleEnglish": "The algorithm chooses for you."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c2-u04-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Bénin": "Harmless",
+            "Un dépistage": "A screening",
+            "Une greffe": "A transplant",
+            "Prescrire": "To prescribe",
+            "Nonobstant": "Notwithstanding",
+            "Purger une peine": "To serve a sentence"
+          }
+        },
+        {
+          "id": "c2-u04-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the chemist check?",
+          "french": "Vous prenez déjà un autre médicament ? Alors, respectez bien la posologie : pas plus de deux par jour.",
+          "answer": "How much to take",
+          "options": [
+            "The age",
+            "How much to take",
+            "The price"
+          ],
+          "itemId": "la-posologie",
+          "audio": "assets/audio/c2/u04/vous_prenez_deja_un_autre_medicament_alors_respectez_bien_la.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e3",
+          "type": "fillGap",
+          "prompt": "Cette crème a un effet ___ : la peau rougit.",
+          "answer": "secondaire",
+          "options": [
+            "caduc",
+            "secondaire",
+            "familial"
+          ],
+          "itemId": "un-effet-secondaire"
+        },
+        {
+          "id": "c2-u04-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"On déploie l'application lundi.\" What happens on Monday?",
+          "answer": "Users can get it",
+          "options": [
+            "It's deleted",
+            "It's drawn",
+            "Users can get it"
+          ],
+          "itemId": "deployer"
+        },
+        {
+          "id": "c2-u04-l4-e5",
+          "type": "wordCard",
+          "itemId": "deployer"
+        },
+        {
+          "id": "c2-u04-l4-e6",
+          "type": "shadowing",
+          "french": "Déployer",
+          "itemId": "deployer",
+          "audio": "assets/audio/c2/u04/deployer.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-serveur"
+        },
+        {
+          "id": "c2-u04-l4-e8",
+          "type": "wordCard",
+          "itemId": "heberger"
+        },
+        {
+          "id": "c2-u04-l4-e9",
+          "type": "shadowing",
+          "french": "Héberger",
+          "itemId": "heberger",
+          "audio": "assets/audio/c2/u04/heberger.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e10",
+          "type": "wordCard",
+          "itemId": "un-bug"
+        },
+        {
+          "id": "c2-u04-l4-e11",
+          "type": "wordCard",
+          "itemId": "une-faille"
+        },
+        {
+          "id": "c2-u04-l4-e12",
+          "type": "shadowing",
+          "french": "Une faille",
+          "itemId": "une-faille",
+          "audio": "assets/audio/c2/u04/une_faille.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e13",
+          "type": "wordCard",
+          "itemId": "un-pirate"
+        },
+        {
+          "id": "c2-u04-l4-e14",
+          "type": "wordCard",
+          "itemId": "une-sauvegarde"
+        },
+        {
+          "id": "c2-u04-l4-e15",
+          "type": "shadowing",
+          "french": "Une sauvegarde",
+          "itemId": "une-sauvegarde",
+          "audio": "assets/audio/c2/u04/une_sauvegarde.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e16",
+          "type": "wordCard",
+          "itemId": "chiffrer"
+        },
+        {
+          "id": "c2-u04-l4-e17",
+          "type": "wordCard",
+          "itemId": "une-mise-a-jour"
+        },
+        {
+          "id": "c2-u04-l4-e18",
+          "type": "shadowing",
+          "french": "Une mise à jour",
+          "itemId": "une-mise-a-jour",
+          "audio": "assets/audio/c2/u04/une_mise_a_jour.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e19",
+          "type": "wordCard",
+          "itemId": "un-algorithme"
+        },
+        {
+          "id": "c2-u04-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "Why can't anyone open the site?",
+          "french": "Le serveur a chauffé toute la nuit, et ce matin, plus rien ne répond.",
+          "answer": "The machine is down",
+          "options": [
+            "It's a holiday",
+            "The machine is down",
+            "The waiter is late"
+          ],
+          "itemId": "un-serveur",
+          "audio": "assets/audio/c2/u04/le_serveur_a_chauffe_toute_la_nuit_et_ce_matin_plus_rien_ne_repond.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Déployer": "To deploy",
+            "Héberger": "To host",
+            "Une faille": "A security flaw",
+            "Une sauvegarde": "A backup",
+            "Chiffrer": "To encrypt"
+          }
+        },
+        {
+          "id": "c2-u04-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "Every time you press \"Send\", the app closes. What is it?",
+          "answer": "Un bug",
+          "options": [
+            "Un bug",
+            "Une sauvegarde",
+            "Un pirate"
+          ],
+          "itemId": "un-bug"
+        },
+        {
+          "id": "c2-u04-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "How did the thief get in?",
+          "french": "Le pirate est entré par un vieux mot de passe : « 123456 ». Même mon chat aurait trouvé !",
+          "answer": "Through an easy password",
+          "options": [
+            "Through the window",
+            "Through an easy password",
+            "With a key"
+          ],
+          "itemId": "un-pirate",
+          "audio": "assets/audio/c2/u04/le_pirate_est_entre_par_un_vieux_mot_de_passe_123456_meme_mon_chat.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "Your phone says: \"Une nouvelle version est disponible.\" What does it offer?",
+          "answer": "Une mise à jour",
+          "options": [
+            "Une mise à jour",
+            "Une faille",
+            "Un algorithme"
+          ],
+          "itemId": "une-mise-a-jour"
+        },
+        {
+          "id": "c2-u04-l4-e25",
+          "type": "match",
+          "prompt": "Match the problem to the answer.",
+          "pairs": {
+            "Mon disque est mort": "heureusement, j'ai une sauvegarde",
+            "Cousin Léo n'a pas d'hôtel": "on l'héberge",
+            "On peut lire mes messages": "il faut les chiffrer"
+          },
+          "itemId": "heberger"
+        },
+        {
+          "id": "c2-u04-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why does she see so many cat videos?",
+          "french": "J'ai regardé une vidéo de chat, une seule ! Depuis, l'algorithme croit que je ne vis que pour ça.",
+          "answer": "The program decided",
+          "options": [
+            "Her friend sends them",
+            "She has ten cats",
+            "The program decided"
+          ],
+          "itemId": "un-algorithme",
+          "audio": "assets/audio/c2/u04/jai_regarde_une_video_de_chat_une_seule_depuis_lalgorithme_croit_que.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une faille",
+            "Une mise à jour",
+            "Un mot de passe",
+            "Une sauvegarde"
+          ],
+          "answer": "Une faille",
+          "why": "The others protect you.",
+          "itemId": "une-faille"
+        },
+        {
+          "id": "c2-u04-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "You lost your thesis when your laptop fell in the bath. What should you have made?",
+          "answer": "Une sauvegarde",
+          "options": [
+            "Un pirate",
+            "Une faille",
+            "Une sauvegarde"
+          ],
+          "itemId": "une-sauvegarde"
+        },
+        {
+          "id": "c2-u04-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Can the company read the messages?",
+          "french": "Tout est chiffré de bout en bout : même nous, nous ne pouvons rien lire.",
+          "answer": "No, nobody can",
+          "options": [
+            "Yes, everything",
+            "Only photos",
+            "No, nobody can"
+          ],
+          "itemId": "chiffrer",
+          "audio": "assets/audio/c2/u04/tout_est_chiffre_de_bout_en_bout_meme_nous_nous_ne_pouvons_rien_lire.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e30",
+          "type": "fillGap",
+          "prompt": "Mon site est ___ par une petite société bretonne.",
+          "answer": "hébergé",
+          "options": [
+            "acquitté",
+            "hébergé",
+            "prescrit"
+          ],
+          "itemId": "heberger"
+        },
+        {
+          "id": "c2-u04-l4-e31",
+          "type": "buildSentence",
+          "english": "We fixed one bug, and two others appeared. (use on, and end with sont apparus)",
+          "tiles": [
+            "on",
+            "un",
+            "et",
+            "corrigé",
+            "a",
+            "sont",
+            "autres",
+            "bug",
+            "deux",
+            "apparus"
+          ],
+          "answer": "On a corrigé un bug, et deux autres sont apparus.",
+          "itemId": "un-bug"
+        },
+        {
+          "id": "c2-u04-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "On déployent la version finale demain.",
+          "answer": "On déploie la version finale demain.",
+          "options": [
+            "déployer",
+            "déploies",
+            "déploie"
+          ],
+          "why": "On: déploie, with i.",
+          "itemId": "deployer"
+        },
+        {
+          "id": "c2-u04-l4-e33",
+          "type": "fillGap",
+          "prompt": "Deux ___ ont attaqué l'hôpital et demandé une rançon.",
+          "answer": "pirates",
+          "options": [
+            "serveurs",
+            "pirates",
+            "failles"
+          ],
+          "itemId": "un-pirate"
+        },
+        {
+          "id": "c2-u04-l4-e34",
+          "type": "translate",
+          "english": "Install the update. (to a customer)",
+          "answer": "Installez la mise à jour.",
+          "itemId": "une-mise-a-jour"
+        },
+        {
+          "id": "c2-u04-l4-e35",
+          "type": "buildSentence",
+          "english": "Without a backup, two years of work would be lost. (use seraient)",
+          "tiles": [
+            "deux",
+            "sans",
+            "seraient",
+            "travail",
+            "sauvegarde",
+            "ans",
+            "perdus",
+            "de"
+          ],
+          "answer": "Sans sauvegarde, deux ans de travail seraient perdus.",
+          "alsoCorrect": [
+            "Deux ans de travail seraient perdus sans sauvegarde."
+          ],
+          "itemId": "une-sauvegarde"
+        },
+        {
+          "id": "c2-u04-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Vos données sont chiffré.",
+          "answer": "Vos données sont chiffrées.",
+          "options": [
+            "chiffrer",
+            "chiffres",
+            "chiffrées"
+          ],
+          "why": "Les données, feminine, several: chiffrées. It sounds the same.",
+          "itemId": "chiffrer"
+        },
+        {
+          "id": "c2-u04-l4-e37",
+          "type": "fillGap",
+          "prompt": "Il y a une ___ dans ton raisonnement.",
+          "answer": "faille",
+          "options": [
+            "sauvegarde",
+            "faille",
+            "greffe"
+          ],
+          "itemId": "une-faille"
+        },
+        {
+          "id": "c2-u04-l4-e38",
+          "type": "buildSentence",
+          "english": "The algorithm chooses what we see, and we don't know how. (use on ignore)",
+          "tiles": [
+            "qu'on",
+            "ignore",
+            "l'algorithme",
+            "ce",
+            "et",
+            "comment",
+            "voit",
+            "choisit",
+            "on"
+          ],
+          "answer": "L'algorithme choisit ce qu'on voit, et on ignore comment.",
+          "itemId": "un-algorithme"
+        },
+        {
+          "id": "c2-u04-l4-e39",
+          "type": "translate",
+          "english": "The server is down. (use en panne)",
+          "answer": "Le serveur est en panne.",
+          "itemId": "un-serveur"
+        },
+        {
+          "id": "c2-u04-l4-e40",
+          "type": "dictation",
+          "answer": "On déploie la mise à jour ce soir.",
+          "itemId": "deployer",
+          "audio": "assets/audio/c2/u04/on_deploie_la_mise_a_jour_ce_soir.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un pirate a volé les mots de passe.",
+          "itemId": "un-pirate",
+          "audio": "assets/audio/c2/u04/un_pirate_a_vole_les_mots_de_passe.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e42",
+          "type": "sayIt",
+          "english": "Who hosts your site? (to a client)",
+          "answer": "Qui héberge votre site ?",
+          "itemId": "heberger"
+        },
+        {
+          "id": "c2-u04-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils ont trouvé une faille de sécurité.",
+          "itemId": "une-faille",
+          "audio": "assets/audio/c2/u04/ils_ont_trouve_une_faille_de_securite.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e44",
+          "type": "sayIt",
+          "english": "The messages are encrypted.",
+          "answer": "Les messages sont chiffrés.",
+          "itemId": "chiffrer"
+        },
+        {
+          "id": "c2-u04-l4-e45",
+          "type": "sayIt",
+          "english": "We've fixed the bug. (use on)",
+          "answer": "On a corrigé le bug.",
+          "itemId": "un-bug"
+        },
+        {
+          "id": "c2-u04-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'algorithme choisit pour vous.",
+          "itemId": "un-algorithme",
+          "audio": "assets/audio/c2/u04/lalgorithme_choisit_pour_vous.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e47",
+          "type": "sayIt",
+          "english": "The last backup is from yesterday.",
+          "answer": "La dernière sauvegarde date d'hier.",
+          "itemId": "une-sauvegarde"
+        },
+        {
+          "id": "c2-u04-l4-e48",
+          "type": "sayIt",
+          "english": "The site is down. Tell your boss what happened, what is safe, and when it will be back.",
+          "answer": "Le serveur… Les données… On déploie…",
+          "itemId": "un-serveur"
+        },
+        {
+          "id": "c2-u04-l4-e49",
+          "type": "dictation",
+          "answer": "Installez vite la mise à jour.",
+          "itemId": "une-mise-a-jour",
+          "audio": "assets/audio/c2/u04/installez_vite_la_mise_a_jour.mp3"
+        },
+        {
+          "id": "c2-u04-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "In a restaurant: \"Le serveur est tombé.\" In an office: \"Le serveur est tombé.\" Who needs a plaster?",
+          "answer": "The first",
+          "options": [
+            "The second",
+            "The first",
+            "Both"
+          ],
+          "itemId": "un-serveur"
+        },
+        {
+          "id": "c2-u04-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Déployer": "To deploy",
+            "Héberger": "To host",
+            "Un bug": "A bug",
+            "Une faille": "A security flaw",
+            "Un pirate": "A hacker",
+            "Chiffrer": "To encrypt",
+            "Une mise à jour": "An update",
+            "Un algorithme": "An algorithm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2-u04-l5",
+      "title": "Three letters and a cup of tea",
+      "outcome": "You can put difficult papers into plain French.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c2-u04-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un litige": "A legal dispute",
+            "La posologie": "The dosage",
+            "Une sauvegarde": "A backup",
+            "Un prévenu": "A defendant",
+            "Une greffe": "A transplant",
+            "Un serveur": "A server",
+            "Un procureur": "A public prosecutor",
+            "Un verdict": "A verdict"
+          }
+        },
+        {
+          "id": "c2-u04-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What is Monsieur Haddad's first letter about?",
+          "french": "« En vertu de l'article 12 du bail, vous devrez quitter le local le 30 juin. » C'est ma boulangerie !",
+          "answer": "He must leave his shop",
+          "options": [
+            "He must leave his shop",
+            "He has won a prize",
+            "He must buy flour"
+          ],
+          "itemId": "en-vertu-de",
+          "audio": "assets/audio/c2/u04/en_vertu_de_larticle_12_du_bail_vous_devrez_quitter_le_local_le_30.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e3",
+          "type": "buildSentence",
+          "english": "This clause states that you have a right to three months. (use stipule que)",
+          "tiles": [
+            "trois",
+            "avez",
+            "vous",
+            "que",
+            "stipule",
+            "à",
+            "mois",
+            "cette",
+            "clause",
+            "droit"
+          ],
+          "answer": "Cette clause stipule que vous avez droit à trois mois.",
+          "itemId": "stipuler"
+        },
+        {
+          "id": "c2-u04-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les clauses du bail est claires.",
+          "answer": "Les clauses du bail sont claires.",
+          "options": [
+            "son",
+            "es",
+            "sont"
+          ],
+          "why": "Several clauses: elles sont.",
+          "itemId": "une-clause"
+        },
+        {
+          "id": "c2-u04-l5-e5",
+          "type": "fillGap",
+          "prompt": "Alors, leur lettre est ___ : le bail a été renouvelé en janvier !",
+          "answer": "caduque",
+          "options": [
+            "caduque",
+            "bénigne",
+            "chiffrée"
+          ],
+          "itemId": "caduc"
+        },
+        {
+          "id": "c2-u04-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Je ne suis pas un prévenu, moi !\" says Monsieur Haddad. What is he afraid of?",
+          "answer": "Being on trial",
+          "options": [
+            "Being on trial",
+            "Being ill",
+            "Being late"
+          ],
+          "itemId": "un-prevenu"
+        },
+        {
+          "id": "c2-u04-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Résilier": "To cancel a contract",
+            "Bénin": "Harmless",
+            "Un juré": "A juror",
+            "Une faille": "A security flaw",
+            "Un alibi": "An alibi",
+            "Faire foi": "To be binding",
+            "Un symptôme": "A symptom"
+          }
+        },
+        {
+          "id": "c2-u04-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does the second letter say?",
+          "french": "Il s'agit d'un simple dépistage. Tous les habitants de plus de cinquante ans l'ont reçue.",
+          "answer": "It's a routine test",
+          "options": [
+            "He needs a transplant",
+            "He's very ill",
+            "It's a routine test"
+          ],
+          "itemId": "un-depistage",
+          "audio": "assets/audio/c2/u04/il_sagit_dun_simple_depistage_tous_les_habitants_de_plus_de_cinquante.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e9",
+          "type": "fillGap",
+          "prompt": "Le médecin vous ___ aussi une analyse de sang.",
+          "answer": "prescrit",
+          "options": [
+            "héberge",
+            "prescrit",
+            "plaide"
+          ],
+          "itemId": "prescrire"
+        },
+        {
+          "id": "c2-u04-l5-e10",
+          "type": "match",
+          "prompt": "Match the hard word to the plain one.",
+          "pairs": {
+            "Bénin": "pas grave",
+            "Nonobstant": "malgré",
+            "Chiffrer": "rendre illisible",
+            "Acquitter": "déclarer non coupable"
+          },
+          "itemId": "acquitter"
+        },
+        {
+          "id": "c2-u04-l5-e11",
+          "type": "buildSentence",
+          "english": "Tell the doctor your family history: your father, your mother. (use signalez)",
+          "tiles": [
+            "père",
+            "signalez",
+            "votre",
+            "au",
+            "familiaux",
+            "médecin",
+            "mère",
+            "antécédents",
+            "vos",
+            "votre"
+          ],
+          "answer": "Signalez vos antécédents familiaux au médecin : votre père, votre mère.",
+          "alsoCorrect": [
+            "Signalez au médecin vos antécédents familiaux : votre père, votre mère."
+          ],
+          "itemId": "les-antecedents"
+        },
+        {
+          "id": "c2-u04-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "L'anesthésie seront locale.",
+          "answer": "L'anesthésie sera locale.",
+          "options": [
+            "serrera",
+            "seras",
+            "sera"
+          ],
+          "why": "One: l'anesthésie sera.",
+          "itemId": "une-anesthesie"
+        },
+        {
+          "id": "c2-u04-l5-e13",
+          "type": "translate",
+          "english": "There are few side effects.",
+          "answer": "Il y a peu d'effets secondaires.",
+          "itemId": "un-effet-secondaire"
+        },
+        {
+          "id": "c2-u04-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What about the computer?",
+          "french": "« Payez 500 euros, ou vous ne reverrez jamais vos photos. » C'est signé d'une tête de mort !",
+          "answer": "A hacker wants money",
+          "options": [
+            "It's a birthday card",
+            "The bank wants money",
+            "A hacker wants money"
+          ],
+          "itemId": "un-pirate",
+          "audio": "assets/audio/c2/u04/payez_500_euros_ou_vous_ne_reverrez_jamais_vos_photos_cest_signe_dune.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai une copie de tout chez mon fils\", he says. What does he have?",
+          "answer": "Une sauvegarde",
+          "options": [
+            "Un casier",
+            "Une sauvegarde",
+            "Un algorithme"
+          ],
+          "itemId": "une-sauvegarde"
+        },
+        {
+          "id": "c2-u04-l5-e16",
+          "type": "fillGap",
+          "prompt": "N'attendez pas : installez la ___ à jour.",
+          "answer": "mise",
+          "options": [
+            "prise",
+            "mise",
+            "remise"
+          ],
+          "itemId": "une-mise-a-jour"
+        },
+        {
+          "id": "c2-u04-l5-e17",
+          "type": "buildSentence",
+          "english": "The hacker used a flaw that the update had fixed.",
+          "tiles": [
+            "faille",
+            "mise",
+            "le",
+            "a",
+            "jour",
+            "que",
+            "à",
+            "la",
+            "une",
+            "avait",
+            "corrigée",
+            "pirate",
+            "utilisé"
+          ],
+          "answer": "Le pirate a utilisé une faille que la mise à jour avait corrigée.",
+          "itemId": "une-faille"
+        },
+        {
+          "id": "c2-u04-l5-e18",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Purger": "une peine.",
+            "Héberger": "un site.",
+            "Plaider": "coupable.",
+            "Déployer": "une nouvelle version."
+          },
+          "itemId": "purger-une-peine"
+        },
+        {
+          "id": "c2-u04-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Votre alibi sont parfait !",
+          "answer": "Votre alibi est parfait !",
+          "options": [
+            "est",
+            "êtes",
+            "es"
+          ],
+          "why": "One alibi: il est.",
+          "itemId": "un-alibi"
+        },
+        {
+          "id": "c2-u04-l5-e20",
+          "type": "translate",
+          "english": "Who hosts your site? (to a customer)",
+          "answer": "Qui héberge votre site ?",
+          "itemId": "heberger"
+        },
+        {
+          "id": "c2-u04-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does his nephew, a lawyer, say?",
+          "french": "Garde le recommandé, tonton. C'est la date de la poste qui fait foi, pas celle de la lettre.",
+          "answer": "The postmark is the proof",
+          "options": [
+            "The postmark is the proof",
+            "Pay now",
+            "Throw it away"
+          ],
+          "itemId": "faire-foi",
+          "audio": "assets/audio/c2/u04/garde_le_recommande_tonton_cest_la_date_de_la_poste_qui_fait_foi_pas.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to its field.",
+          "pairs": {
+            "Un casier judiciaire": "le droit",
+            "Une greffe": "la médecine",
+            "Un bug": "l'informatique"
+          },
+          "itemId": "un-casier-judiciaire"
+        },
+        {
+          "id": "c2-u04-l5-e23",
+          "type": "fillGap",
+          "prompt": "Le magasin est vendu, sous réserve d'un ___ écrit.",
+          "answer": "accord",
+          "options": [
+            "pirate",
+            "serveur",
+            "accord"
+          ],
+          "itemId": "sous-reserve-de"
+        },
+        {
+          "id": "c2-u04-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un verdict",
+            "Un litige",
+            "Nonobstant",
+            "Un préjudice"
+          ],
+          "answer": "Nonobstant",
+          "why": "The others are nouns.",
+          "itemId": "nonobstant"
+        },
+        {
+          "id": "c2-u04-l5-e25",
+          "type": "buildSentence",
+          "english": "He wants to cancel everything: the lease, the phone and the doctor! (use résilier)",
+          "tiles": [
+            "bail",
+            "veut",
+            "médecin",
+            "résilier",
+            "tout",
+            "le",
+            "le",
+            "et",
+            "le",
+            "téléphone",
+            "il"
+          ],
+          "answer": "Il veut tout résilier : le bail, le téléphone et le médecin !",
+          "itemId": "resilier"
+        },
+        {
+          "id": "c2-u04-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "The landlord gives back his \"caution\". What does Monsieur Haddad receive?",
+          "answer": "His deposit",
+          "options": [
+            "His deposit",
+            "A warning",
+            "A medal"
+          ],
+          "itemId": "une-caution"
+        },
+        {
+          "id": "c2-u04-l5-e27",
+          "type": "dictation",
+          "answer": "Le préjudice est réel, mais bénin.",
+          "itemId": "un-prejudice",
+          "audio": "assets/audio/c2/u04/le_prejudice_est_reel_mais_benin.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'algorithme ne sait pas faire le pain.",
+          "itemId": "un-algorithme",
+          "audio": "assets/audio/c2/u04/lalgorithme_ne_sait_pas_faire_le_pain.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e29",
+          "type": "sayIt",
+          "english": "The verdict came last night. (use tomber)",
+          "answer": "Le verdict est tombé hier soir.",
+          "alsoCorrect": [
+            "Hier soir, le verdict est tombé."
+          ],
+          "itemId": "un-verdict"
+        },
+        {
+          "id": "c2-u04-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La procureure demande un an de prison.",
+          "itemId": "un-procureur",
+          "audio": "assets/audio/c2/u04/la_procureure_demande_un_an_de_prison.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e31",
+          "type": "sayIt",
+          "english": "The dispute has lasted ten years. (use depuis)",
+          "answer": "Le litige dure depuis dix ans.",
+          "alsoCorrect": [
+            "Ce litige dure depuis dix ans."
+          ],
+          "itemId": "un-litige"
+        },
+        {
+          "id": "c2-u04-l5-e32",
+          "type": "sayIt",
+          "english": "We've fixed the bug. (use on)",
+          "answer": "On a corrigé le bug.",
+          "itemId": "un-bug"
+        },
+        {
+          "id": "c2-u04-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "On lui a diagnostiqué un diabète.",
+          "itemId": "diagnostiquer",
+          "audio": "assets/audio/c2/u04/on_lui_a_diagnostique_un_diabete.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e34",
+          "type": "sayIt",
+          "english": "He decided to plead guilty.",
+          "answer": "Il a décidé de plaider coupable.",
+          "itemId": "plaider-coupable"
+        },
+        {
+          "id": "c2-u04-l5-e35",
+          "type": "sayIt",
+          "english": "What are your symptoms? (use quels sont)",
+          "answer": "Quels sont vos symptômes ?",
+          "itemId": "un-symptome"
+        },
+        {
+          "id": "c2-u04-l5-e36",
+          "type": "sayIt",
+          "english": "Reassure Monsieur Haddad: one sentence for each paper, then what to do first.",
+          "answer": "En clair, … Pour la santé, … Pour l'ordinateur, … Le plus urgent, …",
+          "itemId": "la-posologie"
+        },
+        {
+          "id": "c2-u04-l5-e37",
+          "type": "dictation",
+          "answer": "On déploie de grands mots pour de petites choses.",
+          "itemId": "deployer",
+          "audio": "assets/audio/c2/u04/on_deploie_de_grands_mots_pour_de_petites_choses.mp3"
+        },
+        {
+          "id": "c2-u04-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"Alors, docteur, maître et ingénieur à la fois !\" says Monsieur Haddad. He puts a warm loaf on your desk. \"Et ça, c'est sous réserve de rien du tout.\" What does he mean?",
+          "answer": "It's a gift, no conditions",
+          "options": [
+            "He wants money",
+            "The bread is old",
+            "It's a gift, no conditions"
+          ],
+          "itemId": "sous-reserve-de"
+        },
+        {
+          "id": "c2-u04-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Chiffrer": "To encrypt",
+            "Une greffe": "A transplant",
+            "Un juré": "A juror",
+            "Un serveur": "A server",
+            "Un effet secondaire": "A side effect",
+            "Les antécédents": "Medical history",
+            "Stipuler": "To stipulate",
+            "Une anesthésie": "An anaesthetic"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c2-u04-rp",
+    "title": "Three letters and a cup of tea",
+    "setting": "A help desk in a town hall. You're a volunteer who explains official letters.",
+    "aiRole": "Monsieur Haddad, a retired baker with a lawyer's letter, a prescription and a hacked computer, who is polite, proud and a little worried",
+    "learnerGoal": "Reassure him, explain each paper in simple words, check that he has understood, and tell him what to do first.",
+    "openingLine": "Bonjour. Voilà : un avocat, un médecin et un ordinateur m'écrivent. Et je ne comprends aucun des trois.",
+    "targetPhrases": [
+      "En clair, ça veut dire que…",
+      "Sous réserve de…",
+      "Autrement dit, …",
+      "C'est bénin, rassurez-vous.",
+      "Le plus urgent, c'est…"
+    ],
+    "maxTurns": 8
+  }
+}

@@ -63,6 +63,8 @@ class RoadScreen extends ConsumerWidget {
 
           return AppPage(
             edgeToEdge: true,
+            // The road scrolls to the learner's level as it opens.
+            headerStays: true,
             header: _Title(
               place: switch (progress.plan?.goal) {
                 final goal? => '$place · Goal: ${goal.code}',

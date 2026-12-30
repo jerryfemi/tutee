@@ -1,6 +1,3 @@
-import 'dart:convert';
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -14,19 +11,14 @@ import 'package:tutee/core/widgets/lesson_progress_bar.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/features/lesson/lesson_screen.dart';
-import 'package:tutee/features/lesson/pause/first_break.dart';
 
 import 'support/lesson_helpers.dart';
+import 'support/written_units.dart';
 
 const _lessonId = 'a1-u01-l1';
 
 void main() {
-  Unit written(String path) =>
-      Unit.fromJson(jsonDecode(File(path).readAsStringSync()) as Json);
-  final units = [
-    written('assets/content/a1/unit_01.json'),
-    written('assets/content/a1/unit_02.json'),
-  ];
+  final units = writtenUnits;
   final unit = units.first;
   final lesson = unit.lessons.firstWhere((l) => l.id == _lessonId);
 
@@ -82,15 +74,6 @@ void main() {
     }
   }
 
-  /// Answers [e] right, and goes on after the break in a first lesson.
-  Future<void> playOn(WidgetTester tester, Exercise e) async {
-    await playRight(tester, e);
-    if (find.byType(FirstBreak).evaluate().isNotEmpty) {
-      expect(tester.takeException(), isNull, reason: 'break');
-      await tap(tester, 'Keep going');
-    }
-  }
-
   double progress(WidgetTester tester) =>
       tester.widget<LessonProgressBar>(find.byType(LessonProgressBar)).value;
 
@@ -107,7 +90,7 @@ void main() {
     await tap(tester, 'Next');
 
     for (final e in lesson.exercises.skip(1)) {
-      await playOn(tester, e);
+      await playRight(tester, e);
     }
 
     // Everything else is done, so the missed one is back.
@@ -147,7 +130,7 @@ void main() {
         textScale: 1.6,
       );
       for (final e in played.exercises) {
-        await playOn(tester, e);
+        await playRight(tester, e);
         expect(tester.takeException(), isNull, reason: e.id);
       }
       // The two screens after it have to fit too.

@@ -1,25 +1,16 @@
-import 'dart:convert';
-import 'dart:io';
-
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/drills/mistake_spot.dart';
 import 'package:tutee/features/lesson/drill_text.dart';
 
+import 'support/written_units.dart';
+
 /// The lesson rules from docs/CURRICULUM.md, section 2.
 ///
-/// Every lesson of a unit listed here must follow them. A lesson without items
-/// of its own is a review of the lessons before it.
-const _paths = [
-  'assets/content/a1/unit_01.json',
-  'assets/content/a1/unit_02.json',
-];
-
+/// Every lesson of a written unit must follow them. A lesson without items of
+/// its own is a review of the lessons before it.
 void main() {
-  final units = [
-    for (final path in _paths)
-      Unit.fromJson(jsonDecode(File(path).readAsStringSync()) as Json),
-  ];
+  final units = writtenUnits;
 
   // The words of every lesson so far, in course order.
   final taught = <String>{};

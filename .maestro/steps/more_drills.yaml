@@ -1,0 +1,31 @@
+# After the break: listening, picking and matching. Then leaves the lesson.
+appId: com.example.tutee
+---
+- runFlow: { file: pick.yaml, env: { ANSWER: 'Bonsoir', SHOT: 15-hear-it } }
+- runFlow: { file: pick.yaml, env: { ANSWER: 'Good night', SHOT: 16-meaning } }
+- runFlow: { file: pick.yaml, env: { ANSWER: 'Please', SHOT: 17-please } }
+- runFlow: { file: pick.yaml, env: { ANSWER: 'Bonsoir', SHOT: 18-restaurant } }
+- runFlow: { file: pick.yaml, env: { ANSWER: 'Salut', SHOT: 19-friend } }
+- extendedWaitUntil:
+    visible: 'See you soon'
+    timeout: 60000
+- tapOn: 'Bonjour'
+- tapOn: 'Hello'
+- tapOn: 'Au revoir'
+- tapOn: 'Goodbye'
+- takeScreenshot: 20-match
+- tapOn: 'À bientôt'
+- tapOn: 'See you soon'
+- tapOn: 'Merci'
+- tapOn: 'Thank you'
+- tapOn: 'Bonne journée'
+- tapOn: 'Have a nice day'
+- extendedWaitUntil:
+    visible: 'Next'
+    timeout: 60000
+- tapOn: '.*Leave the lesson.*'
+- extendedWaitUntil:
+    visible: 'Leave for now'
+    timeout: 60000
+- takeScreenshot: 21-leave
+- tapOn: 'Leave for now'

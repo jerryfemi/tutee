@@ -1,0 +1,12 @@
+# Taps an answer, then goes on from Pompon's feedback.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: ${ANSWER}
+    timeout: 60000
+- tapOn: ${ANSWER}
+- extendedWaitUntil:
+    visible: 'Next'
+    timeout: 60000
+- takeScreenshot: ${SHOT}
+- tapOn: 'Next'

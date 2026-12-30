@@ -1,0 +1,3043 @@
+{
+  "id": "c1-u08",
+  "level": "C1",
+  "number": 8,
+  "title": "Long writing",
+  "summary": "Write an article or an open letter that holds together, answers its critics and ends with a line people remember.",
+  "goals": [
+    "Take a stand in writing: an open letter, an opinion piece",
+    "Use the strong phrases of written French: force est de constater",
+    "Answer the other side before it speaks",
+    "Build paragraphs, links and an ending",
+    "Correct and lighten your own text"
+  ],
+  "lessons": [
+    {
+      "id": "c1-u08-l1",
+      "title": "Taking a stand",
+      "topic": "Opinion in writing",
+      "outcome": "You can announce a position and call on a reader to act.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-lettre-ouverte",
+          "type": "phrase",
+          "french": "Une lettre ouverte",
+          "english": "An open letter",
+          "pronunciation": "ewn lehtr oo-VEHRT",
+          "audio": "assets/audio/c1/u08/une_lettre_ouverte.mp3",
+          "note": "Addressed to one person, meant for everybody. « J'accuse…! », 1898.",
+          "exampleFrench": "Il a publié une lettre ouverte.",
+          "exampleEnglish": "He published an open letter."
+        },
+        {
+          "id": "une-tribune",
+          "type": "word",
+          "french": "Une tribune",
+          "english": "An opinion piece / A platform",
+          "pronunciation": "ewn tree-BEWN",
+          "audio": "assets/audio/c1/u08/une_tribune.mp3",
+          "note": "In a newspaper. In a stadium: the stands.",
+          "exampleFrench": "Sa tribune a fait du bruit.",
+          "exampleEnglish": "Her opinion piece caused a stir."
+        },
+        {
+          "id": "plaider",
+          "type": "word",
+          "french": "Plaider",
+          "english": "To plead / To make the case",
+          "verb": "plaider",
+          "pronunciation": "pleh-DAY",
+          "audio": "assets/audio/c1/u08/plaider.mp3",
+          "note": "A lawyer's verb. Plaider pour: to argue for.",
+          "exampleFrench": "Je plaide pour plus de trains.",
+          "exampleEnglish": "I'm making the case for more trains."
+        },
+        {
+          "id": "deplorer",
+          "type": "word",
+          "french": "Déplorer",
+          "english": "To deplore / To regret",
+          "verb": "déplorer",
+          "pronunciation": "day-plo-RAY",
+          "audio": "assets/audio/c1/u08/deplorer.mp3",
+          "note": "Formal. Also for victims: on ne déplore aucun blessé.",
+          "exampleFrench": "Nous déplorons cette décision.",
+          "exampleEnglish": "We deplore this decision."
+        },
+        {
+          "id": "inciter-a",
+          "type": "phrase",
+          "french": "Inciter à",
+          "english": "To encourage to / To incite to",
+          "verb": "inciter",
+          "pronunciation": "an-see-TAY ah",
+          "audio": "assets/audio/c1/u08/inciter_a.mp3",
+          "note": "Good or bad: inciter à lire, inciter à la haine.",
+          "exampleFrench": "Ce prix incite à voyager.",
+          "exampleEnglish": "This price encourages people to travel."
+        },
+        {
+          "id": "interpeller",
+          "type": "word",
+          "french": "Interpeller",
+          "english": "To call out to / To challenge",
+          "verb": "interpeller",
+          "pronunciation": "an-tehr-puh-LAY",
+          "audio": "assets/audio/c1/u08/interpeller.mp3",
+          "note": "A minister, a passer-by. The police: to stop and question.",
+          "exampleFrench": "Ce titre m'a interpellé.",
+          "exampleEnglish": "This headline caught my attention."
+        },
+        {
+          "id": "sindigner",
+          "type": "word",
+          "french": "S'indigner de",
+          "english": "To be outraged by",
+          "verb": "s'indigner",
+          "pronunciation": "san-dee-NYAY duh",
+          "audio": "assets/audio/c1/u08/sindigner_de.mp3",
+          "note": "L'indignation. Indignez-vous !, a small book of 2010, sold millions.",
+          "exampleFrench": "Elle s'indigne de cette injustice.",
+          "exampleEnglish": "She is outraged by this injustice."
+        },
+        {
+          "id": "une-prise-de-position",
+          "type": "phrase",
+          "french": "Une prise de position",
+          "english": "A stand / A statement of opinion",
+          "pronunciation": "ewn preez duh po-zee-SYOHN",
+          "audio": "assets/audio/c1/u08/une_prise_de_position.mp3",
+          "note": "From prendre position: to take sides.",
+          "exampleFrench": "Sa prise de position est claire.",
+          "exampleEnglish": "Her stand is clear."
+        },
+        {
+          "id": "un-paragraphe",
+          "type": "word",
+          "french": "Un paragraphe",
+          "english": "A paragraph",
+          "pronunciation": "uhn pa-ra-GRAF",
+          "audio": "assets/audio/c1/u08/un_paragraphe.mp3",
+          "note": "One idea, one paragraph. Aller à la ligne: to start a new line.",
+          "exampleFrench": "Coupez ce paragraphe.",
+          "exampleEnglish": "Cut this paragraph."
+        },
+        {
+          "id": "susciter",
+          "type": "word",
+          "french": "Susciter",
+          "english": "To arouse / To provoke",
+          "verb": "susciter",
+          "pronunciation": "sew-see-TAY",
+          "audio": "assets/audio/c1/u08/susciter.mp3",
+          "note": "Interest, anger, a debate: a feeling or a reaction.",
+          "exampleFrench": "L'article a suscité un débat.",
+          "exampleEnglish": "The article provoked a debate."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u08-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Trancher": "To settle",
+            "Tenir à": "To be keen to",
+            "Rendre hommage à": "To pay tribute to",
+            "Il n'empêche que": "The fact remains that",
+            "Dénoncer": "To denounce",
+            "Une pétition": "A petition"
+          }
+        },
+        {
+          "id": "c1-u08-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did the board decide?",
+          "french": "Faute d'accord, le conseil a reporté sa décision au mois prochain.",
+          "answer": "To wait a month",
+          "options": [
+            "To say no",
+            "To wait a month",
+            "To say yes"
+          ],
+          "itemId": "reporter",
+          "audio": "assets/audio/c1/u08/faute_daccord_le_conseil_a_reporte_sa_decision_au_mois_prochain.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e3",
+          "type": "fillGap",
+          "prompt": "Je ___ à remercier nos lecteurs.",
+          "answer": "tiens",
+          "options": [
+            "tiens",
+            "tient",
+            "cède"
+          ],
+          "itemId": "tenir-a"
+        },
+        {
+          "id": "c1-u08-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Monsieur le Ministre, je vous écris cette lettre ouverte…\" Who will read it?",
+          "answer": "Everybody",
+          "options": [
+            "Everybody",
+            "Only the minister",
+            "Nobody"
+          ],
+          "itemId": "une-lettre-ouverte"
+        },
+        {
+          "id": "c1-u08-l1-e5",
+          "type": "wordCard",
+          "itemId": "une-lettre-ouverte"
+        },
+        {
+          "id": "c1-u08-l1-e6",
+          "type": "shadowing",
+          "french": "Une lettre ouverte",
+          "itemId": "une-lettre-ouverte",
+          "audio": "assets/audio/c1/u08/une_lettre_ouverte.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e7",
+          "type": "wordCard",
+          "itemId": "une-tribune"
+        },
+        {
+          "id": "c1-u08-l1-e8",
+          "type": "wordCard",
+          "itemId": "plaider"
+        },
+        {
+          "id": "c1-u08-l1-e9",
+          "type": "shadowing",
+          "french": "Plaider",
+          "itemId": "plaider",
+          "audio": "assets/audio/c1/u08/plaider.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e10",
+          "type": "wordCard",
+          "itemId": "deplorer"
+        },
+        {
+          "id": "c1-u08-l1-e11",
+          "type": "wordCard",
+          "itemId": "inciter-a"
+        },
+        {
+          "id": "c1-u08-l1-e12",
+          "type": "shadowing",
+          "french": "Inciter à",
+          "itemId": "inciter-a",
+          "audio": "assets/audio/c1/u08/inciter_a.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e13",
+          "type": "wordCard",
+          "itemId": "interpeller"
+        },
+        {
+          "id": "c1-u08-l1-e14",
+          "type": "wordCard",
+          "itemId": "sindigner"
+        },
+        {
+          "id": "c1-u08-l1-e15",
+          "type": "shadowing",
+          "french": "S'indigner de",
+          "itemId": "sindigner",
+          "audio": "assets/audio/c1/u08/sindigner_de.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e16",
+          "type": "wordCard",
+          "itemId": "une-prise-de-position"
+        },
+        {
+          "id": "c1-u08-l1-e17",
+          "type": "wordCard",
+          "itemId": "un-paragraphe"
+        },
+        {
+          "id": "c1-u08-l1-e18",
+          "type": "shadowing",
+          "french": "Un paragraphe",
+          "itemId": "un-paragraphe",
+          "audio": "assets/audio/c1/u08/un_paragraphe.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e19",
+          "type": "wordCard",
+          "itemId": "susciter"
+        },
+        {
+          "id": "c1-u08-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is the lawyer doing?",
+          "french": "Pendant deux heures, elle a plaidé pour son client, sans une note, devant une salle muette.",
+          "answer": "Defending her client",
+          "options": [
+            "Accusing a man",
+            "Defending her client",
+            "Writing a letter"
+          ],
+          "itemId": "plaider",
+          "audio": "assets/audio/c1/u08/pendant_deux_heures_elle_a_plaide_pour_son_client_sans_une_note.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une lettre ouverte": "An open letter",
+            "Déplorer": "To deplore",
+            "Susciter": "To arouse, to provoke",
+            "S'indigner de": "To be outraged by",
+            "Inciter à": "To encourage to"
+          }
+        },
+        {
+          "id": "c1-u08-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "A famous writer explains her view on schools, on page 20 of the newspaper. What is it?",
+          "answer": "Une tribune",
+          "options": [
+            "Un compte rendu",
+            "Une tribune",
+            "Une chronique météo"
+          ],
+          "itemId": "une-tribune"
+        },
+        {
+          "id": "c1-u08-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What do they regret?",
+          "french": "Nous déplorons la fermeture de la dernière librairie du quartier.",
+          "answer": "A bookshop closing",
+          "options": [
+            "A book",
+            "A new shop",
+            "A bookshop closing"
+          ],
+          "itemId": "deplorer",
+          "audio": "assets/audio/c1/u08/nous_deplorons_la_fermeture_de_la_derniere_librairie_du_quartier.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Les entreprises devraient payer le vélo de leurs salariés\", says the mayor in the paper. What is this?",
+          "answer": "Une prise de position",
+          "options": [
+            "Un trou de mémoire",
+            "Une excuse",
+            "Une prise de position"
+          ],
+          "itemId": "une-prise-de-position"
+        },
+        {
+          "id": "c1-u08-l1-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Susciter": "un débat.",
+            "Inciter": "les jeunes à lire.",
+            "S'indigner": "d'une injustice.",
+            "Plaider": "pour la paix."
+          },
+          "itemId": "susciter"
+        },
+        {
+          "id": "c1-u08-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "What does the free ticket do?",
+          "french": "La gratuité des musées incite les familles à venir le dimanche.",
+          "answer": "Brings families in",
+          "options": [
+            "Brings families in",
+            "Keeps families away",
+            "Costs too much"
+          ],
+          "itemId": "inciter-a",
+          "audio": "assets/audio/c1/u08/la_gratuite_des_musees_incite_les_familles_a_venir_le_dimanche.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un paragraphe",
+            "Interpeller",
+            "S'indigner",
+            "Plaider"
+          ],
+          "answer": "Un paragraphe",
+          "why": "The others are verbs.",
+          "itemId": "un-paragraphe"
+        },
+        {
+          "id": "c1-u08-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Et vous, Madame la Maire, où étiez-vous ?\" What is the writer doing?",
+          "answer": "Elle interpelle la maire.",
+          "options": [
+            "Elle oublie la maire.",
+            "Elle interpelle la maire.",
+            "Elle remercie la maire."
+          ],
+          "itemId": "interpeller"
+        },
+        {
+          "id": "c1-u08-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is she angry?",
+          "french": "Je m'indigne qu'en 2025, des enfants dorment encore dans la rue, à deux pas de nos bureaux.",
+          "answer": "Children sleep outside",
+          "options": [
+            "It's noisy",
+            "The office is closed",
+            "Children sleep outside"
+          ],
+          "itemId": "sindigner",
+          "audio": "assets/audio/c1/u08/je_mindigne_quen_2025_des_enfants_dorment_encore_dans_la_rue_a_deux.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e30",
+          "type": "fillGap",
+          "prompt": "Ce livre a ___ beaucoup d'intérêt à l'étranger.",
+          "answer": "suscité",
+          "options": [
+            "plaidé",
+            "incité",
+            "suscité"
+          ],
+          "itemId": "susciter"
+        },
+        {
+          "id": "c1-u08-l1-e31",
+          "type": "buildSentence",
+          "english": "In this open letter, she makes the case for free public transport. (use les transports gratuits)",
+          "tiles": [
+            "transports",
+            "pour",
+            "gratuits",
+            "dans",
+            "cette",
+            "plaide",
+            "ouverte",
+            "les",
+            "lettre",
+            "elle"
+          ],
+          "answer": "Dans cette lettre ouverte, elle plaide pour les transports gratuits.",
+          "alsoCorrect": [
+            "Elle plaide pour les transports gratuits, dans cette lettre ouverte."
+          ],
+          "itemId": "une-lettre-ouverte"
+        },
+        {
+          "id": "c1-u08-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Son premier paragraphes est trop long.",
+          "answer": "Son premier paragraphe est trop long.",
+          "options": [
+            "paragraphie",
+            "paragraphe",
+            "paraphrase"
+          ],
+          "why": "One paragraph: no s. It sounds the same.",
+          "itemId": "un-paragraphe"
+        },
+        {
+          "id": "c1-u08-l1-e33",
+          "type": "fillGap",
+          "prompt": "La publicité nous ___ à dépenser.",
+          "answer": "incite",
+          "options": [
+            "suscite",
+            "incite",
+            "déplore"
+          ],
+          "itemId": "inciter-a"
+        },
+        {
+          "id": "c1-u08-l1-e34",
+          "type": "translate",
+          "english": "We deplore this decision.",
+          "answer": "Nous déplorons cette décision.",
+          "itemId": "deplorer"
+        },
+        {
+          "id": "c1-u08-l1-e35",
+          "type": "buildSentence",
+          "english": "Her opinion piece on hospitals caused a stir. (use faire du bruit)",
+          "tiles": [
+            "bruit",
+            "tribune",
+            "sur",
+            "du",
+            "a",
+            "fait",
+            "sa",
+            "hôpitaux",
+            "les"
+          ],
+          "answer": "Sa tribune sur les hôpitaux a fait du bruit.",
+          "itemId": "une-tribune"
+        },
+        {
+          "id": "c1-u08-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Ils s'indigne du prix du pain.",
+          "answer": "Ils s'indignent du prix du pain.",
+          "options": [
+            "s'indignent",
+            "s'indignes",
+            "s'indigner"
+          ],
+          "why": "Several people: ils s'indignent. It sounds the same.",
+          "itemId": "sindigner"
+        },
+        {
+          "id": "c1-u08-l1-e37",
+          "type": "fillGap",
+          "prompt": "Le journaliste a ___ le ministre à la sortie du conseil.",
+          "answer": "interpellé",
+          "options": [
+            "plaidé",
+            "incité",
+            "interpellé"
+          ],
+          "itemId": "interpeller"
+        },
+        {
+          "id": "c1-u08-l1-e38",
+          "type": "buildSentence",
+          "english": "The author's stand surprised her readers. (a woman)",
+          "tiles": [
+            "surpris",
+            "position",
+            "l'autrice",
+            "la",
+            "lecteurs",
+            "de",
+            "a",
+            "de",
+            "ses",
+            "prise"
+          ],
+          "answer": "La prise de position de l'autrice a surpris ses lecteurs.",
+          "itemId": "une-prise-de-position"
+        },
+        {
+          "id": "c1-u08-l1-e39",
+          "type": "translate",
+          "english": "I'm making the case for more trains. (use plaider)",
+          "answer": "Je plaide pour plus de trains.",
+          "alsoCorrect": [
+            "Je plaide pour davantage de trains."
+          ],
+          "itemId": "plaider"
+        },
+        {
+          "id": "c1-u08-l1-e40",
+          "type": "dictation",
+          "answer": "L'article a suscité un vrai débat.",
+          "itemId": "susciter",
+          "audio": "assets/audio/c1/u08/larticle_a_suscite_un_vrai_debat.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il a publié une lettre ouverte.",
+          "itemId": "une-lettre-ouverte",
+          "audio": "assets/audio/c1/u08/il_a_publie_une_lettre_ouverte.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e42",
+          "type": "sayIt",
+          "english": "This headline caught my attention. (use interpeller)",
+          "answer": "Ce titre m'a interpellé.",
+          "alsoCorrect": [
+            "Ce titre m'a interpellée."
+          ],
+          "itemId": "interpeller"
+        },
+        {
+          "id": "c1-u08-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous déplorons cette décision.",
+          "itemId": "deplorer",
+          "audio": "assets/audio/c1/u08/nous_deplorons_cette_decision.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e44",
+          "type": "sayIt",
+          "english": "Cut this paragraph. (polite)",
+          "answer": "Coupez ce paragraphe.",
+          "alsoCorrect": [
+            "Supprimez ce paragraphe."
+          ],
+          "itemId": "un-paragraphe"
+        },
+        {
+          "id": "c1-u08-l1-e45",
+          "type": "sayIt",
+          "english": "She is outraged by this injustice.",
+          "answer": "Elle s'indigne de cette injustice.",
+          "itemId": "sindigner"
+        },
+        {
+          "id": "c1-u08-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Sa prise de position est courageuse.",
+          "itemId": "une-prise-de-position",
+          "audio": "assets/audio/c1/u08/sa_prise_de_position_est_courageuse.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e47",
+          "type": "sayIt",
+          "english": "This price encourages people to travel. (use inciter)",
+          "answer": "Ce prix incite à voyager.",
+          "alsoCorrect": [
+            "Ce prix incite les gens à voyager."
+          ],
+          "itemId": "inciter-a"
+        },
+        {
+          "id": "c1-u08-l1-e48",
+          "type": "sayIt",
+          "english": "Choose something you'd change in your town. Say it as the start of an open letter to the mayor.",
+          "answer": "Madame la Maire, … Je m'indigne de… Je plaide pour…",
+          "itemId": "une-tribune"
+        },
+        {
+          "id": "c1-u08-l1-e49",
+          "type": "dictation",
+          "answer": "Elle plaide pour une école plus juste.",
+          "itemId": "plaider",
+          "audio": "assets/audio/c1/u08/elle_plaide_pour_une_ecole_plus_juste.mp3"
+        },
+        {
+          "id": "c1-u08-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Les supporters chantent dans les tribunes.\" Where are they?",
+          "answer": "In the stands",
+          "options": [
+            "In the newspaper",
+            "In the stands",
+            "In court"
+          ],
+          "itemId": "une-tribune"
+        },
+        {
+          "id": "c1-u08-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une lettre ouverte": "An open letter",
+            "Une tribune": "An opinion piece",
+            "Plaider": "To plead",
+            "Interpeller": "To call out to",
+            "S'indigner de": "To be outraged by",
+            "Une prise de position": "A stand",
+            "Un paragraphe": "A paragraph",
+            "Inciter à": "To encourage to"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u08-l2",
+      "title": "Strong phrases",
+      "topic": "The language of the press",
+      "outcome": "You can use the set phrases of strong written French.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "force-est-de-constater",
+          "type": "phrase",
+          "french": "Force est de constater que",
+          "english": "One has to admit that",
+          "pronunciation": "forss eh duh kohn-sta-TAY kuh",
+          "audio": "assets/audio/c1/u08/force_est_de_constater_que.mp3",
+          "note": "No subject, no article: a very old turn of phrase.",
+          "exampleFrench": "Force est de constater que rien n'a changé.",
+          "exampleEnglish": "One has to admit that nothing has changed."
+        },
+        {
+          "id": "il-nen-demeure-pas-moins",
+          "type": "phrase",
+          "french": "Il n'en demeure pas moins que",
+          "english": "The fact remains, nonetheless, that",
+          "pronunciation": "eel nahn duh-muhr pah MWAN kuh",
+          "audio": "assets/audio/c1/u08/il_nen_demeure_pas_moins_que.mp3",
+          "note": "The formal il n'empêche que.",
+          "exampleFrench": "Il n'en demeure pas moins que l'eau manque.",
+          "exampleEnglish": "The fact remains that water is scarce."
+        },
+        {
+          "id": "nen-deplaise-a",
+          "type": "phrase",
+          "french": "N'en déplaise à",
+          "english": "With all due respect to / Whether they like it or not",
+          "pronunciation": "nahn day-PLEHZ ah",
+          "audio": "assets/audio/c1/u08/nen_deplaise_a.mp3",
+          "note": "Polite in form, sharp in fact. From déplaire.",
+          "exampleFrench": "N'en déplaise au ministre, c'est faux.",
+          "exampleEnglish": "Whether the minister likes it or not, it's false."
+        },
+        {
+          "id": "en-temoigne",
+          "type": "phrase",
+          "french": "En témoigne",
+          "english": "As shown by / Witness…",
+          "verb": "témoigner",
+          "pronunciation": "ahn tay-MWANY",
+          "audio": "assets/audio/c1/u08/en_temoigne.mp3",
+          "note": "Followed by the proof. Plural: en témoignent ces chiffres.",
+          "exampleFrench": "La ville change, en témoigne ce parc.",
+          "exampleEnglish": "The town is changing, as this park shows."
+        },
+        {
+          "id": "a-plus-forte-raison",
+          "type": "phrase",
+          "french": "À plus forte raison",
+          "english": "All the more so",
+          "pronunciation": "ah plew fort reh-ZOHN",
+          "audio": "assets/audio/c1/u08/a_plus_forte_raison.mp3",
+          "note": "If it's true there, it's even truer here.",
+          "exampleFrench": "C'est dur pour lui, à plus forte raison pour elle.",
+          "exampleEnglish": "It's hard for him, all the more so for her."
+        },
+        {
+          "id": "remedier-a",
+          "type": "phrase",
+          "french": "Remédier à",
+          "english": "To remedy / To put right",
+          "verb": "remédier",
+          "pronunciation": "ruh-may-DYAY ah",
+          "audio": "assets/audio/c1/u08/remedier_a.mp3",
+          "note": "Un remède is a cure.",
+          "exampleFrench": "Il faut remédier à ce problème.",
+          "exampleEnglish": "This problem must be put right."
+        },
+        {
+          "id": "au-meme-titre-que",
+          "type": "phrase",
+          "french": "Au même titre que",
+          "english": "In the same way as / Just like",
+          "pronunciation": "oh mehm TEETR kuh",
+          "audio": "assets/audio/c1/u08/au_meme_titre_que.mp3",
+          "note": "Same rights, same importance.",
+          "exampleFrench": "L'eau est un droit, au même titre que l'air.",
+          "exampleEnglish": "Water is a right, just like air."
+        },
+        {
+          "id": "la-sonnette-dalarme",
+          "type": "phrase",
+          "french": "Tirer la sonnette d'alarme",
+          "english": "To sound the alarm",
+          "verb": "tirer",
+          "pronunciation": "tee-ray la so-NEHT da-LARM",
+          "audio": "assets/audio/c1/u08/tirer_la_sonnette_dalarme.mp3",
+          "note": "From the red handle in trains.",
+          "exampleFrench": "Les médecins tirent la sonnette d'alarme.",
+          "exampleEnglish": "Doctors are sounding the alarm."
+        },
+        {
+          "id": "en-finir-avec",
+          "type": "phrase",
+          "french": "En finir avec",
+          "english": "To put an end to",
+          "verb": "finir",
+          "pronunciation": "ahn fee-NEER a-vek",
+          "audio": "assets/audio/c1/u08/en_finir_avec.mp3",
+          "note": "A favourite in titles.",
+          "exampleFrench": "Il faut en finir avec le plastique.",
+          "exampleEnglish": "We must put an end to plastic."
+        },
+        {
+          "id": "un-fleau",
+          "type": "word",
+          "french": "Un fléau",
+          "english": "A scourge / A plague",
+          "pronunciation": "uhn flay-OH",
+          "audio": "assets/audio/c1/u08/un_fleau.mp3",
+          "note": "War, hunger, or mosquitoes in August.",
+          "exampleFrench": "Le bruit est un fléau.",
+          "exampleEnglish": "Noise is a scourge."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u08-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Susciter": "To arouse, to provoke",
+            "Inciter à": "To encourage to",
+            "Déplorer": "To deplore",
+            "Une tribune": "An opinion piece",
+            "En dépit de": "In spite of",
+            "Il en ressort que": "What emerges is that"
+          }
+        },
+        {
+          "id": "c1-u08-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What did her article do?",
+          "french": "Son texte a suscité plus de trois mille réactions en une seule nuit, et presque toutes étaient furieuses.",
+          "answer": "It made people react",
+          "options": [
+            "It won a prize",
+            "Nobody read it",
+            "It made people react"
+          ],
+          "itemId": "susciter",
+          "audio": "assets/audio/c1/u08/son_texte_a_suscite_plus_de_trois_mille_reactions_en_une_seule_nuit.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Ces images incite à la violence.",
+          "answer": "Ces images incitent à la violence.",
+          "options": [
+            "incites",
+            "inciter",
+            "incitent"
+          ],
+          "why": "Several images: elles incitent. It sounds the same.",
+          "itemId": "inciter-a"
+        },
+        {
+          "id": "c1-u08-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Dix ans de promesses. Force est de constater que rien n'a été fait.\" What does the phrase introduce?",
+          "answer": "A sad fact nobody can deny",
+          "options": [
+            "A hope",
+            "A sad fact nobody can deny",
+            "A question"
+          ],
+          "itemId": "force-est-de-constater"
+        },
+        {
+          "id": "c1-u08-l2-e5",
+          "type": "wordCard",
+          "itemId": "force-est-de-constater"
+        },
+        {
+          "id": "c1-u08-l2-e6",
+          "type": "shadowing",
+          "french": "Force est de constater que",
+          "itemId": "force-est-de-constater",
+          "audio": "assets/audio/c1/u08/force_est_de_constater_que.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e7",
+          "type": "wordCard",
+          "itemId": "il-nen-demeure-pas-moins"
+        },
+        {
+          "id": "c1-u08-l2-e8",
+          "type": "wordCard",
+          "itemId": "nen-deplaise-a"
+        },
+        {
+          "id": "c1-u08-l2-e9",
+          "type": "shadowing",
+          "french": "N'en déplaise à",
+          "itemId": "nen-deplaise-a",
+          "audio": "assets/audio/c1/u08/nen_deplaise_a.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e10",
+          "type": "wordCard",
+          "itemId": "en-temoigne"
+        },
+        {
+          "id": "c1-u08-l2-e11",
+          "type": "wordCard",
+          "itemId": "a-plus-forte-raison"
+        },
+        {
+          "id": "c1-u08-l2-e12",
+          "type": "shadowing",
+          "french": "À plus forte raison",
+          "itemId": "a-plus-forte-raison",
+          "audio": "assets/audio/c1/u08/a_plus_forte_raison.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e13",
+          "type": "wordCard",
+          "itemId": "remedier-a"
+        },
+        {
+          "id": "c1-u08-l2-e14",
+          "type": "wordCard",
+          "itemId": "au-meme-titre-que"
+        },
+        {
+          "id": "c1-u08-l2-e15",
+          "type": "shadowing",
+          "french": "Au même titre que",
+          "itemId": "au-meme-titre-que",
+          "audio": "assets/audio/c1/u08/au_meme_titre_que.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e16",
+          "type": "wordCard",
+          "itemId": "la-sonnette-dalarme"
+        },
+        {
+          "id": "c1-u08-l2-e17",
+          "type": "wordCard",
+          "itemId": "en-finir-avec"
+        },
+        {
+          "id": "c1-u08-l2-e18",
+          "type": "shadowing",
+          "french": "En finir avec",
+          "itemId": "en-finir-avec",
+          "audio": "assets/audio/c1/u08/en_finir_avec.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-fleau"
+        },
+        {
+          "id": "c1-u08-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What are scientists doing?",
+          "french": "Depuis trente ans, les spécialistes du climat tirent la sonnette d'alarme. Les entend-on enfin ?",
+          "answer": "Warning us",
+          "options": [
+            "Leaving",
+            "Warning us",
+            "Celebrating"
+          ],
+          "itemId": "la-sonnette-dalarme",
+          "audio": "assets/audio/c1/u08/depuis_trente_ans_les_specialistes_du_climat_tirent_la_sonnette.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "En témoigne": "As shown by",
+            "À plus forte raison": "All the more so",
+            "Remédier à": "To put right",
+            "En finir avec": "To put an end to",
+            "Force est de constater que": "One has to admit that"
+          }
+        },
+        {
+          "id": "c1-u08-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "\"N'en déplaise à certains, les femmes savent conduire un train.\" What does the writer think of \"certains\"?",
+          "answer": "They're wrong",
+          "options": [
+            "They're right",
+            "They're absent",
+            "They're wrong"
+          ],
+          "itemId": "nen-deplaise-a"
+        },
+        {
+          "id": "c1-u08-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does she compare?",
+          "french": "Le sommeil est un besoin, au même titre que l'eau et la nourriture.",
+          "answer": "Sleep and food",
+          "options": [
+            "Sleep and food",
+            "Water and wine",
+            "Sleep and work"
+          ],
+          "itemId": "au-meme-titre-que",
+          "audio": "assets/audio/c1/u08/le_sommeil_est_un_besoin_au_meme_titre_que_leau_et_la_nourriture.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "Admittedly the town is pretty. Your point: people can't afford to live there. What do you write?",
+          "answer": "Il n'en demeure pas moins que les loyers sont trop chers.",
+          "options": [
+            "N'en déplaise que les loyers sont trop chers.",
+            "Il n'en demeure pas moins que les loyers sont trop chers.",
+            "En témoigne que les loyers sont trop chers."
+          ],
+          "itemId": "il-nen-demeure-pas-moins"
+        },
+        {
+          "id": "c1-u08-l2-e25",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Tirer": "la sonnette d'alarme.",
+            "Remédier": "à une injustice.",
+            "En finir": "avec les préjugés.",
+            "Force est": "de constater l'échec."
+          },
+          "itemId": "remedier-a"
+        },
+        {
+          "id": "c1-u08-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "What is the proof of success?",
+          "french": "Le vélo a gagné la bataille, en témoigne la longueur des files d'attente chez les réparateurs !",
+          "answer": "Queues at repair shops",
+          "options": [
+            "Empty streets",
+            "Queues at repair shops",
+            "New roads"
+          ],
+          "itemId": "en-temoigne",
+          "audio": "assets/audio/c1/u08/le_velo_a_gagne_la_bataille_en_temoigne_la_longueur_des_files.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un fléau",
+            "Une solution",
+            "Un remède",
+            "Un progrès"
+          ],
+          "answer": "Un fléau",
+          "why": "The others are good news.",
+          "itemId": "un-fleau"
+        },
+        {
+          "id": "c1-u08-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "Swimming here is dangerous for an adult. For a child? How do you say it?",
+          "answer": "À plus forte raison pour un enfant.",
+          "options": [
+            "En témoigne un enfant.",
+            "À plus forte raison pour un enfant.",
+            "Au même titre qu'un adulte."
+          ],
+          "itemId": "a-plus-forte-raison"
+        },
+        {
+          "id": "c1-u08-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the slogan want?",
+          "french": "« En finir avec la solitude » : c'est le nom de notre association.",
+          "answer": "No more loneliness",
+          "options": [
+            "No more noise",
+            "No more loneliness",
+            "No more clubs"
+          ],
+          "itemId": "en-finir-avec",
+          "audio": "assets/audio/c1/u08/en_finir_avec_la_solitude_cest_le_nom_de_notre_association.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e30",
+          "type": "fillGap",
+          "prompt": "Force est de ___ que la méthode a échoué.",
+          "answer": "constater",
+          "options": [
+            "constater",
+            "constaté",
+            "remédier"
+          ],
+          "itemId": "force-est-de-constater"
+        },
+        {
+          "id": "c1-u08-l2-e31",
+          "type": "buildSentence",
+          "english": "Whether the experts like it or not, this small village has succeeded. (use n'en déplaise)",
+          "tiles": [
+            "petit",
+            "déplaise",
+            "ce",
+            "spécialistes",
+            "a",
+            "village",
+            "réussi",
+            "aux",
+            "n'en"
+          ],
+          "answer": "N'en déplaise aux spécialistes, ce petit village a réussi.",
+          "alsoCorrect": [
+            "Ce petit village a réussi, n'en déplaise aux spécialistes."
+          ],
+          "itemId": "nen-deplaise-a"
+        },
+        {
+          "id": "c1-u08-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les choses changent, en témoigne ces photos.",
+          "answer": "Les choses changent, en témoignent ces photos.",
+          "options": [
+            "témoignent",
+            "témoigner",
+            "témoignes"
+          ],
+          "why": "Several photos are the proof: en témoignent. It sounds the same.",
+          "itemId": "en-temoigne"
+        },
+        {
+          "id": "c1-u08-l2-e33",
+          "type": "fillGap",
+          "prompt": "Comment ___ au manque de médecins ?",
+          "answer": "remédier",
+          "options": [
+            "remède",
+            "remédier",
+            "finir"
+          ],
+          "itemId": "remedier-a"
+        },
+        {
+          "id": "c1-u08-l2-e34",
+          "type": "translate",
+          "english": "Noise is a scourge.",
+          "answer": "Le bruit est un fléau.",
+          "itemId": "un-fleau"
+        },
+        {
+          "id": "c1-u08-l2-e35",
+          "type": "buildSentence",
+          "english": "It's difficult by day, all the more so at night.",
+          "tiles": [
+            "la",
+            "difficile",
+            "c'est",
+            "nuit",
+            "plus",
+            "à",
+            "le",
+            "forte",
+            "jour",
+            "raison"
+          ],
+          "answer": "C'est difficile le jour, à plus forte raison la nuit.",
+          "itemId": "a-plus-forte-raison"
+        },
+        {
+          "id": "c1-u08-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les associations tire la sonnette d'alarme.",
+          "answer": "Les associations tirent la sonnette d'alarme.",
+          "options": [
+            "tires",
+            "tirent",
+            "tirer"
+          ],
+          "why": "Several associations: elles tirent. It sounds the same.",
+          "itemId": "la-sonnette-dalarme"
+        },
+        {
+          "id": "c1-u08-l2-e37",
+          "type": "fillGap",
+          "prompt": "La culture est un droit, au même ___ que l'école.",
+          "answer": "titre",
+          "options": [
+            "point",
+            "raison",
+            "titre"
+          ],
+          "itemId": "au-meme-titre-que"
+        },
+        {
+          "id": "c1-u08-l2-e38",
+          "type": "buildSentence",
+          "english": "The theatre is full; the fact remains that it is losing money. (use demeurer)",
+          "tiles": [
+            "le",
+            "il",
+            "demeure",
+            "moins",
+            "l'argent",
+            "de",
+            "perd",
+            "n'en",
+            "théâtre",
+            "plein",
+            "pas",
+            "qu'il",
+            "est"
+          ],
+          "answer": "Le théâtre est plein ; il n'en demeure pas moins qu'il perd de l'argent.",
+          "itemId": "il-nen-demeure-pas-moins"
+        },
+        {
+          "id": "c1-u08-l2-e39",
+          "type": "translate",
+          "english": "We must put an end to plastic. (use il faut)",
+          "answer": "Il faut en finir avec le plastique.",
+          "itemId": "en-finir-avec"
+        },
+        {
+          "id": "c1-u08-l2-e40",
+          "type": "dictation",
+          "answer": "Il faut remédier à ce fléau.",
+          "itemId": "un-fleau",
+          "audio": "assets/audio/c1/u08/il_faut_remedier_a_ce_fleau.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Force est de constater que rien n'a changé.",
+          "itemId": "force-est-de-constater",
+          "audio": "assets/audio/c1/u08/force_est_de_constater_que_rien_na_change.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e42",
+          "type": "sayIt",
+          "english": "This problem must be put right. (use il faut)",
+          "answer": "Il faut remédier à ce problème.",
+          "itemId": "remedier-a"
+        },
+        {
+          "id": "c1-u08-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "N'en déplaise au ministre, c'est faux.",
+          "itemId": "nen-deplaise-a",
+          "audio": "assets/audio/c1/u08/nen_deplaise_au_ministre_cest_faux.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e44",
+          "type": "sayIt",
+          "english": "Water is a right, just like air. (use titre)",
+          "answer": "L'eau est un droit, au même titre que l'air.",
+          "itemId": "au-meme-titre-que"
+        },
+        {
+          "id": "c1-u08-l2-e45",
+          "type": "sayIt",
+          "english": "Doctors are sounding the alarm.",
+          "answer": "Les médecins tirent la sonnette d'alarme.",
+          "itemId": "la-sonnette-dalarme"
+        },
+        {
+          "id": "c1-u08-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il n'en demeure pas moins que l'eau manque.",
+          "itemId": "il-nen-demeure-pas-moins",
+          "audio": "assets/audio/c1/u08/il_nen_demeure_pas_moins_que_leau_manque.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e47",
+          "type": "sayIt",
+          "english": "The town is changing, as this park shows. (use témoigner)",
+          "answer": "La ville change, en témoigne ce parc.",
+          "itemId": "en-temoigne"
+        },
+        {
+          "id": "c1-u08-l2-e48",
+          "type": "sayIt",
+          "english": "Speak like an editorial: a sad fact, a \"but\", a proof, and what must be done.",
+          "answer": "Force est de constater que… Il n'en demeure pas moins que… Il faut en finir avec…",
+          "itemId": "a-plus-forte-raison"
+        },
+        {
+          "id": "c1-u08-l2-e49",
+          "type": "dictation",
+          "answer": "Il est temps d'en finir avec ces mensonges.",
+          "itemId": "en-finir-avec",
+          "audio": "assets/audio/c1/u08/il_est_temps_den_finir_avec_ces_mensonges.mp3"
+        },
+        {
+          "id": "c1-u08-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"C'est interdit aux adultes, à plus forte raison aux enfants.\" May children do it?",
+          "answer": "Certainly not",
+          "options": [
+            "Certainly not",
+            "Only with adults",
+            "Yes"
+          ],
+          "itemId": "a-plus-forte-raison"
+        },
+        {
+          "id": "c1-u08-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Force est de constater que": "One has to admit that",
+            "Il n'en demeure pas moins que": "The fact remains that",
+            "N'en déplaise à": "Whether they like it or not",
+            "En témoigne": "As shown by",
+            "Remédier à": "To put right",
+            "Au même titre que": "In the same way as",
+            "Tirer la sonnette d'alarme": "To sound the alarm",
+            "Un fléau": "A scourge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u08-l3",
+      "title": "They will say",
+      "topic": "Answering the other side",
+      "outcome": "You can answer an objection fairly before anyone makes it.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "une-idee-recue",
+          "type": "phrase",
+          "french": "Une idée reçue",
+          "english": "A received idea / A common misconception",
+          "pronunciation": "ewn ee-day ruh-SEW",
+          "audio": "assets/audio/c1/u08/une_idee_recue.mp3",
+          "note": "Everybody repeats it, nobody checks it. Flaubert made a dictionary of them.",
+          "exampleFrench": "C'est une idée reçue.",
+          "exampleEnglish": "That's a common misconception."
+        },
+        {
+          "id": "un-amalgame",
+          "type": "word",
+          "french": "Un amalgame",
+          "english": "A false comparison / Lumping together",
+          "pronunciation": "uhn na-mal-GAM",
+          "audio": "assets/audio/c1/u08/un_amalgame.mp3",
+          "note": "To mix up two different things or groups. Pas d'amalgame !",
+          "exampleFrench": "Il fait un amalgame.",
+          "exampleEnglish": "He's lumping things together."
+        },
+        {
+          "id": "anticiper",
+          "type": "word",
+          "french": "Anticiper",
+          "english": "To anticipate",
+          "verb": "anticiper",
+          "pronunciation": "ahn-tee-see-PAY",
+          "audio": "assets/audio/c1/u08/anticiper.mp3",
+          "note": "To see it coming, and act first.",
+          "exampleFrench": "Anticipez les critiques.",
+          "exampleEnglish": "Anticipate the criticism."
+        },
+        {
+          "id": "une-concession",
+          "type": "word",
+          "french": "Une concession",
+          "english": "A concession",
+          "pronunciation": "ewn kohn-seh-SYOHN",
+          "audio": "assets/audio/c1/u08/une_concession.mp3",
+          "note": "From concéder. Also a car dealership, or a plot in a cemetery.",
+          "exampleFrench": "Chacun a fait des concessions.",
+          "exampleEnglish": "Everyone made concessions."
+        },
+        {
+          "id": "infonde",
+          "type": "word",
+          "french": "Infondé",
+          "english": "Unfounded",
+          "pronunciation": "an-fohn-DAY",
+          "audio": "assets/audio/c1/u08/infonde.mp3",
+          "note": "Without a base: les fondations d'une maison. The opposite: fondé.",
+          "exampleFrench": "Ces craintes sont infondées.",
+          "exampleEnglish": "These fears are unfounded."
+        },
+        {
+          "id": "a-tort-ou-a-raison",
+          "type": "phrase",
+          "french": "À tort ou à raison",
+          "english": "Rightly or wrongly",
+          "pronunciation": "ah tor oo ah reh-ZOHN",
+          "audio": "assets/audio/c1/u08/a_tort_ou_a_raison.mp3",
+          "note": "You report an opinion without judging it.",
+          "exampleFrench": "Il a peur, à tort ou à raison.",
+          "exampleEnglish": "He's afraid, rightly or wrongly."
+        },
+        {
+          "id": "balayer",
+          "type": "word",
+          "french": "Balayer",
+          "english": "To sweep aside / To sweep",
+          "verb": "balayer",
+          "pronunciation": "ba-leh-YAY",
+          "audio": "assets/audio/c1/u08/balayer.mp3",
+          "note": "Un balai is a broom. Balayer un argument: to brush it aside.",
+          "exampleFrench": "Il balaie toutes les critiques.",
+          "exampleEnglish": "He sweeps all criticism aside."
+        },
+        {
+          "id": "brandir",
+          "type": "word",
+          "french": "Brandir",
+          "english": "To brandish / To wave about",
+          "verb": "brandir",
+          "pronunciation": "brahn-DEER",
+          "audio": "assets/audio/c1/u08/brandir.mp3",
+          "note": "A flag, a sword or a figure.",
+          "exampleFrench": "Il brandit toujours le même chiffre.",
+          "exampleEnglish": "He always waves the same figure about."
+        },
+        {
+          "id": "un-contre-exemple",
+          "type": "word",
+          "french": "Un contre-exemple",
+          "english": "A counter-example",
+          "pronunciation": "uhn kohn-treg-ZAHNPL",
+          "audio": "assets/audio/c1/u08/un_contre_exemple.mp3",
+          "note": "One is enough to bring down an \"always\".",
+          "exampleFrench": "Voici un contre-exemple.",
+          "exampleEnglish": "Here's a counter-example."
+        },
+        {
+          "id": "credible",
+          "type": "word",
+          "french": "Crédible",
+          "english": "Credible / Believable",
+          "pronunciation": "kray-DEEBL",
+          "audio": "assets/audio/c1/u08/credible.mp3",
+          "note": "The noun: la crédibilité.",
+          "exampleFrench": "Son histoire n'est pas crédible.",
+          "exampleEnglish": "His story isn't believable."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u08-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Force est de constater que": "One has to admit that",
+            "N'en déplaise à": "Whether they like it or not",
+            "Remédier à": "To put right",
+            "Un fléau": "A scourge",
+            "Réfuter": "To disprove",
+            "Concéder": "To grant"
+          }
+        },
+        {
+          "id": "c1-u08-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the writer want to end?",
+          "french": "Il est grand temps d'en finir avec l'idée que lire est un luxe.",
+          "answer": "A false idea",
+          "options": [
+            "Reading",
+            "A false idea",
+            "Luxury"
+          ],
+          "itemId": "en-finir-avec",
+          "audio": "assets/audio/c1/u08/il_est_grand_temps_den_finir_avec_lidee_que_lire_est_un_luxe.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e3",
+          "type": "fillGap",
+          "prompt": "Le succès est là, en ___ la salle comble.",
+          "answer": "témoigne",
+          "options": [
+            "témoigne",
+            "constate",
+            "demeure"
+          ],
+          "itemId": "en-temoigne"
+        },
+        {
+          "id": "c1-u08-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Les Français ne parlent pas anglais ? C'est une idée reçue !\" What is \"une idée reçue\"?",
+          "answer": "Something people wrongly repeat",
+          "options": [
+            "A new idea",
+            "Something people wrongly repeat",
+            "A gift"
+          ],
+          "itemId": "une-idee-recue"
+        },
+        {
+          "id": "c1-u08-l3-e5",
+          "type": "wordCard",
+          "itemId": "une-idee-recue"
+        },
+        {
+          "id": "c1-u08-l3-e6",
+          "type": "shadowing",
+          "french": "Une idée reçue",
+          "itemId": "une-idee-recue",
+          "audio": "assets/audio/c1/u08/une_idee_recue.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e7",
+          "type": "wordCard",
+          "itemId": "un-amalgame"
+        },
+        {
+          "id": "c1-u08-l3-e8",
+          "type": "wordCard",
+          "itemId": "anticiper"
+        },
+        {
+          "id": "c1-u08-l3-e9",
+          "type": "shadowing",
+          "french": "Anticiper",
+          "itemId": "anticiper",
+          "audio": "assets/audio/c1/u08/anticiper.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e10",
+          "type": "wordCard",
+          "itemId": "une-concession"
+        },
+        {
+          "id": "c1-u08-l3-e11",
+          "type": "wordCard",
+          "itemId": "infonde"
+        },
+        {
+          "id": "c1-u08-l3-e12",
+          "type": "shadowing",
+          "french": "Infondé",
+          "itemId": "infonde",
+          "audio": "assets/audio/c1/u08/infonde.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e13",
+          "type": "wordCard",
+          "itemId": "a-tort-ou-a-raison"
+        },
+        {
+          "id": "c1-u08-l3-e14",
+          "type": "wordCard",
+          "itemId": "balayer"
+        },
+        {
+          "id": "c1-u08-l3-e15",
+          "type": "shadowing",
+          "french": "Balayer",
+          "itemId": "balayer",
+          "audio": "assets/audio/c1/u08/balayer.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e16",
+          "type": "wordCard",
+          "itemId": "brandir"
+        },
+        {
+          "id": "c1-u08-l3-e17",
+          "type": "wordCard",
+          "itemId": "un-contre-exemple"
+        },
+        {
+          "id": "c1-u08-l3-e18",
+          "type": "shadowing",
+          "french": "Un contre-exemple",
+          "itemId": "un-contre-exemple",
+          "audio": "assets/audio/c1/u08/un_contre_exemple.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e19",
+          "type": "wordCard",
+          "itemId": "credible"
+        },
+        {
+          "id": "c1-u08-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does the speaker refuse?",
+          "french": "Un jeune du quartier a volé, donc tous les jeunes volent ? Je refuse cet amalgame.",
+          "answer": "Blaming all young people",
+          "options": [
+            "Blaming the thief",
+            "Calling the police",
+            "Blaming all young people"
+          ],
+          "itemId": "un-amalgame",
+          "audio": "assets/audio/c1/u08/un_jeune_du_quartier_a_vole_donc_tous_les_jeunes_volent_je_refuse_cet.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une idée reçue": "A common misconception",
+            "Anticiper": "To anticipate",
+            "Infondé": "Unfounded",
+            "Balayer": "To sweep aside",
+            "Brandir": "To wave about"
+          }
+        },
+        {
+          "id": "c1-u08-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Tous les cygnes sont blancs.\" You find a black swan in Australia. What have you found?",
+          "answer": "Un contre-exemple",
+          "options": [
+            "Un amalgame",
+            "Un contre-exemple",
+            "Une concession"
+          ],
+          "itemId": "un-contre-exemple"
+        },
+        {
+          "id": "c1-u08-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "What did both sides do?",
+          "french": "Le syndicat a renoncé à la prime, et la direction a gardé tous les postes. Chacun a fait une concession.",
+          "answer": "Gave something up",
+          "options": [
+            "Walked out",
+            "Gave something up",
+            "Asked for more"
+          ],
+          "itemId": "une-concession",
+          "audio": "assets/audio/c1/u08/le_syndicat_a_renonce_a_la_prime_et_la_direction_a_garde_tous_les.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"On me dira que c'est trop cher. J'y réponds tout de suite.\" What is the writer doing?",
+          "answer": "Il anticipe une objection.",
+          "options": [
+            "Il anticipe une objection.",
+            "Il fait un amalgame.",
+            "Il brandit une photo."
+          ],
+          "itemId": "anticiper"
+        },
+        {
+          "id": "c1-u08-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Infondé": "prouvé",
+            "Crédible": "difficile à croire",
+            "Balayer une critique": "l'écouter",
+            "Un exemple": "un contre-exemple"
+          },
+          "itemId": "infonde"
+        },
+        {
+          "id": "c1-u08-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "Do we know if the people are right?",
+          "french": "À tort ou à raison, les habitants pensent que l'usine pollue la rivière.",
+          "answer": "No, not from this",
+          "options": [
+            "No, not from this",
+            "Yes, they're right",
+            "Yes, they're wrong"
+          ],
+          "itemId": "a-tort-ou-a-raison",
+          "audio": "assets/audio/c1/u08/a_tort_ou_a_raison_les_habitants_pensent_que_lusine_pollue_la_riviere.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Cacher",
+            "Brandir",
+            "Baisser",
+            "Ranger"
+          ],
+          "answer": "Brandir",
+          "why": "The others put something out of sight or down.",
+          "itemId": "brandir"
+        },
+        {
+          "id": "c1-u08-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "A witness changes his story three times. What is he not?",
+          "answer": "Crédible",
+          "options": [
+            "Infondé",
+            "Reçu",
+            "Crédible"
+          ],
+          "itemId": "credible"
+        },
+        {
+          "id": "c1-u08-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "How did the minister react?",
+          "french": "Le ministre a balayé la question d'un geste : « Tout cela n'est pas sérieux. »",
+          "answer": "He brushed it aside",
+          "options": [
+            "He answered in full",
+            "He apologised",
+            "He brushed it aside"
+          ],
+          "itemId": "balayer",
+          "audio": "assets/audio/c1/u08/le_ministre_a_balaye_la_question_dun_geste_tout_cela_nest_pas_serieux.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e30",
+          "type": "fillGap",
+          "prompt": "Un seul ___ suffit à détruire votre théorie.",
+          "answer": "contre-exemple",
+          "options": [
+            "contre-exemple",
+            "idée reçue",
+            "amalgame"
+          ],
+          "itemId": "un-contre-exemple"
+        },
+        {
+          "id": "c1-u08-l3-e31",
+          "type": "buildSentence",
+          "english": "Rightly or wrongly, many parents are afraid of screens.",
+          "tiles": [
+            "tort",
+            "des",
+            "parents",
+            "écrans",
+            "peur",
+            "ont",
+            "de",
+            "ou",
+            "à",
+            "beaucoup",
+            "raison",
+            "à"
+          ],
+          "answer": "À tort ou à raison, beaucoup de parents ont peur des écrans.",
+          "alsoCorrect": [
+            "Beaucoup de parents ont peur des écrans, à tort ou à raison."
+          ],
+          "itemId": "a-tort-ou-a-raison"
+        },
+        {
+          "id": "c1-u08-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Ces accusations sont infondés.",
+          "answer": "Ces accusations sont infondées.",
+          "options": [
+            "infondées",
+            "infonder",
+            "infondée"
+          ],
+          "why": "Accusations is feminine plural: infondées. It sounds the same.",
+          "itemId": "infonde"
+        },
+        {
+          "id": "c1-u08-l3-e33",
+          "type": "fillGap",
+          "prompt": "Il ___ ce chiffre à chaque débat, sans donner sa source.",
+          "answer": "brandit",
+          "options": [
+            "anticipe",
+            "balaie",
+            "brandit"
+          ],
+          "itemId": "brandir"
+        },
+        {
+          "id": "c1-u08-l3-e34",
+          "type": "translate",
+          "english": "That's a common misconception.",
+          "answer": "C'est une idée reçue.",
+          "itemId": "une-idee-recue"
+        },
+        {
+          "id": "c1-u08-l3-e35",
+          "type": "buildSentence",
+          "english": "A small concession makes your text more credible. (polite)",
+          "tiles": [
+            "concession",
+            "votre",
+            "rend",
+            "plus",
+            "texte",
+            "une",
+            "crédible",
+            "petite"
+          ],
+          "answer": "Une petite concession rend votre texte plus crédible.",
+          "itemId": "une-concession"
+        },
+        {
+          "id": "c1-u08-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Leurs excuses ne sont pas crédible.",
+          "answer": "Leurs excuses ne sont pas crédibles.",
+          "options": [
+            "crédibilité",
+            "crédit",
+            "crédibles"
+          ],
+          "why": "Several excuses: crédibles, with an s. It sounds the same.",
+          "itemId": "credible"
+        },
+        {
+          "id": "c1-u08-l3-e37",
+          "type": "fillGap",
+          "prompt": "Ne mélangez pas tout : c'est un ___ dangereux.",
+          "answer": "amalgame",
+          "options": [
+            "contre-exemple",
+            "amalgame",
+            "fléau"
+          ],
+          "itemId": "un-amalgame"
+        },
+        {
+          "id": "c1-u08-l3-e38",
+          "type": "buildSentence",
+          "english": "Good writers anticipate the criticism of their readers.",
+          "tiles": [
+            "leurs",
+            "les",
+            "les",
+            "bons",
+            "anticipent",
+            "écrivains",
+            "critiques",
+            "lecteurs",
+            "de"
+          ],
+          "answer": "Les bons écrivains anticipent les critiques de leurs lecteurs.",
+          "itemId": "anticiper"
+        },
+        {
+          "id": "c1-u08-l3-e39",
+          "type": "translate",
+          "english": "He sweeps all criticism aside.",
+          "answer": "Il balaie toutes les critiques.",
+          "alsoCorrect": [
+            "Il balaye toutes les critiques."
+          ],
+          "itemId": "balayer"
+        },
+        {
+          "id": "c1-u08-l3-e40",
+          "type": "dictation",
+          "answer": "Vos craintes ne sont pas infondées.",
+          "itemId": "infonde",
+          "audio": "assets/audio/c1/u08/vos_craintes_ne_sont_pas_infondees.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Pas d'amalgame, s'il vous plaît !",
+          "itemId": "un-amalgame",
+          "audio": "assets/audio/c1/u08/pas_damalgame_sil_vous_plait.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e42",
+          "type": "sayIt",
+          "english": "Anticipate the criticism. (polite)",
+          "answer": "Anticipez les critiques.",
+          "alsoCorrect": [
+            "Anticipez la critique."
+          ],
+          "itemId": "anticiper"
+        },
+        {
+          "id": "c1-u08-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À tort ou à raison, il se méfie.",
+          "itemId": "a-tort-ou-a-raison",
+          "audio": "assets/audio/c1/u08/a_tort_ou_a_raison_il_se_mefie.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e44",
+          "type": "sayIt",
+          "english": "His story isn't believable. (use crédible)",
+          "answer": "Son histoire n'est pas crédible.",
+          "itemId": "credible"
+        },
+        {
+          "id": "c1-u08-l3-e45",
+          "type": "sayIt",
+          "english": "Here's a counter-example.",
+          "answer": "Voici un contre-exemple.",
+          "alsoCorrect": [
+            "Voilà un contre-exemple."
+          ],
+          "itemId": "un-contre-exemple"
+        },
+        {
+          "id": "c1-u08-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il brandit toujours le même chiffre.",
+          "itemId": "brandir",
+          "audio": "assets/audio/c1/u08/il_brandit_toujours_le_meme_chiffre.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e47",
+          "type": "sayIt",
+          "english": "Everyone made concessions.",
+          "answer": "Chacun a fait des concessions.",
+          "alsoCorrect": [
+            "Tout le monde a fait des concessions."
+          ],
+          "itemId": "une-concession"
+        },
+        {
+          "id": "c1-u08-l3-e48",
+          "type": "sayIt",
+          "english": "\"Video games make children violent.\" Answer: a concession, a counter-example, and your view.",
+          "answer": "Certes, … Mais c'est une idée reçue : … Un contre-exemple : …",
+          "itemId": "une-idee-recue"
+        },
+        {
+          "id": "c1-u08-l3-e49",
+          "type": "dictation",
+          "answer": "On ne balaie pas une critique d'un geste.",
+          "itemId": "balayer",
+          "audio": "assets/audio/c1/u08/on_ne_balaie_pas_une_critique_dun_geste.mp3"
+        },
+        {
+          "id": "c1-u08-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il travaille dans une concession Renault.\" What does he sell?",
+          "answer": "Cars",
+          "options": [
+            "Graves",
+            "Ideas",
+            "Cars"
+          ],
+          "itemId": "une-concession"
+        },
+        {
+          "id": "c1-u08-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une idée reçue": "A common misconception",
+            "Un amalgame": "Lumping together",
+            "Anticiper": "To anticipate",
+            "Une concession": "A concession",
+            "À tort ou à raison": "Rightly or wrongly",
+            "Brandir": "To wave about",
+            "Un contre-exemple": "A counter-example",
+            "Crédible": "Credible"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u08-l4",
+      "title": "The red pen",
+      "topic": "Shaping and correcting",
+      "outcome": "You can polish a text from its opening to its last line.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "un-brouillon",
+          "type": "word",
+          "french": "Un brouillon",
+          "english": "A rough draft",
+          "pronunciation": "uhn broo-YOHN",
+          "audio": "assets/audio/c1/u08/un_brouillon.mp3",
+          "note": "As an adjective, for a messy person: il est brouillon.",
+          "exampleFrench": "C'est juste un brouillon.",
+          "exampleEnglish": "It's just a rough draft."
+        },
+        {
+          "id": "une-accroche",
+          "type": "word",
+          "french": "Une accroche",
+          "english": "A hook / An opening line",
+          "pronunciation": "ewn na-KROSH",
+          "audio": "assets/audio/c1/u08/une_accroche.mp3",
+          "note": "It must catch the reader, like a hook on a coat.",
+          "exampleFrench": "Votre accroche est trop longue.",
+          "exampleEnglish": "Your opening is too long."
+        },
+        {
+          "id": "une-transition",
+          "type": "word",
+          "french": "Une transition",
+          "english": "A transition / A link",
+          "pronunciation": "ewn trahn-zee-SYOHN",
+          "audio": "assets/audio/c1/u08/une_transition.mp3",
+          "note": "One sentence that closes a part and opens the next.",
+          "exampleFrench": "Il manque une transition.",
+          "exampleEnglish": "There's a link missing."
+        },
+        {
+          "id": "la-chute",
+          "type": "word",
+          "french": "La chute",
+          "english": "The punchline / The closing line",
+          "pronunciation": "la SHEWT",
+          "audio": "assets/audio/c1/u08/la_chute.mp3",
+          "note": "Literally the fall. Also of a joke, and of hair!",
+          "exampleFrench": "La chute m'a surprise.",
+          "exampleEnglish": "The last line surprised me."
+        },
+        {
+          "id": "se-relire",
+          "type": "word",
+          "french": "Se relire",
+          "english": "To read over one's work",
+          "verb": "se relire",
+          "pronunciation": "suh ruh-LEER",
+          "audio": "assets/audio/c1/u08/se_relire.mp3",
+          "note": "Always before you press \"send\".",
+          "exampleFrench": "Relis-toi avant d'envoyer.",
+          "exampleEnglish": "Read it over before you send it."
+        },
+        {
+          "id": "la-ponctuation",
+          "type": "word",
+          "french": "La ponctuation",
+          "english": "Punctuation",
+          "pronunciation": "la pohnk-tew-a-SYOHN",
+          "audio": "assets/audio/c1/u08/la_ponctuation.mp3",
+          "note": "French puts a space before ! ? : and ;",
+          "exampleFrench": "La ponctuation change tout.",
+          "exampleEnglish": "Punctuation changes everything."
+        },
+        {
+          "id": "alleger",
+          "type": "word",
+          "french": "Alléger",
+          "english": "To lighten",
+          "verb": "alléger",
+          "pronunciation": "a-lay-ZHAY",
+          "audio": "assets/audio/c1/u08/alleger.mp3",
+          "note": "From léger. A sentence, a bag, taxes.",
+          "exampleFrench": "Allégez cette phrase.",
+          "exampleEnglish": "Lighten this sentence."
+        },
+        {
+          "id": "percutant",
+          "type": "word",
+          "french": "Percutant",
+          "english": "Hard-hitting / Punchy",
+          "pronunciation": "pehr-kew-TAHN",
+          "audio": "assets/audio/c1/u08/percutant.mp3",
+          "note": "From percuter, to crash into.",
+          "exampleFrench": "Son titre est percutant.",
+          "exampleEnglish": "His headline is punchy."
+        },
+        {
+          "id": "une-coquille",
+          "type": "word",
+          "french": "Une coquille",
+          "english": "A typo",
+          "pronunciation": "ewn ko-KEEY",
+          "audio": "assets/audio/c1/u08/une_coquille.mp3",
+          "note": "Literally a shell, of an egg or a snail. Said of printed texts.",
+          "exampleFrench": "Il reste une coquille page deux.",
+          "exampleEnglish": "There's a typo left on page two."
+        },
+        {
+          "id": "mettre-en-valeur",
+          "type": "phrase",
+          "french": "Mettre en valeur",
+          "english": "To show off / To bring out",
+          "verb": "mettre",
+          "pronunciation": "mehtr ahn va-LUHR",
+          "audio": "assets/audio/c1/u08/mettre_en_valeur.mp3",
+          "note": "An idea, a painting, blue eyes.",
+          "exampleFrench": "Ce titre met en valeur votre idée.",
+          "exampleEnglish": "This headline brings out your idea."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u08-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une idée reçue": "A common misconception",
+            "Balayer": "To sweep aside",
+            "Infondé": "Unfounded",
+            "Un paragraphe": "A paragraph",
+            "Concis": "Concise",
+            "Superflu": "Unnecessary"
+          }
+        },
+        {
+          "id": "c1-u08-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the writer give up?",
+          "french": "D'accord, je vous concède la photo. Mais en échange, je garde mon titre.",
+          "answer": "The photo",
+          "options": [
+            "The headline",
+            "The text",
+            "The photo"
+          ],
+          "itemId": "une-concession",
+          "audio": "assets/audio/c1/u08/daccord_je_vous_concede_la_photo_mais_en_echange_je_garde_mon_titre.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il balaies mes arguments d'un geste.",
+          "answer": "Il balaie mes arguments d'un geste.",
+          "options": [
+            "balaie",
+            "balaient",
+            "balai"
+          ],
+          "why": "With il: il balaie. Un balai is the broom. It sounds the same.",
+          "itemId": "balayer"
+        },
+        {
+          "id": "c1-u08-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Ne lisez pas ça, c'est encore un brouillon !\" What is \"un brouillon\"?",
+          "answer": "A first version",
+          "options": [
+            "A final version",
+            "A first version",
+            "A letter"
+          ],
+          "itemId": "un-brouillon"
+        },
+        {
+          "id": "c1-u08-l4-e5",
+          "type": "wordCard",
+          "itemId": "un-brouillon"
+        },
+        {
+          "id": "c1-u08-l4-e6",
+          "type": "shadowing",
+          "french": "Un brouillon",
+          "itemId": "un-brouillon",
+          "audio": "assets/audio/c1/u08/un_brouillon.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e7",
+          "type": "wordCard",
+          "itemId": "une-accroche"
+        },
+        {
+          "id": "c1-u08-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-transition"
+        },
+        {
+          "id": "c1-u08-l4-e9",
+          "type": "shadowing",
+          "french": "Une transition",
+          "itemId": "une-transition",
+          "audio": "assets/audio/c1/u08/une_transition.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e10",
+          "type": "wordCard",
+          "itemId": "la-chute"
+        },
+        {
+          "id": "c1-u08-l4-e11",
+          "type": "wordCard",
+          "itemId": "se-relire"
+        },
+        {
+          "id": "c1-u08-l4-e12",
+          "type": "shadowing",
+          "french": "Se relire",
+          "itemId": "se-relire",
+          "audio": "assets/audio/c1/u08/se_relire.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e13",
+          "type": "wordCard",
+          "itemId": "la-ponctuation"
+        },
+        {
+          "id": "c1-u08-l4-e14",
+          "type": "wordCard",
+          "itemId": "alleger"
+        },
+        {
+          "id": "c1-u08-l4-e15",
+          "type": "shadowing",
+          "french": "Alléger",
+          "itemId": "alleger",
+          "audio": "assets/audio/c1/u08/alleger.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e16",
+          "type": "wordCard",
+          "itemId": "percutant"
+        },
+        {
+          "id": "c1-u08-l4-e17",
+          "type": "wordCard",
+          "itemId": "une-coquille"
+        },
+        {
+          "id": "c1-u08-l4-e18",
+          "type": "shadowing",
+          "french": "Une coquille",
+          "itemId": "une-coquille",
+          "audio": "assets/audio/c1/u08/une_coquille.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e19",
+          "type": "wordCard",
+          "itemId": "mettre-en-valeur"
+        },
+        {
+          "id": "c1-u08-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What must be cut?",
+          "french": "Vos phrases sont lourdes. Allégez : un adjectif sur deux peut partir.",
+          "answer": "Adjectives",
+          "options": [
+            "Verbs",
+            "Adjectives",
+            "Paragraphs"
+          ],
+          "itemId": "alleger",
+          "audio": "assets/audio/c1/u08/vos_phrases_sont_lourdes_allegez_un_adjectif_sur_deux_peut_partir.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un brouillon": "A rough draft",
+            "Une accroche": "An opening line",
+            "La chute": "The closing line",
+            "Une coquille": "A typo",
+            "Percutant": "Punchy"
+          }
+        },
+        {
+          "id": "c1-u08-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You wrote \"la presse à menti\" in a headline. What should you have done?",
+          "answer": "Me relire",
+          "options": [
+            "M'indigner",
+            "M'abstenir",
+            "Me relire"
+          ],
+          "itemId": "se-relire"
+        },
+        {
+          "id": "c1-u08-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "What does the reader miss?",
+          "french": "On saute du chômage aux vacances sans prévenir. Il manque une transition !",
+          "answer": "A link between two parts",
+          "options": [
+            "A title",
+            "A date",
+            "A link between two parts"
+          ],
+          "itemId": "une-transition",
+          "audio": "assets/audio/c1/u08/on_saute_du_chomage_aux_vacances_sans_prevenir_il_manque_une.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "« On mange, les enfants ! » and « On mange les enfants ! » What changes everything?",
+          "answer": "La ponctuation",
+          "options": [
+            "La ponctuation",
+            "La chute",
+            "L'accroche"
+          ],
+          "itemId": "la-ponctuation"
+        },
+        {
+          "id": "c1-u08-l4-e25",
+          "type": "match",
+          "prompt": "Match the part of the text to its place.",
+          "pairs": {
+            "L'accroche": "au tout début",
+            "La transition": "entre deux parties",
+            "La chute": "à la toute fin"
+          },
+          "itemId": "une-accroche"
+        },
+        {
+          "id": "c1-u08-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why did everyone laugh at the end?",
+          "french": "Pendant dix lignes, on croit qu'il parle de sa femme. Et la chute : c'était son chat !",
+          "answer": "The last line was a surprise",
+          "options": [
+            "He fell",
+            "The cat spoke",
+            "The last line was a surprise"
+          ],
+          "itemId": "la-chute",
+          "audio": "assets/audio/c1/u08/pendant_dix_lignes_on_croit_quil_parle_de_sa_femme_et_la_chute_cetait.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une chute",
+            "Une accroche",
+            "Une coquille",
+            "Une transition"
+          ],
+          "answer": "Une coquille",
+          "why": "The others are parts of a good text.",
+          "itemId": "une-coquille"
+        },
+        {
+          "id": "c1-u08-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Votre silence les tue.\" Five syllables, and everybody looks up. How is this headline?",
+          "answer": "Percutant",
+          "options": [
+            "Percutant",
+            "Brouillon",
+            "Superflu"
+          ],
+          "itemId": "percutant"
+        },
+        {
+          "id": "c1-u08-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the frame do?",
+          "french": "Ce cadre tout simple met vraiment en valeur votre photo. Bravo !",
+          "answer": "It makes the photo look better",
+          "options": [
+            "It makes the photo look better",
+            "It's too big",
+            "It hides the photo"
+          ],
+          "itemId": "mettre-en-valeur",
+          "audio": "assets/audio/c1/u08/ce_cadre_tout_simple_met_vraiment_en_valeur_votre_photo_bravo.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e30",
+          "type": "fillGap",
+          "prompt": "Il reste une ___ dans le titre : « jounal » !",
+          "answer": "coquille",
+          "options": [
+            "transition",
+            "coquille",
+            "chute"
+          ],
+          "itemId": "une-coquille"
+        },
+        {
+          "id": "c1-u08-l4-e31",
+          "type": "buildSentence",
+          "english": "Your opening must catch the reader's attention in one sentence. (polite, use attraper)",
+          "tiles": [
+            "accroche",
+            "l'attention",
+            "phrase",
+            "du",
+            "doit",
+            "votre",
+            "attraper",
+            "en",
+            "une",
+            "lecteur"
+          ],
+          "answer": "Votre accroche doit attraper l'attention du lecteur en une phrase.",
+          "alsoCorrect": [
+            "Votre accroche doit, en une phrase, attraper l'attention du lecteur."
+          ],
+          "itemId": "une-accroche"
+        },
+        {
+          "id": "c1-u08-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Relisez-vous, la ponctuations est à revoir.",
+          "answer": "Relisez-vous, la ponctuation est à revoir.",
+          "options": [
+            "ponctuation",
+            "ponctuel",
+            "ponctué"
+          ],
+          "why": "La ponctuation, singular. It sounds the same.",
+          "itemId": "la-ponctuation"
+        },
+        {
+          "id": "c1-u08-l4-e33",
+          "type": "fillGap",
+          "prompt": "Un sac trop lourd, une phrase trop longue : il faut les ___.",
+          "answer": "alléger",
+          "options": [
+            "relire",
+            "alléger",
+            "plaider"
+          ],
+          "itemId": "alleger"
+        },
+        {
+          "id": "c1-u08-l4-e34",
+          "type": "translate",
+          "english": "It's just a rough draft.",
+          "answer": "C'est juste un brouillon.",
+          "alsoCorrect": [
+            "Ce n'est qu'un brouillon."
+          ],
+          "itemId": "un-brouillon"
+        },
+        {
+          "id": "c1-u08-l4-e35",
+          "type": "buildSentence",
+          "english": "The best closing lines surprise without explaining.",
+          "tiles": [
+            "meilleures",
+            "chutes",
+            "les",
+            "sans",
+            "expliquer",
+            "surprennent"
+          ],
+          "answer": "Les meilleures chutes surprennent sans expliquer.",
+          "itemId": "la-chute"
+        },
+        {
+          "id": "c1-u08-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "C'est une formule percutant.",
+          "answer": "C'est une formule percutante.",
+          "options": [
+            "percutante",
+            "percutants",
+            "percuter"
+          ],
+          "why": "Formule is feminine: percutante, and you hear the t.",
+          "itemId": "percutant"
+        },
+        {
+          "id": "c1-u08-l4-e37",
+          "type": "fillGap",
+          "prompt": "Cette couleur met en ___ tes yeux.",
+          "answer": "valeur",
+          "options": [
+            "vigueur",
+            "vue",
+            "valeur"
+          ],
+          "itemId": "mettre-en-valeur"
+        },
+        {
+          "id": "c1-u08-l4-e38",
+          "type": "buildSentence",
+          "english": "Without a transition, the reader loses the thread.",
+          "tiles": [
+            "lecteur",
+            "le",
+            "fil",
+            "perd",
+            "transition",
+            "sans",
+            "le"
+          ],
+          "answer": "Sans transition, le lecteur perd le fil.",
+          "alsoCorrect": [
+            "Le lecteur perd le fil, sans transition."
+          ],
+          "itemId": "une-transition"
+        },
+        {
+          "id": "c1-u08-l4-e39",
+          "type": "translate",
+          "english": "Read it over before you send it. (to a friend, use se relire)",
+          "answer": "Relis-toi avant d'envoyer.",
+          "alsoCorrect": [
+            "Relis-toi avant de l'envoyer."
+          ],
+          "itemId": "se-relire"
+        },
+        {
+          "id": "c1-u08-l4-e40",
+          "type": "dictation",
+          "answer": "La chute est percutante.",
+          "itemId": "la-chute",
+          "audio": "assets/audio/c1/u08/la_chute_est_percutante.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Allégez cette phrase, s'il vous plaît.",
+          "itemId": "alleger",
+          "audio": "assets/audio/c1/u08/allegez_cette_phrase_sil_vous_plait.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e42",
+          "type": "sayIt",
+          "english": "There's a typo left on page two. (use il reste)",
+          "answer": "Il reste une coquille page deux.",
+          "alsoCorrect": [
+            "Il reste une coquille à la page deux."
+          ],
+          "itemId": "une-coquille"
+        },
+        {
+          "id": "c1-u08-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Relis-toi avant d'envoyer.",
+          "itemId": "se-relire",
+          "audio": "assets/audio/c1/u08/relis_toi_avant_denvoyer.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e44",
+          "type": "sayIt",
+          "english": "Punctuation changes everything.",
+          "answer": "La ponctuation change tout.",
+          "itemId": "la-ponctuation"
+        },
+        {
+          "id": "c1-u08-l4-e45",
+          "type": "sayIt",
+          "english": "His headline is punchy. (use titre)",
+          "answer": "Son titre est percutant.",
+          "itemId": "percutant"
+        },
+        {
+          "id": "c1-u08-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Votre accroche est trop longue.",
+          "itemId": "une-accroche",
+          "audio": "assets/audio/c1/u08/votre_accroche_est_trop_longue.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e47",
+          "type": "sayIt",
+          "english": "This headline brings out your idea. (polite, use titre)",
+          "answer": "Ce titre met en valeur votre idée.",
+          "itemId": "mettre-en-valeur"
+        },
+        {
+          "id": "c1-u08-l4-e48",
+          "type": "sayIt",
+          "english": "You're the editor. A friend gives you a text: say what works, what's too heavy, and what's missing.",
+          "answer": "L'accroche est percutante, mais… Allégez… Il manque une transition…",
+          "itemId": "une-transition"
+        },
+        {
+          "id": "c1-u08-l4-e49",
+          "type": "dictation",
+          "answer": "J'ai déchiré mon premier brouillon.",
+          "itemId": "un-brouillon",
+          "audio": "assets/audio/c1/u08/jai_dechire_mon_premier_brouillon.mp3"
+        },
+        {
+          "id": "c1-u08-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"J'ai peur de la chute de cheveux.\" What is the man afraid of?",
+          "answer": "Losing his hair",
+          "options": [
+            "A bad ending",
+            "Losing his hair",
+            "Falling over"
+          ],
+          "itemId": "la-chute"
+        },
+        {
+          "id": "c1-u08-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Une accroche": "An opening line",
+            "Une transition": "A link",
+            "Se relire": "To read over one's work",
+            "La ponctuation": "Punctuation",
+            "Alléger": "To lighten",
+            "Percutant": "Punchy",
+            "Une coquille": "A typo",
+            "Mettre en valeur": "To bring out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1-u08-l5",
+      "title": "The editor's office",
+      "outcome": "You can defend, cut and finish a long text.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "c1-u08-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une tribune": "An opinion piece",
+            "Une lettre ouverte": "An open letter",
+            "Un paragraphe": "A paragraph",
+            "Un brouillon": "A rough draft",
+            "Une accroche": "An opening line",
+            "La chute": "The closing line",
+            "Une coquille": "A typo",
+            "La ponctuation": "Punctuation"
+          }
+        },
+        {
+          "id": "c1-u08-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the editor say about your opening?",
+          "french": "Votre accroche fait quatre lignes. À la deuxième, j'avais déjà envie d'un café.",
+          "answer": "It's boring",
+          "options": [
+            "It's excellent",
+            "It's boring",
+            "It's missing"
+          ],
+          "itemId": "une-accroche",
+          "audio": "assets/audio/c1/u08/votre_accroche_fait_quatre_lignes_a_la_deuxieme_javais_deja_envie_dun.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e3",
+          "type": "buildSentence",
+          "english": "I'm making the case for the night train, just like the hospital or the school. (use au même titre)",
+          "tiles": [
+            "au",
+            "train",
+            "l'hôpital",
+            "plaide",
+            "que",
+            "le",
+            "pour",
+            "ou",
+            "titre",
+            "même",
+            "de",
+            "l'école",
+            "je",
+            "nuit"
+          ],
+          "answer": "Je plaide pour le train de nuit, au même titre que l'hôpital ou l'école.",
+          "itemId": "au-meme-titre-que"
+        },
+        {
+          "id": "c1-u08-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les usagers s'indigne de cette fermeture.",
+          "answer": "Les usagers s'indignent de cette fermeture.",
+          "options": [
+            "s'indignent",
+            "s'indigner",
+            "s'indignes"
+          ],
+          "why": "Several users: ils s'indignent. It sounds the same.",
+          "itemId": "sindigner"
+        },
+        {
+          "id": "c1-u08-l5-e5",
+          "type": "fillGap",
+          "prompt": "Force est de ___ que le train est plein tous les soirs.",
+          "answer": "constater",
+          "options": [
+            "constaté",
+            "plaider",
+            "constater"
+          ],
+          "itemId": "force-est-de-constater"
+        },
+        {
+          "id": "c1-u08-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "\"Vous interpellez la ministre dès le titre. J'aime bien.\" What do you do in the headline?",
+          "answer": "Call on the minister",
+          "options": [
+            "Thank the minister",
+            "Call on the minister",
+            "Quote the minister"
+          ],
+          "itemId": "interpeller"
+        },
+        {
+          "id": "c1-u08-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Déplorer": "To deplore",
+            "Susciter": "To arouse",
+            "Inciter à": "To encourage to",
+            "Remédier à": "To put right",
+            "Anticiper": "To anticipate",
+            "Balayer": "To sweep aside",
+            "Brandir": "To wave about"
+          }
+        },
+        {
+          "id": "c1-u08-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What will people object?",
+          "french": "On vous dira que le train de nuit perd de l'argent. À tort ou à raison, tout le monde le croit.",
+          "answer": "It loses money",
+          "options": [
+            "It's too slow",
+            "It loses money",
+            "It's too noisy"
+          ],
+          "itemId": "a-tort-ou-a-raison",
+          "audio": "assets/audio/c1/u08/on_vous_dira_que_le_train_de_nuit_perd_de_largent_a_tort_ou_a_raison.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e9",
+          "type": "fillGap",
+          "prompt": "Mais c'est une ___ reçue : la ligne gagne de l'argent depuis 2022 !",
+          "answer": "idée",
+          "options": [
+            "chute",
+            "tribune",
+            "idée"
+          ],
+          "itemId": "une-idee-recue"
+        },
+        {
+          "id": "c1-u08-l5-e10",
+          "type": "match",
+          "prompt": "Match the start to the end.",
+          "pairs": {
+            "Tirer": "la sonnette d'alarme.",
+            "Susciter": "un débat.",
+            "En finir": "avec l'avion pour tout.",
+            "N'en déplaise": "aux experts."
+          },
+          "itemId": "la-sonnette-dalarme"
+        },
+        {
+          "id": "c1-u08-l5-e11",
+          "type": "buildSentence",
+          "english": "Three thousand people signed, as this pile of letters shows. (use en témoigner)",
+          "tiles": [
+            "témoigne",
+            "signé",
+            "personnes",
+            "mille",
+            "lettres",
+            "de",
+            "cette",
+            "trois",
+            "en",
+            "ont",
+            "pile"
+          ],
+          "answer": "Trois mille personnes ont signé, en témoigne cette pile de lettres.",
+          "itemId": "en-temoigne"
+        },
+        {
+          "id": "c1-u08-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Cette critique est infondé.",
+          "answer": "Cette critique est infondée.",
+          "options": [
+            "infondés",
+            "infondée",
+            "infonder"
+          ],
+          "why": "Critique is feminine: infondée. It sounds the same.",
+          "itemId": "infonde"
+        },
+        {
+          "id": "c1-u08-l5-e13",
+          "type": "translate",
+          "english": "Here's a counter-example.",
+          "answer": "Voici un contre-exemple.",
+          "alsoCorrect": [
+            "Voilà un contre-exemple."
+          ],
+          "itemId": "un-contre-exemple"
+        },
+        {
+          "id": "c1-u08-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does the editor want to cut?",
+          "french": "Votre troisième paragraphe répète le premier. Je le supprime.",
+          "answer": "The third paragraph",
+          "options": [
+            "The third paragraph",
+            "The first paragraph",
+            "The title"
+          ],
+          "itemId": "un-paragraphe",
+          "audio": "assets/audio/c1/u08/votre_troisieme_paragraphe_repete_le_premier_je_le_supprime.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Vous comparez la ministre à un dictateur ? Pas chez moi !\" What does she object to?",
+          "answer": "Un amalgame",
+          "options": [
+            "Un amalgame",
+            "Une coquille",
+            "Une transition"
+          ],
+          "itemId": "un-amalgame"
+        },
+        {
+          "id": "c1-u08-l5-e16",
+          "type": "fillGap",
+          "prompt": "D'accord, je fais cette ___, mais je garde ma dernière phrase.",
+          "answer": "concession",
+          "options": [
+            "chute",
+            "concession",
+            "position"
+          ],
+          "itemId": "une-concession"
+        },
+        {
+          "id": "c1-u08-l5-e17",
+          "type": "buildSentence",
+          "english": "Let's lighten this sentence and bring out the figure. (use mettons)",
+          "tiles": [
+            "cette",
+            "phrase",
+            "allégeons",
+            "valeur",
+            "chiffre",
+            "mettons",
+            "et",
+            "le",
+            "en"
+          ],
+          "answer": "Allégeons cette phrase et mettons en valeur le chiffre.",
+          "alsoCorrect": [
+            "Allégeons cette phrase et mettons le chiffre en valeur."
+          ],
+          "itemId": "mettre-en-valeur"
+        },
+        {
+          "id": "c1-u08-l5-e18",
+          "type": "match",
+          "prompt": "Match the advice to the word.",
+          "pairs": {
+            "Coupez les mots inutiles": "alléger",
+            "Cherchez les fautes": "se relire",
+            "Reliez vos deux parties": "une transition"
+          },
+          "itemId": "se-relire"
+        },
+        {
+          "id": "c1-u08-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Votre prise de positions est courageuse.",
+          "answer": "Votre prise de position est courageuse.",
+          "options": [
+            "position",
+            "possession",
+            "positionne"
+          ],
+          "why": "Une prise de position: no s. It sounds the same.",
+          "itemId": "une-prise-de-position"
+        },
+        {
+          "id": "c1-u08-l5-e20",
+          "type": "translate",
+          "english": "This price encourages people to travel. (use inciter)",
+          "answer": "Ce prix incite à voyager.",
+          "alsoCorrect": [
+            "Ce prix incite les gens à voyager."
+          ],
+          "itemId": "inciter-a"
+        },
+        {
+          "id": "c1-u08-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What about people without a car?",
+          "french": "C'est difficile pour tous, à plus forte raison pour ceux qui n'ont pas de voiture.",
+          "answer": "It's even harder for them",
+          "options": [
+            "They don't care",
+            "It's even harder for them",
+            "It's easier for them"
+          ],
+          "itemId": "a-plus-forte-raison",
+          "audio": "assets/audio/c1/u08/cest_difficile_pour_tous_a_plus_forte_raison_pour_ceux_qui_nont_pas.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e22",
+          "type": "match",
+          "prompt": "Match the word to what it is.",
+          "pairs": {
+            "Un fléau": "un grand malheur",
+            "Une coquille": "une petite faute",
+            "Une chute": "une dernière phrase"
+          },
+          "itemId": "un-fleau"
+        },
+        {
+          "id": "c1-u08-l5-e23",
+          "type": "fillGap",
+          "prompt": "Il faut ___ à ce manque avant l'hiver.",
+          "answer": "remédier",
+          "options": [
+            "brandir",
+            "alléger",
+            "remédier"
+          ],
+          "itemId": "remedier-a"
+        },
+        {
+          "id": "c1-u08-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Lourd",
+            "Percutant",
+            "Plat",
+            "Ennuyeux"
+          ],
+          "answer": "Percutant",
+          "why": "The others send the reader to sleep.",
+          "itemId": "percutant"
+        },
+        {
+          "id": "c1-u08-l5-e25",
+          "type": "buildSentence",
+          "english": "The line is old; the fact remains that it is useful. (use demeurer)",
+          "tiles": [
+            "n'en",
+            "vieille",
+            "il",
+            "est",
+            "utile",
+            "la",
+            "qu'elle",
+            "pas",
+            "demeure",
+            "ligne",
+            "est",
+            "moins"
+          ],
+          "answer": "La ligne est vieille ; il n'en demeure pas moins qu'elle est utile.",
+          "itemId": "il-nen-demeure-pas-moins"
+        },
+        {
+          "id": "c1-u08-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Sans vos sources, vous n'êtes pas crédible.\" What does she ask for?",
+          "answer": "Proof",
+          "options": [
+            "A photo",
+            "Proof",
+            "A shorter text"
+          ],
+          "itemId": "credible"
+        },
+        {
+          "id": "c1-u08-l5-e27",
+          "type": "dictation",
+          "answer": "Il manque une transition entre ces deux paragraphes.",
+          "itemId": "une-transition",
+          "audio": "assets/audio/c1/u08/il_manque_une_transition_entre_ces_deux_paragraphes.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Nous déplorons la fin d'un service public.",
+          "itemId": "deplorer",
+          "audio": "assets/audio/c1/u08/nous_deplorons_la_fin_dun_service_public.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e29",
+          "type": "sayIt",
+          "english": "I'm making the case for more trains. (use plaider)",
+          "answer": "Je plaide pour plus de trains.",
+          "alsoCorrect": [
+            "Je plaide pour davantage de trains."
+          ],
+          "itemId": "plaider"
+        },
+        {
+          "id": "c1-u08-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "N'en déplaise au ministre, la nuit appartient à tous.",
+          "itemId": "nen-deplaise-a",
+          "audio": "assets/audio/c1/u08/nen_deplaise_au_ministre_la_nuit_appartient_a_tous.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e31",
+          "type": "sayIt",
+          "english": "Anticipate the criticism. (polite)",
+          "answer": "Anticipez les critiques.",
+          "alsoCorrect": [
+            "Anticipez la critique."
+          ],
+          "itemId": "anticiper"
+        },
+        {
+          "id": "c1-u08-l5-e32",
+          "type": "sayIt",
+          "english": "It's just a rough draft.",
+          "answer": "C'est juste un brouillon.",
+          "alsoCorrect": [
+            "Ce n'est qu'un brouillon."
+          ],
+          "itemId": "un-brouillon"
+        },
+        {
+          "id": "c1-u08-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est temps d'en finir avec cette idée.",
+          "itemId": "en-finir-avec",
+          "audio": "assets/audio/c1/u08/il_est_temps_den_finir_avec_cette_idee.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e34",
+          "type": "sayIt",
+          "english": "He sweeps all criticism aside.",
+          "answer": "Il balaie toutes les critiques.",
+          "alsoCorrect": [
+            "Il balaye toutes les critiques."
+          ],
+          "itemId": "balayer"
+        },
+        {
+          "id": "c1-u08-l5-e35",
+          "type": "sayIt",
+          "english": "He published an open letter.",
+          "answer": "Il a publié une lettre ouverte.",
+          "itemId": "une-lettre-ouverte"
+        },
+        {
+          "id": "c1-u08-l5-e36",
+          "type": "sayIt",
+          "english": "Read your piece aloud, in five sentences: hook, fact, objection, answer, last line.",
+          "answer": "Force est de constater que… On me dira que… Il n'en demeure pas moins que…",
+          "itemId": "une-tribune"
+        },
+        {
+          "id": "c1-u08-l5-e37",
+          "type": "dictation",
+          "answer": "Votre tribune va susciter un débat.",
+          "itemId": "susciter",
+          "audio": "assets/audio/c1/u08/votre_tribune_va_susciter_un_debat.mp3"
+        },
+        {
+          "id": "c1-u08-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Your last line: \"Éteignez la lumière, le train est parti.\" The editor puts down her pen. \"On publie.\" What won her over?",
+          "answer": "La chute",
+          "options": [
+            "La chute",
+            "La ponctuation",
+            "Le brouillon"
+          ],
+          "itemId": "la-chute"
+        },
+        {
+          "id": "c1-u08-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "S'indigner de": "To be outraged by",
+            "Interpeller": "To call out to",
+            "Brandir": "To wave about",
+            "Alléger": "To lighten",
+            "Se relire": "To read over one's work",
+            "Percutant": "Punchy",
+            "Une idée reçue": "A common misconception",
+            "Crédible": "Credible"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "c1-u08-rp",
+    "title": "The editor's office",
+    "setting": "The office of a regional newspaper in Rennes. You want to publish an opinion piece to save the town's night train.",
+    "aiRole": "Solène Kerbrat, the editor, who has room for 400 words, a red pen and no pity",
+    "learnerGoal": "Defend your text: its opening, its main argument, its answer to critics and its last line. Accept two cuts, refuse one.",
+    "openingLine": "Asseyez-vous. J'ai lu votre tribune. Il y a une idée, c'est déjà ça. Mais votre accroche dort debout. Convainquez-moi.",
+    "targetPhrases": [
+      "Force est de constater que…",
+      "Il n'en demeure pas moins que…",
+      "C'est une idée reçue.",
+      "Je plaide pour…",
+      "Je préfère garder cette phrase."
+    ],
+    "maxTurns": 8
+  }
+}

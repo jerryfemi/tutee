@@ -1,0 +1,7 @@
+# Meets the new word number N of Lesson 1.
+appId: com.example.tutee
+---
+- extendedWaitUntil:
+    visible: '.*${N} of 9.*'
+    timeout: 60000
+- tapOn: 'Got it'

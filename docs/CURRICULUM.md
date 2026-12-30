@@ -3,7 +3,7 @@
 The single place that says **what Tutee teaches, how a lesson is built, and what is done**.
 Keep it up to date as content is written: tick boxes, add drill types, drop new ideas into the inbox at the bottom.
 
-- **Goal:** take a complete beginner from A1 to B2, with C1 and C2 for later.
+- **Goal:** take a complete beginner from A1 to C2. A1 to B2 comes first.
 - **How people learn here:** small sets of related words and phrases, met many times in many different drills, spoken out loud from day one, and brought back in review until they stick.
 - **Related files:** `docs/PLAN.md` (build plan), `assets/content/syllabus.json` (unit list the app reads), `assets/content/<level>/unit_XX.json` (lesson content).
 
@@ -134,14 +134,14 @@ About 60-100 guided hours in total to reach this level.
 |---|---|---|---|---|---|---|
 | a1-u01 | Bonjour! | Greetings, names, être | [x] | 5 of 5, waiting for a French check. Lesson 5 still needs its games: `chatFill`, `guessGame`, `detective` | [ ] | [ ] |
 | a1-u02 | Alphabet & numbers | Spelling, numbers 0-20, *avoir* and ages | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
-| a1-u03 | Countries & jobs | Nationalities, first -er verbs, *un / une* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u04 | Family & people | *mon / ma / mes*, adjectives, *aimer* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u05 | Time & dates | Numbers to 100, days, telling time, *je vais* + verb | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u06 | Daily routine | Everyday verbs, *ne… pas* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u07 | At the café | Articles, ordering politely, *avoir faim* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u08 | Shopping | Prices, *pouvoir*, *trop cher* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u09 | Home & town | *il y a*, directions, *in / on / under* | [x] | 0 of 5 | [ ] | [ ] |
-| a1-u10 | Hobbies & plans | *faire du sport*, everything together | [x] | 0 of 5 | [ ] | [ ] |
+| a1-u03 | Countries & jobs | Nationalities, first -er verbs, *un / une* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u04 | Family & people | *mon / ma / mes*, adjectives, *aimer* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u05 | Time & dates | Numbers to 100, days, telling time, *je vais* + verb | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u06 | Daily routine | Everyday verbs, *ne… pas* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u07 | At the café | Articles, ordering politely, *avoir faim* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u08 | Shopping | Prices, *pouvoir*, *trop cher* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u09 | Home & town | *il y a*, directions, *in / on / under* | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a1-u10 | Hobbies & plans | *faire du sport*, everything together | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a1-u11 | DELF A1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
 
 **The verbs and sentence tools of each unit.** Verbs, adjectives and set phrases are what lets a beginner make sentences of their own, so every unit teaches some, early. Keep to this order when writing a unit: later ones count on it.
@@ -169,17 +169,32 @@ About 160-200 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| a2-u01 | Last weekend | Passé composé with avoir | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u02 | Trips | Passé composé with être | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u03 | Daily habits | Reflexive verbs | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u04 | Body & health | At the doctor | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u05 | Travel & bookings | Transport, hotels | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u06 | Weather | Seasons, comparisons | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u07 | Childhood | Imparfait introduction | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u08 | Clothes | le/la/lui pronouns | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u09 | Invitations | Futur simple | [x] | 0 of 5 | [ ] | [ ] |
-| a2-u10 | Work & study | il faut, giving advice | [x] | 0 of 5 | [ ] | [ ] |
+| a2-u01 | Last weekend | Passé composé with avoir | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u02 | Trips | Passé composé with être | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u03 | Daily habits | Reflexive verbs | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u04 | Body & health | At the doctor | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u05 | Travel & bookings | Transport, hotels | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u06 | Weather | Seasons, comparisons | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u07 | Childhood | Imparfait introduction | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u08 | Clothes | le/la/lui pronouns | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u09 | Invitations | Futur simple | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| a2-u10 | Work & study | il faut, giving advice | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | a2-u11 | DELF A2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each A2 unit.** As in A1, later units count on this order. A2 looks back first, then ahead, because the past is what learners need most.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *manger, regarder, finir, voir, faire, prendre* in the past | *j'ai* + past form, *je n'ai pas…*, *il y a deux jours* | *hier, samedi dernier, génial, ennuyeux* |
+| 2 | *aller, partir, arriver, rester, venir* in the past | *je suis allé(e)*, *pendant*, when to use être or avoir | *avion, valise, plage, hôtel* |
+| 3 | *se lever, se coucher, se dépêcher, se reposer* | *je me, tu te, il se*, *d'habitude*, *je me suis levé(e)* | *tôt, tard, pressé* |
+| 4 | *avoir mal, se sentir, tomber, tousser* | *j'ai mal à la tête*, giving orders, *depuis* | the body, *malade, une ordonnance* |
+| 5 | *réserver, changer, perdre, attendre* | *je voudrais réserver*, *est-ce qu'il est possible de…* | *aller-retour, quai, complet, en retard* |
+| 6 | *pleuvoir, neiger, il fait* | *plus… que, moins… que, aussi… que, le plus* | seasons, *meilleur* |
+| 7 | *être, avoir, jouer, habiter* in the imparfait | *quand j'étais petit*, *avant… maintenant* | school, games, *timide, sage* |
+| 8 | *porter, mettre, essayer, aller à quelqu'un* | *le, la, les, lui, leur* in front of the verb | clothes, sizes, *long, court, joli* |
+| 9 | *être, avoir, aller, faire, voir* in the future | *si* + present, then future, *quand* + future | *invitation, apporter, fêter* |
+| 10 | *falloir, devoir, réussir, conseiller* | *il faut*, *tu devrais*, *ne… plus*, *ne… rien* | studies, *un stage, un collègue, un conseil* |
 
 ### B1: Hold real conversations and give opinions
 
@@ -187,17 +202,32 @@ About 350-400 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| b1-u01 | Telling stories | Passé composé vs imparfait | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u02 | Opinions | Agreeing, disagreeing, justifying | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u03 | Media & news | Understanding the news | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u04 | Feelings | Subjunctive introduction | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u05 | Environment | Cities and the planet | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u06 | What if | Conditional, si + imparfait | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u07 | Job interview | CV and interviews | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u08 | Francophone world | Culture across French-speaking countries | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u09 | Linking ideas | qui/que/dont, y, en | [x] | 0 of 5 | [ ] | [ ] |
-| b1-u10 | Complaints | Formal emails | [x] | 0 of 5 | [ ] | [ ] |
+| b1-u01 | Telling stories | Passé composé vs imparfait | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u02 | Opinions | Agreeing, disagreeing, justifying | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u03 | Media & news | Understanding the news | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u04 | Feelings | Subjunctive introduction | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u05 | Environment | Cities and the planet | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u06 | What if | Conditional, si + imparfait | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u07 | Job interview | CV and interviews | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u08 | Francophone world | Culture across French-speaking countries | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u09 | Linking ideas | qui/que/dont, y, en | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b1-u10 | Complaints | Formal emails | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | b1-u11 | DELF B1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each B1 unit.** Later units count on this order. B1 moves from single sentences to linked ones: telling, explaining, arguing.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *se passer, décider, courir, se rendre compte* | *imparfait* for the scene, *passé composé* for the event, *pendant que*, *être en train de*, *venir de* | *soudain, la peur, un voleur, un accident* |
+| 2 | *croire, trouver que, convaincre, douter* | *je suis d'accord*, *avoir raison*, *puisque, donc, d'un côté* | *un avis, évident, vrai, faux* |
+| 3 | *annoncer, vérifier, partager, publier* | *il dit que*, *il demande si*, *il paraît que* | *une info, un article, une source, fiable* |
+| 4 | *vouloir que, avoir peur que, regretter* | the subjunctive: *il faut que tu sois*, *je suis content que* | *déçu, inquiet, fier, jaloux* |
+| 5 | *protéger, polluer, trier, gaspiller, réduire* | *en triant*, *de plus en plus*, *la plupart* | *la planète, les déchets, propre, durable* |
+| 6 | *être, avoir, faire, pouvoir* in the conditional | *si j'étais…, je…*, *à ta place*, *au cas où* | dreams, choices, *le hasard* |
+| 7 | *postuler, embaucher, gérer, s'adapter* | *avant de*, *après avoir*, *être capable de* | *un poste, une qualité, un défaut* |
+| 8 | *découvrir, accueillir, appartenir, mélanger* | *en, au, aux* with countries, *chacun*, *partout* | *une langue, une coutume, une recette* |
+| 9 | *se servir de, s'habituer à, avoir besoin de* | *qui, que, où, dont*, *y*, *en*, *ce qui, ce que*, *celui* | everyday things to describe |
+| 10 | *se plaindre, rembourser, exiger, livrer* | *je vous écris pour*, *cependant*, *malgré*, how to open and close a formal email | *une facture, une commande, une pièce jointe* |
 
 ### B2: Work, study and debate in French
 
@@ -205,17 +235,32 @@ About 560-650 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| b2-u01 | Debating | Full subjunctive | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u02 | Society | Current issues | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u03 | Reported speech | Plus-que-parfait | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u04 | Science & tech | Technology vocabulary | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u05 | Economy & work | The working world | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u06 | Formal style | Passive voice, nominalisation | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u07 | Education | Education systems | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u08 | Reviews | Film, books and art | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u09 | Regrets | Conditionnel passé | [x] | 0 of 5 | [ ] | [ ] |
-| b2-u10 | Essays & talks | Essay and oral presentation | [x] | 0 of 5 | [ ] | [ ] |
+| b2-u01 | Debating | Full subjunctive | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u02 | Society | Current issues | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u03 | Reported speech | Plus-que-parfait | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u04 | Science & tech | Technology vocabulary | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u05 | Economy & work | The working world | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u06 | Formal style | Passive voice, nominalisation | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u07 | Education | Education systems | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u08 | Reviews | Film, books and art | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u09 | Regrets | Conditionnel passé | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| b2-u10 | Essays & talks | Essay and oral presentation | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | b2-u11 | DELF B2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each B2 unit.** Later units count on this order. B2 is about arguing: a point, its limits, and what others say.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *soutenir, admettre, nuancer, contredire* | the subjunctive after doubt and condition: *bien que, à condition que, à moins que, je ne pense pas que* | *un argument, un enjeu, un point commun* |
+| 2 | *lutter, dénoncer, voter, manifester* | *faute de*, *d'autant plus que*, *tandis que* | *l'égalité, la pauvreté, le logement, un droit* |
+| 3 | *avouer, nier, reprocher, prétendre* | the *plus-que-parfait*; *il a dit qu'il viendrait*; *la veille*, *ce jour-là* | quarrels, secrets, witnesses |
+| 4 | *concevoir, tester, prouver, mettre au point* | *lequel, auquel*; *j'aurai fini*; *si bien que* | *un chercheur, une découverte, les données* |
+| 5 | *investir, licencier, rapporter* | *par rapport à*, *en hausse*, fractions, *avoir beau* | *la croissance, une grève, un impôt, une dette* |
+| 6 | *mettre en place, constater, procéder à* | the passive; nouns instead of verbs; *lors de, en raison de, toutefois* | *une mesure, un rapport, une décision* |
+| 7 | *enseigner, redoubler, encourager, échouer* | *quel que soit*, *n'importe qui*, *plus…, plus…* | *un élève, l'autorité, une matière* |
+| 8 | *décevoir, bouleverser, se dérouler, souligner* | *le plus beau film que j'aie vu*; *ce qui m'a frappé*; *ayant* | *une intrigue, un personnage, un chef-d'œuvre* |
+| 9 | *regretter, rater, s'en vouloir* | the *conditionnel passé*: *j'aurais dû*, *si j'avais su* | what might have been |
+| 10 | *aborder, illustrer, démontrer, conclure* | *dans un premier temps, d'une part, or, en somme* | the plan of an essay and of a talk |
 
 ### C1: Speak fluently with nuance, in academic and work settings
 
@@ -223,15 +268,28 @@ About 700-800 guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| c1-u01 | Register | Formal and familiar French | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u02 | Idioms | Expressions | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u03 | Academic reading | Summaries | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u04 | Abstract topics | Ethics and ideas | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u05 | Nuance | Advanced connectors | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u06 | Native speed | Radio and podcasts | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u07 | Speeches & meetings | Formal speaking | [x] | 0 of 5 | [ ] | [ ] |
-| c1-u08 | Long writing | Argumentative texts | [x] | 0 of 5 | [ ] | [ ] |
+| c1-u01 | Register | Formal and familiar French | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u02 | Idioms | Expressions | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u03 | Academic reading | Summaries | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u04 | Abstract topics | Ethics and ideas | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u05 | Nuance | Advanced connectors | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u06 | Native speed | Radio and podcasts | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u07 | Speeches & meetings | Formal speaking | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c1-u08 | Long writing | Argumentative texts | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | c1-u09 | DALF C1 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each C1 unit.** Later units count on this order. C1 is about choosing the right words for the person, the place and the shade of meaning.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *bosser, piger, se marrer, solliciter* | *t'inquiète*, dropped *ne*, *verlan*; *auriez-vous l'obligeance de*, *je vous saurais gré de* | the same thing said three ways |
+| 2 | *poser un lapin, avoir le cafard, couper les cheveux en quatre* | fixed phrases with animals, food, the body and money | when an idiom fits, and when it doesn't |
+| 3 | *mettre en évidence, étayer, réfuter, synthétiser* | *selon l'auteur*, *il en ressort que*, *à l'inverse* | *une thèse, un ouvrage, un échantillon, un biais* |
+| 4 | *éprouver, incarner un idéal, transgresser, relever de* | *en soi*, *au détriment de*, *dans quelle mesure* | *la conscience, la dignité, le bien et le mal* |
+| 5 | *concéder, en convenir, sous-entendre* | *quoique, quand bien même, étant donné que, si tant est que, ne serait-ce que, de sorte que* | degrees of certainty |
+| 6 | *diffuser, décrocher, zapper* | *du coup, en gros, genre, carrément*; swallowed sounds: *chais pas, t'as, y a* | *un auditeur, une chronique, un reportage* |
+| 7 | *convoquer, trancher, déléguer, rendre hommage* | *je cède la parole à*, *permettez-moi de*, *à l'unanimité* | *l'ordre du jour, un compte rendu, un vœu* |
+| 8 | *plaider, déplorer, inciter, remédier à* | *force est de constater*, *n'en déplaise à*, *il n'en demeure pas moins que* | *une lettre ouverte, une tribune, un paragraphe* |
 
 ### C2: Near-native precision
 
@@ -239,13 +297,24 @@ About varies guided hours in total to reach this level.
 
 | Unit | Title | Main focus | Outline | Lessons written | Audio | Tested |
 |---|---|---|---|---|---|---|
-| c2-u01 | Literary French | Passé simple | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u02 | Style & rhetoric | Rhetorical devices | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u03 | Accents | Regional and African French | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u04 | Specialised fields | Law, medicine, tech | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u05 | Humour | Wordplay and cultural references | [x] | 0 of 5 | [ ] | [ ] |
-| c2-u06 | Near-native writing | Precision and style | [x] | 0 of 5 | [ ] | [ ] |
+| c2-u01 | Literary French | Passé simple | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u02 | Style & rhetoric | Rhetorical devices | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u03 | Accents | Regional and African French | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u04 | Specialised fields | Law, medicine, tech | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u05 | Humour | Wordplay and cultural references | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
+| c2-u06 | Near-native writing | Precision and style | [x] | 5 of 5, waiting for a French check. Lesson 5 is a review without games | [ ] | [ ] |
 | c2-u07 | DALF C2 practice exam | Mock exam + final role-play | [x] | 0 | [ ] | [ ] |
+
+**The verbs and sentence tools of each C2 unit.** C2 is about reading and hearing everything, and sounding like yourself in French.
+
+| Unit | Verbs | Tools and phrases | Words around it |
+|---|---|---|---|
+| 1 | *il fut, il eut, il fit, il vint*, to read and not to say | the *passé simple*, *fût-ce*, *ne… point* | how a novel or a tale is told |
+| 2 | *évoquer, suggérer, filer une métaphore* | irony, understatement, repetition, a question that wants no answer | *une litote, un euphémisme, une hyperbole* |
+| 3 | *magasiner, jaser, s'enjailler* | *septante, nonante*, *à tantôt* | words from Quebec, Belgium, Switzerland, the south of France, West and Central Africa |
+| 4 | *plaider coupable, diagnostiquer, prescrire, déployer* | *en vertu de*, *sous réserve de* | law, medicine, technology |
+| 5 | *se moquer, taquiner, charrier* | *au second degré*, *pince-sans-rire* | puns, famous lines, what everyone in France has read or seen |
+| 6 | *peaufiner, élaguer, étoffer* | the exact word instead of *faire, dire, chose, il y a* | rhythm, tone, a voice of your own |
 
 ---
 
@@ -360,6 +429,10 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 - **Register is labelled.** Every phrase is marked casual, neutral or formal when it matters.
 - **Male and female forms** are shown when they differ (*étudiant / étudiante*).
 - **Sample names and places** reflect learners' lives: Lagos, Abidjan, Montréal and Paris, not only Paris.
+- **Ready for other languages.** Learners will one day read the meanings in their own language, starting from the same lessons. A translation will replace the English texts by id, so:
+  - **Ids never change** once learners have the lesson.
+  - **Comparisons with English stay in `note` and `pronunciation`.** Every language needs its own.
+  - **No exercise depends on how English is spelled or sounds.** The letter-sound drills of Unit 2 do; a translator rewrites those.
 - **Pronunciation** guides are written for English readers, with the stressed part in capitals: *bon-ZHOOR*.
 - **Ids:** units `a1-u01`, lessons `a1-u01-l1`, exercises `a1-u01-l1-e1`. Audio: `assets/audio/<level>/<unit>/<name>.mp3`.
 
@@ -377,4 +450,14 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-28 | A1 Unit 2 written: 40 items, 236 exercises. Like Unit 1, Lesson 4 teaches a verb and Lesson 5 is the review. 17, 18 and 19 are one item, because they follow one pattern. |
 | 2026-12-28 | Lessons have a `topic` and items a `verb`, for practising by choice. Units 1 and 2 are labelled. |
 | 2026-12-29 | Proposed, not approved: five short sound stops for the nasal vowels, one in each of A1 Units 1 to 5 (section 5). |
+| 2026-12-29 | A1 Units 3 to 5 written: 120 items and 720 exercises. No French speaker has checked them. *Son, sa, ses* joins *mon* and *ton* in Unit 4, because the family needs it. *Oui* and *non* are taught in Unit 3. |
+| 2026-12-29 | Rules for adding other languages later, in section 7. |
+| 2026-12-29 | A1 Units 6 to 10 written: 200 items and 1198 exercises. No French speaker has checked them. Every teaching lesson of A1 is now written; the practice exam, unit checks, games and role-plays wait for their screens. |
+| 2026-12-29 | A2 written: 400 items and 2419 exercises. No French speaker has checked them. Not in the outline before: health words with *au, à la, aux*, and *ne… plus* with *personne* in Unit 10. |
+| 2026-12-29 | Order of verbs, grammar and vocabulary settled for B1 (section 4). |
+| 2026-12-29 | B1 written: 400 items and 2438 exercises. No French speaker has checked them. Two words of the order moved: *améliorer* and *un quartier* are taught in Unit 5, not in Units 7 and 8. |
+| 2026-12-29 | Order of verbs, grammar and vocabulary settled for B2 (section 4). |
+| 2026-12-29 | B2 written: 400 items and 2430 exercises. No French speaker has checked them. Three words of the order changed: *si bien que* is taught in place of *de sorte que*, *souligner* in place of *interpréter*, and *emprunter* is left out (*un prêt* is taught). |
+| 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |
+| 2026-12-30 | C2 written: 240 items and 1458 exercises. No French speaker has checked them. The whole course, A1 to C2, now has its teaching lessons. |
 | 2026-12-30 | Sound stops 1 (*on*, Unit 1) and 2 (*in*, Unit 2) written: 18 drills each. *Mot / mon* and *fait / faim* were left out, because they don't fit the same short sentence. |

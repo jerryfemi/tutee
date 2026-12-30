@@ -1,0 +1,3014 @@
+{
+  "id": "b2-u06",
+  "level": "B2",
+  "number": 6,
+  "title": "Formal style",
+  "summary": "Read and write official French: the passive, nouns instead of verbs, and careful connectors.",
+  "goals": [
+    "Use the passive: la décision a été prise",
+    "Turn a verb into a noun: ouvrir, l'ouverture",
+    "Link ideas formally: toutefois, en raison de, lors de",
+    "Read notices, reports and official letters",
+    "Move between everyday and formal French"
+  ],
+  "lessons": [
+    {
+      "id": "b2-u06-l1",
+      "title": "It has been decided",
+      "topic": "The passive",
+      "outcome": "You can use the passive to talk about what was done, not who did it.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "a-ete-prise",
+          "type": "grammar",
+          "french": "La décision a été prise",
+          "english": "The decision has been made",
+          "verb": "prendre",
+          "pronunciation": "la day-see-ZYOHN ah ay-tay PREEZ",
+          "audio": "assets/audio/b2/u06/la_decision_a_ete_prise.mp3",
+          "note": "The passive: être, then the past form. It agrees: prise, because of la décision.",
+          "exampleFrench": "La décision a été prise hier.",
+          "exampleEnglish": "The decision was made yesterday."
+        },
+        {
+          "id": "sera-fermee",
+          "type": "grammar",
+          "french": "La rue sera fermée",
+          "english": "The street will be closed",
+          "verb": "fermer",
+          "pronunciation": "la REW suh-rah fehr-MAY",
+          "audio": "assets/audio/b2/u06/la_rue_sera_fermee.mp3",
+          "note": "Être carries the tense: est fermée, était fermée, sera fermée.",
+          "exampleFrench": "Le pont sera fermé en mai.",
+          "exampleEnglish": "The bridge will be closed in May."
+        },
+        {
+          "id": "ecrit-par",
+          "type": "grammar",
+          "french": "Écrit par",
+          "english": "Written by",
+          "verb": "écrire",
+          "pronunciation": "ay-KREE PAR",
+          "audio": "assets/audio/b2/u06/ecrit_par.mp3",
+          "note": "Par says who did it. Often French leaves it out.",
+          "exampleFrench": "C'est un livre écrit par une infirmière.",
+          "exampleEnglish": "It's a book written by a nurse."
+        },
+        {
+          "id": "il-est-interdit-de",
+          "type": "grammar",
+          "french": "Il est interdit de…",
+          "english": "It is forbidden to…",
+          "verb": "interdire",
+          "pronunciation": "eel eh tan-tehr-DEE duh",
+          "audio": "assets/audio/b2/u06/il_est_interdit_de.mp3",
+          "note": "The language of signs. Friends say on n'a pas le droit de.",
+          "exampleFrench": "Il est interdit de fumer.",
+          "exampleEnglish": "Smoking is forbidden."
+        },
+        {
+          "id": "se-faire",
+          "type": "grammar",
+          "french": "Se faire voler",
+          "english": "To get robbed",
+          "verb": "se faire",
+          "pronunciation": "suh FEHR vo-LAY",
+          "audio": "assets/audio/b2/u06/se_faire_voler.mp3",
+          "note": "Se faire and a whole verb: something happens to you.",
+          "exampleFrench": "Je me suis fait voler mon sac.",
+          "exampleEnglish": "I had my bag stolen."
+        },
+        {
+          "id": "une-mesure",
+          "type": "word",
+          "french": "Une mesure",
+          "english": "A measure",
+          "pronunciation": "ewn muh-ZEWR",
+          "audio": "assets/audio/b2/u06/une_mesure.mp3",
+          "note": "Prendre des mesures: to take action.",
+          "exampleFrench": "De nouvelles mesures seront prises.",
+          "exampleEnglish": "New measures will be taken."
+        },
+        {
+          "id": "constater",
+          "type": "word",
+          "french": "Constater",
+          "english": "To note / To find",
+          "verb": "constater",
+          "pronunciation": "kohn-sta-TAY",
+          "audio": "assets/audio/b2/u06/constater.mp3",
+          "note": "You see it, and you state it as a fact.",
+          "exampleFrench": "Nous avons constaté une erreur.",
+          "exampleEnglish": "We have found an error."
+        },
+        {
+          "id": "effectuer",
+          "type": "word",
+          "french": "Effectuer",
+          "english": "To carry out",
+          "verb": "effectuer",
+          "pronunciation": "eh-fek-TWAY",
+          "audio": "assets/audio/b2/u06/effectuer.mp3",
+          "note": "Formal for faire: effectuer un paiement.",
+          "exampleFrench": "Les travaux seront effectués la nuit.",
+          "exampleEnglish": "The work will be carried out at night."
+        },
+        {
+          "id": "les-travaux",
+          "type": "word",
+          "french": "Les travaux",
+          "english": "Works / Roadworks",
+          "pronunciation": "lay tra-VOH",
+          "audio": "assets/audio/b2/u06/les_travaux.mp3",
+          "note": "The plural of le travail. On a street, it means noise.",
+          "exampleFrench": "Les travaux dureront deux mois.",
+          "exampleEnglish": "The works will last two months."
+        },
+        {
+          "id": "un-rapport",
+          "type": "word",
+          "french": "Un rapport",
+          "english": "A report",
+          "pronunciation": "uhn ra-POR",
+          "audio": "assets/audio/b2/u06/un_rapport.mp3",
+          "note": "A written one. Also a link between two things, as in par rapport à.",
+          "exampleFrench": "Le rapport a été publié lundi.",
+          "exampleEnglish": "The report was published on Monday."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u06-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Un prêt": "A loan",
+            "Rentable": "Profitable",
+            "Les frais": "Costs",
+            "J'ai beau essayer": "However hard I try",
+            "Une hausse": "A rise",
+            "Un syndicat": "A trade union"
+          }
+        },
+        {
+          "id": "b2-u06-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What do they think of the shop?",
+          "french": "Le magasin rapporte peu par rapport au loyer. Ce n'est pas rentable.",
+          "answer": "It earns too little",
+          "options": [
+            "It's a success",
+            "It earns too little",
+            "The rent is low"
+          ],
+          "itemId": "rentable",
+          "audio": "assets/audio/b2/u06/le_magasin_rapporte_peu_par_rapport_au_loyer_ce_nest_pas_rentable.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e3",
+          "type": "fillGap",
+          "prompt": "Cent personnes ont été ___ : l'usine ferme.",
+          "answer": "licenciées",
+          "options": [
+            "licenciées",
+            "licencier",
+            "licencie"
+          ],
+          "itemId": "licencier"
+        },
+        {
+          "id": "b2-u06-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"La décision a été prise.\" Do we know who decided?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "a-ete-prise"
+        },
+        {
+          "id": "b2-u06-l1-e5",
+          "type": "wordCard",
+          "itemId": "a-ete-prise"
+        },
+        {
+          "id": "b2-u06-l1-e6",
+          "type": "shadowing",
+          "french": "La décision a été prise",
+          "itemId": "a-ete-prise",
+          "audio": "assets/audio/b2/u06/la_decision_a_ete_prise.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e7",
+          "type": "wordCard",
+          "itemId": "sera-fermee"
+        },
+        {
+          "id": "b2-u06-l1-e8",
+          "type": "wordCard",
+          "itemId": "ecrit-par"
+        },
+        {
+          "id": "b2-u06-l1-e9",
+          "type": "shadowing",
+          "french": "Écrit par",
+          "itemId": "ecrit-par",
+          "audio": "assets/audio/b2/u06/ecrit_par.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e10",
+          "type": "wordCard",
+          "itemId": "il-est-interdit-de"
+        },
+        {
+          "id": "b2-u06-l1-e11",
+          "type": "wordCard",
+          "itemId": "se-faire"
+        },
+        {
+          "id": "b2-u06-l1-e12",
+          "type": "shadowing",
+          "french": "Se faire voler",
+          "itemId": "se-faire",
+          "audio": "assets/audio/b2/u06/se_faire_voler.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e13",
+          "type": "wordCard",
+          "itemId": "une-mesure"
+        },
+        {
+          "id": "b2-u06-l1-e14",
+          "type": "wordCard",
+          "itemId": "constater"
+        },
+        {
+          "id": "b2-u06-l1-e15",
+          "type": "shadowing",
+          "french": "Constater",
+          "itemId": "constater",
+          "audio": "assets/audio/b2/u06/constater.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e16",
+          "type": "wordCard",
+          "itemId": "effectuer"
+        },
+        {
+          "id": "b2-u06-l1-e17",
+          "type": "wordCard",
+          "itemId": "les-travaux"
+        },
+        {
+          "id": "b2-u06-l1-e18",
+          "type": "shadowing",
+          "french": "Les travaux",
+          "itemId": "les-travaux",
+          "audio": "assets/audio/b2/u06/les_travaux.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e19",
+          "type": "wordCard",
+          "itemId": "un-rapport"
+        },
+        {
+          "id": "b2-u06-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is happening on Monday?",
+          "french": "Attention, travaux : la rue sera fermée aux voitures à partir de lundi.",
+          "answer": "No cars in the street",
+          "options": [
+            "A market opens",
+            "The shops close",
+            "No cars in the street"
+          ],
+          "itemId": "sera-fermee",
+          "audio": "assets/audio/b2/u06/attention_travaux_la_rue_sera_fermee_aux_voitures_a_partir_de_lundi.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "La décision a été prise": "The decision has been made",
+            "Constater": "To note, to find",
+            "Effectuer": "To carry out",
+            "Une mesure": "A measure",
+            "Les travaux": "Works, roadworks"
+          }
+        },
+        {
+          "id": "b2-u06-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "\"Je me suis fait voler mon vélo.\" Where is the bike?",
+          "answer": "A thief has it",
+          "options": [
+            "A thief has it",
+            "It's being repaired",
+            "It was sold"
+          ],
+          "itemId": "se-faire"
+        },
+        {
+          "id": "b2-u06-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "Who wrote the letter?",
+          "french": "La lettre a été écrite par les enfants de l'école, avec leurs propres mots.",
+          "answer": "The pupils",
+          "options": [
+            "The pupils",
+            "The parents",
+            "The teacher"
+          ],
+          "itemId": "ecrit-par",
+          "audio": "assets/audio/b2/u06/la_lettre_a_ete_ecrite_par_les_enfants_de_lecole_avec_leurs_propres.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "You see the sign \"Il est interdit de marcher sur l'herbe\". What must you avoid?",
+          "answer": "Walking on the grass",
+          "options": [
+            "Watering the grass",
+            "Cutting the grass",
+            "Walking on the grass"
+          ],
+          "itemId": "il-est-interdit-de"
+        },
+        {
+          "id": "b2-u06-l1-e25",
+          "type": "match",
+          "prompt": "Same idea, two styles. Match.",
+          "pairs": {
+            "On a décidé": "La décision a été prise",
+            "On a fait les travaux": "Les travaux ont été effectués",
+            "On a vu une erreur": "Une erreur a été constatée"
+          },
+          "itemId": "constater"
+        },
+        {
+          "id": "b2-u06-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "How long will the noise last?",
+          "french": "Les travaux commenceront le deux mai et dureront trois semaines.",
+          "answer": "Three weeks",
+          "options": [
+            "Three months",
+            "Three weeks",
+            "Two weeks"
+          ],
+          "itemId": "les-travaux",
+          "audio": "assets/audio/b2/u06/les_travaux_commenceront_le_deux_mai_et_dureront_trois_semaines.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Effectuer",
+            "Prendre",
+            "Constater",
+            "Un rapport"
+          ],
+          "answer": "Un rapport",
+          "why": "The others are verbs.",
+          "itemId": "un-rapport"
+        },
+        {
+          "id": "b2-u06-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "The river is dangerously high. What will the town do?",
+          "answer": "Prendre des mesures",
+          "options": [
+            "Prendre un café",
+            "Prendre un rapport",
+            "Prendre des mesures"
+          ],
+          "itemId": "une-mesure"
+        },
+        {
+          "id": "b2-u06-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the report say?",
+          "french": "Selon le rapport publié ce matin, l'accident aurait pu être évité.",
+          "answer": "The accident could have been avoided",
+          "options": [
+            "Nobody was hurt",
+            "The report is late",
+            "The accident could have been avoided"
+          ],
+          "itemId": "un-rapport",
+          "audio": "assets/audio/b2/u06/selon_le_rapport_publie_ce_matin_laccident_aurait_pu_etre_evite.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e30",
+          "type": "fillGap",
+          "prompt": "Les résultats ___ publiés demain.",
+          "answer": "seront",
+          "options": [
+            "seront",
+            "sera",
+            "ont"
+          ],
+          "itemId": "sera-fermee"
+        },
+        {
+          "id": "b2-u06-l1-e31",
+          "type": "buildSentence",
+          "english": "This building was built by a woman architect.",
+          "tiles": [
+            "ce",
+            "a",
+            "par",
+            "architecte",
+            "construit",
+            "été",
+            "une",
+            "bâtiment"
+          ],
+          "answer": "Ce bâtiment a été construit par une architecte.",
+          "itemId": "ecrit-par"
+        },
+        {
+          "id": "b2-u06-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les décisions ont été pris hier soir.",
+          "answer": "Les décisions ont été prises hier soir.",
+          "options": [
+            "prendre",
+            "prises",
+            "prise"
+          ],
+          "why": "It agrees with les décisions: prises.",
+          "itemId": "a-ete-prise"
+        },
+        {
+          "id": "b2-u06-l1-e33",
+          "type": "fillGap",
+          "prompt": "Il est ___ d'entrer sans casque.",
+          "answer": "interdit",
+          "options": [
+            "interdit",
+            "interdite",
+            "interdire"
+          ],
+          "itemId": "il-est-interdit-de"
+        },
+        {
+          "id": "b2-u06-l1-e34",
+          "type": "translate",
+          "english": "New measures will be taken.",
+          "answer": "De nouvelles mesures seront prises.",
+          "itemId": "une-mesure"
+        },
+        {
+          "id": "b2-u06-l1-e35",
+          "type": "buildSentence",
+          "english": "We have found several errors in your report. (use nous)",
+          "tiles": [
+            "plusieurs",
+            "votre",
+            "avons",
+            "nous",
+            "dans",
+            "constaté",
+            "erreurs",
+            "rapport"
+          ],
+          "answer": "Nous avons constaté plusieurs erreurs dans votre rapport.",
+          "itemId": "constater"
+        },
+        {
+          "id": "b2-u06-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il s'est fait volé son téléphone.",
+          "answer": "Il s'est fait voler son téléphone.",
+          "options": [
+            "volez",
+            "vole",
+            "voler"
+          ],
+          "why": "After se faire, the verb stays whole: voler. It sounds the same.",
+          "itemId": "se-faire"
+        },
+        {
+          "id": "b2-u06-l1-e37",
+          "type": "fillGap",
+          "prompt": "Le paiement peut être ___ en ligne.",
+          "answer": "effectué",
+          "options": [
+            "effectué",
+            "effectue",
+            "effectuer"
+          ],
+          "itemId": "effectuer"
+        },
+        {
+          "id": "b2-u06-l1-e38",
+          "type": "buildSentence",
+          "english": "Because of the works, the entrance is on the other side.",
+          "tiles": [
+            "des",
+            "l'entrée",
+            "de",
+            "est",
+            "côté",
+            "travaux",
+            "à",
+            "cause",
+            "l'autre"
+          ],
+          "answer": "À cause des travaux, l'entrée est de l'autre côté.",
+          "alsoCorrect": [
+            "L'entrée est de l'autre côté, à cause des travaux."
+          ],
+          "itemId": "les-travaux"
+        },
+        {
+          "id": "b2-u06-l1-e39",
+          "type": "translate",
+          "english": "The bridge will be closed in May.",
+          "answer": "Le pont sera fermé en mai.",
+          "alsoCorrect": [
+            "En mai, le pont sera fermé."
+          ],
+          "itemId": "sera-fermee"
+        },
+        {
+          "id": "b2-u06-l1-e40",
+          "type": "dictation",
+          "answer": "Ce rapport a été écrit par deux chercheuses.",
+          "itemId": "un-rapport",
+          "audio": "assets/audio/b2/u06/ce_rapport_a_ete_ecrit_par_deux_chercheuses.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Aucune décision n'a encore été prise.",
+          "itemId": "a-ete-prise",
+          "audio": "assets/audio/b2/u06/aucune_decision_na_encore_ete_prise.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e42",
+          "type": "sayIt",
+          "english": "Smoking is forbidden. (use il est)",
+          "answer": "Il est interdit de fumer.",
+          "itemId": "il-est-interdit-de"
+        },
+        {
+          "id": "b2-u06-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les réparations seront effectuées lundi.",
+          "itemId": "effectuer",
+          "audio": "assets/audio/b2/u06/les_reparations_seront_effectuees_lundi.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e44",
+          "type": "sayIt",
+          "english": "I had my bag stolen. (use se faire)",
+          "answer": "Je me suis fait voler mon sac.",
+          "itemId": "se-faire"
+        },
+        {
+          "id": "b2-u06-l1-e45",
+          "type": "sayIt",
+          "english": "It's a book written by a nurse.",
+          "answer": "C'est un livre écrit par une infirmière.",
+          "alsoCorrect": [
+            "C'est un livre écrit par un infirmier."
+          ],
+          "itemId": "ecrit-par"
+        },
+        {
+          "id": "b2-u06-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La rue est fermée depuis hier.",
+          "itemId": "sera-fermee",
+          "audio": "assets/audio/b2/u06/la_rue_est_fermee_depuis_hier.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e47",
+          "type": "sayIt",
+          "english": "The works will last two months.",
+          "answer": "Les travaux dureront deux mois.",
+          "alsoCorrect": [
+            "Les travaux vont durer deux mois."
+          ],
+          "itemId": "les-travaux"
+        },
+        {
+          "id": "b2-u06-l1-e48",
+          "type": "sayIt",
+          "english": "Turn this into formal news: \"On a volé un tableau, et la police a fermé le musée.\"",
+          "answer": "Un tableau a été… Le musée…",
+          "itemId": "constater"
+        },
+        {
+          "id": "b2-u06-l1-e49",
+          "type": "dictation",
+          "answer": "Des mesures ont été prises pour réduire le bruit.",
+          "itemId": "une-mesure",
+          "audio": "assets/audio/b2/u06/des_mesures_ont_ete_prises_pour_reduire_le_bruit.mp3"
+        },
+        {
+          "id": "b2-u06-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Elle s'est fait opérer du genou.\" What happened?",
+          "answer": "A doctor operated on her",
+          "options": [
+            "She operated on someone",
+            "She hurt her doctor",
+            "A doctor operated on her"
+          ],
+          "itemId": "se-faire"
+        },
+        {
+          "id": "b2-u06-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "La décision a été prise": "The decision has been made",
+            "La rue sera fermée": "The street will be closed",
+            "Il est interdit de…": "It is forbidden to…",
+            "Se faire voler": "To get robbed",
+            "Une mesure": "A measure",
+            "Constater": "To note, to find",
+            "Effectuer": "To carry out",
+            "Un rapport": "A report"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u06-l2",
+      "title": "From verb to noun",
+      "topic": "Nouns instead of verbs",
+      "outcome": "You can turn an action into a noun, as headlines and reports do.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "louverture",
+          "type": "word",
+          "french": "L'ouverture",
+          "english": "The opening",
+          "pronunciation": "loo-vehr-TEWR",
+          "audio": "assets/audio/b2/u06/louverture.mp3",
+          "note": "From ouvrir. Its opposite is la fermeture.",
+          "exampleFrench": "L'ouverture du parc est prévue en juin.",
+          "exampleEnglish": "The opening of the park is planned for June."
+        },
+        {
+          "id": "une-augmentation",
+          "type": "word",
+          "french": "Une augmentation",
+          "english": "An increase / A pay rise",
+          "pronunciation": "ewn nohg-mahn-ta-SYOHN",
+          "audio": "assets/audio/b2/u06/une_augmentation.mp3",
+          "note": "From augmenter. Words in -tion are feminine.",
+          "exampleFrench": "Elle a demandé une augmentation.",
+          "exampleEnglish": "She asked for a pay rise."
+        },
+        {
+          "id": "le-developpement",
+          "type": "word",
+          "french": "Le développement",
+          "english": "Development",
+          "pronunciation": "luh day-vlop-MAHN",
+          "audio": "assets/audio/b2/u06/le_developpement.mp3",
+          "note": "From développer. Words in -ment are masculine.",
+          "exampleFrench": "Le développement du quartier continue.",
+          "exampleEnglish": "The development of the neighbourhood is continuing."
+        },
+        {
+          "id": "la-suppression",
+          "type": "word",
+          "french": "La suppression",
+          "english": "The removal / The cutting (of jobs)",
+          "pronunciation": "la sew-preh-SYOHN",
+          "audio": "assets/audio/b2/u06/la_suppression.mp3",
+          "note": "From supprimer, which you know.",
+          "exampleFrench": "On annonce la suppression de cent postes.",
+          "exampleEnglish": "A hundred job cuts are announced."
+        },
+        {
+          "id": "un-changement",
+          "type": "word",
+          "french": "Un changement",
+          "english": "A change",
+          "pronunciation": "uhn shahnzh-MAHN",
+          "audio": "assets/audio/b2/u06/un_changement.mp3",
+          "note": "From changer.",
+          "exampleFrench": "Il y a eu un changement de programme.",
+          "exampleEnglish": "There has been a change of plan."
+        },
+        {
+          "id": "la-creation",
+          "type": "word",
+          "french": "La création",
+          "english": "The creation",
+          "pronunciation": "la kray-a-SYOHN",
+          "audio": "assets/audio/b2/u06/la_creation.mp3",
+          "note": "From créer.",
+          "exampleFrench": "La création d'emplois est une priorité.",
+          "exampleEnglish": "Creating jobs is a priority."
+        },
+        {
+          "id": "la-duree",
+          "type": "word",
+          "french": "La durée",
+          "english": "The length (of time)",
+          "pronunciation": "la dew-RAY",
+          "audio": "assets/audio/b2/u06/la_duree.mp3",
+          "note": "From durer. Not la longueur, which is for a road or a dress.",
+          "exampleFrench": "La durée du contrat est d'un an.",
+          "exampleEnglish": "The length of the contract is one year."
+        },
+        {
+          "id": "le-refus",
+          "type": "word",
+          "french": "Le refus",
+          "english": "The refusal",
+          "pronunciation": "luh ruh-FEW",
+          "audio": "assets/audio/b2/u06/le_refus.mp3",
+          "note": "From refuser. The s is silent.",
+          "exampleFrench": "Son refus m'a surpris.",
+          "exampleEnglish": "His refusal surprised me."
+        },
+        {
+          "id": "prevoir",
+          "type": "word",
+          "french": "Prévoir",
+          "english": "To plan / To expect",
+          "verb": "prévoir",
+          "pronunciation": "pray-VWAR",
+          "audio": "assets/audio/b2/u06/prevoir.mp3",
+          "note": "C'est prévu: it's planned. Comme prévu: as planned.",
+          "exampleFrench": "Tout se passe comme prévu.",
+          "exampleEnglish": "Everything is going as planned."
+        },
+        {
+          "id": "le-manque-de",
+          "type": "word",
+          "french": "Le manque de",
+          "english": "The lack of",
+          "pronunciation": "luh MAHNK duh",
+          "audio": "assets/audio/b2/u06/le_manque_de.mp3",
+          "note": "From manquer. Le manque de sommeil, le manque d'argent.",
+          "exampleFrench": "Le manque de place est un problème.",
+          "exampleEnglish": "The lack of space is a problem."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u06-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une mesure": "A measure",
+            "Constater": "To note, to find",
+            "Effectuer": "To carry out",
+            "Les travaux": "Works, roadworks",
+            "Un rapport": "A report",
+            "La croissance": "Growth"
+          }
+        },
+        {
+          "id": "b2-u06-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the sign say?",
+          "french": "Attention, il est interdit de nourrir les pigeons, sous peine d'amende.",
+          "answer": "Don't feed the birds",
+          "options": [
+            "Don't eat here",
+            "Birds are dangerous",
+            "Don't feed the birds"
+          ],
+          "itemId": "il-est-interdit-de",
+          "audio": "assets/audio/b2/u06/attention_il_est_interdit_de_nourrir_les_pigeons_sous_peine_damende.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e3",
+          "type": "fixTheMistake",
+          "wrong": "Une réunion sera organiser jeudi.",
+          "answer": "Une réunion sera organisée jeudi.",
+          "options": [
+            "organisée",
+            "organise",
+            "organisez"
+          ],
+          "why": "In the passive, use the past form, and agree: organisée. It sounds the same.",
+          "itemId": "sera-fermee"
+        },
+        {
+          "id": "b2-u06-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: a headline says \"Ouverture d'un nouvel hôpital\". What is the news?",
+          "answer": "A hospital opens",
+          "options": [
+            "A hospital burns",
+            "A hospital opens",
+            "A hospital closes"
+          ],
+          "itemId": "louverture"
+        },
+        {
+          "id": "b2-u06-l2-e5",
+          "type": "wordCard",
+          "itemId": "louverture"
+        },
+        {
+          "id": "b2-u06-l2-e6",
+          "type": "shadowing",
+          "french": "L'ouverture",
+          "itemId": "louverture",
+          "audio": "assets/audio/b2/u06/louverture.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e7",
+          "type": "wordCard",
+          "itemId": "une-augmentation"
+        },
+        {
+          "id": "b2-u06-l2-e8",
+          "type": "wordCard",
+          "itemId": "le-developpement"
+        },
+        {
+          "id": "b2-u06-l2-e9",
+          "type": "shadowing",
+          "french": "Le développement",
+          "itemId": "le-developpement",
+          "audio": "assets/audio/b2/u06/le_developpement.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e10",
+          "type": "wordCard",
+          "itemId": "la-suppression"
+        },
+        {
+          "id": "b2-u06-l2-e11",
+          "type": "wordCard",
+          "itemId": "un-changement"
+        },
+        {
+          "id": "b2-u06-l2-e12",
+          "type": "shadowing",
+          "french": "Un changement",
+          "itemId": "un-changement",
+          "audio": "assets/audio/b2/u06/un_changement.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e13",
+          "type": "wordCard",
+          "itemId": "la-creation"
+        },
+        {
+          "id": "b2-u06-l2-e14",
+          "type": "wordCard",
+          "itemId": "la-duree"
+        },
+        {
+          "id": "b2-u06-l2-e15",
+          "type": "shadowing",
+          "french": "La durée",
+          "itemId": "la-duree",
+          "audio": "assets/audio/b2/u06/la_duree.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e16",
+          "type": "wordCard",
+          "itemId": "le-refus"
+        },
+        {
+          "id": "b2-u06-l2-e17",
+          "type": "wordCard",
+          "itemId": "prevoir"
+        },
+        {
+          "id": "b2-u06-l2-e18",
+          "type": "shadowing",
+          "french": "Prévoir",
+          "itemId": "prevoir",
+          "audio": "assets/audio/b2/u06/prevoir.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e19",
+          "type": "wordCard",
+          "itemId": "le-manque-de"
+        },
+        {
+          "id": "b2-u06-l2-e20",
+          "type": "listenAndChoose",
+          "prompt": "What did she ask her boss for?",
+          "french": "Ça fait trois ans que je gagne la même chose. J'ai demandé une augmentation.",
+          "answer": "More pay",
+          "options": [
+            "Less work",
+            "More holidays",
+            "More pay"
+          ],
+          "itemId": "une-augmentation",
+          "audio": "assets/audio/b2/u06/ca_fait_trois_ans_que_je_gagne_la_meme_chose_jai_demande_une.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "L'ouverture": "The opening",
+            "La suppression": "The removal",
+            "La durée": "The length of time",
+            "Le refus": "The refusal",
+            "Le manque de": "The lack of"
+          }
+        },
+        {
+          "id": "b2-u06-l2-e22",
+          "type": "multipleChoice",
+          "prompt": "Which noun goes with \"changer\"?",
+          "answer": "Le changement",
+          "options": [
+            "Le changement",
+            "La changeation",
+            "Le changeage"
+          ],
+          "itemId": "un-changement"
+        },
+        {
+          "id": "b2-u06-l2-e23",
+          "type": "listenAndChoose",
+          "prompt": "Did the trip go as they expected?",
+          "french": "Tout s'est passé comme prévu : on est arrivés à dix heures, et le guide nous attendait.",
+          "answer": "Yes",
+          "options": [
+            "Yes",
+            "No",
+            "Only at the end"
+          ],
+          "itemId": "prevoir",
+          "audio": "assets/audio/b2/u06/tout_sest_passe_comme_prevu_on_est_arrives_a_dix_heures_et_le_guide.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e24",
+          "type": "multipleChoice",
+          "prompt": "A headline says \"Suppression de deux lignes de bus\". What will people have?",
+          "answer": "Fewer buses",
+          "options": [
+            "More buses",
+            "New buses",
+            "Fewer buses"
+          ],
+          "itemId": "la-suppression"
+        },
+        {
+          "id": "b2-u06-l2-e25",
+          "type": "match",
+          "prompt": "Match the verb to its noun.",
+          "pairs": {
+            "Créer": "la création",
+            "Refuser": "le refus",
+            "Durer": "la durée",
+            "Développer": "le développement"
+          },
+          "itemId": "la-creation"
+        },
+        {
+          "id": "b2-u06-l2-e26",
+          "type": "listenAndChoose",
+          "prompt": "Why is he tired?",
+          "french": "Le médecin est clair : ce n'est pas une maladie, c'est le manque de sommeil.",
+          "answer": "He doesn't sleep enough",
+          "options": [
+            "He doesn't sleep enough",
+            "He is ill",
+            "He works outside"
+          ],
+          "itemId": "le-manque-de",
+          "audio": "assets/audio/b2/u06/le_medecin_est_clair_ce_nest_pas_une_maladie_cest_le_manque_de_sommeil.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e27",
+          "type": "oddOneOut",
+          "options": [
+            "La durée",
+            "Le refus",
+            "Le développement",
+            "Le changement"
+          ],
+          "answer": "La durée",
+          "why": "The others are masculine.",
+          "itemId": "la-duree"
+        },
+        {
+          "id": "b2-u06-l2-e28",
+          "type": "multipleChoice",
+          "prompt": "The bank wrote \"Nous sommes au regret de…\" and the answer was no. What is it?",
+          "answer": "Un refus",
+          "options": [
+            "Une ouverture",
+            "Un refus",
+            "Une création"
+          ],
+          "itemId": "le-refus"
+        },
+        {
+          "id": "b2-u06-l2-e29",
+          "type": "listenAndChoose",
+          "prompt": "What does the mayor want?",
+          "french": "Pour le développement du tourisme, le maire veut construire un deuxième hôtel.",
+          "answer": "More tourists",
+          "options": [
+            "More tourists",
+            "Fewer tourists",
+            "A museum"
+          ],
+          "itemId": "le-developpement",
+          "audio": "assets/audio/b2/u06/pour_le_developpement_du_tourisme_le_maire_veut_construire_un.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e30",
+          "type": "fillGap",
+          "prompt": "L'___ du magasin est prévue pour neuf heures.",
+          "answer": "ouverture",
+          "options": [
+            "hausse",
+            "augmentation",
+            "ouverture"
+          ],
+          "itemId": "louverture"
+        },
+        {
+          "id": "b2-u06-l2-e31",
+          "type": "buildSentence",
+          "english": "The creation of this park was planned a long time ago.",
+          "tiles": [
+            "ce",
+            "création",
+            "longtemps",
+            "de",
+            "prévue",
+            "la",
+            "était",
+            "depuis",
+            "parc"
+          ],
+          "answer": "La création de ce parc était prévue depuis longtemps.",
+          "itemId": "la-creation"
+        },
+        {
+          "id": "b2-u06-l2-e32",
+          "type": "fixTheMistake",
+          "wrong": "La développement des transports est nécessaire.",
+          "answer": "Le développement des transports est nécessaire.",
+          "options": [
+            "Les",
+            "Le",
+            "Une"
+          ],
+          "why": "Words in -ment are masculine: le développement.",
+          "itemId": "le-developpement"
+        },
+        {
+          "id": "b2-u06-l2-e33",
+          "type": "fillGap",
+          "prompt": "Il y a eu un ___ de dernière minute : le vol part à midi.",
+          "answer": "changement",
+          "options": [
+            "durée",
+            "changement",
+            "ouverture"
+          ],
+          "itemId": "un-changement"
+        },
+        {
+          "id": "b2-u06-l2-e34",
+          "type": "translate",
+          "english": "Everything is going as planned.",
+          "answer": "Tout se passe comme prévu.",
+          "itemId": "prevoir"
+        },
+        {
+          "id": "b2-u06-l2-e35",
+          "type": "buildSentence",
+          "english": "The removal of these posts worries the employees.",
+          "tiles": [
+            "la",
+            "salariés",
+            "les",
+            "ces",
+            "suppression",
+            "postes",
+            "inquiète",
+            "de"
+          ],
+          "answer": "La suppression de ces postes inquiète les salariés.",
+          "itemId": "la-suppression"
+        },
+        {
+          "id": "b2-u06-l2-e36",
+          "type": "fixTheMistake",
+          "wrong": "Le durée du voyage est de six heures.",
+          "answer": "La durée du voyage est de six heures.",
+          "options": [
+            "Un",
+            "Les",
+            "La"
+          ],
+          "why": "Durée is feminine: la durée.",
+          "itemId": "la-duree"
+        },
+        {
+          "id": "b2-u06-l2-e37",
+          "type": "fillGap",
+          "prompt": "Le ___ de médecins est grave dans les campagnes.",
+          "answer": "manque",
+          "options": [
+            "refus",
+            "changement",
+            "manque"
+          ],
+          "itemId": "le-manque-de"
+        },
+        {
+          "id": "b2-u06-l2-e38",
+          "type": "buildSentence",
+          "english": "Their refusal was explained in a short letter.",
+          "tiles": [
+            "dans",
+            "courte",
+            "une",
+            "expliqué",
+            "lettre",
+            "été",
+            "refus",
+            "leur",
+            "a"
+          ],
+          "answer": "Leur refus a été expliqué dans une courte lettre.",
+          "itemId": "le-refus"
+        },
+        {
+          "id": "b2-u06-l2-e39",
+          "type": "translate",
+          "english": "She asked for a pay rise.",
+          "answer": "Elle a demandé une augmentation.",
+          "alsoCorrect": [
+            "Elle a demandé une augmentation de salaire."
+          ],
+          "itemId": "une-augmentation"
+        },
+        {
+          "id": "b2-u06-l2-e40",
+          "type": "dictation",
+          "answer": "L'augmentation des loyers a été constatée partout.",
+          "itemId": "une-augmentation",
+          "audio": "assets/audio/b2/u06/laugmentation_des_loyers_a_ete_constatee_partout.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La création d'emplois dépend de la croissance.",
+          "itemId": "la-creation",
+          "audio": "assets/audio/b2/u06/la_creation_demplois_depend_de_la_croissance.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e42",
+          "type": "sayIt",
+          "english": "The length of the contract is one year.",
+          "answer": "La durée du contrat est d'un an.",
+          "alsoCorrect": [
+            "Le contrat dure un an."
+          ],
+          "itemId": "la-duree"
+        },
+        {
+          "id": "b2-u06-l2-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Malgré le manque de moyens, le projet avance.",
+          "itemId": "le-manque-de",
+          "audio": "assets/audio/b2/u06/malgre_le_manque_de_moyens_le_projet_avance.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e44",
+          "type": "sayIt",
+          "english": "His refusal surprised me.",
+          "answer": "Son refus m'a surpris.",
+          "alsoCorrect": [
+            "Son refus m'a surprise.",
+            "Son refus m'a étonné.",
+            "Son refus m'a étonnée."
+          ],
+          "itemId": "le-refus"
+        },
+        {
+          "id": "b2-u06-l2-e45",
+          "type": "sayIt",
+          "english": "There has been a change of plan. (use programme)",
+          "answer": "Il y a eu un changement de programme.",
+          "itemId": "un-changement"
+        },
+        {
+          "id": "b2-u06-l2-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "L'ouverture est prévue en juin.",
+          "itemId": "louverture",
+          "audio": "assets/audio/b2/u06/louverture_est_prevue_en_juin.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e47",
+          "type": "sayIt",
+          "english": "We are against the removal of this line. (use nous, a bus line)",
+          "answer": "Nous sommes contre la suppression de cette ligne.",
+          "alsoCorrect": [
+            "Nous sommes opposés à la suppression de cette ligne."
+          ],
+          "itemId": "la-suppression"
+        },
+        {
+          "id": "b2-u06-l2-e48",
+          "type": "sayIt",
+          "english": "Give three headlines about your town, using nouns: opening, closing, increase, lack…",
+          "answer": "Ouverture de… Manque de…",
+          "itemId": "le-developpement"
+        },
+        {
+          "id": "b2-u06-l2-e49",
+          "type": "dictation",
+          "answer": "Rien ne s'est passé comme prévu.",
+          "itemId": "prevoir",
+          "audio": "assets/audio/b2/u06/rien_ne_sest_passe_comme_prevu.mp3"
+        },
+        {
+          "id": "b2-u06-l2-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Fermeture exceptionnelle le 14 juillet.\" Is the shop always closed on that date, going by the words?",
+          "answer": "No, it's a special case",
+          "options": [
+            "No, it's a special case",
+            "Yes, always"
+          ],
+          "itemId": "louverture"
+        },
+        {
+          "id": "b2-u06-l2-e51",
+          "type": "speedRound",
+          "pairs": {
+            "L'ouverture": "The opening",
+            "Une augmentation": "An increase",
+            "Le développement": "Development",
+            "La suppression": "The removal",
+            "Un changement": "A change",
+            "La création": "The creation",
+            "Prévoir": "To plan, to expect",
+            "Le manque de": "The lack of"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u06-l3",
+      "title": "With regard to…",
+      "topic": "Formal connectors",
+      "outcome": "You can link ideas the way letters and reports do.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "en-raison-de",
+          "type": "phrase",
+          "french": "En raison de",
+          "english": "Owing to / Because of",
+          "pronunciation": "ahn reh-ZOHN duh",
+          "audio": "assets/audio/b2/u06/en_raison_de.mp3",
+          "note": "The formal à cause de. You hear it in every station.",
+          "exampleFrench": "Fermé en raison de la neige.",
+          "exampleEnglish": "Closed owing to snow."
+        },
+        {
+          "id": "lors-de",
+          "type": "phrase",
+          "french": "Lors de",
+          "english": "During / At the time of",
+          "pronunciation": "LOR duh",
+          "audio": "assets/audio/b2/u06/lors_de.mp3",
+          "note": "For an event with a date: lors de la réunion. Formal.",
+          "exampleFrench": "Je l'ai rencontré lors d'un voyage.",
+          "exampleEnglish": "I met him during a trip."
+        },
+        {
+          "id": "toutefois",
+          "type": "word",
+          "french": "Toutefois",
+          "english": "However",
+          "pronunciation": "toot-FWAH",
+          "audio": "assets/audio/b2/u06/toutefois.mp3",
+          "note": "Like cependant. It can stand after the verb too.",
+          "exampleFrench": "Le projet est bon. Toutefois, il est cher.",
+          "exampleEnglish": "The project is good. However, it is expensive."
+        },
+        {
+          "id": "afin-de",
+          "type": "phrase",
+          "french": "Afin de",
+          "english": "In order to",
+          "pronunciation": "ah-FAN duh",
+          "audio": "assets/audio/b2/u06/afin_de.mp3",
+          "note": "The formal pour, before a verb. With two people: afin que and the subjunctive.",
+          "exampleFrench": "Signez ici afin de confirmer.",
+          "exampleEnglish": "Sign here in order to confirm."
+        },
+        {
+          "id": "en-ce-qui-concerne",
+          "type": "phrase",
+          "french": "En ce qui concerne",
+          "english": "As regards / Concerning",
+          "pronunciation": "ahn suh kee kohn-SEHRN",
+          "audio": "assets/audio/b2/u06/en_ce_qui_concerne.mp3",
+          "note": "Announces the topic. In speech, people say pour or niveau.",
+          "exampleFrench": "En ce qui concerne le prix, rien ne change.",
+          "exampleEnglish": "As regards the price, nothing changes."
+        },
+        {
+          "id": "conformement-a",
+          "type": "phrase",
+          "french": "Conformément à",
+          "english": "In accordance with",
+          "pronunciation": "kohn-for-may-MAHN ah",
+          "audio": "assets/audio/b2/u06/conformement_a.mp3",
+          "note": "With the law, a rule or a contract.",
+          "exampleFrench": "Conformément à la loi, vos données seront effacées.",
+          "exampleEnglish": "In accordance with the law, your data will be deleted."
+        },
+        {
+          "id": "il-convient-de",
+          "type": "phrase",
+          "french": "Il convient de",
+          "english": "It is advisable to",
+          "verb": "convenir",
+          "pronunciation": "eel kohn-VYAN duh",
+          "audio": "assets/audio/b2/u06/il_convient_de.mp3",
+          "note": "A very polite il faut.",
+          "exampleFrench": "Il convient de rester prudent.",
+          "exampleEnglish": "It is advisable to remain cautious."
+        },
+        {
+          "id": "ainsi-que",
+          "type": "phrase",
+          "french": "Ainsi que",
+          "english": "As well as",
+          "pronunciation": "an-SEE kuh",
+          "audio": "assets/audio/b2/u06/ainsi_que.mp3",
+          "note": "Adds one more thing to a list. Ainsi alone means \"thus\".",
+          "exampleFrench": "Apportez une photo ainsi qu'un passeport.",
+          "exampleEnglish": "Bring a photo as well as a passport."
+        },
+        {
+          "id": "dans-les-plus-brefs-delais",
+          "type": "phrase",
+          "french": "Dans les plus brefs délais",
+          "english": "As soon as possible",
+          "pronunciation": "dahn lay plew bref day-LEH",
+          "audio": "assets/audio/b2/u06/dans_les_plus_brefs_delais.mp3",
+          "note": "Formal. Friends say dès que possible, or vite !",
+          "exampleFrench": "Répondez dans les plus brefs délais.",
+          "exampleEnglish": "Reply as soon as possible."
+        },
+        {
+          "id": "etre-tenu-de",
+          "type": "phrase",
+          "french": "Être tenu de",
+          "english": "To be required to",
+          "verb": "être",
+          "pronunciation": "eh-truh tuh-NEW duh",
+          "audio": "assets/audio/b2/u06/etre_tenu_de.mp3",
+          "note": "From tenir. You are held to it.",
+          "exampleFrench": "Vous êtes tenu de répondre.",
+          "exampleEnglish": "You are required to reply."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u06-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "L'ouverture": "The opening",
+            "La suppression": "The removal",
+            "La durée": "The length of time",
+            "Prévoir": "To plan, to expect",
+            "Un changement": "A change",
+            "Le refus": "The refusal"
+          }
+        },
+        {
+          "id": "b2-u06-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "Why is the hospital in trouble?",
+          "french": "Le manque d'infirmières est tel que deux services ont été fermés cet été.",
+          "answer": "Not enough nurses",
+          "options": [
+            "Not enough patients",
+            "Not enough nurses",
+            "Too many visitors"
+          ],
+          "itemId": "le-manque-de",
+          "audio": "assets/audio/b2/u06/le_manque_dinfirmieres_est_tel_que_deux_services_ont_ete_fermes_cet.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e3",
+          "type": "fillGap",
+          "prompt": "La ___ de la formation est de six mois.",
+          "answer": "durée",
+          "options": [
+            "durée",
+            "hausse",
+            "création"
+          ],
+          "itemId": "la-duree"
+        },
+        {
+          "id": "b2-u06-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"En raison d'une grève, ce train est supprimé.\" Why is there no train?",
+          "answer": "There's a strike",
+          "options": [
+            "There's snow",
+            "There's a strike",
+            "It's too late"
+          ],
+          "itemId": "en-raison-de"
+        },
+        {
+          "id": "b2-u06-l3-e5",
+          "type": "wordCard",
+          "itemId": "en-raison-de"
+        },
+        {
+          "id": "b2-u06-l3-e6",
+          "type": "shadowing",
+          "french": "En raison de",
+          "itemId": "en-raison-de",
+          "audio": "assets/audio/b2/u06/en_raison_de.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e7",
+          "type": "wordCard",
+          "itemId": "lors-de"
+        },
+        {
+          "id": "b2-u06-l3-e8",
+          "type": "wordCard",
+          "itemId": "toutefois"
+        },
+        {
+          "id": "b2-u06-l3-e9",
+          "type": "shadowing",
+          "french": "Toutefois",
+          "itemId": "toutefois",
+          "audio": "assets/audio/b2/u06/toutefois.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e10",
+          "type": "wordCard",
+          "itemId": "afin-de"
+        },
+        {
+          "id": "b2-u06-l3-e11",
+          "type": "wordCard",
+          "itemId": "en-ce-qui-concerne"
+        },
+        {
+          "id": "b2-u06-l3-e12",
+          "type": "shadowing",
+          "french": "En ce qui concerne",
+          "itemId": "en-ce-qui-concerne",
+          "audio": "assets/audio/b2/u06/en_ce_qui_concerne.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e13",
+          "type": "wordCard",
+          "itemId": "conformement-a"
+        },
+        {
+          "id": "b2-u06-l3-e14",
+          "type": "wordCard",
+          "itemId": "il-convient-de"
+        },
+        {
+          "id": "b2-u06-l3-e15",
+          "type": "shadowing",
+          "french": "Il convient de",
+          "itemId": "il-convient-de",
+          "audio": "assets/audio/b2/u06/il_convient_de.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e16",
+          "type": "wordCard",
+          "itemId": "ainsi-que"
+        },
+        {
+          "id": "b2-u06-l3-e17",
+          "type": "wordCard",
+          "itemId": "dans-les-plus-brefs-delais"
+        },
+        {
+          "id": "b2-u06-l3-e18",
+          "type": "shadowing",
+          "french": "Dans les plus brefs délais",
+          "itemId": "dans-les-plus-brefs-delais",
+          "audio": "assets/audio/b2/u06/dans_les_plus_brefs_delais.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e19",
+          "type": "wordCard",
+          "itemId": "etre-tenu-de"
+        },
+        {
+          "id": "b2-u06-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "When did they meet?",
+          "french": "Nous nous sommes connus lors d'un stage à Bruxelles, il y a dix ans.",
+          "answer": "During an internship",
+          "options": [
+            "At a wedding",
+            "During an internship",
+            "At school"
+          ],
+          "itemId": "lors-de",
+          "audio": "assets/audio/b2/u06/nous_nous_sommes_connus_lors_dun_stage_a_bruxelles_il_y_a_dix_ans.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "En raison de": "Owing to",
+            "Afin de": "In order to",
+            "Toutefois": "However",
+            "Ainsi que": "As well as",
+            "Il convient de": "It is advisable to"
+          }
+        },
+        {
+          "id": "b2-u06-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "An official letter says \"Vous êtes tenu de déclarer vos revenus.\" Can you choose?",
+          "answer": "No, you must do it",
+          "options": [
+            "No, you must do it",
+            "Yes, if you like"
+          ],
+          "itemId": "etre-tenu-de"
+        },
+        {
+          "id": "b2-u06-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "How fast must you answer?",
+          "french": "Merci de nous renvoyer ce document dans les plus brefs délais.",
+          "answer": "Very quickly",
+          "options": [
+            "Within a year",
+            "Very quickly",
+            "There's no hurry"
+          ],
+          "itemId": "dans-les-plus-brefs-delais",
+          "audio": "assets/audio/b2/u06/merci_de_nous_renvoyer_ce_document_dans_les_plus_brefs_delais.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"En ce qui concerne votre demande…\" What comes next?",
+          "answer": "News about your request",
+          "options": [
+            "News about your request",
+            "The price of coffee",
+            "A new topic"
+          ],
+          "itemId": "en-ce-qui-concerne"
+        },
+        {
+          "id": "b2-u06-l3-e25",
+          "type": "match",
+          "prompt": "Everyday or formal? Match the pairs.",
+          "pairs": {
+            "Mais": "toutefois",
+            "Pour": "afin de",
+            "À cause de": "en raison de",
+            "Il faut": "il convient de",
+            "Pendant": "lors de"
+          },
+          "itemId": "toutefois"
+        },
+        {
+          "id": "b2-u06-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "What will happen to the data?",
+          "french": "Conformément à la loi, vos données seront effacées au bout de trois ans.",
+          "answer": "It will be deleted",
+          "options": [
+            "It will be published",
+            "It will be deleted",
+            "It will be sold"
+          ],
+          "itemId": "conformement-a",
+          "audio": "assets/audio/b2/u06/conformement_a_la_loi_vos_donnees_seront_effacees_au_bout_de_trois_ans.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Toutefois",
+            "Afin de",
+            "Ainsi que",
+            "Il convient de"
+          ],
+          "answer": "Il convient de",
+          "why": "The others link ideas.",
+          "itemId": "il-convient-de"
+        },
+        {
+          "id": "b2-u06-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Apportez votre carte ainsi qu'une photo.\" How many things do you need?",
+          "answer": "Two",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "itemId": "ainsi-que"
+        },
+        {
+          "id": "b2-u06-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why must you sign?",
+          "french": "Veuillez signer en bas de la page afin de confirmer votre inscription.",
+          "answer": "To confirm",
+          "options": [
+            "To confirm",
+            "To pay",
+            "To cancel"
+          ],
+          "itemId": "afin-de",
+          "audio": "assets/audio/b2/u06/veuillez_signer_en_bas_de_la_page_afin_de_confirmer_votre_inscription.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e30",
+          "type": "fillGap",
+          "prompt": "Le vol est annulé en ___ du mauvais temps.",
+          "answer": "raison",
+          "options": [
+            "lors",
+            "raison",
+            "suite"
+          ],
+          "itemId": "en-raison-de"
+        },
+        {
+          "id": "b2-u06-l3-e31",
+          "type": "buildSentence",
+          "english": "During the last meeting, no decision was taken.",
+          "tiles": [
+            "aucune",
+            "de",
+            "réunion",
+            "dernière",
+            "la",
+            "été",
+            "prise",
+            "décision",
+            "n'a",
+            "lors"
+          ],
+          "answer": "Lors de la dernière réunion, aucune décision n'a été prise.",
+          "alsoCorrect": [
+            "Aucune décision n'a été prise lors de la dernière réunion."
+          ],
+          "itemId": "lors-de"
+        },
+        {
+          "id": "b2-u06-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "Conformément du règlement, l'entrée est interdite.",
+          "answer": "Conformément au règlement, l'entrée est interdite.",
+          "options": [
+            "le",
+            "au",
+            "en"
+          ],
+          "why": "Conformément à, and à + le makes au.",
+          "itemId": "conformement-a"
+        },
+        {
+          "id": "b2-u06-l3-e33",
+          "type": "fillGap",
+          "prompt": "Votre dossier est complet. ___, il manque une signature.",
+          "answer": "Toutefois",
+          "options": [
+            "Afin de",
+            "Lors de",
+            "Toutefois"
+          ],
+          "itemId": "toutefois"
+        },
+        {
+          "id": "b2-u06-l3-e34",
+          "type": "translate",
+          "english": "It is advisable to remain cautious.",
+          "answer": "Il convient de rester prudent.",
+          "alsoCorrect": [
+            "Il convient d'être prudent."
+          ],
+          "itemId": "il-convient-de"
+        },
+        {
+          "id": "b2-u06-l3-e35",
+          "type": "buildSentence",
+          "english": "We are writing to you in order to announce a change.",
+          "tiles": [
+            "vous",
+            "un",
+            "changement",
+            "vous",
+            "afin",
+            "écrivons",
+            "nous",
+            "de",
+            "annoncer"
+          ],
+          "answer": "Nous vous écrivons afin de vous annoncer un changement.",
+          "itemId": "afin-de"
+        },
+        {
+          "id": "b2-u06-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Les locataires sont tenu de payer le loyer.",
+          "answer": "Les locataires sont tenus de payer le loyer.",
+          "options": [
+            "tenir",
+            "tenus",
+            "tenue"
+          ],
+          "why": "Several people: tenus, with an s. It sounds the same.",
+          "itemId": "etre-tenu-de"
+        },
+        {
+          "id": "b2-u06-l3-e37",
+          "type": "fillGap",
+          "prompt": "En ce qui ___ les horaires, rien n'est décidé.",
+          "answer": "concerne",
+          "options": [
+            "convient",
+            "constate",
+            "concerne"
+          ],
+          "itemId": "en-ce-qui-concerne"
+        },
+        {
+          "id": "b2-u06-l3-e38",
+          "type": "buildSentence",
+          "english": "Please send us your address as well as your phone number. (formal)",
+          "tiles": [
+            "ainsi",
+            "votre",
+            "nous",
+            "téléphone",
+            "votre",
+            "envoyer",
+            "adresse",
+            "de",
+            "veuillez",
+            "numéro",
+            "que"
+          ],
+          "answer": "Veuillez nous envoyer votre adresse ainsi que votre numéro de téléphone.",
+          "itemId": "ainsi-que"
+        },
+        {
+          "id": "b2-u06-l3-e39",
+          "type": "translate",
+          "english": "Reply as soon as possible. (formal)",
+          "answer": "Répondez dans les plus brefs délais.",
+          "alsoCorrect": [
+            "Veuillez répondre dans les plus brefs délais."
+          ],
+          "itemId": "dans-les-plus-brefs-delais"
+        },
+        {
+          "id": "b2-u06-l3-e40",
+          "type": "dictation",
+          "answer": "Lors de sa visite, le maire a pris des notes.",
+          "itemId": "lors-de",
+          "audio": "assets/audio/b2/u06/lors_de_sa_visite_le_maire_a_pris_des_notes.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En raison des travaux, le bruit sera important.",
+          "itemId": "en-raison-de",
+          "audio": "assets/audio/b2/u06/en_raison_des_travaux_le_bruit_sera_important.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e42",
+          "type": "sayIt",
+          "english": "You are required to reply. (polite)",
+          "answer": "Vous êtes tenu de répondre.",
+          "alsoCorrect": [
+            "Vous êtes tenue de répondre.",
+            "Vous êtes tenus de répondre."
+          ],
+          "itemId": "etre-tenu-de"
+        },
+        {
+          "id": "b2-u06-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "En ce qui concerne les frais, ils sont pris en charge.",
+          "itemId": "en-ce-qui-concerne",
+          "audio": "assets/audio/b2/u06/en_ce_qui_concerne_les_frais_ils_sont_pris_en_charge.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e44",
+          "type": "sayIt",
+          "english": "Closed owing to snow.",
+          "answer": "Fermé en raison de la neige.",
+          "itemId": "en-raison-de"
+        },
+        {
+          "id": "b2-u06-l3-e45",
+          "type": "sayIt",
+          "english": "As soon as possible. (formal)",
+          "answer": "Dans les plus brefs délais.",
+          "itemId": "dans-les-plus-brefs-delais"
+        },
+        {
+          "id": "b2-u06-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Toutefois, il convient de vérifier les chiffres.",
+          "itemId": "il-convient-de",
+          "audio": "assets/audio/b2/u06/toutefois_il_convient_de_verifier_les_chiffres.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e47",
+          "type": "sayIt",
+          "english": "Sign here in order to confirm. (polite)",
+          "answer": "Signez ici afin de confirmer.",
+          "alsoCorrect": [
+            "Veuillez signer ici afin de confirmer."
+          ],
+          "itemId": "afin-de"
+        },
+        {
+          "id": "b2-u06-l3-e48",
+          "type": "sayIt",
+          "english": "Read out a notice for your building: what happens, why, when, and what people should do.",
+          "answer": "En raison de… Il convient de…",
+          "itemId": "conformement-a"
+        },
+        {
+          "id": "b2-u06-l3-e49",
+          "type": "dictation",
+          "answer": "Une carte ainsi qu'une photo sont nécessaires.",
+          "itemId": "ainsi-que",
+          "audio": "assets/audio/b2/u06/une_carte_ainsi_quune_photo_sont_necessaires.mp3"
+        },
+        {
+          "id": "b2-u06-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "Someone says \"En raison de la pluie, on mange dedans\" to their children. How does it sound?",
+          "answer": "Funny, because it's too formal",
+          "options": [
+            "Perfectly normal",
+            "Funny, because it's too formal",
+            "Rude"
+          ],
+          "itemId": "en-raison-de"
+        },
+        {
+          "id": "b2-u06-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "En raison de": "Owing to",
+            "Lors de": "During, at the time of",
+            "Toutefois": "However",
+            "Afin de": "In order to",
+            "En ce qui concerne": "As regards",
+            "Conformément à": "In accordance with",
+            "Il convient de": "It is advisable to",
+            "Être tenu de": "To be required to"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u06-l4",
+      "title": "In plain French",
+      "topic": "Moving between styles",
+      "outcome": "You can say formal things simply, and simple things formally.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "mettre-en-place",
+          "type": "phrase",
+          "french": "Mettre en place",
+          "english": "To set up / To put in place",
+          "verb": "mettre",
+          "pronunciation": "metr ahn PLASS",
+          "audio": "assets/audio/b2/u06/mettre_en_place.mp3",
+          "note": "A system, a rule or a team.",
+          "exampleFrench": "Un nouveau système a été mis en place.",
+          "exampleEnglish": "A new system has been put in place."
+        },
+        {
+          "id": "un-usager",
+          "type": "word",
+          "french": "Un usager",
+          "english": "A user (of a public service)",
+          "pronunciation": "uhn new-za-ZHAY",
+          "audio": "assets/audio/b2/u06/un_usager.mp3",
+          "note": "People who take the bus or go to the library. Online: un utilisateur.",
+          "exampleFrench": "Les usagers sont mécontents.",
+          "exampleEnglish": "Users are unhappy."
+        },
+        {
+          "id": "une-demarche",
+          "type": "word",
+          "french": "Une démarche",
+          "english": "A procedure / A step to take",
+          "pronunciation": "ewn day-MARSH",
+          "audio": "assets/audio/b2/u06/une_demarche.mp3",
+          "note": "Often plural: all the forms and visits you need.",
+          "exampleFrench": "Les démarches sont longues.",
+          "exampleEnglish": "The procedures are long."
+        },
+        {
+          "id": "une-demande",
+          "type": "word",
+          "french": "Une demande",
+          "english": "A request / An application",
+          "pronunciation": "ewn duh-MAHND",
+          "audio": "assets/audio/b2/u06/une_demande.mp3",
+          "note": "A false friend: to demand is exiger.",
+          "exampleFrench": "Votre demande a été acceptée.",
+          "exampleEnglish": "Your request has been accepted."
+        },
+        {
+          "id": "un-formulaire",
+          "type": "word",
+          "french": "Un formulaire",
+          "english": "A form",
+          "pronunciation": "uhn for-mew-LEHR",
+          "audio": "assets/audio/b2/u06/un_formulaire.mp3",
+          "note": "Remplir un formulaire: to fill one in.",
+          "exampleFrench": "Remplissez ce formulaire.",
+          "exampleEnglish": "Fill in this form."
+        },
+        {
+          "id": "en-vigueur",
+          "type": "phrase",
+          "french": "En vigueur",
+          "english": "In force",
+          "pronunciation": "ahn vee-GUHR",
+          "audio": "assets/audio/b2/u06/en_vigueur.mp3",
+          "note": "For a law or a price. Entrer en vigueur: to come into force.",
+          "exampleFrench": "La loi entre en vigueur demain.",
+          "exampleEnglish": "The law comes into force tomorrow."
+        },
+        {
+          "id": "proceder-a",
+          "type": "phrase",
+          "french": "Procéder à",
+          "english": "To proceed with / To carry out",
+          "verb": "procéder",
+          "pronunciation": "pro-say-DAY ah",
+          "audio": "assets/audio/b2/u06/proceder_a.mp3",
+          "note": "Formal, with a noun: procéder au paiement.",
+          "exampleFrench": "Nous allons procéder au vote.",
+          "exampleEnglish": "We will now proceed to the vote."
+        },
+        {
+          "id": "beneficier-de",
+          "type": "phrase",
+          "french": "Bénéficier de",
+          "english": "To benefit from / To be entitled to",
+          "verb": "bénéficier",
+          "pronunciation": "bay-nay-fee-SYAY duh",
+          "audio": "assets/audio/b2/u06/beneficier_de.mp3",
+          "note": "From un bénéfice.",
+          "exampleFrench": "Les étudiants bénéficient d'une réduction.",
+          "exampleEnglish": "Students get a discount."
+        },
+        {
+          "id": "simplifier",
+          "type": "word",
+          "french": "Simplifier",
+          "english": "To simplify",
+          "verb": "simplifier",
+          "pronunciation": "san-plee-FYAY",
+          "audio": "assets/audio/b2/u06/simplifier.mp3",
+          "note": "From simple. The noun: la simplification.",
+          "exampleFrench": "Il faut simplifier les démarches.",
+          "exampleEnglish": "Procedures must be simplified."
+        },
+        {
+          "id": "autrement-dit",
+          "type": "phrase",
+          "french": "Autrement dit",
+          "english": "In other words",
+          "pronunciation": "oh-truh-MAHN DEE",
+          "audio": "assets/audio/b2/u06/autrement_dit.mp3",
+          "note": "Say it again, more simply. Like c'est-à-dire.",
+          "exampleFrench": "Autrement dit, c'est non.",
+          "exampleEnglish": "In other words, it's a no."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u06-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Toutefois": "However",
+            "Lors de": "During, at the time of",
+            "Afin de": "In order to",
+            "Il convient de": "It is advisable to",
+            "Ainsi que": "As well as",
+            "La création": "The creation"
+          }
+        },
+        {
+          "id": "b2-u06-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What must tenants do?",
+          "french": "Conformément au règlement, les locataires sont tenus de nettoyer l'escalier une fois par mois.",
+          "answer": "Clean the stairs",
+          "options": [
+            "Paint the stairs",
+            "Close the stairs",
+            "Clean the stairs"
+          ],
+          "itemId": "etre-tenu-de",
+          "audio": "assets/audio/b2/u06/conformement_au_reglement_les_locataires_sont_tenus_de_nettoyer.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e3",
+          "type": "fixTheMistake",
+          "wrong": "En raison d'un orage, le match a été annuler.",
+          "answer": "En raison d'un orage, le match a été annulé.",
+          "options": [
+            "annulé",
+            "annule",
+            "annulez"
+          ],
+          "why": "In the passive, use the past form: annulé. It sounds the same.",
+          "itemId": "en-raison-de"
+        },
+        {
+          "id": "b2-u06-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Votre candidature n'a pas été retenue. Autrement dit, c'est non.\" What does \"autrement dit\" do?",
+          "answer": "Says it more simply",
+          "options": [
+            "Says goodbye",
+            "Says the opposite",
+            "Says it more simply"
+          ],
+          "itemId": "autrement-dit"
+        },
+        {
+          "id": "b2-u06-l4-e5",
+          "type": "wordCard",
+          "itemId": "mettre-en-place"
+        },
+        {
+          "id": "b2-u06-l4-e6",
+          "type": "shadowing",
+          "french": "Mettre en place",
+          "itemId": "mettre-en-place",
+          "audio": "assets/audio/b2/u06/mettre_en_place.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e7",
+          "type": "wordCard",
+          "itemId": "un-usager"
+        },
+        {
+          "id": "b2-u06-l4-e8",
+          "type": "wordCard",
+          "itemId": "une-demarche"
+        },
+        {
+          "id": "b2-u06-l4-e9",
+          "type": "shadowing",
+          "french": "Une démarche",
+          "itemId": "une-demarche",
+          "audio": "assets/audio/b2/u06/une_demarche.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e10",
+          "type": "wordCard",
+          "itemId": "une-demande"
+        },
+        {
+          "id": "b2-u06-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-formulaire"
+        },
+        {
+          "id": "b2-u06-l4-e12",
+          "type": "shadowing",
+          "french": "Un formulaire",
+          "itemId": "un-formulaire",
+          "audio": "assets/audio/b2/u06/un_formulaire.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e13",
+          "type": "wordCard",
+          "itemId": "en-vigueur"
+        },
+        {
+          "id": "b2-u06-l4-e14",
+          "type": "wordCard",
+          "itemId": "proceder-a"
+        },
+        {
+          "id": "b2-u06-l4-e15",
+          "type": "shadowing",
+          "french": "Procéder à",
+          "itemId": "proceder-a",
+          "audio": "assets/audio/b2/u06/proceder_a.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e16",
+          "type": "wordCard",
+          "itemId": "beneficier-de"
+        },
+        {
+          "id": "b2-u06-l4-e17",
+          "type": "wordCard",
+          "itemId": "simplifier"
+        },
+        {
+          "id": "b2-u06-l4-e18",
+          "type": "shadowing",
+          "french": "Simplifier",
+          "itemId": "simplifier",
+          "audio": "assets/audio/b2/u06/simplifier.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e19",
+          "type": "wordCard",
+          "itemId": "autrement-dit"
+        },
+        {
+          "id": "b2-u06-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What do the bus passengers think?",
+          "french": "Les usagers du bus 12 sont mécontents : il n'y a plus qu'un bus par heure.",
+          "answer": "They're unhappy",
+          "options": [
+            "They don't care",
+            "They're delighted",
+            "They're unhappy"
+          ],
+          "itemId": "un-usager",
+          "audio": "assets/audio/b2/u06/les_usagers_du_bus_12_sont_mecontents_il_ny_a_plus_quun_bus_par_heure.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Mettre en place": "To set up",
+            "Une démarche": "A procedure",
+            "Un formulaire": "A form",
+            "Autrement dit": "In other words",
+            "En vigueur": "In force"
+          }
+        },
+        {
+          "id": "b2-u06-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "You want a new passport. What do you fill in?",
+          "answer": "Un formulaire",
+          "options": [
+            "Une durée",
+            "Un formulaire",
+            "Un usager"
+          ],
+          "itemId": "un-formulaire"
+        },
+        {
+          "id": "b2-u06-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "When does the new price start?",
+          "french": "Le nouveau tarif entre en vigueur le premier janvier.",
+          "answer": "On 1 January",
+          "options": [
+            "On 1 January",
+            "It has already started",
+            "On 1 June"
+          ],
+          "itemId": "en-vigueur",
+          "audio": "assets/audio/b2/u06/le_nouveau_tarif_entre_en_vigueur_le_premier_janvier.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "The mayor says \"Nous allons procéder au vote.\" What happens now?",
+          "answer": "People vote",
+          "options": [
+            "People eat",
+            "People vote",
+            "People leave"
+          ],
+          "itemId": "proceder-a"
+        },
+        {
+          "id": "b2-u06-l4-e25",
+          "type": "match",
+          "prompt": "Formal or simple? Match the pairs.",
+          "pairs": {
+            "Procéder au paiement": "payer",
+            "Mettre en place": "créer",
+            "Bénéficier d'une aide": "recevoir une aide",
+            "Les usagers": "les gens"
+          },
+          "itemId": "mettre-en-place"
+        },
+        {
+          "id": "b2-u06-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What do children get?",
+          "french": "Les enfants de moins de douze ans bénéficient de l'entrée gratuite.",
+          "answer": "Free entry",
+          "options": [
+            "Free entry",
+            "A free meal",
+            "A guide"
+          ],
+          "itemId": "beneficier-de",
+          "audio": "assets/audio/b2/u06/les_enfants_de_moins_de_douze_ans_beneficient_de_lentree_gratuite.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Procéder",
+            "Simplifier",
+            "Bénéficier",
+            "Une demande"
+          ],
+          "answer": "Une demande",
+          "why": "The others are verbs.",
+          "itemId": "simplifier"
+        },
+        {
+          "id": "b2-u06-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Votre demande est en cours de traitement.\" What did you do before?",
+          "answer": "You asked for something",
+          "options": [
+            "You asked for something",
+            "You paid a fine",
+            "You refused something"
+          ],
+          "itemId": "une-demande"
+        },
+        {
+          "id": "b2-u06-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is hard for the newcomers?",
+          "french": "Pour s'installer ici, il y a trop de démarches : trois bureaux, dix papiers, et personne n'explique rien.",
+          "answer": "All the procedures",
+          "options": [
+            "All the procedures",
+            "The food",
+            "The weather"
+          ],
+          "itemId": "une-demarche",
+          "audio": "assets/audio/b2/u06/pour_sinstaller_ici_il_y_a_trop_de_demarches_trois_bureaux_dix.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e30",
+          "type": "fillGap",
+          "prompt": "Votre ___ sera étudiée lors de la prochaine réunion.",
+          "answer": "demande",
+          "options": [
+            "formulaire",
+            "demande",
+            "usager"
+          ],
+          "itemId": "une-demande"
+        },
+        {
+          "id": "b2-u06-l4-e31",
+          "type": "buildSentence",
+          "english": "A new system was set up in order to help users.",
+          "tiles": [
+            "système",
+            "d'aider",
+            "été",
+            "un",
+            "usagers",
+            "en",
+            "les",
+            "a",
+            "afin",
+            "nouveau",
+            "mis",
+            "place"
+          ],
+          "answer": "Un nouveau système a été mis en place afin d'aider les usagers.",
+          "itemId": "mettre-en-place"
+        },
+        {
+          "id": "b2-u06-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Les étudiants bénéficie d'un tarif réduit.",
+          "answer": "Les étudiants bénéficient d'un tarif réduit.",
+          "options": [
+            "bénéficient",
+            "bénéficier",
+            "bénéficies"
+          ],
+          "why": "Several people: ils bénéficient. It sounds the same.",
+          "itemId": "beneficier-de"
+        },
+        {
+          "id": "b2-u06-l4-e33",
+          "type": "fillGap",
+          "prompt": "Cette règle n'est plus en ___.",
+          "answer": "vigueur",
+          "options": [
+            "cours",
+            "vigueur",
+            "place"
+          ],
+          "itemId": "en-vigueur"
+        },
+        {
+          "id": "b2-u06-l4-e34",
+          "type": "translate",
+          "english": "Fill in this form. (polite)",
+          "answer": "Remplissez ce formulaire.",
+          "alsoCorrect": [
+            "Veuillez remplir ce formulaire."
+          ],
+          "itemId": "un-formulaire"
+        },
+        {
+          "id": "b2-u06-l4-e35",
+          "type": "buildSentence",
+          "english": "We must simplify the procedures for elderly people. (use il faut)",
+          "tiles": [
+            "démarches",
+            "simplifier",
+            "âgées",
+            "faut",
+            "personnes",
+            "pour",
+            "les",
+            "les",
+            "il"
+          ],
+          "answer": "Il faut simplifier les démarches pour les personnes âgées.",
+          "itemId": "simplifier"
+        },
+        {
+          "id": "b2-u06-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "Nous avons procéder à plusieurs tests.",
+          "answer": "Nous avons procédé à plusieurs tests.",
+          "options": [
+            "procédez",
+            "procède",
+            "procédé"
+          ],
+          "why": "After avons, use the past form: procédé. It sounds the same.",
+          "itemId": "proceder-a"
+        },
+        {
+          "id": "b2-u06-l4-e37",
+          "type": "fillGap",
+          "prompt": "Le musée est fermé le mardi. ___, revenez demain !",
+          "answer": "Autrement dit",
+          "options": [
+            "Lors de",
+            "En vigueur",
+            "Autrement dit"
+          ],
+          "itemId": "autrement-dit"
+        },
+        {
+          "id": "b2-u06-l4-e38",
+          "type": "buildSentence",
+          "english": "Users are asked to show their ticket. (use être priés de)",
+          "tiles": [
+            "billet",
+            "usagers",
+            "montrer",
+            "leur",
+            "les",
+            "de",
+            "priés",
+            "sont"
+          ],
+          "answer": "Les usagers sont priés de montrer leur billet.",
+          "itemId": "un-usager"
+        },
+        {
+          "id": "b2-u06-l4-e39",
+          "type": "translate",
+          "english": "The procedures are long.",
+          "answer": "Les démarches sont longues.",
+          "itemId": "une-demarche"
+        },
+        {
+          "id": "b2-u06-l4-e40",
+          "type": "dictation",
+          "answer": "Cette aide a été mise en place en 2020.",
+          "itemId": "mettre-en-place",
+          "audio": "assets/audio/b2/u06/cette_aide_a_ete_mise_en_place_en_2020.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Votre demande a été acceptée.",
+          "itemId": "une-demande",
+          "audio": "assets/audio/b2/u06/votre_demande_a_ete_acceptee.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e42",
+          "type": "sayIt",
+          "english": "In other words, it's a no.",
+          "answer": "Autrement dit, c'est non.",
+          "itemId": "autrement-dit"
+        },
+        {
+          "id": "b2-u06-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La loi est entrée en vigueur hier.",
+          "itemId": "en-vigueur",
+          "audio": "assets/audio/b2/u06/la_loi_est_entree_en_vigueur_hier.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e44",
+          "type": "sayIt",
+          "english": "Students get a discount. (use bénéficier)",
+          "answer": "Les étudiants bénéficient d'une réduction.",
+          "itemId": "beneficier-de"
+        },
+        {
+          "id": "b2-u06-l4-e45",
+          "type": "sayIt",
+          "english": "We will now proceed to the vote. (use nous)",
+          "answer": "Nous allons procéder au vote.",
+          "alsoCorrect": [
+            "Nous allons maintenant procéder au vote."
+          ],
+          "itemId": "proceder-a"
+        },
+        {
+          "id": "b2-u06-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tout serait plus facile si on simplifiait les formulaires.",
+          "itemId": "simplifier",
+          "audio": "assets/audio/b2/u06/tout_serait_plus_facile_si_on_simplifiait_les_formulaires.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e47",
+          "type": "sayIt",
+          "english": "Users are unhappy.",
+          "answer": "Les usagers sont mécontents.",
+          "alsoCorrect": [
+            "Les usagers ne sont pas contents."
+          ],
+          "itemId": "un-usager"
+        },
+        {
+          "id": "b2-u06-l4-e48",
+          "type": "sayIt",
+          "english": "Explain simply: \"Il convient de procéder au règlement dans les plus brefs délais.\"",
+          "answer": "Autrement dit, il faut…",
+          "itemId": "une-demarche"
+        },
+        {
+          "id": "b2-u06-l4-e49",
+          "type": "dictation",
+          "answer": "Le formulaire est disponible à l'accueil.",
+          "itemId": "un-formulaire",
+          "audio": "assets/audio/b2/u06/le_formulaire_est_disponible_a_laccueil.mp3"
+        },
+        {
+          "id": "b2-u06-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Faire une demande en mariage\": what is it?",
+          "answer": "To propose",
+          "options": [
+            "To cancel a wedding",
+            "To propose",
+            "To demand a wedding"
+          ],
+          "itemId": "une-demande"
+        },
+        {
+          "id": "b2-u06-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Mettre en place": "To set up",
+            "Un usager": "A user",
+            "Une démarche": "A procedure",
+            "Une demande": "A request",
+            "En vigueur": "In force",
+            "Procéder à": "To carry out",
+            "Bénéficier de": "To benefit from",
+            "Simplifier": "To simplify"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2-u06-l5",
+      "title": "The notice in the hall",
+      "outcome": "You can understand official French and answer in the same style.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b2-u06-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Une mesure": "A measure",
+            "Les travaux": "Works, roadworks",
+            "Un rapport": "A report",
+            "La durée": "The length of time",
+            "Un formulaire": "A form",
+            "Une demande": "A request",
+            "Un usager": "A user",
+            "La suppression": "The removal"
+          }
+        },
+        {
+          "id": "b2-u06-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the notice say?",
+          "french": "En raison de travaux, l'ascenseur sera arrêté du premier mars au trente avril.",
+          "answer": "No lift for two months",
+          "options": [
+            "A new lift tomorrow",
+            "No water",
+            "No lift for two months"
+          ],
+          "itemId": "en-raison-de",
+          "audio": "assets/audio/b2/u06/en_raison_de_travaux_lascenseur_sera_arrete_du_premier_mars_au_trente.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e3",
+          "type": "buildSentence",
+          "english": "This decision was made without the residents. (use habitants)",
+          "tiles": [
+            "été",
+            "prise",
+            "décision",
+            "les",
+            "habitants",
+            "cette",
+            "a",
+            "sans"
+          ],
+          "answer": "Cette décision a été prise sans les habitants.",
+          "itemId": "a-ete-prise"
+        },
+        {
+          "id": "b2-u06-l5-e4",
+          "type": "fixTheMistake",
+          "wrong": "Les travaux seront effectué par une entreprise locale.",
+          "answer": "Les travaux seront effectués par une entreprise locale.",
+          "options": [
+            "effectuer",
+            "effectués",
+            "effectuée"
+          ],
+          "why": "Les travaux: effectués, with an s. It sounds the same.",
+          "itemId": "effectuer"
+        },
+        {
+          "id": "b2-u06-l5-e5",
+          "type": "fillGap",
+          "prompt": "Il ___ de prendre l'escalier, dit l'affiche.",
+          "answer": "convient",
+          "options": [
+            "convient",
+            "concerne",
+            "constate"
+          ],
+          "itemId": "il-convient-de"
+        },
+        {
+          "id": "b2-u06-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "She says \"Conformément au contrat, nous ne pouvons rien faire.\" What is she hiding behind?",
+          "answer": "The contract",
+          "options": [
+            "The contract",
+            "The weather",
+            "Her boss's name"
+          ],
+          "itemId": "conformement-a"
+        },
+        {
+          "id": "b2-u06-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "L'ouverture": "The opening",
+            "La création": "The creation",
+            "Le refus": "The refusal",
+            "Un changement": "A change",
+            "Le développement": "Development",
+            "Une augmentation": "An increase",
+            "Le manque de": "The lack of"
+          }
+        },
+        {
+          "id": "b2-u06-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "When was this decided?",
+          "french": "La décision a été annoncée lors de la réunion de janvier. Vous n'étiez pas là, je crois.",
+          "answer": "At the January meeting",
+          "options": [
+            "By letter",
+            "At the January meeting",
+            "Yesterday"
+          ],
+          "itemId": "lors-de",
+          "audio": "assets/audio/b2/u06/la_decision_a_ete_annoncee_lors_de_la_reunion_de_janvier_vous_netiez.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e9",
+          "type": "fillGap",
+          "prompt": "Nous comprenons vos raisons. ___, une solution est nécessaire.",
+          "answer": "Toutefois",
+          "options": [
+            "Ainsi que",
+            "Toutefois",
+            "Afin de"
+          ],
+          "itemId": "toutefois"
+        },
+        {
+          "id": "b2-u06-l5-e10",
+          "type": "match",
+          "prompt": "Match the everyday sentence to the formal one.",
+          "pairs": {
+            "On va payer": "Nous allons procéder au paiement",
+            "On a vu un problème": "Un problème a été constaté",
+            "Faut répondre vite": "Il convient de répondre dans les plus brefs délais"
+          },
+          "itemId": "proceder-a"
+        },
+        {
+          "id": "b2-u06-l5-e11",
+          "type": "buildSentence",
+          "english": "As regards the elderly, help must be set up.",
+          "tiles": [
+            "ce",
+            "les",
+            "en",
+            "en",
+            "être",
+            "âgées",
+            "personnes",
+            "aide",
+            "qui",
+            "une",
+            "concerne",
+            "mise",
+            "doit",
+            "place"
+          ],
+          "answer": "En ce qui concerne les personnes âgées, une aide doit être mise en place.",
+          "itemId": "en-ce-qui-concerne"
+        },
+        {
+          "id": "b2-u06-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "La dame du cinquième s'est fait opérée du genou.",
+          "answer": "La dame du cinquième s'est fait opérer du genou.",
+          "options": [
+            "opérer",
+            "opère",
+            "opérez"
+          ],
+          "why": "After se faire, the verb stays whole. It sounds the same.",
+          "itemId": "se-faire"
+        },
+        {
+          "id": "b2-u06-l5-e13",
+          "type": "translate",
+          "english": "Everything was planned. (use était)",
+          "answer": "Tout était prévu.",
+          "itemId": "prevoir"
+        },
+        {
+          "id": "b2-u06-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What does Madame Roche offer?",
+          "french": "Les personnes de plus de soixante-dix ans pourront bénéficier d'une aide pour leurs courses.",
+          "answer": "Help with shopping",
+          "options": [
+            "Help with shopping",
+            "A new flat",
+            "Money"
+          ],
+          "itemId": "beneficier-de",
+          "audio": "assets/audio/b2/u06/les_personnes_de_plus_de_soixante_dix_ans_pourront_beneficier_dune.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Autrement dit, personne n'a pensé à eux\", you answer. What are you doing?",
+          "answer": "Saying it plainly",
+          "options": [
+            "Changing the subject",
+            "Saying it plainly",
+            "Agreeing"
+          ],
+          "itemId": "autrement-dit"
+        },
+        {
+          "id": "b2-u06-l5-e16",
+          "type": "fillGap",
+          "prompt": "Le rapport a été écrit ___ un ingénieur.",
+          "answer": "par",
+          "options": [
+            "de",
+            "avec",
+            "par"
+          ],
+          "itemId": "ecrit-par"
+        },
+        {
+          "id": "b2-u06-l5-e17",
+          "type": "buildSentence",
+          "english": "You are required to warn the residents one month before.",
+          "tiles": [
+            "avant",
+            "un",
+            "vous",
+            "tenus",
+            "êtes",
+            "mois",
+            "habitants",
+            "les",
+            "d'avertir"
+          ],
+          "answer": "Vous êtes tenus d'avertir les habitants un mois avant.",
+          "itemId": "etre-tenu-de"
+        },
+        {
+          "id": "b2-u06-l5-e18",
+          "type": "match",
+          "prompt": "Match the verb to its noun.",
+          "pairs": {
+            "Ouvrir": "l'ouverture",
+            "Refuser": "le refus",
+            "Supprimer": "la suppression",
+            "Augmenter": "l'augmentation"
+          },
+          "itemId": "le-refus"
+        },
+        {
+          "id": "b2-u06-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Il est interdire de laisser des vélos ici.",
+          "answer": "Il est interdit de laisser des vélos ici.",
+          "options": [
+            "interdit",
+            "interdits",
+            "interdite"
+          ],
+          "why": "After il est, use the past form: interdit.",
+          "itemId": "il-est-interdit-de"
+        },
+        {
+          "id": "b2-u06-l5-e20",
+          "type": "translate",
+          "english": "A mistake was found in the report. (use constater)",
+          "answer": "Une erreur a été constatée dans le rapport.",
+          "itemId": "constater"
+        },
+        {
+          "id": "b2-u06-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "What will change next time?",
+          "french": "À l'avenir, une réunion sera organisée avant chaque chantier, afin d'écouter tout le monde.",
+          "answer": "A meeting before the works",
+          "options": [
+            "No more works",
+            "A meeting before the works",
+            "Shorter works"
+          ],
+          "itemId": "afin-de",
+          "audio": "assets/audio/b2/u06/a_lavenir_une_reunion_sera_organisee_avant_chaque_chantier_afin.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e22",
+          "type": "match",
+          "prompt": "Match the words that go together.",
+          "pairs": {
+            "Remplir": "un formulaire",
+            "Prendre": "des mesures",
+            "Entrer": "en vigueur",
+            "Simplifier": "les démarches"
+          },
+          "itemId": "en-vigueur"
+        },
+        {
+          "id": "b2-u06-l5-e23",
+          "type": "fillGap",
+          "prompt": "Merci d'indiquer votre nom ainsi ___ votre étage.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "et"
+          ],
+          "itemId": "ainsi-que"
+        },
+        {
+          "id": "b2-u06-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Le manque",
+            "Le refus",
+            "La création",
+            "Le changement"
+          ],
+          "answer": "La création",
+          "why": "The others are masculine.",
+          "itemId": "la-creation"
+        },
+        {
+          "id": "b2-u06-l5-e25",
+          "type": "buildSentence",
+          "english": "An opening is planned on Saturday for the users of the building.",
+          "tiles": [
+            "ouverture",
+            "une",
+            "prévue",
+            "est",
+            "usagers",
+            "pour",
+            "l'immeuble",
+            "les",
+            "de",
+            "samedi"
+          ],
+          "answer": "Une ouverture est prévue samedi pour les usagers de l'immeuble.",
+          "itemId": "louverture"
+        },
+        {
+          "id": "b2-u06-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Nous traiterons votre demande dans les plus brefs délais.\" How soon, she promises?",
+          "answer": "Very soon",
+          "options": [
+            "Very soon",
+            "Never",
+            "Next year"
+          ],
+          "itemId": "dans-les-plus-brefs-delais"
+        },
+        {
+          "id": "b2-u06-l5-e27",
+          "type": "dictation",
+          "answer": "Le manque d'information a été reconnu.",
+          "itemId": "le-manque-de",
+          "audio": "assets/audio/b2/u06/le_manque_dinformation_a_ete_reconnu.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La durée des travaux sera réduite.",
+          "itemId": "la-duree",
+          "audio": "assets/audio/b2/u06/la_duree_des_travaux_sera_reduite.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e29",
+          "type": "sayIt",
+          "english": "New measures will be taken.",
+          "answer": "De nouvelles mesures seront prises.",
+          "itemId": "une-mesure"
+        },
+        {
+          "id": "b2-u06-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un système plus simple sera mis en place.",
+          "itemId": "mettre-en-place",
+          "audio": "assets/audio/b2/u06/un_systeme_plus_simple_sera_mis_en_place.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e31",
+          "type": "sayIt",
+          "english": "Your request has been accepted.",
+          "answer": "Votre demande a été acceptée.",
+          "itemId": "une-demande"
+        },
+        {
+          "id": "b2-u06-l5-e32",
+          "type": "sayIt",
+          "english": "The street will be closed.",
+          "answer": "La rue sera fermée.",
+          "itemId": "sera-fermee"
+        },
+        {
+          "id": "b2-u06-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il faut simplifier ce formulaire.",
+          "itemId": "simplifier",
+          "audio": "assets/audio/b2/u06/il_faut_simplifier_ce_formulaire.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e34",
+          "type": "sayIt",
+          "english": "There has been a change.",
+          "answer": "Il y a eu un changement.",
+          "itemId": "un-changement"
+        },
+        {
+          "id": "b2-u06-l5-e35",
+          "type": "sayIt",
+          "english": "The procedures are too long.",
+          "answer": "Les démarches sont trop longues.",
+          "itemId": "une-demarche"
+        },
+        {
+          "id": "b2-u06-l5-e36",
+          "type": "sayIt",
+          "english": "Leave a formal message for the agency: the problem, the people affected, and your request.",
+          "answer": "Je vous appelle au sujet de… En raison de… Serait-il possible de… ?",
+          "itemId": "un-usager"
+        },
+        {
+          "id": "b2-u06-l5-e37",
+          "type": "dictation",
+          "answer": "Une augmentation des charges est prévue.",
+          "itemId": "une-augmentation",
+          "audio": "assets/audio/b2/u06/une_augmentation_des_charges_est_prevue.mp3"
+        },
+        {
+          "id": "b2-u06-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "Madame Roche ends with \"Bon, entre nous, je vais les appeler tout de suite.\" What changed?",
+          "answer": "She dropped the formal style",
+          "options": [
+            "She hung up",
+            "She dropped the formal style",
+            "She became more formal"
+          ],
+          "itemId": "le-developpement"
+        },
+        {
+          "id": "b2-u06-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "La décision a été prise": "The decision has been made",
+            "Il est interdit de…": "It is forbidden to…",
+            "Se faire voler": "To get robbed",
+            "En raison de": "Owing to",
+            "Lors de": "During, at the time of",
+            "Conformément à": "In accordance with",
+            "Dans les plus brefs délais": "As soon as possible",
+            "Le développement": "Development"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b2-u06-rp",
+    "title": "The notice in the hall",
+    "setting": "The hall of your building. A notice says the lift will be stopped for two months. You call the managing agent.",
+    "aiRole": "Madame Roche, from the agency, who speaks like an official letter",
+    "learnerGoal": "Ask what the notice really means, explain the problem for the older neighbours, and ask for a solution, politely and formally.",
+    "openingLine": "Agence Roche, bonjour. Vous appelez sans doute au sujet de l'affichage dans le hall ?",
+    "targetPhrases": [
+      "En raison de…",
+      "Il a été décidé que…",
+      "Serait-il possible de… ?",
+      "Lors de la réunion, …",
+      "Toutefois, …"
+    ],
+    "maxTurns": 8
+  }
+}

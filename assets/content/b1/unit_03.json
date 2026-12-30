@@ -1,0 +1,3021 @@
+{
+  "id": "b1-u03",
+  "level": "B1",
+  "number": 3,
+  "title": "Media & news",
+  "summary": "Follow the news, say where a story comes from, and repeat what people said.",
+  "goals": [
+    "Talk about how you follow the news",
+    "Understand a short news story",
+    "Repeat what someone said or asked",
+    "Say that you are not sure a story is true",
+    "Talk about social media and its problems"
+  ],
+  "lessons": [
+    {
+      "id": "b1-u03-l1",
+      "title": "In the news",
+      "topic": "Following the news",
+      "outcome": "You can say how you follow the news and what a story is about.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "les-infos",
+          "type": "word",
+          "french": "Les infos",
+          "english": "The news",
+          "pronunciation": "lay zan-FOH",
+          "audio": "assets/audio/b1/u03/les_infos.mp3",
+          "note": "Short for les informations. One piece of news: une info.",
+          "exampleFrench": "Je regarde les infos à vingt heures.",
+          "exampleEnglish": "I watch the news at eight."
+        },
+        {
+          "id": "un-journal",
+          "type": "word",
+          "french": "Un journal",
+          "english": "A newspaper / A news programme",
+          "pronunciation": "uhn zhoor-NAL",
+          "audio": "assets/audio/b1/u03/un_journal.mp3",
+          "note": "Several: des journaux. On TV: le journal de vingt heures.",
+          "exampleFrench": "Mon père lit le journal tous les matins.",
+          "exampleEnglish": "My father reads the paper every morning."
+        },
+        {
+          "id": "un-article",
+          "type": "word",
+          "french": "Un article",
+          "english": "An article",
+          "pronunciation": "uhn nar-TEEKL",
+          "audio": "assets/audio/b1/u03/un_article.mp3",
+          "note": "In a shop, it also means an item.",
+          "exampleFrench": "J'ai lu un article sur Lagos.",
+          "exampleEnglish": "I read an article about Lagos."
+        },
+        {
+          "id": "un-titre",
+          "type": "word",
+          "french": "Un titre",
+          "english": "A headline / A title",
+          "pronunciation": "uhn TEETR",
+          "audio": "assets/audio/b1/u03/un_titre.mp3",
+          "note": "For a newspaper, a book, a film or a song.",
+          "exampleFrench": "Je lis seulement les titres.",
+          "exampleEnglish": "I only read the headlines."
+        },
+        {
+          "id": "une-emission",
+          "type": "word",
+          "french": "Une émission",
+          "english": "A programme / A show",
+          "pronunciation": "ewn ay-mee-SYOHN",
+          "audio": "assets/audio/b1/u03/une_emission.mp3",
+          "note": "On TV or on the radio. Un programme is the whole list for the day.",
+          "exampleFrench": "C'est une émission sur la cuisine.",
+          "exampleEnglish": "It's a show about cooking."
+        },
+        {
+          "id": "un-journaliste",
+          "type": "word",
+          "french": "Un journaliste",
+          "english": "A journalist",
+          "pronunciation": "uhn zhoor-na-LEEST",
+          "audio": "assets/audio/b1/u03/un_journaliste.mp3",
+          "note": "The same word for a woman: une journaliste.",
+          "exampleFrench": "Le journaliste pose des questions.",
+          "exampleEnglish": "The journalist asks questions."
+        },
+        {
+          "id": "en-direct",
+          "type": "phrase",
+          "french": "En direct",
+          "english": "Live",
+          "pronunciation": "ahn dee-REKT",
+          "audio": "assets/audio/b1/u03/en_direct.mp3",
+          "note": "For TV, radio and videos. A concert can also be en live.",
+          "exampleFrench": "Le match est en direct.",
+          "exampleEnglish": "The match is live."
+        },
+        {
+          "id": "etre-au-courant",
+          "type": "phrase",
+          "french": "Je suis au courant",
+          "english": "I know about it / I'm aware",
+          "verb": "être",
+          "pronunciation": "zhuh swee oh koo-RAHN",
+          "audio": "assets/audio/b1/u03/je_suis_au_courant.mp3",
+          "note": "Le courant is the current. If you are in it, you know the latest.",
+          "exampleFrench": "Tu es au courant pour Paul ?",
+          "exampleEnglish": "Have you heard about Paul?"
+        },
+        {
+          "id": "sinformer",
+          "type": "word",
+          "french": "S'informer",
+          "english": "To keep informed",
+          "verb": "s'informer",
+          "pronunciation": "san-for-MAY",
+          "audio": "assets/audio/b1/u03/sinformer.mp3",
+          "note": "The verb behind les infos.",
+          "exampleFrench": "Je m'informe surtout sur mon téléphone.",
+          "exampleEnglish": "I mostly get my news on my phone."
+        },
+        {
+          "id": "un-evenement",
+          "type": "word",
+          "french": "Un événement",
+          "english": "An event",
+          "pronunciation": "uhn nay-ven-MAHN",
+          "audio": "assets/audio/b1/u03/un_evenement.mp3",
+          "note": "Big or small: a match, a wedding, an election.",
+          "exampleFrench": "C'est l'événement de l'année !",
+          "exampleEnglish": "It's the event of the year!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u03-l1-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Puisque": "Since",
+            "Surtout": "Above all",
+            "Même si": "Even if",
+            "Plutôt": "Rather",
+            "Par contre": "However",
+            "J'en doute": "I doubt it"
+          }
+        },
+        {
+          "id": "b1-u03-l1-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does she admit?",
+          "french": "Tu as raison, j'ai changé d'avis.",
+          "answer": "She changed her mind",
+          "options": [
+            "She was right",
+            "She doesn't care",
+            "She changed her mind"
+          ],
+          "itemId": "changer-davis",
+          "audio": "assets/audio/b1/u03/tu_as_raison_jai_change_davis.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e3",
+          "type": "fixTheMistake",
+          "wrong": "C'est à cause des bruit que je dors mal.",
+          "answer": "C'est à cause du bruit que je dors mal.",
+          "options": [
+            "de la",
+            "de",
+            "du"
+          ],
+          "why": "Bruit is masculine: de + le becomes du.",
+          "itemId": "a-cause-de"
+        },
+        {
+          "id": "b1-u03-l1-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Tu es au courant ? Le concert est annulé !\" What does the person ask?",
+          "answer": "If you have heard",
+          "options": [
+            "If you have heard",
+            "If you are free",
+            "If you have a ticket"
+          ],
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l1-e5",
+          "type": "wordCard",
+          "itemId": "les-infos"
+        },
+        {
+          "id": "b1-u03-l1-e6",
+          "type": "shadowing",
+          "french": "Les infos",
+          "itemId": "les-infos",
+          "audio": "assets/audio/b1/u03/les_infos.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e7",
+          "type": "wordCard",
+          "itemId": "un-journal"
+        },
+        {
+          "id": "b1-u03-l1-e8",
+          "type": "wordCard",
+          "itemId": "un-article"
+        },
+        {
+          "id": "b1-u03-l1-e9",
+          "type": "shadowing",
+          "french": "Un article",
+          "itemId": "un-article",
+          "audio": "assets/audio/b1/u03/un_article.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e10",
+          "type": "wordCard",
+          "itemId": "un-titre"
+        },
+        {
+          "id": "b1-u03-l1-e11",
+          "type": "wordCard",
+          "itemId": "une-emission"
+        },
+        {
+          "id": "b1-u03-l1-e12",
+          "type": "shadowing",
+          "french": "Une émission",
+          "itemId": "une-emission",
+          "audio": "assets/audio/b1/u03/une_emission.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e13",
+          "type": "wordCard",
+          "itemId": "un-journaliste"
+        },
+        {
+          "id": "b1-u03-l1-e14",
+          "type": "wordCard",
+          "itemId": "en-direct"
+        },
+        {
+          "id": "b1-u03-l1-e15",
+          "type": "shadowing",
+          "french": "En direct",
+          "itemId": "en-direct",
+          "audio": "assets/audio/b1/u03/en_direct.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e16",
+          "type": "wordCard",
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l1-e17",
+          "type": "wordCard",
+          "itemId": "sinformer"
+        },
+        {
+          "id": "b1-u03-l1-e18",
+          "type": "shadowing",
+          "french": "S'informer",
+          "itemId": "sinformer",
+          "audio": "assets/audio/b1/u03/sinformer.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e19",
+          "type": "wordCard",
+          "itemId": "un-evenement"
+        },
+        {
+          "id": "b1-u03-l1-e20",
+          "type": "listenAndChoose",
+          "prompt": "How does he follow the news?",
+          "french": "Je n'achète plus le journal, j'écoute les infos à la radio.",
+          "answer": "On the radio",
+          "options": [
+            "On the radio",
+            "On TV",
+            "In the paper"
+          ],
+          "itemId": "les-infos",
+          "audio": "assets/audio/b1/u03/je_nachete_plus_le_journal_jecoute_les_infos_a_la_radio.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Un titre": "A headline",
+            "Une émission": "A programme",
+            "Un journaliste": "A journalist",
+            "En direct": "Live",
+            "Je suis au courant": "I know about it"
+          }
+        },
+        {
+          "id": "b1-u03-l1-e22",
+          "type": "multipleChoice",
+          "prompt": "Who writes articles and asks questions?",
+          "answer": "Un journaliste",
+          "options": [
+            "Un voleur",
+            "Un journaliste",
+            "Un voisin"
+          ],
+          "itemId": "un-journaliste"
+        },
+        {
+          "id": "b1-u03-l1-e23",
+          "type": "listenAndChoose",
+          "prompt": "What is the show about?",
+          "french": "C'est une émission sur la santé, tous les mardis soir.",
+          "answer": "Health",
+          "options": [
+            "Sport",
+            "Health",
+            "Cooking"
+          ],
+          "itemId": "une-emission",
+          "audio": "assets/audio/b1/u03/cest_une_emission_sur_la_sante_tous_les_mardis_soir.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e24",
+          "type": "multipleChoice",
+          "prompt": "The match is happening now, and you see it on TV now. How is it?",
+          "answer": "En direct",
+          "options": [
+            "En direct",
+            "En retard",
+            "En général"
+          ],
+          "itemId": "en-direct"
+        },
+        {
+          "id": "b1-u03-l1-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Lire": "un article",
+            "Écouter": "la radio",
+            "Regarder": "une émission",
+            "Poser": "une question"
+          },
+          "itemId": "un-article"
+        },
+        {
+          "id": "b1-u03-l1-e26",
+          "type": "listenAndChoose",
+          "prompt": "How much does she read?",
+          "french": "Franchement, je lis les titres et c'est tout.",
+          "answer": "Only the headlines",
+          "options": [
+            "Nothing",
+            "Whole articles",
+            "Only the headlines"
+          ],
+          "itemId": "un-titre",
+          "audio": "assets/audio/b1/u03/franchement_je_lis_les_titres_et_cest_tout.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Un titre",
+            "S'informer",
+            "Un article",
+            "Un journal"
+          ],
+          "answer": "S'informer",
+          "why": "The others are things you read.",
+          "itemId": "un-journal"
+        },
+        {
+          "id": "b1-u03-l1-e28",
+          "type": "multipleChoice",
+          "prompt": "\"Je m'informe surtout sur Internet.\" What does this person do online?",
+          "answer": "Follow the news",
+          "options": [
+            "Look for a job",
+            "Follow the news",
+            "Buy clothes"
+          ],
+          "itemId": "sinformer"
+        },
+        {
+          "id": "b1-u03-l1-e29",
+          "type": "listenAndChoose",
+          "prompt": "What is happening in Dakar?",
+          "french": "Demain, il y a un grand événement à Dakar : dix mille personnes sont attendues.",
+          "answer": "A big event",
+          "options": [
+            "A big problem",
+            "A strike",
+            "A big event"
+          ],
+          "itemId": "un-evenement",
+          "audio": "assets/audio/b1/u03/demain_il_y_a_un_grand_evenement_a_dakar_dix_mille_personnes_sont.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e30",
+          "type": "fillGap",
+          "prompt": "Tu es au ___ ? Awa se marie !",
+          "answer": "courant",
+          "options": [
+            "courant",
+            "titre",
+            "journal"
+          ],
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l1-e31",
+          "type": "buildSentence",
+          "english": "I read an interesting article in the newspaper.",
+          "tiles": [
+            "dans",
+            "un",
+            "journal",
+            "intéressant",
+            "j'ai",
+            "le",
+            "article",
+            "lu"
+          ],
+          "answer": "J'ai lu un article intéressant dans le journal.",
+          "alsoCorrect": [
+            "Dans le journal, j'ai lu un article intéressant."
+          ],
+          "itemId": "un-article"
+        },
+        {
+          "id": "b1-u03-l1-e32",
+          "type": "fixTheMistake",
+          "wrong": "J'ai lu tous les journals ce matin.",
+          "answer": "J'ai lu tous les journaux ce matin.",
+          "options": [
+            "journaux",
+            "journales",
+            "journal"
+          ],
+          "why": "One journal, several journaux.",
+          "itemId": "un-journal"
+        },
+        {
+          "id": "b1-u03-l1-e33",
+          "type": "fillGap",
+          "prompt": "Le concert passe en ___ à la télé ce soir.",
+          "answer": "direct",
+          "options": [
+            "titre",
+            "infos",
+            "direct"
+          ],
+          "itemId": "en-direct"
+        },
+        {
+          "id": "b1-u03-l1-e34",
+          "type": "translate",
+          "english": "I watch the news every evening.",
+          "answer": "Je regarde les infos tous les soirs.",
+          "alsoCorrect": [
+            "Tous les soirs, je regarde les infos.",
+            "Je regarde les informations tous les soirs."
+          ],
+          "itemId": "les-infos"
+        },
+        {
+          "id": "b1-u03-l1-e35",
+          "type": "buildSentence",
+          "english": "The journalist asked a difficult question.",
+          "tiles": [
+            "posé",
+            "a",
+            "difficile",
+            "journaliste",
+            "question",
+            "une",
+            "le"
+          ],
+          "answer": "Le journaliste a posé une question difficile.",
+          "itemId": "un-journaliste"
+        },
+        {
+          "id": "b1-u03-l1-e36",
+          "type": "fixTheMistake",
+          "wrong": "Je s'informe à la radio.",
+          "answer": "Je m'informe à la radio.",
+          "options": [
+            "t'informe",
+            "m'informe",
+            "me informe"
+          ],
+          "why": "With je, the little word is me, so m'.",
+          "itemId": "sinformer"
+        },
+        {
+          "id": "b1-u03-l1-e37",
+          "type": "fillGap",
+          "prompt": "J'ai vu le ___, mais je n'ai pas lu l'article.",
+          "answer": "titre",
+          "options": [
+            "journaliste",
+            "titre",
+            "direct"
+          ],
+          "itemId": "un-titre"
+        },
+        {
+          "id": "b1-u03-l1-e38",
+          "type": "buildSentence",
+          "english": "It's my favourite programme on the radio.",
+          "tiles": [
+            "préférée",
+            "c'est",
+            "émission",
+            "mon",
+            "la",
+            "radio",
+            "à"
+          ],
+          "answer": "C'est mon émission préférée à la radio.",
+          "itemId": "une-emission"
+        },
+        {
+          "id": "b1-u03-l1-e39",
+          "type": "translate",
+          "english": "It's the event of the year!",
+          "answer": "C'est l'événement de l'année !",
+          "itemId": "un-evenement"
+        },
+        {
+          "id": "b1-u03-l1-e40",
+          "type": "dictation",
+          "answer": "Je suis au courant, j'ai lu le journal.",
+          "itemId": "un-journal",
+          "audio": "assets/audio/b1/u03/je_suis_au_courant_jai_lu_le_journal.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu as écouté les infos ce matin ?",
+          "itemId": "les-infos",
+          "audio": "assets/audio/b1/u03/tu_as_ecoute_les_infos_ce_matin.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e42",
+          "type": "sayIt",
+          "english": "I know about it.",
+          "answer": "Je suis au courant.",
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l1-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une émission en direct.",
+          "itemId": "en-direct",
+          "audio": "assets/audio/b1/u03/cest_une_emission_en_direct.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e44",
+          "type": "sayIt",
+          "english": "I read an article about it. (use là-dessus)",
+          "answer": "J'ai lu un article là-dessus.",
+          "alsoCorrect": [
+            "J'ai lu un article sur ça."
+          ],
+          "itemId": "un-article"
+        },
+        {
+          "id": "b1-u03-l1-e45",
+          "type": "sayIt",
+          "english": "How do you keep informed? (to a friend)",
+          "answer": "Comment tu t'informes ?",
+          "alsoCorrect": [
+            "Tu t'informes comment ?",
+            "Comment est-ce que tu t'informes ?"
+          ],
+          "itemId": "sinformer"
+        },
+        {
+          "id": "b1-u03-l1-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le journaliste parle d'un grand événement.",
+          "itemId": "un-evenement",
+          "audio": "assets/audio/b1/u03/le_journaliste_parle_dun_grand_evenement.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e47",
+          "type": "sayIt",
+          "english": "It's a good programme.",
+          "answer": "C'est une bonne émission.",
+          "itemId": "une-emission"
+        },
+        {
+          "id": "b1-u03-l1-e48",
+          "type": "sayIt",
+          "english": "How do you follow the news: paper, radio, phone? How often?",
+          "answer": "Je m'informe… Je regarde…",
+          "itemId": "les-infos"
+        },
+        {
+          "id": "b1-u03-l1-e49",
+          "type": "dictation",
+          "answer": "Le titre est bizarre.",
+          "itemId": "un-titre",
+          "audio": "assets/audio/b1/u03/le_titre_est_bizarre.mp3"
+        },
+        {
+          "id": "b1-u03-l1-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Tiens-moi au courant !\" What does your friend want?",
+          "answer": "To hear the news from you",
+          "options": [
+            "To hear the news from you",
+            "To be left alone",
+            "To have some electricity"
+          ],
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l1-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Un journaliste": "A journalist",
+            "Un journal": "A newspaper",
+            "Un titre": "A headline",
+            "Une émission": "A programme",
+            "En direct": "Live",
+            "Je suis au courant": "I know about it",
+            "S'informer": "To keep informed",
+            "Un événement": "An event"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-l2",
+      "title": "He says that…",
+      "topic": "Repeating what people say",
+      "outcome": "You can pass on what someone says or asks.",
+      "phaseSizes": [4, 16, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-dit-que",
+          "type": "grammar",
+          "french": "Il dit que…",
+          "english": "He says that…",
+          "verb": "dire",
+          "pronunciation": "eel DEE kuh",
+          "audio": "assets/audio/b1/u03/il_dit_que.mp3",
+          "note": "You can't leave que out. The person changes too: \"J'arrive\" becomes il dit qu'il arrive.",
+          "exampleFrench": "Il dit qu'il est fatigué.",
+          "exampleEnglish": "He says he's tired."
+        },
+        {
+          "id": "elle-demande-si",
+          "type": "grammar",
+          "french": "Elle demande si…",
+          "english": "She asks if…",
+          "verb": "demander",
+          "pronunciation": "el duh-MAHND see",
+          "audio": "assets/audio/b1/u03/elle_demande_si.mp3",
+          "note": "A yes-or-no question becomes si. Before il, it is s'il.",
+          "exampleFrench": "Elle demande si tu viens.",
+          "exampleEnglish": "She's asking if you're coming."
+        },
+        {
+          "id": "il-veut-savoir",
+          "type": "phrase",
+          "french": "Il veut savoir où…",
+          "english": "He wants to know where…",
+          "verb": "vouloir",
+          "pronunciation": "eel vuh sa-VWAR OO",
+          "audio": "assets/audio/b1/u03/il_veut_savoir_ou.mp3",
+          "note": "Keep the question word, and lose est-ce que: où tu habites.",
+          "exampleFrench": "Il veut savoir où tu habites.",
+          "exampleEnglish": "He wants to know where you live."
+        },
+        {
+          "id": "ce-que",
+          "type": "phrase",
+          "french": "Ce que",
+          "english": "What (in the middle of a sentence)",
+          "pronunciation": "SUH kuh",
+          "audio": "assets/audio/b1/u03/ce_que.mp3",
+          "note": "\"Qu'est-ce que tu veux ?\" becomes il demande ce que tu veux.",
+          "exampleFrench": "Je ne sais pas ce que je veux.",
+          "exampleEnglish": "I don't know what I want."
+        },
+        {
+          "id": "repondre",
+          "type": "word",
+          "french": "Répondre",
+          "english": "To answer",
+          "verb": "répondre",
+          "pronunciation": "ray-POHN-druh",
+          "audio": "assets/audio/b1/u03/repondre.mp3",
+          "note": "Répondre à someone: il m'a répondu.",
+          "exampleFrench": "Il n'a pas répondu à ma question.",
+          "exampleEnglish": "He didn't answer my question."
+        },
+        {
+          "id": "annoncer",
+          "type": "word",
+          "french": "Annoncer",
+          "english": "To announce",
+          "verb": "annoncer",
+          "pronunciation": "a-nohn-SAY",
+          "audio": "assets/audio/b1/u03/annoncer.mp3",
+          "note": "For news, good or bad. You know une annonce.",
+          "exampleFrench": "Ils ont annoncé leur mariage.",
+          "exampleEnglish": "They announced their wedding."
+        },
+        {
+          "id": "expliquer-que",
+          "type": "phrase",
+          "french": "Il explique que…",
+          "english": "He explains that…",
+          "verb": "expliquer",
+          "pronunciation": "eel ex-PLEEK kuh",
+          "audio": "assets/audio/b1/u03/il_explique_que.mp3",
+          "note": "Like dire que, with more detail.",
+          "exampleFrench": "Il explique que le train est annulé.",
+          "exampleEnglish": "He explains that the train is cancelled."
+        },
+        {
+          "id": "promettre",
+          "type": "word",
+          "french": "Promettre",
+          "english": "To promise",
+          "verb": "promettre",
+          "pronunciation": "proh-MEH-truh",
+          "audio": "assets/audio/b1/u03/promettre.mp3",
+          "note": "It works like mettre. Promis ! means \"I promise!\"",
+          "exampleFrench": "Il a promis de m'aider.",
+          "exampleEnglish": "He promised to help me."
+        },
+        {
+          "id": "dapres",
+          "type": "phrase",
+          "french": "D'après",
+          "english": "According to",
+          "pronunciation": "da-PREH",
+          "audio": "assets/audio/b1/u03/dapres.mp3",
+          "note": "Like selon. Good for saying who said it.",
+          "exampleFrench": "D'après la météo, il va neiger.",
+          "exampleEnglish": "According to the forecast, it's going to snow."
+        },
+        {
+          "id": "un-message",
+          "type": "word",
+          "french": "Un message",
+          "english": "A message",
+          "pronunciation": "uhn meh-SAZH",
+          "audio": "assets/audio/b1/u03/un_message.mp3",
+          "note": "Texting is envoyer un message.",
+          "exampleFrench": "Il m'a laissé un message.",
+          "exampleEnglish": "He left me a message."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u03-l2-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Les infos": "The news",
+            "En direct": "Live",
+            "Un titre": "A headline",
+            "Un événement": "An event",
+            "Je suis au courant": "I know about it",
+            "Une émission": "A programme"
+          }
+        },
+        {
+          "id": "b1-u03-l2-e2",
+          "type": "listenAndChoose",
+          "prompt": "Where did she read it?",
+          "french": "J'ai lu ça dans un article, ce matin.",
+          "answer": "In an article",
+          "options": [
+            "On a poster",
+            "In a book",
+            "In an article"
+          ],
+          "itemId": "un-article",
+          "audio": "assets/audio/b1/u03/jai_lu_ca_dans_un_article_ce_matin.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e3",
+          "type": "fillGap",
+          "prompt": "Tu es au courant ___ l'accident ?",
+          "answer": "pour",
+          "options": [
+            "que",
+            "si",
+            "pour"
+          ],
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l2-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: Léa: \"J'ai faim !\" You tell your mother what Léa said.",
+          "answer": "Léa dit qu'elle a faim.",
+          "options": [
+            "Léa dit qu'elle a faim.",
+            "Léa demande si j'ai faim.",
+            "Léa dit que j'ai faim."
+          ],
+          "itemId": "il-dit-que"
+        },
+        {
+          "id": "b1-u03-l2-e5",
+          "type": "wordCard",
+          "itemId": "il-dit-que"
+        },
+        {
+          "id": "b1-u03-l2-e6",
+          "type": "shadowing",
+          "french": "Il dit que…",
+          "itemId": "il-dit-que",
+          "audio": "assets/audio/b1/u03/il_dit_que.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e7",
+          "type": "wordCard",
+          "itemId": "elle-demande-si"
+        },
+        {
+          "id": "b1-u03-l2-e8",
+          "type": "shadowing",
+          "french": "Elle demande si…",
+          "itemId": "elle-demande-si",
+          "audio": "assets/audio/b1/u03/elle_demande_si.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e9",
+          "type": "wordCard",
+          "itemId": "il-veut-savoir"
+        },
+        {
+          "id": "b1-u03-l2-e10",
+          "type": "wordCard",
+          "itemId": "ce-que"
+        },
+        {
+          "id": "b1-u03-l2-e11",
+          "type": "shadowing",
+          "french": "Ce que",
+          "itemId": "ce-que",
+          "audio": "assets/audio/b1/u03/ce_que.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e12",
+          "type": "wordCard",
+          "itemId": "repondre"
+        },
+        {
+          "id": "b1-u03-l2-e13",
+          "type": "wordCard",
+          "itemId": "annoncer"
+        },
+        {
+          "id": "b1-u03-l2-e14",
+          "type": "shadowing",
+          "french": "Annoncer",
+          "itemId": "annoncer",
+          "audio": "assets/audio/b1/u03/annoncer.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e15",
+          "type": "wordCard",
+          "itemId": "expliquer-que"
+        },
+        {
+          "id": "b1-u03-l2-e16",
+          "type": "wordCard",
+          "itemId": "promettre"
+        },
+        {
+          "id": "b1-u03-l2-e17",
+          "type": "shadowing",
+          "french": "Promettre",
+          "itemId": "promettre",
+          "audio": "assets/audio/b1/u03/promettre.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e18",
+          "type": "wordCard",
+          "itemId": "dapres"
+        },
+        {
+          "id": "b1-u03-l2-e19",
+          "type": "wordCard",
+          "itemId": "un-message"
+        },
+        {
+          "id": "b1-u03-l2-e20",
+          "type": "shadowing",
+          "french": "Un message",
+          "itemId": "un-message",
+          "audio": "assets/audio/b1/u03/un_message.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e21",
+          "type": "listenAndChoose",
+          "prompt": "What does Paul want to know?",
+          "french": "Paul demande si le magasin est ouvert.",
+          "answer": "If the shop is open",
+          "options": [
+            "What the shop sells",
+            "If the shop is open",
+            "Where the shop is"
+          ],
+          "itemId": "elle-demande-si",
+          "audio": "assets/audio/b1/u03/paul_demande_si_le_magasin_est_ouvert.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e22",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Il dit que…": "He says that…",
+            "Ce que": "What",
+            "Répondre": "To answer",
+            "Promettre": "To promise",
+            "Un message": "A message"
+          }
+        },
+        {
+          "id": "b1-u03-l2-e23",
+          "type": "multipleChoice",
+          "prompt": "\"Tu habites où ?\" Tell a friend what the man wants to know.",
+          "answer": "Il veut savoir où tu habites.",
+          "options": [
+            "Il dit que tu habites.",
+            "Il veut savoir si tu habites.",
+            "Il veut savoir où tu habites."
+          ],
+          "itemId": "il-veut-savoir"
+        },
+        {
+          "id": "b1-u03-l2-e24",
+          "type": "listenAndChoose",
+          "prompt": "What did the president do on TV?",
+          "french": "Le président a annoncé une nouvelle école pour chaque village.",
+          "answer": "Announced new schools",
+          "options": [
+            "Announced new schools",
+            "Closed the schools",
+            "Visited a school"
+          ],
+          "itemId": "annoncer",
+          "audio": "assets/audio/b1/u03/le_president_a_annonce_une_nouvelle_ecole_pour_chaque_village.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e25",
+          "type": "multipleChoice",
+          "prompt": "Your source is the weather forecast. How do you start?",
+          "answer": "D'après la météo, …",
+          "options": [
+            "D'après la météo, …",
+            "Même si la météo, …",
+            "Grâce à la météo, …"
+          ],
+          "itemId": "dapres"
+        },
+        {
+          "id": "b1-u03-l2-e26",
+          "type": "match",
+          "prompt": "Match what was said to how you repeat it.",
+          "pairs": {
+            "« Je suis malade »": "il dit qu'il est malade",
+            "« Tu es malade ? »": "il demande si je suis malade",
+            "« Qu'est-ce que tu as ? »": "il demande ce que j'ai"
+          },
+          "itemId": "ce-que"
+        },
+        {
+          "id": "b1-u03-l2-e27",
+          "type": "listenAndChoose",
+          "prompt": "What did she promise?",
+          "french": "Elle a promis de téléphoner tous les dimanches.",
+          "answer": "To call every Sunday",
+          "options": [
+            "To write every Sunday",
+            "To come every Sunday",
+            "To call every Sunday"
+          ],
+          "itemId": "promettre",
+          "audio": "assets/audio/b1/u03/elle_a_promis_de_telephoner_tous_les_dimanches.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e28",
+          "type": "oddOneOut",
+          "options": [
+            "Annoncer",
+            "Répondre",
+            "Promettre",
+            "Un message"
+          ],
+          "answer": "Un message",
+          "why": "The others are verbs for speaking.",
+          "itemId": "un-message"
+        },
+        {
+          "id": "b1-u03-l2-e29",
+          "type": "multipleChoice",
+          "prompt": "\"Il explique que la route est fermée.\" What do you learn?",
+          "answer": "Why you can't go that way",
+          "options": [
+            "When the road was built",
+            "Why you can't go that way",
+            "Who closed the door"
+          ],
+          "itemId": "expliquer-que"
+        },
+        {
+          "id": "b1-u03-l2-e30",
+          "type": "listenAndChoose",
+          "prompt": "Did he get an answer?",
+          "french": "Je lui ai écrit trois fois, mais elle n'a pas répondu.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "repondre",
+          "audio": "assets/audio/b1/u03/je_lui_ai_ecrit_trois_fois_mais_elle_na_pas_repondu.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e31",
+          "type": "fillGap",
+          "prompt": "Il demande ___ tu as faim.",
+          "answer": "si",
+          "options": [
+            "ce que",
+            "que",
+            "si"
+          ],
+          "itemId": "elle-demande-si"
+        },
+        {
+          "id": "b1-u03-l2-e32",
+          "type": "buildSentence",
+          "english": "He says that he doesn't have time.",
+          "tiles": [
+            "pas",
+            "qu'il",
+            "il",
+            "le",
+            "dit",
+            "temps",
+            "n'a"
+          ],
+          "answer": "Il dit qu'il n'a pas le temps.",
+          "itemId": "il-dit-que"
+        },
+        {
+          "id": "b1-u03-l2-e33",
+          "type": "fixTheMistake",
+          "wrong": "Je ne comprends pas ce qui tu dis.",
+          "answer": "Je ne comprends pas ce que tu dis.",
+          "options": [
+            "que",
+            "quoi",
+            "qui"
+          ],
+          "why": "You say something, so it is ce que.",
+          "itemId": "ce-que"
+        },
+        {
+          "id": "b1-u03-l2-e34",
+          "type": "fillGap",
+          "prompt": "___ le journal, le match est annulé.",
+          "answer": "D'après",
+          "options": [
+            "Ce que",
+            "D'après",
+            "Il dit"
+          ],
+          "itemId": "dapres"
+        },
+        {
+          "id": "b1-u03-l2-e35",
+          "type": "translate",
+          "english": "She didn't answer.",
+          "answer": "Elle n'a pas répondu.",
+          "alsoCorrect": [
+            "Elle a pas répondu."
+          ],
+          "itemId": "repondre"
+        },
+        {
+          "id": "b1-u03-l2-e36",
+          "type": "buildSentence",
+          "english": "They want to know what time you're leaving. (to a friend)",
+          "tiles": [
+            "tu",
+            "à",
+            "pars",
+            "quelle",
+            "heure",
+            "ils",
+            "savoir",
+            "veulent"
+          ],
+          "answer": "Ils veulent savoir à quelle heure tu pars.",
+          "itemId": "il-veut-savoir"
+        },
+        {
+          "id": "b1-u03-l2-e37",
+          "type": "fixTheMistake",
+          "wrong": "Il demande que Léa vient.",
+          "answer": "Il demande si Léa vient.",
+          "options": [
+            "si",
+            "quoi",
+            "ce que"
+          ],
+          "why": "A yes-or-no question becomes si.",
+          "itemId": "elle-demande-si"
+        },
+        {
+          "id": "b1-u03-l2-e38",
+          "type": "fillGap",
+          "prompt": "Il a promis ___ venir demain.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "itemId": "promettre"
+        },
+        {
+          "id": "b1-u03-l2-e39",
+          "type": "buildSentence",
+          "english": "He explained that the shop was closed.",
+          "tiles": [
+            "magasin",
+            "que",
+            "il",
+            "fermé",
+            "était",
+            "le",
+            "expliqué",
+            "a"
+          ],
+          "answer": "Il a expliqué que le magasin était fermé.",
+          "itemId": "expliquer-que"
+        },
+        {
+          "id": "b1-u03-l2-e40",
+          "type": "translate",
+          "english": "I left you a message. (to a friend)",
+          "answer": "Je t'ai laissé un message.",
+          "alsoCorrect": [
+            "Je t'ai envoyé un message."
+          ],
+          "itemId": "un-message"
+        },
+        {
+          "id": "b1-u03-l2-e41",
+          "type": "dictation",
+          "answer": "Ils ont annoncé la nouvelle hier.",
+          "itemId": "annoncer",
+          "audio": "assets/audio/b1/u03/ils_ont_annonce_la_nouvelle_hier.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e42",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Elle demande si tu peux l'aider.",
+          "itemId": "elle-demande-si",
+          "audio": "assets/audio/b1/u03/elle_demande_si_tu_peux_laider.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e43",
+          "type": "sayIt",
+          "english": "He says that he's coming.",
+          "answer": "Il dit qu'il vient.",
+          "alsoCorrect": [
+            "Il dit qu'il arrive."
+          ],
+          "itemId": "il-dit-que"
+        },
+        {
+          "id": "b1-u03-l2-e44",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je ne comprends pas ce que tu dis.",
+          "itemId": "ce-que",
+          "audio": "assets/audio/b1/u03/je_ne_comprends_pas_ce_que_tu_dis.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e45",
+          "type": "sayIt",
+          "english": "He wants to know where you are. (to a friend)",
+          "answer": "Il veut savoir où tu es.",
+          "itemId": "il-veut-savoir"
+        },
+        {
+          "id": "b1-u03-l2-e46",
+          "type": "sayIt",
+          "english": "I promise!",
+          "answer": "Promis !",
+          "alsoCorrect": [
+            "Je promets !",
+            "Je te promets !"
+          ],
+          "itemId": "promettre"
+        },
+        {
+          "id": "b1-u03-l2-e47",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "D'après ma sœur, c'est un bon film.",
+          "itemId": "dapres",
+          "audio": "assets/audio/b1/u03/dapres_ma_soeur_cest_un_bon_film.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e48",
+          "type": "sayIt",
+          "english": "He explains that he's ill.",
+          "answer": "Il explique qu'il est malade.",
+          "itemId": "expliquer-que"
+        },
+        {
+          "id": "b1-u03-l2-e49",
+          "type": "sayIt",
+          "english": "Think of the last message you got. Who was it from, and what does it say or ask?",
+          "answer": "… dit que… et demande si…",
+          "itemId": "un-message"
+        },
+        {
+          "id": "b1-u03-l2-e50",
+          "type": "dictation",
+          "answer": "Il n'a pas répondu à mon message.",
+          "itemId": "repondre",
+          "audio": "assets/audio/b1/u03/il_na_pas_repondu_a_mon_message.mp3"
+        },
+        {
+          "id": "b1-u03-l2-e51",
+          "type": "multipleChoice",
+          "prompt": "\"Tu viens ?\" asks Zoé. How do you tell your brother?",
+          "answer": "Zoé demande si on vient.",
+          "options": [
+            "Zoé dit qu'on vient.",
+            "Zoé promet qu'on vient.",
+            "Zoé demande si on vient."
+          ],
+          "itemId": "elle-demande-si"
+        },
+        {
+          "id": "b1-u03-l2-e52",
+          "type": "speedRound",
+          "pairs": {
+            "Il dit que…": "He says that…",
+            "Elle demande si…": "She asks if…",
+            "Il explique que…": "He explains that…",
+            "Répondre": "To answer",
+            "Annoncer": "To announce",
+            "Promettre": "To promise",
+            "D'après": "According to",
+            "Il veut savoir où…": "He wants to know where…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-l3",
+      "title": "Is it true?",
+      "topic": "True or fake",
+      "outcome": "You can check a story and say how sure it is.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "il-parait-que",
+          "type": "phrase",
+          "french": "Il paraît que…",
+          "english": "I've heard that… / Apparently…",
+          "verb": "paraître",
+          "pronunciation": "eel pa-REH kuh",
+          "audio": "assets/audio/b1/u03/il_parait_que.mp3",
+          "note": "You heard it, but you aren't sure. It only exists with il here.",
+          "exampleFrench": "Il paraît que ce film est nul.",
+          "exampleEnglish": "Apparently this film is terrible."
+        },
+        {
+          "id": "une-source",
+          "type": "word",
+          "french": "Une source",
+          "english": "A source",
+          "pronunciation": "ewn SOORSS",
+          "audio": "assets/audio/b1/u03/une_source.mp3",
+          "note": "Where a story comes from. In nature, it's a spring.",
+          "exampleFrench": "Quelle est la source de cette info ?",
+          "exampleEnglish": "What's the source of this news?"
+        },
+        {
+          "id": "verifier",
+          "type": "word",
+          "french": "Vérifier",
+          "english": "To check",
+          "verb": "vérifier",
+          "pronunciation": "vay-ree-FYAY",
+          "audio": "assets/audio/b1/u03/verifier.mp3",
+          "note": "For a fact, a bill or a ticket.",
+          "exampleFrench": "Vérifie l'adresse avant de partir.",
+          "exampleEnglish": "Check the address before you leave."
+        },
+        {
+          "id": "fiable",
+          "type": "word",
+          "french": "Fiable",
+          "english": "Reliable",
+          "pronunciation": "fee-YABL",
+          "audio": "assets/audio/b1/u03/fiable.mp3",
+          "note": "For a source, a car or a person. The same for masculine and feminine.",
+          "exampleFrench": "Ce site n'est pas fiable.",
+          "exampleEnglish": "This site isn't reliable."
+        },
+        {
+          "id": "une-rumeur",
+          "type": "word",
+          "french": "Une rumeur",
+          "english": "A rumour",
+          "pronunciation": "ewn rew-MUHR",
+          "audio": "assets/audio/b1/u03/une_rumeur.mp3",
+          "note": "Everyone repeats it, and nobody knows where it started.",
+          "exampleFrench": "Ce n'est qu'une rumeur.",
+          "exampleEnglish": "It's only a rumour."
+        },
+        {
+          "id": "mentir",
+          "type": "word",
+          "french": "Mentir",
+          "english": "To lie",
+          "verb": "mentir",
+          "pronunciation": "mahn-TEER",
+          "audio": "assets/audio/b1/u03/mentir.mp3",
+          "note": "Je mens, il ment. A lie is un mensonge. To lie down is s'allonger.",
+          "exampleFrench": "Il a menti à ses parents.",
+          "exampleEnglish": "He lied to his parents."
+        },
+        {
+          "id": "une-fausse-info",
+          "type": "phrase",
+          "french": "Une fausse info",
+          "english": "A piece of fake news",
+          "pronunciation": "ewn fohss an-FOH",
+          "audio": "assets/audio/b1/u03/une_fausse_info.mp3",
+          "note": "People also say une fake news. The official French word is une infox.",
+          "exampleFrench": "C'est une fausse info, ne la partage pas.",
+          "exampleEnglish": "It's fake news, don't share it."
+        },
+        {
+          "id": "je-te-crois",
+          "type": "phrase",
+          "french": "Je te crois",
+          "english": "I believe you",
+          "verb": "croire",
+          "pronunciation": "zhuh tuh KRWAH",
+          "audio": "assets/audio/b1/u03/je_te_crois.mp3",
+          "note": "With a person: te, le, la. To believe in something: croire à.",
+          "exampleFrench": "Je te crois, mais lui, non.",
+          "exampleEnglish": "I believe you, but not him."
+        },
+        {
+          "id": "une-image",
+          "type": "word",
+          "french": "Une image",
+          "english": "A picture",
+          "pronunciation": "ewn nee-MAZH",
+          "audio": "assets/audio/b1/u03/une_image.mp3",
+          "note": "Any picture. Une photo is taken with a camera.",
+          "exampleFrench": "Cette image est fausse.",
+          "exampleEnglish": "This picture is fake."
+        },
+        {
+          "id": "serieusement",
+          "type": "word",
+          "french": "Sérieusement ?",
+          "english": "Seriously?",
+          "pronunciation": "say-ryuhz-MAHN",
+          "audio": "assets/audio/b1/u03/serieusement.mp3",
+          "note": "When you can't believe it. In a sentence, it means \"in a serious way\".",
+          "exampleFrench": "Tu y crois, sérieusement ?",
+          "exampleEnglish": "Do you seriously believe that?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u03-l3-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il dit que…": "He says that…",
+            "Répondre": "To answer",
+            "Promettre": "To promise",
+            "D'après": "According to",
+            "Annoncer": "To announce",
+            "Un message": "A message"
+          }
+        },
+        {
+          "id": "b1-u03-l3-e2",
+          "type": "listenAndChoose",
+          "prompt": "What does the teacher want to know?",
+          "french": "Le professeur demande ce que vous avez compris.",
+          "answer": "What you understood",
+          "options": [
+            "Why you came",
+            "If you understood",
+            "What you understood"
+          ],
+          "itemId": "ce-que",
+          "audio": "assets/audio/b1/u03/le_professeur_demande_ce_que_vous_avez_compris.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e3",
+          "type": "fixTheMistake",
+          "wrong": "Il demande que tu es libre ce soir.",
+          "answer": "Il demande si tu es libre ce soir.",
+          "options": [
+            "si",
+            "quoi",
+            "ce que"
+          ],
+          "why": "A yes-or-no question becomes si.",
+          "itemId": "elle-demande-si"
+        },
+        {
+          "id": "b1-u03-l3-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"Il paraît que Marc a gagné au loto.\" How sure is this person?",
+          "answer": "They heard it, that's all",
+          "options": [
+            "They heard it, that's all",
+            "They're Marc",
+            "They saw it"
+          ],
+          "itemId": "il-parait-que"
+        },
+        {
+          "id": "b1-u03-l3-e5",
+          "type": "wordCard",
+          "itemId": "il-parait-que"
+        },
+        {
+          "id": "b1-u03-l3-e6",
+          "type": "shadowing",
+          "french": "Il paraît que…",
+          "itemId": "il-parait-que",
+          "audio": "assets/audio/b1/u03/il_parait_que.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e7",
+          "type": "wordCard",
+          "itemId": "une-source"
+        },
+        {
+          "id": "b1-u03-l3-e8",
+          "type": "wordCard",
+          "itemId": "verifier"
+        },
+        {
+          "id": "b1-u03-l3-e9",
+          "type": "shadowing",
+          "french": "Vérifier",
+          "itemId": "verifier",
+          "audio": "assets/audio/b1/u03/verifier.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e10",
+          "type": "wordCard",
+          "itemId": "fiable"
+        },
+        {
+          "id": "b1-u03-l3-e11",
+          "type": "wordCard",
+          "itemId": "une-rumeur"
+        },
+        {
+          "id": "b1-u03-l3-e12",
+          "type": "shadowing",
+          "french": "Une rumeur",
+          "itemId": "une-rumeur",
+          "audio": "assets/audio/b1/u03/une_rumeur.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e13",
+          "type": "wordCard",
+          "itemId": "mentir"
+        },
+        {
+          "id": "b1-u03-l3-e14",
+          "type": "wordCard",
+          "itemId": "une-fausse-info"
+        },
+        {
+          "id": "b1-u03-l3-e15",
+          "type": "shadowing",
+          "french": "Une fausse info",
+          "itemId": "une-fausse-info",
+          "audio": "assets/audio/b1/u03/une_fausse_info.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e16",
+          "type": "wordCard",
+          "itemId": "je-te-crois"
+        },
+        {
+          "id": "b1-u03-l3-e17",
+          "type": "wordCard",
+          "itemId": "une-image"
+        },
+        {
+          "id": "b1-u03-l3-e18",
+          "type": "shadowing",
+          "french": "Une image",
+          "itemId": "une-image",
+          "audio": "assets/audio/b1/u03/une_image.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e19",
+          "type": "wordCard",
+          "itemId": "serieusement"
+        },
+        {
+          "id": "b1-u03-l3-e20",
+          "type": "listenAndChoose",
+          "prompt": "What does she think of the site?",
+          "french": "Ce site n'est pas fiable, il publie n'importe quoi.",
+          "answer": "You can't trust it",
+          "options": [
+            "It's too slow",
+            "It's very serious",
+            "You can't trust it"
+          ],
+          "itemId": "fiable",
+          "audio": "assets/audio/b1/u03/ce_site_nest_pas_fiable_il_publie_nimporte_quoi.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Une source": "A source",
+            "Vérifier": "To check",
+            "Une rumeur": "A rumour",
+            "Mentir": "To lie",
+            "Il paraît que…": "Apparently…"
+          }
+        },
+        {
+          "id": "b1-u03-l3-e22",
+          "type": "multipleChoice",
+          "prompt": "You read something surprising. What should you do before you share it?",
+          "answer": "Vérifier la source",
+          "options": [
+            "Vérifier la source",
+            "Changer le titre",
+            "Mentir un peu"
+          ],
+          "itemId": "verifier"
+        },
+        {
+          "id": "b1-u03-l3-e23",
+          "type": "listenAndChoose",
+          "prompt": "Is the picture real?",
+          "french": "Regarde bien les mains : cette image est fausse.",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "une-image",
+          "audio": "assets/audio/b1/u03/regarde_bien_les_mains_cette_image_est_fausse.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e24",
+          "type": "multipleChoice",
+          "prompt": "\"Je te crois.\" What does your friend think?",
+          "answer": "You're telling the truth",
+          "options": [
+            "You're lying",
+            "You're telling the truth",
+            "You're wrong"
+          ],
+          "itemId": "je-te-crois"
+        },
+        {
+          "id": "b1-u03-l3-e25",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Une vraie info": "une fausse info",
+            "Mentir": "dire la vérité",
+            "Fiable": "pas sérieux"
+          },
+          "itemId": "une-fausse-info"
+        },
+        {
+          "id": "b1-u03-l3-e26",
+          "type": "listenAndChoose",
+          "prompt": "How does he react?",
+          "french": "Tu as mangé dix croissants ? Sérieusement ?",
+          "answer": "He's surprised",
+          "options": [
+            "He's angry",
+            "He's hungry too",
+            "He's surprised"
+          ],
+          "itemId": "serieusement",
+          "audio": "assets/audio/b1/u03/tu_as_mange_dix_croissants_serieusement.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Une rumeur",
+            "Une source",
+            "Une image",
+            "Fiable"
+          ],
+          "answer": "Fiable",
+          "why": "The others are things.",
+          "itemId": "une-source"
+        },
+        {
+          "id": "b1-u03-l3-e28",
+          "type": "multipleChoice",
+          "prompt": "Everyone at work says the boss is leaving, but nobody knows who said it first. What is it?",
+          "answer": "Une rumeur",
+          "options": [
+            "Une source",
+            "Une rumeur",
+            "Une émission"
+          ],
+          "itemId": "une-rumeur"
+        },
+        {
+          "id": "b1-u03-l3-e29",
+          "type": "listenAndChoose",
+          "prompt": "Why is the mother angry?",
+          "french": "Il a menti : il n'était pas à l'école, il était au cinéma.",
+          "answer": "He lied",
+          "options": [
+            "He lied",
+            "He was late",
+            "He lost his bag"
+          ],
+          "itemId": "mentir",
+          "audio": "assets/audio/b1/u03/il_a_menti_il_netait_pas_a_lecole_il_etait_au_cinema.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e30",
+          "type": "fillGap",
+          "prompt": "Il ___ que le musée est gratuit le dimanche.",
+          "answer": "paraît",
+          "options": [
+            "paraît",
+            "promet",
+            "vérifie"
+          ],
+          "itemId": "il-parait-que"
+        },
+        {
+          "id": "b1-u03-l3-e31",
+          "type": "buildSentence",
+          "english": "Check the source before you share this article. (to a friend)",
+          "tiles": [
+            "la",
+            "vérifie",
+            "cet",
+            "article",
+            "de",
+            "source",
+            "partager",
+            "avant"
+          ],
+          "answer": "Vérifie la source avant de partager cet article.",
+          "alsoCorrect": [
+            "Avant de partager cet article, vérifie la source."
+          ],
+          "itemId": "une-source"
+        },
+        {
+          "id": "b1-u03-l3-e32",
+          "type": "fixTheMistake",
+          "wrong": "C'est un fausse info.",
+          "answer": "C'est une fausse info.",
+          "options": [
+            "des",
+            "le",
+            "une"
+          ],
+          "why": "Info is feminine, like information: une fausse info.",
+          "itemId": "une-fausse-info"
+        },
+        {
+          "id": "b1-u03-l3-e33",
+          "type": "fillGap",
+          "prompt": "Tu peux lire ce journal, il est ___.",
+          "answer": "fiable",
+          "options": [
+            "faux",
+            "fiable",
+            "vide"
+          ],
+          "itemId": "fiable"
+        },
+        {
+          "id": "b1-u03-l3-e34",
+          "type": "translate",
+          "english": "I believe you. (to a friend)",
+          "answer": "Je te crois.",
+          "itemId": "je-te-crois"
+        },
+        {
+          "id": "b1-u03-l3-e35",
+          "type": "buildSentence",
+          "english": "It's only a rumour, I'm not worried.",
+          "tiles": [
+            "ne",
+            "ce",
+            "suis",
+            "rumeur",
+            "inquiet",
+            "pas",
+            "n'est",
+            "qu'une",
+            "je"
+          ],
+          "answer": "Ce n'est qu'une rumeur, je ne suis pas inquiet.",
+          "itemId": "une-rumeur"
+        },
+        {
+          "id": "b1-u03-l3-e36",
+          "type": "fixTheMistake",
+          "wrong": "Il mens tout le temps.",
+          "answer": "Il ment tout le temps.",
+          "options": [
+            "mentir",
+            "ment",
+            "mentez"
+          ],
+          "why": "With il, it is ment. It sounds the same.",
+          "itemId": "mentir"
+        },
+        {
+          "id": "b1-u03-l3-e37",
+          "type": "fillGap",
+          "prompt": "Avant de partir, je ___ que j'ai mon passeport.",
+          "answer": "vérifie",
+          "options": [
+            "demande",
+            "mens",
+            "vérifie"
+          ],
+          "itemId": "verifier"
+        },
+        {
+          "id": "b1-u03-l3-e38",
+          "type": "buildSentence",
+          "english": "This picture is not from this year.",
+          "tiles": [
+            "cette",
+            "pas",
+            "de",
+            "cette",
+            "image",
+            "n'est",
+            "année"
+          ],
+          "answer": "Cette image n'est pas de cette année.",
+          "itemId": "une-image"
+        },
+        {
+          "id": "b1-u03-l3-e39",
+          "type": "translate",
+          "english": "Seriously?",
+          "answer": "Sérieusement ?",
+          "alsoCorrect": [
+            "Sérieux ?"
+          ],
+          "itemId": "serieusement"
+        },
+        {
+          "id": "b1-u03-l3-e40",
+          "type": "dictation",
+          "answer": "Il paraît que c'est une fausse info.",
+          "itemId": "une-fausse-info",
+          "audio": "assets/audio/b1/u03/il_parait_que_cest_une_fausse_info.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il paraît que le concert est annulé.",
+          "itemId": "il-parait-que",
+          "audio": "assets/audio/b1/u03/il_parait_que_le_concert_est_annule.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e42",
+          "type": "sayIt",
+          "english": "What's the source?",
+          "answer": "Quelle est la source ?",
+          "alsoCorrect": [
+            "C'est quoi, la source ?"
+          ],
+          "itemId": "une-source"
+        },
+        {
+          "id": "b1-u03-l3-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une rumeur, il faut vérifier.",
+          "itemId": "verifier",
+          "audio": "assets/audio/b1/u03/cest_une_rumeur_il_faut_verifier.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e44",
+          "type": "sayIt",
+          "english": "You're lying! (to a friend)",
+          "answer": "Tu mens !",
+          "itemId": "mentir"
+        },
+        {
+          "id": "b1-u03-l3-e45",
+          "type": "sayIt",
+          "english": "It's fake news.",
+          "answer": "C'est une fausse info.",
+          "alsoCorrect": [
+            "C'est une infox."
+          ],
+          "itemId": "une-fausse-info"
+        },
+        {
+          "id": "b1-u03-l3-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je te crois, ta source est fiable.",
+          "itemId": "fiable",
+          "audio": "assets/audio/b1/u03/je_te_crois_ta_source_est_fiable.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e47",
+          "type": "sayIt",
+          "english": "Seriously? I don't believe you. (to a friend)",
+          "answer": "Sérieusement ? Je ne te crois pas.",
+          "alsoCorrect": [
+            "Sérieusement ? Je te crois pas."
+          ],
+          "itemId": "je-te-crois"
+        },
+        {
+          "id": "b1-u03-l3-e48",
+          "type": "sayIt",
+          "english": "Tell a rumour you once heard. Was it true?",
+          "answer": "Il paraît que… Mais en fait…",
+          "itemId": "une-rumeur"
+        },
+        {
+          "id": "b1-u03-l3-e49",
+          "type": "dictation",
+          "answer": "Sérieusement, tu crois cette image ?",
+          "itemId": "serieusement",
+          "audio": "assets/audio/b1/u03/serieusement_tu_crois_cette_image.mp3"
+        },
+        {
+          "id": "b1-u03-l3-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'y a pas de fumée sans feu\", people say about rumours. \"No smoke without…\"?",
+          "answer": "Fire",
+          "options": [
+            "News",
+            "Water",
+            "Fire"
+          ],
+          "itemId": "une-rumeur"
+        },
+        {
+          "id": "b1-u03-l3-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Il paraît que…": "Apparently…",
+            "Vérifier": "To check",
+            "Fiable": "Reliable",
+            "Une rumeur": "A rumour",
+            "Mentir": "To lie",
+            "Une source": "A source",
+            "Une image": "A picture",
+            "Je te crois": "I believe you"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-l4",
+      "title": "Likes and shares",
+      "topic": "Social media",
+      "outcome": "You can talk about social media, and what is good and bad about it.",
+      "phaseSizes": [4, 15, 10, 11, 8, 3],
+      "items": [
+        {
+          "id": "les-reseaux-sociaux",
+          "type": "phrase",
+          "french": "Les réseaux sociaux",
+          "english": "Social media",
+          "pronunciation": "lay ray-ZOH so-SYOH",
+          "audio": "assets/audio/b1/u03/les_reseaux_sociaux.mp3",
+          "note": "Un réseau is a network. No signal on your phone? Pas de réseau.",
+          "exampleFrench": "Je suis peu sur les réseaux sociaux.",
+          "exampleEnglish": "I'm not on social media much."
+        },
+        {
+          "id": "partager",
+          "type": "word",
+          "french": "Partager",
+          "english": "To share",
+          "verb": "partager",
+          "pronunciation": "par-ta-ZHAY",
+          "audio": "assets/audio/b1/u03/partager.mp3",
+          "note": "For a post, and for a cake too.",
+          "exampleFrench": "Elle partage tout avec ses amis.",
+          "exampleEnglish": "She shares everything with her friends."
+        },
+        {
+          "id": "publier",
+          "type": "word",
+          "french": "Publier",
+          "english": "To post / To publish",
+          "verb": "publier",
+          "pronunciation": "pew-blee-YAY",
+          "audio": "assets/audio/b1/u03/publier.mp3",
+          "note": "For a photo online, or for a book. Informally: poster.",
+          "exampleFrench": "Il a publié une photo de nous.",
+          "exampleEnglish": "He posted a photo of us."
+        },
+        {
+          "id": "un-ecran",
+          "type": "word",
+          "french": "Un écran",
+          "english": "A screen",
+          "pronunciation": "uhn nay-KRAHN",
+          "audio": "assets/audio/b1/u03/un_ecran.mp3",
+          "note": "On a phone, a computer or at the cinema.",
+          "exampleFrench": "Les enfants passent trop de temps devant un écran.",
+          "exampleEnglish": "Children spend too much time in front of a screen."
+        },
+        {
+          "id": "un-lien",
+          "type": "word",
+          "french": "Un lien",
+          "english": "A link",
+          "pronunciation": "uhn LYAN",
+          "audio": "assets/audio/b1/u03/un_lien.mp3",
+          "note": "Online, and between people: un lien de famille.",
+          "exampleFrench": "Ne clique pas sur ce lien !",
+          "exampleEnglish": "Don't click on this link!"
+        },
+        {
+          "id": "supprimer",
+          "type": "word",
+          "french": "Supprimer",
+          "english": "To delete",
+          "verb": "supprimer",
+          "pronunciation": "sew-pree-MAY",
+          "audio": "assets/audio/b1/u03/supprimer.mp3",
+          "note": "For a message, a photo or an account.",
+          "exampleFrench": "J'ai supprimé l'application.",
+          "exampleEnglish": "I deleted the app."
+        },
+        {
+          "id": "un-mot-de-passe",
+          "type": "phrase",
+          "french": "Un mot de passe",
+          "english": "A password",
+          "pronunciation": "uhn moh duh PASS",
+          "audio": "assets/audio/b1/u03/un_mot_de_passe.mp3",
+          "note": "Word for word: \"a word to pass\".",
+          "exampleFrench": "J'ai oublié mon mot de passe.",
+          "exampleEnglish": "I've forgotten my password."
+        },
+        {
+          "id": "la-vie-privee",
+          "type": "phrase",
+          "french": "La vie privée",
+          "english": "Private life / Privacy",
+          "pronunciation": "la vee pree-VAY",
+          "audio": "assets/audio/b1/u03/la_vie_privee.mp3",
+          "note": "What belongs to nobody but you.",
+          "exampleFrench": "Il faut protéger sa vie privée.",
+          "exampleEnglish": "You have to protect your privacy."
+        },
+        {
+          "id": "suivre",
+          "type": "word",
+          "french": "Suivre",
+          "english": "To follow",
+          "verb": "suivre",
+          "pronunciation": "SWEE-vruh",
+          "audio": "assets/audio/b1/u03/suivre.mp3",
+          "note": "Je suis, tu suis, il suit. Yes, je suis is also \"I follow\"!",
+          "exampleFrench": "Je suis cette artiste sur Internet.",
+          "exampleEnglish": "I follow this artist online."
+        },
+        {
+          "id": "connu",
+          "type": "word",
+          "french": "Connu",
+          "english": "Well-known",
+          "pronunciation": "ko-NEW",
+          "audio": "assets/audio/b1/u03/connu.mp3",
+          "note": "From connaître. Someone very famous is célèbre.",
+          "exampleFrench": "C'est un acteur très connu.",
+          "exampleEnglish": "He's a very well-known actor."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u03-l4-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Il paraît que…": "Apparently…",
+            "Vérifier": "To check",
+            "Fiable": "Reliable",
+            "Mentir": "To lie",
+            "Une rumeur": "A rumour",
+            "Ce que": "What"
+          }
+        },
+        {
+          "id": "b1-u03-l4-e2",
+          "type": "listenAndChoose",
+          "prompt": "What should you do?",
+          "french": "C'est peut-être faux. Vérifie avant d'envoyer ça à tout le monde.",
+          "answer": "Check it first",
+          "options": [
+            "Send it to everyone",
+            "Check it first",
+            "Delete it at once"
+          ],
+          "itemId": "verifier",
+          "audio": "assets/audio/b1/u03/cest_peut_etre_faux_verifie_avant_denvoyer_ca_a_tout_le_monde.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e3",
+          "type": "fillGap",
+          "prompt": "Je ___ crois, tu ne mens jamais.",
+          "answer": "te",
+          "options": [
+            "toi",
+            "tu",
+            "te"
+          ],
+          "itemId": "je-te-crois"
+        },
+        {
+          "id": "b1-u03-l4-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: the computer asks for \"votre mot de passe\". What do you type?",
+          "answer": "Your password",
+          "options": [
+            "Your town",
+            "Your first name",
+            "Your password"
+          ],
+          "itemId": "un-mot-de-passe"
+        },
+        {
+          "id": "b1-u03-l4-e5",
+          "type": "wordCard",
+          "itemId": "les-reseaux-sociaux"
+        },
+        {
+          "id": "b1-u03-l4-e6",
+          "type": "shadowing",
+          "french": "Les réseaux sociaux",
+          "itemId": "les-reseaux-sociaux",
+          "audio": "assets/audio/b1/u03/les_reseaux_sociaux.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e7",
+          "type": "wordCard",
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u03-l4-e8",
+          "type": "wordCard",
+          "itemId": "publier"
+        },
+        {
+          "id": "b1-u03-l4-e9",
+          "type": "shadowing",
+          "french": "Publier",
+          "itemId": "publier",
+          "audio": "assets/audio/b1/u03/publier.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e10",
+          "type": "wordCard",
+          "itemId": "un-ecran"
+        },
+        {
+          "id": "b1-u03-l4-e11",
+          "type": "wordCard",
+          "itemId": "un-lien"
+        },
+        {
+          "id": "b1-u03-l4-e12",
+          "type": "shadowing",
+          "french": "Un lien",
+          "itemId": "un-lien",
+          "audio": "assets/audio/b1/u03/un_lien.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e13",
+          "type": "wordCard",
+          "itemId": "supprimer"
+        },
+        {
+          "id": "b1-u03-l4-e14",
+          "type": "wordCard",
+          "itemId": "un-mot-de-passe"
+        },
+        {
+          "id": "b1-u03-l4-e15",
+          "type": "shadowing",
+          "french": "Un mot de passe",
+          "itemId": "un-mot-de-passe",
+          "audio": "assets/audio/b1/u03/un_mot_de_passe.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e16",
+          "type": "wordCard",
+          "itemId": "la-vie-privee"
+        },
+        {
+          "id": "b1-u03-l4-e17",
+          "type": "wordCard",
+          "itemId": "suivre"
+        },
+        {
+          "id": "b1-u03-l4-e18",
+          "type": "shadowing",
+          "french": "Suivre",
+          "itemId": "suivre",
+          "audio": "assets/audio/b1/u03/suivre.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e19",
+          "type": "wordCard",
+          "itemId": "connu"
+        },
+        {
+          "id": "b1-u03-l4-e20",
+          "type": "listenAndChoose",
+          "prompt": "What is her problem?",
+          "french": "Je passe trois heures par jour devant un écran, c'est trop.",
+          "answer": "Too much screen time",
+          "options": [
+            "Too much screen time",
+            "Too little sleep",
+            "A broken phone"
+          ],
+          "itemId": "un-ecran",
+          "audio": "assets/audio/b1/u03/je_passe_trois_heures_par_jour_devant_un_ecran_cest_trop.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e21",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Partager": "To share",
+            "Publier": "To post",
+            "Supprimer": "To delete",
+            "Un lien": "A link",
+            "Un mot de passe": "A password"
+          }
+        },
+        {
+          "id": "b1-u03-l4-e22",
+          "type": "multipleChoice",
+          "prompt": "A photo of you is online, and you hate it. What do you ask your friend?",
+          "answer": "Tu peux la supprimer ?",
+          "options": [
+            "Tu peux la suivre ?",
+            "Tu peux la supprimer ?",
+            "Tu peux la partager ?"
+          ],
+          "itemId": "supprimer"
+        },
+        {
+          "id": "b1-u03-l4-e23",
+          "type": "listenAndChoose",
+          "prompt": "Why isn't he on social media?",
+          "french": "Je n'aime pas les réseaux sociaux, je préfère protéger ma vie privée.",
+          "answer": "For his privacy",
+          "options": [
+            "For his privacy",
+            "For his work",
+            "For the price"
+          ],
+          "itemId": "la-vie-privee",
+          "audio": "assets/audio/b1/u03/je_naime_pas_les_reseaux_sociaux_je_prefere_proteger_ma_vie_privee.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e24",
+          "type": "multipleChoice",
+          "prompt": "A singer has ten million fans. What is she?",
+          "answer": "Très connue",
+          "options": [
+            "Très connue",
+            "Très seule",
+            "Très prudente"
+          ],
+          "itemId": "connu"
+        },
+        {
+          "id": "b1-u03-l4-e25",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "Cliquer": "sur un lien",
+            "Publier": "une photo",
+            "Suivre": "un artiste",
+            "Oublier": "son mot de passe"
+          },
+          "itemId": "suivre"
+        },
+        {
+          "id": "b1-u03-l4-e26",
+          "type": "listenAndChoose",
+          "prompt": "What did his cousin do?",
+          "french": "Mon cousin a publié une photo de moi quand j'étais bébé !",
+          "answer": "Posted a baby photo",
+          "options": [
+            "Took a photo",
+            "Deleted a photo",
+            "Posted a baby photo"
+          ],
+          "itemId": "publier",
+          "audio": "assets/audio/b1/u03/mon_cousin_a_publie_une_photo_de_moi_quand_jetais_bebe.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e27",
+          "type": "oddOneOut",
+          "options": [
+            "Partager",
+            "La vie privée",
+            "Supprimer",
+            "Publier"
+          ],
+          "answer": "La vie privée",
+          "why": "The others are things you do online.",
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u03-l4-e28",
+          "type": "multipleChoice",
+          "prompt": "You get a strange message: \"Clique ici, tu as gagné !\" What is the wise thing to do?",
+          "answer": "Ne pas ouvrir le lien",
+          "options": [
+            "Partager le lien",
+            "Donner ton mot de passe",
+            "Ne pas ouvrir le lien"
+          ],
+          "itemId": "un-lien"
+        },
+        {
+          "id": "b1-u03-l4-e29",
+          "type": "listenAndChoose",
+          "prompt": "Where did they meet?",
+          "french": "On s'est rencontrés sur les réseaux sociaux.",
+          "answer": "Online",
+          "options": [
+            "Online",
+            "At work",
+            "At a party"
+          ],
+          "itemId": "les-reseaux-sociaux",
+          "audio": "assets/audio/b1/u03/on_sest_rencontres_sur_les_reseaux_sociaux.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e30",
+          "type": "fillGap",
+          "prompt": "J'ai changé mon mot de ___.",
+          "answer": "passe",
+          "options": [
+            "lien",
+            "passé",
+            "passe"
+          ],
+          "itemId": "un-mot-de-passe"
+        },
+        {
+          "id": "b1-u03-l4-e31",
+          "type": "buildSentence",
+          "english": "She shares too many photos on social media.",
+          "tiles": [
+            "photos",
+            "les",
+            "de",
+            "elle",
+            "partage",
+            "sociaux",
+            "réseaux",
+            "trop",
+            "sur"
+          ],
+          "answer": "Elle partage trop de photos sur les réseaux sociaux.",
+          "itemId": "les-reseaux-sociaux"
+        },
+        {
+          "id": "b1-u03-l4-e32",
+          "type": "fixTheMistake",
+          "wrong": "Il suis beaucoup de journalistes.",
+          "answer": "Il suit beaucoup de journalistes.",
+          "options": [
+            "suivre",
+            "suivez",
+            "suit"
+          ],
+          "why": "With il, it is suit.",
+          "itemId": "suivre"
+        },
+        {
+          "id": "b1-u03-l4-e33",
+          "type": "fillGap",
+          "prompt": "J'ai ___ tous mes vieux messages : il n'y a plus rien.",
+          "answer": "supprimé",
+          "options": [
+            "supprimé",
+            "partagé",
+            "publié"
+          ],
+          "itemId": "supprimer"
+        },
+        {
+          "id": "b1-u03-l4-e34",
+          "type": "translate",
+          "english": "I'm sending you the link. (to a friend)",
+          "answer": "Je t'envoie le lien.",
+          "itemId": "un-lien"
+        },
+        {
+          "id": "b1-u03-l4-e35",
+          "type": "buildSentence",
+          "english": "Privacy is important, even on the internet.",
+          "tiles": [
+            "privée",
+            "même",
+            "sur",
+            "la",
+            "est",
+            "importante",
+            "Internet",
+            "vie"
+          ],
+          "answer": "La vie privée est importante, même sur Internet.",
+          "alsoCorrect": [
+            "Même sur Internet, la vie privée est importante."
+          ],
+          "itemId": "la-vie-privee"
+        },
+        {
+          "id": "b1-u03-l4-e36",
+          "type": "fixTheMistake",
+          "wrong": "C'est une chanteuse très connu.",
+          "answer": "C'est une chanteuse très connue.",
+          "options": [
+            "connaît",
+            "connue",
+            "connus"
+          ],
+          "why": "A woman, so add an e: connue.",
+          "itemId": "connu"
+        },
+        {
+          "id": "b1-u03-l4-e37",
+          "type": "fillGap",
+          "prompt": "Ferme l'ordinateur, tu as mal aux yeux à cause de l'___.",
+          "answer": "écran",
+          "options": [
+            "article",
+            "image",
+            "écran"
+          ],
+          "itemId": "un-ecran"
+        },
+        {
+          "id": "b1-u03-l4-e38",
+          "type": "buildSentence",
+          "english": "Can you share this article with your friends? (to a friend)",
+          "tiles": [
+            "peux",
+            "cet",
+            "article",
+            "tu",
+            "amis",
+            "partager",
+            "tes",
+            "avec"
+          ],
+          "answer": "Tu peux partager cet article avec tes amis ?",
+          "alsoCorrect": [
+            "Tu peux partager avec tes amis cet article ?"
+          ],
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u03-l4-e39",
+          "type": "translate",
+          "english": "He posted a photo.",
+          "answer": "Il a publié une photo.",
+          "alsoCorrect": [
+            "Il a posté une photo."
+          ],
+          "itemId": "publier"
+        },
+        {
+          "id": "b1-u03-l4-e40",
+          "type": "dictation",
+          "answer": "Elle est connue sur les réseaux sociaux.",
+          "itemId": "connu",
+          "audio": "assets/audio/b1/u03/elle_est_connue_sur_les_reseaux_sociaux.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e41",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je passe trop de temps sur les réseaux sociaux.",
+          "itemId": "les-reseaux-sociaux",
+          "audio": "assets/audio/b1/u03/je_passe_trop_de_temps_sur_les_reseaux_sociaux.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e42",
+          "type": "sayIt",
+          "english": "I forgot my password.",
+          "answer": "J'ai oublié mon mot de passe.",
+          "itemId": "un-mot-de-passe"
+        },
+        {
+          "id": "b1-u03-l4-e43",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ne clique pas sur ce lien !",
+          "itemId": "un-lien",
+          "audio": "assets/audio/b1/u03/ne_clique_pas_sur_ce_lien.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e44",
+          "type": "sayIt",
+          "english": "You should delete this photo. (to a friend)",
+          "answer": "Tu devrais supprimer cette photo.",
+          "itemId": "supprimer"
+        },
+        {
+          "id": "b1-u03-l4-e45",
+          "type": "sayIt",
+          "english": "It's my private life.",
+          "answer": "C'est ma vie privée.",
+          "itemId": "la-vie-privee"
+        },
+        {
+          "id": "b1-u03-l4-e46",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu peux partager ton écran ?",
+          "itemId": "un-ecran",
+          "audio": "assets/audio/b1/u03/tu_peux_partager_ton_ecran.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e47",
+          "type": "sayIt",
+          "english": "Don't post that! (to a friend)",
+          "answer": "Ne publie pas ça !",
+          "alsoCorrect": [
+            "Publie pas ça !",
+            "Ne poste pas ça !"
+          ],
+          "itemId": "publier"
+        },
+        {
+          "id": "b1-u03-l4-e48",
+          "type": "sayIt",
+          "english": "Are social media good or bad for young people? Give one reason for each side.",
+          "answer": "D'un côté… De l'autre…",
+          "itemId": "les-reseaux-sociaux"
+        },
+        {
+          "id": "b1-u03-l4-e49",
+          "type": "dictation",
+          "answer": "Je suis ce journaliste depuis un an.",
+          "itemId": "suivre",
+          "audio": "assets/audio/b1/u03/je_suis_ce_journaliste_depuis_un_an.mp3"
+        },
+        {
+          "id": "b1-u03-l4-e50",
+          "type": "multipleChoice",
+          "prompt": "\"Il n'y a pas de réseau ici.\" You are in the mountains with your phone. What is the problem?",
+          "answer": "No signal",
+          "options": [
+            "No signal",
+            "No friends",
+            "No screen"
+          ],
+          "itemId": "les-reseaux-sociaux"
+        },
+        {
+          "id": "b1-u03-l4-e51",
+          "type": "speedRound",
+          "pairs": {
+            "Partager": "To share",
+            "Publier": "To post",
+            "Supprimer": "To delete",
+            "Suivre": "To follow",
+            "Un écran": "A screen",
+            "Connu": "Well-known",
+            "Un mot de passe": "A password",
+            "La vie privée": "Privacy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-l5",
+      "title": "Is it true?",
+      "outcome": "You can talk about a news story, say who said what, and check it.",
+      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "b1-u03-l5-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Les infos": "The news",
+            "Un journal": "A newspaper",
+            "Un article": "An article",
+            "Un titre": "A headline",
+            "Une émission": "A programme",
+            "Un journaliste": "A journalist",
+            "Un événement": "An event"
+          }
+        },
+        {
+          "id": "b1-u03-l5-e2",
+          "type": "listenAndChoose",
+          "prompt": "Your uncle calls. What has he heard?",
+          "french": "Il paraît que toutes les écoles ferment demain !",
+          "answer": "Schools will close",
+          "options": [
+            "Schools will close",
+            "Schools will open",
+            "Shops will close"
+          ],
+          "itemId": "il-parait-que",
+          "audio": "assets/audio/b1/u03/il_parait_que_toutes_les_ecoles_ferment_demain.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e3",
+          "type": "fillGap",
+          "prompt": "Tonton, quelle est ta ___ ?",
+          "answer": "source",
+          "options": [
+            "image",
+            "source",
+            "rumeur"
+          ],
+          "itemId": "une-source"
+        },
+        {
+          "id": "b1-u03-l5-e4",
+          "type": "buildSentence",
+          "english": "He says that a friend sent him the message.",
+          "tiles": [
+            "il",
+            "message",
+            "qu'un",
+            "ami",
+            "lui",
+            "dit",
+            "le",
+            "a",
+            "envoyé"
+          ],
+          "answer": "Il dit qu'un ami lui a envoyé le message.",
+          "itemId": "il-dit-que"
+        },
+        {
+          "id": "b1-u03-l5-e5",
+          "type": "fixTheMistake",
+          "wrong": "Il demande que c'est vrai.",
+          "answer": "Il demande si c'est vrai.",
+          "options": [
+            "ce que",
+            "si",
+            "quoi"
+          ],
+          "why": "A yes-or-no question becomes si.",
+          "itemId": "elle-demande-si"
+        },
+        {
+          "id": "b1-u03-l5-e6",
+          "type": "multipleChoice",
+          "prompt": "He says \"Mais c'est sur les réseaux sociaux !\" Is it proof?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "itemId": "les-reseaux-sociaux"
+        },
+        {
+          "id": "b1-u03-l5-e7",
+          "type": "speedRound",
+          "pairs": {
+            "Vérifier": "To check",
+            "Mentir": "To lie",
+            "Répondre": "To answer",
+            "Annoncer": "To announce",
+            "Promettre": "To promise",
+            "Partager": "To share",
+            "Supprimer": "To delete",
+            "Suivre": "To follow"
+          }
+        },
+        {
+          "id": "b1-u03-l5-e8",
+          "type": "listenAndChoose",
+          "prompt": "What does the official site say?",
+          "french": "D'après le site de la ville, les écoles sont ouvertes demain.",
+          "answer": "Schools are open",
+          "options": [
+            "Schools are open",
+            "Schools are closed",
+            "Nothing"
+          ],
+          "itemId": "dapres",
+          "audio": "assets/audio/b1/u03/dapres_le_site_de_la_ville_les_ecoles_sont_ouvertes_demain.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e9",
+          "type": "fillGap",
+          "prompt": "Ne le crois pas, c'est une ___ info.",
+          "answer": "fausse",
+          "options": [
+            "vraie",
+            "fausse",
+            "faux"
+          ],
+          "itemId": "une-fausse-info"
+        },
+        {
+          "id": "b1-u03-l5-e10",
+          "type": "match",
+          "prompt": "Match what was said to how you repeat it.",
+          "pairs": {
+            "« J'ai peur »": "il dit qu'il a peur",
+            "« Où es-tu ? »": "il veut savoir où je suis",
+            "« Tu m'aides ? »": "il demande si je peux l'aider"
+          },
+          "itemId": "il-veut-savoir"
+        },
+        {
+          "id": "b1-u03-l5-e11",
+          "type": "buildSentence",
+          "english": "I don't understand what this article says.",
+          "tiles": [
+            "ne",
+            "pas",
+            "que",
+            "article",
+            "dit",
+            "ce",
+            "comprends",
+            "je",
+            "cet"
+          ],
+          "answer": "Je ne comprends pas ce que dit cet article.",
+          "itemId": "ce-que"
+        },
+        {
+          "id": "b1-u03-l5-e12",
+          "type": "fixTheMistake",
+          "wrong": "Tu ment, ce n'est pas vrai !",
+          "answer": "Tu mens, ce n'est pas vrai !",
+          "options": [
+            "mens",
+            "mentir",
+            "mentez"
+          ],
+          "why": "With tu, it is mens.",
+          "itemId": "mentir"
+        },
+        {
+          "id": "b1-u03-l5-e13",
+          "type": "translate",
+          "english": "This site isn't reliable.",
+          "answer": "Ce site n'est pas fiable.",
+          "alsoCorrect": [
+            "Ce site est pas fiable."
+          ],
+          "itemId": "fiable"
+        },
+        {
+          "id": "b1-u03-l5-e14",
+          "type": "listenAndChoose",
+          "prompt": "What did the uncle do?",
+          "french": "J'ai publié le message, et cent personnes l'ont partagé.",
+          "answer": "He posted it",
+          "options": [
+            "He checked it",
+            "He posted it",
+            "He deleted it"
+          ],
+          "itemId": "publier",
+          "audio": "assets/audio/b1/u03/jai_publie_le_message_et_cent_personnes_lont_partage.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e15",
+          "type": "multipleChoice",
+          "prompt": "\"Sérieusement, tonton ?\" How do you feel?",
+          "answer": "Surprised, a bit annoyed",
+          "options": [
+            "Very proud",
+            "Surprised, a bit annoyed",
+            "Very sleepy"
+          ],
+          "itemId": "serieusement"
+        },
+        {
+          "id": "b1-u03-l5-e16",
+          "type": "fillGap",
+          "prompt": "Il explique ___ c'était une erreur.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "si"
+          ],
+          "itemId": "expliquer-que"
+        },
+        {
+          "id": "b1-u03-l5-e17",
+          "type": "buildSentence",
+          "english": "The journalist didn't answer the question.",
+          "tiles": [
+            "n'a",
+            "à",
+            "pas",
+            "journaliste",
+            "répondu",
+            "le",
+            "la",
+            "question"
+          ],
+          "answer": "Le journaliste n'a pas répondu à la question.",
+          "itemId": "repondre"
+        },
+        {
+          "id": "b1-u03-l5-e18",
+          "type": "match",
+          "prompt": "Match the two that go together.",
+          "pairs": {
+            "En": "direct",
+            "Un mot": "de passe",
+            "La vie": "privée",
+            "Les réseaux": "sociaux"
+          },
+          "itemId": "en-direct"
+        },
+        {
+          "id": "b1-u03-l5-e19",
+          "type": "fixTheMistake",
+          "wrong": "Je t'informe toujours à la radio, moi.",
+          "answer": "Je m'informe toujours à la radio, moi.",
+          "options": [
+            "m'informe",
+            "t'informes",
+            "s'informe"
+          ],
+          "why": "You speak about yourself: je m'informe.",
+          "itemId": "sinformer"
+        },
+        {
+          "id": "b1-u03-l5-e20",
+          "type": "translate",
+          "english": "I left you a message. (to a friend)",
+          "answer": "Je t'ai laissé un message.",
+          "alsoCorrect": [
+            "Je t'ai envoyé un message."
+          ],
+          "itemId": "un-message"
+        },
+        {
+          "id": "b1-u03-l5-e21",
+          "type": "listenAndChoose",
+          "prompt": "How did the story start?",
+          "french": "Ce n'était qu'une rumeur : quelqu'un a mal compris.",
+          "answer": "Someone misunderstood",
+          "options": [
+            "Someone lied",
+            "Someone misunderstood",
+            "A journalist said it"
+          ],
+          "itemId": "une-rumeur",
+          "audio": "assets/audio/b1/u03/ce_netait_quune_rumeur_quelquun_a_mal_compris.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e22",
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": {
+            "Vrai": "faux",
+            "Publier": "supprimer",
+            "Connu": "inconnu",
+            "Mentir": "dire la vérité"
+          },
+          "itemId": "connu"
+        },
+        {
+          "id": "b1-u03-l5-e23",
+          "type": "fillGap",
+          "prompt": "Tu as cliqué sur le ___ ?",
+          "answer": "lien",
+          "options": [
+            "écran",
+            "courant",
+            "lien"
+          ],
+          "itemId": "un-lien"
+        },
+        {
+          "id": "b1-u03-l5-e24",
+          "type": "oddOneOut",
+          "options": [
+            "Un article",
+            "Un écran",
+            "Un titre",
+            "Un message"
+          ],
+          "answer": "Un écran",
+          "why": "The others are made of words.",
+          "itemId": "un-ecran"
+        },
+        {
+          "id": "b1-u03-l5-e25",
+          "type": "buildSentence",
+          "english": "He promised to check next time.",
+          "tiles": [
+            "de",
+            "promis",
+            "prochaine",
+            "a",
+            "vérifier",
+            "la",
+            "il",
+            "fois"
+          ],
+          "answer": "Il a promis de vérifier la prochaine fois.",
+          "alsoCorrect": [
+            "La prochaine fois, il a promis de vérifier."
+          ],
+          "itemId": "promettre"
+        },
+        {
+          "id": "b1-u03-l5-e26",
+          "type": "multipleChoice",
+          "prompt": "\"Je suis au courant\" says your aunt. What does she mean?",
+          "answer": "She already knows",
+          "options": [
+            "She is running",
+            "She agrees",
+            "She already knows"
+          ],
+          "itemId": "etre-au-courant"
+        },
+        {
+          "id": "b1-u03-l5-e27",
+          "type": "dictation",
+          "answer": "Je te crois, mais cette image est vieille.",
+          "itemId": "une-image",
+          "audio": "assets/audio/b1/u03/je_te_crois_mais_cette_image_est_vieille.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e28",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "J'ai entendu ça aux infos.",
+          "itemId": "les-infos",
+          "audio": "assets/audio/b1/u03/jai_entendu_ca_aux_infos.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e29",
+          "type": "sayIt",
+          "english": "I read an article about it. (use là-dessus)",
+          "answer": "J'ai lu un article là-dessus.",
+          "alsoCorrect": [
+            "J'ai lu un article sur ça."
+          ],
+          "itemId": "un-article"
+        },
+        {
+          "id": "b1-u03-l5-e30",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils ont annoncé un grand événement.",
+          "itemId": "un-evenement",
+          "audio": "assets/audio/b1/u03/ils_ont_annonce_un_grand_evenement.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e31",
+          "type": "sayIt",
+          "english": "Don't give your password! (to a friend)",
+          "answer": "Ne donne pas ton mot de passe !",
+          "alsoCorrect": [
+            "Donne pas ton mot de passe !"
+          ],
+          "itemId": "un-mot-de-passe"
+        },
+        {
+          "id": "b1-u03-l5-e32",
+          "type": "sayIt",
+          "english": "I only read the headline.",
+          "answer": "J'ai seulement lu le titre.",
+          "alsoCorrect": [
+            "Je lis seulement le titre.",
+            "J'ai lu seulement le titre."
+          ],
+          "itemId": "un-titre"
+        },
+        {
+          "id": "b1-u03-l5-e33",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est une émission sur la vie privée.",
+          "itemId": "la-vie-privee",
+          "audio": "assets/audio/b1/u03/cest_une_emission_sur_la_vie_privee.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e34",
+          "type": "sayIt",
+          "english": "I believe you. (to a friend)",
+          "answer": "Je te crois.",
+          "itemId": "je-te-crois"
+        },
+        {
+          "id": "b1-u03-l5-e35",
+          "type": "sayIt",
+          "english": "It's in the newspaper.",
+          "answer": "C'est dans le journal.",
+          "itemId": "un-journal"
+        },
+        {
+          "id": "b1-u03-l5-e36",
+          "type": "sayIt",
+          "english": "Tell Tonton Moussa what he should do before he shares a message.",
+          "answer": "Avant de partager, il faut… Tu devrais…",
+          "itemId": "partager"
+        },
+        {
+          "id": "b1-u03-l5-e37",
+          "type": "dictation",
+          "answer": "Le journaliste a vérifié sa source.",
+          "itemId": "un-journaliste",
+          "audio": "assets/audio/b1/u03/le_journaliste_a_verifie_sa_source.mp3"
+        },
+        {
+          "id": "b1-u03-l5-e38",
+          "type": "multipleChoice",
+          "prompt": "\"C'est une émission en direct.\" Can they change what was said?",
+          "answer": "No, everyone heard it",
+          "options": [
+            "Yes, before it airs",
+            "No, everyone heard it"
+          ],
+          "itemId": "une-emission"
+        },
+        {
+          "id": "b1-u03-l5-e39",
+          "type": "speedRound",
+          "pairs": {
+            "Il paraît que…": "Apparently…",
+            "D'après": "According to",
+            "Fiable": "Reliable",
+            "Une rumeur": "A rumour",
+            "Une source": "A source",
+            "Je suis au courant": "I know about it",
+            "Elle demande si…": "She asks if…",
+            "Il explique que…": "He explains that…"
+          }
+        }
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "b1-u03-rp",
+    "title": "Is it true?",
+    "setting": "The family group chat has gone mad: a message says that all the schools will close tomorrow. Your uncle calls you.",
+    "aiRole": "Tonton Moussa, an uncle who believes and shares everything he reads",
+    "learnerGoal": "Ask him where the story comes from, say what the official site says, explain why you don't believe it, and ask him to check before sharing.",
+    "openingLine": "Allô ? Tu as vu le message ? Il paraît que toutes les écoles ferment demain ! Je l'ai envoyé à tout le monde !",
+    "targetPhrases": [
+      "Ça vient d'où ?",
+      "Il paraît que…",
+      "Le site dit que…",
+      "Il faut vérifier la source",
+      "À mon avis, c'est faux"
+    ],
+    "maxTurns": 8
+  }
+}
