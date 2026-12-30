@@ -6,6 +6,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../../app/providers.dart';
 import '../../core/services/sound.dart';
+import '../../core/widgets/motion/card_deck.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
@@ -42,6 +43,7 @@ class ReviewPlayer extends HookConsumerWidget {
       useMemoized(() => ReviewSession(dueCards(cards, DateTime.now()))),
     );
     final open = useState(false);
+    final exit = useState(DeckExit.right);
     final turn = useState(0);
     final time = useRef(Duration.zero);
     final timer = useMemoized(() => Stopwatch()..start(), [turn.value]);
@@ -83,6 +85,7 @@ class ReviewPlayer extends HookConsumerWidget {
             .updateCard(session.value.graded(grade, now: now)),
       );
       session.value = session.value.answer(grade, now: now);
+      exit.value = grade == ReviewGrade.again ? DeckExit.under : DeckExit.right;
       open.value = false;
       turn.value++;
       if (session.value.current == null) finish(now);
@@ -117,11 +120,11 @@ class ReviewPlayer extends HookConsumerWidget {
     return ReviewLayout(
       progress: session.value.progress,
       onLeave: onLeave,
-      card: ReviewCard(
-        key: ValueKey(turn.value),
-        card: card,
-        item: items[card.id],
-        open: open.value,
+      card: CardDeck(
+        turn: turn.value,
+        waiting: session.value.waiting,
+        exit: exit.value,
+        card: ReviewCard(card: card, item: items[card.id], open: open.value),
       ),
       actions: open.value
           ? GradeButtons(
