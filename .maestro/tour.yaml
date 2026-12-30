@@ -1,0 +1,15 @@
+# Taps through Tutee as a new learner, and films it.
+# .maestro/run.sh plays it; .github/workflows/simulators.yml does so on GitHub.
+appId: com.example.tutee
+---
+- startRecording: tutee-${DEVICE}
+- launchApp:
+    clearState: true
+    permissions:
+      microphone: allow
+- runFlow: steps/welcome.yaml
+- runFlow: steps/first_bars.yaml
+- runFlow: steps/break_and_tour.yaml
+- runFlow: steps/more_drills.yaml
+- runFlow: steps/look_around.yaml
+- stopRecording
