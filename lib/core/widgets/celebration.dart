@@ -4,8 +4,7 @@ import 'package:flutter/services.dart';
 import '../../app/theme.dart';
 import '../text/french_text.dart';
 import 'confetti.dart';
-import 'pompon/pompon.dart';
-import 'pompon/standing_pompon.dart';
+import 'pompon/crowd.dart';
 import 'size_to_space.dart';
 import 'stage_and_panel.dart';
 
@@ -17,6 +16,7 @@ class Celebration extends StatelessWidget {
     required this.title,
     required this.message,
     this.confetti = false,
+    this.crowd = const [],
     required this.child,
   });
 
@@ -25,6 +25,9 @@ class Celebration extends StatelessWidget {
 
   /// For the big moments only.
   final bool confetti;
+
+  /// Small things that gather around Pompon.
+  final List<Widget> crowd;
   final Widget child;
 
   @override
@@ -59,12 +62,7 @@ class Celebration extends StatelessWidget {
                   SizeToSpace(
                     min: 120,
                     max: ScreenSize.of(context).tallestPompon,
-                    builder: (height) => ExcludeSemantics(
-                      child: StandingPompon(
-                        height: height,
-                        reaction: PomponReaction.happy,
-                      ),
-                    ),
+                    builder: (height) => Crowd(height: height, things: crowd),
                   ),
                 ],
                 panel: child,

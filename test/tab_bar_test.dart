@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/icons/app_icons.dart';
+import 'package:tutee/core/widgets/app_tab.dart';
 import 'package:tutee/core/widgets/app_tab_bar.dart';
 import 'package:tutee/data/models/models.dart';
 
@@ -39,6 +42,22 @@ void main() {
     await tapOn(tester, tab('Practice'));
     expect(tab('9'), findsNothing);
     semantics.dispose();
+  });
+
+  testWidgets('the number pops away when no word waits', (tester) async {
+    Widget icon(int count) => MaterialApp(
+      home: TabIcon(
+        AppTab(AppIcons.cards, 'Practice', count: count),
+        on: false,
+        duration: AppMotion.tabSlide,
+      ),
+    );
+    await tester.pumpWidget(icon(4));
+    await tester.pumpWidget(icon(0));
+    await tester.pump(AppMotion.tabSlide ~/ 4);
+    expect(find.text('4'), findsOneWidget);
+    await tester.pumpAndSettle();
+    expect(find.text('4'), findsNothing);
   });
 
   testWidgets('a lesson covers the bar', (tester) async {

@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../core/icons/app_icons.dart';
+import '../../core/widgets/motion/flight.dart';
+import '../../core/widgets/motion/pop.dart';
 import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
 import '../../domain/practice/practice_theme.dart';
 import '../../domain/today_plan.dart';
 import '../practice/practice_words.dart';
+import '../streak/streak_pill.dart';
 
-/// One step of today's plan. It turns mint once it is done.
-class PlanRow extends StatelessWidget {
-  const PlanRow(
-    this.step, {
-    super.key,
-    required this.day,
-    required this.onTap,
-  });
+/// One step of today's plan. It turns mint once it is done, and a finished
+/// lesson sends its flame to the streak.
+class PlanRow extends HookWidget {
+  const PlanRow(this.step, {super.key, required this.day, required this.onTap});
 
   final PlanStep step;
   final DateTime day;
@@ -26,6 +26,8 @@ class PlanRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final PlanStep(:task, :done, :count) = step;
     final theme = step.theme ?? PracticeTheme.mix;
+    // Only when it gets done in front of the learner, not each time Home opens.
+    final wasDone = useRef(done);
     final (icon, title, note) = switch (task) {
       PlanTask.firstWord => (
         AppIcons.mic,
@@ -69,8 +71,16 @@ class PlanRow extends StatelessWidget {
       ),
     };
 
+    final badge = done ? const RowBadge.done() : RowBadge(icon);
     return RowTile(
-      leading: done ? const RowBadge.done() : RowBadge(icon),
+      leading: Pop(
+        when: done && !wasDone.value,
+        child: switch (task) {
+          PlanTask.startStreak ||
+          PlanTask.lesson => FlightStart(id: StreakPill.flame, child: badge),
+          _ => badge,
+        },
+      ),
       title: title,
       note: note,
       tone: done ? RowTone.done : RowTone.plain,

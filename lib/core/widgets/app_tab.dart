@@ -40,22 +40,40 @@ class TabIcon extends StatelessWidget {
   static const size = 26.0;
 
   @override
-  Widget build(BuildContext context) => Badge(
-    isLabelVisible: tab.count > 0 && !on,
-    backgroundColor: AppColors.accent,
-    textColor: AppColors.text,
-    textStyle: AppText.tiny,
-    label: ExcludeSemantics(
-      child: Text(
-        tab.count > 99 ? '99+' : '${tab.count}',
-        textScaler: TextScaler.noScaling,
+  Widget build(BuildContext context) => Stack(
+    clipBehavior: Clip.none,
+    children: [
+      TweenAnimationBuilder(
+        tween: ColorTween(end: on ? AppColors.onPrimary : AppColors.textMuted),
+        duration: duration,
+        builder: (context, color, _) =>
+            AppIcon(tab.icon, size: size, color: color),
       ),
-    ),
-    child: TweenAnimationBuilder(
-      tween: ColorTween(end: on ? AppColors.onPrimary : AppColors.textMuted),
-      duration: duration,
-      builder: (context, color, _) =>
-          AppIcon(tab.icon, size: size, color: color),
-    ),
+      // It pops away when the last word is reviewed.
+      PositionedDirectional(
+        start: size / 2,
+        top: -AppSpace.sm,
+        child: AnimatedSwitcher(
+          duration: duration,
+          switchInCurve: Curves.easeOutBack,
+          switchOutCurve: Curves.easeOutBack,
+          transitionBuilder: (child, size) =>
+              ScaleTransition(scale: size, child: child),
+          child: tab.count == 0 || on
+              ? const SizedBox.shrink()
+              : Badge(
+                  backgroundColor: AppColors.accent,
+                  textColor: AppColors.text,
+                  textStyle: AppText.tiny,
+                  label: ExcludeSemantics(
+                    child: Text(
+                      tab.count > 99 ? '99+' : '${tab.count}',
+                      textScaler: TextScaler.noScaling,
+                    ),
+                  ),
+                ),
+        ),
+      ),
+    ],
   );
 }

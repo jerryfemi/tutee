@@ -104,10 +104,16 @@ abstract final class AppMotion {
   /// Something new coming in, and the moment between two that come together.
   static const arrive = Duration(milliseconds: 280);
   static const arriveStep = Duration(milliseconds: 45);
+  /// The words of a lesson coming together around Pompon, and its results
+  /// counting up. Seen once, so they take their time.
+  static const gather = Duration(milliseconds: 520);
+  static const countUp = Duration(milliseconds: 1000);
+  /// Home is back and the row has its tick. Then the flame leaves for the streak.
+  static const flameWait = Duration(milliseconds: 600);
   /// One card leaving a deck and the next one stepping forward.
   static const deal = Duration(milliseconds: 420);
   /// A page growing out of what was tapped, and folding back.
-  static const open = Duration(milliseconds: 380);
+  static const open = Duration(milliseconds: 320);
   static const close = Duration(milliseconds: 280);
   /// Pompon's jump at a right answer, and the shake of one that isn't.
   static const hop = Duration(milliseconds: 520);
