@@ -249,7 +249,7 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Lessons 1 to 3 of Unit 1 are recorded.** *Still to do: the other lessons, and a French speaker listens to the clips.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of Units 1 and 2 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -268,10 +268,10 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
 - [ ] **5.6 Unit 1 Lessons 2-5 and unit check.** The template for every other unit.
   - **Written:** Lessons 2-5. A French speaker must check them, like Lesson 1.
-  - **Still to do:** the games in Lesson 5 (`chatFill` after 5.5, `guessGame` and `detective` in 5.7), the unit check, and the recordings (5.2).
+  - **Still to do:** the games in Lesson 5 (`chatFill` after 5.5, `guessGame` and `detective` in 5.7), and the unit check.
 - [ ] **5.6b Unit 2.** Alphabet, numbers to 20, *avoir* and ages, following the new A1 order in CURRICULUM.md.
   - **Written:** Lessons 1-5. A French speaker must check them.
-  - **Still to do:** the games in Lesson 5, the unit check, and the recordings (5.2).
+  - **Still to do:** the games in Lesson 5, and the unit check.
 - [ ] **5.6c The rest of A1.** Units 3 to 10, in the order of CURRICULUM.md.
   - **Written:** Units 3 to 10. A French speaker must check them.
   - **Still to do:** for each unit the games in Lesson 5, the unit check, and the recordings (5.2). Then the practice exam (Unit 11), which needs its own design.
@@ -448,3 +448,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Step 5.6f: B2 is written and open, except its practice exam |
 | 2026-12-29 | Step 5.6g: C1 is written and open, except its practice exam |
 | 2026-12-30 | Step 5.6h: C2 is written and open, except its practice exam |
+| 2026-12-29 | Lessons 4 and 5 of Unit 1 and all of Unit 2 have Pompon's voice (5.2). The recorder now takes out the rumble under his voice and the breath after words, and warns when there is a clank after the last word. Lessons 1 to 3 are cleaned too. A unit takes about half a megabyte to a megabyte |
