@@ -1543,6 +1543,230 @@
       ]
     },
     {
+      "id": "a1-u02-s1",
+      "title": "The “in” in vingt",
+      "kind": "sound",
+      "outcome": "You can tell “main” from “mais”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u02-s1-e1",
+          "type": "soundCard",
+          "title": "in",
+          "french": "Vingt",
+          "steps": [
+            "Open your mouth a little and spread your lips, as if you were starting to smile.",
+            "Say the “e” of “bed”, and let it come through your nose as well.",
+            "Stop before the n. You never say it.",
+            "The spelling changes, but the sound stays the same: vingt, bien, pain."
+          ],
+          "audio": "assets/audio/a1/u02/vingt.mp3",
+          "itemId": "vingt"
+        },
+        {
+          "id": "a1-u02-s1-e2",
+          "type": "soundAlike",
+          "answer": "pain",
+          "options": [
+            {
+              "word": "pain",
+              "english": "bread",
+              "french": "Pain",
+              "audio": "assets/audio/a1/u02/pain.mp3"
+            },
+            {
+              "word": "paix",
+              "english": "peace",
+              "french": "Paix",
+              "audio": "assets/audio/a1/u02/paix.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-e3",
+          "type": "soundAlike",
+          "answer": "lait",
+          "options": [
+            {
+              "word": "lin",
+              "english": "linen",
+              "french": "Le lin",
+              "audio": "assets/audio/a1/u02/le_lin.mp3"
+            },
+            {
+              "word": "lait",
+              "english": "milk",
+              "french": "Le lait",
+              "audio": "assets/audio/a1/u02/le_lait.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-e4",
+          "type": "soundAlike",
+          "answer": "main",
+          "options": [
+            {
+              "word": "main",
+              "english": "hand",
+              "french": "Main",
+              "audio": "assets/audio/a1/u02/main.mp3"
+            },
+            {
+              "word": "mais",
+              "english": "but",
+              "french": "Mais",
+              "audio": "assets/audio/a1/u02/mais.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "How do you tell “main” from “mais”?",
+          "answer": "“Main” comes through the nose",
+          "options": ["“Main” ends in a clear n", "“Main” comes through the nose", "“Main” has rounder lips"]
+        },
+        {
+          "id": "a1-u02-s1-e6",
+          "type": "soundAlike",
+          "answer": "train",
+          "options": [
+            {
+              "word": "train",
+              "english": "train",
+              "french": "Le train",
+              "audio": "assets/audio/a1/u02/le_train.mp3"
+            },
+            {
+              "word": "trait",
+              "english": "line (that you draw)",
+              "french": "Le trait",
+              "audio": "assets/audio/a1/u02/le_trait.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-e7",
+          "type": "soundAlike",
+          "answer": "paix",
+          "options": [
+            {
+              "word": "pain",
+              "english": "bread",
+              "french": "Pain",
+              "audio": "assets/audio/a1/u02/pain.mp3"
+            },
+            {
+              "word": "paix",
+              "english": "peace",
+              "french": "Paix",
+              "audio": "assets/audio/a1/u02/paix.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-e8",
+          "type": "fillGap",
+          "prompt": "v___gt",
+          "answer": "in",
+          "options": ["in", "on", "an"],
+          "itemId": "vingt"
+        },
+        {
+          "id": "a1-u02-s1-e9",
+          "type": "oddOneOut",
+          "options": ["Vingt", "Quinze", "Bien", "Onze"],
+          "answer": "Onze",
+          "why": "“Onze” has the “on” sound. The others have “in”."
+        },
+        {
+          "id": "a1-u02-s1-e10",
+          "type": "fillGap",
+          "prompt": "bi___",
+          "answer": "en",
+          "options": ["en", "in", "on"],
+          "itemId": "tres-bien"
+        },
+        {
+          "id": "a1-u02-s1-e11",
+          "type": "multipleChoice",
+          "prompt": "Which one has the sound of “vingt”?",
+          "answer": "Cinq",
+          "options": ["Sept", "Cinq", "Six"],
+          "itemId": "cinq"
+        },
+        {
+          "id": "a1-u02-s1-e12",
+          "type": "shadowing",
+          "french": "Le lait",
+          "hint": "Is it a plain “eh”?",
+          "audio": "assets/audio/a1/u02/le_lait.mp3"
+        },
+        {
+          "id": "a1-u02-s1-e13",
+          "type": "shadowing",
+          "french": "Le lin",
+          "hint": "Does yours stop before the n?",
+          "audio": "assets/audio/a1/u02/le_lin.mp3"
+        },
+        {
+          "id": "a1-u02-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Cinq, quinze, vingt",
+          "hint": "Is it the same vowel three times?",
+          "itemId": "vingt",
+          "audio": "assets/audio/a1/u02/cinq_quinze_vingt.mp3"
+        },
+        {
+          "id": "a1-u02-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Très bien",
+          "hint": "Does the end come through your nose?",
+          "itemId": "tres-bien",
+          "audio": "assets/audio/a1/u01/tres_bien.mp3"
+        },
+        {
+          "id": "a1-u02-s1-e16",
+          "type": "soundAlike",
+          "answer": "bien",
+          "options": [
+            {
+              "word": "bien",
+              "english": "well, as in “well done”",
+              "french": "C'est bien.",
+              "audio": "assets/audio/a1/u02/cest_bien.mp3"
+            },
+            {
+              "word": "bon",
+              "english": "good, as of food",
+              "french": "C'est bon.",
+              "audio": "assets/audio/a1/u01/cest_bon.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-e17",
+          "type": "dictation",
+          "answer": "Ça va bien",
+          "itemId": "ca-va-bien",
+          "audio": "assets/audio/a1/u01/ca_va_bien.mp3"
+        },
+        {
+          "id": "a1-u02-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "À bientôt, Martin !",
+          "hint": "Can you hear “in” twice?",
+          "itemId": "a-bientot",
+          "audio": "assets/audio/a1/u02/a_bientot_martin.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u02-l4",
       "title": "How old are you?",
       "topic": "Age",
