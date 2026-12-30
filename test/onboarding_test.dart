@@ -44,8 +44,9 @@ void main() {
         minutesPerDay: 120,
       ),
     );
-    await tap(tester, 'Start lesson 1');
-    expect(router.location, '/unit/a1-u01/lesson/a1-u01-l1');
+    await tap(tester, "Let's go");
+    expect(router.location, '/');
+    expect(find.text('This is Home'), findsOneWidget);
   });
 
   testWidgets('no mic and no name are fine too', (tester) async {

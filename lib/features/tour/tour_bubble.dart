@@ -8,28 +8,23 @@ import '../../core/widgets/text_link.dart';
 import 'tour.dart';
 
 /// One step of the tour, in Pompon's words. Its arrow is drawn by the layer
-/// around it, which knows where the tab is.
+/// around it, which knows where its target is.
 class TourBubble extends StatelessWidget {
   const TourBubble({
     super.key,
     required this.step,
     required this.onNext,
     required this.onSkip,
-    required this.onLesson,
   });
 
   final TourStep step;
   final VoidCallback onNext;
   final VoidCallback onSkip;
 
-  /// Back to where the tour started, from its last step.
-  final VoidCallback onLesson;
-
   static const _pomponHeight = 76.0;
 
   @override
   Widget build(BuildContext context) {
-    final dots = _Dots(step);
     return Material(
       color: AppColors.surface,
       borderRadius: BorderRadius.circular(AppRadius.lg),
@@ -46,7 +41,7 @@ class TourBubble extends StatelessWidget {
                     height: _pomponHeight,
                     reaction: switch (step) {
                       TourStep.home => PomponReaction.wave,
-                      TourStep.me => PomponReaction.happy,
+                      TourStep.start => PomponReaction.happy,
                       _ => PomponReaction.none,
                     },
                   ),
@@ -72,31 +67,28 @@ class TourBubble extends StatelessWidget {
               ],
             ),
             const SizedBox(height: AppSpace.md),
-            if (step.isLast) ...[
-              SquishyButton(label: 'Back to my lesson', onPressed: onLesson),
-              const SizedBox(height: AppSpace.md),
-              Center(child: dots),
-            ] else
-              // The buttons go under the dots when large text needs the room.
-              Wrap(
-                alignment: WrapAlignment.spaceBetween,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                children: [
-                  dots,
-                  Wrap(
-                    crossAxisAlignment: WrapCrossAlignment.center,
-                    spacing: AppSpace.sm,
-                    children: [
-                      TextLink('Skip', onPressed: onSkip),
+            // The buttons go under the dots when large text needs the room.
+            Wrap(
+              alignment: WrapAlignment.spaceBetween,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                _Dots(step),
+                Wrap(
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: AppSpace.sm,
+                  children: [
+                    TextLink('Skip', onPressed: onSkip),
+                    // The last step waits for a tap on the lesson itself.
+                    if (!step.isLast)
                       SquishyButton(
                         label: 'Next',
                         expand: false,
                         onPressed: onNext,
                       ),
-                    ],
-                  ),
-                ],
-              ),
+                  ],
+                ),
+              ],
+            ),
           ],
         ),
       ),
