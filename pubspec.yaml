@@ -86,6 +86,7 @@ flutter:
     - assets/content/b1/
     - assets/content/b2/
     - assets/content/c1/
+    - assets/content/c2/
     - assets/audio/app/
     - assets/audio/a1/u01/
     - assets/audio/a1/u02/
@@ -135,6 +136,12 @@ flutter:
     - assets/audio/c1/u06/
     - assets/audio/c1/u07/
     - assets/audio/c1/u08/
+    - assets/audio/c2/u01/
+    - assets/audio/c2/u02/
+    - assets/audio/c2/u03/
+    - assets/audio/c2/u04/
+    - assets/audio/c2/u05/
+    - assets/audio/c2/u06/
     - assets/rive/
     - assets/icons/solid/
     - assets/icons/duotone/
