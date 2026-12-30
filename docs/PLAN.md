@@ -422,3 +422,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Pompon has a new voice in the lessons, Fabieng from Kyutai TTS, instead of Paris. It is free, has no daily limit, and is recorded on our own computer. Lessons 1 to 3 and the speed sample are recorded again |
 | 2026-12-29 | Step 4.8: level pages, units and Practice use the whole width. What the page is about stays on the left while the list scrolls on the right |
 | 2026-12-29 | Proposed, not approved: short lessons for the nasal vowels (5.7b), and a second speech checker to test beside Azure |
+| 2026-12-30 | GitHub can film the app: it taps through the welcome, part of Lesson 1 and the four tabs on an iPhone simulator and an Android emulator (`.github/workflows/simulators.yml`, `.maestro/`). When those screens change their words, the steps change too |
