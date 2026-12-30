@@ -100,7 +100,12 @@ def without_noise(samples, rate):
     last = -100
     for i in range(count):
         if speech[i]:
-            softer[max(0, i - 3) : i + 1] = 0
+            # A "k", "p" or "t" that starts a word is a soft puff of up to
+            # 80 ms before the vowel.
+            first = i
+            while first > max(0, i - 8) and loud[first - 1] > -36:
+                first -= 1
+            softer[max(0, min(first - 1, i - 3)) : i + 1] = 0
             let_through(i, 14, 4, 4)
             last = i
         elif (
