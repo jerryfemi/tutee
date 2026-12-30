@@ -181,10 +181,11 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **Pompon's reactions.** Wave, sad, happy, offline, oops and splash. He is sad when you may leave, happy when you stay, and says oops when something fails. The rest come with their screens: see DESIGN.md.
 - [x] **3.7 Lesson complete.** Score, new words and minutes in stat tiles; Pompon celebrates; items become review cards. *Done when: finishing Lesson 1 adds its words to the review deck.*
 - [x] **Streak screen.** After the first finished lesson of a day, between lesson complete and wherever the learner goes next. First day, ordinary day, milestones (3, 7, 14, 30, 50, 100, 365) and back after a break. Finished lessons and reviews count; live calls join when they are built. *When Home shows the streak, use `streakOn(now)`: `streakDays` keeps its old number after a missed day.*
-- [x] **First break and tour.** Once, in the first lesson, after the second bar: the words they met, then go on or look around.
-  - **Only while no lesson was ever finished,** so everyone who comes from the welcome sees it once. All other bars run straight on (`LessonRun.isBreakAfter`).
-  - **Coming back goes straight on** with the next exercise. The place was saved already.
-  - **The tour** (`tourProvider`) goes over Home and points at the tab bar, or at the sidebar on a wide screen. Its last button opens the lesson again.
+- [x] **The tour.** Once, right after the welcome: "Let's go" on the plan opens Home, and Pompon shows Home, Road, Practice and Me, then the first lesson.
+  - **It never interrupts a lesson.** Lesson 1 runs straight through like every other one. An earlier version stopped after the second bar and started the tour there.
+  - **The last step** lights up the lesson card on Home, "Start here", and waits for a tap on its own Start button. Every step can be skipped, which leaves the learner on Home.
+  - **It is not saved** (`tourProvider`). Closing the app during the tour ends it.
+  - It points at the tab bar, or at the sidebar on a wide screen.
 - [ ] **3.8 Try it on a real beginner.** Watch, note where they get stuck or bored, adjust the lesson structure in CURRICULUM.md.
 
 ### Phase 4: App shell and first-version screens
@@ -453,3 +454,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-29 | Lessons 4 and 5 of Unit 1 and all of Unit 2 have Pompon's voice (5.2). The recorder now takes out the rumble under his voice and the breath after words, and warns when there is a clank after the last word. Lessons 1 to 3 are cleaned too. A unit takes about half a megabyte to a megabyte |
 | 2026-12-30 | A1 Units 3 to 5 have Pompon's voice (5.2). Every clip was checked for noise before the first word and after the last one |
 | 2026-12-30 | GitHub can film the app: it taps through the welcome, part of Lesson 1 and the four tabs on an iPhone simulator and an Android emulator (`.github/workflows/simulators.yml`, `.maestro/`). When those screens change their words, the steps change too |
+| 2026-12-30 | The tour comes right after the welcome and ends at the first lesson, "Start here". Lesson 1 no longer stops after the new words |
