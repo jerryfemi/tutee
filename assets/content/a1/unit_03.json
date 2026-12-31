@@ -50,6 +50,11 @@
           "english": "Where are you from? (to a friend)",
           "verb": "être",
           "pronunciation": "tew eh DOO",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "e(s)", "guide": "eh", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"},
+            {"letters": "d'où", "guide": "DOO", "french": "d'où", "audio": "assets/audio/a1/u03/part_dou.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/tu_es_dou.mp3",
           "note": "Word for word: you are from where? The polite one is Vous êtes d'où ?",
           "exampleFrench": "Salut ! Tu es d'où ?",
@@ -62,6 +67,11 @@
           "french": "Nigérian",
           "english": "Nigerian (a man)",
           "pronunciation": "nee-zhay-RYAHN",
+          "syllables": [
+            {"letters": "ni", "guide": "nee", "french": "ni", "audio": "assets/audio/a1/u03/part_ni.mp3"},
+            {"letters": "gé", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "rian", "guide": "RYAHN", "french": "riant", "audio": "assets/audio/a1/u03/part_riant.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/nigerian.mp3",
           "note": "A woman is nigériane, and there you do hear the n. As an adjective, a nationality has no capital letter in French.",
           "exampleFrench": "Tunde est nigérian.",
@@ -74,6 +84,10 @@
           "french": "Français",
           "english": "French (a man)",
           "pronunciation": "frahn-SEH",
+          "syllables": [
+            {"letters": "fran", "guide": "frahn", "french": "franc", "audio": "assets/audio/a1/u03/part_franc.mp3"},
+            {"letters": "çai(s)", "guide": "SEH", "french": "sait", "audio": "assets/audio/a1/u03/part_sait.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/francais.mp3",
           "note": "The last s is silent. A woman is française, and there you hear a z: frahn-SEZ.",
           "exampleFrench": "Lucas est français.",
@@ -86,6 +100,11 @@
           "french": "Ivoirien",
           "english": "Ivorian (a man)",
           "pronunciation": "ee-vwah-RYAN",
+          "syllables": [
+            {"letters": "i", "guide": "ee", "french": "i", "audio": "assets/audio/a1/u03/part_i.mp3"},
+            {"letters": "voi", "guide": "vwah", "french": "voix", "audio": "assets/audio/a1/u03/part_voix.mp3"},
+            {"letters": "rien", "guide": "RYAN", "french": "rien", "audio": "assets/audio/a1/u03/part_rien.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/ivoirien.mp3",
           "note": "From Côte d'Ivoire. A woman is ivoirienne, with a clear n: ee-vwah-RYEN.",
           "exampleFrench": "Yao est ivoirien.",
@@ -98,6 +117,12 @@
           "french": "Sénégalais",
           "english": "Senegalese (a man)",
           "pronunciation": "say-nay-ga-LEH",
+          "syllables": [
+            {"letters": "sé", "guide": "say", "french": "ses", "audio": "assets/audio/a1/u02/part_ses.mp3"},
+            {"letters": "né", "guide": "nay", "french": "nez", "audio": "assets/audio/a1/u01/part_nez.mp3"},
+            {"letters": "ga", "guide": "ga", "french": "gars", "audio": "assets/audio/a1/u03/part_gars.mp3"},
+            {"letters": "lai(s)", "guide": "LEH", "french": "lait", "audio": "assets/audio/a1/u03/part_lait.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/senegalais.mp3",
           "note": "It works like français: a woman is sénégalaise, and there you hear a z.",
           "exampleFrench": "Moussa est sénégalais.",
@@ -110,6 +135,11 @@
           "french": "Canadien",
           "english": "Canadian (a man)",
           "pronunciation": "ka-na-DYAN",
+          "syllables": [
+            {"letters": "ca", "guide": "ka", "french": "cas", "audio": "assets/audio/a1/u02/part_cas.mp3"},
+            {"letters": "na", "guide": "na", "french": "na", "audio": "assets/audio/a1/u03/part_na.mp3"},
+            {"letters": "dien", "guide": "DYAN", "french": "dien", "audio": "assets/audio/a1/u03/part_dien.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/canadien.mp3",
           "note": "It works like ivoirien: a woman is canadienne, with a clear n.",
           "exampleFrench": "Paul est canadien.",
@@ -122,6 +152,12 @@
           "french": "Américain",
           "english": "American (a man)",
           "pronunciation": "ah-may-ree-KAN",
+          "syllables": [
+            {"letters": "a", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "mé", "guide": "may", "french": "mes", "audio": "assets/audio/a1/u03/part_mes.mp3"},
+            {"letters": "ri", "guide": "ree", "french": "riz", "audio": "assets/audio/a1/u03/part_riz.mp3"},
+            {"letters": "cain", "guide": "KAN", "french": "quint", "audio": "assets/audio/a1/u03/part_quint.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/americain.mp3",
           "note": "The n only comes through your nose. A woman is américaine, and there you do hear it: ah-may-ree-KEN.",
           "exampleFrench": "Je suis américain.",
@@ -654,6 +690,11 @@
           "english": "I live in…",
           "verb": "habiter",
           "pronunciation": "zhah-BEET ah",
+          "syllables": [
+            {"letters": "j'(h)a", "guide": "zhah", "french": "ja", "audio": "assets/audio/a1/u03/part_ja.mp3"},
+            {"letters": "bit(e)", "guide": "BEET", "french": "bitte", "audio": "assets/audio/a1/u03/part_bitte.mp3"},
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/jhabite_a.mp3",
           "note": "The verb is habiter. The h is silent, so je becomes j'. À goes before the name of a town.",
           "exampleFrench": "J'habite à Lagos.",
@@ -667,6 +708,12 @@
           "english": "Where do you live? (to a friend)",
           "verb": "habiter",
           "pronunciation": "tew ah-beet OO",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "(h)a", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "bit(es)", "guide": "beet", "french": "bitte", "audio": "assets/audio/a1/u03/part_bitte.mp3"},
+            {"letters": "où", "guide": "OO", "french": "où", "audio": "assets/audio/a1/u03/part_ou.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/tu_habites_ou.mp3",
           "note": "The s of habites is silent. In questions between friends, où often goes last.",
           "exampleFrench": "Salut, Emma ! Tu habites où ?",
@@ -680,6 +727,11 @@
           "english": "He lives",
           "verb": "habiter",
           "pronunciation": "eel ah-BEET",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "(h)a", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "bit(e)", "guide": "BEET", "french": "bitte", "audio": "assets/audio/a1/u03/part_bitte.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/il_habite.mp3",
           "note": "J'habite, tu habites, il habite: all three verbs sound the same. She lives is elle habite.",
           "exampleFrench": "Il habite à Abidjan.",
@@ -693,6 +745,12 @@
           "english": "You live (polite, or several people)",
           "verb": "habiter",
           "pronunciation": "voo zah-bee-TAY",
+          "syllables": [
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "s (h)a", "guide": "zah", "french": "za", "audio": "assets/audio/a1/u02/part_za.mp3"},
+            {"letters": "bi", "guide": "bee", "french": "bi", "audio": "assets/audio/a1/u03/part_bi.mp3"},
+            {"letters": "te(z)", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/vous_habitez.mp3",
           "note": "With vous, the ending is -ez and sounds like \"ay\". The s of vous sounds like a z.",
           "exampleFrench": "Vous habitez où ?",
@@ -705,6 +763,10 @@
           "french": "En France",
           "english": "In France",
           "pronunciation": "ahn FRAHNSS",
+          "syllables": [
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "franc(e)", "guide": "FRAHNSS", "french": "France", "audio": "assets/audio/a1/u03/part_france.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/en_france.mp3",
           "note": "Countries that are feminine take en. Most of them end in -e: en France, en Côte d'Ivoire.",
           "exampleFrench": "J'habite en France.",
@@ -717,6 +779,12 @@
           "french": "Au Nigeria",
           "english": "In Nigeria",
           "pronunciation": "oh nee-zhay-RYAH",
+          "syllables": [
+            {"letters": "au", "guide": "oh", "french": "au", "audio": "assets/audio/a1/u01/part_au.mp3"},
+            {"letters": "ni", "guide": "nee", "french": "ni", "audio": "assets/audio/a1/u03/part_ni.mp3"},
+            {"letters": "ge", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "ria", "guide": "RYAH", "french": "ria", "audio": "assets/audio/a1/u03/part_ria.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/au_nigeria.mp3",
           "note": "Masculine countries take au: au Nigeria, au Sénégal, au Canada.",
           "exampleFrench": "Il habite au Nigeria.",
@@ -729,6 +797,10 @@
           "french": "Une ville",
           "english": "A town / A city",
           "pronunciation": "ewn VEEL",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "vill(e)", "guide": "VEEL", "french": "ville", "audio": "assets/audio/a1/u03/part_ville.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/une_ville.mp3",
           "note": "Une means \"a\" here. You'll meet un and une again in the next lesson.",
           "exampleFrench": "Lagos est une ville.",
@@ -753,6 +825,10 @@
           "french": "Ici",
           "english": "Here",
           "pronunciation": "ee-SEE",
+          "syllables": [
+            {"letters": "i", "guide": "ee", "french": "i", "audio": "assets/audio/a1/u03/part_i.mp3"},
+            {"letters": "ci", "guide": "SEE", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/ici.mp3",
           "note": "It means the place where you are now.",
           "exampleFrench": "J'habite ici.",
@@ -765,6 +841,10 @@
           "french": "Maintenant",
           "english": "Now",
           "pronunciation": "mant-NAHN",
+          "syllables": [
+            {"letters": "maint(e)", "guide": "mant", "french": "mainte", "audio": "assets/audio/a1/u03/part_mainte.mp3"},
+            {"letters": "nan(t)", "guide": "NAHN", "french": "nant", "audio": "assets/audio/a1/u03/part_nant.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/maintenant.mp3",
           "note": "You can skip the middle e. The last t is silent.",
           "exampleFrench": "Maintenant, j'habite à Paris.",
@@ -1310,6 +1390,11 @@
           "french": "Professeur",
           "english": "Teacher (a man)",
           "pronunciation": "proh-feh-SUHR",
+          "syllables": [
+            {"letters": "pro", "guide": "proh", "french": "pro", "audio": "assets/audio/a1/u03/part_pro.mp3"},
+            {"letters": "fe(s)", "guide": "feh", "french": "fait", "audio": "assets/audio/a1/u03/part_fait.mp3"},
+            {"letters": "seur", "guide": "SUHR", "french": "sœur", "audio": "assets/audio/a1/u03/part_soeur.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/professeur.mp3",
           "note": "French leaves out \"a\" when you say your job: Je suis professeur. A woman is a professeure. It sounds the same. Everyone shortens it to prof.",
           "exampleFrench": "Marc est professeur.",
@@ -1322,6 +1407,10 @@
           "french": "Médecin",
           "english": "Doctor",
           "pronunciation": "mayd-SAN",
+          "syllables": [
+            {"letters": "méd(e)", "guide": "mayd", "french": "mède", "audio": "assets/audio/a1/u03/part_mede.mp3"},
+            {"letters": "cin", "guide": "SAN", "french": "saint", "audio": "assets/audio/a1/u03/part_saint.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/medecin.mp3",
           "note": "The same word for a man and a woman. The middle e is silent.",
           "exampleFrench": "Inès est médecin.",
@@ -1334,6 +1423,11 @@
           "french": "Infirmier",
           "english": "Nurse (a man)",
           "pronunciation": "an-feer-MYAY",
+          "syllables": [
+            {"letters": "in", "guide": "an", "french": "hein", "audio": "assets/audio/a1/u03/part_hein.mp3"},
+            {"letters": "fir", "guide": "feer", "french": "fir", "audio": "assets/audio/a1/u03/part_fir.mp3"},
+            {"letters": "mie(r)", "guide": "MYAY", "french": "mié", "audio": "assets/audio/a1/u03/part_mie.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/infirmier.mp3",
           "note": "A woman is an infirmière, with a clear r at the end: an-feer-MYEHR.",
           "exampleFrench": "Yao est infirmier.",
@@ -1346,6 +1440,10 @@
           "french": "Vendeur",
           "english": "Shop assistant (a man)",
           "pronunciation": "vahn-DUHR",
+          "syllables": [
+            {"letters": "ven", "guide": "vahn", "french": "vent", "audio": "assets/audio/a1/u03/part_vent.mp3"},
+            {"letters": "deur", "guide": "DUHR", "french": "deur", "audio": "assets/audio/a1/u03/part_deur.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/vendeur.mp3",
           "note": "A woman is a vendeuse, and it ends in a z sound: vahn-DUHZ.",
           "exampleFrench": "Hugo est vendeur.",
@@ -1358,6 +1456,11 @@
           "french": "Cuisinier",
           "english": "Cook (a man)",
           "pronunciation": "kwee-zee-NYAY",
+          "syllables": [
+            {"letters": "cui", "guide": "kwee", "french": "cuit", "audio": "assets/audio/a1/u03/part_cuit.mp3"},
+            {"letters": "si", "guide": "zee", "french": "zi", "audio": "assets/audio/a1/u03/part_zi.mp3"},
+            {"letters": "nie(r)", "guide": "NYAY", "french": "nié", "audio": "assets/audio/a1/u03/part_nie.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/cuisinier.mp3",
           "note": "It works like infirmier: a woman is a cuisinière.",
           "exampleFrench": "Moussa est cuisinier.",
@@ -1370,6 +1473,11 @@
           "french": "Ingénieur",
           "english": "Engineer",
           "pronunciation": "an-zhay-NYUHR",
+          "syllables": [
+            {"letters": "in", "guide": "an", "french": "hein", "audio": "assets/audio/a1/u03/part_hein.mp3"},
+            {"letters": "gé", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "nieur", "guide": "NYUHR", "french": "nieur", "audio": "assets/audio/a1/u03/part_nieur.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/ingenieur.mp3",
           "note": "A woman can write ingénieure. It sounds the same.",
           "exampleFrench": "Nadia est ingénieure.",
@@ -1383,6 +1491,11 @@
           "english": "I work",
           "verb": "travailler",
           "pronunciation": "zhuh tra-VY",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "tra", "guide": "tra", "french": "tra", "audio": "assets/audio/a1/u03/part_tra.mp3"},
+            {"letters": "vaill(e)", "guide": "VY", "french": "vaille", "audio": "assets/audio/a1/u03/part_vaille.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/je_travaille.mp3",
           "note": "The end rhymes with \"my\". The verb is travailler. With tu it is tu travailles, and it sounds the same.",
           "exampleFrench": "Je travaille à Dakar.",
@@ -1396,6 +1509,11 @@
           "english": "He works",
           "verb": "travailler",
           "pronunciation": "eel tra-VY",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "tra", "guide": "tra", "french": "tra", "audio": "assets/audio/a1/u03/part_tra.mp3"},
+            {"letters": "vaill(e)", "guide": "VY", "french": "vaille", "audio": "assets/audio/a1/u03/part_vaille.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/il_travaille.mp3",
           "note": "It has the same ending as il habite: just -e. With vous, it is vous travaillez.",
           "exampleFrench": "Il travaille ici.",
@@ -1919,6 +2037,10 @@
           "english": "I speak",
           "verb": "parler",
           "pronunciation": "zhuh PARL",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "parl(e)", "guide": "PARL", "french": "parle", "audio": "assets/audio/a1/u03/part_parle.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/je_parle.mp3",
           "note": "The verb is parler. The final e is silent, so it ends on the l.",
           "exampleFrench": "Je parle avec Awa.",
@@ -1932,6 +2054,10 @@
           "english": "You speak (to a friend)",
           "verb": "parler",
           "pronunciation": "tew PARL",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "parl(es)", "guide": "PARL", "french": "parle", "audio": "assets/audio/a1/u03/part_parle.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/tu_parles.mp3",
           "note": "It sounds just like je parle. The s is only there when you write.",
           "exampleFrench": "Tu parles français ?",
@@ -1945,6 +2071,10 @@
           "english": "He speaks",
           "verb": "parler",
           "pronunciation": "eel PARL",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "parl(e)", "guide": "PARL", "french": "parle", "audio": "assets/audio/a1/u03/part_parle.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/il_parle.mp3",
           "note": "She speaks is elle parle. Learn the endings once: je -e, tu -es, il -e. Most French verbs work this way.",
           "exampleFrench": "Il parle bien.",
@@ -1958,6 +2088,11 @@
           "english": "You speak (polite, or several people)",
           "verb": "parler",
           "pronunciation": "voo par-LAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "par", "guide": "par", "french": "par", "audio": "assets/audio/a1/u03/part_par.mp3"},
+            {"letters": "le(z)", "guide": "LAY", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/vous_parlez.mp3",
           "note": "The ending -ez sounds like \"ay\", as in vous habitez.",
           "exampleFrench": "Vous parlez français ?",
@@ -1970,6 +2105,11 @@
           "french": "Le français",
           "english": "French (the language)",
           "pronunciation": "luh frahn-SEH",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "fran", "guide": "frahn", "french": "franc", "audio": "assets/audio/a1/u03/part_franc.mp3"},
+            {"letters": "çai(s)", "guide": "SEH", "french": "sait", "audio": "assets/audio/a1/u03/part_sait.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/le_francais.mp3",
           "note": "The language is le français. After parler, leave out le: je parle français.",
           "exampleFrench": "Le français, c'est facile !",
@@ -1982,6 +2122,10 @@
           "french": "L'anglais",
           "english": "English (the language)",
           "pronunciation": "lahn-GLEH",
+          "syllables": [
+            {"letters": "l'an", "guide": "lahn", "french": "lent", "audio": "assets/audio/a1/u03/part_lent.mp3"},
+            {"letters": "glai(s)", "guide": "GLEH", "french": "glaie", "audio": "assets/audio/a1/u03/part_glaie.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/langlais.mp3",
           "note": "Le becomes l' before a vowel. The s is silent.",
           "exampleFrench": "Elle parle anglais.",
@@ -1994,6 +2138,10 @@
           "french": "Un peu",
           "english": "A little",
           "pronunciation": "uhn PUH",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "peu", "guide": "PUH", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/un_peu.mp3",
           "note": "Round your lips for peu, as for deux.",
           "exampleFrench": "Je parle un peu français.",
@@ -2020,6 +2168,13 @@
           "english": "I don't understand",
           "verb": "comprendre",
           "pronunciation": "zhuh nuh kohn-prahn PAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "ne", "guide": "nuh", "french": "ne", "audio": "assets/audio/a1/u03/part_ne.mp3"},
+            {"letters": "com", "guide": "kohn", "french": "qu'on", "audio": "assets/audio/a1/u02/part_quon.mp3"},
+            {"letters": "pren(ds)", "guide": "prahn", "french": "prend", "audio": "assets/audio/a1/u03/part_prend.mp3"},
+            {"letters": "pa(s)", "guide": "PAH", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/je_ne_comprends_pas.mp3",
           "note": "Learn it as one block for now. Unit 6 shows how ne… pas works.",
           "exampleFrench": "Désolé, je ne comprends pas.",
@@ -2032,6 +2187,10 @@
           "french": "Avec",
           "english": "With",
           "pronunciation": "ah-VEK",
+          "syllables": [
+            {"letters": "a", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "vec", "guide": "VEK", "french": "vec", "audio": "assets/audio/a1/u03/part_vec.mp3"}
+          ],
           "audio": "assets/audio/a1/u03/avec.mp3",
           "note": "You do hear the c at the end, like a k.",
           "exampleFrench": "Je travaille avec Marc.",
