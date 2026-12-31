@@ -25,6 +25,11 @@
           "french": "Le matin",
           "english": "In the morning",
           "pronunciation": "luh ma-TAN",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "tin", "guide": "TAN", "french": "teint", "audio": "assets/audio/a1/u05/part_teint.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/le_matin.mp3",
           "note": "On its own it means \"every morning\". French needs no word for \"in\".",
           "exampleFrench": "Le matin, je travaille.",
@@ -37,6 +42,12 @@
           "french": "L'après-midi",
           "english": "In the afternoon",
           "pronunciation": "la-preh mee-DEE",
+          "syllables": [
+            {"letters": "l'a", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "prè(s)", "guide": "preh", "french": "près", "audio": "assets/audio/a1/u06/part_pres.mp3"},
+            {"letters": "mi", "guide": "mee", "french": "mi", "audio": "assets/audio/a1/u04/part_mi.mp3"},
+            {"letters": "di", "guide": "DEE", "french": "dit", "audio": "assets/audio/a1/u02/part_dit.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/lapres_midi.mp3",
           "note": "Word for word: the after-noon. You know midi.",
           "exampleFrench": "L'après-midi, je regarde le foot.",
@@ -49,6 +60,10 @@
           "french": "Le soir",
           "english": "In the evening",
           "pronunciation": "luh SWAHR",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "soir", "guide": "SWAHR", "french": "soir", "audio": "assets/audio/a1/u01/part_soir.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/le_soir.mp3",
           "note": "From about six o'clock until you go to bed.",
           "exampleFrench": "Le soir, je suis fatigué.",
@@ -62,6 +77,10 @@
           "english": "I eat",
           "verb": "manger",
           "pronunciation": "zhuh MAHNZH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "mang(e)", "guide": "MAHNZH", "french": "mange", "audio": "assets/audio/a1/u06/part_mange.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_mange.mp3",
           "note": "The verb is manger. The endings are the ones you know: je mange, tu manges, il mange.",
           "exampleFrench": "Je mange à midi.",
@@ -87,6 +106,10 @@
           "english": "I listen to",
           "verb": "écouter",
           "pronunciation": "zhay-KOOT",
+          "syllables": [
+            {"letters": "j'é", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "cout(e)", "guide": "KOOT", "french": "coûte", "audio": "assets/audio/a1/u06/part_coute.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/jecoute.mp3",
           "note": "The verb is écouter. \"To\" is already in it: j'écoute la musique.",
           "exampleFrench": "J'écoute mon père.",
@@ -99,6 +122,11 @@
           "french": "La radio",
           "english": "The radio",
           "pronunciation": "la ra-DYOH",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "ra", "guide": "ra", "french": "rat", "audio": "assets/audio/a1/u06/part_rat.mp3"},
+            {"letters": "dio", "guide": "DYOH", "french": "dio", "audio": "assets/audio/a1/u06/part_dio.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/la_radio.mp3",
           "note": "Feminine, like la photo. Both are short for longer words.",
           "exampleFrench": "J'écoute la radio.",
@@ -112,6 +140,10 @@
           "english": "I go home",
           "verb": "rentrer",
           "pronunciation": "zhuh RAHNTR",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "rentr(e)", "guide": "RAHNTR", "french": "rentre", "audio": "assets/audio/a1/u06/part_rentre.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_rentre.mp3",
           "note": "The verb is rentrer. \"Home\" is already in it, though many add à la maison.",
           "exampleFrench": "Je rentre à six heures.",
@@ -124,6 +156,12 @@
           "french": "À la maison",
           "english": "At home",
           "pronunciation": "ah la meh-ZOHN",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "mai", "guide": "meh", "french": "mais", "audio": "assets/audio/a1/u06/part_mais.mp3"},
+            {"letters": "son", "guide": "ZOHN", "french": "zon", "audio": "assets/audio/a1/u02/part_zon.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/a_la_maison.mp3",
           "note": "It means your home, even if you live in a flat.",
           "exampleFrench": "Le soir, je suis à la maison.",
@@ -137,6 +175,10 @@
           "english": "I have dinner",
           "verb": "dîner",
           "pronunciation": "zhuh DEEN",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "dîn(e)", "guide": "DEEN", "french": "dîne", "audio": "assets/audio/a1/u06/part_dine.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_dine.mp3",
           "note": "The verb is dîner. Le dîner is the meal.",
           "exampleFrench": "Je dîne à huit heures.",
@@ -664,6 +706,13 @@
           "english": "I don't work",
           "verb": "travailler",
           "pronunciation": "zhuh nuh tra-vy PAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "ne", "guide": "nuh", "french": "ne", "audio": "assets/audio/a1/u03/part_ne.mp3"},
+            {"letters": "tra", "guide": "tra", "french": "tra", "audio": "assets/audio/a1/u03/part_tra.mp3"},
+            {"letters": "vaill(e)", "guide": "vy", "french": "vaille", "audio": "assets/audio/a1/u03/part_vaille.mp3"},
+            {"letters": "pa(s)", "guide": "PAH", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_ne_travaille_pas.mp3",
           "note": "Ne goes before the verb and pas after it, like a sandwich. When they speak, many people drop ne: je travaille pas.",
           "exampleFrench": "Je ne travaille pas le dimanche.",
@@ -677,6 +726,11 @@
           "english": "I don't like…",
           "verb": "aimer",
           "pronunciation": "zhuh nem PAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "n'aim(e)", "guide": "nem", "french": "n'aime", "audio": "assets/audio/a1/u06/part_naime.mp3"},
+            {"letters": "pa(s)", "guide": "PAH", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_naime_pas.mp3",
           "note": "Ne becomes n' before a vowel.",
           "exampleFrench": "Je n'aime pas le foot.",
@@ -690,6 +744,12 @@
           "english": "I don't know",
           "verb": "savoir",
           "pronunciation": "zhuh nuh seh PAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "ne", "guide": "nuh", "french": "ne", "audio": "assets/audio/a1/u03/part_ne.mp3"},
+            {"letters": "sai(s)", "guide": "seh", "french": "sait", "audio": "assets/audio/a1/u03/part_sait.mp3"},
+            {"letters": "pa(s)", "guide": "PAH", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_ne_sais_pas.mp3",
           "note": "You will hear it said very fast, almost like \"shay-PAH\". The verb is savoir. It comes back in Unit 10.",
           "exampleFrench": "Où est Marc ? Je ne sais pas.",
@@ -714,6 +774,11 @@
           "french": "Occupé",
           "english": "Busy (a man)",
           "pronunciation": "oh-kew-PAY",
+          "syllables": [
+            {"letters": "o(c)", "guide": "oh", "french": "au", "audio": "assets/audio/a1/u01/part_au.mp3"},
+            {"letters": "cu", "guide": "kew", "french": "cu", "audio": "assets/audio/a1/u06/part_cu.mp3"},
+            {"letters": "pé", "guide": "PAY", "french": "pé", "audio": "assets/audio/a1/u06/part_pe.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/occupe.mp3",
           "note": "A woman writes occupée. It sounds the same. It is also what a toilet door says.",
           "exampleFrench": "Désolé, je suis occupé.",
@@ -726,6 +791,10 @@
           "french": "Toujours",
           "english": "Always",
           "pronunciation": "too-ZHOOR",
+          "syllables": [
+            {"letters": "tou", "guide": "too", "french": "tout", "audio": "assets/audio/a1/u06/part_tout.mp3"},
+            {"letters": "jour(s)", "guide": "ZHOOR", "french": "jour", "audio": "assets/audio/a1/u01/part_jour.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/toujours.mp3",
           "note": "It goes right after the verb: il est toujours là. The s is silent.",
           "exampleFrench": "Il est toujours fatigué.",
@@ -738,6 +807,10 @@
           "french": "Souvent",
           "english": "Often",
           "pronunciation": "soo-VAHN",
+          "syllables": [
+            {"letters": "sou", "guide": "soo", "french": "sous", "audio": "assets/audio/a1/u06/part_sous.mp3"},
+            {"letters": "ven(t)", "guide": "VAHN", "french": "vent", "audio": "assets/audio/a1/u03/part_vent.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/souvent.mp3",
           "note": "Right after the verb too. The t is silent.",
           "exampleFrench": "Je mange souvent ici.",
@@ -750,6 +823,10 @@
           "french": "Jamais",
           "english": "Never",
           "pronunciation": "zha-MEH",
+          "syllables": [
+            {"letters": "ja", "guide": "zha", "french": "ja", "audio": "assets/audio/a1/u03/part_ja.mp3"},
+            {"letters": "mai(s)", "guide": "MEH", "french": "mais", "audio": "assets/audio/a1/u06/part_mais.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/jamais.mp3",
           "note": "It takes the place of pas: je ne travaille jamais.",
           "exampleFrench": "Je ne regarde jamais le foot.",
@@ -762,6 +839,10 @@
           "french": "Pourquoi ?",
           "english": "Why?",
           "pronunciation": "poor-KWAH",
+          "syllables": [
+            {"letters": "pour", "guide": "poor", "french": "pour", "audio": "assets/audio/a1/u06/part_pour.mp3"},
+            {"letters": "quoi", "guide": "KWAH", "french": "quoi", "audio": "assets/audio/a1/u06/part_quoi.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/pourquoi.mp3",
           "note": "Pour is \"for\" and quoi is \"what\": for what?",
           "exampleFrench": "Pourquoi tu es là ?",
@@ -774,6 +855,10 @@
           "french": "Parce que",
           "english": "Because",
           "pronunciation": "parss kuh",
+          "syllables": [
+            {"letters": "parc(e)", "guide": "parss", "french": "parce", "audio": "assets/audio/a1/u06/part_parce.mp3"},
+            {"letters": "que", "guide": "kuh", "french": "que", "audio": "assets/audio/a1/u04/part_que.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/parce_que.mp3",
           "note": "It answers pourquoi. Before a vowel it becomes parce qu': parce qu'il est fatigué.",
           "exampleFrench": "Parce que je suis fatigué.",
@@ -1299,6 +1384,11 @@
           "english": "We speak",
           "verb": "parler",
           "pronunciation": "noo par-LOHN",
+          "syllables": [
+            {"letters": "nou(s)", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "par", "guide": "par", "french": "par", "audio": "assets/audio/a1/u03/part_par.mp3"},
+            {"letters": "lon(s)", "guide": "LOHN", "french": "long", "audio": "assets/audio/a1/u05/part_long.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/nous_parlons.mp3",
           "note": "With nous, every -er verb ends in -ons. One vowel through the nose, and a silent s.",
           "exampleFrench": "Nous parlons français.",
@@ -1312,6 +1402,11 @@
           "english": "We eat",
           "verb": "manger",
           "pronunciation": "noo mahn-ZHOHN",
+          "syllables": [
+            {"letters": "nou(s)", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "man", "guide": "mahn", "french": "ment", "audio": "assets/audio/a1/u01/part_ment.mp3"},
+            {"letters": "geon(s)", "guide": "ZHOHN", "french": "jonc", "audio": "assets/audio/a1/u06/part_jonc.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/nous_mangeons.mp3",
           "note": "It keeps its e, so that the g stays soft. Nous commençons gets its ç for the same reason.",
           "exampleFrench": "Nous mangeons à midi.",
@@ -1325,6 +1420,12 @@
           "english": "You listen to (polite, or several people)",
           "verb": "écouter",
           "pronunciation": "voo zay-koo-TAY",
+          "syllables": [
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "s é", "guide": "zay", "french": "zé", "audio": "assets/audio/a1/u02/part_ze.mp3"},
+            {"letters": "cou", "guide": "koo", "french": "cou", "audio": "assets/audio/a1/u04/part_cou.mp3"},
+            {"letters": "te(z)", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/vous_ecoutez.mp3",
           "note": "The s of vous sounds like a z before a vowel.",
           "exampleFrench": "Vous écoutez la radio ?",
@@ -1338,6 +1439,11 @@
           "english": "They work",
           "verb": "travailler",
           "pronunciation": "eel tra-VY",
+          "syllables": [
+            {"letters": "il(s)", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "tra", "guide": "tra", "french": "tra", "audio": "assets/audio/a1/u03/part_tra.mp3"},
+            {"letters": "vaill(ent)", "guide": "VY", "french": "vaille", "audio": "assets/audio/a1/u03/part_vaille.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/ils_travaillent.mp3",
           "note": "The ending -ent is silent. It sounds just like il travaille, so the rest of the sentence tells you.",
           "exampleFrench": "Ils travaillent à Lyon.",
@@ -1351,6 +1457,11 @@
           "english": "They live (only women)",
           "verb": "habiter",
           "pronunciation": "el zah-BEET",
+          "syllables": [
+            {"letters": "ell(e)", "guide": "el", "french": "elle", "audio": "assets/audio/a1/u01/part_elle.mp3"},
+            {"letters": "s (h)a", "guide": "zah", "french": "za", "audio": "assets/audio/a1/u02/part_za.mp3"},
+            {"letters": "bit(ent)", "guide": "BEET", "french": "bitte", "audio": "assets/audio/a1/u03/part_bitte.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/elles_habitent.mp3",
           "note": "Before a vowel you hear a z, and that tells you it is several people: elles habitent, but elle habite.",
           "exampleFrench": "Elles habitent ici.",
@@ -1375,6 +1486,10 @@
           "french": "Ensemble",
           "english": "Together",
           "pronunciation": "ahn-SAHNBL",
+          "syllables": [
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "sembl(e)", "guide": "SAHNBL", "french": "semble", "audio": "assets/audio/a1/u06/part_semble.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/ensemble.mp3",
           "note": "Two nasal sounds. The end is very light.",
           "exampleFrench": "On travaille ensemble.",
@@ -1387,6 +1502,11 @@
           "french": "Tous les jours",
           "english": "Every day",
           "pronunciation": "too lay ZHOOR",
+          "syllables": [
+            {"letters": "tou(s)", "guide": "too", "french": "tout", "audio": "assets/audio/a1/u06/part_tout.mp3"},
+            {"letters": "le(s)", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "jour(s)", "guide": "ZHOOR", "french": "jour", "audio": "assets/audio/a1/u01/part_jour.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/tous_les_jours.mp3",
           "note": "Word for word: all the days. None of the s's are heard.",
           "exampleFrench": "Je mange ici tous les jours.",
@@ -1399,6 +1519,11 @@
           "french": "La semaine",
           "english": "The week",
           "pronunciation": "la suh-MEN",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "se", "guide": "suh", "french": "ce", "audio": "assets/audio/a1/u06/part_ce.mp3"},
+            {"letters": "main(e)", "guide": "MEN", "french": "mène", "audio": "assets/audio/a1/u06/part_mene.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/la_semaine.mp3",
           "note": "You know it from la semaine prochaine. En semaine means Monday to Friday.",
           "exampleFrench": "La semaine, je travaille.",
@@ -1411,6 +1536,11 @@
           "french": "Le travail",
           "english": "Work / The job",
           "pronunciation": "luh tra-VY",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "tra", "guide": "tra", "french": "tra", "audio": "assets/audio/a1/u03/part_tra.mp3"},
+            {"letters": "vail", "guide": "VY", "french": "vaille", "audio": "assets/audio/a1/u03/part_vaille.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/le_travail.mp3",
           "note": "It sounds just like the verb, je travaille.",
           "exampleFrench": "J'aime mon travail.",
@@ -1926,6 +2056,10 @@
           "english": "I do / I make",
           "verb": "faire",
           "pronunciation": "zhuh FEH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "fai(s)", "guide": "FEH", "french": "fait", "audio": "assets/audio/a1/u03/part_fait.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/je_fais.mp3",
           "note": "The verb is faire, one of the most useful in French. You know tu fais from Tu fais quoi dans la vie ?",
           "exampleFrench": "Je fais un café.",
@@ -1939,6 +2073,10 @@
           "english": "He does / He makes",
           "verb": "faire",
           "pronunciation": "eel FEH",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "fai(t)", "guide": "FEH", "french": "fait", "audio": "assets/audio/a1/u03/part_fait.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/il_fait.mp3",
           "note": "Je fais, tu fais, il fait: all three sound the same.",
           "exampleFrench": "Il fait beaucoup de choses.",
@@ -1952,6 +2090,11 @@
           "english": "We do / We make",
           "verb": "faire",
           "pronunciation": "noo fuh-ZOHN",
+          "syllables": [
+            {"letters": "nou(s)", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "fai", "guide": "fuh", "french": "feu", "audio": "assets/audio/a1/u06/part_feu.mp3"},
+            {"letters": "son(s)", "guide": "ZOHN", "french": "zon", "audio": "assets/audio/a1/u02/part_zon.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/nous_faisons.mp3",
           "note": "A surprise: here ai sounds like \"uh\".",
           "exampleFrench": "Nous faisons un café.",
@@ -1965,6 +2108,10 @@
           "english": "You do / You make (polite, or several people)",
           "verb": "faire",
           "pronunciation": "voo FET",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "fait(es)", "guide": "FET", "french": "faites", "audio": "assets/audio/a1/u06/part_faites.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/vous_faites.mp3",
           "note": "No -ez here! Only three verbs do this: vous faites, vous êtes, vous dites.",
           "exampleFrench": "Vous faites quoi ?",
@@ -1978,6 +2125,10 @@
           "english": "They do / They make",
           "verb": "faire",
           "pronunciation": "eel FOHN",
+          "syllables": [
+            {"letters": "il(s)", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "fon(t)", "guide": "FOHN", "french": "font", "audio": "assets/audio/a1/u06/part_font.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/ils_font.mp3",
           "note": "It rhymes with ils vont, ils sont and ils ont.",
           "exampleFrench": "Ils font un gâteau.",
@@ -1991,6 +2142,11 @@
           "english": "To do the food shopping",
           "verb": "faire",
           "pronunciation": "fehr lay KOORSS",
+          "syllables": [
+            {"letters": "fair(e)", "guide": "fehr", "french": "faire", "audio": "assets/audio/a1/u06/part_faire.mp3"},
+            {"letters": "le(s)", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "cours(es)", "guide": "KOORSS", "french": "course", "audio": "assets/audio/a1/u06/part_course.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/faire_les_courses.mp3",
           "note": "For food and things for the house. For clothes and fun, people say faire du shopping.",
           "exampleFrench": "Je fais les courses le samedi.",
@@ -2004,6 +2160,12 @@
           "english": "To cook",
           "verb": "faire",
           "pronunciation": "fehr la kwee-ZEEN",
+          "syllables": [
+            {"letters": "fair(e)", "guide": "fehr", "french": "faire", "audio": "assets/audio/a1/u06/part_faire.mp3"},
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "cui", "guide": "kwee", "french": "cuit", "audio": "assets/audio/a1/u03/part_cuit.mp3"},
+            {"letters": "sin(e)", "guide": "ZEEN", "french": "zine", "audio": "assets/audio/a1/u06/part_zine.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/faire_la_cuisine.mp3",
           "note": "La cuisine is also the kitchen. You know cuisinier, a cook.",
           "exampleFrench": "Mon père fait la cuisine.",
@@ -2017,6 +2179,12 @@
           "english": "To clean the house",
           "verb": "faire",
           "pronunciation": "fehr luh may-NAHZH",
+          "syllables": [
+            {"letters": "fair(e)", "guide": "fehr", "french": "faire", "audio": "assets/audio/a1/u06/part_faire.mp3"},
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "mé", "guide": "may", "french": "mes", "audio": "assets/audio/a1/u03/part_mes.mp3"},
+            {"letters": "nag(e)", "guide": "NAHZH", "french": "nage", "audio": "assets/audio/a1/u06/part_nage.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/faire_le_menage.mp3",
           "note": "Cleaning and tidying, all in one.",
           "exampleFrench": "On fait le ménage ensemble.",
@@ -2029,6 +2197,10 @@
           "french": "D'abord",
           "english": "First",
           "pronunciation": "da-BOR",
+          "syllables": [
+            {"letters": "d'a", "guide": "da", "french": "da", "audio": "assets/audio/a1/u06/part_da.mp3"},
+            {"letters": "bor(d)", "guide": "BOR", "french": "bord", "audio": "assets/audio/a1/u06/part_bord.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/dabord.mp3",
           "note": "For the first thing you do. The d at the end is silent.",
           "exampleFrench": "D'abord, je mange.",
@@ -2041,6 +2213,10 @@
           "french": "Après",
           "english": "After / Then",
           "pronunciation": "a-PREH",
+          "syllables": [
+            {"letters": "a", "guide": "a", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "prè(s)", "guide": "PREH", "french": "près", "audio": "assets/audio/a1/u06/part_pres.mp3"}
+          ],
           "audio": "assets/audio/a1/u06/apres.mp3",
           "note": "Alone it means \"then\". Before a noun it means \"after\": après le travail.",
           "exampleFrench": "Après, je travaille.",
