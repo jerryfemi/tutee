@@ -1,3 +1,3 @@
-a1-u01 a1-u02 a1-u03 a1-u04 a1-u05 a1-u06 a1-u07 a1-u08 a1-u09 a1-u10
-2
---missing --rounds=6
+a1-u02 a1-u03 a1-u05 a1-u08
+1
+--rounds=3 --seed=6 --only=avons.mp3,oui_je_suis_nigeriane.mp3,elle_a_quatre_vingt_dix_ans_et_elle_est_tres_sympa.mp3,le_riz_nest_pas_cher_ici.mp3
