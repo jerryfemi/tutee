@@ -29,6 +29,7 @@
           "audio": "assets/audio/a2/u03/je_me_leve.mp3",
           "note": "Some verbs carry a little word for \"myself\": je me lève is \"I raise myself\". The verb is se lever.",
           "exampleFrench": "Je me lève à sept heures.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_leve_a_sept_heures.mp3",
           "exampleEnglish": "I get up at seven."
         },
         {
@@ -41,6 +42,7 @@
           "audio": "assets/audio/a2/u03/tu_te_leves.mp3",
           "note": "The little word follows the person: je me, tu te, il se.",
           "exampleFrench": "Tu te lèves à quelle heure ?",
+          "exampleAudio": "assets/audio/a2/u03/tu_te_leves_a_quelle_heure.mp3",
           "exampleEnglish": "What time do you get up?"
         },
         {
@@ -53,6 +55,7 @@
           "audio": "assets/audio/a2/u03/il_se_leve.mp3",
           "note": "Se works for il, elle, on, ils and elles.",
           "exampleFrench": "Il se lève à midi le dimanche.",
+          "exampleAudio": "assets/audio/a2/u03/il_se_leve_a_midi_le_dimanche.mp3",
           "exampleEnglish": "He gets up at noon on Sundays."
         },
         {
@@ -65,6 +68,7 @@
           "audio": "assets/audio/a2/u03/nous_nous_levons.mp3",
           "note": "Two times nous: the person, then the little word. When speaking: on se lève.",
           "exampleFrench": "Nous nous levons ensemble.",
+          "exampleAudio": "assets/audio/a2/u03/nous_nous_levons_ensemble.mp3",
           "exampleEnglish": "We get up together."
         },
         {
@@ -77,6 +81,7 @@
           "audio": "assets/audio/a2/u03/vous_vous_levez.mp3",
           "note": "Two times vous, in the same way.",
           "exampleFrench": "Vous vous levez tôt ?",
+          "exampleAudio": "assets/audio/a2/u03/vous_vous_levez_tot.mp3",
           "exampleEnglish": "Do you get up early?"
         },
         {
@@ -89,6 +94,7 @@
           "audio": "assets/audio/a2/u03/je_me_couche.mp3",
           "note": "The opposite of je me lève. The verb is se coucher.",
           "exampleFrench": "Je me couche à minuit.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_couche_a_minuit.mp3",
           "exampleEnglish": "I go to bed at midnight."
         },
         {
@@ -101,6 +107,7 @@
           "audio": "assets/audio/a2/u03/je_me_reveille.mp3",
           "note": "You open your eyes: je me réveille. You leave the bed: je me lève.",
           "exampleFrench": "Je me réveille à six heures.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_reveille_a_six_heures.mp3",
           "exampleEnglish": "I wake up at six."
         },
         {
@@ -112,6 +119,7 @@
           "audio": "assets/audio/a2/u03/tot.mp3",
           "note": "The opposite of tard. The last t is silent.",
           "exampleFrench": "Il est trop tôt !",
+          "exampleAudio": "assets/audio/a2/u03/il_est_trop_tot.mp3",
           "exampleEnglish": "It's too early!"
         },
         {
@@ -123,6 +131,7 @@
           "audio": "assets/audio/a2/u03/dhabitude.mp3",
           "note": "Put it at the start of the sentence. The h is silent.",
           "exampleFrench": "D'habitude, je dîne à huit heures.",
+          "exampleAudio": "assets/audio/a2/u03/dhabitude_je_dine_a_huit_heures.mp3",
           "exampleEnglish": "I usually have dinner at eight."
         },
         {
@@ -134,6 +143,7 @@
           "audio": "assets/audio/a2/u03/le_reveil.mp3",
           "note": "It sounds like the end of je me réveille. It also means \"waking up\".",
           "exampleFrench": "Le réveil sonne à six heures.",
+          "exampleAudio": "assets/audio/a2/u03/le_reveil_sonne_a_six_heures.mp3",
           "exampleEnglish": "The alarm rings at six."
         }
       ],
@@ -651,6 +661,7 @@
           "audio": "assets/audio/a2/u03/je_me_douche.mp3",
           "note": "The verb is se doucher. Prendre une douche means the same.",
           "exampleFrench": "Je me douche le matin.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_douche_le_matin.mp3",
           "exampleEnglish": "I have a shower in the morning."
         },
         {
@@ -663,6 +674,7 @@
           "audio": "assets/audio/a2/u03/je_me_lave_les_mains.mp3",
           "note": "For parts of your body, French says \"I wash myself the hands\": les, not mes.",
           "exampleFrench": "Je me lave les mains avant le repas.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_lave_les_mains_avant_le_repas.mp3",
           "exampleEnglish": "I wash my hands before the meal."
         },
         {
@@ -675,6 +687,7 @@
           "audio": "assets/audio/a2/u03/je_mhabille.mp3",
           "note": "Before a vowel or a silent h, me becomes m', te becomes t' and se becomes s'.",
           "exampleFrench": "Je m'habille dans ma chambre.",
+          "exampleAudio": "assets/audio/a2/u03/je_mhabille_dans_ma_chambre.mp3",
           "exampleEnglish": "I get dressed in my room."
         },
         {
@@ -687,6 +700,7 @@
           "audio": "assets/audio/a2/u03/je_me_brosse_les_dents.mp3",
           "note": "Again les, not mes. The t and s of dents are silent.",
           "exampleFrench": "Je me brosse les dents deux fois.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_brosse_les_dents_deux_fois.mp3",
           "exampleEnglish": "I brush my teeth twice."
         },
         {
@@ -699,6 +713,7 @@
           "audio": "assets/audio/a2/u03/elle_se_prepare.mp3",
           "note": "For everything you do before going out.",
           "exampleFrench": "Elle se prépare en dix minutes.",
+          "exampleAudio": "assets/audio/a2/u03/elle_se_prepare_en_dix_minutes.mp3",
           "exampleEnglish": "She gets ready in ten minutes."
         },
         {
@@ -711,6 +726,7 @@
           "audio": "assets/audio/a2/u03/ils_se_depechent.mp3",
           "note": "You don't hear the -ent.",
           "exampleFrench": "Ils se dépêchent le matin.",
+          "exampleAudio": "assets/audio/a2/u03/ils_se_depechent_le_matin.mp3",
           "exampleEnglish": "They hurry in the morning."
         },
         {
@@ -723,6 +739,7 @@
           "audio": "assets/audio/a2/u03/depeche_toi.mp3",
           "note": "In an order, the little word goes to the end, and te becomes toi. With vous: dépêchez-vous !",
           "exampleFrench": "Dépêche-toi, il est tard !",
+          "exampleAudio": "assets/audio/a2/u03/depeche_toi_il_est_tard.mp3",
           "exampleEnglish": "Hurry up, it's late!"
         },
         {
@@ -734,6 +751,7 @@
           "audio": "assets/audio/a2/u03/presse.mp3",
           "note": "A person can be pressé, and so can an orange: un jus d'orange pressé.",
           "exampleFrench": "Désolé, je suis pressé.",
+          "exampleAudio": "assets/audio/a2/u03/desole_je_suis_presse_2.mp3",
           "exampleEnglish": "Sorry, I'm in a hurry."
         },
         {
@@ -745,6 +763,7 @@
           "audio": "assets/audio/a2/u03/en_retard.mp3",
           "note": "En retard is for people and trains. Tard is for the time of day.",
           "exampleFrench": "Je suis en retard !",
+          "exampleAudio": "assets/audio/a2/u03/je_suis_en_retard.mp3",
           "exampleEnglish": "I'm late!"
         },
         {
@@ -756,6 +775,7 @@
           "audio": "assets/audio/a2/u03/vite.mp3",
           "note": "It never changes. As an order: Vite !",
           "exampleFrench": "Tu manges trop vite.",
+          "exampleAudio": "assets/audio/a2/u03/tu_manges_trop_vite.mp3",
           "exampleEnglish": "You eat too fast."
         }
       ],
@@ -1275,6 +1295,7 @@
           "audio": "assets/audio/a2/u03/je_ne_me_leve_pas.mp3",
           "note": "Ne and pas go around both words: ne me lève pas.",
           "exampleFrench": "Je ne me lève pas tôt le dimanche.",
+          "exampleAudio": "assets/audio/a2/u03/je_ne_me_leve_pas_tot_le_dimanche.mp3",
           "exampleEnglish": "I don't get up early on Sundays."
         },
         {
@@ -1287,6 +1308,7 @@
           "audio": "assets/audio/a2/u03/je_vais_me_coucher.mp3",
           "note": "After another verb, me stays just before the second one.",
           "exampleFrench": "Bonne nuit, je vais me coucher.",
+          "exampleAudio": "assets/audio/a2/u03/bonne_nuit_je_vais_me_coucher.mp3",
           "exampleEnglish": "Good night, I'm going to bed."
         },
         {
@@ -1299,6 +1321,7 @@
           "audio": "assets/audio/a2/u03/je_me_repose.mp3",
           "note": "From se reposer. Remember: rester is to stay.",
           "exampleFrench": "Le dimanche, je me repose.",
+          "exampleAudio": "assets/audio/a2/u03/le_dimanche_je_me_repose.mp3",
           "exampleEnglish": "On Sundays, I rest."
         },
         {
@@ -1311,6 +1334,7 @@
           "audio": "assets/audio/a2/u03/je_mennuie.mp3",
           "note": "You know its cousin: ennuyeux, boring.",
           "exampleFrench": "Je m'ennuie sans toi.",
+          "exampleAudio": "assets/audio/a2/u03/je_mennuie_sans_toi.mp3",
           "exampleEnglish": "I'm bored without you."
         },
         {
@@ -1323,6 +1347,7 @@
           "audio": "assets/audio/a2/u03/on_samuse.mp3",
           "note": "From s'amuser. As a wish: Amuse-toi bien !",
           "exampleFrench": "On s'amuse bien ici !",
+          "exampleAudio": "assets/audio/a2/u03/on_samuse_bien_ici.mp3",
           "exampleEnglish": "We're having a lot of fun here!"
         },
         {
@@ -1335,6 +1360,7 @@
           "audio": "assets/audio/a2/u03/je_moccupe_de.mp3",
           "note": "For children, for the cooking, for a problem.",
           "exampleFrench": "Je m'occupe de ma petite sœur.",
+          "exampleAudio": "assets/audio/a2/u03/je_moccupe_de_ma_petite_soeur.mp3",
           "exampleEnglish": "I look after my little sister."
         },
         {
@@ -1347,6 +1373,7 @@
           "audio": "assets/audio/a2/u03/tu_tentends_bien_avec.mp3",
           "note": "From s'entendre.",
           "exampleFrench": "Tu t'entends bien avec tes parents ?",
+          "exampleAudio": "assets/audio/a2/u03/tu_tentends_bien_avec_tes_parents.mp3",
           "exampleEnglish": "Do you get on well with your parents?"
         },
         {
@@ -1358,6 +1385,7 @@
           "audio": "assets/audio/a2/u03/parfois.mp3",
           "note": "Quelquefois means the same. In between souvent and jamais.",
           "exampleFrench": "Parfois, je mange au restaurant.",
+          "exampleAudio": "assets/audio/a2/u03/parfois_je_mange_au_restaurant.mp3",
           "exampleEnglish": "Sometimes I eat at a restaurant."
         },
         {
@@ -1369,6 +1397,7 @@
           "audio": "assets/audio/a2/u03/chaque.mp3",
           "note": "Always with one thing: chaque jour, but tous les jours.",
           "exampleFrench": "Chaque soir, je lis un peu.",
+          "exampleAudio": "assets/audio/a2/u03/chaque_soir_je_lis_un_peu.mp3",
           "exampleEnglish": "Every evening, I read a little."
         },
         {
@@ -1380,6 +1409,7 @@
           "audio": "assets/audio/a2/u03/rarement.mp3",
           "note": "It goes after the verb, like souvent.",
           "exampleFrench": "Je sors rarement le lundi.",
+          "exampleAudio": "assets/audio/a2/u03/je_sors_rarement_le_lundi.mp3",
           "exampleEnglish": "I rarely go out on Mondays."
         }
       ],
@@ -1890,6 +1920,7 @@
           "audio": "assets/audio/a2/u03/je_me_suis_leve.mp3",
           "note": "Verbs with me, te, se always use être in the past. A woman writes levée.",
           "exampleFrench": "Je me suis levé à cinq heures.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_suis_leve_a_cinq_heures.mp3",
           "exampleEnglish": "I got up at five."
         },
         {
@@ -1902,6 +1933,7 @@
           "audio": "assets/audio/a2/u03/tu_tes_couche.mp3",
           "note": "Te becomes t' before es. To a woman: couchée.",
           "exampleFrench": "Tu t'es couché à quelle heure ?",
+          "exampleAudio": "assets/audio/a2/u03/tu_tes_couche_a_quelle_heure.mp3",
           "exampleEnglish": "What time did you go to bed?"
         },
         {
@@ -1914,6 +1946,7 @@
           "audio": "assets/audio/a2/u03/elle_sest_depechee.mp3",
           "note": "Se becomes s' before est. For a woman, add an e.",
           "exampleFrench": "Elle s'est dépêchée pour prendre le bus.",
+          "exampleAudio": "assets/audio/a2/u03/elle_sest_depechee_pour_prendre_le_bus.mp3",
           "exampleEnglish": "She hurried to catch the bus."
         },
         {
@@ -1926,6 +1959,7 @@
           "audio": "assets/audio/a2/u03/on_sest_amuses.mp3",
           "note": "With on for \"we\", add an s: amusés. You don't hear it.",
           "exampleFrench": "On s'est bien amusés à la fête.",
+          "exampleAudio": "assets/audio/a2/u03/on_sest_bien_amuses_a_la_fete.mp3",
           "exampleEnglish": "We had a lot of fun at the party."
         },
         {
@@ -1938,6 +1972,7 @@
           "audio": "assets/audio/a2/u03/nous_nous_sommes_reposes.mp3",
           "note": "The whole pattern: person, little word, être, past form.",
           "exampleFrench": "Nous nous sommes reposés à la plage.",
+          "exampleAudio": "assets/audio/a2/u03/nous_nous_sommes_reposes_a_la_plage.mp3",
           "exampleEnglish": "We rested at the beach."
         },
         {
@@ -1950,6 +1985,7 @@
           "audio": "assets/audio/a2/u03/je_ne_me_suis_pas_reveille.mp3",
           "note": "Ne and pas go around me suis.",
           "exampleFrench": "Désolé, je ne me suis pas réveillé.",
+          "exampleAudio": "assets/audio/a2/u03/desole_je_ne_me_suis_pas_reveille.mp3",
           "exampleEnglish": "Sorry, I didn't wake up."
         },
         {
@@ -1962,6 +1998,7 @@
           "audio": "assets/audio/a2/u03/quest_ce_qui_sest_passe.mp3",
           "note": "Learn it as one piece. For now: Qu'est-ce qui se passe ?",
           "exampleFrench": "Tu es triste ? Qu'est-ce qui s'est passé ?",
+          "exampleAudio": "assets/audio/a2/u03/tu_es_triste_quest_ce_qui_sest_passe.mp3",
           "exampleEnglish": "Are you sad? What happened?"
         },
         {
@@ -1973,6 +2010,7 @@
           "audio": "assets/audio/a2/u03/ce_matin.mp3",
           "note": "Like ce soir. It can be for now or for a morning that is over.",
           "exampleFrench": "Ce matin, je me suis levé tôt.",
+          "exampleAudio": "assets/audio/a2/u03/ce_matin_je_me_suis_leve_tot.mp3",
           "exampleEnglish": "This morning, I got up early."
         },
         {
@@ -1984,6 +2022,7 @@
           "audio": "assets/audio/a2/u03/avant.mp3",
           "note": "The opposite of après. Before a verb: avant de manger.",
           "exampleFrench": "Je me douche avant le petit-déjeuner.",
+          "exampleAudio": "assets/audio/a2/u03/je_me_douche_avant_le_petit_dejeuner.mp3",
           "exampleEnglish": "I have a shower before breakfast."
         },
         {
@@ -1995,6 +2034,7 @@
           "audio": "assets/audio/a2/u03/le_bruit.mp3",
           "note": "The t is silent. For a noise you make: faire du bruit.",
           "exampleFrench": "Il y a trop de bruit ici.",
+          "exampleAudio": "assets/audio/a2/u03/il_y_a_trop_de_bruit_ici.mp3",
           "exampleEnglish": "There is too much noise here."
         }
       ],
@@ -3001,5 +3041,43 @@
       "Demain, je vais me lever tôt"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"D'habitude, je me couche tard.","audio":"assets/audio/a2/u03/dhabitude_je_me_couche_tard.mp3"},
+    {"french":"Je me réveille tôt.","audio":"assets/audio/a2/u03/je_me_reveille_tot.mp3"},
+    {"french":"Nous nous levons à six heures le lundi.","audio":"assets/audio/a2/u03/nous_nous_levons_a_six_heures_le_lundi.mp3"},
+    {"french":"Le réveil sonne trop tôt !","audio":"assets/audio/a2/u03/le_reveil_sonne_trop_tot.mp3"},
+    {"french":"Je me couche à onze heures.","audio":"assets/audio/a2/u03/je_me_couche_a_onze_heures.mp3"},
+    {"french":"C'est trop tôt !","audio":"assets/audio/a2/u03/cest_trop_tot.mp3"},
+    {"french":"Vous vous levez à quelle heure ?","audio":"assets/audio/a2/u03/vous_vous_levez_a_quelle_heure.mp3"},
+    {"french":"Je me lève à… et je me couche à…","audio":"assets/audio/a2/u03/je_me_leve_a_et_je_me_couche_a.mp3"},
+    {"french":"Je me prépare","audio":"assets/audio/a2/u03/je_me_prepare.mp3"},
+    {"french":"Je me douche, puis je m'habille.","audio":"assets/audio/a2/u03/je_me_douche_puis_je_mhabille.mp3"},
+    {"french":"Nous sommes en retard, vite !","audio":"assets/audio/a2/u03/nous_sommes_en_retard_vite.mp3"},
+    {"french":"Je suis pressé.","audio":"assets/audio/a2/u03/je_suis_presse.mp3"},
+    {"french":"Je me douche le soir.","audio":"assets/audio/a2/u03/je_me_douche_le_soir.mp3"},
+    {"french":"D'abord, je… Puis je… Ensuite, je…","audio":"assets/audio/a2/u03/dabord_je_puis_je_ensuite_je.mp3"},
+    {"french":"Chaque semaine","audio":"assets/audio/a2/u03/chaque_semaine.mp3"},
+    {"french":"Je vais me reposer ce soir.","audio":"assets/audio/a2/u03/je_vais_me_reposer_ce_soir.mp3"},
+    {"french":"Je m'occupe de mon frère.","audio":"assets/audio/a2/u03/je_moccupe_de_mon_frere.mp3"},
+    {"french":"On s'amuse toujours ensemble.","audio":"assets/audio/a2/u03/on_samuse_toujours_ensemble.mp3"},
+    {"french":"Parfois, je m'ennuie au travail.","audio":"assets/audio/a2/u03/parfois_je_mennuie_au_travail.mp3"},
+    {"french":"Je ne me lève pas tôt.","audio":"assets/audio/a2/u03/je_ne_me_leve_pas_tot.mp3"},
+    {"french":"On s'amuse bien !","audio":"assets/audio/a2/u03/on_samuse_bien.mp3"},
+    {"french":"Tu t'entends bien avec ton frère ?","audio":"assets/audio/a2/u03/tu_tentends_bien_avec_ton_frere.mp3"},
+    {"french":"Je… rarement…","audio":"assets/audio/a2/u03/je_rarement.mp3"},
+    {"french":"Ce matin, je me suis levé très tard.","audio":"assets/audio/a2/u03/ce_matin_je_me_suis_leve_tres_tard.mp3"},
+    {"french":"Il y a trop de bruit.","audio":"assets/audio/a2/u03/il_y_a_trop_de_bruit.mp3"},
+    {"french":"On s'est bien amusés !","audio":"assets/audio/a2/u03/on_sest_bien_amuses.mp3"},
+    {"french":"Ce matin, je me suis… et je me suis…","audio":"assets/audio/a2/u03/ce_matin_je_me_suis_et_je_me_suis.mp3"},
+    {"french":"Je ne me suis pas réveillé ce matin.","audio":"assets/audio/a2/u03/je_ne_me_suis_pas_reveille_ce_matin.mp3"},
+    {"french":"Nous nous levons tôt chaque matin.","audio":"assets/audio/a2/u03/nous_nous_levons_tot_chaque_matin.mp3"},
+    {"french":"Je vais me reposer, il y a trop de bruit ici.","audio":"assets/audio/a2/u03/je_vais_me_reposer_il_y_a_trop_de_bruit_ici.mp3"},
+    {"french":"Nous nous sommes reposés à la plage toute la journée.","audio":"assets/audio/a2/u03/nous_nous_sommes_reposes_a_la_plage_toute_la_journee.mp3"},
+    {"french":"Je me suis levé à cinq heures ce matin.","audio":"assets/audio/a2/u03/je_me_suis_leve_a_cinq_heures_ce_matin.mp3"},
+    {"french":"Je m'ennuie à la maison.","audio":"assets/audio/a2/u03/je_mennuie_a_la_maison.mp3"},
+    {"french":"Je me couche tôt chaque soir.","audio":"assets/audio/a2/u03/je_me_couche_tot_chaque_soir.mp3"},
+    {"french":"Je me repose le dimanche.","audio":"assets/audio/a2/u03/je_me_repose_le_dimanche.mp3"},
+    {"french":"Désolé, je suis en retard. Ce matin…","audio":"assets/audio/a2/u03/desole_je_suis_en_retard_ce_matin.mp3"}
+  ]
 }
