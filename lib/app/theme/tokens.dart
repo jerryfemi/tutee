@@ -79,20 +79,25 @@ abstract final class AppMotion {
   static const listeningBreathe = Duration(milliseconds: 2400);
   static const thinkingRotate = Duration(milliseconds: 3000);
   static const tickPop = Duration(milliseconds: 300);
+
   /// How long a pair that doesn't fit stays marked.
   static const missedPair = Duration(milliseconds: 700);
+
   /// How long Word flash shows a result before the next word. A miss stays
   /// longer, to read the right answer.
   static const flashRight = Duration(milliseconds: 500);
   static const flashMiss = Duration(milliseconds: 1500);
+
   /// Between two readings of how loud the learner is.
   static const soundLevel = Duration(milliseconds: 100);
+
   /// A device voice that is silent for this long is not coming.
   static const voiceStart = Duration(seconds: 4);
 
   /// How early Pompon's mouth moves, because a change of shape takes 60 ms
   /// (tool/pompon/quick_mouth.dart).
   static const mouthLead = Duration(milliseconds: 40);
+
   /// The tab bar's button moving to another tab, a little past it and back.
   static const tabSlide = Duration(milliseconds: 360);
   static const spring = Cubic(0.34, 1.4, 0.64, 1);
@@ -100,31 +105,41 @@ abstract final class AppMotion {
 
   /// Something travelling to its new place, such as a word into a sentence.
   static const fly = Duration(milliseconds: 340);
+
   /// Pompon running to his place in another tab.
   static const run = Duration(milliseconds: 420);
   static const settle = Cubic(0.3, 0.1, 0.2, 1);
+
   /// Something new coming in, and the moment between two that come together.
   static const arrive = Duration(milliseconds: 280);
   static const arriveStep = Duration(milliseconds: 45);
+
   /// The words of a lesson coming together around Pompon, and its results
   /// counting up. Seen once, so they take their time.
   static const gather = Duration(milliseconds: 520);
   static const countUp = Duration(milliseconds: 1000);
+
   /// Home is back and the row has its tick. Then the flame leaves for the streak.
   static const flameWait = Duration(milliseconds: 600);
+
   /// One card leaving a deck and the next one stepping forward.
   static const deal = Duration(milliseconds: 420);
+
   /// A page growing out of what was tapped, and folding back.
   static const open = Duration(milliseconds: 320);
   static const close = Duration(milliseconds: 280);
+
   /// Pompon's jump at a right answer, and the shake of one that isn't.
   static const hop = Duration(milliseconds: 520);
   static const nudge = Duration(milliseconds: 260);
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
-  /// The opening screen: Pompon pops up (1.8 s), with a moment to load him.
-  static const opening = Duration(milliseconds: 2200);
+
+  /// The opening screen, and how long it waits for Pompon to load.
+  static const opening = Duration(milliseconds: 2300);
+  static const openingWait = Duration(milliseconds: 800);
+
   /// How long Pompon waves hello.
   static const wave = Duration(seconds: 3);
 
@@ -133,6 +148,7 @@ abstract final class AppMotion {
   static const streakTick = Duration(milliseconds: 1000);
   static const confetti = Duration(milliseconds: 3200);
   static const levelUp = Duration(milliseconds: 1600);
+
   /// Pompon's step on the road after a lesson, with a moment to look first.
   static const roadStep = Duration(milliseconds: 1200);
   static const ease = Cubic(0.45, 0, 0.25, 1);
@@ -142,7 +158,11 @@ abstract final class AppShadows {
   /// Soft shadow for floating things (speech bubbles, call bar). Pressable
   /// things use a solid edge instead (see SquishyButton).
   static const float = [
-    BoxShadow(color: AppColors.floatShadow, offset: Offset(0, 8), blurRadius: 24),
+    BoxShadow(
+      color: AppColors.floatShadow,
+      offset: Offset(0, 8),
+      blurRadius: 24,
+    ),
   ];
 }
 
