@@ -27,6 +27,11 @@
           "english": "I would like",
           "verb": "vouloir",
           "pronunciation": "zhuh voo-DREH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "drai(s)", "guide": "DREH", "french": "draie", "audio": "assets/audio/a1/u07/part_draie.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/je_voudrais.mp3",
           "note": "The polite way to ask for anything. It comes from vouloir, to want. The ending is silent.",
           "exampleFrench": "Je voudrais un café, s'il vous plaît.",
@@ -39,6 +44,10 @@
           "french": "Un thé",
           "english": "A tea",
           "pronunciation": "uhn TAY",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "t(h)é", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/un_the.mp3",
           "note": "The h is silent. At a café, people say un thé, just like un café.",
           "exampleFrench": "Un thé, s'il vous plaît.",
@@ -51,6 +60,12 @@
           "french": "Un jus d'orange",
           "english": "An orange juice",
           "pronunciation": "uhn zhew doh-RAHNZH",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "ju(s)", "guide": "zhew", "french": "jus", "audio": "assets/audio/a1/u07/part_jus.mp3"},
+            {"letters": "d'o", "guide": "doh", "french": "dos", "audio": "assets/audio/a1/u07/part_dos.mp3"},
+            {"letters": "rang(e)", "guide": "RAHNZH", "french": "range", "audio": "assets/audio/a1/u07/part_range.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/un_jus_dorange.mp3",
           "note": "The s of jus is silent. Of becomes d' before a vowel.",
           "exampleFrench": "Je voudrais un jus d'orange.",
@@ -63,6 +78,10 @@
           "french": "De l'eau",
           "english": "Some water",
           "pronunciation": "duh LOH",
+          "syllables": [
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "l'eau", "guide": "LOH", "french": "l'eau", "audio": "assets/audio/a1/u07/part_leau.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/de_leau.mp3",
           "note": "Eau is one sound: oh. When you can't count something, French says \"some\": de l' before a vowel.",
           "exampleFrench": "Je voudrais de l'eau.",
@@ -75,6 +94,10 @@
           "french": "Du lait",
           "english": "Some milk",
           "pronunciation": "dew LEH",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "lai(t)", "guide": "LEH", "french": "lait", "audio": "assets/audio/a1/u03/part_lait.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/du_lait.mp3",
           "note": "Du is \"some\" for a masculine word. The t is silent.",
           "exampleFrench": "Un café avec du lait.",
@@ -87,6 +110,11 @@
           "french": "Un croissant",
           "english": "A croissant",
           "pronunciation": "uhn krwah-SAHN",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "croi(s)", "guide": "krwah", "french": "crois", "audio": "assets/audio/a1/u07/part_crois.mp3"},
+            {"letters": "san(t)", "guide": "SAHN", "french": "sans", "audio": "assets/audio/a1/u02/part_sans.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/un_croissant.mp3",
           "note": "The t is silent, and the r is at the back of the throat.",
           "exampleFrench": "Je mange un croissant.",
@@ -99,6 +127,10 @@
           "french": "Du pain",
           "english": "Some bread",
           "pronunciation": "dew PAN",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "pain", "guide": "PAN", "french": "pain", "audio": "assets/audio/a1/u07/part_pain.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/du_pain.mp3",
           "note": "Through your nose, with no full n. At a restaurant in France, bread comes free.",
           "exampleFrench": "Je voudrais du pain, s'il vous plaît.",
@@ -123,6 +155,10 @@
           "french": "C'est tout",
           "english": "That's all",
           "pronunciation": "seh TOO",
+          "syllables": [
+            {"letters": "c'e(st)", "guide": "seh", "french": "c'est", "audio": "assets/audio/a1/u01/part_cest.mp3"},
+            {"letters": "tou(t)", "guide": "TOO", "french": "tout", "audio": "assets/audio/a1/u06/part_tout.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/cest_tout.mp3",
           "note": "When you have finished ordering. The last t is silent.",
           "exampleFrench": "C'est tout, merci.",
@@ -655,6 +691,10 @@
           "english": "I'm hungry",
           "verb": "avoir",
           "pronunciation": "zhay FAN",
+          "syllables": [
+            {"letters": "j'ai", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "faim", "guide": "FAN", "french": "faim", "audio": "assets/audio/a1/u07/part_faim.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/jai_faim.mp3",
           "note": "French has hunger: \"I have hunger\". So the verb is avoir, as for your age.",
           "exampleFrench": "J'ai faim ! On mange ?",
@@ -668,6 +708,10 @@
           "english": "I'm thirsty",
           "verb": "avoir",
           "pronunciation": "zhay SWAHF",
+          "syllables": [
+            {"letters": "j'ai", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "soif", "guide": "SWAHF", "french": "soif", "audio": "assets/audio/a1/u07/part_soif.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/jai_soif.mp3",
           "note": "It works the same way: \"I have thirst\".",
           "exampleFrench": "J'ai soif. Je voudrais de l'eau.",
@@ -716,6 +760,11 @@
           "french": "Du poulet",
           "english": "Some chicken",
           "pronunciation": "dew poo-LEH",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "pou", "guide": "poo", "french": "pou", "audio": "assets/audio/a1/u07/part_pou.mp3"},
+            {"letters": "le(t)", "guide": "LEH", "french": "lait", "audio": "assets/audio/a1/u03/part_lait.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/du_poulet.mp3",
           "note": "Du, because poulet is masculine.",
           "exampleFrench": "Je mange du poulet.",
@@ -728,6 +777,10 @@
           "french": "Du riz",
           "english": "Some rice",
           "pronunciation": "dew REE",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "ri(z)", "guide": "REE", "french": "riz", "audio": "assets/audio/a1/u03/part_riz.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/du_riz.mp3",
           "note": "The z is silent. English often leaves out \"some\", but French never does.",
           "exampleFrench": "Du poulet avec du riz.",
@@ -740,6 +793,11 @@
           "french": "De la viande",
           "english": "Some meat",
           "pronunciation": "duh la VYAHND",
+          "syllables": [
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "viand(e)", "guide": "VYAHND", "french": "viande", "audio": "assets/audio/a1/u07/part_viande.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/de_la_viande.mp3",
           "note": "De la is \"some\" for a feminine word.",
           "exampleFrench": "Il mange souvent de la viande.",
@@ -752,6 +810,11 @@
           "french": "Des légumes",
           "english": "Some vegetables",
           "pronunciation": "day lay-GEWM",
+          "syllables": [
+            {"letters": "de(s)", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "lé", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "gum(es)", "guide": "GEWM", "french": "gume", "audio": "assets/audio/a1/u07/part_gume.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/des_legumes.mp3",
           "note": "Des is \"some\" for more than one.",
           "exampleFrench": "Je voudrais des légumes.",
@@ -764,6 +827,10 @@
           "french": "Des fruits",
           "english": "Some fruit",
           "pronunciation": "day FRWEE",
+          "syllables": [
+            {"letters": "de(s)", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "frui(ts)", "guide": "FRWEE", "french": "fruit", "audio": "assets/audio/a1/u07/part_fruit.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/des_fruits.mp3",
           "note": "The t and the s are silent. French says fruits, with an s, where English says \"fruit\".",
           "exampleFrench": "Le matin, je mange des fruits.",
@@ -1277,6 +1344,10 @@
           "english": "I want",
           "verb": "vouloir",
           "pronunciation": "zhuh VUH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "veu(x)", "guide": "VUH", "french": "veux", "audio": "assets/audio/a1/u07/part_veux.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/je_veux.mp3",
           "note": "The verb is vouloir. To a waiter it can sound rude, so order with je voudrais.",
           "exampleFrench": "Je veux manger maintenant.",
@@ -1290,6 +1361,10 @@
           "english": "You want (to a friend)",
           "verb": "vouloir",
           "pronunciation": "tew VUH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "veu(x)", "guide": "VUH", "french": "veux", "audio": "assets/audio/a1/u07/part_veux.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/tu_veux.mp3",
           "note": "To offer something, just ask: Tu veux un café ? He wants is il veut. It sounds the same.",
           "exampleFrench": "Tu veux un thé ?",
@@ -1303,6 +1378,11 @@
           "english": "You want (polite, or several people)",
           "verb": "vouloir",
           "pronunciation": "voo voo-LAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "le(z)", "guide": "LAY", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/vous_voulez.mp3",
           "note": "What waiters and hosts ask you.",
           "exampleFrench": "Vous voulez du pain ?",
@@ -1316,6 +1396,10 @@
           "english": "I'll have / I take",
           "verb": "prendre",
           "pronunciation": "zhuh PRAHN",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "pren(ds)", "guide": "PRAHN", "french": "prend", "audio": "assets/audio/a1/u03/part_prend.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/je_prends.mp3",
           "note": "The verb is prendre, to take. It is what most people say when they order.",
           "exampleFrench": "Je prends le poulet.",
@@ -1329,6 +1413,10 @@
           "english": "You're having / You take (to a friend)",
           "verb": "prendre",
           "pronunciation": "tew PRAHN",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "pren(ds)", "guide": "PRAHN", "french": "prend", "audio": "assets/audio/a1/u03/part_prend.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/tu_prends.mp3",
           "note": "It sounds just like je prends. He takes is il prend.",
           "exampleFrench": "Tu prends un dessert ?",
@@ -1342,6 +1430,11 @@
           "english": "You're having / You take (polite, or several people)",
           "verb": "prendre",
           "pronunciation": "voo pruh-NAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "pre", "guide": "pruh", "french": "preux", "audio": "assets/audio/a1/u07/part_preux.mp3"},
+            {"letters": "ne(z)", "guide": "NAY", "french": "nez", "audio": "assets/audio/a1/u01/part_nez.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/vous_prenez.mp3",
           "note": "The d goes away: nous prenons, vous prenez.",
           "exampleFrench": "Vous prenez un café ?",
@@ -1354,6 +1447,10 @@
           "french": "La carte",
           "english": "The menu",
           "pronunciation": "la KART",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "cart(e)", "guide": "KART", "french": "carte", "audio": "assets/audio/a1/u07/part_carte.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/la_carte.mp3",
           "note": "Le menu in French is a full meal at a set price. To see all the dishes, ask for la carte.",
           "exampleFrench": "La carte, s'il vous plaît.",
@@ -1366,6 +1463,12 @@
           "french": "Le plat du jour",
           "english": "The dish of the day",
           "pronunciation": "luh pla dew ZHOOR",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "pla(t)", "guide": "pla", "french": "plat", "audio": "assets/audio/a1/u07/part_plat.mp3"},
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "jour", "guide": "ZHOOR", "french": "jour", "audio": "assets/audio/a1/u01/part_jour.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/le_plat_du_jour.mp3",
           "note": "It changes every day, and is often the best price.",
           "exampleFrench": "Le plat du jour, c'est quoi ?",
@@ -1378,6 +1481,11 @@
           "french": "Le dessert",
           "english": "Dessert",
           "pronunciation": "luh deh-SEHR",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "de(s)", "guide": "deh", "french": "dais", "audio": "assets/audio/a1/u07/part_dais.mp3"},
+            {"letters": "ser(t)", "guide": "SEHR", "french": "serre", "audio": "assets/audio/a1/u05/part_serre.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/le_dessert.mp3",
           "note": "The double s sounds like ss, and the t is silent.",
           "exampleFrench": "Le dessert, c'est une tarte.",
@@ -1390,6 +1498,10 @@
           "french": "Pour moi",
           "english": "For me",
           "pronunciation": "poor MWAH",
+          "syllables": [
+            {"letters": "pour", "guide": "poor", "french": "pour", "audio": "assets/audio/a1/u06/part_pour.mp3"},
+            {"letters": "moi", "guide": "MWAH", "french": "moi", "audio": "assets/audio/a1/u01/part_moi.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/pour_moi.mp3",
           "note": "Handy when several people order. Pour is \"for\".",
           "exampleFrench": "Pour moi, un café, s'il vous plaît.",
@@ -1913,6 +2025,10 @@
           "english": "I drink",
           "verb": "boire",
           "pronunciation": "zhuh BWAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "boi(s)", "guide": "BWAH", "french": "bois", "audio": "assets/audio/a1/u07/part_bois.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/je_bois.mp3",
           "note": "The verb is boire. Oi sounds like \"wah\", as in moi and trois.",
           "exampleFrench": "Je bois un café le matin.",
@@ -1926,6 +2042,10 @@
           "english": "You drink (to a friend)",
           "verb": "boire",
           "pronunciation": "tew BWAH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "boi(s)", "guide": "BWAH", "french": "bois", "audio": "assets/audio/a1/u07/part_bois.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/tu_bois.mp3",
           "note": "He drinks is il boit. All three sound the same.",
           "exampleFrench": "Tu bois quoi ?",
@@ -1939,6 +2059,11 @@
           "english": "You drink (polite, or several people)",
           "verb": "boire",
           "pronunciation": "voo bew-VAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "bu", "guide": "bew", "french": "bu", "audio": "assets/audio/a1/u07/part_bu.mp3"},
+            {"letters": "ve(z)", "guide": "VAY", "french": "vé", "audio": "assets/audio/a1/u02/part_ve.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/vous_buvez.mp3",
           "note": "The oi changes to u: nous buvons, vous buvez.",
           "exampleFrench": "Vous buvez du thé ?",
@@ -1951,6 +2076,10 @@
           "french": "Pas de…",
           "english": "No / Not any…",
           "pronunciation": "pah DUH",
+          "syllables": [
+            {"letters": "pa(s)", "guide": "pah", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"},
+            {"letters": "de", "guide": "DUH", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/pas_de.mp3",
           "note": "After ne… pas, du, de la, des and un all become de: je ne mange pas de viande.",
           "exampleFrench": "Je ne mange pas de viande.",
@@ -1963,6 +2092,10 @@
           "french": "Encore",
           "english": "More / Again",
           "pronunciation": "ahn-KOR",
+          "syllables": [
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "cor(e)", "guide": "KOR", "french": "corps", "audio": "assets/audio/a1/u07/part_corps.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/encore.mp3",
           "note": "To ask for more of something: encore du pain. It also means \"again\".",
           "exampleFrench": "Encore du pain, s'il vous plaît.",
@@ -1975,6 +2108,10 @@
           "french": "Un verre",
           "english": "A glass",
           "pronunciation": "uhn VEHR",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "verr(e)", "guide": "VEHR", "french": "vert", "audio": "assets/audio/a1/u05/part_vert.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/un_verre.mp3",
           "note": "Add de and the drink: un verre d'eau is a glass of water.",
           "exampleFrench": "Un verre d'eau, s'il vous plaît.",
@@ -1987,6 +2124,11 @@
           "french": "Une bouteille",
           "english": "A bottle",
           "pronunciation": "ewn boo-TAY",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "bou", "guide": "boo", "french": "bout", "audio": "assets/audio/a1/u07/part_bout.mp3"},
+            {"letters": "teill(e)", "guide": "TAY", "french": "teille", "audio": "assets/audio/a1/u07/part_teille.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/une_bouteille.mp3",
           "note": "It ends with a soft y, like famille. For free tap water, ask for une carafe d'eau.",
           "exampleFrench": "Une bouteille d'eau pour la table.",
@@ -1999,6 +2141,10 @@
           "french": "Une table",
           "english": "A table",
           "pronunciation": "ewn TABL",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "tabl(e)", "guide": "TABL", "french": "table", "audio": "assets/audio/a1/u07/part_table.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/une_table.mp3",
           "note": "To get one, say for how many: une table pour deux.",
           "exampleFrench": "Une table pour deux, s'il vous plaît.",
@@ -2011,6 +2157,12 @@
           "french": "C'est délicieux",
           "english": "It's delicious",
           "pronunciation": "seh day-lee-SYUH",
+          "syllables": [
+            {"letters": "c'e(st)", "guide": "seh", "french": "c'est", "audio": "assets/audio/a1/u01/part_cest.mp3"},
+            {"letters": "dé", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "li", "guide": "lee", "french": "lit", "audio": "assets/audio/a1/u04/part_lit.mp3"},
+            {"letters": "cieu(x)", "guide": "SYUH", "french": "cieux", "audio": "assets/audio/a1/u07/part_cieux.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/cest_delicieux.mp3",
           "note": "Stronger than c'est bon. The x is silent.",
           "exampleFrench": "Le poulet, c'est délicieux !",
@@ -2023,6 +2175,12 @@
           "french": "Bon appétit !",
           "english": "Enjoy your meal!",
           "pronunciation": "boh na-pay-TEE",
+          "syllables": [
+            {"letters": "bo", "guide": "boh", "french": "beau", "audio": "assets/audio/a1/u04/part_beau.mp3"},
+            {"letters": "n a(p)", "guide": "na", "french": "na", "audio": "assets/audio/a1/u03/part_na.mp3"},
+            {"letters": "pé", "guide": "pay", "french": "pé", "audio": "assets/audio/a1/u06/part_pe.mp3"},
+            {"letters": "ti(t)", "guide": "TEE", "french": "ti", "audio": "assets/audio/a1/u01/part_ti.mp3"}
+          ],
           "audio": "assets/audio/a1/u07/bon_appetit.mp3",
           "note": "Say it before people start to eat, also to strangers. The last t is silent.",
           "exampleFrench": "Voici le poulet. Bon appétit !",
