@@ -21,5 +21,5 @@ abstract final class PomponVoice {
   /// How high he may speak, in Hz, lowest and highest. The model says a line
   /// differently each time, sometimes much lower. The higher takes sound
   /// happier, and keeping to them makes him one person in every lesson.
-  static const pitch = [160, 235];
+  static const pitch = [150, 235];
 }
