@@ -162,7 +162,13 @@ def loud_noise_after_voice(samples, rate):
 
 
 def say(tts, voice, lines):
-    """The sound of each line."""
+    """The sound of each line, without noise."""
+    for samples, rate in say_raw(tts, voice, lines):
+        yield without_noise(samples, rate), rate
+
+
+def say_raw(tts, voice, lines):
+    """The sound of each line as the model says it, without a clank after it."""
     scripts = [tts.prepare_script([line], padding_between=1) for line in lines]
     result = tts.generate(scripts, [voice] * len(lines))
     with tts.mimi.streaming(len(lines)), torch.no_grad():
@@ -178,12 +184,11 @@ def say(tts, voice, lines):
             sys.exit(f'No end found for "{line}". Run it again.')
         seconds = (end + 1) / tts.mimi.frame_rate + TAIL_SECONDS
         line_sound = np.clip(samples[: int(seconds * rate)], -1, 1)
-        yield without_noise(without_clank(line_sound, rate), rate), rate
+        yield without_clank(line_sound, rate), rate
 
 
-def main():
-    job = json.load(sys.stdin)
-    torch.manual_seed(job["take"])
+def load_voice(job):
+    """The model and the voice that [job] asks for."""
     device = "cuda" if torch.cuda.is_available() else "cpu"
     tts = TTSModel.from_checkpoint_info(
         CheckpointInfo.from_hf_repo(job["model"]),
@@ -195,6 +200,13 @@ def main():
     voice = tts.make_condition_attributes(
         [tts.get_voice_path(job["voice"])], cfg_coef=LIKENESS
     )
+    return tts, voice
+
+
+def main():
+    job = json.load(sys.stdin)
+    torch.manual_seed(job["take"])
+    tts, voice = load_voice(job)
     lines = job["lines"]
     for first in range(0, len(lines), MOST_TOGETHER):
         group = lines[first : first + MOST_TOGETHER]
@@ -204,4 +216,5 @@ def main():
                 print(f'Noise after "{lines[i]}": use --take.', file=sys.stderr)
 
 
-main()
+if __name__ == "__main__":
+    main()
