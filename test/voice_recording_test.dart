@@ -64,7 +64,7 @@ void main() {
     });
 
     // A learner in Unit 3 may not have Unit 4 on the phone yet.
-    test('everything Pompon says in A2 is named in A1 or a unit so far', () {
+    test('everything Pompon says in A2 is recorded in A1 or a unit so far', () {
       List<Unit> unitsOf(String level) => [
         for (var n = 1; n <= 10; n++)
           Unit.fromJson(
@@ -90,6 +90,7 @@ void main() {
             isTrue,
             reason: '${unit.id}: $path',
           );
+          expect(File(path).existsSync(), isTrue, reason: path);
         }
       }
     });
