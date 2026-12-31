@@ -68,11 +68,18 @@ abstract class UnitSummary with _$UnitSummary {
 
     /// Asset path of the full unit JSON. Null until the unit is written.
     String? contentPath,
+
+    /// Whether every line in it has Pompon's voice. Until then it says "Soon",
+    /// because the app never uses another voice.
+    @Default(false) bool isRecorded,
     @Default(false) bool isCapstone,
   }) = _UnitSummary;
 
   factory UnitSummary.fromJson(Map<String, dynamic> json) =>
       _$UnitSummaryFromJson(json);
 
-  bool get isAvailable => contentPath != null;
+  bool get isWritten => contentPath != null;
+
+  /// Whether a learner can open it.
+  bool get isAvailable => isWritten && isRecorded;
 }
