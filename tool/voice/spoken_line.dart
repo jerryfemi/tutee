@@ -13,11 +13,8 @@ class SpokenLine {
 List<SpokenLine> spokenLinesIn(Object? json) {
   final lines = <String, SpokenLine>{};
 
-  void add(Map<String, dynamic> entry) {
-    final path = entry['audio'];
+  void add(Object? path, Object? french) {
     if (path is! String) return;
-    // Drills that hide the French until the end only have it as the answer.
-    final french = entry['french'] ?? entry['answer'];
     if (french is! String) throw FormatException('No French line for $path');
     final known = lines[path] ??= SpokenLine(french: french, path: path);
     if (known.french != french) {
@@ -29,7 +26,9 @@ List<SpokenLine> spokenLinesIn(Object? json) {
 
   void visit(Object? node) {
     if (node is Map<String, dynamic>) {
-      add(node);
+      // Drills that hide the French until the end only have it as the answer.
+      add(node['audio'], node['french'] ?? node['answer']);
+      add(node['exampleAudio'], node['exampleFrench']);
       node.values.forEach(visit);
     } else if (node is List) {
       node.forEach(visit);

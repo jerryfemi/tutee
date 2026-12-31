@@ -28,6 +28,7 @@
           "audio": "assets/audio/a1/u05/vingt_et_un.mp3",
           "note": "Only 21, 31, 41, 51, 61 and 71 have et in them. You hear the t of vingt here.",
           "exampleFrench": "J'ai vingt et un ans.",
+          "exampleAudio": "assets/audio/a1/u05/jai_vingt_et_un_ans.mp3",
           "exampleEnglish": "I'm twenty-one."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/a1/u05/vingt_deux.mp3",
           "note": "From here it is easy: vingt-trois, vingt-quatre… Every ten works the same way up to 69.",
           "exampleFrench": "Vingt-deux, vingt-trois.",
+          "exampleAudio": "assets/audio/a1/u05/vingt_deux_vingt_trois.mp3",
           "exampleEnglish": "Twenty-two, twenty-three."
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/a1/u05/trente.mp3",
           "note": "It has trois hidden in it, like thirty and three.",
           "exampleFrench": "Trente et un, trente-deux.",
+          "exampleAudio": "assets/audio/a1/u05/trente_et_un_trente_deux.mp3",
           "exampleEnglish": "Thirty-one, thirty-two."
         },
         {
@@ -61,6 +64,7 @@
           "audio": "assets/audio/a1/u05/quarante.mp3",
           "note": "Quatre, then quarante. Both start with a k sound.",
           "exampleFrench": "Mon frère a quarante ans.",
+          "exampleAudio": "assets/audio/a1/u05/mon_frere_a_quarante_ans.mp3",
           "exampleEnglish": "My brother is forty."
         },
         {
@@ -72,6 +76,7 @@
           "audio": "assets/audio/a1/u05/cinquante.mp3",
           "note": "Cinq, then cinquante. Two nasal sounds in one word.",
           "exampleFrench": "Ma mère a cinquante ans.",
+          "exampleAudio": "assets/audio/a1/u05/ma_mere_a_cinquante_ans.mp3",
           "exampleEnglish": "My mother is fifty."
         },
         {
@@ -83,6 +88,7 @@
           "audio": "assets/audio/a1/u05/soixante.mp3",
           "note": "The x sounds like ss.",
           "exampleFrench": "Mon père a soixante ans.",
+          "exampleAudio": "assets/audio/a1/u05/mon_pere_a_soixante_ans.mp3",
           "exampleEnglish": "My father is sixty."
         },
         {
@@ -94,6 +100,7 @@
           "audio": "assets/audio/a1/u05/soixante_dix.mp3",
           "note": "Sixty-ten. Then sixty-eleven: soixante et onze, soixante-douze… In Belgium and Switzerland, people say septante.",
           "exampleFrench": "Il a soixante-dix ans.",
+          "exampleAudio": "assets/audio/a1/u05/il_a_soixante_dix_ans.mp3",
           "exampleEnglish": "He is seventy."
         },
         {
@@ -105,6 +112,7 @@
           "audio": "assets/audio/a1/u05/quatre_vingts.mp3",
           "note": "Four twenties. The s goes away when a number follows: quatre-vingt-deux.",
           "exampleFrench": "Quatre-vingts livres.",
+          "exampleAudio": "assets/audio/a1/u05/quatre_vingts_livres.mp3",
           "exampleEnglish": "Eighty books."
         },
         {
@@ -116,6 +124,7 @@
           "audio": "assets/audio/a1/u05/quatre_vingt_dix.mp3",
           "note": "Four twenties and ten. Then quatre-vingt-onze, 91, up to quatre-vingt-dix-neuf, 99.",
           "exampleFrench": "Elle a quatre-vingt-dix ans.",
+          "exampleAudio": "assets/audio/a1/u05/elle_a_quatre_vingt_dix_ans.mp3",
           "exampleEnglish": "She is ninety."
         },
         {
@@ -127,6 +136,7 @@
           "audio": "assets/audio/a1/u05/cent.mp3",
           "note": "The t is silent. It needs no un: cent is already \"one hundred\".",
           "exampleFrench": "Quatre-vingt-dix-neuf, cent !",
+          "exampleAudio": "assets/audio/a1/u05/quatre_vingt_dix_neuf_cent.mp3",
           "exampleEnglish": "Ninety-nine, a hundred!"
         }
       ],
@@ -635,6 +645,7 @@
           "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3",
           "note": "Word for word: it is what hour? The careful version is Quelle heure est-il ?",
           "exampleFrench": "Désolé, il est quelle heure ?",
+          "exampleAudio": "assets/audio/a1/u05/desole_il_est_quelle_heure.mp3",
           "exampleEnglish": "Sorry, what time is it?"
         },
         {
@@ -647,6 +658,7 @@
           "audio": "assets/audio/a1/u05/il_est_trois_heures.mp3",
           "note": "Always say heures, even when English leaves out \"o'clock\". One o'clock is une heure, with no s.",
           "exampleFrench": "Il est trois heures à Lagos.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_trois_heures_a_lagos.mp3",
           "exampleEnglish": "It's three o'clock in Lagos."
         },
         {
@@ -658,6 +670,7 @@
           "audio": "assets/audio/a1/u05/et_demie.mp3",
           "note": "It goes after the hour: deux heures et demie is half past two.",
           "exampleFrench": "Il est deux heures et demie.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_deux_heures_et_demie.mp3",
           "exampleEnglish": "It's half past two."
         },
         {
@@ -669,6 +682,7 @@
           "audio": "assets/audio/a1/u05/et_quart.mp3",
           "note": "Quart is a quarter. The t is silent.",
           "exampleFrench": "Il est six heures et quart.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_six_heures_et_quart.mp3",
           "exampleEnglish": "It's quarter past six."
         },
         {
@@ -680,6 +694,7 @@
           "audio": "assets/audio/a1/u05/moins_le_quart.mp3",
           "note": "Moins is \"minus\". Say the next hour first: huit heures moins le quart is 7:45.",
           "exampleFrench": "Il est huit heures moins le quart.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_huit_heures_moins_le_quart.mp3",
           "exampleEnglish": "It's quarter to eight."
         },
         {
@@ -691,6 +706,7 @@
           "audio": "assets/audio/a1/u05/midi.mp3",
           "note": "Used all the time, instead of \"twelve o'clock\". No heures after it.",
           "exampleFrench": "Il est midi.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_midi.mp3",
           "exampleEnglish": "It's noon."
         },
         {
@@ -702,6 +718,7 @@
           "audio": "assets/audio/a1/u05/minuit.mp3",
           "note": "You can see nuit in it, as in bonne nuit.",
           "exampleFrench": "Il est minuit. Bonne nuit !",
+          "exampleAudio": "assets/audio/a1/u05/il_est_minuit_bonne_nuit.mp3",
           "exampleEnglish": "It's midnight. Good night!"
         },
         {
@@ -713,6 +730,7 @@
           "audio": "assets/audio/a1/u05/du_matin.mp3",
           "note": "Say it after the time, to be clear: cinq heures du matin. Timetables count to 24 instead: 17 h is five in the afternoon.",
           "exampleFrench": "Il est cinq heures du matin.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_cinq_heures_du_matin.mp3",
           "exampleEnglish": "It's five in the morning."
         },
         {
@@ -724,6 +742,7 @@
           "audio": "assets/audio/a1/u05/du_soir.mp3",
           "note": "From about six o'clock. You know soir from bonsoir.",
           "exampleFrench": "Il est huit heures du soir.",
+          "exampleAudio": "assets/audio/a1/u05/il_est_huit_heures_du_soir.mp3",
           "exampleEnglish": "It's eight in the evening."
         },
         {
@@ -735,6 +754,7 @@
           "audio": "assets/audio/a1/u05/a_quelle_heure.mp3",
           "note": "The answer starts with à too: à neuf heures.",
           "exampleFrench": "Tu travailles à quelle heure ?",
+          "exampleAudio": "assets/audio/a1/u05/tu_travailles_a_quelle_heure.mp3",
           "exampleEnglish": "What time do you work?"
         }
       ],
@@ -1247,6 +1267,7 @@
           "audio": "assets/audio/a1/u05/aujourdhui.mp3",
           "note": "One word, with an apostrophe inside. You can hear jour, day, in the middle.",
           "exampleFrench": "Aujourd'hui, je travaille.",
+          "exampleAudio": "assets/audio/a1/u05/aujourdhui_je_travaille.mp3",
           "exampleEnglish": "Today I'm working."
         },
         {
@@ -1258,6 +1279,7 @@
           "audio": "assets/audio/a1/u05/demain.mp3",
           "note": "À demain means \"see you tomorrow\".",
           "exampleFrench": "À demain, Awa !",
+          "exampleAudio": "assets/audio/a1/u05/a_demain_awa.mp3",
           "exampleEnglish": "See you tomorrow, Awa!"
         },
         {
@@ -1269,6 +1291,7 @@
           "audio": "assets/audio/a1/u05/lundi_mardi_mercredi.mp3",
           "note": "Days have no capital letter in a sentence. \"On Monday\" is just lundi, without a word for \"on\".",
           "exampleFrench": "Lundi, je travaille.",
+          "exampleAudio": "assets/audio/a1/u05/lundi_je_travaille.mp3",
           "exampleEnglish": "On Monday, I'm working."
         },
         {
@@ -1280,6 +1303,7 @@
           "audio": "assets/audio/a1/u05/jeudi_vendredi.mp3",
           "note": "Five of the seven days end in -di, and dimanche starts with it.",
           "exampleFrench": "Je travaille jeudi et vendredi.",
+          "exampleAudio": "assets/audio/a1/u05/je_travaille_jeudi_et_vendredi.mp3",
           "exampleEnglish": "I'm working on Thursday and Friday."
         },
         {
@@ -1291,6 +1315,7 @@
           "audio": "assets/audio/a1/u05/samedi_dimanche.mp3",
           "note": "The middle e of samedi is silent. The two together are le week-end.",
           "exampleFrench": "J'adore le week-end : samedi, dimanche !",
+          "exampleAudio": "assets/audio/a1/u05/jadore_le_week_end_samedi_dimanche.mp3",
           "exampleEnglish": "I love the weekend: Saturday, Sunday!"
         },
         {
@@ -1302,6 +1327,7 @@
           "audio": "assets/audio/a1/u05/janvier_fevrier_mars_avril_mai_juin.mp3",
           "note": "Months have no capital letter either. \"In May\" is en mai.",
           "exampleFrench": "Ma fille a un an en mars.",
+          "exampleAudio": "assets/audio/a1/u05/ma_fille_a_un_an_en_mars.mp3",
           "exampleEnglish": "My daughter is one in March."
         },
         {
@@ -1313,6 +1339,7 @@
           "audio": "assets/audio/a1/u05/juillet_aout_septembre_octobre_novembre_decembre.mp3",
           "note": "Août sounds like \"oot\" or \"oo\". Both are fine.",
           "exampleFrench": "Il arrive en août.",
+          "exampleAudio": "assets/audio/a1/u05/il_arrive_en_aout.mp3",
           "exampleEnglish": "He is arriving in August."
         },
         {
@@ -1324,6 +1351,7 @@
           "audio": "assets/audio/a1/u05/prochain.mp3",
           "note": "It goes after the day: lundi prochain. With a feminine word, prochaine: la semaine prochaine is next week.",
           "exampleFrench": "À lundi prochain !",
+          "exampleAudio": "assets/audio/a1/u05/a_lundi_prochain.mp3",
           "exampleEnglish": "See you next Monday!"
         },
         {
@@ -1335,6 +1363,7 @@
           "audio": "assets/audio/a1/u05/dernier.mp3",
           "note": "Lundi dernier is last Monday. With a feminine word, dernière: la semaine dernière.",
           "exampleFrench": "Lundi dernier, à Paris.",
+          "exampleAudio": "assets/audio/a1/u05/lundi_dernier_a_paris.mp3",
           "exampleEnglish": "Last Monday, in Paris."
         },
         {
@@ -1346,6 +1375,7 @@
           "audio": "assets/audio/a1/u05/mon_anniversaire.mp3",
           "note": "For a date, say le and the number: le dix mai. Only the first is different: le premier mai.",
           "exampleFrench": "Mon anniversaire, c'est le dix mai.",
+          "exampleAudio": "assets/audio/a1/u05/mon_anniversaire_cest_le_dix_mai.mp3",
           "exampleEnglish": "My birthday is on the tenth of May."
         }
       ],
@@ -1863,6 +1893,7 @@
           "audio": "assets/audio/a1/u05/je_vais.mp3",
           "note": "The verb is aller. It has its own forms, so learn them one by one. You know it from ça va.",
           "exampleFrench": "Je vais à Paris.",
+          "exampleAudio": "assets/audio/a1/u05/je_vais_a_paris.mp3",
           "exampleEnglish": "I'm going to Paris."
         },
         {
@@ -1875,6 +1906,7 @@
           "audio": "assets/audio/a1/u05/tu_vas.mp3",
           "note": "The s is silent.",
           "exampleFrench": "Tu vas où ?",
+          "exampleAudio": "assets/audio/a1/u05/tu_vas_ou.mp3",
           "exampleEnglish": "Where are you going?"
         },
         {
@@ -1887,6 +1919,7 @@
           "audio": "assets/audio/a1/u05/il_va.mp3",
           "note": "It sounds like vas in tu vas. À + le makes au: il va au cinéma.",
           "exampleFrench": "Il va au cinéma.",
+          "exampleAudio": "assets/audio/a1/u05/il_va_au_cinema.mp3",
           "exampleEnglish": "He's going to the cinema."
         },
         {
@@ -1899,6 +1932,7 @@
           "audio": "assets/audio/a1/u05/nous_allons.mp3",
           "note": "The s of nous sounds like a z and joins the next word.",
           "exampleFrench": "Nous allons à Dakar.",
+          "exampleAudio": "assets/audio/a1/u05/nous_allons_a_dakar.mp3",
           "exampleEnglish": "We're going to Dakar."
         },
         {
@@ -1911,6 +1945,7 @@
           "audio": "assets/audio/a1/u05/vous_allez.mp3",
           "note": "You know it from Comment allez-vous ?",
           "exampleFrench": "Vous allez où ?",
+          "exampleAudio": "assets/audio/a1/u05/vous_allez_ou.mp3",
           "exampleEnglish": "Where are you going?"
         },
         {
@@ -1923,6 +1958,7 @@
           "audio": "assets/audio/a1/u05/ils_vont.mp3",
           "note": "One vowel through the nose, with no t at the end.",
           "exampleFrench": "Ils vont à Montréal.",
+          "exampleAudio": "assets/audio/a1/u05/ils_vont_a_montreal.mp3",
           "exampleEnglish": "They're going to Montréal."
         },
         {
@@ -1935,6 +1971,7 @@
           "audio": "assets/audio/a1/u05/je_vais_travailler.mp3",
           "note": "To talk about plans, put a verb after aller. That second verb keeps its dictionary form: travailler, regarder, aimer.",
           "exampleFrench": "Demain, je vais travailler.",
+          "exampleAudio": "assets/audio/a1/u05/demain_je_vais_travailler.mp3",
           "exampleEnglish": "Tomorrow I'm going to work."
         },
         {
@@ -1946,6 +1983,7 @@
           "audio": "assets/audio/a1/u05/quand.mp3",
           "note": "The d is silent. Between friends it can go last: Tu vas à Paris quand ?",
           "exampleFrench": "Tu vas à Paris quand ?",
+          "exampleAudio": "assets/audio/a1/u05/tu_vas_a_paris_quand.mp3",
           "exampleEnglish": "When are you going to Paris?"
         },
         {
@@ -1958,6 +1996,7 @@
           "audio": "assets/audio/a1/u05/ca_commence_a.mp3",
           "note": "The verb is commencer. Say the time after it.",
           "exampleFrench": "Ça commence à midi.",
+          "exampleAudio": "assets/audio/a1/u05/ca_commence_a_midi.mp3",
           "exampleEnglish": "It starts at noon."
         },
         {
@@ -1970,6 +2009,7 @@
           "audio": "assets/audio/a1/u05/jarrive.mp3",
           "note": "The verb is arriver. Shout it when someone calls you: J'arrive ! It means you're on your way.",
           "exampleFrench": "J'arrive à six heures.",
+          "exampleAudio": "assets/audio/a1/u05/jarrive_a_six_heures.mp3",
           "exampleEnglish": "I arrive at six."
         }
       ],
@@ -2953,5 +2993,52 @@
       "À samedi !"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Vingt et un, vingt-deux, vingt-trois","audio":"assets/audio/a1/u05/vingt_et_un_vingt_deux_vingt_trois_2.mp3"},
+    {"french":"Mon père a soixante-dix ans.","audio":"assets/audio/a1/u05/mon_pere_a_soixante_dix_ans.mp3"},
+    {"french":"Elle a quatre-vingt-dix ans et elle est très sympa.","audio":"assets/audio/a1/u05/elle_a_quatre_vingt_dix_ans_et_elle_est_tres_sympa.mp3"},
+    {"french":"Dix, vingt, trente, quarante, cinquante, soixante","audio":"assets/audio/a1/u05/dix_vingt_trente_quarante_cinquante_soixante.mp3"},
+    {"french":"Ma sœur a trente ans.","audio":"assets/audio/a1/u05/ma_soeur_a_trente_ans.mp3"},
+    {"french":"Il a quarante-deux ans.","audio":"assets/audio/a1/u05/il_a_quarante_deux_ans.mp3"},
+    {"french":"J'ai… ans","audio":"assets/audio/a1/u05/jai_ans.mp3"},
+    {"french":"Cent livres","audio":"assets/audio/a1/u05/cent_livres.mp3"},
+    {"french":"Il est huit heures et demie.","audio":"assets/audio/a1/u05/il_est_huit_heures_et_demie.mp3"},
+    {"french":"Il est minuit.","audio":"assets/audio/a1/u05/il_est_minuit.mp3"},
+    {"french":"Il est six heures du matin.","audio":"assets/audio/a1/u05/il_est_six_heures_du_matin.mp3"},
+    {"french":"Tu travailles à quelle heure, Paul ?","audio":"assets/audio/a1/u05/tu_travailles_a_quelle_heure_paul.mp3"},
+    {"french":"Il est dix heures et demie.","audio":"assets/audio/a1/u05/il_est_dix_heures_et_demie.mp3"},
+    {"french":"Il est une heure et quart.","audio":"assets/audio/a1/u05/il_est_une_heure_et_quart.mp3"},
+    {"french":"Il est sept heures du matin.","audio":"assets/audio/a1/u05/il_est_sept_heures_du_matin.mp3"},
+    {"french":"Octobre","audio":"assets/audio/a1/u05/octobre.mp3"},
+    {"french":"Janvier","audio":"assets/audio/a1/u05/janvier.mp3"},
+    {"french":"Avril","audio":"assets/audio/a1/u05/avril.mp3"},
+    {"french":"Aujourd'hui, je travaille avec Paul.","audio":"assets/audio/a1/u05/aujourdhui_je_travaille_avec_paul.mp3"},
+    {"french":"vendredi","audio":"assets/audio/a1/u05/vendredi.mp3"},
+    {"french":"À demain !","audio":"assets/audio/a1/u05/a_demain.mp3"},
+    {"french":"Mon anniversaire, c'est le dix mars.","audio":"assets/audio/a1/u05/mon_anniversaire_cest_le_dix_mars.mp3"},
+    {"french":"Mardi dernier","audio":"assets/audio/a1/u05/mardi_dernier.mp3"},
+    {"french":"Jeudi, vendredi, samedi, dimanche","audio":"assets/audio/a1/u05/jeudi_vendredi_samedi_dimanche.mp3"},
+    {"french":"Aujourd'hui, je suis fatigué.","audio":"assets/audio/a1/u05/aujourdhui_je_suis_fatigue.mp3"},
+    {"french":"Lundi dernier","audio":"assets/audio/a1/u05/lundi_dernier.mp3"},
+    {"french":"À samedi prochain !","audio":"assets/audio/a1/u05/a_samedi_prochain.mp3"},
+    {"french":"Mon anniversaire, c'est le…","audio":"assets/audio/a1/u05/mon_anniversaire_cest_le.mp3"},
+    {"french":"Nous allons à Paris lundi.","audio":"assets/audio/a1/u05/nous_allons_a_paris_lundi.mp3"},
+    {"french":"Je vais regarder le foot dimanche.","audio":"assets/audio/a1/u05/je_vais_regarder_le_foot_dimanche.mp3"},
+    {"french":"Tu vas à Abidjan quand ?","audio":"assets/audio/a1/u05/tu_vas_a_abidjan_quand.mp3"},
+    {"french":"Je vais à Dakar.","audio":"assets/audio/a1/u05/je_vais_a_dakar.mp3"},
+    {"french":"Demain, je vais…","audio":"assets/audio/a1/u05/demain_je_vais.mp3"},
+    {"french":"Il a vingt-deux ans.","audio":"assets/audio/a1/u05/il_a_vingt_deux_ans.mp3"},
+    {"french":"Mardi","audio":"assets/audio/a1/u05/mardi_2.mp3"},
+    {"french":"Août","audio":"assets/audio/a1/u05/aout.mp3"},
+    {"french":"Samedi","audio":"assets/audio/a1/u05/samedi.mp3"},
+    {"french":"Lundi","audio":"assets/audio/a1/u05/lundi.mp3"},
+    {"french":"Mon anniversaire, c'est mardi prochain.","audio":"assets/audio/a1/u05/mon_anniversaire_cest_mardi_prochain.mp3"},
+    {"french":"Mes parents vont regarder le foot.","audio":"assets/audio/a1/u05/mes_parents_vont_regarder_le_foot.mp3"},
+    {"french":"Je vais travailler demain.","audio":"assets/audio/a1/u05/je_vais_travailler_demain.mp3"},
+    {"french":"Ça commence à quelle heure ?","audio":"assets/audio/a1/u05/ca_commence_a_quelle_heure.mp3"},
+    {"french":"Il est sept heures et demie.","audio":"assets/audio/a1/u05/il_est_sept_heures_et_demie.mp3"},
+    {"french":"Lundi, je travaille, mais mardi, je vais au cinéma.","audio":"assets/audio/a1/u05/lundi_je_travaille_mais_mardi_je_vais_au_cinema.mp3"},
+    {"french":"Samedi, je vais…","audio":"assets/audio/a1/u05/samedi_je_vais.mp3"}
+  ]
 }

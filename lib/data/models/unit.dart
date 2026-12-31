@@ -3,6 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 import 'cefr_level.dart';
 import 'exercise.dart';
 import 'lesson_item.dart';
+import 'recorded_line.dart';
 import 'roleplay_scenario.dart';
 
 part 'unit.freezed.dart';
@@ -26,13 +27,18 @@ abstract class Unit with _$Unit {
     required List<String> goals,
     required List<Lesson> lessons,
     RoleplayScenario? roleplay,
+
+    /// Pompon saying the lines that no item or exercise has a recording of,
+    /// mostly right answers. Made by tool/voice/name_answers.dart.
+    @Default([]) List<RecordedLine> answers,
   }) = _Unit;
 
   factory Unit.fromJson(Map<String, dynamic> json) => _$UnitFromJson(json);
 
   /// Every item across all lessons; used for tutor vocabulary and SRS cards.
-  List<LessonItem> get allItems =>
-      [for (final lesson in lessons) ...lesson.items];
+  List<LessonItem> get allItems => [
+    for (final lesson in lessons) ...lesson.items,
+  ];
 }
 
 enum LessonKind {

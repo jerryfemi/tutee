@@ -69,7 +69,7 @@ class DrillPlayer extends HookConsumerWidget {
     final exercise = shown.value;
     // A drill can bring back a word from an earlier lesson.
     final earlierItems = ref.watch(lessonItemsProvider).value;
-    final recordings = ref.watch(wordRecordingsProvider).value;
+    final recordings = ref.watch(recordingsProvider).value;
     final item =
         lesson.items.where((item) => item.id == exercise?.itemId).firstOrNull ??
         earlierItems?[exercise?.itemId];
@@ -163,6 +163,7 @@ class DrillPlayer extends HookConsumerWidget {
         key: drillKey,
         exercise: exercise,
         item: item,
+        audio: recordings?[spelledOut],
         onDone: () => answer(AnswerGrade.correct),
         onSkip: skip,
       ),

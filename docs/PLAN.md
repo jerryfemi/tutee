@@ -304,16 +304,16 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
   - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
   - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
-  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
+  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; a level opens from its circle (lessons and other pages did too until 2026-12-31).
   - [x] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
   - [x] **Batch 5:** Pompon runs from tab to tab.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
-- [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
+- [x] **5.1 Choose Pompon's voice.** A lively French man from the CML-TTS readings, said by Kyutai TTS, for everything recorded. Chosen by ear on 2026-12-31 over "Fabieng", who sounded flat. Free for apps that credit both, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. For a whole unit, `record_best.dart` says each line several ways and keeps the best: right words, no noise, lively, and always the same pitch and tempo. The workflow "Record voice" runs it on GitHub's computers, one per unit. **Every lesson of A1 is recorded, with the example under each new word.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
 - [ ] **5.2b Only Pompon's voice.** Take out the phone's own voice everywhere. *Done when: the app has no text-to-speech left, and a test fails if an open lesson has a line without a recording.*
-  - **Record what A1 still lacks.** After PR 67, 351 lines have no recording, mostly right answers. They are being recorded on the branch `claude/answers-in-pompons-voice`, which also adds the test for A1.
+  - **A1 is recorded,** the right answers too, and a test fails when a line of A1 has no recording.
   - **Then remove the fallback** in `audio_service.dart`, and its package, `flutter_tts`.
   - **A2 to C2 say "Soon" until they are recorded.** Built. A unit opens when `syllabus.json` says `"isRecorded": true`, so set that once all its lines have Pompon's voice.
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
@@ -401,7 +401,7 @@ Proves the lesson format before writing 50 more units in it.
     - Carry a small note into the next call, such as "struggles with nasal vowels", not the old conversation.
     - Send audio only while the learner speaks. *Check that it doesn't cut off quiet or slow speakers.*
     - Lower-quality audio. *May save nothing, because audio is priced by the minute. Check that he still hears mistakes.*
-    - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not Fabieng's.*
+    - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not the one of the lessons.*
   - **Free, decided:** one taste of a live call per person, 3 minutes, one time only.
   - **Premium, decided:** up to 20 minutes a day, and no more than 300 minutes a month. That is 15 full days, or 10 minutes every day.
   - **Price, not decided:** Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
@@ -543,5 +543,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The calendar on Practice grows out of its button and shows the whole week, instead of opening in a sheet. Tap a day to see its theme, and start it on any day. Chosen by Oyindamola from two designs |
 | 2026-12-31 | The app has its own icon, chosen by Oyindamola: Pompon in a French sailor cap. New dev package `flutter_launcher_icons`, at their request, makes every size |
 | 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
+| 2026-12-31 | Pompon has a livelier voice in the lessons (5.1), and all of A1 is recorded again in it on GitHub's computers (5.2). The example under a new word has his voice too, not the phone's |
+| 2026-12-31 | Every line Pompon says in A1 has a recording (5.2), also the 351 right answers that no drill named. They are listed under "answers" in each unit file, and a test fails when a line of A1 has none. `tool/voice/name_answers.dart` fills the list after a unit changes |
 | 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |
 | 2026-12-31 | Only recorded units can be opened (5.2b): A2 to C2 say "Soon" on the Road. After A1, Pompon waits at A2. An exam that isn't written no longer counts in the level's progress |

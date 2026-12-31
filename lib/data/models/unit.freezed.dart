@@ -18,7 +18,9 @@ mixin _$Unit {
 
  String get id; CefrLevel get level; int get number; String get title;/// One line for the top of the unit's page.
  String? get summary;/// "By the end of this unit you can..." statements.
- List<String> get goals; List<Lesson> get lessons; RoleplayScenario? get roleplay;
+ List<String> get goals; List<Lesson> get lessons; RoleplayScenario? get roleplay;/// Pompon saying the lines that no item or exercise has a recording of,
+/// mostly right answers. Made by tool/voice/name_answers.dart.
+ List<RecordedLine> get answers;
 /// Create a copy of Unit
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -32,20 +34,20 @@ $UnitCopyWith<Unit> get copyWith => _$UnitCopyWithImpl<Unit>(this as Unit, _$ide
 @override
 bool operator ==(Object other) {
   final _this = this as Unit;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Unit&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.number, _this.number) || other.number == _this.number)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.summary, _this.summary) || other.summary == _this.summary)&&const DeepCollectionEquality().equals(other.goals, _this.goals)&&const DeepCollectionEquality().equals(other.lessons, _this.lessons)&&(identical(other.roleplay, _this.roleplay) || other.roleplay == _this.roleplay));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Unit&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.level, _this.level) || other.level == _this.level)&&(identical(other.number, _this.number) || other.number == _this.number)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.summary, _this.summary) || other.summary == _this.summary)&&const DeepCollectionEquality().equals(other.goals, _this.goals)&&const DeepCollectionEquality().equals(other.lessons, _this.lessons)&&(identical(other.roleplay, _this.roleplay) || other.roleplay == _this.roleplay)&&const DeepCollectionEquality().equals(other.answers, _this.answers));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as Unit;
-  return Object.hash(runtimeType,_this.id,_this.level,_this.number,_this.title,_this.summary,const DeepCollectionEquality().hash(_this.goals),const DeepCollectionEquality().hash(_this.lessons),_this.roleplay);
+  return Object.hash(runtimeType,_this.id,_this.level,_this.number,_this.title,_this.summary,const DeepCollectionEquality().hash(_this.goals),const DeepCollectionEquality().hash(_this.lessons),_this.roleplay,const DeepCollectionEquality().hash(_this.answers));
 }
 
 @override
 String toString() {
   final _this = this as Unit;
-  return 'Unit(id: ${_this.id}, level: ${_this.level}, number: ${_this.number}, title: ${_this.title}, summary: ${_this.summary}, goals: ${_this.goals}, lessons: ${_this.lessons}, roleplay: ${_this.roleplay})';
+  return 'Unit(id: ${_this.id}, level: ${_this.level}, number: ${_this.number}, title: ${_this.title}, summary: ${_this.summary}, goals: ${_this.goals}, lessons: ${_this.lessons}, roleplay: ${_this.roleplay}, answers: ${_this.answers})';
 }
 
 
@@ -56,7 +58,7 @@ abstract mixin class $UnitCopyWith<$Res>  {
   factory $UnitCopyWith(Unit value, $Res Function(Unit) _then) = _$UnitCopyWithImpl;
 @useResult
 $Res call({
- String id, CefrLevel level, int number, String title, String? summary, List<String> goals, List<Lesson> lessons, RoleplayScenario? roleplay
+ String id, CefrLevel level, int number, String title, String? summary, List<String> goals, List<Lesson> lessons, RoleplayScenario? roleplay, List<RecordedLine> answers
 });
 
 
@@ -73,7 +75,7 @@ class _$UnitCopyWithImpl<$Res>
 
 /// Create a copy of Unit
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? level = null,Object? number = null,Object? title = null,Object? summary = freezed,Object? goals = null,Object? lessons = null,Object? roleplay = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? level = null,Object? number = null,Object? title = null,Object? summary = freezed,Object? goals = null,Object? lessons = null,Object? roleplay = freezed,Object? answers = null,}) {
   return _then(Unit(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
@@ -83,7 +85,8 @@ as String,summary: freezed == summary ? _self.summary : summary // ignore: cast_
 as String?,goals: null == goals ? _self.goals : goals // ignore: cast_nullable_to_non_nullable
 as List<String>,lessons: null == lessons ? _self.lessons : lessons // ignore: cast_nullable_to_non_nullable
 as List<Lesson>,roleplay: freezed == roleplay ? _self.roleplay : roleplay // ignore: cast_nullable_to_non_nullable
-as RoleplayScenario?,
+as RoleplayScenario?,answers: null == answers ? _self.answers : answers // ignore: cast_nullable_to_non_nullable
+as List<RecordedLine>,
   ));
 }
 /// Create a copy of Unit
@@ -180,10 +183,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  CefrLevel level,  int number,  String title,  String? summary,  List<String> goals,  List<Lesson> lessons,  RoleplayScenario? roleplay)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  CefrLevel level,  int number,  String title,  String? summary,  List<String> goals,  List<Lesson> lessons,  RoleplayScenario? roleplay,  List<RecordedLine> answers)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Unit() when $default != null:
-return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_that.goals,_that.lessons,_that.roleplay);case _:
+return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_that.goals,_that.lessons,_that.roleplay,_that.answers);case _:
   return orElse();
 
 }
@@ -201,10 +204,10 @@ return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_tha
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  CefrLevel level,  int number,  String title,  String? summary,  List<String> goals,  List<Lesson> lessons,  RoleplayScenario? roleplay)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  CefrLevel level,  int number,  String title,  String? summary,  List<String> goals,  List<Lesson> lessons,  RoleplayScenario? roleplay,  List<RecordedLine> answers)  $default,) {final _that = this;
 switch (_that) {
 case _Unit():
-return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_that.goals,_that.lessons,_that.roleplay);case _:
+return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_that.goals,_that.lessons,_that.roleplay,_that.answers);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -221,10 +224,10 @@ return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_tha
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  CefrLevel level,  int number,  String title,  String? summary,  List<String> goals,  List<Lesson> lessons,  RoleplayScenario? roleplay)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  CefrLevel level,  int number,  String title,  String? summary,  List<String> goals,  List<Lesson> lessons,  RoleplayScenario? roleplay,  List<RecordedLine> answers)?  $default,) {final _that = this;
 switch (_that) {
 case _Unit() when $default != null:
-return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_that.goals,_that.lessons,_that.roleplay);case _:
+return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_that.goals,_that.lessons,_that.roleplay,_that.answers);case _:
   return null;
 
 }
@@ -236,7 +239,7 @@ return $default(_that.id,_that.level,_that.number,_that.title,_that.summary,_tha
 @JsonSerializable()
 
 class _Unit extends Unit {
-  const _Unit({required this.id, required this.level, required this.number, required this.title, this.summary, required  List<String> goals, required  List<Lesson> lessons, this.roleplay}): _goals = goals,_lessons = lessons,super._();
+  const _Unit({required this.id, required this.level, required this.number, required this.title, this.summary, required  List<String> goals, required  List<Lesson> lessons, this.roleplay,  List<RecordedLine> answers = const []}): _goals = goals,_lessons = lessons,_answers = answers,super._();
   factory _Unit.fromJson(Map<String, dynamic> json) => _$UnitFromJson(json);
 
 @override final  String id;
@@ -262,6 +265,17 @@ class _Unit extends Unit {
 }
 
 @override final  RoleplayScenario? roleplay;
+/// Pompon saying the lines that no item or exercise has a recording of,
+/// mostly right answers. Made by tool/voice/name_answers.dart.
+ final  List<RecordedLine> _answers;
+/// Pompon saying the lines that no item or exercise has a recording of,
+/// mostly right answers. Made by tool/voice/name_answers.dart.
+@override@JsonKey() List<RecordedLine> get answers {
+  if (_answers is EqualUnmodifiableListView) return _answers;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_answers);
+}
+
 
 /// Create a copy of Unit
 /// with the given fields replaced by the non-null parameter values.
@@ -276,18 +290,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Unit&&(identical(other.id, id) || other.id == id)&&(identical(other.level, level) || other.level == level)&&(identical(other.number, number) || other.number == number)&&(identical(other.title, title) || other.title == title)&&(identical(other.summary, summary) || other.summary == summary)&&const DeepCollectionEquality().equals(other.goals, _goals)&&const DeepCollectionEquality().equals(other.lessons, _lessons)&&(identical(other.roleplay, roleplay) || other.roleplay == roleplay));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Unit&&(identical(other.id, id) || other.id == id)&&(identical(other.level, level) || other.level == level)&&(identical(other.number, number) || other.number == number)&&(identical(other.title, title) || other.title == title)&&(identical(other.summary, summary) || other.summary == summary)&&const DeepCollectionEquality().equals(other.goals, _goals)&&const DeepCollectionEquality().equals(other.lessons, _lessons)&&(identical(other.roleplay, roleplay) || other.roleplay == roleplay)&&const DeepCollectionEquality().equals(other.answers, _answers));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,id,level,number,title,summary,const DeepCollectionEquality().hash(_goals),const DeepCollectionEquality().hash(_lessons),roleplay);
+    return Object.hash(runtimeType,id,level,number,title,summary,const DeepCollectionEquality().hash(_goals),const DeepCollectionEquality().hash(_lessons),roleplay,const DeepCollectionEquality().hash(_answers));
 }
 
 @override
 String toString() {
-    return 'Unit(id: $id, level: $level, number: $number, title: $title, summary: $summary, goals: $goals, lessons: $lessons, roleplay: $roleplay)';
+    return 'Unit(id: $id, level: $level, number: $number, title: $title, summary: $summary, goals: $goals, lessons: $lessons, roleplay: $roleplay, answers: $answers)';
 }
 
 
@@ -298,7 +312,7 @@ abstract mixin class _$UnitCopyWith<$Res> implements $UnitCopyWith<$Res> {
   factory _$UnitCopyWith(_Unit value, $Res Function(_Unit) _then) = __$UnitCopyWithImpl;
 @override @useResult
 $Res call({
- String id, CefrLevel level, int number, String title, String? summary, List<String> goals, List<Lesson> lessons, RoleplayScenario? roleplay
+ String id, CefrLevel level, int number, String title, String? summary, List<String> goals, List<Lesson> lessons, RoleplayScenario? roleplay, List<RecordedLine> answers
 });
 
 
@@ -315,7 +329,7 @@ class __$UnitCopyWithImpl<$Res>
 
 /// Create a copy of Unit
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? level = null,Object? number = null,Object? title = null,Object? summary = freezed,Object? goals = null,Object? lessons = null,Object? roleplay = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? level = null,Object? number = null,Object? title = null,Object? summary = freezed,Object? goals = null,Object? lessons = null,Object? roleplay = freezed,Object? answers = null,}) {
   return _then(_Unit(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,level: null == level ? _self.level : level // ignore: cast_nullable_to_non_nullable
@@ -325,7 +339,8 @@ as String,summary: freezed == summary ? _self.summary : summary // ignore: cast_
 as String?,goals: null == goals ? _self._goals : goals // ignore: cast_nullable_to_non_nullable
 as List<String>,lessons: null == lessons ? _self._lessons : lessons // ignore: cast_nullable_to_non_nullable
 as List<Lesson>,roleplay: freezed == roleplay ? _self.roleplay : roleplay // ignore: cast_nullable_to_non_nullable
-as RoleplayScenario?,
+as RoleplayScenario?,answers: null == answers ? _self._answers : answers // ignore: cast_nullable_to_non_nullable
+as List<RecordedLine>,
   ));
 }
 

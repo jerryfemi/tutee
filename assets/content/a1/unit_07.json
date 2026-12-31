@@ -30,6 +30,7 @@
           "audio": "assets/audio/a1/u07/je_voudrais.mp3",
           "note": "The polite way to ask for anything. It comes from vouloir, to want. The ending is silent.",
           "exampleFrench": "Je voudrais un café, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/je_voudrais_un_cafe_sil_vous_plait.mp3",
           "exampleEnglish": "I'd like a coffee, please."
         },
         {
@@ -41,6 +42,7 @@
           "audio": "assets/audio/a1/u07/un_the.mp3",
           "note": "The h is silent. At a café, people say un thé, just like un café.",
           "exampleFrench": "Un thé, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/un_the_sil_vous_plait.mp3",
           "exampleEnglish": "A tea, please."
         },
         {
@@ -52,6 +54,7 @@
           "audio": "assets/audio/a1/u07/un_jus_dorange.mp3",
           "note": "The s of jus is silent. Of becomes d' before a vowel.",
           "exampleFrench": "Je voudrais un jus d'orange.",
+          "exampleAudio": "assets/audio/a1/u07/je_voudrais_un_jus_dorange.mp3",
           "exampleEnglish": "I'd like an orange juice."
         },
         {
@@ -63,6 +66,7 @@
           "audio": "assets/audio/a1/u07/de_leau.mp3",
           "note": "Eau is one sound: oh. When you can't count something, French says \"some\": de l' before a vowel.",
           "exampleFrench": "Je voudrais de l'eau.",
+          "exampleAudio": "assets/audio/a1/u07/je_voudrais_de_leau.mp3",
           "exampleEnglish": "I'd like some water."
         },
         {
@@ -74,6 +78,7 @@
           "audio": "assets/audio/a1/u07/du_lait.mp3",
           "note": "Du is \"some\" for a masculine word. The t is silent.",
           "exampleFrench": "Un café avec du lait.",
+          "exampleAudio": "assets/audio/a1/u07/un_cafe_avec_du_lait.mp3",
           "exampleEnglish": "A coffee with milk."
         },
         {
@@ -85,6 +90,7 @@
           "audio": "assets/audio/a1/u07/un_croissant.mp3",
           "note": "The t is silent, and the r is at the back of the throat.",
           "exampleFrench": "Je mange un croissant.",
+          "exampleAudio": "assets/audio/a1/u07/je_mange_un_croissant.mp3",
           "exampleEnglish": "I'm eating a croissant."
         },
         {
@@ -96,6 +102,7 @@
           "audio": "assets/audio/a1/u07/du_pain.mp3",
           "note": "Through your nose, with no full n. At a restaurant in France, bread comes free.",
           "exampleFrench": "Je voudrais du pain, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/je_voudrais_du_pain_sil_vous_plait.mp3",
           "exampleEnglish": "I'd like some bread, please."
         },
         {
@@ -107,6 +114,7 @@
           "audio": "assets/audio/a1/u07/sans.mp3",
           "note": "The opposite of avec. The s at the end is silent.",
           "exampleFrench": "Un thé sans sucre.",
+          "exampleAudio": "assets/audio/a1/u07/un_the_sans_sucre.mp3",
           "exampleEnglish": "A tea without sugar."
         },
         {
@@ -118,6 +126,7 @@
           "audio": "assets/audio/a1/u07/cest_tout.mp3",
           "note": "When you have finished ordering. The last t is silent.",
           "exampleFrench": "C'est tout, merci.",
+          "exampleAudio": "assets/audio/a1/u07/cest_tout_merci.mp3",
           "exampleEnglish": "That's all, thank you."
         },
         {
@@ -129,6 +138,7 @@
           "audio": "assets/audio/a1/u07/laddition_sil_vous_plait.mp3",
           "note": "In most places the bill only comes when you ask for it.",
           "exampleFrench": "Madame ! L'addition, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/madame_laddition_sil_vous_plait.mp3",
           "exampleEnglish": "Excuse me! The bill, please."
         }
       ],
@@ -648,6 +658,7 @@
           "audio": "assets/audio/a1/u07/jai_faim.mp3",
           "note": "French has hunger: \"I have hunger\". So the verb is avoir, as for your age.",
           "exampleFrench": "J'ai faim ! On mange ?",
+          "exampleAudio": "assets/audio/a1/u07/jai_faim_on_mange.mp3",
           "exampleEnglish": "I'm hungry! Shall we eat?"
         },
         {
@@ -660,6 +671,7 @@
           "audio": "assets/audio/a1/u07/jai_soif.mp3",
           "note": "It works the same way: \"I have thirst\".",
           "exampleFrench": "J'ai soif. Je voudrais de l'eau.",
+          "exampleAudio": "assets/audio/a1/u07/jai_soif_je_voudrais_de_leau.mp3",
           "exampleEnglish": "I'm thirsty. I'd like some water."
         },
         {
@@ -671,6 +683,7 @@
           "audio": "assets/audio/a1/u07/chaud.mp3",
           "note": "The d is silent. With a feminine word, chaude: there you hear it. If you feel hot yourself, say j'ai chaud.",
           "exampleFrench": "Le café est chaud.",
+          "exampleAudio": "assets/audio/a1/u07/le_cafe_est_chaud.mp3",
           "exampleEnglish": "The coffee is hot."
         },
         {
@@ -682,6 +695,7 @@
           "audio": "assets/audio/a1/u07/froid.mp3",
           "note": "The d is silent. With a feminine word, froide: there you hear it.",
           "exampleFrench": "Le thé est froid.",
+          "exampleAudio": "assets/audio/a1/u07/le_the_est_froid.mp3",
           "exampleEnglish": "The tea is cold."
         },
         {
@@ -693,6 +707,7 @@
           "audio": "assets/audio/a1/u07/bon.mp3",
           "note": "For things that taste good. With a feminine word, bonne, as in bonne journée. It goes before the noun: un bon café.",
           "exampleFrench": "C'est bon !",
+          "exampleAudio": "assets/audio/a1/u07/cest_bon.mp3",
           "exampleEnglish": "It's good!"
         },
         {
@@ -704,6 +719,7 @@
           "audio": "assets/audio/a1/u07/du_poulet.mp3",
           "note": "Du, because poulet is masculine.",
           "exampleFrench": "Je mange du poulet.",
+          "exampleAudio": "assets/audio/a1/u07/je_mange_du_poulet.mp3",
           "exampleEnglish": "I'm eating chicken."
         },
         {
@@ -715,6 +731,7 @@
           "audio": "assets/audio/a1/u07/du_riz.mp3",
           "note": "The z is silent. English often leaves out \"some\", but French never does.",
           "exampleFrench": "Du poulet avec du riz.",
+          "exampleAudio": "assets/audio/a1/u07/du_poulet_avec_du_riz.mp3",
           "exampleEnglish": "Chicken with rice."
         },
         {
@@ -726,6 +743,7 @@
           "audio": "assets/audio/a1/u07/de_la_viande.mp3",
           "note": "De la is \"some\" for a feminine word.",
           "exampleFrench": "Il mange souvent de la viande.",
+          "exampleAudio": "assets/audio/a1/u07/il_mange_souvent_de_la_viande.mp3",
           "exampleEnglish": "He often eats meat."
         },
         {
@@ -737,6 +755,7 @@
           "audio": "assets/audio/a1/u07/des_legumes.mp3",
           "note": "Des is \"some\" for more than one.",
           "exampleFrench": "Je voudrais des légumes.",
+          "exampleAudio": "assets/audio/a1/u07/je_voudrais_des_legumes.mp3",
           "exampleEnglish": "I'd like some vegetables."
         },
         {
@@ -748,6 +767,7 @@
           "audio": "assets/audio/a1/u07/des_fruits.mp3",
           "note": "The t and the s are silent. French says fruits, with an s, where English says \"fruit\".",
           "exampleFrench": "Le matin, je mange des fruits.",
+          "exampleAudio": "assets/audio/a1/u07/le_matin_je_mange_des_fruits.mp3",
           "exampleEnglish": "In the morning, I eat fruit."
         }
       ],
@@ -1260,6 +1280,7 @@
           "audio": "assets/audio/a1/u07/je_veux.mp3",
           "note": "The verb is vouloir. To a waiter it can sound rude, so order with je voudrais.",
           "exampleFrench": "Je veux manger maintenant.",
+          "exampleAudio": "assets/audio/a1/u07/je_veux_manger_maintenant.mp3",
           "exampleEnglish": "I want to eat now."
         },
         {
@@ -1272,6 +1293,7 @@
           "audio": "assets/audio/a1/u07/tu_veux.mp3",
           "note": "To offer something, just ask: Tu veux un café ? He wants is il veut. It sounds the same.",
           "exampleFrench": "Tu veux un thé ?",
+          "exampleAudio": "assets/audio/a1/u07/tu_veux_un_the.mp3",
           "exampleEnglish": "Do you want a tea?"
         },
         {
@@ -1284,6 +1306,7 @@
           "audio": "assets/audio/a1/u07/vous_voulez.mp3",
           "note": "What waiters and hosts ask you.",
           "exampleFrench": "Vous voulez du pain ?",
+          "exampleAudio": "assets/audio/a1/u07/vous_voulez_du_pain.mp3",
           "exampleEnglish": "Would you like some bread?"
         },
         {
@@ -1296,6 +1319,7 @@
           "audio": "assets/audio/a1/u07/je_prends.mp3",
           "note": "The verb is prendre, to take. It is what most people say when they order.",
           "exampleFrench": "Je prends le poulet.",
+          "exampleAudio": "assets/audio/a1/u07/je_prends_le_poulet.mp3",
           "exampleEnglish": "I'll have the chicken."
         },
         {
@@ -1308,6 +1332,7 @@
           "audio": "assets/audio/a1/u07/tu_prends.mp3",
           "note": "It sounds just like je prends. He takes is il prend.",
           "exampleFrench": "Tu prends un dessert ?",
+          "exampleAudio": "assets/audio/a1/u07/tu_prends_un_dessert.mp3",
           "exampleEnglish": "Are you having a dessert?"
         },
         {
@@ -1320,6 +1345,7 @@
           "audio": "assets/audio/a1/u07/vous_prenez.mp3",
           "note": "The d goes away: nous prenons, vous prenez.",
           "exampleFrench": "Vous prenez un café ?",
+          "exampleAudio": "assets/audio/a1/u07/vous_prenez_un_cafe.mp3",
           "exampleEnglish": "Are you having a coffee?"
         },
         {
@@ -1331,6 +1357,7 @@
           "audio": "assets/audio/a1/u07/la_carte.mp3",
           "note": "Le menu in French is a full meal at a set price. To see all the dishes, ask for la carte.",
           "exampleFrench": "La carte, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/la_carte_sil_vous_plait.mp3",
           "exampleEnglish": "The menu, please."
         },
         {
@@ -1342,6 +1369,7 @@
           "audio": "assets/audio/a1/u07/le_plat_du_jour.mp3",
           "note": "It changes every day, and is often the best price.",
           "exampleFrench": "Le plat du jour, c'est quoi ?",
+          "exampleAudio": "assets/audio/a1/u07/le_plat_du_jour_cest_quoi.mp3",
           "exampleEnglish": "What is the dish of the day?"
         },
         {
@@ -1353,6 +1381,7 @@
           "audio": "assets/audio/a1/u07/le_dessert.mp3",
           "note": "The double s sounds like ss, and the t is silent.",
           "exampleFrench": "Le dessert, c'est une tarte.",
+          "exampleAudio": "assets/audio/a1/u07/le_dessert_cest_une_tarte.mp3",
           "exampleEnglish": "Dessert is a tart."
         },
         {
@@ -1364,6 +1393,7 @@
           "audio": "assets/audio/a1/u07/pour_moi.mp3",
           "note": "Handy when several people order. Pour is \"for\".",
           "exampleFrench": "Pour moi, un café, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/pour_moi_un_cafe_sil_vous_plait.mp3",
           "exampleEnglish": "A coffee for me, please."
         }
       ],
@@ -1886,6 +1916,7 @@
           "audio": "assets/audio/a1/u07/je_bois.mp3",
           "note": "The verb is boire. Oi sounds like \"wah\", as in moi and trois.",
           "exampleFrench": "Je bois un café le matin.",
+          "exampleAudio": "assets/audio/a1/u07/je_bois_un_cafe_le_matin.mp3",
           "exampleEnglish": "I drink a coffee in the morning."
         },
         {
@@ -1898,6 +1929,7 @@
           "audio": "assets/audio/a1/u07/tu_bois.mp3",
           "note": "He drinks is il boit. All three sound the same.",
           "exampleFrench": "Tu bois quoi ?",
+          "exampleAudio": "assets/audio/a1/u07/tu_bois_quoi.mp3",
           "exampleEnglish": "What are you drinking?"
         },
         {
@@ -1910,6 +1942,7 @@
           "audio": "assets/audio/a1/u07/vous_buvez.mp3",
           "note": "The oi changes to u: nous buvons, vous buvez.",
           "exampleFrench": "Vous buvez du thé ?",
+          "exampleAudio": "assets/audio/a1/u07/vous_buvez_du_the.mp3",
           "exampleEnglish": "Do you drink tea?"
         },
         {
@@ -1921,6 +1954,7 @@
           "audio": "assets/audio/a1/u07/pas_de.mp3",
           "note": "After ne… pas, du, de la, des and un all become de: je ne mange pas de viande.",
           "exampleFrench": "Je ne mange pas de viande.",
+          "exampleAudio": "assets/audio/a1/u07/je_ne_mange_pas_de_viande.mp3",
           "exampleEnglish": "I don't eat meat."
         },
         {
@@ -1932,6 +1966,7 @@
           "audio": "assets/audio/a1/u07/encore.mp3",
           "note": "To ask for more of something: encore du pain. It also means \"again\".",
           "exampleFrench": "Encore du pain, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/encore_du_pain_sil_vous_plait.mp3",
           "exampleEnglish": "More bread, please."
         },
         {
@@ -1943,6 +1978,7 @@
           "audio": "assets/audio/a1/u07/un_verre.mp3",
           "note": "Add de and the drink: un verre d'eau is a glass of water.",
           "exampleFrench": "Un verre d'eau, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/un_verre_deau_sil_vous_plait.mp3",
           "exampleEnglish": "A glass of water, please."
         },
         {
@@ -1954,6 +1990,7 @@
           "audio": "assets/audio/a1/u07/une_bouteille.mp3",
           "note": "It ends with a soft y, like famille. For free tap water, ask for une carafe d'eau.",
           "exampleFrench": "Une bouteille d'eau pour la table.",
+          "exampleAudio": "assets/audio/a1/u07/une_bouteille_deau_pour_la_table.mp3",
           "exampleEnglish": "A bottle of water for the table."
         },
         {
@@ -1965,6 +2002,7 @@
           "audio": "assets/audio/a1/u07/une_table.mp3",
           "note": "To get one, say for how many: une table pour deux.",
           "exampleFrench": "Une table pour deux, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u07/une_table_pour_deux_sil_vous_plait.mp3",
           "exampleEnglish": "A table for two, please."
         },
         {
@@ -1976,6 +2014,7 @@
           "audio": "assets/audio/a1/u07/cest_delicieux.mp3",
           "note": "Stronger than c'est bon. The x is silent.",
           "exampleFrench": "Le poulet, c'est délicieux !",
+          "exampleAudio": "assets/audio/a1/u07/le_poulet_cest_delicieux.mp3",
           "exampleEnglish": "The chicken is delicious!"
         },
         {
@@ -1987,6 +2026,7 @@
           "audio": "assets/audio/a1/u07/bon_appetit.mp3",
           "note": "Say it before people start to eat, also to strangers. The last t is silent.",
           "exampleFrench": "Voici le poulet. Bon appétit !",
+          "exampleAudio": "assets/audio/a1/u07/voici_le_poulet_bon_appetit.mp3",
           "exampleEnglish": "Here is the chicken. Enjoy your meal!"
         }
       ],
@@ -2988,5 +3028,34 @@
       "L'addition, s'il vous plaît"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Je voudrais de l'eau, s'il vous plaît.","audio":"assets/audio/a1/u07/je_voudrais_de_leau_sil_vous_plait.mp3"},
+    {"french":"Un café sans lait, s'il vous plaît.","audio":"assets/audio/a1/u07/un_cafe_sans_lait_sil_vous_plait.mp3"},
+    {"french":"Je voudrais un thé et un jus d'orange.","audio":"assets/audio/a1/u07/je_voudrais_un_the_et_un_jus_dorange.mp3"},
+    {"french":"Un thé sans sucre, s'il vous plaît.","audio":"assets/audio/a1/u07/un_the_sans_sucre_sil_vous_plait.mp3"},
+    {"french":"J'ai faim. Je voudrais du poulet.","audio":"assets/audio/a1/u07/jai_faim_je_voudrais_du_poulet.mp3"},
+    {"french":"Le café est chaud, mais le lait est froid.","audio":"assets/audio/a1/u07/le_cafe_est_chaud_mais_le_lait_est_froid.mp3"},
+    {"french":"Je voudrais des légumes avec le riz.","audio":"assets/audio/a1/u07/je_voudrais_des_legumes_avec_le_riz.mp3"},
+    {"french":"C'est très chaud.","audio":"assets/audio/a1/u07/cest_tres_chaud.mp3"},
+    {"french":"Je mange de la viande.","audio":"assets/audio/a1/u07/je_mange_de_la_viande.mp3"},
+    {"french":"Le matin, je mange…","audio":"assets/audio/a1/u07/le_matin_je_mange.mp3"},
+    {"french":"Je prends le poulet avec du riz.","audio":"assets/audio/a1/u07/je_prends_le_poulet_avec_du_riz.mp3"},
+    {"french":"Tu prends quoi pour le dessert ?","audio":"assets/audio/a1/u07/tu_prends_quoi_pour_le_dessert.mp3"},
+    {"french":"Tu veux de l'eau ?","audio":"assets/audio/a1/u07/tu_veux_de_leau.mp3"},
+    {"french":"Tu veux un café ?","audio":"assets/audio/a1/u07/tu_veux_un_cafe.mp3"},
+    {"french":"Pour moi, un thé, s'il vous plaît.","audio":"assets/audio/a1/u07/pour_moi_un_the_sil_vous_plait.mp3"},
+    {"french":"Tu prends quoi ?","audio":"assets/audio/a1/u07/tu_prends_quoi_2.mp3"},
+    {"french":"Vous prenez un dessert ?","audio":"assets/audio/a1/u07/vous_prenez_un_dessert_2.mp3"},
+    {"french":"Je ne bois pas de café, mais je bois du thé.","audio":"assets/audio/a1/u07/je_ne_bois_pas_de_cafe_mais_je_bois_du_the.mp3"},
+    {"french":"Une table pour quatre, s'il vous plaît.","audio":"assets/audio/a1/u07/une_table_pour_quatre_sil_vous_plait.mp3"},
+    {"french":"Tu bois quoi, Léa ?","audio":"assets/audio/a1/u07/tu_bois_quoi_lea.mp3"},
+    {"french":"Je ne mange pas de…","audio":"assets/audio/a1/u07/je_ne_mange_pas_de.mp3"},
+    {"french":"J'ai faim et j'ai soif.","audio":"assets/audio/a1/u07/jai_faim_et_jai_soif.mp3"},
+    {"french":"Pour moi, du poulet avec des légumes, s'il vous plaît.","audio":"assets/audio/a1/u07/pour_moi_du_poulet_avec_des_legumes_sil_vous_plait.mp3"},
+    {"french":"Je bois du thé sans sucre.","audio":"assets/audio/a1/u07/je_bois_du_the_sans_sucre.mp3"},
+    {"french":"Je voudrais des fruits pour le dessert.","audio":"assets/audio/a1/u07/je_voudrais_des_fruits_pour_le_dessert.mp3"},
+    {"french":"Je voudrais le plat du jour.","audio":"assets/audio/a1/u07/je_voudrais_le_plat_du_jour.mp3"},
+    {"french":"C'est très bon !","audio":"assets/audio/a1/u07/cest_tres_bon_2.mp3"}
+  ]
 }

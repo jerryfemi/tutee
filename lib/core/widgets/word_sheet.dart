@@ -44,7 +44,11 @@ Future<void> showWordSheet(BuildContext context, LessonItem item) =>
             ],
             if (item.exampleFrench case final example?) ...[
               const SizedBox(height: AppSpace.lg),
-              ExampleCard(french: example, english: item.exampleEnglish),
+              ExampleCard(
+                french: example,
+                audio: item.exampleAudio,
+                english: item.exampleEnglish,
+              ),
             ],
             const SizedBox(height: AppSpace.lg),
             SquishyButton(
