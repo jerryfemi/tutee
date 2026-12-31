@@ -26,6 +26,11 @@
           "english": "To do sport",
           "verb": "faire",
           "pronunciation": "fehr dew SPOR",
+          "syllables": [
+            {"letters": "fair(e)", "guide": "fehr", "french": "faire", "audio": "assets/audio/a1/u06/part_faire.mp3"},
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "spor(t)", "guide": "SPOR", "french": "sport", "audio": "assets/audio/a1/u10/part_sport.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/faire_du_sport.mp3",
           "note": "The t is silent. For a sport with a name: faire du vélo, faire de la natation.",
           "exampleFrench": "Je fais du sport le samedi.",
@@ -39,6 +44,12 @@
           "english": "I play football",
           "verb": "jouer",
           "pronunciation": "zhuh zhoo oh FOOT",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "jou(e)", "guide": "zhoo", "french": "joue", "audio": "assets/audio/a1/u10/part_joue.mp3"},
+            {"letters": "au", "guide": "oh", "french": "au", "audio": "assets/audio/a1/u01/part_au.mp3"},
+            {"letters": "foot", "guide": "FOOT", "french": "foot", "audio": "assets/audio/a1/u04/part_foot.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/je_joue_au_foot.mp3",
           "note": "The verb is jouer. For a sport or a game, it is jouer à, and à + le makes au.",
           "exampleFrench": "Je joue au foot avec mes amis.",
@@ -65,6 +76,10 @@
           "english": "To swim",
           "verb": "nager",
           "pronunciation": "na-ZHAY",
+          "syllables": [
+            {"letters": "na", "guide": "na", "french": "na", "audio": "assets/audio/a1/u03/part_na.mp3"},
+            {"letters": "ge(r)", "guide": "ZHAY", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/nager.mp3",
           "note": "This is the dictionary form. It goes after aimer: j'aime nager.",
           "exampleFrench": "J'aime nager le matin.",
@@ -78,6 +93,10 @@
           "english": "To dance",
           "verb": "danser",
           "pronunciation": "dahn-SAY",
+          "syllables": [
+            {"letters": "dan", "guide": "dahn", "french": "dans", "audio": "assets/audio/a1/u10/part_dans.mp3"},
+            {"letters": "se(r)", "guide": "SAY", "french": "ses", "audio": "assets/audio/a1/u02/part_ses.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/danser.mp3",
           "note": "Every verb that ends in -er works like parler: je danse, tu danses, il danse.",
           "exampleFrench": "Elle adore danser.",
@@ -91,6 +110,10 @@
           "english": "To sing",
           "verb": "chanter",
           "pronunciation": "shahn-TAY",
+          "syllables": [
+            {"letters": "chan", "guide": "shahn", "french": "chant", "audio": "assets/audio/a1/u01/part_chant.mp3"},
+            {"letters": "te(r)", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/chanter.mp3",
           "note": "Ch is always \"sh\" in French, never as in \"church\".",
           "exampleFrench": "Mon père aime chanter.",
@@ -117,6 +140,11 @@
           "english": "To travel",
           "verb": "voyager",
           "pronunciation": "vwah-ya-ZHAY",
+          "syllables": [
+            {"letters": "voy", "guide": "vwah", "french": "voix", "audio": "assets/audio/a1/u03/part_voix.mp3"},
+            {"letters": "a", "guide": "ya", "french": "ya", "audio": "assets/audio/a1/u10/part_ya.mp3"},
+            {"letters": "ge(r)", "guide": "ZHAY", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/voyager.mp3",
           "note": "Un voyage is a trip.",
           "exampleFrench": "Nous aimons voyager.",
@@ -129,6 +157,10 @@
           "french": "Un film",
           "english": "A film",
           "pronunciation": "uhn FEELM",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "film", "guide": "FEELM", "french": "film", "audio": "assets/audio/a1/u10/part_film.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/un_film.mp3",
           "note": "To see one: regarder un film at home, voir un film at the cinema.",
           "exampleFrench": "On regarde un film ce soir ?",
@@ -141,6 +173,11 @@
           "french": "Préféré",
           "english": "Favourite",
           "pronunciation": "pray-fay-RAY",
+          "syllables": [
+            {"letters": "pré", "guide": "pray", "french": "pré", "audio": "assets/audio/a1/u02/part_pre.mp3"},
+            {"letters": "fé", "guide": "fay", "french": "fée", "audio": "assets/audio/a1/u10/part_fee.mp3"},
+            {"letters": "ré", "guide": "RAY", "french": "rez", "audio": "assets/audio/a1/u10/part_rez.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/prefere.mp3",
           "note": "It goes after the noun: mon film préféré. With a feminine word, préférée. It sounds the same.",
           "exampleFrench": "C'est mon livre préféré.",
@@ -671,6 +708,10 @@
           "english": "I know / I know how to",
           "verb": "savoir",
           "pronunciation": "zhuh SEH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "sai(s)", "guide": "SEH", "french": "sait", "audio": "assets/audio/a1/u03/part_sait.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/je_sais.mp3",
           "note": "The verb is savoir. With another verb, it says you have learned how: je sais nager. You know it from je ne sais pas.",
           "exampleFrench": "Je sais nager.",
@@ -684,6 +725,10 @@
           "english": "You know / You know how to (to a friend)",
           "verb": "savoir",
           "pronunciation": "tew SEH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "sai(s)", "guide": "SEH", "french": "sait", "audio": "assets/audio/a1/u03/part_sait.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/tu_sais.mp3",
           "note": "He knows is il sait. All three sound the same.",
           "exampleFrench": "Tu sais danser ?",
@@ -697,6 +742,11 @@
           "english": "You know / You know how to (polite, or several people)",
           "verb": "savoir",
           "pronunciation": "voo sa-VAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "sa", "guide": "sa", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "ve(z)", "guide": "VAY", "french": "vé", "audio": "assets/audio/a1/u02/part_ve.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/vous_savez.mp3",
           "note": "The same pattern as vous avez, with an s in front: listen for s, not z.",
           "exampleFrench": "Vous savez où est la gare ?",
@@ -721,6 +771,10 @@
           "french": "Content",
           "english": "Happy / Pleased (a man)",
           "pronunciation": "kohn-TAHN",
+          "syllables": [
+            {"letters": "con", "guide": "kohn", "french": "qu'on", "audio": "assets/audio/a1/u02/part_quon.mp3"},
+            {"letters": "ten(t)", "guide": "TAHN", "french": "temps", "audio": "assets/audio/a1/u02/part_temps.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/content.mp3",
           "note": "The last t is silent. A woman says contente, and there you hear it.",
           "exampleFrench": "Je suis content !",
@@ -757,6 +811,12 @@
           "french": "Intéressant",
           "english": "Interesting",
           "pronunciation": "an-tay-reh-SAHN",
+          "syllables": [
+            {"letters": "in", "guide": "an", "french": "hein", "audio": "assets/audio/a1/u03/part_hein.mp3"},
+            {"letters": "té", "guide": "tay", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"},
+            {"letters": "re(s)", "guide": "reh", "french": "raie", "audio": "assets/audio/a1/u10/part_raie.mp3"},
+            {"letters": "san(t)", "guide": "SAHN", "french": "sans", "audio": "assets/audio/a1/u02/part_sans.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/interessant.mp3",
           "note": "The last t is silent. With a feminine word, intéressante, and there you hear it.",
           "exampleFrench": "C'est un livre intéressant.",
@@ -781,6 +841,10 @@
           "french": "Un jeu",
           "english": "A game",
           "pronunciation": "uhn ZHUH",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "jeu", "guide": "ZHUH", "french": "jeu", "audio": "assets/audio/a1/u10/part_jeu.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/un_jeu.mp3",
           "note": "You can see it in jouer, to play. The plural is des jeux, with a silent x.",
           "exampleFrench": "J'aime ce jeu.",
@@ -1303,6 +1367,10 @@
           "english": "I'm going out",
           "verb": "sortir",
           "pronunciation": "zhuh SOR",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "sor(s)", "guide": "SOR", "french": "sort", "audio": "assets/audio/a1/u10/part_sort.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/je_sors.mp3",
           "note": "The verb is sortir. He goes out is il sort. The endings are silent.",
           "exampleFrench": "Je sors ce soir.",
@@ -1316,6 +1384,10 @@
           "english": "You're going out (to a friend)",
           "verb": "sortir",
           "pronunciation": "tew SOR",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "sor(s)", "guide": "SOR", "french": "sort", "audio": "assets/audio/a1/u10/part_sort.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/tu_sors.mp3",
           "note": "It sounds just like je sors.",
           "exampleFrench": "Tu sors avec qui ?",
@@ -1329,6 +1401,10 @@
           "english": "Shall we go out?",
           "verb": "sortir",
           "pronunciation": "ohn SOR",
+          "syllables": [
+            {"letters": "on", "guide": "ohn", "french": "on", "audio": "assets/audio/a1/u10/part_on.mp3"},
+            {"letters": "sor(t)", "guide": "SOR", "french": "sort", "audio": "assets/audio/a1/u10/part_sort.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/on_sort.mp3",
           "note": "To suggest something, say on and let your voice go up. With nous, it is nous sortons.",
           "exampleFrench": "On sort samedi soir ?",
@@ -1342,6 +1418,10 @@
           "english": "Are you coming? (to a friend)",
           "verb": "venir",
           "pronunciation": "tew VYAN",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "vien(s)", "guide": "VYAN", "french": "viens", "audio": "assets/audio/a1/u10/part_viens.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/tu_viens.mp3",
           "note": "The verb is venir. Tu viens d'où ? also asks where someone is from.",
           "exampleFrench": "On va au cinéma. Tu viens ?",
@@ -1354,6 +1434,10 @@
           "french": "D'accord",
           "english": "OK / All right",
           "pronunciation": "da-KOR",
+          "syllables": [
+            {"letters": "d'a(c)", "guide": "da", "french": "da", "audio": "assets/audio/a1/u06/part_da.mp3"},
+            {"letters": "cor(d)", "guide": "KOR", "french": "corps", "audio": "assets/audio/a1/u07/part_corps.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/daccord.mp3",
           "note": "To say yes to a plan. Je suis d'accord means \"I agree\". Friends also write d'acc.",
           "exampleFrench": "D'accord, à samedi !",
@@ -1366,6 +1450,12 @@
           "french": "Avec plaisir",
           "english": "With pleasure",
           "pronunciation": "ah-vek pleh-ZEER",
+          "syllables": [
+            {"letters": "a", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "vec", "guide": "vek", "french": "vec", "audio": "assets/audio/a1/u03/part_vec.mp3"},
+            {"letters": "plai", "guide": "pleh", "french": "plaît", "audio": "assets/audio/a1/u01/part_plait.mp3"},
+            {"letters": "sir", "guide": "ZEER", "french": "zir", "audio": "assets/audio/a1/u10/part_zir.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/avec_plaisir.mp3",
           "note": "A warm way to say yes. It works with everyone.",
           "exampleFrench": "Un café ? Avec plaisir !",
@@ -1379,6 +1469,12 @@
           "english": "I can't",
           "verb": "pouvoir",
           "pronunciation": "zhuh nuh puh PAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "ne", "guide": "nuh", "french": "ne", "audio": "assets/audio/a1/u03/part_ne.mp3"},
+            {"letters": "peu(x)", "guide": "puh", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"},
+            {"letters": "pa(s)", "guide": "PAH", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/je_ne_peux_pas.mp3",
           "note": "To say no politely, put désolé before it and a reason after it.",
           "exampleFrench": "Désolé, je ne peux pas, je travaille.",
@@ -1391,6 +1487,10 @@
           "french": "Une fête",
           "english": "A party",
           "pronunciation": "ewn FET",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "fêt(e)", "guide": "FET", "french": "fête", "audio": "assets/audio/a1/u10/part_fete.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/une_fete.mp3",
           "note": "Faire la fête is to party. A birthday party is une fête d'anniversaire.",
           "exampleFrench": "Il y a une fête chez Marc.",
@@ -1403,6 +1503,11 @@
           "french": "Les vacances",
           "english": "The holidays",
           "pronunciation": "lay va-KAHNSS",
+          "syllables": [
+            {"letters": "le(s)", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "va", "guide": "va", "french": "va", "audio": "assets/audio/a1/u01/part_va.mp3"},
+            {"letters": "canc(es)", "guide": "KAHNSS", "french": "cance", "audio": "assets/audio/a1/u10/part_cance.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/les_vacances.mp3",
           "note": "Always plural in French, even for one week.",
           "exampleFrench": "En août, je suis en vacances.",
@@ -1415,6 +1520,10 @@
           "french": "Ce soir",
           "english": "Tonight / This evening",
           "pronunciation": "suh SWAHR",
+          "syllables": [
+            {"letters": "ce", "guide": "suh", "french": "ce", "audio": "assets/audio/a1/u06/part_ce.mp3"},
+            {"letters": "soir", "guide": "SWAHR", "french": "soir", "audio": "assets/audio/a1/u01/part_soir.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/ce_soir.mp3",
           "note": "In the same way: ce matin, this morning. Tonight, when you sleep, is cette nuit.",
           "exampleFrench": "Qu'est-ce que tu fais ce soir ?",
@@ -1938,6 +2047,10 @@
           "english": "I'm learning",
           "verb": "apprendre",
           "pronunciation": "zha-PRAHN",
+          "syllables": [
+            {"letters": "j'a(p)", "guide": "zha", "french": "ja", "audio": "assets/audio/a1/u03/part_ja.mp3"},
+            {"letters": "pren(ds)", "guide": "PRAHN", "french": "prend", "audio": "assets/audio/a1/u03/part_prend.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/japprends.mp3",
           "note": "The verb is apprendre. It works like prendre: j'apprends, tu apprends, vous apprenez.",
           "exampleFrench": "J'apprends le français.",
@@ -1950,6 +2063,10 @@
           "french": "Depuis",
           "english": "For / Since",
           "pronunciation": "duh-PWEE",
+          "syllables": [
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "pui(s)", "guide": "PWEE", "french": "puits", "audio": "assets/audio/a1/u10/part_puits.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/depuis.mp3",
           "note": "For something that is still going on. French uses the present: j'habite ici depuis mai is \"I've lived here since May\".",
           "exampleFrench": "J'habite ici depuis lundi.",
@@ -1962,6 +2079,10 @@
           "french": "Un mois",
           "english": "A month",
           "pronunciation": "uhn MWAH",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "moi(s)", "guide": "MWAH", "french": "moi", "audio": "assets/audio/a1/u01/part_moi.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/un_mois.mp3",
           "note": "It always ends in s, even for one month. The s is silent.",
           "exampleFrench": "J'apprends depuis deux mois.",
@@ -1975,6 +2096,12 @@
           "english": "Because I want to…",
           "verb": "vouloir",
           "pronunciation": "parss kuh zhuh VUH",
+          "syllables": [
+            {"letters": "parc(e)", "guide": "parss", "french": "parce", "audio": "assets/audio/a1/u06/part_parce.mp3"},
+            {"letters": "que", "guide": "kuh", "french": "que", "audio": "assets/audio/a1/u04/part_que.mp3"},
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "veu(x)", "guide": "VUH", "french": "veux", "audio": "assets/audio/a1/u07/part_veux.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/parce_que_je_veux.mp3",
           "note": "Put a verb after it, in its dictionary form.",
           "exampleFrench": "Parce que je veux voyager.",
@@ -1988,6 +2115,12 @@
           "english": "I feel like…",
           "verb": "avoir",
           "pronunciation": "zhay ahn-VEE duh",
+          "syllables": [
+            {"letters": "j'ai", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "vi(e)", "guide": "VEE", "french": "vie", "audio": "assets/audio/a1/u10/part_vie.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/jai_envie_de.mp3",
           "note": "With avoir again. A verb or a thing can follow: j'ai envie de danser, j'ai envie d'un café.",
           "exampleFrench": "J'ai envie de sortir.",
@@ -2000,6 +2133,10 @@
           "french": "Peut-être",
           "english": "Maybe",
           "pronunciation": "puh-TEHTR",
+          "syllables": [
+            {"letters": "peu", "guide": "puh", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"},
+            {"letters": "t-êtr(e)", "guide": "TEHTR", "french": "têtre", "audio": "assets/audio/a1/u10/part_tetre.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/peut_etre.mp3",
           "note": "Word for word: \"can be\". It often stands alone as an answer.",
           "exampleFrench": "Tu viens ? Peut-être.",
@@ -2012,6 +2149,10 @@
           "french": "Bientôt",
           "english": "Soon",
           "pronunciation": "byan-TOH",
+          "syllables": [
+            {"letters": "bien", "guide": "byan", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"},
+            {"letters": "tô(t)", "guide": "TOH", "french": "tôt", "audio": "assets/audio/a1/u01/part_tot.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/bientot.mp3",
           "note": "You know it from à bientôt, see you soon.",
           "exampleFrench": "Je vais bientôt à Paris.",
@@ -2024,6 +2165,10 @@
           "french": "Ensuite",
           "english": "Then / Next",
           "pronunciation": "ahn-SWEET",
+          "syllables": [
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "suit(e)", "guide": "SWEET", "french": "suite", "audio": "assets/audio/a1/u10/part_suite.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/ensuite.mp3",
           "note": "It tells the next step, like après. D'abord, ensuite, après.",
           "exampleFrench": "D'abord, je mange. Ensuite, je sors.",
@@ -2036,6 +2181,11 @@
           "french": "Tout le monde",
           "english": "Everyone",
           "pronunciation": "too luh MOHND",
+          "syllables": [
+            {"letters": "tou(t)", "guide": "too", "french": "tout", "audio": "assets/audio/a1/u06/part_tout.mp3"},
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "mond(e)", "guide": "MOHND", "french": "monde", "audio": "assets/audio/a1/u10/part_monde.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/tout_le_monde.mp3",
           "note": "Word for word: all the world. The verb is the one for il: tout le monde est là.",
           "exampleFrench": "Bonjour, tout le monde !",
@@ -2048,6 +2198,10 @@
           "french": "Bravo !",
           "english": "Well done!",
           "pronunciation": "bra-VOH",
+          "syllables": [
+            {"letters": "bra", "guide": "bra", "french": "bras", "audio": "assets/audio/a1/u10/part_bras.mp3"},
+            {"letters": "vo", "guide": "VOH", "french": "veau", "audio": "assets/audio/a1/u08/part_veau.mp3"}
+          ],
           "audio": "assets/audio/a1/u10/bravo.mp3",
           "note": "For a friend, a child or a football team. You have earned it too.",
           "exampleFrench": "Tu parles bien. Bravo !",

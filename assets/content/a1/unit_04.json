@@ -25,6 +25,10 @@
           "french": "Ma mère",
           "english": "My mother",
           "pronunciation": "ma MEHR",
+          "syllables": [
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "mèr(e)", "guide": "MEHR", "french": "mer", "audio": "assets/audio/a1/u01/part_mer.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/ma_mere.mp3",
           "note": "My changes with the word after it. Mère is feminine, so it takes ma. To talk to her, say maman.",
           "exampleFrench": "Ma mère est médecin.",
@@ -37,6 +41,10 @@
           "french": "Mon père",
           "english": "My father",
           "pronunciation": "mohn PEHR",
+          "syllables": [
+            {"letters": "mon", "guide": "mohn", "french": "mon", "audio": "assets/audio/a1/u04/part_mon.mp3"},
+            {"letters": "pèr(e)", "guide": "PEHR", "french": "père", "audio": "assets/audio/a1/u04/part_pere.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/mon_pere.mp3",
           "note": "Père is masculine, so it takes mon. It doesn't matter if you are a man or a woman.",
           "exampleFrench": "Mon père habite à Lagos.",
@@ -49,6 +57,10 @@
           "french": "Ma sœur",
           "english": "My sister",
           "pronunciation": "ma SUHR",
+          "syllables": [
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "sœur", "guide": "SUHR", "french": "sœur", "audio": "assets/audio/a1/u03/part_soeur.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/ma_soeur.mp3",
           "note": "The o and the e are written together: œ. They make one sound, a bit like \"ur\" in \"fur\".",
           "exampleFrench": "Ma sœur a dix ans.",
@@ -61,6 +73,10 @@
           "french": "Mon frère",
           "english": "My brother",
           "pronunciation": "mohn FREHR",
+          "syllables": [
+            {"letters": "mon", "guide": "mohn", "french": "mon", "audio": "assets/audio/a1/u04/part_mon.mp3"},
+            {"letters": "frèr(e)", "guide": "FREHR", "french": "frère", "audio": "assets/audio/a1/u04/part_frere.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/mon_frere.mp3",
           "note": "It rhymes with père and mère. Two r sounds, both at the back of the throat.",
           "exampleFrench": "Mon frère est étudiant.",
@@ -73,6 +89,11 @@
           "french": "Mes parents",
           "english": "My parents",
           "pronunciation": "may pa-RAHN",
+          "syllables": [
+            {"letters": "me(s)", "guide": "may", "french": "mes", "audio": "assets/audio/a1/u03/part_mes.mp3"},
+            {"letters": "pa", "guide": "pa", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"},
+            {"letters": "ren(ts)", "guide": "RAHN", "french": "rang", "audio": "assets/audio/a1/u04/part_rang.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/mes_parents.mp3",
           "note": "For more than one person or thing, my is always mes. The final ts is silent.",
           "exampleFrench": "Mes parents habitent à Dakar.",
@@ -97,6 +118,10 @@
           "french": "Un fils",
           "english": "A son",
           "pronunciation": "uhn FEESS",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "fi(l)s", "guide": "FEESS", "french": "fils", "audio": "assets/audio/a1/u04/part_fils.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/un_fils.mp3",
           "note": "Watch out: you don't hear the l, but you do hear the s.",
           "exampleFrench": "Ils ont un fils.",
@@ -121,6 +146,11 @@
           "french": "Un enfant",
           "english": "A child",
           "pronunciation": "uhn nahn-FAHN",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "en", "guide": "nahn", "french": "n'en", "audio": "assets/audio/a1/u04/part_nen.mp3"},
+            {"letters": "fan(t)", "guide": "FAHN", "french": "fend", "audio": "assets/audio/a1/u04/part_fend.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/un_enfant.mp3",
           "note": "You hear the n of un here, because a vowel follows. The plural is des enfants.",
           "exampleFrench": "Nous avons un enfant.",
@@ -646,6 +676,10 @@
           "french": "Un homme",
           "english": "A man",
           "pronunciation": "uhn NUM",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "(h)omm(e)", "guide": "NUM", "french": "nomme", "audio": "assets/audio/a1/u04/part_nomme.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/un_homme.mp3",
           "note": "The h is silent, so you hear the n of un: uhn NUM.",
           "exampleFrench": "C'est un homme.",
@@ -658,6 +692,10 @@
           "french": "Une femme",
           "english": "A woman",
           "pronunciation": "ewn FAM",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "femm(e)", "guide": "FAM", "french": "femme", "audio": "assets/audio/a1/u04/part_femme.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/une_femme.mp3",
           "note": "Written with an e, but said with an a. Ma femme means \"my wife\".",
           "exampleFrench": "C'est une femme.",
@@ -671,6 +709,12 @@
           "english": "What is he like?",
           "verb": "être",
           "pronunciation": "eel eh koh-MAHN",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "e(st)", "guide": "eh", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"},
+            {"letters": "co(m)", "guide": "koh", "french": "co", "audio": "assets/audio/a1/u01/part_co.mp3"},
+            {"letters": "men(t)", "guide": "MAHN", "french": "ment", "audio": "assets/audio/a1/u01/part_ment.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/il_est_comment.mp3",
           "note": "It asks about looks and character. For a woman: Elle est comment ?",
           "exampleFrench": "Ton frère, il est comment ?",
@@ -695,6 +739,10 @@
           "french": "Petit",
           "english": "Small / Short (a man)",
           "pronunciation": "puh-TEE",
+          "syllables": [
+            {"letters": "pe", "guide": "puh", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"},
+            {"letters": "ti(t)", "guide": "TEE", "french": "ti", "audio": "assets/audio/a1/u01/part_ti.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/petit.mp3",
           "note": "The last t is silent. For a woman, petite: there you hear it. Petit goes before the noun: un petit enfant.",
           "exampleFrench": "Mon fils est petit.",
@@ -719,6 +767,10 @@
           "french": "Gentil",
           "english": "Kind (a man)",
           "pronunciation": "zhahn-TEE",
+          "syllables": [
+            {"letters": "gen", "guide": "zhahn", "french": "gens", "audio": "assets/audio/a1/u04/part_gens.mp3"},
+            {"letters": "ti(l)", "guide": "TEE", "french": "ti", "audio": "assets/audio/a1/u01/part_ti.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/gentil.mp3",
           "note": "The l is silent. For a woman, gentille ends like fille.",
           "exampleFrench": "Ton père est gentil.",
@@ -731,6 +783,10 @@
           "french": "Sympa",
           "english": "Nice / Friendly",
           "pronunciation": "san-PA",
+          "syllables": [
+            {"letters": "sym", "guide": "san", "french": "saint", "audio": "assets/audio/a1/u03/part_saint.mp3"},
+            {"letters": "pa", "guide": "PA", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/sympa.mp3",
           "note": "Casual, and very common. It never changes for a woman.",
           "exampleFrench": "Elle est sympa !",
@@ -743,6 +799,10 @@
           "french": "Marié",
           "english": "Married (a man)",
           "pronunciation": "ma-RYAY",
+          "syllables": [
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "rié", "guide": "RYAY", "french": "rié", "audio": "assets/audio/a1/u04/part_rie.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/marie.mp3",
           "note": "A woman writes mariée. It sounds the same.",
           "exampleFrench": "Je suis marié.",
@@ -755,6 +815,12 @@
           "french": "Célibataire",
           "english": "Single (not married)",
           "pronunciation": "say-lee-ba-TEHR",
+          "syllables": [
+            {"letters": "cé", "guide": "say", "french": "ses", "audio": "assets/audio/a1/u02/part_ses.mp3"},
+            {"letters": "li", "guide": "lee", "french": "lit", "audio": "assets/audio/a1/u04/part_lit.mp3"},
+            {"letters": "ba", "guide": "ba", "french": "bas", "audio": "assets/audio/a1/u04/part_bas.mp3"},
+            {"letters": "tair(e)", "guide": "TEHR", "french": "terre", "audio": "assets/audio/a1/u04/part_terre.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/celibataire.mp3",
           "note": "The same for a man and a woman.",
           "exampleFrench": "Mon frère est célibataire.",
@@ -1277,6 +1343,10 @@
           "english": "You like (to a friend)",
           "verb": "aimer",
           "pronunciation": "tew EM",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "aim(es)", "guide": "EM", "french": "aime", "audio": "assets/audio/a1/u04/part_aime.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/tu_aimes.mp3",
           "note": "The endings are the ones you know: j'aime, tu aimes, il aime.",
           "exampleFrench": "Tu aimes Paris ?",
@@ -1290,6 +1360,10 @@
           "english": "He likes",
           "verb": "aimer",
           "pronunciation": "eel EM",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "aim(e)", "guide": "EM", "french": "aime", "audio": "assets/audio/a1/u04/part_aime.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/il_aime.mp3",
           "note": "The l of il joins the next word. With vous, it is vous aimez.",
           "exampleFrench": "Il aime Awa.",
@@ -1303,6 +1377,10 @@
           "english": "I love",
           "verb": "adorer",
           "pronunciation": "zha-DOR",
+          "syllables": [
+            {"letters": "j'a", "guide": "zha", "french": "ja", "audio": "assets/audio/a1/u03/part_ja.mp3"},
+            {"letters": "dor(e)", "guide": "DOR", "french": "dort", "audio": "assets/audio/a1/u04/part_dort.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/jadore.mp3",
           "note": "Stronger than j'aime, and very common for food, music or films.",
           "exampleFrench": "J'adore ta sœur !",
@@ -1315,6 +1393,11 @@
           "french": "La musique",
           "english": "Music",
           "pronunciation": "la mew-ZEEK",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "mu", "guide": "mew", "french": "mu", "audio": "assets/audio/a1/u04/part_mu.mp3"},
+            {"letters": "siqu(e)", "guide": "ZEEK", "french": "zique", "audio": "assets/audio/a1/u04/part_zique.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/la_musique.mp3",
           "note": "After aimer, French always adds the: le, la or les. \"I like music\" is j'aime la musique.",
           "exampleFrench": "J'aime la musique.",
@@ -1327,6 +1410,10 @@
           "french": "Le foot",
           "english": "Football (soccer)",
           "pronunciation": "luh FOOT",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "foot", "guide": "FOOT", "french": "foot", "audio": "assets/audio/a1/u04/part_foot.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/le_foot.mp3",
           "note": "Short for le football. The oo sounds as in \"boot\".",
           "exampleFrench": "Il aime le foot.",
@@ -1339,6 +1426,12 @@
           "french": "Le cinéma",
           "english": "The cinema / Films",
           "pronunciation": "luh see-nay-MA",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "ci", "guide": "see", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"},
+            {"letters": "né", "guide": "nay", "french": "nez", "audio": "assets/audio/a1/u01/part_nez.mp3"},
+            {"letters": "ma", "guide": "MA", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/le_cinema.mp3",
           "note": "It is the place, and also films in general.",
           "exampleFrench": "Elle aime le cinéma.",
@@ -1351,6 +1444,10 @@
           "french": "Les livres",
           "english": "Books",
           "pronunciation": "lay LEEVR",
+          "syllables": [
+            {"letters": "le(s)", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "livr(es)", "guide": "LEEVR", "french": "livre", "audio": "assets/audio/a1/u04/part_livre.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/les_livres.mp3",
           "note": "Les is \"the\" for more than one. One book is un livre. The end is very light.",
           "exampleFrench": "J'aime les livres.",
@@ -1363,6 +1460,10 @@
           "french": "Beaucoup",
           "english": "A lot",
           "pronunciation": "boh-KOO",
+          "syllables": [
+            {"letters": "beau", "guide": "boh", "french": "beau", "audio": "assets/audio/a1/u04/part_beau.mp3"},
+            {"letters": "cou(p)", "guide": "KOO", "french": "cou", "audio": "assets/audio/a1/u04/part_cou.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/beaucoup.mp3",
           "note": "It goes right after the verb: j'aime beaucoup la musique. The p is silent.",
           "exampleFrench": "J'aime beaucoup Dakar.",
@@ -1376,6 +1477,12 @@
           "english": "What do you like?",
           "verb": "aimer",
           "pronunciation": "kess kuh tew EM",
+          "syllables": [
+            {"letters": "qu'e(st)-c(e)", "guide": "kess", "french": "caisse", "audio": "assets/audio/a1/u02/part_caisse.mp3"},
+            {"letters": "que", "guide": "kuh", "french": "que", "audio": "assets/audio/a1/u04/part_que.mp3"},
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "aim(es)", "guide": "EM", "french": "aime", "audio": "assets/audio/a1/u04/part_aime.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/quest_ce_que_tu_aimes.mp3",
           "note": "Qu'est-ce que asks \"what\". It looks long, but it is just three quick sounds: kess-kuh.",
           "exampleFrench": "Et toi, qu'est-ce que tu aimes ?",
@@ -1893,6 +2000,10 @@
           "english": "Who is it?",
           "verb": "être",
           "pronunciation": "seh KEE",
+          "syllables": [
+            {"letters": "c'e(st)", "guide": "seh", "french": "c'est", "audio": "assets/audio/a1/u01/part_cest.mp3"},
+            {"letters": "qui", "guide": "KEE", "french": "qui", "audio": "assets/audio/a1/u04/part_qui.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/cest_qui.mp3",
           "note": "Casual, and what you will hear most. The careful version is Qui est-ce ?",
           "exampleFrench": "C'est qui, là ?",
@@ -1905,6 +2016,10 @@
           "french": "Voici",
           "english": "Here is / This is",
           "pronunciation": "vwah-SEE",
+          "syllables": [
+            {"letters": "voi", "guide": "vwah", "french": "voix", "audio": "assets/audio/a1/u03/part_voix.mp3"},
+            {"letters": "ci", "guide": "SEE", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/voici.mp3",
           "note": "Handy to introduce someone or to hand something over. It needs no verb.",
           "exampleFrench": "Voici mon frère.",
@@ -1917,6 +2032,11 @@
           "french": "Une photo",
           "english": "A photo",
           "pronunciation": "ewn foh-TOH",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "pho", "guide": "foh", "french": "faux", "audio": "assets/audio/a1/u04/part_faux.mp3"},
+            {"letters": "to", "guide": "TOH", "french": "tôt", "audio": "assets/audio/a1/u01/part_tot.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/une_photo.mp3",
           "note": "Feminine, even though it ends in -o. It is short for photographie.",
           "exampleFrench": "Voici une photo.",
@@ -1929,6 +2049,11 @@
           "french": "Un ami",
           "english": "A friend (a man)",
           "pronunciation": "uhn na-MEE",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "a", "guide": "na", "french": "na", "audio": "assets/audio/a1/u03/part_na.mp3"},
+            {"letters": "mi", "guide": "MEE", "french": "mi", "audio": "assets/audio/a1/u04/part_mi.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/un_ami.mp3",
           "note": "A woman is une amie. It sounds the same, but une tells you. Mon amie takes mon, because of the vowel.",
           "exampleFrench": "Marc est un ami.",
@@ -1954,6 +2079,10 @@
           "english": "I'm looking for",
           "verb": "chercher",
           "pronunciation": "zhuh SHERSH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "cherch(e)", "guide": "SHERSH", "french": "cherche", "audio": "assets/audio/a1/u04/part_cherche.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/je_cherche.mp3",
           "note": "The verb is chercher. \"For\" is already in it, so add nothing: je cherche Awa.",
           "exampleFrench": "Je cherche mon ami.",
@@ -1967,6 +2096,10 @@
           "english": "You're looking for (to a friend)",
           "verb": "chercher",
           "pronunciation": "tew SHERSH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "cherch(es)", "guide": "SHERSH", "french": "cherche", "audio": "assets/audio/a1/u04/part_cherche.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/tu_cherches.mp3",
           "note": "It sounds just like je cherche. With vous, it is vous cherchez.",
           "exampleFrench": "Tu cherches qui ?",
@@ -1980,6 +2113,11 @@
           "english": "I'm looking at / I'm watching",
           "verb": "regarder",
           "pronunciation": "zhuh ruh-GARD",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "re", "guide": "ruh", "french": "re", "audio": "assets/audio/a1/u01/part_re.mp3"},
+            {"letters": "gard(e)", "guide": "GARD", "french": "garde", "audio": "assets/audio/a1/u04/part_garde.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/je_regarde.mp3",
           "note": "The verb is regarder. \"At\" is already in it: je regarde une photo.",
           "exampleFrench": "Je regarde la photo.",
@@ -1993,6 +2131,11 @@
           "english": "He's looking at / He's watching",
           "verb": "regarder",
           "pronunciation": "eel ruh-GARD",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "re", "guide": "ruh", "french": "re", "audio": "assets/audio/a1/u01/part_re.mp3"},
+            {"letters": "gard(e)", "guide": "GARD", "french": "garde", "audio": "assets/audio/a1/u04/part_garde.mp3"}
+          ],
           "audio": "assets/audio/a1/u04/il_regarde.mp3",
           "note": "French has one present: il regarde is both \"he watches\" and \"he is watching\".",
           "exampleFrench": "Il regarde le foot.",

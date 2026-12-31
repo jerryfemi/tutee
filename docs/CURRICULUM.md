@@ -434,6 +434,10 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
   - **Comparisons with English stay in `note` and `pronunciation`.** Every language needs its own.
   - **No exercise depends on how English is spelled or sounds.** The letter-sound drills of Unit 2 do; a translator rewrites those.
 - **Pronunciation** guides are written for English readers, with the stressed part in capitals: *bon-ZHOOR*.
+- **Parts of a word** (`syllables`) are for "Break it down". Give them to every word or short phrase with 2 to 5 parts.
+  - **`letters`** together spell the French. Silent letters go in brackets: `vou(s)`. A letter that links to the next word goes with that word: `s êt(es)` in *vous êtes*.
+  - **`guide`** is the same part of `pronunciation`.
+  - **`french`** is what Pompon reads for the recording: a spelling that sounds right alone, such as `si` for the *ci* of *merci*. The same sound shares one recording, `part_<name>.mp3`.
 - **Ids:** units `a1-u01`, lessons `a1-u01-l1`, exercises `a1-u01-l1-e1`. Audio: `assets/audio/<level>/<unit>/<name>.mp3`.
 
 ---
@@ -461,3 +465,4 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |
 | 2026-12-30 | C2 written: 240 items and 1458 exercises. No French speaker has checked them. The whole course, A1 to C2, now has its teaching lessons. |
 | 2026-12-30 | Sound stops 1 (*on*, Unit 1) and 2 (*in*, Unit 2) written: 18 drills each. *Mot / mon* and *fait / faim* were left out, because they don't fit the same short sentence. |
+| 2026-12-31 | 316 words and phrases of A1 split into parts for "Break it down". No French speaker has checked them. |

@@ -26,6 +26,11 @@
           "english": "There is / There are",
           "verb": "avoir",
           "pronunciation": "eel ee AH",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "y", "guide": "ee", "french": "i", "audio": "assets/audio/a1/u03/part_i.mp3"},
+            {"letters": "a", "guide": "AH", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/il_y_a.mp3",
           "note": "One form for one thing or many. When they speak, people say \"ya\". For \"there is no\", use pas de: il n'y a pas de jardin.",
           "exampleFrench": "Il y a deux chambres.",
@@ -38,6 +43,13 @@
           "french": "Un appartement",
           "english": "A flat / An apartment",
           "pronunciation": "uhn na-par-tuh-MAHN",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "a(p)", "guide": "na", "french": "na", "audio": "assets/audio/a1/u03/part_na.mp3"},
+            {"letters": "par", "guide": "par", "french": "par", "audio": "assets/audio/a1/u03/part_par.mp3"},
+            {"letters": "te", "guide": "tuh", "french": "te", "audio": "assets/audio/a1/u09/part_te.mp3"},
+            {"letters": "men(t)", "guide": "MAHN", "french": "ment", "audio": "assets/audio/a1/u01/part_ment.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/un_appartement.mp3",
           "note": "One p more than in English, and an extra e. Friends say un appart.",
           "exampleFrench": "J'habite dans un appartement.",
@@ -50,6 +62,10 @@
           "french": "Une chambre",
           "english": "A bedroom",
           "pronunciation": "ewn SHAHNBR",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "chambr(e)", "guide": "SHAHNBR", "french": "chambre", "audio": "assets/audio/a1/u09/part_chambre.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/une_chambre.mp3",
           "note": "Only for sleeping. A room in general is une pièce.",
           "exampleFrench": "Ma chambre est petite.",
@@ -62,6 +78,12 @@
           "french": "La salle de bains",
           "english": "The bathroom",
           "pronunciation": "la sal duh BAN",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "sall(e)", "guide": "sal", "french": "salle", "audio": "assets/audio/a1/u09/part_salle.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "bain(s)", "guide": "BAN", "french": "bain", "audio": "assets/audio/a1/u09/part_bain.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_salle_de_bains.mp3",
           "note": "For the bath and the shower. The toilet is les toilettes.",
           "exampleFrench": "La salle de bains est là.",
@@ -74,6 +96,11 @@
           "french": "Un jardin",
           "english": "A garden",
           "pronunciation": "uhn zhar-DAN",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "jar", "guide": "zhar", "french": "jarre", "audio": "assets/audio/a1/u09/part_jarre.mp3"},
+            {"letters": "din", "guide": "DAN", "french": "daim", "audio": "assets/audio/a1/u09/part_daim.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/un_jardin.mp3",
           "note": "The n only comes through your nose.",
           "exampleFrench": "Il y a un grand jardin.",
@@ -86,6 +113,10 @@
           "french": "Un lit",
           "english": "A bed",
           "pronunciation": "uhn LEE",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "li(t)", "guide": "LEE", "french": "lit", "audio": "assets/audio/a1/u04/part_lit.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/un_lit.mp3",
           "note": "The t is silent.",
           "exampleFrench": "Il y a un lit dans la chambre.",
@@ -98,6 +129,10 @@
           "french": "Une chaise",
           "english": "A chair",
           "pronunciation": "ewn SHEZ",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "chais(e)", "guide": "SHEZ", "french": "chaise", "audio": "assets/audio/a1/u09/part_chaise.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/une_chaise.mp3",
           "note": "It ends in a z sound.",
           "exampleFrench": "Il y a quatre chaises.",
@@ -649,6 +684,10 @@
           "english": "Where is… ?",
           "verb": "être",
           "pronunciation": "oo EH",
+          "syllables": [
+            {"letters": "où", "guide": "oo", "french": "où", "audio": "assets/audio/a1/u03/part_ou.mp3"},
+            {"letters": "e(st)", "guide": "EH", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/ou_est.mp3",
           "note": "For more than one thing, où sont. The careful version is Où se trouve… ?",
           "exampleFrench": "Où est mon sac ?",
@@ -697,6 +736,10 @@
           "french": "Devant",
           "english": "In front of",
           "pronunciation": "duh-VAHN",
+          "syllables": [
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "van(t)", "guide": "VAHN", "french": "vent", "audio": "assets/audio/a1/u03/part_vent.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/devant.mp3",
           "note": "For places, not for time. For time, \"before\" is avant.",
           "exampleFrench": "Il est devant le cinéma.",
@@ -709,6 +752,10 @@
           "french": "Derrière",
           "english": "Behind",
           "pronunciation": "deh-RYEHR",
+          "syllables": [
+            {"letters": "de(r)", "guide": "deh", "french": "dais", "audio": "assets/audio/a1/u07/part_dais.mp3"},
+            {"letters": "rièr(e)", "guide": "RYEHR", "french": "rière", "audio": "assets/audio/a1/u09/part_riere.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/derriere.mp3",
           "note": "The opposite of devant.",
           "exampleFrench": "Le jardin est derrière la maison.",
@@ -721,6 +768,12 @@
           "french": "À côté de",
           "english": "Next to",
           "pronunciation": "ah koh-TAY duh",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "cô", "guide": "koh", "french": "co", "audio": "assets/audio/a1/u01/part_co.mp3"},
+            {"letters": "té", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/a_cote_de.mp3",
           "note": "De + le becomes du: à côté du lit.",
           "exampleFrench": "La chaise est à côté de la table.",
@@ -733,6 +786,10 @@
           "french": "La clé",
           "english": "The key",
           "pronunciation": "la KLAY",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "clé", "guide": "KLAY", "french": "clé", "audio": "assets/audio/a1/u09/part_cle.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_cle.mp3",
           "note": "Also written la clef. It sounds the same.",
           "exampleFrench": "Je cherche ma clé.",
@@ -745,6 +802,10 @@
           "french": "La porte",
           "english": "The door",
           "pronunciation": "la PORT",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "port(e)", "guide": "PORT", "french": "porte", "audio": "assets/audio/a1/u09/part_porte.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_porte.mp3",
           "note": "The e at the end is silent, so you do hear the t.",
           "exampleFrench": "La clé est sur la porte.",
@@ -758,6 +819,10 @@
           "english": "I find",
           "verb": "trouver",
           "pronunciation": "zhuh TROOV",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "trouv(e)", "guide": "TROOV", "french": "trouve", "audio": "assets/audio/a1/u09/part_trouve.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/je_trouve.mp3",
           "note": "The verb is trouver. Je ne trouve pas means \"I can't find\". Je trouve ça beau is \"I think it's beautiful\".",
           "exampleFrench": "Je ne trouve pas mon téléphone.",
@@ -1268,6 +1333,10 @@
           "french": "La gare",
           "english": "The station",
           "pronunciation": "la GAR",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "gar(e)", "guide": "GAR", "french": "gare", "audio": "assets/audio/a1/u09/part_gare.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_gare.mp3",
           "note": "For trains. For the metro, it is une station.",
           "exampleFrench": "La gare est grande.",
@@ -1280,6 +1349,12 @@
           "french": "La pharmacie",
           "english": "The pharmacy",
           "pronunciation": "la far-ma-SEE",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "phar", "guide": "far", "french": "phare", "audio": "assets/audio/a1/u09/part_phare.mp3"},
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "ci(e)", "guide": "SEE", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_pharmacie.mp3",
           "note": "In France, look for a green cross.",
           "exampleFrench": "La pharmacie est ouverte.",
@@ -1292,6 +1367,10 @@
           "french": "La banque",
           "english": "The bank",
           "pronunciation": "la BAHNK",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "banqu(e)", "guide": "BAHNK", "french": "banque", "audio": "assets/audio/a1/u09/part_banque.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_banque.mp3",
           "note": "Qu is a k sound, as always.",
           "exampleFrench": "Je vais à la banque.",
@@ -1304,6 +1383,11 @@
           "french": "L'hôpital",
           "english": "The hospital",
           "pronunciation": "loh-pee-TAL",
+          "syllables": [
+            {"letters": "l'(h)ô", "guide": "loh", "french": "l'eau", "audio": "assets/audio/a1/u07/part_leau.mp3"},
+            {"letters": "pi", "guide": "pee", "french": "pie", "audio": "assets/audio/a1/u09/part_pie.mp3"},
+            {"letters": "tal", "guide": "TAL", "french": "talle", "audio": "assets/audio/a1/u09/part_talle.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/lhopital.mp3",
           "note": "The h is silent, so le becomes l'.",
           "exampleFrench": "Elle travaille à l'hôpital.",
@@ -1316,6 +1400,10 @@
           "french": "Le bus",
           "english": "The bus",
           "pronunciation": "luh BEWSS",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "bus", "guide": "BEWSS", "french": "bus", "audio": "assets/audio/a1/u09/part_bus.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/le_bus.mp3",
           "note": "You do hear the s. To take it: prendre le bus.",
           "exampleFrench": "Je prends le bus.",
@@ -1328,6 +1416,10 @@
           "french": "La rue",
           "english": "The street",
           "pronunciation": "la REW",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "ru(e)", "guide": "REW", "french": "rue", "audio": "assets/audio/a1/u09/part_rue.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_rue.mp3",
           "note": "A French r, then \"ee\" with rounded lips.",
           "exampleFrench": "La banque est dans cette rue.",
@@ -1340,6 +1432,11 @@
           "french": "Près d'ici",
           "english": "Near here",
           "pronunciation": "preh dee-SEE",
+          "syllables": [
+            {"letters": "prè(s)", "guide": "preh", "french": "près", "audio": "assets/audio/a1/u06/part_pres.mp3"},
+            {"letters": "d'i", "guide": "dee", "french": "dit", "audio": "assets/audio/a1/u02/part_dit.mp3"},
+            {"letters": "ci", "guide": "SEE", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/pres_dici.mp3",
           "note": "Près de is \"near\". De becomes d' before ici.",
           "exampleFrench": "C'est près d'ici ?",
@@ -1364,6 +1461,11 @@
           "french": "En face de",
           "english": "Opposite / Across from",
           "pronunciation": "ahn FASS duh",
+          "syllables": [
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "fac(e)", "guide": "FASS", "french": "face", "audio": "assets/audio/a1/u09/part_face.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/en_face_de.mp3",
           "note": "On the other side of the street. De + le becomes du here too.",
           "exampleFrench": "La banque est en face de la gare.",
@@ -1376,6 +1478,12 @@
           "french": "Est-ce qu'il y a… ?",
           "english": "Is there… ? / Are there… ?",
           "pronunciation": "ess keel ee AH",
+          "syllables": [
+            {"letters": "e(st)-c(e)", "guide": "ess", "french": "est-ce", "audio": "assets/audio/a1/u09/part_estce.mp3"},
+            {"letters": "qu'il", "guide": "keel", "french": "qu'il", "audio": "assets/audio/a1/u09/part_quil.mp3"},
+            {"letters": "y", "guide": "ee", "french": "i", "audio": "assets/audio/a1/u03/part_i.mp3"},
+            {"letters": "a", "guide": "AH", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/est_ce_quil_y_a.mp3",
           "note": "Est-ce que turns any sentence into a question. Here, que becomes qu'.",
           "exampleFrench": "Est-ce qu'il y a une banque ici ?",
@@ -1891,6 +1999,12 @@
           "english": "I'm lost",
           "verb": "être",
           "pronunciation": "zhuh swee pehr-DEW",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "sui(s)", "guide": "swee", "french": "suis", "audio": "assets/audio/a1/u01/part_suis.mp3"},
+            {"letters": "per", "guide": "pehr", "french": "père", "audio": "assets/audio/a1/u04/part_pere.mp3"},
+            {"letters": "du", "guide": "DEW", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/je_suis_perdu.mp3",
           "note": "A woman writes perdue. It sounds the same.",
           "exampleFrench": "Désolé, je suis perdu.",
@@ -1903,6 +2017,10 @@
           "french": "À gauche",
           "english": "To the left / On the left",
           "pronunciation": "ah GOHSH",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "gauch(e)", "guide": "GOHSH", "french": "gauche", "audio": "assets/audio/a1/u09/part_gauche.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/a_gauche.mp3",
           "note": "The au sounds like \"oh\".",
           "exampleFrench": "La banque est à gauche.",
@@ -1915,6 +2033,10 @@
           "french": "À droite",
           "english": "To the right / On the right",
           "pronunciation": "ah DRWAHT",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "droit(e)", "guide": "DRWAHT", "french": "droite", "audio": "assets/audio/a1/u09/part_droite.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/a_droite.mp3",
           "note": "You do hear the t. Without it, droit means \"straight\".",
           "exampleFrench": "La gare est à droite.",
@@ -1927,6 +2049,10 @@
           "french": "Tout droit",
           "english": "Straight ahead",
           "pronunciation": "too DRWAH",
+          "syllables": [
+            {"letters": "tou(t)", "guide": "too", "french": "tout", "audio": "assets/audio/a1/u06/part_tout.mp3"},
+            {"letters": "droi(t)", "guide": "DRWAH", "french": "droit", "audio": "assets/audio/a1/u09/part_droit.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/tout_droit.mp3",
           "note": "No t sound at the end. That is how you tell it from à droite.",
           "exampleFrench": "C'est tout droit.",
@@ -1940,6 +2066,10 @@
           "english": "Turn (polite, or to several people)",
           "verb": "tourner",
           "pronunciation": "toor-NAY",
+          "syllables": [
+            {"letters": "tour", "guide": "toor", "french": "tour", "audio": "assets/audio/a1/u09/part_tour.mp3"},
+            {"letters": "ne(z)", "guide": "NAY", "french": "nez", "audio": "assets/audio/a1/u01/part_nez.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/tournez.mp3",
           "note": "The verb is tourner. To tell someone what to do, leave out vous. To a friend: tourne.",
           "exampleFrench": "Tournez à gauche.",
@@ -1953,6 +2083,10 @@
           "english": "I must / I have to",
           "verb": "devoir",
           "pronunciation": "zhuh DWAH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "doi(s)", "guide": "DWAH", "french": "dois", "audio": "assets/audio/a1/u09/part_dois.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/je_dois.mp3",
           "note": "The verb is devoir. Another verb follows, in its dictionary form.",
           "exampleFrench": "Je dois prendre le bus.",
@@ -1966,6 +2100,10 @@
           "english": "You must / You have to (to a friend)",
           "verb": "devoir",
           "pronunciation": "tew DWAH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "doi(s)", "guide": "DWAH", "french": "dois", "audio": "assets/audio/a1/u09/part_dois.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/tu_dois.mp3",
           "note": "It sounds just like je dois. He must is il doit.",
           "exampleFrench": "Tu dois tourner ici.",
@@ -1979,6 +2117,11 @@
           "english": "You must / You have to (polite, or several people)",
           "verb": "devoir",
           "pronunciation": "voo duh-VAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "ve(z)", "guide": "VAY", "french": "vé", "audio": "assets/audio/a1/u02/part_ve.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/vous_devez.mp3",
           "note": "The oi changes to e: nous devons, vous devez.",
           "exampleFrench": "Vous devez tourner à droite.",
@@ -1991,6 +2134,12 @@
           "french": "La première rue",
           "english": "The first street",
           "pronunciation": "la pruh-myehr REW",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "pre", "guide": "pruh", "french": "preux", "audio": "assets/audio/a1/u07/part_preux.mp3"},
+            {"letters": "mièr(e)", "guide": "myehr", "french": "mière", "audio": "assets/audio/a1/u09/part_miere.mp3"},
+            {"letters": "ru(e)", "guide": "REW", "french": "rue", "audio": "assets/audio/a1/u09/part_rue.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/la_premiere_rue.mp3",
           "note": "Then la deuxième, the second, and la troisième, the third: the number plus -ième.",
           "exampleFrench": "C'est la première rue à gauche.",
@@ -2003,6 +2152,10 @@
           "french": "À pied",
           "english": "On foot",
           "pronunciation": "ah PYAY",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "pie(d)", "guide": "PYAY", "french": "pied", "audio": "assets/audio/a1/u09/part_pied.mp3"}
+          ],
           "audio": "assets/audio/a1/u09/a_pied.mp3",
           "note": "Pied is \"foot\". The d is silent. By bus is en bus.",
           "exampleFrench": "Je rentre à pied.",

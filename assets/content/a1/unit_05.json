@@ -25,6 +25,11 @@
           "french": "Vingt et un",
           "english": "Twenty-one",
           "pronunciation": "van tay UHN",
+          "syllables": [
+            {"letters": "vin(g)", "guide": "van", "french": "vingt", "audio": "assets/audio/a1/u02/part_vingt.mp3"},
+            {"letters": "t e(t)", "guide": "tay", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"},
+            {"letters": "un", "guide": "UHN", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/vingt_et_un.mp3",
           "note": "Only 21, 31, 41, 51, 61 and 71 have et in them. You hear the t of vingt here.",
           "exampleFrench": "J'ai vingt et un ans.",
@@ -37,6 +42,10 @@
           "french": "Vingt-deux",
           "english": "Twenty-two",
           "pronunciation": "vant DUH",
+          "syllables": [
+            {"letters": "vin(g)t", "guide": "vant", "french": "vinte", "audio": "assets/audio/a1/u05/part_vinte.mp3"},
+            {"letters": "deu(x)", "guide": "DUH", "french": "deux", "audio": "assets/audio/a1/u05/part_deux.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/vingt_deux.mp3",
           "note": "From here it is easy: vingt-trois, vingt-quatre… Every ten works the same way up to 69.",
           "exampleFrench": "Vingt-deux, vingt-trois.",
@@ -61,6 +70,10 @@
           "french": "Quarante",
           "english": "Forty",
           "pronunciation": "ka-RAHNT",
+          "syllables": [
+            {"letters": "qua", "guide": "ka", "french": "cas", "audio": "assets/audio/a1/u02/part_cas.mp3"},
+            {"letters": "rant(e)", "guide": "RAHNT", "french": "rente", "audio": "assets/audio/a1/u05/part_rente.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/quarante.mp3",
           "note": "Quatre, then quarante. Both start with a k sound.",
           "exampleFrench": "Mon frère a quarante ans.",
@@ -73,6 +86,10 @@
           "french": "Cinquante",
           "english": "Fifty",
           "pronunciation": "san-KAHNT",
+          "syllables": [
+            {"letters": "cin", "guide": "san", "french": "saint", "audio": "assets/audio/a1/u03/part_saint.mp3"},
+            {"letters": "quant(e)", "guide": "KAHNT", "french": "cante", "audio": "assets/audio/a1/u05/part_cante.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/cinquante.mp3",
           "note": "Cinq, then cinquante. Two nasal sounds in one word.",
           "exampleFrench": "Ma mère a cinquante ans.",
@@ -85,6 +102,10 @@
           "french": "Soixante",
           "english": "Sixty",
           "pronunciation": "swah-SAHNT",
+          "syllables": [
+            {"letters": "soi", "guide": "swah", "french": "soi", "audio": "assets/audio/a1/u05/part_soi.mp3"},
+            {"letters": "xant(e)", "guide": "SAHNT", "french": "sante", "audio": "assets/audio/a1/u05/part_sante.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/soixante.mp3",
           "note": "The x sounds like ss.",
           "exampleFrench": "Mon père a soixante ans.",
@@ -97,6 +118,11 @@
           "french": "Soixante-dix",
           "english": "Seventy",
           "pronunciation": "swah-sahnt DEESS",
+          "syllables": [
+            {"letters": "soi", "guide": "swah", "french": "soi", "audio": "assets/audio/a1/u05/part_soi.mp3"},
+            {"letters": "xant(e)", "guide": "sahnt", "french": "sante", "audio": "assets/audio/a1/u05/part_sante.mp3"},
+            {"letters": "dix", "guide": "DEESS", "french": "dix", "audio": "assets/audio/a1/u05/part_dix.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/soixante_dix.mp3",
           "note": "Sixty-ten. Then sixty-eleven: soixante et onze, soixante-douze… In Belgium and Switzerland, people say septante.",
           "exampleFrench": "Il a soixante-dix ans.",
@@ -642,6 +668,12 @@
           "english": "What time is it?",
           "verb": "être",
           "pronunciation": "eel eh kel UHR",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "e(st)", "guide": "eh", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"},
+            {"letters": "quell(e)", "guide": "kel", "french": "quel", "audio": "assets/audio/a1/u02/part_quel.mp3"},
+            {"letters": "(h)eur(e)", "guide": "UHR", "french": "heure", "audio": "assets/audio/a1/u05/part_heure.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/il_est_quelle_heure.mp3",
           "note": "Word for word: it is what hour? The careful version is Quelle heure est-il ?",
           "exampleFrench": "Désolé, il est quelle heure ?",
@@ -655,6 +687,12 @@
           "english": "It's three o'clock",
           "verb": "être",
           "pronunciation": "eel eh trwah ZUHR",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "e(st)", "guide": "eh", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"},
+            {"letters": "troi", "guide": "trwah", "french": "trois", "audio": "assets/audio/a1/u05/part_trois.mp3"},
+            {"letters": "s (h)eur(es)", "guide": "ZUHR", "french": "zeur", "audio": "assets/audio/a1/u05/part_zeur.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/il_est_trois_heures.mp3",
           "note": "Always say heures, even when English leaves out \"o'clock\". One o'clock is une heure, with no s.",
           "exampleFrench": "Il est trois heures à Lagos.",
@@ -667,6 +705,11 @@
           "french": "Et demie",
           "english": "Half past",
           "pronunciation": "ay duh-MEE",
+          "syllables": [
+            {"letters": "e(t)", "guide": "ay", "french": "et", "audio": "assets/audio/a1/u01/part_et.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "mi(e)", "guide": "MEE", "french": "mi", "audio": "assets/audio/a1/u04/part_mi.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/et_demie.mp3",
           "note": "It goes after the hour: deux heures et demie is half past two.",
           "exampleFrench": "Il est deux heures et demie.",
@@ -679,6 +722,10 @@
           "french": "Et quart",
           "english": "Quarter past",
           "pronunciation": "ay KAR",
+          "syllables": [
+            {"letters": "e(t)", "guide": "ay", "french": "et", "audio": "assets/audio/a1/u01/part_et.mp3"},
+            {"letters": "quar(t)", "guide": "KAR", "french": "car", "audio": "assets/audio/a1/u05/part_car.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/et_quart.mp3",
           "note": "Quart is a quarter. The t is silent.",
           "exampleFrench": "Il est six heures et quart.",
@@ -691,6 +738,11 @@
           "french": "Moins le quart",
           "english": "Quarter to",
           "pronunciation": "mwan luh KAR",
+          "syllables": [
+            {"letters": "moin(s)", "guide": "mwan", "french": "moins", "audio": "assets/audio/a1/u05/part_moins.mp3"},
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "quar(t)", "guide": "KAR", "french": "car", "audio": "assets/audio/a1/u05/part_car.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/moins_le_quart.mp3",
           "note": "Moins is \"minus\". Say the next hour first: huit heures moins le quart is 7:45.",
           "exampleFrench": "Il est huit heures moins le quart.",
@@ -703,6 +755,10 @@
           "french": "Midi",
           "english": "Noon / Midday",
           "pronunciation": "mee-DEE",
+          "syllables": [
+            {"letters": "mi", "guide": "mee", "french": "mi", "audio": "assets/audio/a1/u04/part_mi.mp3"},
+            {"letters": "di", "guide": "DEE", "french": "dit", "audio": "assets/audio/a1/u02/part_dit.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/midi.mp3",
           "note": "Used all the time, instead of \"twelve o'clock\". No heures after it.",
           "exampleFrench": "Il est midi.",
@@ -715,6 +771,10 @@
           "french": "Minuit",
           "english": "Midnight",
           "pronunciation": "mee-NWEE",
+          "syllables": [
+            {"letters": "mi", "guide": "mee", "french": "mi", "audio": "assets/audio/a1/u04/part_mi.mp3"},
+            {"letters": "nui(t)", "guide": "NWEE", "french": "nuit", "audio": "assets/audio/a1/u01/part_nuit.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/minuit.mp3",
           "note": "You can see nuit in it, as in bonne nuit.",
           "exampleFrench": "Il est minuit. Bonne nuit !",
@@ -727,6 +787,11 @@
           "french": "Du matin",
           "english": "In the morning / a.m.",
           "pronunciation": "dew ma-TAN",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "tin", "guide": "TAN", "french": "teint", "audio": "assets/audio/a1/u05/part_teint.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/du_matin.mp3",
           "note": "Say it after the time, to be clear: cinq heures du matin. Timetables count to 24 instead: 17 h is five in the afternoon.",
           "exampleFrench": "Il est cinq heures du matin.",
@@ -739,6 +804,10 @@
           "french": "Du soir",
           "english": "In the evening / p.m.",
           "pronunciation": "dew SWAHR",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "soir", "guide": "SWAHR", "french": "soir", "audio": "assets/audio/a1/u01/part_soir.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/du_soir.mp3",
           "note": "From about six o'clock. You know soir from bonsoir.",
           "exampleFrench": "Il est huit heures du soir.",
@@ -751,6 +820,11 @@
           "french": "À quelle heure ?",
           "english": "At what time?",
           "pronunciation": "ah kel UHR",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "quell(e)", "guide": "kel", "french": "quel", "audio": "assets/audio/a1/u02/part_quel.mp3"},
+            {"letters": "(h)eur(e)", "guide": "UHR", "french": "heure", "audio": "assets/audio/a1/u05/part_heure.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/a_quelle_heure.mp3",
           "note": "The answer starts with à too: à neuf heures.",
           "exampleFrench": "Tu travailles à quelle heure ?",
@@ -1264,6 +1338,11 @@
           "french": "Aujourd'hui",
           "english": "Today",
           "pronunciation": "oh-zhoor-DWEE",
+          "syllables": [
+            {"letters": "au", "guide": "oh", "french": "au", "audio": "assets/audio/a1/u01/part_au.mp3"},
+            {"letters": "jour", "guide": "zhoor", "french": "jour", "audio": "assets/audio/a1/u01/part_jour.mp3"},
+            {"letters": "d'(h)ui", "guide": "DWEE", "french": "dui", "audio": "assets/audio/a1/u05/part_dui.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/aujourdhui.mp3",
           "note": "One word, with an apostrophe inside. You can hear jour, day, in the middle.",
           "exampleFrench": "Aujourd'hui, je travaille.",
@@ -1276,6 +1355,10 @@
           "french": "Demain",
           "english": "Tomorrow",
           "pronunciation": "duh-MAN",
+          "syllables": [
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"},
+            {"letters": "main", "guide": "MAN", "french": "main", "audio": "assets/audio/a1/u05/part_main.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/demain.mp3",
           "note": "À demain means \"see you tomorrow\".",
           "exampleFrench": "À demain, Awa !",
@@ -1348,6 +1431,10 @@
           "french": "Prochain",
           "english": "Next, coming",
           "pronunciation": "proh-SHAN",
+          "syllables": [
+            {"letters": "pro", "guide": "proh", "french": "pro", "audio": "assets/audio/a1/u03/part_pro.mp3"},
+            {"letters": "chain", "guide": "SHAN", "french": "chein", "audio": "assets/audio/a1/u05/part_chein.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/prochain.mp3",
           "note": "It goes after the day: lundi prochain. With a feminine word, prochaine: la semaine prochaine is next week.",
           "exampleFrench": "À lundi prochain !",
@@ -1360,6 +1447,10 @@
           "french": "Dernier",
           "english": "Last",
           "pronunciation": "dehr-NYAY",
+          "syllables": [
+            {"letters": "der", "guide": "dehr", "french": "d'air", "audio": "assets/audio/a1/u05/part_dair.mp3"},
+            {"letters": "nie(r)", "guide": "NYAY", "french": "nié", "audio": "assets/audio/a1/u03/part_nie.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/dernier.mp3",
           "note": "Lundi dernier is last Monday. With a feminine word, dernière: la semaine dernière.",
           "exampleFrench": "Lundi dernier, à Paris.",
@@ -1372,6 +1463,13 @@
           "french": "Mon anniversaire",
           "english": "My birthday",
           "pronunciation": "moh nah-nee-vehr-SEHR",
+          "syllables": [
+            {"letters": "mo", "guide": "moh", "french": "mot", "audio": "assets/audio/a1/u05/part_mot.mp3"},
+            {"letters": "n a(n)", "guide": "nah", "french": "na", "audio": "assets/audio/a1/u03/part_na.mp3"},
+            {"letters": "ni", "guide": "nee", "french": "ni", "audio": "assets/audio/a1/u03/part_ni.mp3"},
+            {"letters": "ver", "guide": "vehr", "french": "vert", "audio": "assets/audio/a1/u05/part_vert.mp3"},
+            {"letters": "sair(e)", "guide": "SEHR", "french": "serre", "audio": "assets/audio/a1/u05/part_serre.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/mon_anniversaire.mp3",
           "note": "For a date, say le and the number: le dix mai. Only the first is different: le premier mai.",
           "exampleFrench": "Mon anniversaire, c'est le dix mai.",
@@ -1890,6 +1988,10 @@
           "english": "I'm going / I go",
           "verb": "aller",
           "pronunciation": "zhuh VEH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "vai(s)", "guide": "VEH", "french": "vais", "audio": "assets/audio/a1/u05/part_vais.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/je_vais.mp3",
           "note": "The verb is aller. It has its own forms, so learn them one by one. You know it from ça va.",
           "exampleFrench": "Je vais à Paris.",
@@ -1903,6 +2005,10 @@
           "english": "You're going (to a friend)",
           "verb": "aller",
           "pronunciation": "tew VAH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "va(s)", "guide": "VAH", "french": "va", "audio": "assets/audio/a1/u01/part_va.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/tu_vas.mp3",
           "note": "The s is silent.",
           "exampleFrench": "Tu vas où ?",
@@ -1916,6 +2022,10 @@
           "english": "He's going",
           "verb": "aller",
           "pronunciation": "eel VAH",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "va", "guide": "VAH", "french": "va", "audio": "assets/audio/a1/u01/part_va.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/il_va.mp3",
           "note": "It sounds like vas in tu vas. À + le makes au: il va au cinéma.",
           "exampleFrench": "Il va au cinéma.",
@@ -1929,6 +2039,11 @@
           "english": "We're going",
           "verb": "aller",
           "pronunciation": "noo za-LOHN",
+          "syllables": [
+            {"letters": "nou", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "s a(l)", "guide": "za", "french": "za", "audio": "assets/audio/a1/u02/part_za.mp3"},
+            {"letters": "lon(s)", "guide": "LOHN", "french": "long", "audio": "assets/audio/a1/u05/part_long.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/nous_allons.mp3",
           "note": "The s of nous sounds like a z and joins the next word.",
           "exampleFrench": "Nous allons à Dakar.",
@@ -1942,6 +2057,11 @@
           "english": "You're going (polite, or several people)",
           "verb": "aller",
           "pronunciation": "voo za-LAY",
+          "syllables": [
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "s a(l)", "guide": "za", "french": "za", "audio": "assets/audio/a1/u02/part_za.mp3"},
+            {"letters": "le(z)", "guide": "LAY", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/vous_allez.mp3",
           "note": "You know it from Comment allez-vous ?",
           "exampleFrench": "Vous allez où ?",
@@ -1955,6 +2075,10 @@
           "english": "They're going",
           "verb": "aller",
           "pronunciation": "eel VOHN",
+          "syllables": [
+            {"letters": "il(s)", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "von(t)", "guide": "VOHN", "french": "vont", "audio": "assets/audio/a1/u02/part_vont.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/ils_vont.mp3",
           "note": "One vowel through the nose, with no t at the end.",
           "exampleFrench": "Ils vont à Montréal.",
@@ -1968,6 +2092,13 @@
           "english": "I'm going to work",
           "verb": "aller",
           "pronunciation": "zhuh veh tra-va-YAY",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "vai(s)", "guide": "veh", "french": "vais", "audio": "assets/audio/a1/u05/part_vais.mp3"},
+            {"letters": "tra", "guide": "tra", "french": "tra", "audio": "assets/audio/a1/u03/part_tra.mp3"},
+            {"letters": "va", "guide": "va", "french": "va", "audio": "assets/audio/a1/u01/part_va.mp3"},
+            {"letters": "ille(r)", "guide": "YAY", "french": "yé", "audio": "assets/audio/a1/u05/part_ye.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/je_vais_travailler.mp3",
           "note": "To talk about plans, put a verb after aller. That second verb keeps its dictionary form: travailler, regarder, aimer.",
           "exampleFrench": "Demain, je vais travailler.",
@@ -1993,6 +2124,12 @@
           "english": "It starts at…",
           "verb": "commencer",
           "pronunciation": "sah koh-MAHNSS ah",
+          "syllables": [
+            {"letters": "ça", "guide": "sah", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "co(m)", "guide": "koh", "french": "co", "audio": "assets/audio/a1/u01/part_co.mp3"},
+            {"letters": "menc(e)", "guide": "MAHNSS", "french": "mance", "audio": "assets/audio/a1/u05/part_mance.mp3"},
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/ca_commence_a.mp3",
           "note": "The verb is commencer. Say the time after it.",
           "exampleFrench": "Ça commence à midi.",
@@ -2006,6 +2143,10 @@
           "english": "I'm coming / I'm arriving",
           "verb": "arriver",
           "pronunciation": "zha-REEV",
+          "syllables": [
+            {"letters": "j'a(r)", "guide": "zha", "french": "ja", "audio": "assets/audio/a1/u03/part_ja.mp3"},
+            {"letters": "riv(e)", "guide": "REEV", "french": "rive", "audio": "assets/audio/a1/u05/part_rive.mp3"}
+          ],
           "audio": "assets/audio/a1/u05/jarrive.mp3",
           "note": "The verb is arriver. Shout it when someone calls you: J'arrive ! It means you're on your way.",
           "exampleFrench": "J'arrive à six heures.",

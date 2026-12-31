@@ -152,6 +152,95 @@ final class WifiOnlyProvider
 
 String _$wifiOnlyHash() => r'3b746599899a4415e6922ce851d3ed1eedfe9b47';
 
+/// The folders of every recording a unit plays that doesn't come with the app.
+/// Its own, and those of earlier units, whose lines aren't recorded twice.
+
+@ProviderFor(audioFolders)
+final audioFoldersProvider = AudioFoldersFamily._();
+
+/// The folders of every recording a unit plays that doesn't come with the app.
+/// Its own, and those of earlier units, whose lines aren't recorded twice.
+
+final class AudioFoldersProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<Set<String>>,
+          Set<String>,
+          FutureOr<Set<String>>
+        >
+    with $FutureModifier<Set<String>>, $FutureProvider<Set<String>> {
+  /// The folders of every recording a unit plays that doesn't come with the app.
+  /// Its own, and those of earlier units, whose lines aren't recorded twice.
+  AudioFoldersProvider._({
+    required AudioFoldersFamily super.from,
+    required String super.argument,
+  }) : super(
+         retry: null,
+         name: r'audioFoldersProvider',
+         isAutoDispose: true,
+         dependencies: null,
+         $allTransitiveDependencies: null,
+       );
+
+  @override
+  String debugGetCreateSourceHash() => _$audioFoldersHash();
+
+  @override
+  String toString() {
+    return r'audioFoldersProvider'
+        ''
+        '($argument)';
+  }
+
+  @$internal
+  @override
+  $FutureProviderElement<Set<String>> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<Set<String>> create(Ref ref) {
+    final argument = this.argument as String;
+    return audioFolders(ref, argument);
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return other is AudioFoldersProvider && other.argument == argument;
+  }
+
+  @override
+  int get hashCode {
+    return argument.hashCode;
+  }
+}
+
+String _$audioFoldersHash() => r'26028fd71dde0ff7c24aa10c3e327495770cce45';
+
+/// The folders of every recording a unit plays that doesn't come with the app.
+/// Its own, and those of earlier units, whose lines aren't recorded twice.
+
+final class AudioFoldersFamily extends $Family
+    with $FunctionalFamilyOverride<FutureOr<Set<String>>, String> {
+  AudioFoldersFamily._()
+    : super(
+        retry: null,
+        name: r'audioFoldersProvider',
+        dependencies: null,
+        $allTransitiveDependencies: null,
+        isAutoDispose: true,
+      );
+
+  /// The folders of every recording a unit plays that doesn't come with the app.
+  /// Its own, and those of earlier units, whose lines aren't recorded twice.
+
+  AudioFoldersProvider call(String unitId) =>
+      AudioFoldersProvider._(argument: unitId, from: this);
+
+  @override
+  String toString() => r'audioFoldersProvider';
+}
+
 /// Brings a unit's recordings to the phone if they aren't there, and says how
 /// that goes. It starts again by itself when the connection or the setting
 /// changes, and carries on where it was.
@@ -219,7 +308,7 @@ final class UnitAudioProvider
   }
 }
 
-String _$unitAudioHash() => r'2179b577830dbf87f1741f6b20ec17b86683e03e';
+String _$unitAudioHash() => r'86ca0a4c16ba1a30853beb50693725ba7009301d';
 
 /// Brings a unit's recordings to the phone if they aren't there, and says how
 /// that goes. It starts again by itself when the connection or the setting
