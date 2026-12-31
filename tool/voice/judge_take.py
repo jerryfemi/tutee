@@ -46,6 +46,23 @@ def sounds_of(text):
     return said
 
 
+def readings_of(heard):
+    """The ways to say what the listener wrote: it writes numbers in digits."""
+    yield sounds_of(heard)
+    # "11h30" can be "onze heures trente" and "onze heures et demie".
+    for minutes, words in (
+        ("15", "et quart"), ("30", "et demie"), ("45", "moins le quart"),
+    ):  # fmt: skip
+        found = re.search(rf"\b(\d{{1,2}}) ?h ?{minutes}\b", heard)
+        if found:
+            hour = int(found[1]) + (minutes == "45")
+            said = f"{hour} heures {words}"
+            yield sounds_of(heard.replace(found[0], said))
+    # Letters that are spelled out, such as "VWXYZ".
+    if re.fullmatch(r"[A-ZÉ]{2,}[.!?]?", heard):
+        yield sounds_of(" ".join(heard))
+
+
 def alike(a, b):
     """1 when the sounds [a] and [b] are the same."""
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
