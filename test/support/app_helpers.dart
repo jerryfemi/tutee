@@ -68,6 +68,8 @@ Future<GoRouter> openApp(
   FakeNotifications? notifications,
   ContentRepository? content,
   List<Override> overrides = const [],
+  bool opening = false,
+  bool settle = true,
 }) async {
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
@@ -97,10 +99,10 @@ Future<GoRouter> openApp(
         ),
         ...overrides,
       ],
-      child: TuteeApp(router: router),
+      child: TuteeApp(router: router, opening: opening),
     ),
   );
-  await tester.pumpAndSettle();
+  if (settle) await tester.pumpAndSettle();
   return router;
 }
 
