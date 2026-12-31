@@ -381,16 +381,17 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 - [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
-  - **Show the waiting screens,** which are built in `lib/features/waiting`, and give them the real progress.
-  - **Put `WifiOnlyRow` in Settings,** after Reminders, and save the choice. It is left out until then, because it would do nothing.
-  - **Check for the files before a lesson opens,** never in the middle of one.
-  - **Download each unit's `mouths.json` with its recordings,** or Pompon's mouth goes back to guessing.
-  - **A download that stops carries on where it was,** and the no-internet screen goes away by itself when the internet returns.
-  - **Reviews and Practice** only use words whose recording is on the phone.
-  - **Fetching a unit's files is built and tested** in `AudioDownloads`, but nothing in the app uses it yet. A unit's `mouths.json` is also its list of files and sizes. Still to do: a lasting folder on the phone, telling Wi-Fi from mobile data, playing from that folder, and joining it all to the waiting screens.
-  - **Test it for free** with the A1 recordings on the web version, at `https://jerryfemi.github.io/tutee/assets/assets/audio/`. *Not tried yet from a phone.*
-  - **Ask Oyindamola first:** which file storage to use, because it may cost money, and any new package for downloading.
-  - **Until this is built,** don't add A2 or later recordings to the app.
+  - **Built:** a lesson after A1 opens only when its unit is on the phone. Until then `UnitAudioGate` shows the right waiting screen. A download that stops carries on where it was, and by itself. The next two units download in the background. Settings gets "Only on Wi-Fi" as soon as a level after A1 is recorded.
+  - **How it fits together:** `unitAudioProvider` says whether a unit is ready, `AudioDownloads` fetches it, and `AudioPlace` decides what comes with the app (A1) and what doesn't. A unit's `mouths.json` is also its list of files and sizes. Two packages, approved by Oyindamola on 2026-12-31: `path_provider` and `connectivity_plus`.
+  - **Not tried on a phone yet.** The test bench has "Download Unit 1 for real", which gets A1 Unit 1 from the web version for free.
+  - **Downloads run while the app is open,** not after it is closed. Closing it loses nothing.
+  - **Still to do before A2 has audio:**
+    - **Ask Oyindamola which file storage to use,** because it may cost money. Then change the address in `audio_files_providers.dart`.
+    - **Upload A2's recordings there,** and leave them out of the phone builds.
+    - **Reviews and Practice** should only use words whose recording is on the phone.
+    - **The web version** needs to play later levels from that address. It downloads nothing.
+    - **When a recording is replaced,** phones that already have the unit keep the old one.
+    - **iPhone backups:** keep the downloaded folder out of them.
 
 ### Phase 7: Live conversation with Pompon
 
@@ -549,3 +550,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |
 | 2026-12-31 | Only recorded units can be opened (5.2b): A2 to C2 say "Soon" on the Road. After A1, Pompon waits at A2. An exam that isn't written no longer counts in the level's progress |
 | 2026-12-31 | Built the waiting screens Oyindamola approved: a new level, a unit, no internet and waiting for Wi-Fi, plus the "Only on Wi-Fi" row. They are on the test bench only: the app shows them once it downloads audio (6.6) |
+| 2026-12-31 | Audio after A1 downloads by itself, ahead of the learner, and the waiting screens show how far it is (6.6). New packages, approved by Oyindamola: `path_provider` and `connectivity_plus`. Learners see none of it until a later level is recorded |
