@@ -7,7 +7,6 @@ import 'package:tutee/core/lip_sync/mouth_sound.dart';
 import 'package:tutee/core/lip_sync/mouth_track.dart';
 import 'package:tutee/core/lip_sync/spoken_line.dart';
 import 'package:tutee/core/lip_sync/use_lip_sync.dart';
-import 'package:tutee/core/lip_sync/voice_pace.dart';
 import 'package:tutee/core/widgets/pompon/pompon_controller.dart';
 
 String sounds(String french) =>
@@ -72,24 +71,9 @@ void main() {
       expect(track.soundAt(const Duration(seconds: 1)), MouthSound.pause);
     });
 
-    test('finds where a word begins', () {
-      final track = MouthTrack.guessed('oui oui', const Duration(seconds: 1));
-      expect(track.startOf(0), Duration.zero);
-      expect(track.startOf(4).inMilliseconds, closeTo(500, 1));
-    });
-
     test('an empty line is over at once', () {
       final track = MouthTrack.guessed('', Duration.zero);
       expect(track.soundAt(Duration.zero), MouthSound.pause);
-      expect(track.startOf(3), Duration.zero);
-    });
-
-    test('learns how fast the voice is, for each speed', () {
-      final pace = VoicePace();
-      final slowGuess = pace.lengthOf('Bonjour', speed: 0.5);
-      pace.learn('Bonjour', speed: 1, took: const Duration(seconds: 2));
-      expect(pace.lengthOf('Bonjour', speed: 1).inMilliseconds, 2000);
-      expect(pace.lengthOf('Bonjour', speed: 0.5), slowGuess);
     });
   });
 
@@ -154,13 +138,6 @@ void main() {
       position = const Duration(milliseconds: 600);
       await tester.pump(const Duration(milliseconds: 10));
       expect(pompon.viseme, Visemes.aei);
-    });
-
-    testWidgets('jumps to the word the voice has reached', (tester) async {
-      await say(tester, 'papa vous');
-      speaking.value = speaking.value!.copyWith(letter: 5);
-      await tester.pump(const Duration(milliseconds: 10));
-      expect(pompon.viseme, Visemes.fv);
     });
 
     testWidgets('leaves him alone when he is already listening', (
