@@ -73,6 +73,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
+      max-parallel: 17 # leaves room for the app builds
       matrix:
         unit: ${{ fromJSON(needs.units.outputs.units) }}
         part: ${{ fromJSON(needs.units.outputs.parts) }}
