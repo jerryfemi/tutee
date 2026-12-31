@@ -99,7 +99,11 @@ class ReviewCard extends StatelessWidget {
     ),
     if (item?.exampleFrench case final french?) ...[
       const SizedBox(height: AppSpace.xl),
-      ExampleCard(french: french, english: item?.exampleEnglish),
+      ExampleCard(
+        french: french,
+        audio: item?.exampleAudio,
+        english: item?.exampleEnglish,
+      ),
     ],
   ];
 }

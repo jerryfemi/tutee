@@ -13,9 +13,17 @@ import 'speaker_button.dart';
 
 /// Pompon using a word in a sentence.
 class ExampleCard extends HookConsumerWidget {
-  const ExampleCard({super.key, required this.french, required this.english});
+  const ExampleCard({
+    super.key,
+    required this.french,
+    required this.audio,
+    required this.english,
+  });
 
   final String french;
+
+  /// His recording of [french]. Without one, the device's voice says it.
+  final String? audio;
   final String? english;
 
   @override
@@ -52,7 +60,7 @@ class ExampleCard extends HookConsumerWidget {
             ),
           ),
           SpeakerButton(
-            Sound.french(french),
+            Sound.french(french, asset: audio),
             label: 'Hear the example',
             icon: AppIcons.playCircle,
             size: 28,
