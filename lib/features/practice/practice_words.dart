@@ -33,7 +33,7 @@ extension PracticeWords on PracticeTheme {
     PracticeTheme.mix => 'Un peu de tout !',
   };
 
-  /// After "Practise" or "Start".
+  /// After "Practice" or "Start".
   String get object => switch (this) {
     PracticeTheme.topic => 'words by topic',
     PracticeTheme.mistakes => 'my mistakes',
