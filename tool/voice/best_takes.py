@@ -135,7 +135,8 @@ def judge(samples, line, listener, pitch):
     if not low <= usual <= high:
         wrong.append("too low" if usual < low else "too high")
 
-    score = 3 * words + 0.12 * min(melody, 6) - 0.2 * away - len(wrong)
+    # The listener only guesses at a single syllable.
+    score = (3 if beats > 1 else 0.7) * words + 0.12 * min(melody, 6) - 0.2 * away - len(wrong)
     return {
         "wrong": wrong,
         "score": round(float(score), 3),
