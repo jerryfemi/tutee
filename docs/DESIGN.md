@@ -75,6 +75,9 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 | Splash | The app opens. With "reduce motion" on, wave instead |
 
 
+## App icon
+Pompon in a French sailor cap, whose red ball is a "pompon", on soft blue `#C9D5FF`. The cap is for the icon only. The drawings are in `tool/app_icon/`, and `flutter_launcher_icons.yaml` says how to make every size again. After running it, undo its change to `ios/Runner.xcodeproj`: version 0.14.4 breaks a setting there.
+
 ## Waiting, empty and error
 - Anything that loads goes through `AsyncView`. It shows Pompon while it loads, when it fails, and when there is nothing in it.
 - Nothing shows for the first 300 ms, so quick loads don't flicker.
