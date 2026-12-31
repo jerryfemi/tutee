@@ -8,6 +8,7 @@ import '../../app/providers.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
+import '../waiting/unit_audio_gate.dart';
 import 'intro/lesson_intro.dart';
 import 'lesson_player.dart';
 
@@ -44,19 +45,22 @@ class LessonScreen extends ConsumerWidget {
               .skip(unit.lessons.indexOf(lesson) + 1)
               .where((l) => l.exercises.isNotEmpty)
               .firstOrNull;
-          return AsyncView(
-            value: ref.watch(progressProvider),
-            onRetry: () => ref.invalidate(progressProvider),
-            builder: (progress) => _IntroThenLesson(
-              key: ValueKey(lessonId),
-              unit: unit,
-              lesson: lesson,
-              saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
-              onNext: next == null
-                  ? null
-                  : () => context.pushReplacement(
-                      '/unit/$unitId/lesson/${next.id}',
-                    ),
+          return UnitAudioGate(
+            unitId: unitId,
+            child: AsyncView(
+              value: ref.watch(progressProvider),
+              onRetry: () => ref.invalidate(progressProvider),
+              builder: (progress) => _IntroThenLesson(
+                key: ValueKey(lessonId),
+                unit: unit,
+                lesson: lesson,
+                saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
+                onNext: next == null
+                    ? null
+                    : () => context.pushReplacement(
+                        '/unit/$unitId/lesson/${next.id}',
+                      ),
+              ),
             ),
           );
         },
