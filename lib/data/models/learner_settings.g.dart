@@ -15,6 +15,7 @@ _LearnerSettings _$LearnerSettingsFromJson(Map<String, dynamic> json) =>
       reminders: json['reminders'] == null
           ? const Reminders()
           : Reminders.fromJson(json['reminders'] as Map<String, dynamic>),
+      wifiOnly: json['wifiOnly'] as bool? ?? false,
     );
 
 Map<String, dynamic> _$LearnerSettingsToJson(_LearnerSettings instance) =>
@@ -22,6 +23,7 @@ Map<String, dynamic> _$LearnerSettingsToJson(_LearnerSettings instance) =>
       'speed': _$SpeakingSpeedEnumMap[instance.speed]!,
       'showEnglish': instance.showEnglish,
       'reminders': instance.reminders.toJson(),
+      'wifiOnly': instance.wifiOnly,
     };
 
 const _$SpeakingSpeedEnumMap = {

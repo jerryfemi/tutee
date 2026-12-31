@@ -65,6 +65,7 @@ _UnitSummary _$UnitSummaryFromJson(Map<String, dynamic> json) => _UnitSummary(
   title: json['title'] as String,
   focus: json['focus'] as String,
   contentPath: json['contentPath'] as String?,
+  isRecorded: json['isRecorded'] as bool? ?? false,
   isCapstone: json['isCapstone'] as bool? ?? false,
 );
 
@@ -75,5 +76,6 @@ Map<String, dynamic> _$UnitSummaryToJson(_UnitSummary instance) =>
       'title': instance.title,
       'focus': instance.focus,
       'contentPath': ?instance.contentPath,
+      'isRecorded': instance.isRecorded,
       'isCapstone': instance.isCapstone,
     };

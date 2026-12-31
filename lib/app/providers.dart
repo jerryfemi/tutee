@@ -8,6 +8,7 @@ import '../data/models/models.dart';
 import '../data/repositories/content_repository.dart';
 import '../data/repositories/progress_repository.dart';
 import '../domain/srs/lesson_cards.dart';
+import 'audio_files_providers.dart';
 
 part 'providers.g.dart';
 
@@ -33,7 +34,12 @@ ProgressRepository progressRepository(Ref ref) => ProgressRepository();
 
 @Riverpod(keepAlive: true)
 AudioService audioService(Ref ref) {
-  final service = AudioService();
+  final service = AudioService(
+    null,
+    null,
+    null,
+    ref.watch(findDownloadedProvider),
+  );
   ref.listen(
     progressProvider.select((p) => p.value?.settings.speed),
     (_, speed) => service.pace = (speed ?? SpeakingSpeed.normal).pace,

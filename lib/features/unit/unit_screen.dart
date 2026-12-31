@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/widgets/async_view.dart';
@@ -25,14 +26,17 @@ class UnitScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // A link can lead to a unit that the road keeps closed.
+    final isOpen = ref.watch(unitIsOpenProvider(unitId)).value ?? true;
+
     return Scaffold(
       body: AsyncView(
         value: ref.watch(unitProvider(unitId)),
         onRetry: () => ref.invalidate(unitProvider(unitId)),
-        empty: (unit) => unit.lessons.isEmpty
+        empty: (unit) => unit.lessons.isEmpty || !isOpen
             ? const StatusView.empty(
                 french: 'Bientôt !',
-                message: 'This unit is still being written.',
+                message: "Pompon is still working on this unit.",
               )
             : null,
         builder: (unit) => AsyncView(

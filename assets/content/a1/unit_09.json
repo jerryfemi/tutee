@@ -2981,5 +2981,41 @@
       "Est-ce qu'il y a une pharmacie près d'ici ?"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Il y a deux chambres et un jardin.","audio":"assets/audio/a1/u09/il_y_a_deux_chambres_et_un_jardin.mp3"},
+    {"french":"Ma rue est calme, mais mon appartement est vieux.","audio":"assets/audio/a1/u09/ma_rue_est_calme_mais_mon_appartement_est_vieux.mp3"},
+    {"french":"Il n'y a pas de jardin.","audio":"assets/audio/a1/u09/il_ny_a_pas_de_jardin.mp3"},
+    {"french":"Il y a un jardin.","audio":"assets/audio/a1/u09/il_y_a_un_jardin_2.mp3"},
+    {"french":"Chez moi, il y a… et…","audio":"assets/audio/a1/u09/chez_moi_il_y_a_et.mp3"},
+    {"french":"La clé est sur la table.","audio":"assets/audio/a1/u09/la_cle_est_sur_la_table.mp3"},
+    {"french":"Le sac est sous le lit.","audio":"assets/audio/a1/u09/le_sac_est_sous_le_lit.mp3"},
+    {"french":"Mon téléphone est dans mon sac.","audio":"assets/audio/a1/u09/mon_telephone_est_dans_mon_sac.mp3"},
+    {"french":"Où est ma clé ?","audio":"assets/audio/a1/u09/ou_est_ma_cle.mp3"},
+    {"french":"Le livre est sur le lit.","audio":"assets/audio/a1/u09/le_livre_est_sur_le_lit.mp3"},
+    {"french":"Je ne trouve pas ma clé.","audio":"assets/audio/a1/u09/je_ne_trouve_pas_ma_cle_2.mp3"},
+    {"french":"C'est à côté de la porte.","audio":"assets/audio/a1/u09/cest_a_cote_de_la_porte.mp3"},
+    {"french":"Mon téléphone est…","audio":"assets/audio/a1/u09/mon_telephone_est.mp3"},
+    {"french":"Est-ce qu'il y a une banque près d'ici ?","audio":"assets/audio/a1/u09/est_ce_quil_y_a_une_banque_pres_dici.mp3"},
+    {"french":"Où est la gare ?","audio":"assets/audio/a1/u09/ou_est_la_gare.mp3"},
+    {"french":"La pharmacie est en face de l'hôpital.","audio":"assets/audio/a1/u09/la_pharmacie_est_en_face_de_lhopital.mp3"},
+    {"french":"Ma sœur travaille à l'hôpital.","audio":"assets/audio/a1/u09/ma_soeur_travaille_a_lhopital.mp3"},
+    {"french":"La banque est à côté de la gare.","audio":"assets/audio/a1/u09/la_banque_est_a_cote_de_la_gare.mp3"},
+    {"french":"Est-ce qu'il y a un bus ?","audio":"assets/audio/a1/u09/est_ce_quil_y_a_un_bus.mp3"},
+    {"french":"Dans ma rue, il y a…","audio":"assets/audio/a1/u09/dans_ma_rue_il_y_a.mp3"},
+    {"french":"Il doit","audio":"assets/audio/a1/u09/il_doit.mp3"},
+    {"french":"Je vais au travail à pied.","audio":"assets/audio/a1/u09/je_vais_au_travail_a_pied.mp3"},
+    {"french":"Je dois aller à la banque.","audio":"assets/audio/a1/u09/je_dois_aller_a_la_banque.mp3"},
+    {"french":"C'est tout droit, puis…","audio":"assets/audio/a1/u09/cest_tout_droit_puis.mp3"},
+    {"french":"Où est la gare, s'il vous plaît ?","audio":"assets/audio/a1/u09/ou_est_la_gare_sil_vous_plait_2.mp3"},
+    {"french":"La pharmacie est à côté de la banque.","audio":"assets/audio/a1/u09/la_pharmacie_est_a_cote_de_la_banque.mp3"},
+    {"french":"Mon appartement est petit, mais il est très calme.","audio":"assets/audio/a1/u09/mon_appartement_est_petit_mais_il_est_tres_calme.mp3"},
+    {"french":"Ma clé est sur la porte.","audio":"assets/audio/a1/u09/ma_cle_est_sur_la_porte.mp3"},
+    {"french":"C'est dans le sac.","audio":"assets/audio/a1/u09/cest_dans_le_sac.mp3"},
+    {"french":"Est-ce qu'il y a une pharmacie près d'ici ?","audio":"assets/audio/a1/u09/est_ce_quil_y_a_une_pharmacie_pres_dici_2.mp3"},
+    {"french":"C'est à droite.","audio":"assets/audio/a1/u09/cest_a_droite_2.mp3"},
+    {"french":"Tu dois prendre le bus.","audio":"assets/audio/a1/u09/tu_dois_prendre_le_bus.mp3"},
+    {"french":"C'est une rue calme.","audio":"assets/audio/a1/u09/cest_une_rue_calme.mp3"},
+    {"french":"Chez moi, il y a…","audio":"assets/audio/a1/u09/chez_moi_il_y_a.mp3"}
+  ]
 }

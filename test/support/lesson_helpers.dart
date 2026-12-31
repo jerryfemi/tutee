@@ -16,6 +16,7 @@ import 'package:tutee/core/widgets/option_tile.dart';
 import 'package:tutee/core/widgets/word_pick_tile.dart';
 import 'package:tutee/core/widgets/word_tile.dart';
 import 'package:tutee/data/models/models.dart';
+import 'package:tutee/domain/course/recordings.dart';
 import 'package:tutee/domain/drills/mistake_spot.dart';
 
 /// Remembers what was played instead of playing it.
@@ -134,7 +135,7 @@ Future<List<AnswerGrade>> showDrill(
           recording ?? FakeRecording(),
         ),
         speechCheckerProvider.overrideWithValue(checker),
-        wordRecordingsProvider.overrideWith((ref) => recordings),
+        recordingsProvider.overrideWith((ref) => Recordings(recordings)),
       ],
       child: MaterialApp(
         theme: AppTheme.light(),
@@ -169,10 +170,11 @@ Future<void> playRight(WidgetTester tester, Exercise e) async {
       await tapMic(tester, 'Stop recording');
       return tap(tester, 'Sounds good');
     case MultipleChoiceExercise(:final answer) ||
-        ListenAndChooseExercise(:final answer) ||
-        SoundAlikeExercise(:final answer) ||
-        OddOneOutExercise(:final answer) ||
-        FillGapExercise(:final answer) when e.isTapped:
+            ListenAndChooseExercise(:final answer) ||
+            SoundAlikeExercise(:final answer) ||
+            OddOneOutExercise(:final answer) ||
+            FillGapExercise(:final answer)
+        when e.isTapped:
       await tapOn(tester, tile(answer));
     case MatchExercise(:final pairs):
       for (final MapEntry(:key, :value) in pairs.entries) {

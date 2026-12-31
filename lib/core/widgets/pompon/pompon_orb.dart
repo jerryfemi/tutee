@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../../app/theme.dart';
+import 'orb_progress.dart';
 import 'pompon.dart';
 import 'pompon_landing.dart';
 import 'standing_pompon.dart';
@@ -15,13 +16,23 @@ import 'standing_pompon.dart';
 /// * thinking: a dashed inner ring turns slowly (3 s per turn)
 /// * speaking: rings pulse with his voice loudness
 ///
+/// With a [progress], the outer ring fills up instead, as for a download.
+///
 /// With "reduce motion" on, the rings change colour and opacity only.
 /// Size: 400 on desktop, 200–270 on phone.
 class PomponOrb extends HookWidget {
-  const PomponOrb({super.key, required this.controller, this.size = 270});
+  const PomponOrb({
+    super.key,
+    required this.controller,
+    this.size = 270,
+    this.progress,
+  });
 
   final PomponController controller;
   final double size;
+
+  /// How much is ready, from 0 to 1.
+  final double? progress;
 
   @override
   Widget build(BuildContext context) {
@@ -59,7 +70,9 @@ class PomponOrb extends HookWidget {
     return Semantics(
       // Screen readers get the status in words; sighted users see the rings.
       label: label,
-      liveRegion: true,
+      value: progress == null ? null : '${(progress! * 100).round()}% ready',
+      // Reading out every percent would never stop.
+      liveRegion: progress == null,
       child: SizedBox.square(
         dimension: size,
         child: AnimatedBuilder(
@@ -96,7 +109,9 @@ class PomponOrb extends HookWidget {
                   child: _Ring(size: size * 0.84, color: AppColors.primarySoft),
                 ),
                 // Thinking: dashed ring turning
-                if (state == PomponState.thinking)
+                if (progress case final progress?)
+                  OrbProgress(progress, size: size)
+                else if (state == PomponState.thinking)
                   Transform.rotate(
                     angle: spin.value * 2 * math.pi,
                     child: CustomPaint(

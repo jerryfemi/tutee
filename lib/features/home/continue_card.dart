@@ -64,7 +64,7 @@ class AllDoneCard extends StatelessWidget {
       children: [
         const SizedBox(height: AppSpace.xs),
         Text(
-          'New lessons are being written. Keep your words fresh until then.',
+          'Pompon is recording new lessons. Keep your words fresh until then.',
           style: AppText.note.copyWith(color: AppColors.onPrimary),
         ),
         const SizedBox(height: AppSpace.lg),
