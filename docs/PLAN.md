@@ -253,7 +253,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
   - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
   - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
-  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
+  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; a level opens from its circle (lessons and other pages did too until 2026-12-31).
   - [x] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
   - [x] **Batch 5:** Pompon runs from tab to tab.
 

@@ -99,7 +99,7 @@ Motion explains what happened. With "reduce motion" on, use a fade or no movemen
 - **`Hop`:** Pompon jumps at a right answer, once it is in its place. **`Nudge`:** the small shake of an answer that isn't the one. Pompon never reacts to a miss.
 - **`CardDeck`:** new words and reviews. "Got it" tosses a card to the left, a remembered review goes to the right, and "Again" slides back under the pile, because it returns.
 - **`Arrive`:** something new comes in with a short slide and fade, such as the next question and its answers. Pompon stays where he is. Only what is new moves in: the old question is simply gone.
-- **`GrowingPage`:** what opens from a card or a circle grows out of the spot that was tapped, and folds back into it. Settings and sign-in change the phone's usual way.
+- **`GrowingPage`:** only for a level on the Road. It grows out of the circle that was tapped, and folds back into it. Every other page, lessons too, changes the phone's usual way: on every tap it was too much.
 - **On the Road** Pompon walks from where he was last seen, with small jumps. He only celebrates a new level.
 - **`Crowd`:** the words of a new lesson come out from behind Pompon and stand around him. Up to six, and tapping one opens it. `CountUp` counts the results. This is seen once, so it may take a second.
 - **On Home** a finished row gets its tick with a `Pop`, then its flame flies into the streak and the number goes up. Once a day at most.
