@@ -360,7 +360,7 @@ Proves the lesson format before writing 50 more units in it.
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
 - [x] App icons: Pompon in a sailor cap, for iPhone (light, dark, tinted), Android (adaptive, themed) and web
-- [x] Opening screen: Pompon pops up on blue over "tutee". The phone's launch screen is the same blue
+- [x] Opening screen: Pompon runs in with "tutee", lands on it and hops off to Home. The phone's launch screen is the same blue
 - [ ] Store screenshots, descriptions
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
@@ -477,4 +477,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
 | 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
 | 2026-12-31 | The app has its own icon, chosen by Oyindamola: Pompon in a French sailor cap. New dev package `flutter_launcher_icons`, at their request, makes every size |
-| 2026-12-31 | The app opens on blue: Pompon pops up over "tutee", about two seconds, and a tap skips it. A link to a page goes straight there |
+| 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
