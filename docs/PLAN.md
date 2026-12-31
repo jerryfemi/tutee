@@ -394,7 +394,7 @@ Proves the lesson format before writing 50 more units in it.
   - **A unit may play an earlier unit's recordings,** because a line is recorded only once. `audioFoldersProvider` finds every folder a unit needs, so opening a unit out of order gets those too.
   - **Downloads run while the app is open,** not after it is closed. Closing it loses nothing.
   - **Still to do before A2 has audio:**
-    - **Merge A2's recordings.** They stay in `assets/audio/a2/`. Every merge to main puts that folder online with the web version (`web.yml`), and the phones download it from there. The app itself carries only A1, so `pubspec.yaml` needs no change.
+    - **A2's recordings** (recorded 2026-12-31). They stay in `assets/audio/a2/`. Every merge to main puts that folder online with the web version (`web.yml`), and the phones download it from there. The app itself carries only A1, so `pubspec.yaml` needs no change.
     - **Reviews and Practice** should only use words whose recording is on the phone.
     - **When a recording is replaced,** phones that already have the unit keep the old one.
     - **iPhone backups:** keep the downloaded folder out of them.
@@ -563,3 +563,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | Audio after A1 downloads by itself, ahead of the learner, and the waiting screens show how far it is (6.6). New packages, approved by Oyindamola: `path_provider` and `connectivity_plus`. Learners see none of it until a later level is recorded |
 | 2026-12-31 | "Break it down" on new words (5.7c), for all of A1: 316 words and phrases in parts, and a recording in Pompon's voice for each of the 308 parts |
 | 2026-12-31 | The recordings after A1 live on GitHub for now, beside the web version, and must move before the app charges money. They are out of the app itself. A unit also downloads the earlier recordings it reuses (6.6) |
+| 2026-12-31 | A2 is recorded in Pompon's voice (1,627 clips, about 20 MB) and is no longer marked "Soon". A line that A1 or an earlier unit already says plays that clip |
