@@ -8,7 +8,14 @@ import 'providers.dart';
 
 part 'course_providers.g.dart';
 
-/// Every unit that is written, in course order.
+/// Whether a learner can open a unit: it is written, and Pompon recorded it.
+@riverpod
+Future<bool> unitIsOpen(Ref ref, String unitId) async {
+  final syllabus = await ref.watch(syllabusProvider.future);
+  return syllabus.findUnit(unitId)?.isAvailable ?? false;
+}
+
+/// Every unit that is written and recorded, in course order.
 @riverpod
 Future<List<Unit>> writtenUnits(Ref ref) async {
   final syllabus = await ref.watch(syllabusProvider.future);
