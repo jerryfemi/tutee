@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -134,6 +135,32 @@ void main() {
     expect(line.position!(), player.position);
     player.end();
     await tester.pump();
+  });
+
+  testWidgets('a downloaded recording plays from the phone', (tester) async {
+    final phone = Directory.systemTemp.createTempSync('tutee_phone');
+    addTearDown(() => phone.deleteSync(recursive: true));
+    Future<File?> find(String asset) async => asset.startsWith('a2/')
+        ? File('${phone.path}/${asset.split('/').last}')
+        : null;
+    File('${phone.path}/mouths.json').writeAsStringSync(
+      '{"cafe.mp3": {"bytes": 1, "sounds": [["lips", 80]]}}',
+    );
+    audio = AudioService(player, voice, _Mouths(), find);
+    unawaited(audio.play(const Sound.french('Café', asset: 'a2/cafe.mp3')));
+    await tester.pump();
+    expect(player.loaded, ['${phone.path}/cafe.mp3']);
+    unawaited(audio.play(recorded));
+    await tester.pump();
+    expect(player.loaded.last, 'bonjour.mp3');
+    player.end();
+    await tester.pump();
+
+    // His mouth follows it too.
+    final mouth = await tester.runAsync(
+      () => MouthTimings(downloaded: find).of('a2/cafe.mp3'),
+    );
+    expect(mouth?.single.sound, MouthSound.lips);
   });
 
   testWidgets('stop is quiet at once', (tester) async {

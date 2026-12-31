@@ -21,6 +21,7 @@ import 'motion_demo.dart';
 import 'opening_demo.dart';
 import 'page_pieces_demo.dart';
 import 'practice_pieces_demo.dart';
+import 'real_download_demo.dart';
 import 'reminders_demo.dart';
 import 'review_pieces_demo.dart';
 import 'road_demo.dart';
@@ -275,6 +276,8 @@ class ComponentsScreen extends HookWidget {
               Text('Waiting for a download', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const WaitingDemo(),
+              const SizedBox(height: AppSpace.md),
+              const RealDownloadDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Icons', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

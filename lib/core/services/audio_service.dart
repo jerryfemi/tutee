@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
@@ -12,19 +13,26 @@ import 'sound.dart';
 
 /// Plays French pronunciation, and the learner's own recordings.
 ///
-/// 1. If the item has a pre-generated MP3 in assets/audio/, play that
-///    (best quality, same voice as the AI tutor).
+/// 1. If the item has a pre-generated MP3, play that (best quality, same voice
+///    as the AI tutor): from assets/audio/, or from where it was downloaded.
 /// 2. Otherwise fall back to the browser's built-in French text-to-speech,
 ///    so every word has sound even before its MP3 exists.
 class AudioService {
-  AudioService([AudioPlayer? player, FlutterTts? tts, MouthTimings? mouths])
-    : _player = player ?? AudioPlayer(),
-      _tts = tts ?? FlutterTts(),
-      _mouths = mouths ?? MouthTimings();
+  AudioService([
+    AudioPlayer? player,
+    FlutterTts? tts,
+    MouthTimings? mouths,
+    this.downloaded,
+  ]) : _player = player ?? AudioPlayer(),
+       _tts = tts ?? FlutterTts(),
+       _mouths = mouths ?? MouthTimings(downloaded: downloaded);
 
   final AudioPlayer _player;
   final FlutterTts _tts;
   final MouthTimings _mouths;
+
+  /// Finds a recording that was downloaded. Null for one that came with the app.
+  final Future<File?> Function(String asset)? downloaded;
   bool _ttsReady = false;
 
   /// What is playing at this moment, for the play buttons. Set as soon as one
@@ -88,7 +96,11 @@ class AudioService {
       try {
         final speed = (sound.slow ? 0.7 : 1) * pace; // at the same pitch
         if (turn != _turn) return;
-        final length = await _player.setAsset(asset);
+        final file = await downloaded?.call(asset);
+        if (turn != _turn) return;
+        final length = file == null
+            ? await _player.setAsset(asset)
+            : await _player.setFilePath(file.path);
         await _player.setSpeed(speed);
         final mouth = await _mouths.of(asset);
         if (turn != _turn) return;

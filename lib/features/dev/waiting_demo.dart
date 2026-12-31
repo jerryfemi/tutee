@@ -12,7 +12,7 @@ import '../waiting/unit_preparing.dart';
 import '../waiting/waiting_for_wifi.dart';
 
 /// The screens for audio that isn't on the phone yet, with a pretend download.
-/// The app doesn't show them until step 6.6 in docs/PLAN.md.
+/// In the app, UnitAudioGate picks the right one.
 class WaitingDemo extends HookWidget {
   const WaitingDemo({super.key});
 

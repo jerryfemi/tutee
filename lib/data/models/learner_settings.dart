@@ -27,6 +27,9 @@ abstract class LearnerSettings with _$LearnerSettings {
     /// The English under Pompon's French lines.
     @Default(true) bool showEnglish,
     @Default(Reminders()) Reminders reminders,
+
+    /// New lessons download only on Wi-Fi.
+    @Default(false) bool wifiOnly,
   }) = _LearnerSettings;
 
   factory LearnerSettings.fromJson(Map<String, dynamic> json) =>
