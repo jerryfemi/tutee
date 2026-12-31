@@ -51,12 +51,15 @@ class Hop extends StatelessWidget {
     delay: delay,
     duration: AppMotion.hop,
     origin: Alignment.bottomCenter,
-    movement: (progress) {
-      final tall = _tall.transform(progress);
-      return Matrix4.translationValues(0, _up.transform(progress), 0)
-        // Wider when he is shorter.
-        ..scaleByDouble(2 - tall, tall, 1, 1);
-    },
+    movement: movement,
     child: child,
   );
+
+  /// Where he is in one jump, from 0 to 1. Turns around his feet.
+  static Matrix4 movement(double progress) {
+    final tall = _tall.transform(progress);
+    return Matrix4.translationValues(0, _up.transform(progress), 0)
+      // Wider when he is shorter.
+      ..scaleByDouble(2 - tall, tall, 1, 1);
+  }
 }

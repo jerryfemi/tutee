@@ -3,10 +3,12 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/providers.dart';
 import '../../core/widgets/async_view.dart';
 import '../../core/widgets/status_view.dart';
 import '../../data/models/models.dart';
+import '../waiting/unit_audio_gate.dart';
 import 'intro/lesson_intro.dart';
 import 'lesson_player.dart';
 
@@ -19,6 +21,9 @@ class LessonScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // A link can lead to a unit that the road keeps closed.
+    final isOpen = ref.watch(unitIsOpenProvider(unitId)).value ?? true;
+
     return Scaffold(
       // The player colours the whole screen, so it handles safe areas itself.
       body: AsyncView(
@@ -28,10 +33,10 @@ class LessonScreen extends ConsumerWidget {
           final lesson = unit.lessons
               .where((l) => l.id == lessonId)
               .firstOrNull;
-          if (lesson == null || lesson.exercises.isEmpty) {
+          if (lesson == null || lesson.exercises.isEmpty || !isOpen) {
             return StatusView.empty(
               french: 'Bientôt !',
-              message: 'This lesson is still being written.',
+              message: 'Pompon is still working on this lesson.',
               actionLabel: 'Back to the unit',
               onAction: () => context.pop(),
             );
@@ -40,19 +45,22 @@ class LessonScreen extends ConsumerWidget {
               .skip(unit.lessons.indexOf(lesson) + 1)
               .where((l) => l.exercises.isNotEmpty)
               .firstOrNull;
-          return AsyncView(
-            value: ref.watch(progressProvider),
-            onRetry: () => ref.invalidate(progressProvider),
-            builder: (progress) => _IntroThenLesson(
-              key: ValueKey(lessonId),
-              unit: unit,
-              lesson: lesson,
-              saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
-              onNext: next == null
-                  ? null
-                  : () => context.pushReplacement(
-                      '/unit/$unitId/lesson/${next.id}',
-                    ),
+          return UnitAudioGate(
+            unitId: unitId,
+            child: AsyncView(
+              value: ref.watch(progressProvider),
+              onRetry: () => ref.invalidate(progressProvider),
+              builder: (progress) => _IntroThenLesson(
+                key: ValueKey(lessonId),
+                unit: unit,
+                lesson: lesson,
+                saved: progress.lessonRuns[lessonId] ?? const LessonRun(),
+                onNext: next == null
+                    ? null
+                    : () => context.pushReplacement(
+                        '/unit/$unitId/lesson/${next.id}',
+                      ),
+              ),
             ),
           );
         },

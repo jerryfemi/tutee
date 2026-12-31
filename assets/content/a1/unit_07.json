@@ -3186,5 +3186,34 @@
       "L'addition, s'il vous plaît"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Je voudrais de l'eau, s'il vous plaît.","audio":"assets/audio/a1/u07/je_voudrais_de_leau_sil_vous_plait.mp3"},
+    {"french":"Un café sans lait, s'il vous plaît.","audio":"assets/audio/a1/u07/un_cafe_sans_lait_sil_vous_plait.mp3"},
+    {"french":"Je voudrais un thé et un jus d'orange.","audio":"assets/audio/a1/u07/je_voudrais_un_the_et_un_jus_dorange.mp3"},
+    {"french":"Un thé sans sucre, s'il vous plaît.","audio":"assets/audio/a1/u07/un_the_sans_sucre_sil_vous_plait.mp3"},
+    {"french":"J'ai faim. Je voudrais du poulet.","audio":"assets/audio/a1/u07/jai_faim_je_voudrais_du_poulet.mp3"},
+    {"french":"Le café est chaud, mais le lait est froid.","audio":"assets/audio/a1/u07/le_cafe_est_chaud_mais_le_lait_est_froid.mp3"},
+    {"french":"Je voudrais des légumes avec le riz.","audio":"assets/audio/a1/u07/je_voudrais_des_legumes_avec_le_riz.mp3"},
+    {"french":"C'est très chaud.","audio":"assets/audio/a1/u07/cest_tres_chaud.mp3"},
+    {"french":"Je mange de la viande.","audio":"assets/audio/a1/u07/je_mange_de_la_viande.mp3"},
+    {"french":"Le matin, je mange…","audio":"assets/audio/a1/u07/le_matin_je_mange.mp3"},
+    {"french":"Je prends le poulet avec du riz.","audio":"assets/audio/a1/u07/je_prends_le_poulet_avec_du_riz.mp3"},
+    {"french":"Tu prends quoi pour le dessert ?","audio":"assets/audio/a1/u07/tu_prends_quoi_pour_le_dessert.mp3"},
+    {"french":"Tu veux de l'eau ?","audio":"assets/audio/a1/u07/tu_veux_de_leau.mp3"},
+    {"french":"Tu veux un café ?","audio":"assets/audio/a1/u07/tu_veux_un_cafe.mp3"},
+    {"french":"Pour moi, un thé, s'il vous plaît.","audio":"assets/audio/a1/u07/pour_moi_un_the_sil_vous_plait.mp3"},
+    {"french":"Tu prends quoi ?","audio":"assets/audio/a1/u07/tu_prends_quoi_2.mp3"},
+    {"french":"Vous prenez un dessert ?","audio":"assets/audio/a1/u07/vous_prenez_un_dessert_2.mp3"},
+    {"french":"Je ne bois pas de café, mais je bois du thé.","audio":"assets/audio/a1/u07/je_ne_bois_pas_de_cafe_mais_je_bois_du_the.mp3"},
+    {"french":"Une table pour quatre, s'il vous plaît.","audio":"assets/audio/a1/u07/une_table_pour_quatre_sil_vous_plait.mp3"},
+    {"french":"Tu bois quoi, Léa ?","audio":"assets/audio/a1/u07/tu_bois_quoi_lea.mp3"},
+    {"french":"Je ne mange pas de…","audio":"assets/audio/a1/u07/je_ne_mange_pas_de.mp3"},
+    {"french":"J'ai faim et j'ai soif.","audio":"assets/audio/a1/u07/jai_faim_et_jai_soif.mp3"},
+    {"french":"Pour moi, du poulet avec des légumes, s'il vous plaît.","audio":"assets/audio/a1/u07/pour_moi_du_poulet_avec_des_legumes_sil_vous_plait.mp3"},
+    {"french":"Je bois du thé sans sucre.","audio":"assets/audio/a1/u07/je_bois_du_the_sans_sucre.mp3"},
+    {"french":"Je voudrais des fruits pour le dessert.","audio":"assets/audio/a1/u07/je_voudrais_des_fruits_pour_le_dessert.mp3"},
+    {"french":"Je voudrais le plat du jour.","audio":"assets/audio/a1/u07/je_voudrais_le_plat_du_jour.mp3"},
+    {"french":"C'est très bon !","audio":"assets/audio/a1/u07/cest_tres_bon_2.mp3"}
+  ]
 }

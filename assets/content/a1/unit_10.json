@@ -3182,5 +3182,41 @@
       "Je sais jouer de la guitare"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"J'aime danser et chanter.","audio":"assets/audio/a1/u10/jaime_danser_et_chanter.mp3"},
+    {"french":"Il joue au foot avec mon frère.","audio":"assets/audio/a1/u10/il_joue_au_foot_avec_mon_frere.mp3"},
+    {"french":"J'adore voyager.","audio":"assets/audio/a1/u10/jadore_voyager.mp3"},
+    {"french":"J'aime nager.","audio":"assets/audio/a1/u10/jaime_nager.mp3"},
+    {"french":"Je joue au foot le dimanche.","audio":"assets/audio/a1/u10/je_joue_au_foot_le_dimanche.mp3"},
+    {"french":"C'est mon film préféré.","audio":"assets/audio/a1/u10/cest_mon_film_prefere_2.mp3"},
+    {"french":"J'aime… et…","audio":"assets/audio/a1/u10/jaime_et.mp3"},
+    {"french":"Tu sais jouer de la guitare ?","audio":"assets/audio/a1/u10/tu_sais_jouer_de_la_guitare_2.mp3"},
+    {"french":"Ce jeu est intéressant, mais il est difficile.","audio":"assets/audio/a1/u10/ce_jeu_est_interessant_mais_il_est_difficile.mp3"},
+    {"french":"Ton frère est très drôle.","audio":"assets/audio/a1/u10/ton_frere_est_tres_drole.mp3"},
+    {"french":"Elle est drôle.","audio":"assets/audio/a1/u10/elle_est_drole.mp3"},
+    {"french":"Je sais…, mais je… mal.","audio":"assets/audio/a1/u10/je_sais_mais_je_mal.mp3"},
+    {"french":"Il y a une fête samedi. Tu viens ?","audio":"assets/audio/a1/u10/il_y_a_une_fete_samedi_tu_viens.mp3"},
+    {"french":"D'accord, à ce soir !","audio":"assets/audio/a1/u10/daccord_a_ce_soir.mp3"},
+    {"french":"En août, on est en vacances.","audio":"assets/audio/a1/u10/en_aout_on_est_en_vacances.mp3"},
+    {"french":"Tu viens avec nous ?","audio":"assets/audio/a1/u10/tu_viens_avec_nous.mp3"},
+    {"french":"Désolé, je ne peux pas.","audio":"assets/audio/a1/u10/desole_je_ne_peux_pas.mp3"},
+    {"french":"Il y a une fête ce soir.","audio":"assets/audio/a1/u10/il_y_a_une_fete_ce_soir.mp3"},
+    {"french":"Ce soir, on… ?","audio":"assets/audio/a1/u10/ce_soir_on.mp3"},
+    {"french":"J'apprends le français depuis un mois.","audio":"assets/audio/a1/u10/japprends_le_francais_depuis_un_mois.mp3"},
+    {"french":"Tout le monde est là !","audio":"assets/audio/a1/u10/tout_le_monde_est_la.mp3"},
+    {"french":"D'abord, on mange. Ensuite, on sort.","audio":"assets/audio/a1/u10/dabord_on_mange_ensuite_on_sort.mp3"},
+    {"french":"Peut-être demain.","audio":"assets/audio/a1/u10/peut_etre_demain.mp3"},
+    {"french":"Je vais bientôt à Dakar.","audio":"assets/audio/a1/u10/je_vais_bientot_a_dakar.mp3"},
+    {"french":"C'est un film triste, mais il est intéressant.","audio":"assets/audio/a1/u10/cest_un_film_triste_mais_il_est_interessant.mp3"},
+    {"french":"Il est très drôle.","audio":"assets/audio/a1/u10/il_est_tres_drole.mp3"},
+    {"french":"J'apprends le français depuis six mois.","audio":"assets/audio/a1/u10/japprends_le_francais_depuis_six_mois.mp3"},
+    {"french":"D'abord, on mange. Ensuite, on regarde un film.","audio":"assets/audio/a1/u10/dabord_on_mange_ensuite_on_regarde_un_film.mp3"},
+    {"french":"D'accord, tu viens ?","audio":"assets/audio/a1/u10/daccord_tu_viens.mp3"},
+    {"french":"Je m'appelle…, et j'habite à…","audio":"assets/audio/a1/u10/je_mappelle_et_jhabite_a.mp3"},
+    {"french":"J'apprends le français parce que j'aime voyager.","audio":"assets/audio/a1/u10/japprends_le_francais_parce_que_jaime_voyager.mp3"},
+    {"french":"Tu sais nager ?","audio":"assets/audio/a1/u10/tu_sais_nager_2.mp3"},
+    {"french":"Désolé, je ne peux pas, je dois travailler.","audio":"assets/audio/a1/u10/desole_je_ne_peux_pas_je_dois_travailler.mp3"},
+    {"french":"Je suis… J'aime… Je vais…","audio":"assets/audio/a1/u10/je_suis_jaime_je_vais.mp3"}
+  ]
 }

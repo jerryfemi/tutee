@@ -3,8 +3,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:tutee/app/course_providers.dart' show unitIsOpenProvider;
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/app/unit_audio_providers.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/feedback_panel.dart';
 import 'package:tutee/core/widgets/lesson_progress_bar.dart';
@@ -12,6 +14,7 @@ import 'package:tutee/core/widgets/motion/hop.dart';
 import 'package:tutee/core/widgets/word_chip.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
+import 'package:tutee/domain/audio/unit_audio.dart';
 import 'package:tutee/features/lesson/lesson_screen.dart';
 
 import 'support/lesson_helpers.dart';
@@ -63,6 +66,13 @@ void main() {
       overrides: [
         for (final unit in units)
           unitProvider(unit.id).overrideWith((_) async => unit),
+        // Written lessons are tested before they are recorded.
+        for (final unit in units) ...[
+          unitIsOpenProvider(unit.id).overrideWith((_) async => true),
+          unitAudioProvider(
+            unit.id,
+          ).overrideWith((_) => Stream.value(const UnitAudio.ready())),
+        ],
         audioServiceProvider.overrideWithValue(audio),
         recordingServiceProvider.overrideWithValue(FakeRecording()),
       ],

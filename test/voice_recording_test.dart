@@ -3,8 +3,10 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
+import 'package:tutee/domain/course/recordings.dart';
 
 import '../tool/voice/kyutai_voice.dart';
+import '../tool/voice/lines_played.dart';
 import '../tool/voice/spoken_line.dart';
 
 void main() {
@@ -41,22 +43,22 @@ void main() {
       );
     });
 
-    // Without its file, a line is said by the phone's own voice.
-    test('every word of A1, its parts and its example have a recording', () {
-      for (final file in Directory('assets/content/a1').listSync()) {
-        if (file is! File || !file.path.contains('unit_')) continue;
-        final unit = Unit.fromJson(
-          jsonDecode(file.readAsStringSync()) as Map<String, dynamic>,
-        );
-        for (final item in unit.allItems) {
-          for (final path in [
-            item.audio,
-            item.exampleAudio,
-            for (final part in item.syllables) part.audio,
-          ]) {
-            expect(path, isNotNull, reason: '${unit.id} ${item.id}');
-            expect(File(path!).existsSync(), isTrue, reason: path);
-          }
+    // Pompon has one voice: the phone's own must never be heard.
+    test('everything Pompon says in A1 has a recording', () {
+      final units = [
+        for (final file in Directory('assets/content/a1').listSync())
+          if (file is File && file.path.contains('unit_'))
+            Unit.fromJson(
+              jsonDecode(file.readAsStringSync()) as Map<String, dynamic>,
+            ),
+      ];
+      expect(units, hasLength(10));
+      final recordings = Recordings.inUnits(units);
+      for (final unit in units) {
+        for (final (french, audio) in linesPlayedIn(unit)) {
+          final path = audio ?? recordings[french];
+          expect(path, isNotNull, reason: '${unit.id}: $french');
+          expect(File(path!).existsSync(), isTrue, reason: path);
         }
       }
     });

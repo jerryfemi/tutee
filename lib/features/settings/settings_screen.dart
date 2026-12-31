@@ -5,6 +5,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/providers.dart';
 import '../../app/reminder_providers.dart';
 import '../../app/theme.dart';
+import '../../app/unit_audio_providers.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/widgets/app_switch.dart';
 import '../../core/widgets/async_view.dart';
@@ -16,6 +17,7 @@ import '../plan/plan_words.dart';
 import '../reminders/reminder_words.dart';
 import 'speed_sheet.dart';
 import 'speed_words.dart';
+import 'wifi_only_row.dart';
 
 /// The Me tab, until the profile has its own design approved.
 class SettingsScreen extends ConsumerWidget {
@@ -65,6 +67,13 @@ class SettingsScreen extends ConsumerWidget {
                           title: 'Reminders',
                           note: settings.reminders.summary(context),
                           onTap: () => context.push('/settings/reminders'),
+                        ),
+                      if (ref.watch(hasDownloadsProvider).value ?? false)
+                        WifiOnlyRow(
+                          on: settings.wifiOnly,
+                          onChanged: (on) => ref
+                              .read(progressProvider.notifier)
+                              .setSettings(settings.copyWith(wifiOnly: on)),
                         ),
                       RowTile(
                         leading: const RowBadge(AppIcons.mic),

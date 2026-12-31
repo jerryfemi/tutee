@@ -29,7 +29,7 @@ void main() {
       CourseState.now,
       for (var i = 0; i < 5; i++) CourseState.later,
     ]);
-    expect(map.unitsBefore(map.level(CefrLevel.b1)), 22);
+    expect(map.unitsBefore(map.level(CefrLevel.b1)), 20);
   });
 
   test('a unit is done when all its lessons are', () {
@@ -38,11 +38,12 @@ void main() {
     expect(map.current.unitsDone, 1);
     expect(map.current.wordsLearned, unit1.allItems.length);
     expect(map.current.now!.summary.id, 'a1-u02');
-    expect(map.unitsBefore(map.level(CefrLevel.a2)), 10);
+    expect(map.unitsBefore(map.level(CefrLevel.a2)), 9);
   });
 
   test('the place on the road moves with every lesson', () {
-    final units = syllabus.levels.first.units.length;
+    // The exam isn't written, so it doesn't count.
+    final units = syllabus.levels.first.units.where((u) => u.isWritten).length;
     expect(course({}).position, 0);
     expect(
       course({'a1-u01-l1'}).position,
@@ -58,7 +59,7 @@ void main() {
       written = [
         for (final level in syllabus.levels)
           for (final unit in level.units)
-            if (unit.isAvailable) await content.loadUnit(unit.id),
+            if (unit.isWritten) await content.loadUnit(unit.id),
       ];
     });
 
@@ -91,6 +92,17 @@ void main() {
           reason: reason,
         );
       }
+    });
+
+    test('after the last recorded level, the next one is there but not open', () {
+      final a1 = syllabus.levels.first;
+      final open = written.where((u) => u.level == a1.level);
+      final progress = after([a1]);
+      final map = CourseMap.of(syllabus, open.toList(), progress);
+      expect(NextLesson.find(open, progress), isNull);
+      expect(map.levels.first.state, CourseState.done);
+      expect(map.current.code, CefrLevel.a2);
+      expect(map.current.now!.summary.id, 'a2-u01');
     });
 
     test('the last written lesson leads to what is still being written', () {

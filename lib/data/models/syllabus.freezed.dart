@@ -869,7 +869,9 @@ mixin _$UnitSummary {
 /// Stable id, e.g. "a1-u01". Used as the key for progress.
  String get id; int get number; String get title;/// Main grammar or skill focus, e.g. "être".
  String get focus;/// Asset path of the full unit JSON. Null until the unit is written.
- String? get contentPath; bool get isCapstone;
+ String? get contentPath;/// Whether every line in it has Pompon's voice. Until then it says "Soon",
+/// because the app never uses another voice.
+ bool get isRecorded; bool get isCapstone;
 /// Create a copy of UnitSummary
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -883,20 +885,20 @@ $UnitSummaryCopyWith<UnitSummary> get copyWith => _$UnitSummaryCopyWithImpl<Unit
 @override
 bool operator ==(Object other) {
   final _this = this as UnitSummary;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnitSummary&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.number, _this.number) || other.number == _this.number)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.focus, _this.focus) || other.focus == _this.focus)&&(identical(other.contentPath, _this.contentPath) || other.contentPath == _this.contentPath)&&(identical(other.isCapstone, _this.isCapstone) || other.isCapstone == _this.isCapstone));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnitSummary&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.number, _this.number) || other.number == _this.number)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.focus, _this.focus) || other.focus == _this.focus)&&(identical(other.contentPath, _this.contentPath) || other.contentPath == _this.contentPath)&&(identical(other.isRecorded, _this.isRecorded) || other.isRecorded == _this.isRecorded)&&(identical(other.isCapstone, _this.isCapstone) || other.isCapstone == _this.isCapstone));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as UnitSummary;
-  return Object.hash(runtimeType,_this.id,_this.number,_this.title,_this.focus,_this.contentPath,_this.isCapstone);
+  return Object.hash(runtimeType,_this.id,_this.number,_this.title,_this.focus,_this.contentPath,_this.isRecorded,_this.isCapstone);
 }
 
 @override
 String toString() {
   final _this = this as UnitSummary;
-  return 'UnitSummary(id: ${_this.id}, number: ${_this.number}, title: ${_this.title}, focus: ${_this.focus}, contentPath: ${_this.contentPath}, isCapstone: ${_this.isCapstone})';
+  return 'UnitSummary(id: ${_this.id}, number: ${_this.number}, title: ${_this.title}, focus: ${_this.focus}, contentPath: ${_this.contentPath}, isRecorded: ${_this.isRecorded}, isCapstone: ${_this.isCapstone})';
 }
 
 
@@ -907,7 +909,7 @@ abstract mixin class $UnitSummaryCopyWith<$Res>  {
   factory $UnitSummaryCopyWith(UnitSummary value, $Res Function(UnitSummary) _then) = _$UnitSummaryCopyWithImpl;
 @useResult
 $Res call({
- String id, int number, String title, String focus, String? contentPath, bool isCapstone
+ String id, int number, String title, String focus, String? contentPath, bool isRecorded, bool isCapstone
 });
 
 
@@ -924,14 +926,15 @@ class _$UnitSummaryCopyWithImpl<$Res>
 
 /// Create a copy of UnitSummary
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? number = null,Object? title = null,Object? focus = null,Object? contentPath = freezed,Object? isCapstone = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? number = null,Object? title = null,Object? focus = null,Object? contentPath = freezed,Object? isRecorded = null,Object? isCapstone = null,}) {
   return _then(UnitSummary(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,number: null == number ? _self.number : number // ignore: cast_nullable_to_non_nullable
 as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as String,focus: null == focus ? _self.focus : focus // ignore: cast_nullable_to_non_nullable
 as String,contentPath: freezed == contentPath ? _self.contentPath : contentPath // ignore: cast_nullable_to_non_nullable
-as String?,isCapstone: null == isCapstone ? _self.isCapstone : isCapstone // ignore: cast_nullable_to_non_nullable
+as String?,isRecorded: null == isRecorded ? _self.isRecorded : isRecorded // ignore: cast_nullable_to_non_nullable
+as bool,isCapstone: null == isCapstone ? _self.isCapstone : isCapstone // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
 }
@@ -1017,10 +1020,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  int number,  String title,  String focus,  String? contentPath,  bool isCapstone)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  int number,  String title,  String focus,  String? contentPath,  bool isRecorded,  bool isCapstone)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _UnitSummary() when $default != null:
-return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,_that.isCapstone);case _:
+return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,_that.isRecorded,_that.isCapstone);case _:
   return orElse();
 
 }
@@ -1038,10 +1041,10 @@ return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  int number,  String title,  String focus,  String? contentPath,  bool isCapstone)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  int number,  String title,  String focus,  String? contentPath,  bool isRecorded,  bool isCapstone)  $default,) {final _that = this;
 switch (_that) {
 case _UnitSummary():
-return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,_that.isCapstone);case _:
+return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,_that.isRecorded,_that.isCapstone);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -1058,10 +1061,10 @@ return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  int number,  String title,  String focus,  String? contentPath,  bool isCapstone)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  int number,  String title,  String focus,  String? contentPath,  bool isRecorded,  bool isCapstone)?  $default,) {final _that = this;
 switch (_that) {
 case _UnitSummary() when $default != null:
-return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,_that.isCapstone);case _:
+return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,_that.isRecorded,_that.isCapstone);case _:
   return null;
 
 }
@@ -1073,7 +1076,7 @@ return $default(_that.id,_that.number,_that.title,_that.focus,_that.contentPath,
 @JsonSerializable()
 
 class _UnitSummary extends UnitSummary {
-  const _UnitSummary({required this.id, required this.number, required this.title, required this.focus, this.contentPath, this.isCapstone = false}): super._();
+  const _UnitSummary({required this.id, required this.number, required this.title, required this.focus, this.contentPath, this.isRecorded = false, this.isCapstone = false}): super._();
   factory _UnitSummary.fromJson(Map<String, dynamic> json) => _$UnitSummaryFromJson(json);
 
 /// Stable id, e.g. "a1-u01". Used as the key for progress.
@@ -1084,6 +1087,9 @@ class _UnitSummary extends UnitSummary {
 @override final  String focus;
 /// Asset path of the full unit JSON. Null until the unit is written.
 @override final  String? contentPath;
+/// Whether every line in it has Pompon's voice. Until then it says "Soon",
+/// because the app never uses another voice.
+@override@JsonKey() final  bool isRecorded;
 @override@JsonKey() final  bool isCapstone;
 
 /// Create a copy of UnitSummary
@@ -1099,18 +1105,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnitSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.number, number) || other.number == number)&&(identical(other.title, title) || other.title == title)&&(identical(other.focus, focus) || other.focus == focus)&&(identical(other.contentPath, contentPath) || other.contentPath == contentPath)&&(identical(other.isCapstone, isCapstone) || other.isCapstone == isCapstone));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnitSummary&&(identical(other.id, id) || other.id == id)&&(identical(other.number, number) || other.number == number)&&(identical(other.title, title) || other.title == title)&&(identical(other.focus, focus) || other.focus == focus)&&(identical(other.contentPath, contentPath) || other.contentPath == contentPath)&&(identical(other.isRecorded, isRecorded) || other.isRecorded == isRecorded)&&(identical(other.isCapstone, isCapstone) || other.isCapstone == isCapstone));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,id,number,title,focus,contentPath,isCapstone);
+    return Object.hash(runtimeType,id,number,title,focus,contentPath,isRecorded,isCapstone);
 }
 
 @override
 String toString() {
-    return 'UnitSummary(id: $id, number: $number, title: $title, focus: $focus, contentPath: $contentPath, isCapstone: $isCapstone)';
+    return 'UnitSummary(id: $id, number: $number, title: $title, focus: $focus, contentPath: $contentPath, isRecorded: $isRecorded, isCapstone: $isCapstone)';
 }
 
 
@@ -1121,7 +1127,7 @@ abstract mixin class _$UnitSummaryCopyWith<$Res> implements $UnitSummaryCopyWith
   factory _$UnitSummaryCopyWith(_UnitSummary value, $Res Function(_UnitSummary) _then) = __$UnitSummaryCopyWithImpl;
 @override @useResult
 $Res call({
- String id, int number, String title, String focus, String? contentPath, bool isCapstone
+ String id, int number, String title, String focus, String? contentPath, bool isRecorded, bool isCapstone
 });
 
 
@@ -1138,14 +1144,15 @@ class __$UnitSummaryCopyWithImpl<$Res>
 
 /// Create a copy of UnitSummary
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? number = null,Object? title = null,Object? focus = null,Object? contentPath = freezed,Object? isCapstone = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? number = null,Object? title = null,Object? focus = null,Object? contentPath = freezed,Object? isRecorded = null,Object? isCapstone = null,}) {
   return _then(_UnitSummary(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,number: null == number ? _self.number : number // ignore: cast_nullable_to_non_nullable
 as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as String,focus: null == focus ? _self.focus : focus // ignore: cast_nullable_to_non_nullable
 as String,contentPath: freezed == contentPath ? _self.contentPath : contentPath // ignore: cast_nullable_to_non_nullable
-as String?,isCapstone: null == isCapstone ? _self.isCapstone : isCapstone // ignore: cast_nullable_to_non_nullable
+as String?,isRecorded: null == isRecorded ? _self.isRecorded : isRecorded // ignore: cast_nullable_to_non_nullable
+as bool,isCapstone: null == isCapstone ? _self.isCapstone : isCapstone // ignore: cast_nullable_to_non_nullable
 as bool,
   ));
 }
