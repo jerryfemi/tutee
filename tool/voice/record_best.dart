@@ -7,6 +7,8 @@
 //
 //   --missing       only the lines without a file
 //   --only=<names>  only these files, such as --only=tu.mp3,merci.mp3
+//   --rounds=<n>    how often a line may be tried, 4 when left out
+//   --seed=<n>      other takes than last time, for lines that went wrong
 //   --part=<n>/<m>  only one part of the lines, to share them over computers
 //
 // At the end it lists the lines that still have something wrong, for a person
@@ -66,7 +68,8 @@ Future<void> main(List<String> args) async {
         'voice': PomponVoice.name,
         'expression': PomponVoice.expression,
         'pitch': PomponVoice.pitch,
-        'rounds': 4,
+        'rounds': int.parse(option('rounds') ?? '4'),
+        'seed': int.parse(option('seed') ?? '0'),
         'lines': [for (final line in lines) line.french],
         'out': work.path,
       }),
