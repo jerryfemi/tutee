@@ -176,6 +176,21 @@ def _hisses(samples):
     return sum(b - a >= 12 for a, b in stretches(steady))
 
 
+def _starts_with_vowel(samples, track):
+    """Whether the first 50 ms sound like an open vowel, not like l, m or n.
+
+    The model likes to say "un lu" for "lu". A vowel is strong around 1000 Hz,
+    where these consonants have almost nothing.
+    """
+    first = np.flatnonzero(track.loud > -30)[0] * STEP + 2 * STEP
+    part = samples[first : first + RATE // 20]
+    power = np.abs(np.fft.rfft(part * np.hanning(len(part)), 4096)) ** 2
+    tones = np.fft.rfftfreq(4096, 1 / RATE)
+    open_vowel = power[(tones > 650) & (tones < 1300)].sum()
+    hum = power[(tones > 90) & (tones < 450)].sum()
+    return 10 * np.log10((open_vowel + 1e-12) / (hum + 1e-12)) > -12
+
+
 def noises(samples, text):
     """What is wrong with the sound of a take. Empty when it is clean."""
     track = Track(np.concatenate([samples, np.zeros(1200)]))
@@ -235,6 +250,12 @@ def noises(samples, text):
     first = np.flatnonzero(loud > -32)[0]
     if first < 2 and hum[first : first + 4].max() > 0.6:
         wrong.append("start cut off")
+    if said[:1] in tuple("lmnv") and _starts_with_vowel(samples, track):
+        wrong.append("a sound before the start")
+    if said[:1] in ("s", "f", "ʃ"):
+        early = (hum > 0.75) & (deep > 0.6) & (loud > -30)
+        if early[first : first + 8].sum() >= 5:
+            wrong.append("a sound before the start")
     if said[:1] in VOWELS + "nmlvj":
         breath = (deep < 0.25) & (loud > -32) & (hum < 0.62)
         if breath[first : first + 10].sum() >= 5:
