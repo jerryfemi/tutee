@@ -212,7 +212,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Still to do:** My words with search (the design isn't approved yet), and Past chats (they need live calls).
 - [x] **4.4b Practice by choice.** The learner picks what to do today, or follows Pompon's pick.
   - **The choices:** verbs, speaking, listening, words by topic, and my mistakes. Reviewing words is a row under Pompon's pick.
-  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan.
+  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan. The calendar button grows into the whole week, where any day's theme can be started (`week_panel.dart`).
   - **Only finished lessons are practised.** `PracticeBook._finishedLessons` is the one place that decides it. *To talk about: practising things not reached on the Road.*
   - **A practice has 15 drills,** about 5 minutes. Missed ones come first, then what practice hasn't shown yet, then what it showed longest ago. See `practiceSession`.
   - **A choice needs 8 drills to open,** so verbs open after Lesson 2. My mistakes needs one.
@@ -473,3 +473,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
 | 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
+| 2026-12-31 | The calendar on Practice grows out of its button and shows the whole week, instead of opening in a sheet. Tap a day to see its theme, and start it on any day. Chosen by Oyindamola from two designs |

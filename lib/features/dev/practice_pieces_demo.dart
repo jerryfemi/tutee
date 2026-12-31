@@ -8,10 +8,12 @@ import '../../domain/practice/practice_book.dart';
 import '../../domain/practice/practice_theme.dart';
 import '../lesson/drill_tag.dart';
 import '../practice/pick_card.dart';
+import '../practice/planned_day.dart';
 import '../practice/practice_done.dart';
 import '../practice/practice_tile.dart';
+import '../practice/practice_words.dart';
 import '../practice/topic_sheet.dart';
-import '../practice/week_sheet.dart';
+import '../practice/week_panel.dart';
 
 /// Pompon's pick, the choices under it, and the sheets and end of a practice.
 class PracticePiecesDemo extends StatelessWidget {
@@ -68,14 +70,30 @@ class PracticePiecesDemo extends StatelessWidget {
           corner: const DrillTag(AppIcons.running, 'Verbs'),
           child: Text('Nous … amis.', style: AppText.frenchSmall),
         ),
-        SquishyButton(
-          label: "Pompon's week",
-          variant: SquishyVariant.soft,
-          onPressed: () => showWeekSheet(
-            context,
-            now: monday,
-            pick: PracticeTheme.verbs,
-            onStart: () {},
+        Align(
+          alignment: Alignment.centerRight,
+          child: Builder(
+            builder: (context) => SquishyIconButton(
+              icon: AppIcons.calendar,
+              label: "Pompon's week",
+              size: AppSpace.minTouch,
+              onPressed: () => showWeekPanel(
+                context,
+                days: [
+                  for (final (i, name) in weekdays.indexed)
+                    PlannedDay(
+                      name,
+                      PracticeTheme.plannedFor(
+                        DateTime(2026, 3, monday.day + i),
+                      ),
+                      note: i == 3 ? 'Opens in lesson 2' : '5 min',
+                      canStart: i != 3,
+                      isToday: i == 0,
+                    ),
+                ],
+                onStart: (_) {},
+              ),
+            ),
           ),
         ),
         SquishyButton(

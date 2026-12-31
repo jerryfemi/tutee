@@ -20,9 +20,10 @@ import '../review/review_row.dart';
 import '../review/review_words.dart';
 import 'open_practice.dart';
 import 'pick_card.dart';
+import 'planned_day.dart';
 import 'practice_choices.dart';
 import 'practice_words.dart';
-import 'week_sheet.dart';
+import 'week_panel.dart';
 
 /// The Practice tab: Pompon's pick of the day, the words to review, and
 /// anything else the learner would rather do.
@@ -112,15 +113,17 @@ class _Practice extends ConsumerWidget {
                 ),
               ),
               const SizedBox(width: AppSpace.sm),
-              SquishyIconButton(
-                icon: AppIcons.calendar,
-                label: "Pompon's week",
-                size: AppSpace.minTouch,
-                onPressed: () => showWeekSheet(
-                  context,
-                  now: now,
-                  pick: pick,
-                  onStart: startPick,
+              // Its own context, because the week grows out of the button.
+              Builder(
+                builder: (context) => SquishyIconButton(
+                  icon: AppIcons.calendar,
+                  label: "Pompon's week",
+                  size: AppSpace.minTouch,
+                  onPressed: () => showWeekPanel(
+                    context,
+                    days: plannedWeek(book),
+                    onStart: open,
+                  ),
                 ),
               ),
             ],
