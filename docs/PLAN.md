@@ -387,6 +387,8 @@ Proves the lesson format before writing 50 more units in it.
   - **Download each unit's `mouths.json` with its recordings,** or Pompon's mouth goes back to guessing.
   - **A download that stops carries on where it was,** and the no-internet screen goes away by itself when the internet returns.
   - **Reviews and Practice** only use words whose recording is on the phone.
+  - **Fetching a unit's files is built and tested** in `AudioDownloads`, but nothing in the app uses it yet. A unit's `mouths.json` is also its list of files and sizes. Still to do: a lasting folder on the phone, telling Wi-Fi from mobile data, playing from that folder, and joining it all to the waiting screens.
+  - **Test it for free** with the A1 recordings on the web version, at `https://jerryfemi.github.io/tutee/assets/assets/audio/`. *Not tried yet from a phone.*
   - **Ask Oyindamola first:** which file storage to use, because it may cost money, and any new package for downloading.
   - **Until this is built,** don't add A2 or later recordings to the app.
 
