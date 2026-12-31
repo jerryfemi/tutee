@@ -43,6 +43,10 @@ jobs:
           --base-href "/${{ github.event.repository.name }}/"
           --build-number=${{ github.run_number }}
 
+      # The app carries only A1. The later levels go online beside it, where
+      # the phones download them and this site plays them.
+      - run: cp -r assets/audio/. build/web/assets/assets/audio/
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: build/web
