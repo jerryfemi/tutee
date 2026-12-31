@@ -12,6 +12,11 @@ _LessonItem _$LessonItemFromJson(Map<String, dynamic> json) => _LessonItem(
   french: json['french'] as String,
   english: json['english'] as String,
   pronunciation: json['pronunciation'] as String?,
+  syllables:
+      (json['syllables'] as List<dynamic>?)
+          ?.map((e) => Syllable.fromJson(e as Map<String, dynamic>))
+          .toList() ??
+      const <Syllable>[],
   audio: json['audio'] as String?,
   note: json['note'] as String?,
   exampleFrench: json['exampleFrench'] as String?,
@@ -28,6 +33,7 @@ Map<String, dynamic> _$LessonItemToJson(_LessonItem instance) =>
       'french': instance.french,
       'english': instance.english,
       'pronunciation': ?instance.pronunciation,
+      'syllables': instance.syllables.map((e) => e.toJson()).toList(),
       'audio': ?instance.audio,
       'note': ?instance.note,
       'exampleFrench': ?instance.exampleFrench,
@@ -43,4 +49,18 @@ const _$LessonItemTypeEnumMap = {
   LessonItemType.sentence: 'sentence',
   LessonItemType.grammar: 'grammar',
   LessonItemType.dialogue: 'dialogue',
+};
+
+_Syllable _$SyllableFromJson(Map<String, dynamic> json) => _Syllable(
+  letters: json['letters'] as String,
+  guide: json['guide'] as String,
+  french: json['french'] as String,
+  audio: json['audio'] as String?,
+);
+
+Map<String, dynamic> _$SyllableToJson(_Syllable instance) => <String, dynamic>{
+  'letters': instance.letters,
+  'guide': instance.guide,
+  'french': instance.french,
+  'audio': ?instance.audio,
 };
