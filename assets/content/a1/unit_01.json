@@ -25,6 +25,10 @@
           "french": "Bonjour",
           "english": "Hello / Good morning",
           "pronunciation": "bon-ZHOOR",
+          "syllables": [
+            {"letters": "bon", "guide": "bon", "french": "bon", "audio": "assets/audio/a1/u01/part_bon.mp3"},
+            {"letters": "jour", "guide": "ZHOOR", "french": "jour", "audio": "assets/audio/a1/u01/part_jour.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/bonjour.mp3",
           "note": "The standard greeting, used all day until evening. Always safe. The n is not a full n: let the sound come through your nose.",
           "exampleFrench": "Bonjour, madame.",
@@ -37,6 +41,10 @@
           "french": "Salut",
           "english": "Hi / Bye",
           "pronunciation": "sa-LEW",
+          "syllables": [
+            {"letters": "sa", "guide": "sa", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "lu(t)", "guide": "LEW", "french": "lu", "audio": "assets/audio/a1/u01/part_lu.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/salut.mp3",
           "note": "Informal: for friends and people your age. It also means bye. The t is silent.",
           "exampleFrench": "Salut, Awa !",
@@ -49,6 +57,10 @@
           "french": "Bonsoir",
           "english": "Good evening",
           "pronunciation": "bon-SWAHR",
+          "syllables": [
+            {"letters": "bon", "guide": "bon", "french": "bon", "audio": "assets/audio/a1/u01/part_bon.mp3"},
+            {"letters": "soir", "guide": "SWAHR", "french": "soir", "audio": "assets/audio/a1/u01/part_soir.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/bonsoir.mp3",
           "note": "Replaces bonjour from about 6 p.m. You can say it when you arrive and when you leave.",
           "exampleFrench": "Bonsoir, monsieur.",
@@ -61,6 +73,10 @@
           "french": "Bonne nuit",
           "english": "Good night",
           "pronunciation": "bun NWEE",
+          "syllables": [
+            {"letters": "bonn(e)", "guide": "bun", "french": "bonne", "audio": "assets/audio/a1/u01/part_bonne.mp3"},
+            {"letters": "nui(t)", "guide": "NWEE", "french": "nuit", "audio": "assets/audio/a1/u01/part_nuit.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/bonne_nuit.mp3",
           "note": "Only when someone is going to bed. When you arrive somewhere in the evening, say bonsoir.",
           "exampleFrench": "Bonne nuit, maman.",
@@ -73,6 +89,11 @@
           "french": "Au revoir",
           "english": "Goodbye",
           "pronunciation": "oh ruh-VWAHR",
+          "syllables": [
+            {"letters": "au", "guide": "oh", "french": "au", "audio": "assets/audio/a1/u01/part_au.mp3"},
+            {"letters": "re", "guide": "ruh", "french": "re", "audio": "assets/audio/a1/u01/part_re.mp3"},
+            {"letters": "voir", "guide": "VWAHR", "french": "voir", "audio": "assets/audio/a1/u01/part_voir.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/au_revoir.mp3",
           "note": "Works with everyone, at any time of day.",
           "exampleFrench": "Au revoir, monsieur.",
@@ -85,6 +106,11 @@
           "french": "À bientôt",
           "english": "See you soon",
           "pronunciation": "ah byan-TOH",
+          "syllables": [
+            {"letters": "à", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "bien", "guide": "byan", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"},
+            {"letters": "tô(t)", "guide": "TOH", "french": "tôt", "audio": "assets/audio/a1/u01/part_tot.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/a_bientot.mp3",
           "note": "For someone you expect to see again. The final t is silent.",
           "exampleFrench": "Au revoir, à bientôt !",
@@ -97,6 +123,11 @@
           "french": "Bonne journée",
           "english": "Have a nice day",
           "pronunciation": "bun zhoor-NAY",
+          "syllables": [
+            {"letters": "bonn(e)", "guide": "bun", "french": "bonne", "audio": "assets/audio/a1/u01/part_bonne.mp3"},
+            {"letters": "jour", "guide": "zhoor", "french": "jour", "audio": "assets/audio/a1/u01/part_jour.mp3"},
+            {"letters": "né(e)", "guide": "NAY", "french": "nez", "audio": "assets/audio/a1/u01/part_nez.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/bonne_journee.mp3",
           "note": "Said when you leave, never when you arrive.",
           "exampleFrench": "Merci, bonne journée !",
@@ -109,6 +140,10 @@
           "french": "Merci",
           "english": "Thank you",
           "pronunciation": "mehr-SEE",
+          "syllables": [
+            {"letters": "mer", "guide": "mehr", "french": "mer", "audio": "assets/audio/a1/u01/part_mer.mp3"},
+            {"letters": "ci", "guide": "SEE", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/merci.mp3",
           "note": "To say it more strongly: merci beaucoup.",
           "exampleFrench": "Merci, madame.",
@@ -121,6 +156,11 @@
           "french": "S'il vous plaît",
           "english": "Please",
           "pronunciation": "seel voo PLEH",
+          "syllables": [
+            {"letters": "s'il", "guide": "seel", "french": "s'il", "audio": "assets/audio/a1/u01/part_sil.mp3"},
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "plaî(t)", "guide": "PLEH", "french": "plaît", "audio": "assets/audio/a1/u01/part_plait.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/sil_vous_plait.mp3",
           "note": "For someone you don't know well, or for several people. With a friend, say s'il te plaît.",
           "exampleFrench": "Un café, s'il vous plaît.",
@@ -504,6 +544,11 @@
           "english": "My name is…",
           "verb": "s'appeler",
           "pronunciation": "zhuh mah-PELL",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "m'a(p)", "guide": "mah", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "pell(e)", "guide": "PELL", "french": "pelle", "audio": "assets/audio/a1/u01/part_pelle.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/je_mappelle.mp3",
           "note": "Your name goes right after it. Word for word, it says \"I call myself\".",
           "exampleFrench": "Je m'appelle Ada.",
@@ -516,6 +561,10 @@
           "french": "Moi, c'est…",
           "english": "I'm… (giving your name)",
           "pronunciation": "mwah SEH",
+          "syllables": [
+            {"letters": "moi", "guide": "mwah", "french": "moi", "audio": "assets/audio/a1/u01/part_moi.mp3"},
+            {"letters": "c'e(st)", "guide": "SEH", "french": "c'est", "audio": "assets/audio/a1/u01/part_cest.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/moi_cest.mp3",
           "note": "A relaxed way to give your name. You'll hear it a lot at parties.",
           "exampleFrench": "Moi, c'est Kofi.",
@@ -553,6 +602,13 @@
           "english": "What's your name? (to a friend)",
           "verb": "s'appeler",
           "pronunciation": "koh-mahn tew tah-PELL",
+          "syllables": [
+            {"letters": "co(m)", "guide": "koh", "french": "co", "audio": "assets/audio/a1/u01/part_co.mp3"},
+            {"letters": "men(t)", "guide": "mahn", "french": "ment", "audio": "assets/audio/a1/u01/part_ment.mp3"},
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "t'a(p)", "guide": "tah", "french": "ta", "audio": "assets/audio/a1/u01/part_ta.mp3"},
+            {"letters": "pell(es)", "guide": "PELL", "french": "pelle", "audio": "assets/audio/a1/u01/part_pelle.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3",
           "note": "For anyone you say tu to. The last s is silent.",
           "exampleFrench": "Salut ! Comment tu t'appelles ?",
@@ -578,6 +634,10 @@
           "french": "Et toi ?",
           "english": "And you? (to a friend)",
           "pronunciation": "ay TWAH",
+          "syllables": [
+            {"letters": "e(t)", "guide": "ay", "french": "et", "audio": "assets/audio/a1/u01/part_et.mp3"},
+            {"letters": "toi", "guide": "TWAH", "french": "toi", "audio": "assets/audio/a1/u01/part_toi.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/et_toi.mp3",
           "note": "Sends the question back. After et, tu becomes toi. The t of et is always silent.",
           "exampleFrench": "Je m'appelle Ada. Et toi ?",
@@ -590,6 +650,10 @@
           "french": "Et vous ?",
           "english": "And you? (polite)",
           "pronunciation": "ay VOO",
+          "syllables": [
+            {"letters": "e(t)", "guide": "ay", "french": "et", "audio": "assets/audio/a1/u01/part_et.mp3"},
+            {"letters": "vou(s)", "guide": "VOO", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/et_vous.mp3",
           "note": "The same question for someone you say vous to. Vous doesn't change.",
           "exampleFrench": "Je m'appelle Ada. Et vous ?",
@@ -602,6 +666,11 @@
           "french": "Enchanté",
           "english": "Nice to meet you",
           "pronunciation": "ahn-shahn-TAY",
+          "syllables": [
+            {"letters": "en", "guide": "ahn", "french": "en", "audio": "assets/audio/a1/u01/part_en.mp3"},
+            {"letters": "chan", "guide": "shahn", "french": "chant", "audio": "assets/audio/a1/u01/part_chant.mp3"},
+            {"letters": "té", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/enchante.mp3",
           "note": "Said when you hear someone's name for the first time. A woman writes enchantée. It sounds the same.",
           "exampleFrench": "Enchanté, madame.",
@@ -982,6 +1051,10 @@
           "french": "Ça va ?",
           "english": "How are you? (casual)",
           "pronunciation": "sah VAH",
+          "syllables": [
+            {"letters": "ça", "guide": "sah", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "va", "guide": "VAH", "french": "va", "audio": "assets/audio/a1/u01/part_va.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/ca_va.mp3",
           "note": "For people you say tu to. Your voice goes up at the end. The answer can be the same words: Ça va ! The ç sounds like s.",
           "exampleFrench": "Salut, Kofi ! Ça va ?",
@@ -994,6 +1067,11 @@
           "french": "Ça va bien",
           "english": "I'm doing well",
           "pronunciation": "sah vah BYAN",
+          "syllables": [
+            {"letters": "ça", "guide": "sah", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "va", "guide": "vah", "french": "va", "audio": "assets/audio/a1/u01/part_va.mp3"},
+            {"letters": "bien", "guide": "BYAN", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/ca_va_bien.mp3",
           "note": "Word for word, \"it goes well\". The n of bien is not a full n: let the sound come through your nose.",
           "exampleFrench": "Ça va bien, merci. Et toi ?",
@@ -1006,6 +1084,13 @@
           "french": "Comment allez-vous ?",
           "english": "How are you? (polite)",
           "pronunciation": "koh-mahn tah-lay-VOO",
+          "syllables": [
+            {"letters": "co(m)", "guide": "koh", "french": "co", "audio": "assets/audio/a1/u01/part_co.mp3"},
+            {"letters": "men", "guide": "mahn", "french": "ment", "audio": "assets/audio/a1/u01/part_ment.mp3"},
+            {"letters": "t a(l)", "guide": "tah", "french": "ta", "audio": "assets/audio/a1/u01/part_ta.mp3"},
+            {"letters": "le(z)", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "vou(s)", "guide": "VOO", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/comment_allez_vous.mp3",
           "note": "For anyone you say vous to. Here you do hear the t of comment, because a vowel follows.",
           "exampleFrench": "Bonjour, madame. Comment allez-vous ?",
@@ -1018,6 +1103,10 @@
           "french": "Très bien",
           "english": "Very well",
           "pronunciation": "treh BYAN",
+          "syllables": [
+            {"letters": "trè(s)", "guide": "treh", "french": "très", "audio": "assets/audio/a1/u01/part_tres.mp3"},
+            {"letters": "bien", "guide": "BYAN", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/tres_bien.mp3",
           "note": "Works with everyone. It also means \"very good\".",
           "exampleFrench": "Très bien, merci. Et vous ?",
@@ -1030,6 +1119,10 @@
           "french": "Pas mal",
           "english": "Not bad",
           "pronunciation": "pah MAL",
+          "syllables": [
+            {"letters": "pa(s)", "guide": "pah", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"},
+            {"letters": "mal", "guide": "MAL", "french": "mal", "audio": "assets/audio/a1/u01/part_mal.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/pas_mal.mp3",
           "note": "Casual, and quite positive. The s of pas is silent.",
           "exampleFrench": "Pas mal, et toi ?",
@@ -1042,6 +1135,11 @@
           "french": "Pas très bien",
           "english": "Not very well",
           "pronunciation": "pah treh BYAN",
+          "syllables": [
+            {"letters": "pa(s)", "guide": "pah", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"},
+            {"letters": "trè(s)", "guide": "treh", "french": "très", "audio": "assets/audio/a1/u01/part_tres.mp3"},
+            {"letters": "bien", "guide": "BYAN", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/pas_tres_bien.mp3",
           "note": "For when you feel ill or sad. Pas in front turns très bien around.",
           "exampleFrench": "Pas très bien. Et toi ?",
@@ -1055,6 +1153,13 @@
           "english": "I'm tired",
           "verb": "être",
           "pronunciation": "zhuh swee fah-tee-GAY",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "sui(s)", "guide": "swee", "french": "suis", "audio": "assets/audio/a1/u01/part_suis.mp3"},
+            {"letters": "fa", "guide": "fah", "french": "fa", "audio": "assets/audio/a1/u01/part_fa.mp3"},
+            {"letters": "ti", "guide": "tee", "french": "ti", "audio": "assets/audio/a1/u01/part_ti.mp3"},
+            {"letters": "gué", "guide": "GAY", "french": "gué", "audio": "assets/audio/a1/u01/part_gue.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/je_suis_fatigue.mp3",
           "note": "Je suis means \"I am\". A woman writes fatiguée. It sounds the same.",
           "exampleFrench": "Je suis fatigué. Bonne nuit !",
@@ -1067,6 +1172,11 @@
           "french": "Désolé",
           "english": "Sorry",
           "pronunciation": "day-zoh-LAY",
+          "syllables": [
+            {"letters": "dé", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "so", "guide": "zoh", "french": "zo", "audio": "assets/audio/a1/u01/part_zo.mp3"},
+            {"letters": "lé", "guide": "LAY", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/desole.mp3",
           "note": "To say sorry, or to give bad news gently. A woman writes désolée. It sounds the same.",
           "exampleFrench": "Désolé, je suis fatigué.",
@@ -1079,6 +1189,11 @@
           "french": "Moi aussi",
           "english": "Me too",
           "pronunciation": "mwah oh-SEE",
+          "syllables": [
+            {"letters": "moi", "guide": "mwah", "french": "moi", "audio": "assets/audio/a1/u01/part_moi.mp3"},
+            {"letters": "au(s)", "guide": "oh", "french": "au", "audio": "assets/audio/a1/u01/part_au.mp3"},
+            {"letters": "si", "guide": "SEE", "french": "si", "audio": "assets/audio/a1/u01/part_si.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/moi_aussi.mp3",
           "note": "Say it when the same is true for you.",
           "exampleFrench": "Je suis fatigué. Moi aussi !",
@@ -1473,6 +1588,10 @@
           "english": "I am",
           "verb": "être",
           "pronunciation": "zhuh SWEE",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "sui(s)", "guide": "SWEE", "french": "suis", "audio": "assets/audio/a1/u01/part_suis.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/je_suis.mp3",
           "note": "You know it from je suis fatigué. The last s is silent, though before a vowel you may hear a z.",
           "exampleFrench": "Je suis Ada.",
@@ -1486,6 +1605,11 @@
           "english": "I'm from…",
           "verb": "être",
           "pronunciation": "zhuh SWEE duh",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "sui(s)", "guide": "SWEE", "french": "suis", "audio": "assets/audio/a1/u01/part_suis.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/je_suis_de.mp3",
           "note": "Your town goes right after it. Before a vowel, de becomes d': Je suis d'Abidjan.",
           "exampleFrench": "Je suis de Lagos.",
@@ -1498,6 +1622,11 @@
           "french": "Étudiant",
           "english": "Student (a man)",
           "pronunciation": "ay-tew-DYAHN",
+          "syllables": [
+            {"letters": "é", "guide": "ay", "french": "et", "audio": "assets/audio/a1/u01/part_et.mp3"},
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "dian(t)", "guide": "DYAHN", "french": "diant", "audio": "assets/audio/a1/u01/part_diant.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/etudiant.mp3",
           "note": "A woman is an étudiante, and there you do hear the last t. French leaves out \"a\" here: Je suis étudiant.",
           "exampleFrench": "Je suis étudiant.",
@@ -1511,6 +1640,10 @@
           "english": "You are (to a friend)",
           "verb": "être",
           "pronunciation": "tew EH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "e(s)", "guide": "EH", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/tu_es.mp3",
           "note": "The s is silent. To ask a question, say the same words and let your voice go up.",
           "exampleFrench": "Tu es de Paris ?",
@@ -1524,6 +1657,10 @@
           "english": "He is",
           "verb": "être",
           "pronunciation": "eel EH",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "e(st)", "guide": "EH", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/il_est.mp3",
           "note": "Est sounds just like es in tu es. The s and the t are silent.",
           "exampleFrench": "Il est de Montréal.",
@@ -1537,6 +1674,10 @@
           "english": "She is",
           "verb": "être",
           "pronunciation": "el EH",
+          "syllables": [
+            {"letters": "ell(e)", "guide": "el", "french": "elle", "audio": "assets/audio/a1/u01/part_elle.mp3"},
+            {"letters": "e(st)", "guide": "EH", "french": "es", "audio": "assets/audio/a1/u01/part_es.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/elle_est.mp3",
           "note": "The same verb form as for il.",
           "exampleFrench": "Elle est de Paris.",
@@ -1550,6 +1691,10 @@
           "english": "We are",
           "verb": "être",
           "pronunciation": "noo SOM",
+          "syllables": [
+            {"letters": "nou(s)", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "somm(es)", "guide": "SOM", "french": "somme", "audio": "assets/audio/a1/u01/part_somme.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/nous_sommes.mp3",
           "note": "You hear the m, but not the last s. Before a vowel, as in nous sommes amis, you may hear a z.",
           "exampleFrench": "Nous sommes amis.",
@@ -1563,6 +1708,10 @@
           "english": "You are (polite, or several people)",
           "verb": "être",
           "pronunciation": "voo ZET",
+          "syllables": [
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "s êt(es)", "guide": "ZET", "french": "zète", "audio": "assets/audio/a1/u01/part_zete.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/vous_etes.mp3",
           "note": "The s of vous sounds like a z, because a vowel follows.",
           "exampleFrench": "Vous êtes de Dakar ?",
@@ -1576,6 +1725,10 @@
           "english": "They are (men, or men and women)",
           "verb": "être",
           "pronunciation": "eel SOHN",
+          "syllables": [
+            {"letters": "il(s)", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "son(t)", "guide": "SOHN", "french": "son", "audio": "assets/audio/a1/u01/part_son.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/ils_sont.mp3",
           "note": "One man in the group is enough for ils. Ils sounds just like il, so listen for sont.",
           "exampleFrench": "Ils sont de Lagos.",
@@ -1589,6 +1742,10 @@
           "english": "They are (only women)",
           "verb": "être",
           "pronunciation": "el SOHN",
+          "syllables": [
+            {"letters": "ell(es)", "guide": "el", "french": "elle", "audio": "assets/audio/a1/u01/part_elle.mp3"},
+            {"letters": "son(t)", "guide": "SOHN", "french": "son", "audio": "assets/audio/a1/u01/part_son.mp3"}
+          ],
           "audio": "assets/audio/a1/u01/elles_sont.mp3",
           "note": "Only when everyone in the group is a woman. The s of elles is silent.",
           "exampleFrench": "Elles sont de Dakar.",
