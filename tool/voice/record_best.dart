@@ -7,6 +7,7 @@
 //
 //   --missing       only the lines without a file
 //   --only=<names>  only these files, such as --only=tu.mp3,merci.mp3
+//   --part=<n>/<m>  only one part of the lines, to share them over computers
 //
 // At the end it lists the lines that still have something wrong, for a person
 // or Claude to look at. GitHub runs this for a whole level, see
@@ -28,20 +29,27 @@ Future<void> main(List<String> args) async {
     exitCode = 1;
     return;
   }
-  final only = args
-      .where((a) => a.startsWith('--only='))
+  String? option(String name) => args
+      .where((a) => a.startsWith('--$name='))
       .firstOrNull
-      ?.substring('--only='.length)
-      .split(',');
+      ?.substring(name.length + 3);
+  final only = option('only')?.split(',');
+  final [part, parts] = [
+    for (final n in (option('part') ?? '1/1').split('/')) int.parse(n),
+  ];
 
   // A line shared with an earlier unit is recorded there.
   final own = id == 'app' ? '' : id.split('-').take(2).join('/');
-  final lines = [
+  final asked = [
     for (final line in linesOf(id))
       if (line.path.contains(own) &&
           (only?.contains(line.path.split('/').last) ?? true) &&
           !(args.contains('--missing') && File(line.path).existsSync()))
         line,
+  ];
+  final lines = [
+    for (final (i, line) in asked.indexed)
+      if (i % parts == part - 1) line,
   ];
   stdout.writeln('${lines.length} lines to record');
   if (lines.isEmpty) return;
