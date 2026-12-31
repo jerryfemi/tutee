@@ -315,7 +315,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **5.2b Only Pompon's voice.** Take out the phone's own voice everywhere. *Done when: the app has no text-to-speech left, and a test fails if an open lesson has a line without a recording.*
   - **Record what A1 still lacks.** After PR 67, 351 lines have no recording, mostly right answers. They are being recorded on the branch `claude/answers-in-pompons-voice`, which also adds the test for A1.
   - **Then remove the fallback** in `audio_service.dart`, and its package, `flutter_tts`.
-  - **A2 to C2 say "Soon" on the Road until they are recorded.** Agreed 2026-12-31. Their lessons are open today and none is recorded, so without the phone's voice they would be silent.
+  - **A2 to C2 say "Soon" until they are recorded.** Built. A unit opens when `syllabus.json` says `"isRecorded": true`, so set that once all its lines have Pompon's voice.
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -544,3 +544,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The app has its own icon, chosen by Oyindamola: Pompon in a French sailor cap. New dev package `flutter_launcher_icons`, at their request, makes every size |
 | 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
 | 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |
+| 2026-12-31 | Only recorded units can be opened (5.2b): A2 to C2 say "Soon" on the Road. After A1, Pompon waits at A2. An exam that isn't written no longer counts in the level's progress |
