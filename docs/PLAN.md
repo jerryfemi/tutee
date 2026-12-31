@@ -31,7 +31,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 
 ### App size and downloads
 
-Agreed with Oyindamola on 2026-12-30 and 2026-12-31. Nothing here is built yet: the building is steps 5.2b and 6.6. Lines marked *Proposed* wait for their yes.
+Agreed with Oyindamola on 2026-12-30 and 2026-12-31. The downloads themselves are not built yet: see steps 5.2b and 6.6. Lines marked *Proposed* wait for their yes.
 
 **The target is 100 MB to download from the store.** Earlier limits were 90 MB on Android and 150 MB on iPhone. The Android estimate below is under all of them.
 
@@ -49,12 +49,12 @@ Agreed with Oyindamola on 2026-12-30 and 2026-12-31. Nothing here is built yet: 
 - **Most learners should never wait.** The first units of the next level download while the learner finishes this one. *Proposed: keep the next two units ready, starting two units before the level ends.*
 - **Going to the next level** can be tapped at any time. If its audio isn't there yet, Pompon prepares it on a waiting screen. This needs internet.
 - ***Proposed:* the waiting screen fetches only the first unit,** then opens it. The rest carries on in the background.
-- **Download on mobile data too,** because a unit is only about 1 to 1.5 MB. Settings gets a switch, "Only on Wi-Fi", which is off at first. *Agreed 2026-12-31; off at first is Claude's advice.*
+- **Download on mobile data too,** because a unit is only about 1 to 1.5 MB. Settings gets a switch, "Only on Wi-Fi", which is off at first. *Agreed 2026-12-31.*
 - **Where the files live:** cheap file storage. Serverpod only tells the app which files to get, and doesn't send the audio itself.
 - **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
 - **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
 
-**What the learner sees when audio is missing.** Drawn on 2026-12-31, waiting for Oyindamola's yes: [Tutee waiting screens](https://claude.ai/artifact/6LMbyBqAei8D3Qv4cjJX65)
+**What the learner sees when audio is missing.** Approved by Oyindamola on 2026-12-31: [Tutee waiting screens](https://claude.ai/artifact/6LMbyBqAei8D3Qv4cjJX65). Built in `lib/features/waiting`, and on the test bench until the downloads exist
 
 | When | Pompon | Words | Button |
 |---|---|---|---|
@@ -381,7 +381,8 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 - [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
-  - **Build the waiting screens as drawn,** once Oyindamola says yes. `StatusView` already has the loading and failed looks, and Pompon already has an offline pose.
+  - **Show the waiting screens,** which are built in `lib/features/waiting`, and give them the real progress.
+  - **Put `WifiOnlyRow` in Settings,** after Reminders, and save the choice. It is left out until then, because it would do nothing.
   - **Check for the files before a lesson opens,** never in the middle of one.
   - **Download each unit's `mouths.json` with its recordings,** or Pompon's mouth goes back to guessing.
   - **A download that stops carries on where it was,** and the no-internet screen goes away by itself when the internet returns.
@@ -545,3 +546,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
 | 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |
 | 2026-12-31 | Only recorded units can be opened (5.2b): A2 to C2 say "Soon" on the Road. After A1, Pompon waits at A2. An exam that isn't written no longer counts in the level's progress |
+| 2026-12-31 | Built the waiting screens Oyindamola approved: a new level, a unit, no internet and waiting for Wi-Fi, plus the "Only on Wi-Fi" row. They are on the test bench only: the app shows them once it downloads audio (6.6) |
