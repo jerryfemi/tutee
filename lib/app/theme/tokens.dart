@@ -123,6 +123,8 @@ abstract final class AppMotion {
 
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
+  /// The opening screen: Pompon pops up (1.8 s), with a moment to load him.
+  static const opening = Duration(milliseconds: 2200);
   /// How long Pompon waves hello.
   static const wave = Duration(seconds: 3);
 
