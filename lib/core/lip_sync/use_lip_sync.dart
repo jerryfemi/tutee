@@ -20,16 +20,12 @@ void useLipSync(
   useEffect(() {
     MouthTrack? track;
     Duration Function()? position;
-    var now = Duration.zero;
-    // How far a device voice is ahead of our clock.
-    var ahead = Duration.zero;
 
     final ticker = tickers.createTicker((elapsed) {
-      now = elapsed;
       if (pompon.state != PomponState.speaking) return;
       // A recording starts late on some devices, so his mouth follows what is
       // heard, not the time since it was asked for.
-      final time = position?.call() ?? elapsed + ahead;
+      final time = position?.call() ?? elapsed;
       final sound = track!.soundAt(time + AppMotion.mouthLead);
       pompon
         ..viseme = sound.viseme
@@ -47,15 +43,12 @@ void useLipSync(
             ..state = PomponState.idle
             ..loudness = 0;
         }
-      } else if (track case final track?) {
-        ahead = track.startOf(line.letter) - now;
-      } else {
+      } else if (track == null) {
         track = switch (line.mouth) {
           final cues? => MouthTrack.heard(cues),
           null => MouthTrack.guessed(line.french, line.length),
         };
         position = line.position;
-        now = ahead = Duration.zero;
         pompon.state = PomponState.speaking;
         ticker.start();
       }
