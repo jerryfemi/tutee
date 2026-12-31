@@ -28,6 +28,7 @@
           "audio": "assets/audio/a2/u05/un_billet.mp3",
           "note": "For a train, a plane or a concert. For the bus or the metro: un ticket.",
           "exampleFrench": "Un billet pour Lyon, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a2/u05/un_billet_pour_lyon_sil_vous_plait.mp3",
           "exampleEnglish": "A ticket to Lyon, please."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/a2/u05/un_aller_simple.mp3",
           "note": "Simple here means \"single\".",
           "exampleFrench": "Un aller simple pour Nice.",
+          "exampleAudio": "assets/audio/a2/u05/un_aller_simple_pour_nice.mp3",
           "exampleEnglish": "A one-way ticket to Nice."
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/a2/u05/un_aller_retour.mp3",
           "note": "There and back. Retour is the way back.",
           "exampleFrench": "Je voudrais un aller-retour pour Paris.",
+          "exampleAudio": "assets/audio/a2/u05/je_voudrais_un_aller_retour_pour_paris.mp3",
           "exampleEnglish": "I'd like a return ticket to Paris."
         },
         {
@@ -62,6 +65,7 @@
           "audio": "assets/audio/a2/u05/je_voudrais_reserver.mp3",
           "note": "Je voudrais can go before a verb too, not only before a thing.",
           "exampleFrench": "Je voudrais réserver deux places.",
+          "exampleAudio": "assets/audio/a2/u05/je_voudrais_reserver_deux_places.mp3",
           "exampleEnglish": "I'd like to book two seats."
         },
         {
@@ -73,6 +77,7 @@
           "audio": "assets/audio/a2/u05/une_place.mp3",
           "note": "In a town, une place is a square.",
           "exampleFrench": "Il y a une place à côté de toi ?",
+          "exampleAudio": "assets/audio/a2/u05/il_y_a_une_place_a_cote_de_toi.mp3",
           "exampleEnglish": "Is there a seat next to you?"
         },
         {
@@ -84,6 +89,7 @@
           "audio": "assets/audio/a2/u05/le_quai.mp3",
           "note": "It sounds like \"kay\". The signs also say voie, the track.",
           "exampleFrench": "Le train est au quai numéro trois.",
+          "exampleAudio": "assets/audio/a2/u05/le_train_est_au_quai_numero_trois.mp3",
           "exampleEnglish": "The train is at platform three."
         },
         {
@@ -95,6 +101,7 @@
           "audio": "assets/audio/a2/u05/direct.mp3",
           "note": "You hear the c and the t.",
           "exampleFrench": "C'est un train direct ?",
+          "exampleAudio": "assets/audio/a2/u05/cest_un_train_direct.mp3",
           "exampleEnglish": "Is it a direct train?"
         },
         {
@@ -107,6 +114,7 @@
           "audio": "assets/audio/a2/u05/je_dois_changer.mp3",
           "note": "To change trains is changer de train, with de and no le.",
           "exampleFrench": "Je dois changer de train à Lyon.",
+          "exampleAudio": "assets/audio/a2/u05/je_dois_changer_de_train_a_lyon.mp3",
           "exampleEnglish": "I have to change trains in Lyon."
         },
         {
@@ -119,6 +127,7 @@
           "audio": "assets/audio/a2/u05/ca_dure.mp3",
           "note": "For a trip, a film or a lesson. From durer.",
           "exampleFrench": "Le voyage dure deux heures.",
+          "exampleAudio": "assets/audio/a2/u05/le_voyage_dure_deux_heures.mp3",
           "exampleEnglish": "The trip takes two hours."
         },
         {
@@ -130,6 +139,7 @@
           "audio": "assets/audio/a2/u05/le_numero.mp3",
           "note": "For a seat, a platform or a phone. To count, use un nombre.",
           "exampleFrench": "C'est la place numéro douze.",
+          "exampleAudio": "assets/audio/a2/u05/cest_la_place_numero_douze.mp3",
           "exampleEnglish": "It's seat number twelve."
         }
       ],
@@ -648,6 +658,7 @@
           "audio": "assets/audio/a2/u05/une_reservation.mp3",
           "note": "The verb is réserver.",
           "exampleFrench": "J'ai une réservation pour ce soir.",
+          "exampleAudio": "assets/audio/a2/u05/jai_une_reservation_pour_ce_soir.mp3",
           "exampleEnglish": "I have a booking for tonight."
         },
         {
@@ -659,6 +670,7 @@
           "audio": "assets/audio/a2/u05/au_nom_de.mp3",
           "note": "Le nom is your family name. Le prénom is your first name.",
           "exampleFrench": "C'est au nom de Koné.",
+          "exampleAudio": "assets/audio/a2/u05/cest_au_nom_de_kone.mp3",
           "exampleEnglish": "It's in the name of Koné."
         },
         {
@@ -670,6 +682,7 @@
           "audio": "assets/audio/a2/u05/complet.mp3",
           "note": "For a hotel, a train or a concert. With a feminine word: complète.",
           "exampleFrench": "Désolé, l'hôtel est complet.",
+          "exampleAudio": "assets/audio/a2/u05/desole_lhotel_est_complet.mp3",
           "exampleEnglish": "Sorry, the hotel is full."
         },
         {
@@ -681,6 +694,7 @@
           "audio": "assets/audio/a2/u05/une_chambre_double.mp3",
           "note": "For one person: une chambre simple.",
           "exampleFrench": "Une chambre double pour deux nuits, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a2/u05/une_chambre_double_pour_deux_nuits_sil_vous_plait.mp3",
           "exampleEnglish": "A double room for two nights, please."
         },
         {
@@ -692,6 +706,7 @@
           "audio": "assets/audio/a2/u05/compris.mp3",
           "note": "You also know it as \"understood\": j'ai compris.",
           "exampleFrench": "Le petit-déjeuner est compris ?",
+          "exampleAudio": "assets/audio/a2/u05/le_petit_dejeuner_est_compris_2.mp3",
           "exampleEnglish": "Is breakfast included?"
         },
         {
@@ -703,6 +718,7 @@
           "audio": "assets/audio/a2/u05/lascenseur.mp3",
           "note": "If there isn't one, you take l'escalier, the stairs.",
           "exampleFrench": "L'ascenseur est à droite.",
+          "exampleAudio": "assets/audio/a2/u05/lascenseur_est_a_droite.mp3",
           "exampleEnglish": "The lift is on the right."
         },
         {
@@ -714,6 +730,7 @@
           "audio": "assets/audio/a2/u05/un_etage.mp3",
           "note": "In France, le premier étage is one floor up. For the others, add -ième: deuxième, troisième.",
           "exampleFrench": "Votre chambre est au deuxième étage.",
+          "exampleAudio": "assets/audio/a2/u05/votre_chambre_est_au_deuxieme_etage.mp3",
           "exampleEnglish": "Your room is on the second floor."
         },
         {
@@ -725,6 +742,7 @@
           "audio": "assets/audio/a2/u05/est_ce_quil_est_possible_de.mp3",
           "note": "A polite way to ask for almost anything. A whole verb follows.",
           "exampleFrench": "Est-ce qu'il est possible de payer par carte ?",
+          "exampleAudio": "assets/audio/a2/u05/est_ce_quil_est_possible_de_payer_par_carte.mp3",
           "exampleEnglish": "Is it possible to pay by card?"
         },
         {
@@ -736,6 +754,7 @@
           "audio": "assets/audio/a2/u05/une_serviette.mp3",
           "note": "At the table, the same word means a napkin.",
           "exampleFrench": "Il n'y a pas de serviette dans la salle de bains.",
+          "exampleAudio": "assets/audio/a2/u05/il_ny_a_pas_de_serviette_dans_la_salle_de_bains.mp3",
           "exampleEnglish": "There's no towel in the bathroom."
         },
         {
@@ -747,6 +766,7 @@
           "audio": "assets/audio/a2/u05/une_nuit.mp3",
           "note": "You know it from bonne nuit and minuit.",
           "exampleFrench": "Je reste trois nuits.",
+          "exampleAudio": "assets/audio/a2/u05/je_reste_trois_nuits.mp3",
           "exampleEnglish": "I'm staying three nights."
         }
       ],
@@ -1272,6 +1292,7 @@
           "audio": "assets/audio/a2/u05/jattends.mp3",
           "note": "From attendre. \"Wait for\" needs no extra word: j'attends le bus.",
           "exampleFrench": "J'attends le train depuis une heure.",
+          "exampleAudio": "assets/audio/a2/u05/jattends_le_train_depuis_une_heure.mp3",
           "exampleEnglish": "I've been waiting for the train for an hour."
         },
         {
@@ -1284,6 +1305,7 @@
           "audio": "assets/audio/a2/u05/vous_attendez.mp3",
           "note": "As an order: Attendez ! Wait!",
           "exampleFrench": "Vous attendez quelqu'un ?",
+          "exampleAudio": "assets/audio/a2/u05/vous_attendez_quelquun.mp3",
           "exampleEnglish": "Are you waiting for someone?"
         },
         {
@@ -1296,6 +1318,7 @@
           "audio": "assets/audio/a2/u05/jai_perdu.mp3",
           "note": "From perdre. You know je suis perdu, I'm lost.",
           "exampleFrench": "J'ai perdu mon billet.",
+          "exampleAudio": "assets/audio/a2/u05/jai_perdu_mon_billet.mp3",
           "exampleEnglish": "I've lost my ticket."
         },
         {
@@ -1308,6 +1331,7 @@
           "audio": "assets/audio/a2/u05/jai_rate.mp3",
           "note": "For a train, a plane, a bus. J'ai manqué means the same.",
           "exampleFrench": "J'ai raté mon avion !",
+          "exampleAudio": "assets/audio/a2/u05/jai_rate_mon_avion.mp3",
           "exampleEnglish": "I missed my plane!"
         },
         {
@@ -1319,6 +1343,7 @@
           "audio": "assets/audio/a2/u05/annule.mp3",
           "note": "From annuler. With a feminine word, add an e: annulée.",
           "exampleFrench": "Le train de midi est annulé.",
+          "exampleAudio": "assets/audio/a2/u05/le_train_de_midi_est_annule.mp3",
           "exampleEnglish": "The noon train is cancelled."
         },
         {
@@ -1331,6 +1356,7 @@
           "audio": "assets/audio/a2/u05/ca_ne_marche_pas.mp3",
           "note": "Marcher is to walk, but also to work, for a machine.",
           "exampleFrench": "La télé ne marche pas.",
+          "exampleAudio": "assets/audio/a2/u05/la_tele_ne_marche_pas.mp3",
           "exampleEnglish": "The TV doesn't work."
         },
         {
@@ -1342,6 +1368,7 @@
           "audio": "assets/audio/a2/u05/un_probleme.mp3",
           "note": "Masculine. Pas de problème ! is \"No problem!\"",
           "exampleFrench": "Il y a un problème avec ma chambre.",
+          "exampleAudio": "assets/audio/a2/u05/il_y_a_un_probleme_avec_ma_chambre.mp3",
           "exampleEnglish": "There's a problem with my room."
         },
         {
@@ -1353,6 +1380,7 @@
           "audio": "assets/audio/a2/u05/propre.mp3",
           "note": "The same for a masculine and a feminine word.",
           "exampleFrench": "La chambre est très propre.",
+          "exampleAudio": "assets/audio/a2/u05/la_chambre_est_tres_propre.mp3",
           "exampleEnglish": "The room is very clean."
         },
         {
@@ -1364,6 +1392,7 @@
           "audio": "assets/audio/a2/u05/sale.mp3",
           "note": "The opposite of propre. The salt is le sel, a different word.",
           "exampleFrench": "Les serviettes sont sales.",
+          "exampleAudio": "assets/audio/a2/u05/les_serviettes_sont_sales.mp3",
           "exampleEnglish": "The towels are dirty."
         },
         {
@@ -1376,6 +1405,7 @@
           "audio": "assets/audio/a2/u05/changer_de_chambre.mp3",
           "note": "Changer de, without le or la: changer de train, de place, d'avis.",
           "exampleFrench": "Je voudrais changer de chambre.",
+          "exampleAudio": "assets/audio/a2/u05/je_voudrais_changer_de_chambre.mp3",
           "exampleEnglish": "I'd like to change rooms."
         }
       ],
@@ -1888,6 +1918,7 @@
           "audio": "assets/audio/a2/u05/excusez_moi.mp3",
           "note": "To start a question to someone you don't know. To a friend: excuse-moi.",
           "exampleFrench": "Excusez-moi, où est la gare ?",
+          "exampleAudio": "assets/audio/a2/u05/excusez_moi_ou_est_la_gare.mp3",
           "exampleEnglish": "Excuse me, where is the station?"
         },
         {
@@ -1900,6 +1931,7 @@
           "audio": "assets/audio/a2/u05/pourriez_vous.mp3",
           "note": "Politer than vous pouvez. A whole verb follows.",
           "exampleFrench": "Pourriez-vous répéter, s'il vous plaît ?",
+          "exampleAudio": "assets/audio/a2/u05/pourriez_vous_repeter_sil_vous_plait.mp3",
           "exampleEnglish": "Could you repeat that, please?"
         },
         {
@@ -1911,6 +1943,7 @@
           "audio": "assets/audio/a2/u05/un_renseignement.mp3",
           "note": "At a station, the desk is called Renseignements.",
           "exampleFrench": "Je voudrais un renseignement.",
+          "exampleAudio": "assets/audio/a2/u05/je_voudrais_un_renseignement.mp3",
           "exampleEnglish": "I'd like some information."
         },
         {
@@ -1922,6 +1955,7 @@
           "audio": "assets/audio/a2/u05/un_passeport.mp3",
           "note": "The t is silent.",
           "exampleFrench": "Votre passeport, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a2/u05/votre_passeport_sil_vous_plait.mp3",
           "exampleEnglish": "Your passport, please."
         },
         {
@@ -1933,6 +1967,7 @@
           "audio": "assets/audio/a2/u05/les_bagages.mp3",
           "note": "Usually plural. One bag is un bagage.",
           "exampleFrench": "Où sont mes bagages ?",
+          "exampleAudio": "assets/audio/a2/u05/ou_sont_mes_bagages.mp3",
           "exampleEnglish": "Where is my luggage?"
         },
         {
@@ -1944,6 +1979,7 @@
           "audio": "assets/audio/a2/u05/un_vol.mp3",
           "note": "Careful: un vol is also a theft.",
           "exampleFrench": "Le vol pour Accra part à midi.",
+          "exampleAudio": "assets/audio/a2/u05/le_vol_pour_accra_part_a_midi.mp3",
           "exampleEnglish": "The flight to Accra leaves at noon."
         },
         {
@@ -1955,6 +1991,7 @@
           "audio": "assets/audio/a2/u05/le_depart.mp3",
           "note": "From partir. The t is silent.",
           "exampleFrench": "Le départ est à neuf heures.",
+          "exampleAudio": "assets/audio/a2/u05/le_depart_est_a_neuf_heures.mp3",
           "exampleEnglish": "The departure is at nine."
         },
         {
@@ -1966,6 +2003,7 @@
           "audio": "assets/audio/a2/u05/larrivee.mp3",
           "note": "From arriver. Feminine: une arrivée.",
           "exampleFrench": "L'arrivée est à quelle heure ?",
+          "exampleAudio": "assets/audio/a2/u05/larrivee_est_a_quelle_heure.mp3",
           "exampleEnglish": "What time is the arrival?"
         },
         {
@@ -1977,6 +2015,7 @@
           "audio": "assets/audio/a2/u05/un_plan.mp3",
           "note": "For a country, say une carte.",
           "exampleFrench": "Vous avez un plan de la ville ?",
+          "exampleAudio": "assets/audio/a2/u05/vous_avez_un_plan_de_la_ville.mp3",
           "exampleEnglish": "Do you have a map of the town?"
         },
         {
@@ -1988,6 +2027,7 @@
           "audio": "assets/audio/a2/u05/rapide.mp3",
           "note": "For a thing or a person. For how you do something, use vite.",
           "exampleFrench": "Le train est plus rapide.",
+          "exampleAudio": "assets/audio/a2/u05/le_train_est_plus_rapide.mp3",
           "exampleEnglish": "The train is faster."
         }
       ],
@@ -2978,5 +3018,51 @@
       "Le petit-déjeuner est compris ?"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Je voudrais réserver un aller-retour.","audio":"assets/audio/a2/u05/je_voudrais_reserver_un_aller_retour.mp3"},
+    {"french":"Un billet pour Paris, s'il vous plaît.","audio":"assets/audio/a2/u05/un_billet_pour_paris_sil_vous_plait.mp3"},
+    {"french":"Le train part du quai numéro quatre.","audio":"assets/audio/a2/u05/le_train_part_du_quai_numero_quatre.mp3"},
+    {"french":"Est-ce qu'il y a un train direct pour Marseille ?","audio":"assets/audio/a2/u05/est_ce_quil_y_a_un_train_direct_pour_marseille.mp3"},
+    {"french":"Un aller-retour, s'il vous plaît.","audio":"assets/audio/a2/u05/un_aller_retour_sil_vous_plait.mp3"},
+    {"french":"Un aller simple, s'il vous plaît.","audio":"assets/audio/a2/u05/un_aller_simple_sil_vous_plait.mp3"},
+    {"french":"C'est quel quai ?","audio":"assets/audio/a2/u05/cest_quel_quai.mp3"},
+    {"french":"Il y a une place ?","audio":"assets/audio/a2/u05/il_y_a_une_place.mp3"},
+    {"french":"Je voudrais un billet pour… …","audio":"assets/audio/a2/u05/je_voudrais_un_billet_pour.mp3"},
+    {"french":"Je voudrais une chambre double pour deux nuits.","audio":"assets/audio/a2/u05/je_voudrais_une_chambre_double_pour_deux_nuits.mp3"},
+    {"french":"L'ascenseur est derrière vous, à gauche.","audio":"assets/audio/a2/u05/lascenseur_est_derriere_vous_a_gauche.mp3"},
+    {"french":"Il n'y a pas de serviette dans ma chambre.","audio":"assets/audio/a2/u05/il_ny_a_pas_de_serviette_dans_ma_chambre.mp3"},
+    {"french":"J'ai une réservation.","audio":"assets/audio/a2/u05/jai_une_reservation.mp3"},
+    {"french":"Est-ce qu'il y a un ascenseur ?","audio":"assets/audio/a2/u05/est_ce_quil_y_a_un_ascenseur.mp3"},
+    {"french":"Une chambre double, s'il vous plaît.","audio":"assets/audio/a2/u05/une_chambre_double_sil_vous_plait.mp3"},
+    {"french":"Je reste une nuit.","audio":"assets/audio/a2/u05/je_reste_une_nuit.mp3"},
+    {"french":"Je peux avoir une serviette ?","audio":"assets/audio/a2/u05/je_peux_avoir_une_serviette.mp3"},
+    {"french":"J'ai une réservation au nom de… Je reste…","audio":"assets/audio/a2/u05/jai_une_reservation_au_nom_de_je_reste.mp3"},
+    {"french":"Désolé, j'ai perdu mon billet.","audio":"assets/audio/a2/u05/desole_jai_perdu_mon_billet.mp3"},
+    {"french":"J'ai raté mon train.","audio":"assets/audio/a2/u05/jai_rate_mon_train.mp3"},
+    {"french":"L'ascenseur ne marche pas.","audio":"assets/audio/a2/u05/lascenseur_ne_marche_pas.mp3"},
+    {"french":"Il y a un problème avec ma réservation.","audio":"assets/audio/a2/u05/il_y_a_un_probleme_avec_ma_reservation.mp3"},
+    {"french":"La chambre est propre.","audio":"assets/audio/a2/u05/la_chambre_est_propre.mp3"},
+    {"french":"J'attends un ami.","audio":"assets/audio/a2/u05/jattends_un_ami.mp3"},
+    {"french":"J'ai perdu mon téléphone.","audio":"assets/audio/a2/u05/jai_perdu_mon_telephone.mp3"},
+    {"french":"Il y a un problème.","audio":"assets/audio/a2/u05/il_y_a_un_probleme.mp3"},
+    {"french":"La… ne marche pas et la… est…","audio":"assets/audio/a2/u05/la_ne_marche_pas_et_la_est.mp3"},
+    {"french":"Le vol","audio":"assets/audio/a2/u05/le_vol.mp3"},
+    {"french":"Vous avez un plan de la ville, s'il vous plaît ?","audio":"assets/audio/a2/u05/vous_avez_un_plan_de_la_ville_sil_vous_plait.mp3"},
+    {"french":"L'avion est rapide, mais c'est cher.","audio":"assets/audio/a2/u05/lavion_est_rapide_mais_cest_cher.mp3"},
+    {"french":"Pourriez-vous m'aider ?","audio":"assets/audio/a2/u05/pourriez_vous_maider.mp3"},
+    {"french":"Le vol est annulé.","audio":"assets/audio/a2/u05/le_vol_est_annule.mp3"},
+    {"french":"Vous avez un plan ?","audio":"assets/audio/a2/u05/vous_avez_un_plan.mp3"},
+    {"french":"Excusez-moi, pourriez-vous… ?","audio":"assets/audio/a2/u05/excusez_moi_pourriez_vous.mp3"},
+    {"french":"Il y a un problème : l'ascenseur ne marche pas.","audio":"assets/audio/a2/u05/il_y_a_un_probleme_lascenseur_ne_marche_pas.mp3"},
+    {"french":"Je dois changer de train à Paris.","audio":"assets/audio/a2/u05/je_dois_changer_de_train_a_paris.mp3"},
+    {"french":"Excusez-moi, où sont mes bagages ?","audio":"assets/audio/a2/u05/excusez_moi_ou_sont_mes_bagages.mp3"},
+    {"french":"La chambre au premier étage est propre.","audio":"assets/audio/a2/u05/la_chambre_au_premier_etage_est_propre.mp3"},
+    {"french":"J'ai perdu ma clé.","audio":"assets/audio/a2/u05/jai_perdu_ma_cle.mp3"},
+    {"french":"Je voudrais changer de chambre, s'il vous plaît.","audio":"assets/audio/a2/u05/je_voudrais_changer_de_chambre_sil_vous_plait.mp3"},
+    {"french":"C'est à quel étage ?","audio":"assets/audio/a2/u05/cest_a_quel_etage.mp3"},
+    {"french":"Je reste deux nuits.","audio":"assets/audio/a2/u05/je_reste_deux_nuits.mp3"},
+    {"french":"Il y a un problème avec la chambre.","audio":"assets/audio/a2/u05/il_y_a_un_probleme_avec_la_chambre.mp3"},
+    {"french":"Excusez-moi, il y a un problème…","audio":"assets/audio/a2/u05/excusez_moi_il_y_a_un_probleme.mp3"}
+  ]
 }
