@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:connectivity_plus/connectivity_plus.dart';
@@ -112,6 +113,7 @@ void main() {
     WidgetTester tester, {
     String unit = 'a2-u01',
     bool wifiOnly = false,
+    List<Override> more = const [],
   }) async {
     final syllabus = await tester.runAsync(syllabusWithA2);
     final router = await openApp(
@@ -124,6 +126,7 @@ void main() {
       overrides: [
         ...overrides(),
         syllabusProvider.overrideWith((ref) async => syllabus!),
+        ...more,
       ],
       settle: false,
     );
@@ -149,6 +152,7 @@ void main() {
     });
 
     testWidgets('a later unit of the level shows its own name', (tester) async {
+      downloads.ready.add('a2/u01'); // Unit 3 repeats one of its lines
       await openLesson(tester, unit: 'a2-u03');
       downloads.progress(0.2);
       await _settle(tester);
@@ -315,6 +319,69 @@ void main() {
       await _settle(tester);
       expect(downloads.asked, hasLength(2)); // two ahead is enough
     });
+  });
+
+  group('a unit that reuses recordings of an earlier one', () {
+    // As if Unit 3 says a line that was recorded in Unit 1.
+    Future<void> openUnit3(WidgetTester tester) async {
+      final unit = Unit.fromJson(
+        jsonDecode(File('assets/content/a2/unit_03.json').readAsStringSync())
+            as Json,
+      );
+      final first = unit.lessons.first;
+      final reusing = unit.copyWith(
+        lessons: [
+          first.copyWith(
+            items: [
+              first.items.first.copyWith(audio: 'assets/audio/a2/u01/cafe.mp3'),
+              first.items[1].copyWith(audio: 'assets/audio/a1/u01/cafe.mp3'),
+              ...first.items.skip(2),
+            ],
+          ),
+          ...unit.lessons.skip(1),
+        ],
+      );
+      await openLesson(
+        tester,
+        unit: 'a2-u03',
+        more: [unitProvider('a2-u03').overrideWith((ref) async => reusing)],
+      );
+    }
+
+    testWidgets('gets both, and shows one progress', (tester) async {
+      await openUnit3(tester);
+      expect(downloads.asked, ['a2/u03']);
+      downloads.progress(0.5);
+      await _settle(tester);
+      double shown() =>
+          tester.widget<UnitPreparing>(find.byType(UnitPreparing)).progress;
+      expect(shown(), 0.25);
+
+      downloads.finish();
+      await _settle(tester);
+      expect(downloads.asked, ['a2/u03', 'a2/u01']); // never A1's
+      expect(shown(), 0.5);
+      downloads.finish();
+      await _settle(tester);
+      expect(find.byType(LessonIntro), findsOneWidget);
+    });
+
+    testWidgets('gets only what is missing', (tester) async {
+      downloads.ready.add('a2/u01');
+      await openUnit3(tester);
+      downloads.finish();
+      await _settle(tester);
+      expect(downloads.asked, ['a2/u03']);
+      expect(find.byType(LessonIntro), findsOneWidget);
+    });
+  });
+
+  test('the app carries no audio after A1', () {
+    final folders = RegExp(r'^    - assets/audio/(\S+)/$', multiLine: true)
+        .allMatches(File('pubspec.yaml').readAsStringSync())
+        .map((match) => match[1]!);
+    expect(folders, hasLength(11)); // A1's units, and the app's own lines
+    expect(folders.where((folder) => !AudioPlace.isInApp('$folder/')), isEmpty);
   });
 
   test('only the levels after A1 are downloaded', () async {
