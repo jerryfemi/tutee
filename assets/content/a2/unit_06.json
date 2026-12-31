@@ -29,6 +29,7 @@
           "audio": "assets/audio/a2/u06/il_fait_beau.mp3",
           "note": "For the weather, French uses faire: il fait beau, il fait chaud, il fait froid.",
           "exampleFrench": "Il fait beau, on sort ?",
+          "exampleAudio": "assets/audio/a2/u06/il_fait_beau_on_sort.mp3",
           "exampleEnglish": "The weather's nice, shall we go out?"
         },
         {
@@ -41,6 +42,7 @@
           "audio": "assets/audio/a2/u06/il_pleut.mp3",
           "note": "From pleuvoir. It only exists with il.",
           "exampleFrench": "Il pleut depuis ce matin.",
+          "exampleAudio": "assets/audio/a2/u06/il_pleut_depuis_ce_matin.mp3",
           "exampleEnglish": "It's been raining since this morning."
         },
         {
@@ -53,6 +55,7 @@
           "audio": "assets/audio/a2/u06/il_neige.mp3",
           "note": "From neiger. It only exists with il.",
           "exampleFrench": "Il neige à Montréal.",
+          "exampleAudio": "assets/audio/a2/u06/il_neige_a_montreal.mp3",
           "exampleEnglish": "It's snowing in Montreal."
         },
         {
@@ -64,6 +67,7 @@
           "audio": "assets/audio/a2/u06/le_soleil.mp3",
           "note": "The end sounds like \"ay\" plus a small y: so-lay-y.",
           "exampleFrench": "Il y a du soleil aujourd'hui.",
+          "exampleAudio": "assets/audio/a2/u06/il_y_a_du_soleil_aujourdhui.mp3",
           "exampleEnglish": "It's sunny today."
         },
         {
@@ -75,6 +79,7 @@
           "audio": "assets/audio/a2/u06/le_vent.mp3",
           "note": "The t is silent. Il y a du vent: it's windy.",
           "exampleFrench": "Il y a beaucoup de vent.",
+          "exampleAudio": "assets/audio/a2/u06/il_y_a_beaucoup_de_vent.mp3",
           "exampleEnglish": "It's very windy."
         },
         {
@@ -86,6 +91,7 @@
           "audio": "assets/audio/a2/u06/un_nuage.mp3",
           "note": "The weather report says nuageux, cloudy.",
           "exampleFrench": "Il y a un gros nuage noir.",
+          "exampleAudio": "assets/audio/a2/u06/il_y_a_un_gros_nuage_noir.mp3",
           "exampleEnglish": "There's a big black cloud."
         },
         {
@@ -97,6 +103,7 @@
           "audio": "assets/audio/a2/u06/un_orage.mp3",
           "note": "With thunder and rain.",
           "exampleFrench": "J'ai peur des orages.",
+          "exampleAudio": "assets/audio/a2/u06/jai_peur_des_orages.mp3",
           "exampleEnglish": "I'm afraid of storms."
         },
         {
@@ -108,6 +115,7 @@
           "audio": "assets/audio/a2/u06/la_meteo.mp3",
           "note": "Short for météorologie.",
           "exampleFrench": "La météo est mauvaise pour demain.",
+          "exampleAudio": "assets/audio/a2/u06/la_meteo_est_mauvaise_pour_demain.mp3",
           "exampleEnglish": "The forecast is bad for tomorrow."
         },
         {
@@ -119,6 +127,7 @@
           "audio": "assets/audio/a2/u06/un_degre.mp3",
           "note": "French-speaking countries count in Celsius.",
           "exampleFrench": "Il fait trente degrés.",
+          "exampleAudio": "assets/audio/a2/u06/il_fait_trente_degres.mp3",
           "exampleEnglish": "It's thirty degrees."
         },
         {
@@ -131,6 +140,7 @@
           "audio": "assets/audio/a2/u06/quel_temps_fait_il.mp3",
           "note": "Le temps is both the weather and time. When speaking: Il fait quel temps ?",
           "exampleFrench": "Quel temps fait-il à Dakar ?",
+          "exampleAudio": "assets/audio/a2/u06/quel_temps_fait_il_a_dakar.mp3",
           "exampleEnglish": "What's the weather like in Dakar?"
         }
       ],
@@ -657,6 +667,7 @@
           "audio": "assets/audio/a2/u06/une_saison.mp3",
           "note": "Many countries have two: la saison sèche, dry, and la saison des pluies, rainy.",
           "exampleFrench": "Quelle est ta saison préférée ?",
+          "exampleAudio": "assets/audio/a2/u06/quelle_est_ta_saison_preferee.mp3",
           "exampleEnglish": "What's your favourite season?"
         },
         {
@@ -668,6 +679,7 @@
           "audio": "assets/audio/a2/u06/le_printemps.mp3",
           "note": "In spring: au printemps. The p and the s are silent.",
           "exampleFrench": "Au printemps, il fait doux.",
+          "exampleAudio": "assets/audio/a2/u06/au_printemps_il_fait_doux.mp3",
           "exampleEnglish": "In spring, it's mild."
         },
         {
@@ -679,6 +691,7 @@
           "audio": "assets/audio/a2/u06/lete.mp3",
           "note": "In summer: en été.",
           "exampleFrench": "En été, nous allons à la mer.",
+          "exampleAudio": "assets/audio/a2/u06/en_ete_nous_allons_a_la_mer.mp3",
           "exampleEnglish": "In summer, we go to the sea."
         },
         {
@@ -690,6 +703,7 @@
           "audio": "assets/audio/a2/u06/lautomne.mp3",
           "note": "In autumn: en automne. The m is silent.",
           "exampleFrench": "En automne, il pleut souvent.",
+          "exampleAudio": "assets/audio/a2/u06/en_automne_il_pleut_souvent.mp3",
           "exampleEnglish": "In autumn, it often rains."
         },
         {
@@ -701,6 +715,7 @@
           "audio": "assets/audio/a2/u06/lhiver.mp3",
           "note": "In winter: en hiver. You do hear the last r.",
           "exampleFrench": "En hiver, il fait très froid ici.",
+          "exampleAudio": "assets/audio/a2/u06/en_hiver_il_fait_tres_froid_ici.mp3",
           "exampleEnglish": "In winter, it's very cold here."
         },
         {
@@ -712,6 +727,7 @@
           "audio": "assets/audio/a2/u06/la_pluie.mp3",
           "note": "The thing itself. For \"it's raining\", say il pleut.",
           "exampleFrench": "Je n'aime pas la pluie.",
+          "exampleAudio": "assets/audio/a2/u06/je_naime_pas_la_pluie.mp3",
           "exampleEnglish": "I don't like the rain."
         },
         {
@@ -723,6 +739,7 @@
           "audio": "assets/audio/a2/u06/la_neige.mp3",
           "note": "The thing itself. For \"it's snowing\", say il neige.",
           "exampleFrench": "Les enfants jouent dans la neige.",
+          "exampleAudio": "assets/audio/a2/u06/les_enfants_jouent_dans_la_neige.mp3",
           "exampleEnglish": "The children are playing in the snow."
         },
         {
@@ -734,6 +751,7 @@
           "audio": "assets/audio/a2/u06/un_parapluie.mp3",
           "note": "Para- is \"against\", so it is \"against the rain\".",
           "exampleFrench": "Prends ton parapluie !",
+          "exampleAudio": "assets/audio/a2/u06/prends_ton_parapluie.mp3",
           "exampleEnglish": "Take your umbrella!"
         },
         {
@@ -746,6 +764,7 @@
           "audio": "assets/audio/a2/u06/il_va_pleuvoir.mp3",
           "note": "Aller and the whole verb, as for all your plans.",
           "exampleFrench": "Regarde ce nuage, il va pleuvoir.",
+          "exampleAudio": "assets/audio/a2/u06/regarde_ce_nuage_il_va_pleuvoir.mp3",
           "exampleEnglish": "Look at that cloud, it's going to rain."
         },
         {
@@ -758,6 +777,7 @@
           "audio": "assets/audio/a2/u06/il_a_plu.mp3",
           "note": "The past of il pleut. Snow: il a neigé.",
           "exampleFrench": "Il a plu toute la nuit.",
+          "exampleAudio": "assets/audio/a2/u06/il_a_plu_toute_la_nuit.mp3",
           "exampleEnglish": "It rained all night."
         }
       ],
@@ -1293,6 +1313,7 @@
           "audio": "assets/audio/a2/u06/plus_grand_que.mp3",
           "note": "Plus… que works with almost every describing word. The s of plus is silent here.",
           "exampleFrench": "Lagos est plus grand que Lyon.",
+          "exampleAudio": "assets/audio/a2/u06/lagos_est_plus_grand_que_lyon.mp3",
           "exampleEnglish": "Lagos is bigger than Lyon."
         },
         {
@@ -1304,6 +1325,7 @@
           "audio": "assets/audio/a2/u06/moins_cher_que.mp3",
           "note": "French often says \"less expensive\" where English says \"cheaper\".",
           "exampleFrench": "Le bus est moins cher que le train.",
+          "exampleAudio": "assets/audio/a2/u06/le_bus_est_moins_cher_que_le_train.mp3",
           "exampleEnglish": "The bus is cheaper than the train."
         },
         {
@@ -1315,6 +1337,7 @@
           "audio": "assets/audio/a2/u06/aussi_rapide_que.mp3",
           "note": "Aussi alone is \"too\". Before a describing word it means \"as\".",
           "exampleFrench": "Le train est aussi rapide que l'avion.",
+          "exampleAudio": "assets/audio/a2/u06/le_train_est_aussi_rapide_que_lavion.mp3",
           "exampleEnglish": "The train is as fast as the plane."
         },
         {
@@ -1326,6 +1349,7 @@
           "audio": "assets/audio/a2/u06/meilleur.mp3",
           "note": "Never plus bon. With a feminine word: meilleure.",
           "exampleFrench": "Ce café est meilleur que le thé.",
+          "exampleAudio": "assets/audio/a2/u06/ce_cafe_est_meilleur_que_le_the.mp3",
           "exampleEnglish": "This coffee is better than the tea."
         },
         {
@@ -1337,6 +1361,7 @@
           "audio": "assets/audio/a2/u06/mieux_que.mp3",
           "note": "Bon becomes meilleur, bien becomes mieux. Mieux goes with a verb.",
           "exampleFrench": "Elle chante mieux que moi.",
+          "exampleAudio": "assets/audio/a2/u06/elle_chante_mieux_que_moi.mp3",
           "exampleEnglish": "She sings better than me."
         },
         {
@@ -1348,6 +1373,7 @@
           "audio": "assets/audio/a2/u06/comme.mp3",
           "note": "For things that look alike. Comme ci, comme ça: so-so.",
           "exampleFrench": "Il est grand comme son père.",
+          "exampleAudio": "assets/audio/a2/u06/il_est_grand_comme_son_pere.mp3",
           "exampleEnglish": "He's tall like his father."
         },
         {
@@ -1359,6 +1385,7 @@
           "audio": "assets/audio/a2/u06/pareil.mp3",
           "note": "C'est pareil is what people say all the time for \"it's the same\".",
           "exampleFrench": "Ici ou là, c'est pareil.",
+          "exampleAudio": "assets/audio/a2/u06/ici_ou_la_cest_pareil.mp3",
           "exampleEnglish": "Here or there, it's the same."
         },
         {
@@ -1370,6 +1397,7 @@
           "audio": "assets/audio/a2/u06/different.mp3",
           "note": "With a feminine word: différente, and you hear the t.",
           "exampleFrench": "Ma ville est très différente.",
+          "exampleAudio": "assets/audio/a2/u06/ma_ville_est_tres_differente.mp3",
           "exampleEnglish": "My town is very different."
         },
         {
@@ -1381,6 +1409,7 @@
           "audio": "assets/audio/a2/u06/plus_de_que.mp3",
           "note": "For how much or how many. Here many people do say the s: plewss.",
           "exampleFrench": "Il y a plus de soleil que chez moi.",
+          "exampleAudio": "assets/audio/a2/u06/il_y_a_plus_de_soleil_que_chez_moi.mp3",
           "exampleEnglish": "There's more sun than where I live."
         },
         {
@@ -1392,6 +1421,7 @@
           "audio": "assets/audio/a2/u06/lent.mp3",
           "note": "The opposite of rapide. With a feminine word: lente. You know lentement.",
           "exampleFrench": "Ce bus est très lent.",
+          "exampleAudio": "assets/audio/a2/u06/ce_bus_est_tres_lent.mp3",
           "exampleEnglish": "This bus is very slow."
         }
       ],
@@ -1906,6 +1936,7 @@
           "audio": "assets/audio/a2/u06/le_plus_beau.mp3",
           "note": "Le, la or les before plus: le plus beau, la plus belle, les plus beaux.",
           "exampleFrench": "C'est le plus beau pays du monde.",
+          "exampleAudio": "assets/audio/a2/u06/cest_le_plus_beau_pays_du_monde.mp3",
           "exampleEnglish": "It's the most beautiful country in the world."
         },
         {
@@ -1917,6 +1948,7 @@
           "audio": "assets/audio/a2/u06/la_moins_chere.mp3",
           "note": "\"The least expensive.\" Masculine: le moins cher. It sounds the same.",
           "exampleFrench": "Je prends la chambre la moins chère.",
+          "exampleAudio": "assets/audio/a2/u06/je_prends_la_chambre_la_moins_chere.mp3",
           "exampleEnglish": "I'll take the cheapest room."
         },
         {
@@ -1928,6 +1960,7 @@
           "audio": "assets/audio/a2/u06/le_meilleur.mp3",
           "note": "Never le plus bon. With a feminine word: la meilleure.",
           "exampleFrench": "C'est le meilleur restaurant de la ville.",
+          "exampleAudio": "assets/audio/a2/u06/cest_le_meilleur_restaurant_de_la_ville.mp3",
           "exampleEnglish": "It's the best restaurant in town."
         },
         {
@@ -1939,6 +1972,7 @@
           "audio": "assets/audio/a2/u06/le_pire.mp3",
           "note": "You also hear le plus mauvais.",
           "exampleFrench": "Le pire, c'est la pluie.",
+          "exampleAudio": "assets/audio/a2/u06/le_pire_cest_la_pluie.mp3",
           "exampleEnglish": "The worst thing is the rain."
         },
         {
@@ -1950,6 +1984,7 @@
           "audio": "assets/audio/a2/u06/le_monde.mp3",
           "note": "You know tout le monde, everybody: \"all the world\".",
           "exampleFrench": "C'est la plus grande ville du monde.",
+          "exampleAudio": "assets/audio/a2/u06/cest_la_plus_grande_ville_du_monde.mp3",
           "exampleEnglish": "It's the biggest city in the world."
         },
         {
@@ -1961,6 +1996,7 @@
           "audio": "assets/audio/a2/u06/le_nord.mp3",
           "note": "The d is silent. For the other two: l'est, the east, and l'ouest, the west.",
           "exampleFrench": "Il habite dans le nord du pays.",
+          "exampleAudio": "assets/audio/a2/u06/il_habite_dans_le_nord_du_pays.mp3",
           "exampleEnglish": "He lives in the north of the country."
         },
         {
@@ -1972,6 +2008,7 @@
           "audio": "assets/audio/a2/u06/le_sud.mp3",
           "note": "You do hear the d here.",
           "exampleFrench": "Il fait plus chaud dans le sud.",
+          "exampleAudio": "assets/audio/a2/u06/il_fait_plus_chaud_dans_le_sud.mp3",
           "exampleEnglish": "It's hotter in the south."
         },
         {
@@ -1983,6 +2020,7 @@
           "audio": "assets/audio/a2/u06/une_ile.mp3",
           "note": "The hat on the î stands for an old s: think of \"isle\".",
           "exampleFrench": "Madagascar est une très grande île.",
+          "exampleAudio": "assets/audio/a2/u06/madagascar_est_une_tres_grande_ile.mp3",
           "exampleEnglish": "Madagascar is a very big island."
         },
         {
@@ -1994,6 +2032,7 @@
           "audio": "assets/audio/a2/u06/un_arbre.mp3",
           "note": "Many trees together are une forêt.",
           "exampleFrench": "Il y a un arbre devant la maison.",
+          "exampleAudio": "assets/audio/a2/u06/il_y_a_un_arbre_devant_la_maison.mp3",
           "exampleEnglish": "There's a tree in front of the house."
         },
         {
@@ -2005,6 +2044,7 @@
           "audio": "assets/audio/a2/u06/la_nature.mp3",
           "note": "Always with la.",
           "exampleFrench": "J'ai besoin de calme et de nature.",
+          "exampleAudio": "assets/audio/a2/u06/jai_besoin_de_calme_et_de_nature.mp3",
           "exampleEnglish": "I need calm and nature."
         }
       ],
@@ -2977,5 +3017,47 @@
       "Je ne suis pas d'accord"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"La météo est bonne pour le week-end.","audio":"assets/audio/a2/u06/la_meteo_est_bonne_pour_le_week_end.mp3"},
+    {"french":"Il y a un orage ce soir.","audio":"assets/audio/a2/u06/il_y_a_un_orage_ce_soir.mp3"},
+    {"french":"Il y a du vent.","audio":"assets/audio/a2/u06/il_y_a_du_vent.mp3"},
+    {"french":"Il y a un orage !","audio":"assets/audio/a2/u06/il_y_a_un_orage.mp3"},
+    {"french":"Il fait… et il y a…","audio":"assets/audio/a2/u06/il_fait_et_il_y_a.mp3"},
+    {"french":"Au printemps, je vais au travail à pied.","audio":"assets/audio/a2/u06/au_printemps_je_vais_au_travail_a_pied.mp3"},
+    {"french":"En été, nous allons nager dans la mer.","audio":"assets/audio/a2/u06/en_ete_nous_allons_nager_dans_la_mer.mp3"},
+    {"french":"Il y a de la neige dans le jardin.","audio":"assets/audio/a2/u06/il_y_a_de_la_neige_dans_le_jardin.mp3"},
+    {"french":"L'hiver est une saison difficile.","audio":"assets/audio/a2/u06/lhiver_est_une_saison_difficile.mp3"},
+    {"french":"Il a plu hier soir.","audio":"assets/audio/a2/u06/il_a_plu_hier_soir.mp3"},
+    {"french":"En été, il fait chaud.","audio":"assets/audio/a2/u06/en_ete_il_fait_chaud.mp3"},
+    {"french":"J'adore la neige.","audio":"assets/audio/a2/u06/jadore_la_neige.mp3"},
+    {"french":"Je préfère… parce que…","audio":"assets/audio/a2/u06/je_prefere_parce_que.mp3"},
+    {"french":"Mon appartement est moins cher que ton appartement.","audio":"assets/audio/a2/u06/mon_appartement_est_moins_cher_que_ton_appartement.mp3"},
+    {"french":"Il est aussi grand que son père.","audio":"assets/audio/a2/u06/il_est_aussi_grand_que_son_pere.mp3"},
+    {"french":"Il y a plus de gens qu'hier.","audio":"assets/audio/a2/u06/il_y_a_plus_de_gens_quhier.mp3"},
+    {"french":"Ce train est plus lent que le bus.","audio":"assets/audio/a2/u06/ce_train_est_plus_lent_que_le_bus.mp3"},
+    {"french":"C'est pareil.","audio":"assets/audio/a2/u06/cest_pareil.mp3"},
+    {"french":"C'est moins cher.","audio":"assets/audio/a2/u06/cest_moins_cher.mp3"},
+    {"french":"Elle danse mieux que moi.","audio":"assets/audio/a2/u06/elle_danse_mieux_que_moi.mp3"},
+    {"french":"C'est très différent.","audio":"assets/audio/a2/u06/cest_tres_different.mp3"},
+    {"french":"… est plus… que… et moins…","audio":"assets/audio/a2/u06/est_plus_que_et_moins.mp3"},
+    {"french":"La ville","audio":"assets/audio/a2/u06/la_ville.mp3"},
+    {"french":"Le pire, c'est le vent.","audio":"assets/audio/a2/u06/le_pire_cest_le_vent.mp3"},
+    {"french":"Il y a un grand arbre sur l'île.","audio":"assets/audio/a2/u06/il_y_a_un_grand_arbre_sur_lile.mp3"},
+    {"french":"Dans le nord, l'hiver est plus difficile.","audio":"assets/audio/a2/u06/dans_le_nord_lhiver_est_plus_difficile.mp3"},
+    {"french":"J'adore la nature.","audio":"assets/audio/a2/u06/jadore_la_nature.mp3"},
+    {"french":"C'est le meilleur !","audio":"assets/audio/a2/u06/cest_le_meilleur.mp3"},
+    {"french":"J'habite dans le sud.","audio":"assets/audio/a2/u06/jhabite_dans_le_sud.mp3"},
+    {"french":"C'est la plus belle ville.","audio":"assets/audio/a2/u06/cest_la_plus_belle_ville.mp3"},
+    {"french":"Le meilleur, c'est… Le pire, c'est…","audio":"assets/audio/a2/u06/le_meilleur_cest_le_pire_cest.mp3"},
+    {"french":"Il fait beau et il fait vingt-cinq degrés.","audio":"assets/audio/a2/u06/il_fait_beau_et_il_fait_vingt_cinq_degres.mp3"},
+    {"french":"Au printemps, il pleut souvent ici.","audio":"assets/audio/a2/u06/au_printemps_il_pleut_souvent_ici.mp3"},
+    {"french":"En hiver, je préfère le soleil.","audio":"assets/audio/a2/u06/en_hiver_je_prefere_le_soleil.mp3"},
+    {"french":"Le bus est aussi lent que le train.","audio":"assets/audio/a2/u06/le_bus_est_aussi_lent_que_le_train.mp3"},
+    {"french":"C'est comme ma ville.","audio":"assets/audio/a2/u06/cest_comme_ma_ville.mp3"},
+    {"french":"C'est la meilleure saison de l'année.","audio":"assets/audio/a2/u06/cest_la_meilleure_saison_de_lannee.mp3"},
+    {"french":"Il fait plus chaud qu'hier.","audio":"assets/audio/a2/u06/il_fait_plus_chaud_quhier.mp3"},
+    {"french":"Le pire, c'est la neige.","audio":"assets/audio/a2/u06/le_pire_cest_la_neige.mp3"},
+    {"french":"Chez moi, … est plus… Mais…","audio":"assets/audio/a2/u06/chez_moi_est_plus_mais.mp3"}
+  ]
 }
