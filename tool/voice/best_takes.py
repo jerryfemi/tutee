@@ -124,7 +124,8 @@ def judge(samples, line, listener, pitch):
     pace = (len(samples) / RATE - 0.1) / beats
     if not PACE[0] <= pace <= PACE[1] + (0.45 if beats < 3 else 0):
         wrong.append("too slow" if pace > PACE[1] else "too fast")
-    if beats > 2 and melody < LEAST_MELODY:
+    # Two syllables have less room to move.
+    if melody < {1: 0, 2: LEAST_MELODY - 0.5}.get(beats, LEAST_MELODY):
         wrong.append("flat")
     low, high = pitch
     away = 0.0
@@ -134,7 +135,7 @@ def judge(samples, line, listener, pitch):
     if not low <= usual <= high:
         wrong.append("too low" if usual < low else "too high")
 
-    score = 3 * words + 0.12 * min(melody, 6) - 0.12 * away - len(wrong)
+    score = 3 * words + 0.12 * min(melody, 6) - 0.2 * away - len(wrong)
     return {
         "wrong": wrong,
         "score": round(float(score), 3),
