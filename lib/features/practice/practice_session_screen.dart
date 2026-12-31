@@ -37,7 +37,7 @@ class PracticeSessionScreen extends HookConsumerWidget {
           if (!open && !started.value) {
             return StatusView.empty(
               french: 'Bientôt !',
-              message: 'There is nothing to practise here yet.',
+              message: 'There is nothing to practice here yet.',
               actionLabel: 'Back to practice',
               onAction: leave,
             );

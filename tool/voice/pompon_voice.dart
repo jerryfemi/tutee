@@ -20,6 +20,7 @@ abstract final class PomponVoice {
 
   /// How high he may speak, in Hz, lowest and highest. The model says a line
   /// differently each time, sometimes much lower. The higher takes sound
-  /// happier, and keeping to them makes him one person in every lesson.
-  static const pitch = [160, 235];
+  /// happier, but Oyindamola compared them and preferred the first, deeper
+  /// takes, so only a take that is far off is tried again.
+  static const pitch = [120, 255];
 }

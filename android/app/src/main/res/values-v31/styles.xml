@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- From Android 12 the system shows an opening screen of its own: a colour
+         with the app's icon. NormalTheme stays as it is in the folders without
+         v31. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/opening_blue</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/opening_pompon</item>
+    </style>
+</resources>

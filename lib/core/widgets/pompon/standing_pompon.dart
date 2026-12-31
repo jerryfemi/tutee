@@ -12,6 +12,8 @@ class StandingPompon extends StatelessWidget {
     required this.height,
     this.controller,
     this.reaction = PomponReaction.none,
+    this.hideWhileLoading = false,
+    this.onReady,
   });
 
   final double height;
@@ -20,10 +22,22 @@ class StandingPompon extends StatelessWidget {
   /// Used when there is no [controller].
   final PomponReaction reaction;
 
+  /// See [Pompon].
+  final bool hideWhileLoading;
+  final VoidCallback? onReady;
+
   // Measured from the drawing, as shares of [Pompon]'s round frame.
   static const _figure = 0.74;
   static const _width = 0.70;
   static const _belowFeet = 0.115;
+
+  /// Where he stands in a [Pompon] of this [size], from hair to feet.
+  static Rect figureIn(Size size) => Rect.fromLTRB(
+    size.width * (1 - _width) / 2,
+    size.height * (1 - _belowFeet - _figure),
+    size.width * (1 + _width) / 2,
+    size.height * (1 - _belowFeet),
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -43,6 +57,8 @@ class StandingPompon extends StatelessWidget {
                 controller: controller,
                 reaction: reaction,
                 size: frame,
+                hideWhileLoading: hideWhileLoading,
+                onReady: onReady,
               ),
             ),
           ],

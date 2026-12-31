@@ -155,7 +155,7 @@ def main():
     best = {}
     started = time.time()
     for turn in range(job["rounds"]):
-        torch.manual_seed(turn + 1)
+        torch.manual_seed(1000 * job["seed"] + turn + 1)
         leads = ROUNDS[turn % len(ROUNDS)]
         waiting = [
             (i, lead)

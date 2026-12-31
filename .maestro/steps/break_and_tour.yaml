@@ -16,7 +16,7 @@ appId: com.example.tutee
     timeout: 60000
 - tapOn: 'Next'
 - extendedWaitUntil:
-    visible: '.*Practise any time.*'
+    visible: '.*Practice any time.*'
     timeout: 60000
 - tapOn: 'Next'
 - extendedWaitUntil:
