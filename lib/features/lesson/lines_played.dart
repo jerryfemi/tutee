@@ -11,6 +11,9 @@ Iterable<(String, String?)> linesPlayedIn(Unit unit) sync* {
     if (item.exampleFrench case final example?) {
       yield (example, item.exampleAudio);
     }
+    for (final part in item.syllables) {
+      yield (part.french, part.audio);
+    }
   }
   for (final lesson in unit.lessons) {
     for (final exercise in lesson.exercises) {

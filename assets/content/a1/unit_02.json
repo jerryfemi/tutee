@@ -73,6 +73,13 @@
           "french": "E accent aigu",
           "english": "é",
           "pronunciation": "uh ak-sahn tay-GEW",
+          "syllables": [
+            {"letters": "e", "guide": "uh", "french": "eux", "audio": "assets/audio/a1/u02/part_eux.mp3"},
+            {"letters": "ac", "guide": "ak", "french": "ac", "audio": "assets/audio/a1/u02/part_ac.mp3"},
+            {"letters": "cen", "guide": "sahn", "french": "sans", "audio": "assets/audio/a1/u02/part_sans.mp3"},
+            {"letters": "t ai", "guide": "tay", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"},
+            {"letters": "gu", "guide": "GEW", "french": "gu", "audio": "assets/audio/a1/u02/part_gu.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/e_accent_aigu.mp3",
           "note": "An e with this mark sounds like \"ay\". When you spell a name, say the letter first, then its accent.",
           "exampleFrench": "Zoé : Z, O, E accent aigu.",
@@ -85,6 +92,13 @@
           "french": "Comment ça s'écrit ?",
           "english": "How is it spelled?",
           "pronunciation": "koh-mahn sah say-KREE",
+          "syllables": [
+            {"letters": "co(m)", "guide": "koh", "french": "co", "audio": "assets/audio/a1/u01/part_co.mp3"},
+            {"letters": "men(t)", "guide": "mahn", "french": "ment", "audio": "assets/audio/a1/u01/part_ment.mp3"},
+            {"letters": "ça", "guide": "sah", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "s'é", "guide": "say", "french": "ses", "audio": "assets/audio/a1/u02/part_ses.mp3"},
+            {"letters": "cri(t)", "guide": "KREE", "french": "cri", "audio": "assets/audio/a1/u02/part_cri.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3",
           "note": "To answer, start with ça s'écrit, then say the letters. The last t is silent.",
           "exampleFrench": "Awa ? Comment ça s'écrit ?",
@@ -97,6 +111,10 @@
           "french": "Prénom",
           "english": "First name",
           "pronunciation": "pray-NOHN",
+          "syllables": [
+            {"letters": "pré", "guide": "pray", "french": "pré", "audio": "assets/audio/a1/u02/part_pre.mp3"},
+            {"letters": "nom", "guide": "NOHN", "french": "nom", "audio": "assets/audio/a1/u02/part_nom.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/prenom.mp3",
           "note": "Nom on its own is usually the family name. Forms ask for both.",
           "exampleFrench": "Prénom : Fatou. Nom : Diop.",
@@ -122,6 +140,10 @@
           "french": "Facile",
           "english": "Easy",
           "pronunciation": "fa-SEEL",
+          "syllables": [
+            {"letters": "fa", "guide": "fa", "french": "fa", "audio": "assets/audio/a1/u01/part_fa.mp3"},
+            {"letters": "cil(e)", "guide": "SEEL", "french": "cil", "audio": "assets/audio/a1/u02/part_cil.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/facile.mp3",
           "note": "It stays the same for a man, a woman or a thing. The final e is silent.",
           "exampleFrench": "C'est facile !",
@@ -134,6 +156,11 @@
           "french": "Difficile",
           "english": "Difficult",
           "pronunciation": "dee-fee-SEEL",
+          "syllables": [
+            {"letters": "di(f)", "guide": "dee", "french": "dit", "audio": "assets/audio/a1/u02/part_dit.mp3"},
+            {"letters": "fi", "guide": "fee", "french": "fi", "audio": "assets/audio/a1/u02/part_fi.mp3"},
+            {"letters": "cil(e)", "guide": "SEEL", "french": "cil", "audio": "assets/audio/a1/u02/part_cil.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/difficile.mp3",
           "note": "The opposite of facile. Every i sounds like \"ee\".",
           "exampleFrench": "C'est difficile.",
@@ -1066,6 +1093,10 @@
           "french": "Zéro",
           "english": "Zero",
           "pronunciation": "zay-ROH",
+          "syllables": [
+            {"letters": "zé", "guide": "zay", "french": "zé", "audio": "assets/audio/a1/u02/part_ze.mp3"},
+            {"letters": "ro", "guide": "ROH", "french": "ro", "audio": "assets/audio/a1/u02/part_ro.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/zero.mp3",
           "note": "You need it for phone numbers. Many people say them two digits at a time, but one by one is fine too.",
           "exampleFrench": "Zéro, un, deux.",
@@ -1114,6 +1145,10 @@
           "french": "Quatorze",
           "english": "Fourteen",
           "pronunciation": "ka-TORZ",
+          "syllables": [
+            {"letters": "qua", "guide": "ka", "french": "cas", "audio": "assets/audio/a1/u02/part_cas.mp3"},
+            {"letters": "torz(e)", "guide": "TORZ", "french": "torze", "audio": "assets/audio/a1/u02/part_torze.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/quatorze.mp3",
           "note": "It starts like quatre, four.",
           "exampleFrench": "Treize, quatorze.",
@@ -1175,6 +1210,10 @@
           "english": "To count",
           "verb": "compter",
           "pronunciation": "kohn-TAY",
+          "syllables": [
+            {"letters": "com(p)", "guide": "kohn", "french": "qu'on", "audio": "assets/audio/a1/u02/part_quon.mp3"},
+            {"letters": "te(r)", "guide": "TAY", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/compter.mp3",
           "note": "Je compte is I count, tu comptes is you count. Both sound the same: kohnt.",
           "exampleFrench": "Je compte de un à dix.",
@@ -1823,6 +1862,11 @@
           "english": "I'm twenty (years old)",
           "verb": "avoir",
           "pronunciation": "zhay van TAHN",
+          "syllables": [
+            {"letters": "j'ai", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "vin(g)", "guide": "van", "french": "vingt", "audio": "assets/audio/a1/u02/part_vingt.mp3"},
+            {"letters": "t an(s)", "guide": "TAHN", "french": "temps", "audio": "assets/audio/a1/u02/part_temps.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/jai_vingt_ans.mp3",
           "note": "French has its age: \"I have twenty years\". Always say ans. If you are older than twenty, practice with a number you know: the bigger ones come in Unit 5.",
           "exampleFrench": "Je m'appelle Ada. J'ai vingt ans.",
@@ -1836,6 +1880,10 @@
           "english": "You have (to a friend)",
           "verb": "avoir",
           "pronunciation": "tew AH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "a(s)", "guide": "AH", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/tu_as.mp3",
           "note": "The s is silent. Friends often shorten it to t'as when they speak.",
           "exampleFrench": "Tu as dix-huit ans ?",
@@ -1849,6 +1897,12 @@
           "english": "How old are you? (to a friend)",
           "verb": "avoir",
           "pronunciation": "tew ah kel AZH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "a(s)", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "quel", "guide": "kel", "french": "quel", "audio": "assets/audio/a1/u02/part_quel.mp3"},
+            {"letters": "âg(e)", "guide": "AZH", "french": "âge", "audio": "assets/audio/a1/u02/part_age.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/tu_as_quel_age.mp3",
           "note": "Word for word: you have what age? The polite one is Vous avez quel âge ?",
           "exampleFrench": "J'ai seize ans. Tu as quel âge ?",
@@ -1862,6 +1916,10 @@
           "english": "He has",
           "verb": "avoir",
           "pronunciation": "eel AH",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "a", "guide": "AH", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/il_a.mp3",
           "note": "She has is elle a. The verb is the same.",
           "exampleFrench": "Il a dix ans.",
@@ -1875,6 +1933,11 @@
           "english": "We have",
           "verb": "avoir",
           "pronunciation": "noo za-VOHN",
+          "syllables": [
+            {"letters": "nou", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "s a", "guide": "za", "french": "za", "audio": "assets/audio/a1/u02/part_za.mp3"},
+            {"letters": "von(s)", "guide": "VOHN", "french": "vont", "audio": "assets/audio/a1/u02/part_vont.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/nous_avons.mp3",
           "note": "Before a vowel, the s of nous sounds like a z and joins the next word.",
           "exampleFrench": "Nous avons quinze ans.",
@@ -1888,6 +1951,11 @@
           "english": "You have (polite, or several people)",
           "verb": "avoir",
           "pronunciation": "voo za-VAY",
+          "syllables": [
+            {"letters": "vou", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "s a", "guide": "za", "french": "za", "audio": "assets/audio/a1/u02/part_za.mp3"},
+            {"letters": "ve(z)", "guide": "VAY", "french": "vé", "audio": "assets/audio/a1/u02/part_ve.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/vous_avez.mp3",
           "note": "Here too, the s of vous sounds like a z.",
           "exampleFrench": "Vous avez quel âge ?",
@@ -1901,6 +1969,10 @@
           "english": "They have",
           "verb": "avoir",
           "pronunciation": "eel ZOHN",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "s on(t)", "guide": "ZOHN", "french": "zon", "audio": "assets/audio/a1/u02/part_zon.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/ils_ont.mp3",
           "note": "Listen for the z: ils ont is \"they have\", and ils sont, with an s sound, is \"they are\". For only women, elles ont.",
           "exampleFrench": "Ils ont douze ans.",
@@ -1914,6 +1986,12 @@
           "english": "I have a question",
           "verb": "avoir",
           "pronunciation": "zhay ewn kess-TYOHN",
+          "syllables": [
+            {"letters": "j'ai", "guide": "zhay", "french": "j'ai", "audio": "assets/audio/a1/u02/part_jai.mp3"},
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "ques", "guide": "kess", "french": "caisse", "audio": "assets/audio/a1/u02/part_caisse.mp3"},
+            {"letters": "tion", "guide": "TYOHN", "french": "tyon", "audio": "assets/audio/a1/u02/part_tyon.mp3"}
+          ],
           "audio": "assets/audio/a1/u02/jai_une_question.mp3",
           "note": "Handy in any class. The qu is a k sound, and the t is a real t.",
           "exampleFrench": "Bonjour, j'ai une question.",

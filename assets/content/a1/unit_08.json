@@ -26,6 +26,12 @@
           "english": "How much does it cost?",
           "verb": "coûter",
           "pronunciation": "sah koot kohn-BYAN",
+          "syllables": [
+            {"letters": "ça", "guide": "sah", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "coût(e)", "guide": "koot", "french": "coûte", "audio": "assets/audio/a1/u06/part_coute.mp3"},
+            {"letters": "com", "guide": "kohn", "french": "qu'on", "audio": "assets/audio/a1/u02/part_quon.mp3"},
+            {"letters": "bien", "guide": "BYAN", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/ca_coute_combien.mp3",
           "note": "The verb is coûter. You also hear C'est combien ? They mean the same.",
           "exampleFrench": "Bonjour, ça coûte combien ?",
@@ -39,6 +45,10 @@
           "english": "It costs…",
           "verb": "coûter",
           "pronunciation": "sah KOOT",
+          "syllables": [
+            {"letters": "ça", "guide": "sah", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"},
+            {"letters": "coût(e)", "guide": "KOOT", "french": "coûte", "audio": "assets/audio/a1/u06/part_coute.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/ca_coute.mp3",
           "note": "Say the price right after it. The e at the end is silent.",
           "exampleFrench": "Ça coûte dix euros.",
@@ -51,6 +61,11 @@
           "french": "Un euro",
           "english": "A euro",
           "pronunciation": "uhn nuh-ROH",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "eu", "guide": "nuh", "french": "nœud", "audio": "assets/audio/a1/u08/part_noeud.mp3"},
+            {"letters": "ro", "guide": "ROH", "french": "ro", "audio": "assets/audio/a1/u02/part_ro.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/un_euro.mp3",
           "note": "Euros with a z sound before it: deux euros is duh zuh-ROH. For 2,50 € say deux euros cinquante.",
           "exampleFrench": "Un café, c'est deux euros.",
@@ -75,6 +90,10 @@
           "french": "Trop cher",
           "english": "Too expensive",
           "pronunciation": "troh SHEHR",
+          "syllables": [
+            {"letters": "tro(p)", "guide": "troh", "french": "trop", "audio": "assets/audio/a1/u08/part_trop.mp3"},
+            {"letters": "cher", "guide": "SHEHR", "french": "cher", "audio": "assets/audio/a1/u08/part_cher.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/trop_cher.mp3",
           "note": "Trop is \"too\" or \"too much\". The p is silent.",
           "exampleFrench": "C'est trop cher !",
@@ -87,6 +106,10 @@
           "french": "Pas cher",
           "english": "Cheap",
           "pronunciation": "pah SHEHR",
+          "syllables": [
+            {"letters": "pa(s)", "guide": "pah", "french": "pas", "audio": "assets/audio/a1/u01/part_pas.mp3"},
+            {"letters": "cher", "guide": "SHEHR", "french": "cher", "audio": "assets/audio/a1/u08/part_cher.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/pas_cher.mp3",
           "note": "French has no everyday word for \"cheap\". People say \"not expensive\".",
           "exampleFrench": "Ici, le riz n'est pas cher.",
@@ -99,6 +122,10 @@
           "french": "Gratuit",
           "english": "Free (costs nothing)",
           "pronunciation": "gra-TWEE",
+          "syllables": [
+            {"letters": "gra", "guide": "gra", "french": "gras", "audio": "assets/audio/a1/u08/part_gras.mp3"},
+            {"letters": "tui(t)", "guide": "TWEE", "french": "tuit", "audio": "assets/audio/a1/u08/part_tuit.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/gratuit.mp3",
           "note": "For things. A person who isn't busy is libre. The t is silent, but you hear it in gratuite.",
           "exampleFrench": "Le pain est gratuit.",
@@ -112,6 +139,10 @@
           "english": "I pay",
           "verb": "payer",
           "pronunciation": "zhuh PEH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "pai(e)", "guide": "PEH", "french": "paix", "audio": "assets/audio/a1/u08/part_paix.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/je_paie.mp3",
           "note": "The verb is payer. With vous, the y stays: vous payez.",
           "exampleFrench": "Je paie le café.",
@@ -124,6 +155,10 @@
           "french": "Par carte",
           "english": "By card",
           "pronunciation": "par KART",
+          "syllables": [
+            {"letters": "par", "guide": "par", "french": "par", "audio": "assets/audio/a1/u03/part_par.mp3"},
+            {"letters": "cart(e)", "guide": "KART", "french": "carte", "audio": "assets/audio/a1/u07/part_carte.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/par_carte.mp3",
           "note": "You know la carte from the restaurant. It is also a bank card.",
           "exampleFrench": "Je paie par carte.",
@@ -663,6 +698,10 @@
           "english": "I buy",
           "verb": "acheter",
           "pronunciation": "zha-SHET",
+          "syllables": [
+            {"letters": "j'a", "guide": "zha", "french": "ja", "audio": "assets/audio/a1/u03/part_ja.mp3"},
+            {"letters": "chèt(e)", "guide": "SHET", "french": "chette", "audio": "assets/audio/a1/u08/part_chette.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/jachete.mp3",
           "note": "The verb is acheter. The accent comes and goes: j'achète, but vous achetez.",
           "exampleFrench": "J'achète du pain.",
@@ -675,6 +714,11 @@
           "french": "Le marché",
           "english": "The market",
           "pronunciation": "luh mar-SHAY",
+          "syllables": [
+            {"letters": "le", "guide": "luh", "french": "le", "audio": "assets/audio/a1/u03/part_le.mp3"},
+            {"letters": "mar", "guide": "mar", "french": "mare", "audio": "assets/audio/a1/u08/part_mare.mp3"},
+            {"letters": "ché", "guide": "SHAY", "french": "chez", "audio": "assets/audio/a1/u08/part_chez.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/le_marche.mp3",
           "note": "To the market is au marché. Pas cher and bon marché both mean \"cheap\".",
           "exampleFrench": "Je vais au marché.",
@@ -687,6 +731,12 @@
           "french": "Un kilo de…",
           "english": "A kilo of…",
           "pronunciation": "uhn kee-LOH duh",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "ki", "guide": "kee", "french": "qui", "audio": "assets/audio/a1/u04/part_qui.mp3"},
+            {"letters": "lo", "guide": "LOH", "french": "l'eau", "audio": "assets/audio/a1/u07/part_leau.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/un_kilo_de.mp3",
           "note": "After an amount, \"of\" is always de: un kilo de riz. Half a kilo is un demi-kilo.",
           "exampleFrench": "Un kilo de riz, s'il vous plaît.",
@@ -699,6 +749,11 @@
           "french": "Combien de… ?",
           "english": "How many… ? / How much… ?",
           "pronunciation": "kohn-BYAN duh",
+          "syllables": [
+            {"letters": "com", "guide": "kohn", "french": "qu'on", "audio": "assets/audio/a1/u02/part_quon.mp3"},
+            {"letters": "bien", "guide": "BYAN", "french": "bien", "audio": "assets/audio/a1/u01/part_bien.mp3"},
+            {"letters": "de", "guide": "duh", "french": "de", "audio": "assets/audio/a1/u01/part_de.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/combien_de.mp3",
           "note": "The same words for \"how many\" and \"how much\". Before a vowel, de becomes d'.",
           "exampleFrench": "Vous voulez combien de kilos ?",
@@ -711,6 +766,11 @@
           "french": "Des tomates",
           "english": "Some tomatoes",
           "pronunciation": "day toh-MAT",
+          "syllables": [
+            {"letters": "de(s)", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "to", "guide": "toh", "french": "tôt", "audio": "assets/audio/a1/u01/part_tot.mp3"},
+            {"letters": "mat(es)", "guide": "MAT", "french": "mate", "audio": "assets/audio/a1/u08/part_mate.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/des_tomates.mp3",
           "note": "One is une tomate. The s and the e are silent.",
           "exampleFrench": "Je voudrais des tomates.",
@@ -723,6 +783,11 @@
           "french": "Des bananes",
           "english": "Some bananas",
           "pronunciation": "day ba-NAN",
+          "syllables": [
+            {"letters": "de(s)", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "ba", "guide": "ba", "french": "bas", "audio": "assets/audio/a1/u04/part_bas.mp3"},
+            {"letters": "nan(es)", "guide": "NAN", "french": "nane", "audio": "assets/audio/a1/u08/part_nane.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/des_bananes.mp3",
           "note": "One is une banane.",
           "exampleFrench": "J'achète des bananes au marché.",
@@ -735,6 +800,10 @@
           "french": "Des œufs",
           "english": "Some eggs",
           "pronunciation": "day ZUH",
+          "syllables": [
+            {"letters": "de", "guide": "day", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"},
+            {"letters": "s œu(fs)", "guide": "ZUH", "french": "zeu", "audio": "assets/audio/a1/u08/part_zeu.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/des_oeufs.mp3",
           "note": "A strange one: un œuf ends with an f sound, but in des œufs the f and the s are both silent.",
           "exampleFrench": "Six œufs, s'il vous plaît.",
@@ -747,6 +816,11 @@
           "french": "Du poisson",
           "english": "Some fish",
           "pronunciation": "dew pwah-SOHN",
+          "syllables": [
+            {"letters": "du", "guide": "dew", "french": "du", "audio": "assets/audio/a1/u05/part_du.mp3"},
+            {"letters": "poi(s)", "guide": "pwah", "french": "pois", "audio": "assets/audio/a1/u08/part_pois.mp3"},
+            {"letters": "son", "guide": "SOHN", "french": "son", "audio": "assets/audio/a1/u01/part_son.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/du_poisson.mp3",
           "note": "Two s's sound like ss. With only one, poison is poison!",
           "exampleFrench": "Le vendredi, je mange du poisson.",
@@ -771,6 +845,12 @@
           "french": "Et avec ça ?",
           "english": "Anything else?",
           "pronunciation": "ay ah-vek SAH",
+          "syllables": [
+            {"letters": "e(t)", "guide": "ay", "french": "et", "audio": "assets/audio/a1/u01/part_et.mp3"},
+            {"letters": "a", "guide": "ah", "french": "à", "audio": "assets/audio/a1/u01/part_a.mp3"},
+            {"letters": "vec", "guide": "vek", "french": "vec", "audio": "assets/audio/a1/u03/part_vec.mp3"},
+            {"letters": "ça", "guide": "SAH", "french": "ça", "audio": "assets/audio/a1/u01/part_ca.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/et_avec_ca.mp3",
           "note": "What a seller asks after each thing. Answer with one more thing, or c'est tout.",
           "exampleFrench": "Et avec ça ? — C'est tout, merci.",
@@ -1296,6 +1376,10 @@
           "english": "I can / Can I…?",
           "verb": "pouvoir",
           "pronunciation": "zhuh PUH",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "peu(x)", "guide": "PUH", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/je_peux.mp3",
           "note": "The verb is pouvoir. Put another verb after it, in its dictionary form: je peux payer.",
           "exampleFrench": "Je peux payer ici ?",
@@ -1309,6 +1393,10 @@
           "english": "You can (to a friend)",
           "verb": "pouvoir",
           "pronunciation": "tew PUH",
+          "syllables": [
+            {"letters": "tu", "guide": "tew", "french": "tu", "audio": "assets/audio/a1/u01/part_tu.mp3"},
+            {"letters": "peu(x)", "guide": "PUH", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/tu_peux.mp3",
           "note": "It sounds just like je peux. The x is silent.",
           "exampleFrench": "Tu peux regarder.",
@@ -1322,6 +1410,10 @@
           "english": "He can",
           "verb": "pouvoir",
           "pronunciation": "eel PUH",
+          "syllables": [
+            {"letters": "il", "guide": "eel", "french": "il", "audio": "assets/audio/a1/u01/part_il.mp3"},
+            {"letters": "peu(t)", "guide": "PUH", "french": "peu", "audio": "assets/audio/a1/u03/part_peu.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/il_peut.mp3",
           "note": "The same sound again, with a silent t. They can is ils peuvent, and there you hear a v.",
           "exampleFrench": "Il peut payer par carte.",
@@ -1335,6 +1427,11 @@
           "english": "You can (polite, or several people)",
           "verb": "pouvoir",
           "pronunciation": "voo poo-VAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "pou", "guide": "poo", "french": "pou", "audio": "assets/audio/a1/u07/part_pou.mp3"},
+            {"letters": "ve(z)", "guide": "VAY", "french": "vé", "audio": "assets/audio/a1/u02/part_ve.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/vous_pouvez.mp3",
           "note": "The same pattern as vouloir: vous voulez, vous pouvez.",
           "exampleFrench": "Vous pouvez répéter ?",
@@ -1348,6 +1445,13 @@
           "english": "Can you help me?",
           "verb": "aider",
           "pronunciation": "voo poo-vay meh-DAY",
+          "syllables": [
+            {"letters": "vou(s)", "guide": "voo", "french": "vous", "audio": "assets/audio/a1/u01/part_vous.mp3"},
+            {"letters": "pou", "guide": "poo", "french": "pou", "audio": "assets/audio/a1/u07/part_pou.mp3"},
+            {"letters": "ve(z)", "guide": "vay", "french": "vé", "audio": "assets/audio/a1/u02/part_ve.mp3"},
+            {"letters": "m'ai", "guide": "meh", "french": "mais", "audio": "assets/audio/a1/u06/part_mais.mp3"},
+            {"letters": "de(r)", "guide": "DAY", "french": "des", "audio": "assets/audio/a1/u01/part_des.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/vous_pouvez_maider.mp3",
           "note": "Aider is \"to help\", and m' is \"me\". To a friend: Tu peux m'aider ?",
           "exampleFrench": "Bonjour, vous pouvez m'aider ?",
@@ -1360,6 +1464,12 @@
           "french": "Un magasin",
           "english": "A shop",
           "pronunciation": "uhn ma-ga-ZAN",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "ga", "guide": "ga", "french": "gars", "audio": "assets/audio/a1/u03/part_gars.mp3"},
+            {"letters": "sin", "guide": "ZAN", "french": "zin", "audio": "assets/audio/a1/u08/part_zin.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/un_magasin.mp3",
           "note": "It looks like \"magazine\", but it is always a shop.",
           "exampleFrench": "Le magasin est grand.",
@@ -1372,6 +1482,10 @@
           "french": "Ouvert",
           "english": "Open",
           "pronunciation": "oo-VEHR",
+          "syllables": [
+            {"letters": "ou", "guide": "oo", "french": "où", "audio": "assets/audio/a1/u03/part_ou.mp3"},
+            {"letters": "ver(t)", "guide": "VEHR", "french": "vert", "audio": "assets/audio/a1/u05/part_vert.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/ouvert.mp3",
           "note": "The t is silent. With a feminine word, ouverte: there you hear it.",
           "exampleFrench": "Le magasin est ouvert.",
@@ -1384,6 +1498,10 @@
           "french": "Fermé",
           "english": "Closed",
           "pronunciation": "fehr-MAY",
+          "syllables": [
+            {"letters": "fer", "guide": "fehr", "french": "fer", "audio": "assets/audio/a1/u08/part_fer.mp3"},
+            {"letters": "mé", "guide": "MAY", "french": "mes", "audio": "assets/audio/a1/u03/part_mes.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/ferme.mp3",
           "note": "With a feminine word, fermée. It sounds the same.",
           "exampleFrench": "Le dimanche, c'est fermé.",
@@ -1396,6 +1514,10 @@
           "french": "Un sac",
           "english": "A bag",
           "pronunciation": "uhn SAK",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "sac", "guide": "SAK", "french": "sac", "audio": "assets/audio/a1/u08/part_sac.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/un_sac.mp3",
           "note": "Any kind of bag. You do hear the c.",
           "exampleFrench": "Vous voulez un sac ?",
@@ -1408,6 +1530,10 @@
           "french": "La caisse",
           "english": "The till / The checkout",
           "pronunciation": "la KESS",
+          "syllables": [
+            {"letters": "la", "guide": "la", "french": "la", "audio": "assets/audio/a1/u04/part_la.mp3"},
+            {"letters": "caiss(e)", "guide": "KESS", "french": "caisse", "audio": "assets/audio/a1/u02/part_caisse.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/la_caisse.mp3",
           "note": "Where you pay. In a supermarket you see it on a sign.",
           "exampleFrench": "Vous payez à la caisse.",
@@ -1946,6 +2072,11 @@
           "english": "I prefer",
           "verb": "préférer",
           "pronunciation": "zhuh pray-FEHR",
+          "syllables": [
+            {"letters": "je", "guide": "zhuh", "french": "je", "audio": "assets/audio/a1/u01/part_je.mp3"},
+            {"letters": "pré", "guide": "pray", "french": "pré", "audio": "assets/audio/a1/u02/part_pre.mp3"},
+            {"letters": "fèr(e)", "guide": "FEHR", "french": "fer", "audio": "assets/audio/a1/u08/part_fer.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/je_prefere.mp3",
           "note": "The verb is préférer. Use it to choose between two things.",
           "exampleFrench": "Je préfère le thé.",
@@ -1958,6 +2089,11 @@
           "french": "Une couleur",
           "english": "A colour",
           "pronunciation": "ewn koo-LUHR",
+          "syllables": [
+            {"letters": "un(e)", "guide": "ewn", "french": "une", "audio": "assets/audio/a1/u02/part_une.mp3"},
+            {"letters": "cou", "guide": "koo", "french": "cou", "audio": "assets/audio/a1/u04/part_cou.mp3"},
+            {"letters": "leur", "guide": "LUHR", "french": "leur", "audio": "assets/audio/a1/u08/part_leur.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/une_couleur.mp3",
           "note": "Colours go after the noun: un sac bleu.",
           "exampleFrench": "J'aime cette couleur.",
@@ -2018,6 +2154,10 @@
           "french": "Nouveau",
           "english": "New",
           "pronunciation": "noo-VOH",
+          "syllables": [
+            {"letters": "nou", "guide": "noo", "french": "nous", "audio": "assets/audio/a1/u01/part_nous.mp3"},
+            {"letters": "veau", "guide": "VOH", "french": "veau", "audio": "assets/audio/a1/u08/part_veau.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/nouveau.mp3",
           "note": "It goes before the noun: un nouveau sac. With a feminine word, nouvelle: une nouvelle photo.",
           "exampleFrench": "J'ai un nouveau travail.",
@@ -2030,6 +2170,12 @@
           "french": "Un téléphone",
           "english": "A phone",
           "pronunciation": "uhn tay-lay-FUN",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "té", "guide": "tay", "french": "thé", "audio": "assets/audio/a1/u01/part_the.mp3"},
+            {"letters": "lé", "guide": "lay", "french": "les", "audio": "assets/audio/a1/u01/part_les.mp3"},
+            {"letters": "phon(e)", "guide": "FUN", "french": "phone", "audio": "assets/audio/a1/u08/part_phone.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/un_telephone.mp3",
           "note": "Un portable is a mobile. It is casual and very common.",
           "exampleFrench": "Il cherche un téléphone.",
@@ -2042,6 +2188,11 @@
           "french": "Un cadeau",
           "english": "A gift",
           "pronunciation": "uhn ka-DOH",
+          "syllables": [
+            {"letters": "un", "guide": "uhn", "french": "un", "audio": "assets/audio/a1/u03/part_un.mp3"},
+            {"letters": "ca", "guide": "ka", "french": "cas", "audio": "assets/audio/a1/u02/part_cas.mp3"},
+            {"letters": "deau", "guide": "DOH", "french": "dos", "audio": "assets/audio/a1/u07/part_dos.mp3"}
+          ],
           "audio": "assets/audio/a1/u08/un_cadeau.mp3",
           "note": "The plural is des cadeaux, with a silent x.",
           "exampleFrench": "C'est un cadeau pour ma mère.",

@@ -8,6 +8,7 @@ import '../../../core/widgets/motion/card_deck.dart';
 import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/stage_and_panel.dart';
 import '../../../data/models/models.dart';
+import '../break_down/break_down_button.dart';
 import 'word_face.dart';
 
 /// Meeting a word: big and out loud on the top card of a deck, its meaning and
@@ -44,6 +45,7 @@ class WordCard extends StatelessWidget {
             word: item.french,
             guide: item.pronunciation,
             sound: FrenchSound(item.french, asset: item.audio),
+            action: item.syllables.isEmpty ? null : BreakDownButton(item),
           ),
         ),
       ],

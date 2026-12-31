@@ -14,6 +14,7 @@ class WordFace extends StatelessWidget {
     required this.word,
     required this.sound,
     this.guide,
+    this.action,
   });
 
   /// What it is, such as "New word · 1 of 9".
@@ -23,6 +24,9 @@ class WordFace extends StatelessWidget {
   /// A line under it: how it sounds, or where it is heard.
   final String? guide;
   final FrenchSound sound;
+
+  /// Something more to do with the word, under "Slower".
+  final Widget? action;
 
   @override
   Widget build(BuildContext context) {
@@ -59,6 +63,8 @@ class WordFace extends StatelessWidget {
                 locale: const Locale('fr', 'FR'),
               ),
               style: AppText.bigWord,
+              // Or it is measured as if it broke, and pushes the panel down.
+              softWrap: false,
             ),
           ),
           if (guide case final guide?)
@@ -75,6 +81,10 @@ class WordFace extends StatelessWidget {
             sound: sound.copyWith(slow: true),
             icon: AppIcons.slower,
           ),
+          if (action case final action?) ...[
+            const SizedBox(height: AppSpace.xs),
+            action,
+          ],
         ],
       ),
     );

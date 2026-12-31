@@ -14,6 +14,7 @@ import '../../core/widgets/word_chip.dart';
 import 'account_demo.dart';
 import 'answer_pieces_demo.dart';
 import 'choice_demo.dart';
+import 'break_down_demo.dart';
 import 'card_deck_demo.dart';
 import 'finish_pieces_demo.dart';
 import 'lesson_pieces_demo.dart';
@@ -212,6 +213,10 @@ class ComponentsScreen extends HookWidget {
               Text('Lesson pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const LessonPiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Break it down', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const BreakDownDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Sound stops', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

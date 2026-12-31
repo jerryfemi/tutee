@@ -46,6 +46,25 @@ void main() {
   });
 }
 
+/// A word can be heard part by part (see Syllable).
+void _parts(LessonItem item) {
+  final parts = item.syllables;
+  if (parts.isEmpty) return;
+  // More don't fit beside each other on a phone.
+  expect(parts.length, inInclusiveRange(2, 5), reason: item.id);
+  final letters = RegExp(r'[^\p{L}]', unicode: true);
+  expect(
+    parts.map((part) => part.text).join().replaceAll(letters, '').toLowerCase(),
+    item.french.replaceAll(letters, '').toLowerCase(),
+    reason: item.id,
+  );
+  expect(
+    parts.map((part) => part.guide),
+    item.pronunciation!.split(RegExp(r'[-\s,…]+')).where((g) => g.isNotEmpty),
+    reason: item.id,
+  );
+}
+
 /// What holds for a lesson with new words, a review and a sound stop.
 void _everyLesson(Lesson lesson, {required Set<String> taught}) {
   final drills = lesson.exercises;
@@ -54,6 +73,10 @@ void _everyLesson(Lesson lesson, {required Set<String> taught}) {
 
   test('has $fewest-$most exercises', () {
     expect(drills.length, inInclusiveRange(fewest, most));
+  });
+
+  test('the parts of a word add up to the word', () {
+    lesson.items.forEach(_parts);
   });
 
   test('its $phases phases cover every exercise', () {
@@ -259,6 +282,9 @@ Iterable<(String, String)> _recordings(Unit unit) sync* {
   for (final lesson in unit.lessons) {
     for (final item in lesson.items) {
       if (item.audio case final audio?) yield (audio, item.french);
+      for (final part in item.syllables) {
+        if (part.audio case final audio?) yield (audio, part.french);
+      }
     }
     for (final e in lesson.exercises) {
       if (e is WordCardExercise) continue;
