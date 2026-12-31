@@ -38,98 +38,12 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
 
 jobs:
-  units:
-    if: github.ref != 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      units: ${{ steps.read.outputs.units }}
-      parts: ${{ steps.read.outputs.parts }}
-      options: ${{ steps.read.outputs.options }}
-    steps:
-      - uses: actions/checkout@v7
-      - id: read
-        env:
-          UNITS: ${{ inputs.units }}
-          PARTS: ${{ inputs.parts }}
-          OPTIONS: ${{ inputs.options }}
-        run: |
-          if [ -z "$UNITS" ]; then
-            UNITS=$(sed -n 1p tool/voice/to_record.txt)
-            PARTS=$(sed -n 2p tool/voice/to_record.txt)
-            OPTIONS=$(sed -n 3p tool/voice/to_record.txt)
-          fi
-          # Only what a unit and an option can look like goes any further.
-          [[ "$UNITS" =~ ^[a-z0-9\ -]+$ ]]
-          [[ "$PARTS" =~ ^[1-9][0-9]?$ ]]
-          [[ "$OPTIONS" =~ ^[a-z0-9\ =,._-]*$ ]]
-          echo "units=$(jq -cn --arg u "$UNITS" '$u | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
-          echo "parts=$(jq -cn --argjson n "$PARTS" '[range(1; $n + 1) | "\(.)/\($n)"]')" >> "$GITHUB_OUTPUT"
-          echo "options=$OPTIONS" >> "$GITHUB_OUTPUT"
-
-  record:
-    needs: units
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      matrix:
-        unit: ${{ fromJSON(needs.units.outputs.units) }}
-        part: ${{ fromJSON(needs.units.outputs.parts) }}
-    env:
-      UNIT: ${{ matrix.unit }}
-      PART: ${{ matrix.part }}
-      OPTIONS: ${{ needs.units.outputs.options }}
-    steps:
-      - uses: actions/checkout@v7
-
-      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
-        with:
-          channel: stable
-          flutter-version: 3.47.2
-          cache: true
-
-      - run: flutter pub get --enforce-lockfile
-
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: pipx install uv
-
-      # The voice model is 4 GB, so it is kept for the next run.
-      - uses: actions/cache@v6
-        with:
-          path: ~/.cache/huggingface
-          key: kyutai-tts-1.6b-1
-
-      - name: Record
-        run: |
-          set -o pipefail
-          dart run tool/voice/record_best.dart "$UNIT" --part="$PART" $OPTIONS | tee -a "$GITHUB_STEP_SUMMARY"
-
-      # The mouth times of a unit are one file, so they are made at the end.
-      - name: Pack the recordings
-        id: pack
-        run: |
-          mkdir -p build
-          git add -A assets/audio
-          git diff --cached --name-only -- '*.mp3' > build/changed.txt
-          name="$UNIT-${PART%/*}"
-          tar -cf "build/$name.tar" -T build/changed.txt
-          echo "name=$name" >> "$GITHUB_OUTPUT"
-
-      - uses: actions/upload-artifact@v7
-        with:
-          name: voice-${{ steps.pack.outputs.name }}
-          path: build/${{ steps.pack.outputs.name }}.tar
-          retention-days: 14
-
   save:
-    needs: record
-    # Also when one unit failed: the others are worth keeping.
-    if: ${{ !cancelled() && needs.record.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write # to save the recordings on this branch
+      actions: read # to read the recordings of the other run
     steps:
       - uses: actions/checkout@v7
         with:
@@ -144,6 +58,8 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           pattern: voice-*
+          run-id: 52941979867
+          github-token: ${{ github.token }}
           path: ${{ runner.temp }}/voice
           merge-multiple: true
       - name: Save each unit in a commit of its own
