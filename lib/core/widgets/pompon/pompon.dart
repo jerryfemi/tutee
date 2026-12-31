@@ -22,6 +22,8 @@ class Pompon extends StatefulWidget {
     this.controller,
     this.reaction = PomponReaction.none,
     this.size = 240,
+    this.hideWhileLoading = false,
+    this.onReady,
   });
 
   static const asset = 'assets/rive/pompon.riv';
@@ -36,6 +38,12 @@ class Pompon extends StatefulWidget {
   /// For a Pompon without a [controller]; with one, the controller decides.
   final PomponReaction reaction;
   final double size;
+
+  /// Leaves his place empty until he is there, instead of showing a circle.
+  final bool hideWhileLoading;
+
+  /// Called once he is there, or can't be loaded.
+  final VoidCallback? onReady;
 
   @override
   State<Pompon> createState() => _PomponState();
@@ -85,9 +93,12 @@ class _PomponState extends State<Pompon> {
         );
       }
       _sync();
+      widget.onReady?.call();
     } catch (e) {
       debugPrint('Pompon failed to load: $e');
-      if (mounted) setState(() => _failed = true);
+      if (!mounted) return;
+      setState(() => _failed = true);
+      widget.onReady?.call();
     }
   }
 
@@ -139,6 +150,8 @@ class _PomponState extends State<Pompon> {
                 ),
               ),
             )
+          : widget.hideWhileLoading && !_failed
+          ? null
           : _Placeholder(failed: _failed),
     );
   }

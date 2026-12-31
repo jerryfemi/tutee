@@ -5,6 +5,8 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../../app/theme.dart';
 import 'pompon.dart';
+import 'pompon_landing.dart';
+import 'standing_pompon.dart';
 
 /// Pompon standing inside his soft rings. The rings are the status:
 ///
@@ -28,8 +30,9 @@ class PomponOrb extends HookWidget {
     final state = controller.state;
 
     // Grows then shrinks back: half the loop each way.
-    final breathe =
-        useAnimationController(duration: AppMotion.listeningBreathe ~/ 2);
+    final breathe = useAnimationController(
+      duration: AppMotion.listeningBreathe ~/ 2,
+    );
     final spin = useAnimationController(duration: AppMotion.thinkingRotate);
 
     useEffect(() {
@@ -90,10 +93,7 @@ class PomponOrb extends HookWidget {
                 // Inner ring
                 Transform.scale(
                   scale: 1 + (scale - 1) * 0.6,
-                  child: _Ring(
-                    size: size * 0.84,
-                    color: AppColors.primarySoft,
-                  ),
+                  child: _Ring(size: size * 0.84, color: AppColors.primarySoft),
                 ),
                 // Thinking: dashed ring turning
                 if (state == PomponState.thinking)
@@ -109,7 +109,10 @@ class PomponOrb extends HookWidget {
             );
           },
           child: ExcludeSemantics(
-            child: Pompon(controller: controller, size: size * 0.78),
+            child: PomponLanding(
+              figure: StandingPompon.figureIn,
+              child: Pompon(controller: controller, size: size * 0.78),
+            ),
           ),
         ),
       ),
