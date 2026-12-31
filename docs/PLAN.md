@@ -426,7 +426,6 @@ Proves the lesson format before writing 50 more units in it.
 - [x] Opening screen: Pompon runs in with "tutee", lands on it and hops off to Home. The phone's launch screen is the same blue
 - [ ] Store screenshots, descriptions
 - [ ] Measure the real store download on Android and iPhone against the 100 MB target
-- [ ] App icons, splash screen, store screenshots, descriptions
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
