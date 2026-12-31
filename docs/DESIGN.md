@@ -87,7 +87,7 @@ Pompon in a French sailor cap, whose red ball is a "pompon", on soft blue `#C9D5
 - Nothing shows for the first 300 ms, so quick loads don't flicker.
 - A short French line, one plain sentence in English, and at most one button.
 - Never show a technical error to a learner. It goes to the console.
-- **Waiting for a download** has its own full screens in `features/waiting`: a new level (blue, Pompon hops along the road as far as the download is), a unit (his orb's ring fills up), no internet, and waiting for Wi-Fi. The last two have one button and one quiet link. They show real progress, never a pretend one.
+- **Waiting for a download** has its own full screens in `features/waiting`: a new level (blue, Pompon hops along the road as far as the download is), a unit (his orb's ring fills up), no internet, and waiting for Wi-Fi. The last two have one button and one quiet link. They show real progress, never a pretend one. `UnitAudioGate` picks the right one.
 
 ## Keyboard focus
 - A 3px ink-blue ring, 2px outside the control, only when the keyboard is in use.
