@@ -22,6 +22,7 @@ class Pompon extends StatefulWidget {
     this.controller,
     this.reaction = PomponReaction.none,
     this.size = 240,
+    this.hideWhileLoading = false,
   });
 
   static const asset = 'assets/rive/pompon.riv';
@@ -36,6 +37,9 @@ class Pompon extends StatefulWidget {
   /// For a Pompon without a [controller]; with one, the controller decides.
   final PomponReaction reaction;
   final double size;
+
+  /// Leaves his place empty until he is there, instead of showing a circle.
+  final bool hideWhileLoading;
 
   @override
   State<Pompon> createState() => _PomponState();
@@ -139,6 +143,8 @@ class _PomponState extends State<Pompon> {
                 ),
               ),
             )
+          : widget.hideWhileLoading && !_failed
+          ? null
           : _Placeholder(failed: _failed),
     );
   }
