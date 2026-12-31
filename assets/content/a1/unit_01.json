@@ -2547,5 +2547,28 @@
       "À bientôt"
     ],
     "maxTurns": 6
-  }
+  },
+  "answers": [
+    {"french":"Merci, au revoir !","audio":"assets/audio/a1/u01/merci_au_revoir.mp3"},
+    {"french":"Bonsoir, madame.","audio":"assets/audio/a1/u01/bonsoir_madame.mp3"},
+    {"french":"Toi","audio":"assets/audio/a1/u01/toi.mp3"},
+    {"french":"Bonsoir, comment vous appelez-vous ?","audio":"assets/audio/a1/u01/bonsoir_comment_vous_appelez_vous.mp3"},
+    {"french":"Je m'appelle Fatou. Et toi ?","audio":"assets/audio/a1/u01/je_mappelle_fatou_et_toi.mp3"},
+    {"french":"Moi, c'est Kofi. Et vous ?","audio":"assets/audio/a1/u01/moi_cest_kofi_et_vous.mp3"},
+    {"french":"Désolé, monsieur.","audio":"assets/audio/a1/u01/desole_monsieur.mp3"},
+    {"french":"Salut ! Ça va bien, et toi ?","audio":"assets/audio/a1/u01/salut_ca_va_bien_et_toi.mp3"},
+    {"french":"sommes","audio":"assets/audio/a1/u01/sommes.mp3"},
+    {"french":"Bonsoir, vous êtes de Paris ?","audio":"assets/audio/a1/u01/bonsoir_vous_etes_de_paris.mp3"},
+    {"french":"Elle est de Dakar.","audio":"assets/audio/a1/u01/elle_est_de_dakar.mp3"},
+    {"french":"Elles sont étudiantes, et toi ?","audio":"assets/audio/a1/u01/elles_sont_etudiantes_et_toi.mp3"},
+    {"french":"Tu es étudiant ?","audio":"assets/audio/a1/u01/tu_es_etudiant.mp3"},
+    {"french":"Il est de Lagos.","audio":"assets/audio/a1/u01/il_est_de_lagos.mp3"},
+    {"french":"Salut ! Je m'appelle Ada. Et toi ?","audio":"assets/audio/a1/u01/salut_je_mappelle_ada_et_toi_2.mp3"},
+    {"french":"Enchanté, monsieur.","audio":"assets/audio/a1/u01/enchante_monsieur.mp3"},
+    {"french":"Pas très bien. Je suis fatigué.","audio":"assets/audio/a1/u01/pas_tres_bien_je_suis_fatigue.mp3"},
+    {"french":"Pas mal, merci. Et toi ?","audio":"assets/audio/a1/u01/pas_mal_merci_et_toi.mp3"},
+    {"french":"êtes","audio":"assets/audio/a1/u01/etes.mp3"},
+    {"french":"Il est étudiant et elle est de Montréal.","audio":"assets/audio/a1/u01/il_est_etudiant_et_elle_est_de_montreal.mp3"},
+    {"french":"Je suis de Lagos. Et toi ?","audio":"assets/audio/a1/u01/je_suis_de_lagos_et_toi.mp3"}
+  ]
 }
