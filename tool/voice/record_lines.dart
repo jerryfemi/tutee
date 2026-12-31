@@ -3,7 +3,7 @@
 //   dart run tool/voice/record_lines.dart a1-u01-l1
 //
 // Lines that already have a file are skipped, so it can be run again after
-// adding lines.
+// adding lines. For a whole unit, record_best.dart checks the clips too.
 //
 //   app             instead of a lesson: the lines in AppLines
 //   --again         record every line again, after changing PomponVoice
@@ -17,12 +17,10 @@
 // Needs ffmpeg, uv and about 10 GB of memory. The first run downloads the
 // voice. A lesson takes about a minute without a graphics card.
 
-import 'dart:convert';
 import 'dart:io';
 
-import 'package:tutee/core/services/app_lines.dart';
-
 import 'kyutai_voice.dart';
+import 'lines_of.dart';
 import 'mouth_file.dart';
 import 'pompon_voice.dart';
 import 'save_mp3.dart';
@@ -42,7 +40,7 @@ Future<void> main(List<String> args) async {
   }
 
   final lines = [
-    for (final line in _linesOf(lessonId))
+    for (final line in linesOf(lessonId))
       SpokenLine(french: line.french, path: _pathIn(out, line.path)),
   ];
   final waiting = args.contains('--again')
@@ -70,22 +68,6 @@ String? _option(List<String> args, String name) => args
 
 String _pathIn(String? folder, String path) =>
     folder == null ? path : '$folder/${path.split('/').last}';
-
-/// The lines of a lesson, or with `app` the ones outside the lessons.
-List<SpokenLine> _linesOf(String id) => id == 'app'
-    ? [
-        for (final line in AppLines.all)
-          SpokenLine(french: line.french, path: line.audio),
-      ]
-    : spokenLinesIn(_lesson(id));
-
-/// The lesson `a1-u01-l1` is in assets/content/a1/unit_01.json.
-Object? _lesson(String id) {
-  final [level, unit, _] = id.split('-');
-  final file = File('assets/content/$level/unit_${unit.substring(1)}.json');
-  final json = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
-  return (json['lessons'] as List).firstWhere((lesson) => lesson['id'] == id);
-}
 
 void _stop(String message) {
   stderr.writeln(message);

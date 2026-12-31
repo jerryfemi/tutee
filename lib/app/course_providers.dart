@@ -41,11 +41,13 @@ Future<Map<String, LessonItem>> lessonItems(Ref ref) async => {
     for (final item in unit.allItems) item.id: item,
 };
 
-/// Pompon's recording of each word taught, by its French.
+/// Pompon's recording of each word taught and of its example, by the French.
 @riverpod
 Future<Map<String, String>> wordRecordings(Ref ref) async => {
-  for (final item in (await ref.watch(lessonItemsProvider.future)).values)
+  for (final item in (await ref.watch(lessonItemsProvider.future)).values) ...{
     item.french: ?item.audio,
+    ?item.exampleFrench: ?item.exampleAudio,
+  },
 };
 
 /// Null when every written lesson is done.

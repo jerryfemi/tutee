@@ -28,6 +28,7 @@
           "audio": "assets/audio/a1/u01/bonjour.mp3",
           "note": "The standard greeting, used all day until evening. Always safe. The n is not a full n: let the sound come through your nose.",
           "exampleFrench": "Bonjour, madame.",
+          "exampleAudio": "assets/audio/a1/u01/bonjour_madame.mp3",
           "exampleEnglish": "Hello, ma'am."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/a1/u01/salut.mp3",
           "note": "Informal: for friends and people your age. It also means bye. The t is silent.",
           "exampleFrench": "Salut, Awa !",
+          "exampleAudio": "assets/audio/a1/u01/salut_awa.mp3",
           "exampleEnglish": "Hi, Awa!"
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/a1/u01/bonsoir.mp3",
           "note": "Replaces bonjour from about 6 p.m. You can say it when you arrive and when you leave.",
           "exampleFrench": "Bonsoir, monsieur.",
+          "exampleAudio": "assets/audio/a1/u01/bonsoir_monsieur.mp3",
           "exampleEnglish": "Good evening, sir."
         },
         {
@@ -61,6 +64,7 @@
           "audio": "assets/audio/a1/u01/bonne_nuit.mp3",
           "note": "Only when someone is going to bed. When you arrive somewhere in the evening, say bonsoir.",
           "exampleFrench": "Bonne nuit, maman.",
+          "exampleAudio": "assets/audio/a1/u01/bonne_nuit_maman.mp3",
           "exampleEnglish": "Good night, Mum."
         },
         {
@@ -72,6 +76,7 @@
           "audio": "assets/audio/a1/u01/au_revoir.mp3",
           "note": "Works with everyone, at any time of day.",
           "exampleFrench": "Au revoir, monsieur.",
+          "exampleAudio": "assets/audio/a1/u01/au_revoir_monsieur.mp3",
           "exampleEnglish": "Goodbye, sir."
         },
         {
@@ -83,6 +88,7 @@
           "audio": "assets/audio/a1/u01/a_bientot.mp3",
           "note": "For someone you expect to see again. The final t is silent.",
           "exampleFrench": "Au revoir, à bientôt !",
+          "exampleAudio": "assets/audio/a1/u01/au_revoir_a_bientot.mp3",
           "exampleEnglish": "Goodbye, see you soon!"
         },
         {
@@ -94,6 +100,7 @@
           "audio": "assets/audio/a1/u01/bonne_journee.mp3",
           "note": "Said when you leave, never when you arrive.",
           "exampleFrench": "Merci, bonne journée !",
+          "exampleAudio": "assets/audio/a1/u01/merci_bonne_journee.mp3",
           "exampleEnglish": "Thank you, have a nice day!"
         },
         {
@@ -105,6 +112,7 @@
           "audio": "assets/audio/a1/u01/merci.mp3",
           "note": "To say it more strongly: merci beaucoup.",
           "exampleFrench": "Merci, madame.",
+          "exampleAudio": "assets/audio/a1/u01/merci_madame.mp3",
           "exampleEnglish": "Thank you, ma'am."
         },
         {
@@ -116,6 +124,7 @@
           "audio": "assets/audio/a1/u01/sil_vous_plait.mp3",
           "note": "For someone you don't know well, or for several people. With a friend, say s'il te plaît.",
           "exampleFrench": "Un café, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u01/un_cafe_sil_vous_plait.mp3",
           "exampleEnglish": "A coffee, please."
         }
       ],
@@ -498,6 +507,7 @@
           "audio": "assets/audio/a1/u01/je_mappelle.mp3",
           "note": "Your name goes right after it. Word for word, it says \"I call myself\".",
           "exampleFrench": "Je m'appelle Ada.",
+          "exampleAudio": "assets/audio/a1/u01/je_mappelle_ada.mp3",
           "exampleEnglish": "My name is Ada."
         },
         {
@@ -509,6 +519,7 @@
           "audio": "assets/audio/a1/u01/moi_cest.mp3",
           "note": "A relaxed way to give your name. You'll hear it a lot at parties.",
           "exampleFrench": "Moi, c'est Kofi.",
+          "exampleAudio": "assets/audio/a1/u01/moi_cest_kofi.mp3",
           "exampleEnglish": "I'm Kofi."
         },
         {
@@ -520,6 +531,7 @@
           "audio": "assets/audio/a1/u01/tu.mp3",
           "note": "For a friend, someone in your family, or a child. The u is not \"oo\": say \"ee\" with your lips rounded.",
           "exampleFrench": "Tu t'appelles Awa ?",
+          "exampleAudio": "assets/audio/a1/u01/tu_tappelles_awa.mp3",
           "exampleEnglish": "Is your name Awa?"
         },
         {
@@ -531,6 +543,7 @@
           "audio": "assets/audio/a1/u01/vous.mp3",
           "note": "For a stranger, someone older, or at work. Also for two people or more, even friends. When unsure, start with vous.",
           "exampleFrench": "Et vous, monsieur ?",
+          "exampleAudio": "assets/audio/a1/u01/et_vous_monsieur.mp3",
           "exampleEnglish": "And you, sir?"
         },
         {
@@ -543,6 +556,7 @@
           "audio": "assets/audio/a1/u01/comment_tu_tappelles.mp3",
           "note": "For anyone you say tu to. The last s is silent.",
           "exampleFrench": "Salut ! Comment tu t'appelles ?",
+          "exampleAudio": "assets/audio/a1/u01/salut_comment_tu_tappelles.mp3",
           "exampleEnglish": "Hi! What's your name?"
         },
         {
@@ -555,6 +569,7 @@
           "audio": "assets/audio/a1/u01/comment_vous_appelez_vous.mp3",
           "note": "For anyone you say vous to. The s of the first vous sounds like a z, because a vowel follows.",
           "exampleFrench": "Bonjour, comment vous appelez-vous ?",
+          "exampleAudio": "assets/audio/a1/u01/bonjour_comment_vous_appelez_vous.mp3",
           "exampleEnglish": "Hello, what's your name?"
         },
         {
@@ -566,6 +581,7 @@
           "audio": "assets/audio/a1/u01/et_toi.mp3",
           "note": "Sends the question back. After et, tu becomes toi. The t of et is always silent.",
           "exampleFrench": "Je m'appelle Ada. Et toi ?",
+          "exampleAudio": "assets/audio/a1/u01/je_mappelle_ada_et_toi.mp3",
           "exampleEnglish": "My name is Ada. And you?"
         },
         {
@@ -577,6 +593,7 @@
           "audio": "assets/audio/a1/u01/et_vous.mp3",
           "note": "The same question for someone you say vous to. Vous doesn't change.",
           "exampleFrench": "Je m'appelle Ada. Et vous ?",
+          "exampleAudio": "assets/audio/a1/u01/je_mappelle_ada_et_vous.mp3",
           "exampleEnglish": "My name is Ada. And you?"
         },
         {
@@ -588,6 +605,7 @@
           "audio": "assets/audio/a1/u01/enchante.mp3",
           "note": "Said when you hear someone's name for the first time. A woman writes enchantée. It sounds the same.",
           "exampleFrench": "Enchanté, madame.",
+          "exampleAudio": "assets/audio/a1/u01/enchante_madame.mp3",
           "exampleEnglish": "Nice to meet you, ma'am."
         }
       ],
@@ -967,6 +985,7 @@
           "audio": "assets/audio/a1/u01/ca_va.mp3",
           "note": "For people you say tu to. Your voice goes up at the end. The answer can be the same words: Ça va ! The ç sounds like s.",
           "exampleFrench": "Salut, Kofi ! Ça va ?",
+          "exampleAudio": "assets/audio/a1/u01/salut_kofi_ca_va.mp3",
           "exampleEnglish": "Hi, Kofi! How are you?"
         },
         {
@@ -978,6 +997,7 @@
           "audio": "assets/audio/a1/u01/ca_va_bien.mp3",
           "note": "Word for word, \"it goes well\". The n of bien is not a full n: let the sound come through your nose.",
           "exampleFrench": "Ça va bien, merci. Et toi ?",
+          "exampleAudio": "assets/audio/a1/u01/ca_va_bien_merci_et_toi.mp3",
           "exampleEnglish": "I'm fine, thanks. And you?"
         },
         {
@@ -989,6 +1009,7 @@
           "audio": "assets/audio/a1/u01/comment_allez_vous.mp3",
           "note": "For anyone you say vous to. Here you do hear the t of comment, because a vowel follows.",
           "exampleFrench": "Bonjour, madame. Comment allez-vous ?",
+          "exampleAudio": "assets/audio/a1/u01/bonjour_madame_comment_allez_vous.mp3",
           "exampleEnglish": "Hello, ma'am. How are you?"
         },
         {
@@ -1000,6 +1021,7 @@
           "audio": "assets/audio/a1/u01/tres_bien.mp3",
           "note": "Works with everyone. It also means \"very good\".",
           "exampleFrench": "Très bien, merci. Et vous ?",
+          "exampleAudio": "assets/audio/a1/u01/tres_bien_merci_et_vous.mp3",
           "exampleEnglish": "Very well, thank you. And you?"
         },
         {
@@ -1011,6 +1033,7 @@
           "audio": "assets/audio/a1/u01/pas_mal.mp3",
           "note": "Casual, and quite positive. The s of pas is silent.",
           "exampleFrench": "Pas mal, et toi ?",
+          "exampleAudio": "assets/audio/a1/u01/pas_mal_et_toi.mp3",
           "exampleEnglish": "Not bad, and you?"
         },
         {
@@ -1022,6 +1045,7 @@
           "audio": "assets/audio/a1/u01/pas_tres_bien.mp3",
           "note": "For when you feel ill or sad. Pas in front turns très bien around.",
           "exampleFrench": "Pas très bien. Et toi ?",
+          "exampleAudio": "assets/audio/a1/u01/pas_tres_bien_et_toi.mp3",
           "exampleEnglish": "Not very well. And you?"
         },
         {
@@ -1034,6 +1058,7 @@
           "audio": "assets/audio/a1/u01/je_suis_fatigue.mp3",
           "note": "Je suis means \"I am\". A woman writes fatiguée. It sounds the same.",
           "exampleFrench": "Je suis fatigué. Bonne nuit !",
+          "exampleAudio": "assets/audio/a1/u01/je_suis_fatigue_bonne_nuit.mp3",
           "exampleEnglish": "I'm tired. Good night!"
         },
         {
@@ -1045,6 +1070,7 @@
           "audio": "assets/audio/a1/u01/desole.mp3",
           "note": "To say sorry, or to give bad news gently. A woman writes désolée. It sounds the same.",
           "exampleFrench": "Désolé, je suis fatigué.",
+          "exampleAudio": "assets/audio/a1/u01/desole_je_suis_fatigue.mp3",
           "exampleEnglish": "Sorry, I'm tired."
         },
         {
@@ -1056,6 +1082,7 @@
           "audio": "assets/audio/a1/u01/moi_aussi.mp3",
           "note": "Say it when the same is true for you.",
           "exampleFrench": "Je suis fatigué. Moi aussi !",
+          "exampleAudio": "assets/audio/a1/u01/je_suis_fatigue_moi_aussi.mp3",
           "exampleEnglish": "I'm tired. Me too!"
         }
       ],
@@ -1449,6 +1476,7 @@
           "audio": "assets/audio/a1/u01/je_suis.mp3",
           "note": "You know it from je suis fatigué. The last s is silent, though before a vowel you may hear a z.",
           "exampleFrench": "Je suis Ada.",
+          "exampleAudio": "assets/audio/a1/u01/je_suis_ada.mp3",
           "exampleEnglish": "I'm Ada."
         },
         {
@@ -1461,6 +1489,7 @@
           "audio": "assets/audio/a1/u01/je_suis_de.mp3",
           "note": "Your town goes right after it. Before a vowel, de becomes d': Je suis d'Abidjan.",
           "exampleFrench": "Je suis de Lagos.",
+          "exampleAudio": "assets/audio/a1/u01/je_suis_de_lagos.mp3",
           "exampleEnglish": "I'm from Lagos."
         },
         {
@@ -1472,6 +1501,7 @@
           "audio": "assets/audio/a1/u01/etudiant.mp3",
           "note": "A woman is an étudiante, and there you do hear the last t. French leaves out \"a\" here: Je suis étudiant.",
           "exampleFrench": "Je suis étudiant.",
+          "exampleAudio": "assets/audio/a1/u01/je_suis_etudiant.mp3",
           "exampleEnglish": "I'm a student."
         },
         {
@@ -1484,6 +1514,7 @@
           "audio": "assets/audio/a1/u01/tu_es.mp3",
           "note": "The s is silent. To ask a question, say the same words and let your voice go up.",
           "exampleFrench": "Tu es de Paris ?",
+          "exampleAudio": "assets/audio/a1/u01/tu_es_de_paris.mp3",
           "exampleEnglish": "Are you from Paris?"
         },
         {
@@ -1496,6 +1527,7 @@
           "audio": "assets/audio/a1/u01/il_est.mp3",
           "note": "Est sounds just like es in tu es. The s and the t are silent.",
           "exampleFrench": "Il est de Montréal.",
+          "exampleAudio": "assets/audio/a1/u01/il_est_de_montreal.mp3",
           "exampleEnglish": "He is from Montréal."
         },
         {
@@ -1508,6 +1540,7 @@
           "audio": "assets/audio/a1/u01/elle_est.mp3",
           "note": "The same verb form as for il.",
           "exampleFrench": "Elle est de Paris.",
+          "exampleAudio": "assets/audio/a1/u01/elle_est_de_paris.mp3",
           "exampleEnglish": "She is from Paris."
         },
         {
@@ -1520,6 +1553,7 @@
           "audio": "assets/audio/a1/u01/nous_sommes.mp3",
           "note": "You hear the m, but not the last s. Before a vowel, as in nous sommes amis, you may hear a z.",
           "exampleFrench": "Nous sommes amis.",
+          "exampleAudio": "assets/audio/a1/u01/nous_sommes_amis.mp3",
           "exampleEnglish": "We are friends."
         },
         {
@@ -1532,6 +1566,7 @@
           "audio": "assets/audio/a1/u01/vous_etes.mp3",
           "note": "The s of vous sounds like a z, because a vowel follows.",
           "exampleFrench": "Vous êtes de Dakar ?",
+          "exampleAudio": "assets/audio/a1/u01/vous_etes_de_dakar.mp3",
           "exampleEnglish": "Are you from Dakar?"
         },
         {
@@ -1544,6 +1579,7 @@
           "audio": "assets/audio/a1/u01/ils_sont.mp3",
           "note": "One man in the group is enough for ils. Ils sounds just like il, so listen for sont.",
           "exampleFrench": "Ils sont de Lagos.",
+          "exampleAudio": "assets/audio/a1/u01/ils_sont_de_lagos.mp3",
           "exampleEnglish": "They are from Lagos."
         },
         {
@@ -1556,6 +1592,7 @@
           "audio": "assets/audio/a1/u01/elles_sont.mp3",
           "note": "Only when everyone in the group is a woman. The s of elles is silent.",
           "exampleFrench": "Elles sont de Dakar.",
+          "exampleAudio": "assets/audio/a1/u01/elles_sont_de_dakar.mp3",
           "exampleEnglish": "They are from Dakar."
         }
       ],

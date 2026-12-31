@@ -33,8 +33,9 @@ const _credits = [
   (
     "Pompon's voice",
     'Made with Kyutai TTS 1.6B by Kyutai, licensed under CC BY 4.0. The voice '
-        'is "Fabieng", recorded by Kyutai. We trimmed the recordings and '
-        'evened out how loud they are.\nhuggingface.co/kyutai/tts-1.6b-en_fr\n'
+        'is a reader from the CML-TTS dataset, also CC BY 4.0. We trimmed the '
+        'recordings and evened out how loud they are.\n'
+        'huggingface.co/kyutai/tts-1.6b-en_fr\nopenslr.org/146\n'
         'creativecommons.org/licenses/by/4.0',
   ),
   (

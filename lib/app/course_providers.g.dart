@@ -100,12 +100,12 @@ final class LessonItemsProvider
 
 String _$lessonItemsHash() => r'176cdfabb34c18245fda1d275a6a40b1adf133f9';
 
-/// Pompon's recording of each word taught, by its French.
+/// Pompon's recording of each word taught and of its example, by the French.
 
 @ProviderFor(wordRecordings)
 final wordRecordingsProvider = WordRecordingsProvider._();
 
-/// Pompon's recording of each word taught, by its French.
+/// Pompon's recording of each word taught and of its example, by the French.
 
 final class WordRecordingsProvider
     extends
@@ -117,7 +117,7 @@ final class WordRecordingsProvider
     with
         $FutureModifier<Map<String, String>>,
         $FutureProvider<Map<String, String>> {
-  /// Pompon's recording of each word taught, by its French.
+  /// Pompon's recording of each word taught and of its example, by the French.
   WordRecordingsProvider._()
     : super(
         from: null,
@@ -144,7 +144,7 @@ final class WordRecordingsProvider
   }
 }
 
-String _$wordRecordingsHash() => r'b1b9707348cef0184284301b229389d10662e300';
+String _$wordRecordingsHash() => r'2fd768901797d744ba6abd37fbf0c9a957c09925';
 
 /// Null when every written lesson is done.
 

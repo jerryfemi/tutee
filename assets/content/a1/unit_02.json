@@ -28,6 +28,7 @@
           "audio": "assets/audio/a1/u02/a_b_c_d_e_f_g.mp3",
           "note": "E is the surprise: it sounds like \"uh\". Push a little on the last letter. French does that at the end of every group of words.",
           "exampleFrench": "Ada : A, D, A.",
+          "exampleAudio": "assets/audio/a1/u02/ada_a_d_a.mp3",
           "exampleEnglish": "Ada: A, D, A."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/a1/u02/h_i_j_k_l_m_n.mp3",
           "note": "I sounds like the English letter E. J is zhee and G is zhay, the other way round from English.",
           "exampleFrench": "Kofi : K, O, F, I.",
+          "exampleAudio": "assets/audio/a1/u02/kofi_k_o_f_i.mp3",
           "exampleEnglish": "Kofi: K, O, F, I."
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/a1/u02/o_p_q_r_s_t_u.mp3",
           "note": "The r comes from the back of the throat, like a soft gargle. For u, say \"ee\" with your lips rounded.",
           "exampleFrench": "Fatou : F, A, T, O, U.",
+          "exampleAudio": "assets/audio/a1/u02/fatou_f_a_t_o_u.mp3",
           "exampleEnglish": "Fatou: F, A, T, O, U."
         },
         {
@@ -61,6 +64,7 @@
           "audio": "assets/audio/a1/u02/v_w_x_y_z.mp3",
           "note": "W is \"double V\", not \"double U\". Y is \"Greek I\".",
           "exampleFrench": "Awa : A, W, A.",
+          "exampleAudio": "assets/audio/a1/u02/awa_a_w_a.mp3",
           "exampleEnglish": "Awa: A, W, A."
         },
         {
@@ -72,6 +76,7 @@
           "audio": "assets/audio/a1/u02/e_accent_aigu.mp3",
           "note": "An e with this mark sounds like \"ay\". When you spell a name, say the letter first, then its accent.",
           "exampleFrench": "Zoé : Z, O, E accent aigu.",
+          "exampleAudio": "assets/audio/a1/u02/zoe_z_o_e_accent_aigu.mp3",
           "exampleEnglish": "Zoé: Z, O, E with an acute accent."
         },
         {
@@ -83,6 +88,7 @@
           "audio": "assets/audio/a1/u02/comment_ca_secrit.mp3",
           "note": "To answer, start with ça s'écrit, then say the letters. The last t is silent.",
           "exampleFrench": "Awa ? Comment ça s'écrit ?",
+          "exampleAudio": "assets/audio/a1/u02/awa_comment_ca_secrit.mp3",
           "exampleEnglish": "Awa? How is it spelled?"
         },
         {
@@ -94,6 +100,7 @@
           "audio": "assets/audio/a1/u02/prenom.mp3",
           "note": "Nom on its own is usually the family name. Forms ask for both.",
           "exampleFrench": "Prénom : Fatou. Nom : Diop.",
+          "exampleAudio": "assets/audio/a1/u02/prenom_fatou_nom_diop.mp3",
           "exampleEnglish": "First name: Fatou. Last name: Diop."
         },
         {
@@ -106,6 +113,7 @@
           "audio": "assets/audio/a1/u02/repetez_sil_vous_plait.mp3",
           "note": "The verb is répéter, to repeat. This is the vous form. To a friend, say répète, s'il te plaît.",
           "exampleFrench": "Désolé, répétez, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u02/desole_repetez_sil_vous_plait.mp3",
           "exampleEnglish": "Sorry, say it again, please."
         },
         {
@@ -117,6 +125,7 @@
           "audio": "assets/audio/a1/u02/facile.mp3",
           "note": "It stays the same for a man, a woman or a thing. The final e is silent.",
           "exampleFrench": "C'est facile !",
+          "exampleAudio": "assets/audio/a1/u02/cest_facile.mp3",
           "exampleEnglish": "It's easy!"
         },
         {
@@ -128,6 +137,7 @@
           "audio": "assets/audio/a1/u02/difficile.mp3",
           "note": "The opposite of facile. Every i sounds like \"ee\".",
           "exampleFrench": "C'est difficile.",
+          "exampleAudio": "assets/audio/a1/u02/cest_difficile.mp3",
           "exampleEnglish": "It's difficult."
         }
       ],
@@ -543,6 +553,7 @@
           "audio": "assets/audio/a1/u02/un.mp3",
           "note": "Let it come through your nose, and stop before you say a full n. It also means \"a\", as in un café.",
           "exampleFrench": "Un café, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u01/un_cafe_sil_vous_plait.mp3",
           "exampleEnglish": "One coffee, please."
         },
         {
@@ -554,6 +565,7 @@
           "audio": "assets/audio/a1/u02/deux.mp3",
           "note": "The x is silent. Before a vowel you hear a z: deux ans (two years) is duh ZAHN.",
           "exampleFrench": "Deux cafés, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u02/deux_cafes_sil_vous_plait.mp3",
           "exampleEnglish": "Two coffees, please."
         },
         {
@@ -565,6 +577,7 @@
           "audio": "assets/audio/a1/u02/trois.mp3",
           "note": "The s is silent. Say the r at the back of your throat.",
           "exampleFrench": "Trois cafés, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u02/trois_cafes_sil_vous_plait.mp3",
           "exampleEnglish": "Three coffees, please."
         },
         {
@@ -576,6 +589,7 @@
           "audio": "assets/audio/a1/u02/quatre.mp3",
           "note": "The end is very light. In fast speech you often hear just \"kat\".",
           "exampleFrench": "Quatre amis.",
+          "exampleAudio": "assets/audio/a1/u02/quatre_amis.mp3",
           "exampleEnglish": "Four friends."
         },
         {
@@ -587,6 +601,7 @@
           "audio": "assets/audio/a1/u02/cinq.mp3",
           "note": "Through your nose, then a clear k at the end.",
           "exampleFrench": "Trois, quatre, cinq.",
+          "exampleAudio": "assets/audio/a1/u02/trois_quatre_cinq.mp3",
           "exampleEnglish": "Three, four, five."
         },
         {
@@ -598,6 +613,7 @@
           "audio": "assets/audio/a1/u02/six.mp3",
           "note": "On its own it rhymes with \"peace\". Before a consonant, as in six cafés, the x is silent: see.",
           "exampleFrench": "Six cafés, s'il vous plaît.",
+          "exampleAudio": "assets/audio/a1/u02/six_cafes_sil_vous_plait.mp3",
           "exampleEnglish": "Six coffees, please."
         },
         {
@@ -609,6 +625,7 @@
           "audio": "assets/audio/a1/u02/sept.mp3",
           "note": "The p is silent, but you do hear the t.",
           "exampleFrench": "Cinq, six, sept.",
+          "exampleAudio": "assets/audio/a1/u02/cinq_six_sept.mp3",
           "exampleEnglish": "Five, six, seven."
         },
         {
@@ -620,6 +637,7 @@
           "audio": "assets/audio/a1/u02/huit.mp3",
           "note": "The h is silent. Round your lips for the start, then go straight to \"eet\".",
           "exampleFrench": "Six, sept, huit.",
+          "exampleAudio": "assets/audio/a1/u02/six_sept_huit.mp3",
           "exampleEnglish": "Six, seven, eight."
         },
         {
@@ -631,6 +649,7 @@
           "audio": "assets/audio/a1/u02/neuf.mp3",
           "note": "The f is clear. In neuf ans (nine years), it sounds like a v.",
           "exampleFrench": "Sept, huit, neuf.",
+          "exampleAudio": "assets/audio/a1/u02/sept_huit_neuf_2.mp3",
           "exampleEnglish": "Seven, eight, nine."
         },
         {
@@ -642,6 +661,7 @@
           "audio": "assets/audio/a1/u02/dix.mp3",
           "note": "It works like six: deess on its own, dee before a consonant, as in dix cafés.",
           "exampleFrench": "Huit, neuf, dix !",
+          "exampleAudio": "assets/audio/a1/u02/huit_neuf_dix.mp3",
           "exampleEnglish": "Eight, nine, ten!"
         }
       ],
@@ -1049,6 +1069,7 @@
           "audio": "assets/audio/a1/u02/zero.mp3",
           "note": "You need it for phone numbers. Many people say them two digits at a time, but one by one is fine too.",
           "exampleFrench": "Zéro, un, deux.",
+          "exampleAudio": "assets/audio/a1/u02/zero_un_deux.mp3",
           "exampleEnglish": "Zero, one, two."
         },
         {
@@ -1060,6 +1081,7 @@
           "audio": "assets/audio/a1/u02/onze.mp3",
           "note": "From 11 to 16, every number ends in a z sound.",
           "exampleFrench": "Dix, onze, douze.",
+          "exampleAudio": "assets/audio/a1/u02/dix_onze_douze.mp3",
           "exampleEnglish": "Ten, eleven, twelve."
         },
         {
@@ -1071,6 +1093,7 @@
           "audio": "assets/audio/a1/u02/douze.mp3",
           "note": "It starts like deux, two. Keep them apart: duh, dooz.",
           "exampleFrench": "Onze, douze, treize.",
+          "exampleAudio": "assets/audio/a1/u02/onze_douze_treize.mp3",
           "exampleEnglish": "Eleven, twelve, thirteen."
         },
         {
@@ -1082,6 +1105,7 @@
           "audio": "assets/audio/a1/u02/treize.mp3",
           "note": "You can hear trois in the first two letters.",
           "exampleFrench": "Douze, treize.",
+          "exampleAudio": "assets/audio/a1/u02/douze_treize.mp3",
           "exampleEnglish": "Twelve, thirteen."
         },
         {
@@ -1093,6 +1117,7 @@
           "audio": "assets/audio/a1/u02/quatorze.mp3",
           "note": "It starts like quatre, four.",
           "exampleFrench": "Treize, quatorze.",
+          "exampleAudio": "assets/audio/a1/u02/treize_quatorze.mp3",
           "exampleEnglish": "Thirteen, fourteen."
         },
         {
@@ -1104,6 +1129,7 @@
           "audio": "assets/audio/a1/u02/quinze.mp3",
           "note": "Qu is always a k sound here, never \"kw\".",
           "exampleFrench": "Quatorze, quinze.",
+          "exampleAudio": "assets/audio/a1/u02/quatorze_quinze.mp3",
           "exampleEnglish": "Fourteen, fifteen."
         },
         {
@@ -1115,6 +1141,7 @@
           "audio": "assets/audio/a1/u02/seize.mp3",
           "note": "It rhymes with treize.",
           "exampleFrench": "Quinze, seize.",
+          "exampleAudio": "assets/audio/a1/u02/quinze_seize.mp3",
           "exampleEnglish": "Fifteen, sixteen."
         },
         {
@@ -1126,6 +1153,7 @@
           "audio": "assets/audio/a1/u02/dix_sept_dix_huit_dix_neuf.mp3",
           "note": "Ten-seven, ten-eight, ten-nine. The x sounds like s in 17, and like z in 18 and 19.",
           "exampleFrench": "Seize, dix-sept.",
+          "exampleAudio": "assets/audio/a1/u02/seize_dix_sept.mp3",
           "exampleEnglish": "Sixteen, seventeen."
         },
         {
@@ -1137,6 +1165,7 @@
           "audio": "assets/audio/a1/u02/vingt.mp3",
           "note": "The g and the t are silent, and the n comes through your nose. In vingt ans (twenty years), you do hear the t.",
           "exampleFrench": "Dix-neuf, vingt !",
+          "exampleAudio": "assets/audio/a1/u02/dix_neuf_vingt.mp3",
           "exampleEnglish": "Nineteen, twenty!"
         },
         {
@@ -1149,6 +1178,7 @@
           "audio": "assets/audio/a1/u02/compter.mp3",
           "note": "Je compte is I count, tu comptes is you count. Both sound the same: kohnt.",
           "exampleFrench": "Je compte de un à dix.",
+          "exampleAudio": "assets/audio/a1/u02/je_compte_de_un_a_dix.mp3",
           "exampleEnglish": "I count from one to ten."
         }
       ],
@@ -1783,6 +1813,7 @@
           "audio": "assets/audio/a1/u02/jai.mp3",
           "note": "The verb is avoir, to have. Je loses its e before a vowel: j'ai.",
           "exampleFrench": "J'ai un café.",
+          "exampleAudio": "assets/audio/a1/u02/jai_un_cafe.mp3",
           "exampleEnglish": "I have a coffee."
         },
         {
@@ -1795,6 +1826,7 @@
           "audio": "assets/audio/a1/u02/jai_vingt_ans.mp3",
           "note": "French has its age: \"I have twenty years\". Always say ans. If you are older than twenty, practice with a number you know: the bigger ones come in Unit 5.",
           "exampleFrench": "Je m'appelle Ada. J'ai vingt ans.",
+          "exampleAudio": "assets/audio/a1/u02/je_mappelle_ada_jai_vingt_ans.mp3",
           "exampleEnglish": "My name is Ada. I'm twenty."
         },
         {
@@ -1807,6 +1839,7 @@
           "audio": "assets/audio/a1/u02/tu_as.mp3",
           "note": "The s is silent. Friends often shorten it to t'as when they speak.",
           "exampleFrench": "Tu as dix-huit ans ?",
+          "exampleAudio": "assets/audio/a1/u02/tu_as_dix_huit_ans.mp3",
           "exampleEnglish": "Are you eighteen?"
         },
         {
@@ -1819,6 +1852,7 @@
           "audio": "assets/audio/a1/u02/tu_as_quel_age.mp3",
           "note": "Word for word: you have what age? The polite one is Vous avez quel âge ?",
           "exampleFrench": "J'ai seize ans. Tu as quel âge ?",
+          "exampleAudio": "assets/audio/a1/u02/jai_seize_ans_tu_as_quel_age.mp3",
           "exampleEnglish": "I'm sixteen. How old are you?"
         },
         {
@@ -1831,6 +1865,7 @@
           "audio": "assets/audio/a1/u02/il_a.mp3",
           "note": "She has is elle a. The verb is the same.",
           "exampleFrench": "Il a dix ans.",
+          "exampleAudio": "assets/audio/a1/u02/il_a_dix_ans.mp3",
           "exampleEnglish": "He is ten."
         },
         {
@@ -1843,6 +1878,7 @@
           "audio": "assets/audio/a1/u02/nous_avons.mp3",
           "note": "Before a vowel, the s of nous sounds like a z and joins the next word.",
           "exampleFrench": "Nous avons quinze ans.",
+          "exampleAudio": "assets/audio/a1/u02/nous_avons_quinze_ans.mp3",
           "exampleEnglish": "We are fifteen."
         },
         {
@@ -1855,6 +1891,7 @@
           "audio": "assets/audio/a1/u02/vous_avez.mp3",
           "note": "Here too, the s of vous sounds like a z.",
           "exampleFrench": "Vous avez quel âge ?",
+          "exampleAudio": "assets/audio/a1/u02/vous_avez_quel_age.mp3",
           "exampleEnglish": "How old are you?"
         },
         {
@@ -1867,6 +1904,7 @@
           "audio": "assets/audio/a1/u02/ils_ont.mp3",
           "note": "Listen for the z: ils ont is \"they have\", and ils sont, with an s sound, is \"they are\". For only women, elles ont.",
           "exampleFrench": "Ils ont douze ans.",
+          "exampleAudio": "assets/audio/a1/u02/ils_ont_douze_ans.mp3",
           "exampleEnglish": "They are twelve."
         },
         {
@@ -1879,6 +1917,7 @@
           "audio": "assets/audio/a1/u02/jai_une_question.mp3",
           "note": "Handy in any class. The qu is a k sound, and the t is a real t.",
           "exampleFrench": "Bonjour, j'ai une question.",
+          "exampleAudio": "assets/audio/a1/u02/bonjour_jai_une_question.mp3",
           "exampleEnglish": "Hello, I have a question."
         },
         {
@@ -1890,6 +1929,7 @@
           "audio": "assets/audio/a1/u02/pret.mp3",
           "note": "A woman says prête, and there you do hear the t. It goes with être: je suis prêt.",
           "exampleFrench": "Tu es prêt ?",
+          "exampleAudio": "assets/audio/a1/u02/tu_es_pret.mp3",
           "exampleEnglish": "Are you ready?"
         }
       ],

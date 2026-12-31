@@ -28,6 +28,7 @@
           "audio": "assets/audio/a1/u04/ma_mere.mp3",
           "note": "My changes with the word after it. Mère is feminine, so it takes ma. To talk to her, say maman.",
           "exampleFrench": "Ma mère est médecin.",
+          "exampleAudio": "assets/audio/a1/u04/ma_mere_est_medecin.mp3",
           "exampleEnglish": "My mother is a doctor."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/a1/u04/mon_pere.mp3",
           "note": "Père is masculine, so it takes mon. It doesn't matter if you are a man or a woman.",
           "exampleFrench": "Mon père habite à Lagos.",
+          "exampleAudio": "assets/audio/a1/u04/mon_pere_habite_a_lagos.mp3",
           "exampleEnglish": "My father lives in Lagos."
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/a1/u04/ma_soeur.mp3",
           "note": "The o and the e are written together: œ. They make one sound, a bit like \"ur\" in \"fur\".",
           "exampleFrench": "Ma sœur a dix ans.",
+          "exampleAudio": "assets/audio/a1/u04/ma_soeur_a_dix_ans.mp3",
           "exampleEnglish": "My sister is ten."
         },
         {
@@ -61,6 +64,7 @@
           "audio": "assets/audio/a1/u04/mon_frere.mp3",
           "note": "It rhymes with père and mère. Two r sounds, both at the back of the throat.",
           "exampleFrench": "Mon frère est étudiant.",
+          "exampleAudio": "assets/audio/a1/u04/mon_frere_est_etudiant.mp3",
           "exampleEnglish": "My brother is a student."
         },
         {
@@ -72,6 +76,7 @@
           "audio": "assets/audio/a1/u04/mes_parents.mp3",
           "note": "For more than one person or thing, my is always mes. The final ts is silent.",
           "exampleFrench": "Mes parents habitent à Dakar.",
+          "exampleAudio": "assets/audio/a1/u04/mes_parents_habitent_a_dakar.mp3",
           "exampleEnglish": "My parents live in Dakar."
         },
         {
@@ -83,6 +88,7 @@
           "audio": "assets/audio/a1/u04/ta_famille.mp3",
           "note": "Your works like my: ton père, ta mère, tes parents. The ll sounds like a y at the end.",
           "exampleFrench": "Ta famille habite où ?",
+          "exampleAudio": "assets/audio/a1/u04/ta_famille_habite_ou.mp3",
           "exampleEnglish": "Where does your family live?"
         },
         {
@@ -94,6 +100,7 @@
           "audio": "assets/audio/a1/u04/un_fils.mp3",
           "note": "Watch out: you don't hear the l, but you do hear the s.",
           "exampleFrench": "Ils ont un fils.",
+          "exampleAudio": "assets/audio/a1/u04/ils_ont_un_fils.mp3",
           "exampleEnglish": "They have a son."
         },
         {
@@ -105,6 +112,7 @@
           "audio": "assets/audio/a1/u04/une_fille.mp3",
           "note": "It ends like famille, with a soft y. Une fille is a girl, ma fille is my daughter.",
           "exampleFrench": "J'ai une fille.",
+          "exampleAudio": "assets/audio/a1/u04/jai_une_fille.mp3",
           "exampleEnglish": "I have a daughter."
         },
         {
@@ -116,6 +124,7 @@
           "audio": "assets/audio/a1/u04/un_enfant.mp3",
           "note": "You hear the n of un here, because a vowel follows. The plural is des enfants.",
           "exampleFrench": "Nous avons un enfant.",
+          "exampleAudio": "assets/audio/a1/u04/nous_avons_un_enfant.mp3",
           "exampleEnglish": "We have a child."
         },
         {
@@ -128,6 +137,7 @@
           "audio": "assets/audio/a1/u04/tu_as_des_freres_et_soeurs.mp3",
           "note": "Des means \"some\". You need it in French where English says nothing.",
           "exampleFrench": "Et toi, tu as des frères et sœurs ?",
+          "exampleAudio": "assets/audio/a1/u04/et_toi_tu_as_des_freres_et_soeurs.mp3",
           "exampleEnglish": "And you, do you have brothers and sisters?"
         }
       ],
@@ -639,6 +649,7 @@
           "audio": "assets/audio/a1/u04/un_homme.mp3",
           "note": "The h is silent, so you hear the n of un: uhn NUM.",
           "exampleFrench": "C'est un homme.",
+          "exampleAudio": "assets/audio/a1/u04/cest_un_homme.mp3",
           "exampleEnglish": "It's a man."
         },
         {
@@ -650,6 +661,7 @@
           "audio": "assets/audio/a1/u04/une_femme.mp3",
           "note": "Written with an e, but said with an a. Ma femme means \"my wife\".",
           "exampleFrench": "C'est une femme.",
+          "exampleAudio": "assets/audio/a1/u04/cest_une_femme.mp3",
           "exampleEnglish": "It's a woman."
         },
         {
@@ -662,6 +674,7 @@
           "audio": "assets/audio/a1/u04/il_est_comment.mp3",
           "note": "It asks about looks and character. For a woman: Elle est comment ?",
           "exampleFrench": "Ton frère, il est comment ?",
+          "exampleAudio": "assets/audio/a1/u04/ton_frere_il_est_comment.mp3",
           "exampleEnglish": "What is your brother like?"
         },
         {
@@ -673,6 +686,7 @@
           "audio": "assets/audio/a1/u04/grand.mp3",
           "note": "The d is silent. For a woman, grande: there you do hear it. It is also the word for a big town: une grande ville.",
           "exampleFrench": "Mon père est grand.",
+          "exampleAudio": "assets/audio/a1/u04/mon_pere_est_grand.mp3",
           "exampleEnglish": "My father is tall."
         },
         {
@@ -684,6 +698,7 @@
           "audio": "assets/audio/a1/u04/petit.mp3",
           "note": "The last t is silent. For a woman, petite: there you hear it. Petit goes before the noun: un petit enfant.",
           "exampleFrench": "Mon fils est petit.",
+          "exampleAudio": "assets/audio/a1/u04/mon_fils_est_petit.mp3",
           "exampleEnglish": "My son is small."
         },
         {
@@ -695,6 +710,7 @@
           "audio": "assets/audio/a1/u04/jeune.mp3",
           "note": "The same for a man and a woman. It goes before the noun: une jeune femme.",
           "exampleFrench": "Ta mère est jeune !",
+          "exampleAudio": "assets/audio/a1/u04/ta_mere_est_jeune.mp3",
           "exampleEnglish": "Your mother is young!"
         },
         {
@@ -706,6 +722,7 @@
           "audio": "assets/audio/a1/u04/gentil.mp3",
           "note": "The l is silent. For a woman, gentille ends like fille.",
           "exampleFrench": "Ton père est gentil.",
+          "exampleAudio": "assets/audio/a1/u04/ton_pere_est_gentil.mp3",
           "exampleEnglish": "Your father is kind."
         },
         {
@@ -717,6 +734,7 @@
           "audio": "assets/audio/a1/u04/sympa.mp3",
           "note": "Casual, and very common. It never changes for a woman.",
           "exampleFrench": "Elle est sympa !",
+          "exampleAudio": "assets/audio/a1/u04/elle_est_sympa.mp3",
           "exampleEnglish": "She's nice!"
         },
         {
@@ -728,6 +746,7 @@
           "audio": "assets/audio/a1/u04/marie.mp3",
           "note": "A woman writes mariée. It sounds the same.",
           "exampleFrench": "Je suis marié.",
+          "exampleAudio": "assets/audio/a1/u04/je_suis_marie.mp3",
           "exampleEnglish": "I'm married."
         },
         {
@@ -739,6 +758,7 @@
           "audio": "assets/audio/a1/u04/celibataire.mp3",
           "note": "The same for a man and a woman.",
           "exampleFrench": "Mon frère est célibataire.",
+          "exampleAudio": "assets/audio/a1/u04/mon_frere_est_celibataire.mp3",
           "exampleEnglish": "My brother is single."
         }
       ],
@@ -1247,6 +1267,7 @@
           "audio": "assets/audio/a1/u04/jaime.mp3",
           "note": "The verb is aimer. For things it means \"like\". For a person, je t'aime means \"I love you\".",
           "exampleFrench": "J'aime Lagos.",
+          "exampleAudio": "assets/audio/a1/u04/jaime_lagos.mp3",
           "exampleEnglish": "I like Lagos."
         },
         {
@@ -1259,6 +1280,7 @@
           "audio": "assets/audio/a1/u04/tu_aimes.mp3",
           "note": "The endings are the ones you know: j'aime, tu aimes, il aime.",
           "exampleFrench": "Tu aimes Paris ?",
+          "exampleAudio": "assets/audio/a1/u04/tu_aimes_paris.mp3",
           "exampleEnglish": "Do you like Paris?"
         },
         {
@@ -1271,6 +1293,7 @@
           "audio": "assets/audio/a1/u04/il_aime.mp3",
           "note": "The l of il joins the next word. With vous, it is vous aimez.",
           "exampleFrench": "Il aime Awa.",
+          "exampleAudio": "assets/audio/a1/u04/il_aime_awa.mp3",
           "exampleEnglish": "He likes Awa."
         },
         {
@@ -1283,6 +1306,7 @@
           "audio": "assets/audio/a1/u04/jadore.mp3",
           "note": "Stronger than j'aime, and very common for food, music or films.",
           "exampleFrench": "J'adore ta sœur !",
+          "exampleAudio": "assets/audio/a1/u04/jadore_ta_soeur.mp3",
           "exampleEnglish": "I love your sister!"
         },
         {
@@ -1294,6 +1318,7 @@
           "audio": "assets/audio/a1/u04/la_musique.mp3",
           "note": "After aimer, French always adds the: le, la or les. \"I like music\" is j'aime la musique.",
           "exampleFrench": "J'aime la musique.",
+          "exampleAudio": "assets/audio/a1/u04/jaime_la_musique.mp3",
           "exampleEnglish": "I like music."
         },
         {
@@ -1305,6 +1330,7 @@
           "audio": "assets/audio/a1/u04/le_foot.mp3",
           "note": "Short for le football. The oo sounds as in \"boot\".",
           "exampleFrench": "Il aime le foot.",
+          "exampleAudio": "assets/audio/a1/u04/il_aime_le_foot.mp3",
           "exampleEnglish": "He likes football."
         },
         {
@@ -1316,6 +1342,7 @@
           "audio": "assets/audio/a1/u04/le_cinema.mp3",
           "note": "It is the place, and also films in general.",
           "exampleFrench": "Elle aime le cinéma.",
+          "exampleAudio": "assets/audio/a1/u04/elle_aime_le_cinema.mp3",
           "exampleEnglish": "She likes the cinema."
         },
         {
@@ -1327,6 +1354,7 @@
           "audio": "assets/audio/a1/u04/les_livres.mp3",
           "note": "Les is \"the\" for more than one. One book is un livre. The end is very light.",
           "exampleFrench": "J'aime les livres.",
+          "exampleAudio": "assets/audio/a1/u04/jaime_les_livres.mp3",
           "exampleEnglish": "I like books."
         },
         {
@@ -1338,6 +1366,7 @@
           "audio": "assets/audio/a1/u04/beaucoup.mp3",
           "note": "It goes right after the verb: j'aime beaucoup la musique. The p is silent.",
           "exampleFrench": "J'aime beaucoup Dakar.",
+          "exampleAudio": "assets/audio/a1/u04/jaime_beaucoup_dakar.mp3",
           "exampleEnglish": "I like Dakar a lot."
         },
         {
@@ -1350,6 +1379,7 @@
           "audio": "assets/audio/a1/u04/quest_ce_que_tu_aimes.mp3",
           "note": "Qu'est-ce que asks \"what\". It looks long, but it is just three quick sounds: kess-kuh.",
           "exampleFrench": "Et toi, qu'est-ce que tu aimes ?",
+          "exampleAudio": "assets/audio/a1/u04/et_toi_quest_ce_que_tu_aimes.mp3",
           "exampleEnglish": "And you, what do you like?"
         }
       ],
@@ -1866,6 +1896,7 @@
           "audio": "assets/audio/a1/u04/cest_qui.mp3",
           "note": "Casual, and what you will hear most. The careful version is Qui est-ce ?",
           "exampleFrench": "C'est qui, là ?",
+          "exampleAudio": "assets/audio/a1/u04/cest_qui_la.mp3",
           "exampleEnglish": "Who is that, there?"
         },
         {
@@ -1877,6 +1908,7 @@
           "audio": "assets/audio/a1/u04/voici.mp3",
           "note": "Handy to introduce someone or to hand something over. It needs no verb.",
           "exampleFrench": "Voici mon frère.",
+          "exampleAudio": "assets/audio/a1/u04/voici_mon_frere.mp3",
           "exampleEnglish": "This is my brother."
         },
         {
@@ -1888,6 +1920,7 @@
           "audio": "assets/audio/a1/u04/une_photo.mp3",
           "note": "Feminine, even though it ends in -o. It is short for photographie.",
           "exampleFrench": "Voici une photo.",
+          "exampleAudio": "assets/audio/a1/u04/voici_une_photo.mp3",
           "exampleEnglish": "Here is a photo."
         },
         {
@@ -1899,6 +1932,7 @@
           "audio": "assets/audio/a1/u04/un_ami.mp3",
           "note": "A woman is une amie. It sounds the same, but une tells you. Mon amie takes mon, because of the vowel.",
           "exampleFrench": "Marc est un ami.",
+          "exampleAudio": "assets/audio/a1/u04/marc_est_un_ami.mp3",
           "exampleEnglish": "Marc is a friend."
         },
         {
@@ -1910,6 +1944,7 @@
           "audio": "assets/audio/a1/u04/son_sa_ses.mp3",
           "note": "The word after it decides, not the person. Son père is both his father and her father.",
           "exampleFrench": "Awa cherche sa sœur et son père.",
+          "exampleAudio": "assets/audio/a1/u04/awa_cherche_sa_soeur_et_son_pere.mp3",
           "exampleEnglish": "Awa is looking for her sister and her father."
         },
         {
@@ -1922,6 +1957,7 @@
           "audio": "assets/audio/a1/u04/je_cherche.mp3",
           "note": "The verb is chercher. \"For\" is already in it, so add nothing: je cherche Awa.",
           "exampleFrench": "Je cherche mon ami.",
+          "exampleAudio": "assets/audio/a1/u04/je_cherche_mon_ami.mp3",
           "exampleEnglish": "I'm looking for my friend."
         },
         {
@@ -1934,6 +1970,7 @@
           "audio": "assets/audio/a1/u04/tu_cherches.mp3",
           "note": "It sounds just like je cherche. With vous, it is vous cherchez.",
           "exampleFrench": "Tu cherches qui ?",
+          "exampleAudio": "assets/audio/a1/u04/tu_cherches_qui.mp3",
           "exampleEnglish": "Who are you looking for?"
         },
         {
@@ -1946,6 +1983,7 @@
           "audio": "assets/audio/a1/u04/je_regarde.mp3",
           "note": "The verb is regarder. \"At\" is already in it: je regarde une photo.",
           "exampleFrench": "Je regarde la photo.",
+          "exampleAudio": "assets/audio/a1/u04/je_regarde_la_photo.mp3",
           "exampleEnglish": "I'm looking at the photo."
         },
         {
@@ -1958,6 +1996,7 @@
           "audio": "assets/audio/a1/u04/il_regarde.mp3",
           "note": "French has one present: il regarde is both \"he watches\" and \"he is watching\".",
           "exampleFrench": "Il regarde le foot.",
+          "exampleAudio": "assets/audio/a1/u04/il_regarde_le_foot.mp3",
           "exampleEnglish": "He's watching football."
         },
         {
@@ -1969,6 +2008,7 @@
           "audio": "assets/audio/a1/u04/la.mp3",
           "note": "The accent keeps it apart from la, \"the\". On the phone, je suis là means \"I'm here\".",
           "exampleFrench": "Ma mère est là.",
+          "exampleAudio": "assets/audio/a1/u04/ma_mere_est_la.mp3",
           "exampleEnglish": "My mother is there."
         }
       ],

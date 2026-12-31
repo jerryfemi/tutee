@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/data/models/models.dart';
 
 import '../tool/voice/kyutai_voice.dart';
 import '../tool/voice/spoken_line.dart';
@@ -23,6 +24,37 @@ void main() {
         {'audio': 'a.mp3', 'answer': 'Salut'},
       ]);
       expect(lines.single.french, 'Salut');
+    });
+
+    test("a word's example is recorded beside the word", () {
+      final lines = spokenLinesIn([
+        {
+          'french': 'Bonjour',
+          'audio': 'a.mp3',
+          'exampleFrench': 'Bonjour, madame.',
+          'exampleAudio': 'b.mp3',
+        },
+      ]);
+      expect(
+        {for (final line in lines) line.path: line.french},
+        {'a.mp3': 'Bonjour', 'b.mp3': 'Bonjour, madame.'},
+      );
+    });
+
+    // Without its file, a line is said by the phone's own voice.
+    test('every word of A1 and its example has a recording', () {
+      for (final file in Directory('assets/content/a1').listSync()) {
+        if (file is! File || !file.path.contains('unit_')) continue;
+        final unit = Unit.fromJson(
+          jsonDecode(file.readAsStringSync()) as Map<String, dynamic>,
+        );
+        for (final item in unit.allItems) {
+          for (final path in [item.audio, item.exampleAudio]) {
+            expect(path, isNotNull, reason: '${unit.id} ${item.id}');
+            expect(File(path!).existsSync(), isTrue, reason: path);
+          }
+        }
+      }
     });
 
     test('two different lines cannot share a file', () {

@@ -258,9 +258,9 @@ Proves the lesson format before writing 50 more units in it.
   - [x] **Batch 5:** Pompon runs from tab to tab.
 
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
-- [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
+- [x] **5.1 Choose Pompon's voice.** A lively French man from the CML-TTS readings, said by Kyutai TTS, for everything recorded. Chosen by ear on 2026-12-31 over "Fabieng", who sounded flat. Free for apps that credit both, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
-- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
+- [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. For a whole unit, `record_best.dart` says each line several ways and keeps the best: right words, no noise, lively, and always the same pitch and tempo. The workflow "Record voice" runs it on GitHub's computers, one per unit. **Every lesson of A1 is recorded, with the example under each new word.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -338,7 +338,7 @@ Proves the lesson format before writing 50 more units in it.
     - Carry a small note into the next call, such as "struggles with nasal vowels", not the old conversation.
     - Send audio only while the learner speaks. *Check that it doesn't cut off quiet or slow speakers.*
     - Lower-quality audio. *May save nothing, because audio is priced by the minute. Check that he still hears mistakes.*
-    - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not Fabieng's.*
+    - Recorded lines for greetings and common corrections, just as witty, with several versions of each. *They need the same voice as the live call, not the one of the lessons.*
   - **Free, decided:** one taste of a live call per person, 3 minutes, one time only.
   - **Premium, decided:** up to 20 minutes a day, and no more than 300 minutes a month. That is 15 full days, or 10 minutes every day.
   - **Price, not decided:** Oyindamola is trying out $11.99 a month. *Compare what similar apps charge first.* With 100 subscribers:
@@ -479,3 +479,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The calendar on Practice grows out of its button and shows the whole week, instead of opening in a sheet. Tap a day to see its theme, and start it on any day. Chosen by Oyindamola from two designs |
 | 2026-12-31 | The app has its own icon, chosen by Oyindamola: Pompon in a French sailor cap. New dev package `flutter_launcher_icons`, at their request, makes every size |
 | 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
+| 2026-12-31 | Pompon has a livelier voice in the lessons (5.1), and all of A1 is recorded again in it on GitHub's computers (5.2). The example under a new word has his voice too, not the phone's |
