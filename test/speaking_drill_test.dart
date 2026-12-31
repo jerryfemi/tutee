@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/core/services/sound.dart';
 import 'package:tutee/data/models/models.dart';
+import 'package:tutee/features/lesson/drills/speaking/compare_takes.dart';
 import 'package:tutee/features/lesson/drills/speaking/speaking_drill.dart';
 import 'package:tutee/features/lesson/drills/speaking/use_recorder.dart';
 
@@ -73,6 +75,33 @@ void main() {
     await tapMic(tester, 'Stop recording');
     await tap(tester, 'Sounds good');
     expect(ends, ['done']);
+  });
+
+  testWidgets('a line without a recording of its own plays the one it is given', (
+    tester,
+  ) async {
+    await showDrill(
+      tester,
+      audio: audio,
+      recording: mic,
+      (_) => SpeakingDrill(
+        exercise: const SayItExercise(
+          id: 's',
+          english: "Good evening, ma'am.",
+          answer: 'Bonsoir, madame.',
+        ),
+        item: _item,
+        audio: 'bonsoir_madame.mp3',
+        onDone: () {},
+        onSkip: () {},
+      ),
+    );
+    await tapMic(tester, 'Start recording');
+    await tapMic(tester, 'Stop recording');
+    expect(
+      tester.widget<CompareTakes>(find.byType(CompareTakes)).pompon,
+      const Sound.french('Bonsoir, madame.', asset: 'bonsoir_madame.mp3'),
+    );
   });
 
   testWidgets('without a mic it says why, and can be tried again or skipped', (

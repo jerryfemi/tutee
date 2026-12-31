@@ -19,6 +19,11 @@ _Unit _$UnitFromJson(Map<String, dynamic> json) => _Unit(
   roleplay: json['roleplay'] == null
       ? null
       : RoleplayScenario.fromJson(json['roleplay'] as Map<String, dynamic>),
+  answers:
+      (json['answers'] as List<dynamic>?)
+          ?.map((e) => RecordedLine.fromJson(e as Map<String, dynamic>))
+          .toList() ??
+      const [],
 );
 
 Map<String, dynamic> _$UnitToJson(_Unit instance) => <String, dynamic>{
@@ -30,6 +35,7 @@ Map<String, dynamic> _$UnitToJson(_Unit instance) => <String, dynamic>{
   'goals': instance.goals,
   'lessons': instance.lessons.map((e) => e.toJson()).toList(),
   'roleplay': ?instance.roleplay?.toJson(),
+  'answers': instance.answers.map((e) => e.toJson()).toList(),
 };
 
 const _$CefrLevelEnumMap = {
