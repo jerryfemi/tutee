@@ -16,15 +16,15 @@ class CourseMap {
 
   factory CourseMap.of(
     Syllabus syllabus,
-    List<Unit> written,
+    List<Unit> open,
     UserProgress progress,
   ) {
-    final byId = {for (final unit in written) unit.id: unit};
+    final byId = {for (final unit in open) unit.id: unit};
     bool isDone(UnitSummary unit) => byId[unit.id]?.isDoneIn(progress) ?? false;
 
     final units = [for (final level in syllabus.levels) ...level.units];
     bool isWritten(UnitSummary unit) =>
-        byId[unit.id]?.lessons.isNotEmpty ?? false;
+        unit.isWritten && (byId[unit.id]?.lessons.isNotEmpty ?? true);
     final lastWritten = units.lastIndexWhere(isWritten);
     final skipped = {
       for (final unit in units.take(lastWritten + 1))
@@ -92,6 +92,9 @@ class LevelProgress {
   final List<UnitProgress> units;
 
   CefrLevel get code => summary.level;
+
+  /// Whether it has anything to play yet. Until then it says "Soon".
+  bool get isAvailable => units.any((u) => u.summary.isAvailable);
 
   CourseState get state => switch (this) {
     _ when unitsLeft == 0 => CourseState.done,
