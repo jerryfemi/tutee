@@ -10,9 +10,9 @@ import '../domain/audio/audio_place.dart';
 
 part 'audio_files_providers.g.dart';
 
-/// Where the recordings are online. For now that is the web version, which
-/// carries A1 and is free. The real place is still to be chosen (step 6.6 in
-/// docs/PLAN.md).
+/// Where the recordings are online, and the only place that says so. For now
+/// that is the web version on GitHub, which is free. They must move before the
+/// app charges money (step 6.6 in docs/PLAN.md).
 const _audioSource = String.fromEnvironment(
   'AUDIO_SOURCE',
   defaultValue: 'https://jerryfemi.github.io/tutee/assets/assets/audio/',

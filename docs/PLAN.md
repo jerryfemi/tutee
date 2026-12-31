@@ -50,7 +50,9 @@ Agreed with Oyindamola on 2026-12-30 and 2026-12-31. The downloads themselves ar
 - **Going to the next level** can be tapped at any time. If its audio isn't there yet, Pompon prepares it on a waiting screen. This needs internet.
 - ***Proposed:* the waiting screen fetches only the first unit,** then opens it. The rest carries on in the background.
 - **Download on mobile data too,** because a unit is only about 1 to 1.5 MB. Settings gets a switch, "Only on Wi-Fi", which is off at first. *Agreed 2026-12-31.*
-- **Where the files live:** cheap file storage. Serverpod only tells the app which files to get, and doesn't send the audio itself.
+- **Where the files live:** on GitHub for now, beside the web version. *Oyindamola, 2026-12-31.* It is free, but GitHub doesn't allow it for an online business, and asks to stay under 100 GB a month. **So they must move before the app charges money.** To where is open:
+  - Oyindamola's idea is Serverpod, with the rest of the backend. Its cloud storage came out much dearer: about $60 a month for 1,000 learners and $6,100 for 100,000.
+  - Cloudflare R2 came out cheapest: $0 and about $290, plus about $11 a year for our own web address. *Prices of 2026-12-31. Check them again before choosing.*
 - **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
 - **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
 
@@ -384,14 +386,14 @@ Proves the lesson format before writing 50 more units in it.
   - **Built:** a lesson after A1 opens only when its unit is on the phone. Until then `UnitAudioGate` shows the right waiting screen. A download that stops carries on where it was, and by itself. The next two units download in the background. Settings gets "Only on Wi-Fi" as soon as a level after A1 is recorded.
   - **How it fits together:** `unitAudioProvider` says whether a unit is ready, `AudioDownloads` fetches it, and `AudioPlace` decides what comes with the app (A1) and what doesn't. A unit's `mouths.json` is also its list of files and sizes. Two packages, approved by Oyindamola on 2026-12-31: `path_provider` and `connectivity_plus`.
   - **Not tried on a phone yet.** The test bench has "Download Unit 1 for real", which gets A1 Unit 1 from the web version for free.
+  - **A unit may play an earlier unit's recordings,** because a line is recorded only once. `audioFoldersProvider` finds every folder a unit needs, so opening a unit out of order gets those too.
   - **Downloads run while the app is open,** not after it is closed. Closing it loses nothing.
   - **Still to do before A2 has audio:**
-    - **Ask Oyindamola which file storage to use,** because it may cost money. Then change the address in `audio_files_providers.dart`.
-    - **Upload A2's recordings there,** and leave them out of the phone builds.
+    - **Merge A2's recordings.** They stay in `assets/audio/a2/`. Every merge to main puts that folder online with the web version (`web.yml`), and the phones download it from there. The app itself carries only A1, so `pubspec.yaml` needs no change.
     - **Reviews and Practice** should only use words whose recording is on the phone.
-    - **The web version** needs to play later levels from that address. It downloads nothing.
     - **When a recording is replaced,** phones that already have the unit keep the old one.
     - **iPhone backups:** keep the downloaded folder out of them.
+  - **To move the files later:** copy the folders, keep their names, and change one address, `_audioSource` in `audio_files_providers.dart`. Phones keep what they have. Installed apps ask the old address until they are updated, so leave the files there for a while. The web version keeps its own copy until `web.yml` stops making it.
 
 ### Phase 7: Live conversation with Pompon
 
@@ -432,6 +434,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] Measure the real store download on Android and iPhone against the 100 MB target
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
+- [ ] **Before the app charges money:** move the recordings off GitHub (6.6)
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
   - **Before setting prices, double-check with Oyindamola what Apple and Google take.** They asked to be reminded. Checked on 2026-12-29, it was 15% on both: Apple's [Small Business Program](https://developer.apple.com/app-store/small-business-program/), which must be joined and is for under $1 million a year, and [Google Play](https://support.google.com/googleplay/android-developer/answer/112622) for subscriptions.
   - **Idea, not decided: RevenueCat** for subscriptions on iPhone, Android and web. [Free up to $2,500 a month](https://www.revenuecat.com/pricing) in sales, then 1%. It is a new package and a paid service, so ask first.
@@ -553,3 +556,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | Only recorded units can be opened (5.2b): A2 to C2 say "Soon" on the Road. After A1, Pompon waits at A2. An exam that isn't written no longer counts in the level's progress |
 | 2026-12-31 | Built the waiting screens Oyindamola approved: a new level, a unit, no internet and waiting for Wi-Fi, plus the "Only on Wi-Fi" row. They are on the test bench only: the app shows them once it downloads audio (6.6) |
 | 2026-12-31 | Audio after A1 downloads by itself, ahead of the learner, and the waiting screens show how far it is (6.6). New packages, approved by Oyindamola: `path_provider` and `connectivity_plus`. Learners see none of it until a later level is recorded |
+| 2026-12-31 | The recordings after A1 live on GitHub for now, beside the web version, and must move before the app charges money. They are out of the app itself. A unit also downloads the earlier recordings it reuses (6.6) |
