@@ -143,7 +143,7 @@ final class AudioServiceProvider
   }
 }
 
-String _$audioServiceHash() => r'830c7333644a19ececf54fe0587a4e90ba29ada5';
+String _$audioServiceHash() => r'56abcab1eaa88e8c206e3b99acb6c075cc7f7725';
 
 /// Lives only while a speaking drill is open, so the mic is let go after.
 
