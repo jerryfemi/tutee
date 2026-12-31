@@ -27,8 +27,7 @@ const _credits = [
     'Pompon',
     'Based on "Lip Sync/Visemes" by ElmerVergara, licensed under CC BY 4.0. '
         'We added his reactions and show him without the background and '
-        'letters. The app icon is our own drawing of him, in a sailor cap.\n'
-        'rive.app/marketplace/28687-54254-lip-syncvisemes\n'
+        'letters.\nrive.app/marketplace/28687-54254-lip-syncvisemes\n'
         'creativecommons.org/licenses/by/4.0',
   ),
   (
