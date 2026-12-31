@@ -91,9 +91,6 @@ abstract final class AppMotion {
   /// Between two readings of how loud the learner is.
   static const soundLevel = Duration(milliseconds: 100);
 
-  /// A device voice that is silent for this long is not coming.
-  static const voiceStart = Duration(seconds: 4);
-
   /// Between the parts of a word that are heard one after the other.
   static const betweenParts = Duration(milliseconds: 350);
 
