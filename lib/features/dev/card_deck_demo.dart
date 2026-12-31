@@ -42,7 +42,7 @@ class CardDeckDemo extends HookWidget {
               tag: 'New word',
               word: word,
               guide: guide,
-              sound: FrenchSound(word),
+              sound: FrenchSound(word, asset: 'assets/audio/a1/u01/$word.mp3'),
             ),
           ),
         ),
