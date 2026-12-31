@@ -100,51 +100,48 @@ final class LessonItemsProvider
 
 String _$lessonItemsHash() => r'176cdfabb34c18245fda1d275a6a40b1adf133f9';
 
-/// Pompon's recording of each word taught and of its example, by the French.
+/// Pompon's recordings of words, examples and right answers, by the French.
 
-@ProviderFor(wordRecordings)
-final wordRecordingsProvider = WordRecordingsProvider._();
+@ProviderFor(recordings)
+final recordingsProvider = RecordingsProvider._();
 
-/// Pompon's recording of each word taught and of its example, by the French.
+/// Pompon's recordings of words, examples and right answers, by the French.
 
-final class WordRecordingsProvider
+final class RecordingsProvider
     extends
         $FunctionalProvider<
-          AsyncValue<Map<String, String>>,
-          Map<String, String>,
-          FutureOr<Map<String, String>>
+          AsyncValue<Recordings>,
+          Recordings,
+          FutureOr<Recordings>
         >
-    with
-        $FutureModifier<Map<String, String>>,
-        $FutureProvider<Map<String, String>> {
-  /// Pompon's recording of each word taught and of its example, by the French.
-  WordRecordingsProvider._()
+    with $FutureModifier<Recordings>, $FutureProvider<Recordings> {
+  /// Pompon's recordings of words, examples and right answers, by the French.
+  RecordingsProvider._()
     : super(
         from: null,
         argument: null,
         retry: null,
-        name: r'wordRecordingsProvider',
+        name: r'recordingsProvider',
         isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
 
   @override
-  String debugGetCreateSourceHash() => _$wordRecordingsHash();
+  String debugGetCreateSourceHash() => _$recordingsHash();
 
   @$internal
   @override
-  $FutureProviderElement<Map<String, String>> $createElement(
-    $ProviderPointer pointer,
-  ) => $FutureProviderElement(pointer);
+  $FutureProviderElement<Recordings> $createElement($ProviderPointer pointer) =>
+      $FutureProviderElement(pointer);
 
   @override
-  FutureOr<Map<String, String>> create(Ref ref) {
-    return wordRecordings(ref);
+  FutureOr<Recordings> create(Ref ref) {
+    return recordings(ref);
   }
 }
 
-String _$wordRecordingsHash() => r'2fd768901797d744ba6abd37fbf0c9a957c09925';
+String _$recordingsHash() => r'14159e88fdf7d18367f1b991c0cfb0b88158100c';
 
 /// Null when every written lesson is done.
 
