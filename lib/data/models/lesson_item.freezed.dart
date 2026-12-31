@@ -21,7 +21,7 @@ mixin _$LessonItem {
  String? get pronunciation;/// Its parts, to hear one at a time. Empty when it has only one, or too
 /// many to show.
  List<Syllable> get syllables;/// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
-/// When null (or the file is missing) the app falls back to a TTS voice.
+/// When null, the line is looked up among the other recordings.
  String? get audio;/// Short explanation in English (usage, register, pronunciation tip).
  String? get note; String? get exampleFrench;/// Asset path of Pompon saying [exampleFrench], like [audio].
  String? get exampleAudio; String? get exampleEnglish;/// The verb it is a form of or built around, as in the dictionary, e.g.
@@ -260,7 +260,7 @@ class _LessonItem implements LessonItem {
 }
 
 /// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
-/// When null (or the file is missing) the app falls back to a TTS voice.
+/// When null, the line is looked up among the other recordings.
 @override final  String? audio;
 /// Short explanation in English (usage, register, pronunciation tip).
 @override final  String? note;
