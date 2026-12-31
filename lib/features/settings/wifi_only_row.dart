@@ -5,8 +5,8 @@ import '../../core/widgets/app_switch.dart';
 import '../../core/widgets/row_badge.dart';
 import '../../core/widgets/row_tile.dart';
 
-/// Keeps downloads off mobile data. It joins Settings, after Reminders, when
-/// the app starts downloading (step 6.6 in docs/PLAN.md).
+/// Keeps downloads off mobile data. Settings shows it once there is something
+/// to download.
 class WifiOnlyRow extends StatelessWidget {
   const WifiOnlyRow({super.key, required this.on, required this.onChanged});
 
