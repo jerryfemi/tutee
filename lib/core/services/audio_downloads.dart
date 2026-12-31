@@ -54,6 +54,7 @@ class AudioDownloads {
   final HttpClient _client;
 
   static const _atOnce = 4;
+  int _parts = 0;
   static final _recordingName = RegExp(r'^[a-z0-9_]+\.mp3$');
 
   File fileOf(String unit, String name) => File('${to.path}/$unit/$name');
@@ -110,6 +111,12 @@ class AudioDownloads {
     yield 1;
   }
 
+  /// Forgets a unit, so it can be downloaded again.
+  Future<void> delete(String unit) async {
+    final folder = Directory('${to.path}/$unit');
+    if (await folder.exists()) await folder.delete(recursive: true);
+  }
+
   void dispose() => _client.close(force: true);
 
   Future<bool> _has(String unit, String name, int size) async {
@@ -143,7 +150,8 @@ class AudioDownloads {
   Future<void> _save(String unit, String name, List<int> bytes) async {
     final file = fileOf(unit, name);
     await file.parent.create(recursive: true);
-    final part = File('${file.path}.part');
+    // Its own name each time, in case an earlier try is still finishing.
+    final part = File('${file.path}.${_parts++}.part');
     await part.writeAsBytes(bytes, flush: true);
     await part.rename(file.path);
   }
