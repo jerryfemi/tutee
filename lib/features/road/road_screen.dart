@@ -42,9 +42,11 @@ class RoadScreen extends ConsumerWidget {
             final units = course.unitsBefore(level);
             showNotYetSheet(
               context,
-              message:
-                  '${level.code.code} opens after ${before.code.code}. '
-                  'You have $units ${units == 1 ? 'unit' : 'units'} to go.',
+              message: level.isAvailable
+                  ? '${level.code.code} opens after ${before.code.code}. '
+                        'You have $units ${units == 1 ? 'unit' : 'units'} to go.'
+                  : 'Pompon is still recording ${level.code.code}. '
+                        'You can look inside already.',
               continueLabel: 'Continue ${here.code.code}',
               onContinue: () =>
                   next == null ? look(here) : context.push(next.path),

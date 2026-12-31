@@ -33,11 +33,16 @@ class StopName extends StatelessWidget {
     };
     final (note, color) = switch (state) {
       CourseState.done => ('Done', AppColors.successText),
+      CourseState.now when !level.isAvailable => ('Soon', AppColors.primaryText),
       CourseState.now => (
         'Unit ${level.now?.summary.number} of ${level.units.length}',
         AppColors.primaryText,
       ),
       CourseState.later when isGoal => ('Your goal', AppColors.accentText),
+      CourseState.later when !level.isAvailable => (
+        'Soon',
+        AppColors.textMuted,
+      ),
       CourseState.later => (
         before == null ? 'Coming up' : 'After ${before!.code.code}',
         AppColors.textMuted,

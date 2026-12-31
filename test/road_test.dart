@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/widgets/motion/grow.dart';
 import 'package:tutee/core/widgets/pompon/pompon.dart';
@@ -16,6 +17,23 @@ import 'package:tutee/features/road/road_stop.dart';
 
 import 'support/app_helpers.dart';
 import 'support/lesson_helpers.dart';
+import 'support/written_units.dart';
+
+/// The course as it will be once every written unit has Pompon's voice.
+Future<Syllabus> _allRecorded() async {
+  final syllabus = await fileContent().loadSyllabus();
+  return syllabus.copyWith(
+    levels: [
+      for (final level in syllabus.levels)
+        level.copyWith(
+          units: [
+            for (final unit in level.units)
+              unit.copyWith(isRecorded: unit.isWritten),
+          ],
+        ),
+    ],
+  );
+}
 
 void main() {
   Finder stop(CefrLevel level) => find.byWidgetPredicate(
@@ -25,7 +43,11 @@ void main() {
   testWidgets('a locked level says what opens it, and can be looked at', (
     tester,
   ) async {
-    final router = await openApp(tester, location: '/road');
+    final router = await openApp(
+      tester,
+      location: '/road',
+      overrides: [syllabusProvider.overrideWith((_) => _allRecorded())],
+    );
     await tapOn(tester, stop(CefrLevel.a2));
     expect(
       find.text('A2 opens after A1. You have 10 units to go.'),
@@ -35,6 +57,57 @@ void main() {
     expect(router.location, '/road/a2');
     expect(find.text('Coming up'), findsOneWidget);
     expect(find.text('Describe a trip'), findsOneWidget);
+  });
+
+  group('a level that is not recorded yet', () {
+    // A1 is done, so nothing but the recordings is in the way of A2.
+    final afterA1 = UserProgress(
+      plan: const LearnerPlan(),
+      completedLessonIds: {
+        for (final unit in writtenUnits)
+          if (unit.level == CefrLevel.a1)
+            for (final lesson in unit.lessons) lesson.id,
+      },
+      lastRoadPlace: 1,
+    );
+
+    testWidgets('says Soon on the road, and why', (tester) async {
+      final router = await openApp(tester, location: '/road');
+      // Every level after A1, except the one marked as the goal.
+      expect(find.text('Soon'), findsNWidgets(4));
+      await tapOn(tester, stop(CefrLevel.a2));
+      expect(
+        find.text('Pompon is still recording A2. You can look inside already.'),
+        findsOneWidget,
+      );
+      await tap(tester, 'Look inside A2');
+      expect(router.location, '/road/a2');
+      expect(find.text('Coming soon'), findsOneWidget);
+      expect(find.text('Locked'), findsNothing);
+    });
+
+    testWidgets('stays closed when the learner gets there', (tester) async {
+      final router = await openApp(
+        tester,
+        location: '/road/a2',
+        progress: afterA1,
+      );
+      expect(find.text("You're here"), findsOneWidget);
+      expect(
+        find.text('Pompon is still recording this level.'),
+        findsOneWidget,
+      );
+      expect(find.text('Continue'), findsNothing);
+      await tapOn(tester, find.text('Last weekend').last);
+      expect(router.location, '/road/a2');
+    });
+
+    for (final path in ['/unit/a2-u01', '/unit/a2-u01/lesson/a2-u01-l1']) {
+      testWidgets('$path does not play either', (tester) async {
+        await openApp(tester, location: path, progress: afterA1);
+        expect(find.textContaining('Bientôt'), findsOneWidget);
+      });
+    }
   });
 
   testWidgets('the current level leads to its lesson and unit', (tester) async {

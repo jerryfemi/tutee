@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:tutee/app/course_providers.dart' show unitIsOpenProvider;
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/text/french_text.dart';
@@ -63,6 +64,9 @@ void main() {
       overrides: [
         for (final unit in units)
           unitProvider(unit.id).overrideWith((_) async => unit),
+        // Written lessons are tested before they are recorded.
+        for (final unit in units)
+          unitIsOpenProvider(unit.id).overrideWith((_) async => true),
         audioServiceProvider.overrideWithValue(audio),
         recordingServiceProvider.overrideWithValue(FakeRecording()),
       ],

@@ -8,12 +8,90 @@ part of 'course_providers.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Every unit that is written, in course order.
+/// Whether a learner can open a unit: it is written, and Pompon recorded it.
+
+@ProviderFor(unitIsOpen)
+final unitIsOpenProvider = UnitIsOpenFamily._();
+
+/// Whether a learner can open a unit: it is written, and Pompon recorded it.
+
+final class UnitIsOpenProvider
+    extends $FunctionalProvider<AsyncValue<bool>, bool, FutureOr<bool>>
+    with $FutureModifier<bool>, $FutureProvider<bool> {
+  /// Whether a learner can open a unit: it is written, and Pompon recorded it.
+  UnitIsOpenProvider._({
+    required UnitIsOpenFamily super.from,
+    required String super.argument,
+  }) : super(
+         retry: null,
+         name: r'unitIsOpenProvider',
+         isAutoDispose: true,
+         dependencies: null,
+         $allTransitiveDependencies: null,
+       );
+
+  @override
+  String debugGetCreateSourceHash() => _$unitIsOpenHash();
+
+  @override
+  String toString() {
+    return r'unitIsOpenProvider'
+        ''
+        '($argument)';
+  }
+
+  @$internal
+  @override
+  $FutureProviderElement<bool> $createElement($ProviderPointer pointer) =>
+      $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<bool> create(Ref ref) {
+    final argument = this.argument as String;
+    return unitIsOpen(ref, argument);
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return other is UnitIsOpenProvider && other.argument == argument;
+  }
+
+  @override
+  int get hashCode {
+    return argument.hashCode;
+  }
+}
+
+String _$unitIsOpenHash() => r'19c9fd9225481d63f487155bc1e8fe71a8e8b91e';
+
+/// Whether a learner can open a unit: it is written, and Pompon recorded it.
+
+final class UnitIsOpenFamily extends $Family
+    with $FunctionalFamilyOverride<FutureOr<bool>, String> {
+  UnitIsOpenFamily._()
+    : super(
+        retry: null,
+        name: r'unitIsOpenProvider',
+        dependencies: null,
+        $allTransitiveDependencies: null,
+        isAutoDispose: true,
+      );
+
+  /// Whether a learner can open a unit: it is written, and Pompon recorded it.
+
+  UnitIsOpenProvider call(String unitId) =>
+      UnitIsOpenProvider._(argument: unitId, from: this);
+
+  @override
+  String toString() => r'unitIsOpenProvider';
+}
+
+/// Every unit that is written and recorded, in course order.
 
 @ProviderFor(writtenUnits)
 final writtenUnitsProvider = WrittenUnitsProvider._();
 
-/// Every unit that is written, in course order.
+/// Every unit that is written and recorded, in course order.
 
 final class WrittenUnitsProvider
     extends
@@ -23,7 +101,7 @@ final class WrittenUnitsProvider
           FutureOr<List<Unit>>
         >
     with $FutureModifier<List<Unit>>, $FutureProvider<List<Unit>> {
-  /// Every unit that is written, in course order.
+  /// Every unit that is written and recorded, in course order.
   WrittenUnitsProvider._()
     : super(
         from: null,

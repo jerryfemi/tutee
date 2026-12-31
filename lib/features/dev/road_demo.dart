@@ -96,6 +96,7 @@ CourseMap roadAfter(int lessons) {
                 title: unit.title,
                 focus: '',
                 contentPath: '',
+                isRecorded: true,
               ),
             ],
           ),

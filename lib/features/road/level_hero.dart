@@ -78,6 +78,13 @@ class LevelHero extends StatelessWidget {
             '${level.now!.summary.title}',
             style: AppText.label.copyWith(color: AppColors.onPrimary),
           ),
+          if (!level.isAvailable) ...[
+            const SizedBox(height: AppSpace.sm),
+            Text(
+              _stillRecording,
+              style: AppText.note.copyWith(color: AppColors.onPrimary),
+            ),
+          ],
           if (onContinue != null) ...[
             const SizedBox(height: AppSpace.lg),
             SquishyButton(
@@ -94,14 +101,16 @@ class LevelHero extends StatelessWidget {
         children: [
           _LevelName(
             level: level,
-            label: 'Coming up',
+            label: level.isAvailable ? 'Coming up' : 'Coming soon',
             labelColor: AppColors.textMuted,
             side: const _Lock(),
           ),
           const SizedBox(height: AppSpace.lg),
           Text(
-            'Opens after ${opensAfter?.code.code ?? 'the start'}. '
-            'You can look around now.',
+            level.isAvailable
+                ? 'Opens after ${opensAfter?.code.code ?? 'the start'}. '
+                      'You can look around now.'
+                : '$_stillRecording You can look around now.',
             style: AppText.note.copyWith(color: AppColors.textMuted),
           ),
         ],
@@ -109,6 +118,8 @@ class LevelHero extends StatelessWidget {
     };
   }
 }
+
+const _stillRecording = 'Pompon is still recording this level.';
 
 class _LevelName extends StatelessWidget {
   const _LevelName({
