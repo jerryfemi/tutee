@@ -127,7 +127,7 @@ void main() {
 
   test('a unit that is not there is our mistake, not the internet', () async {
     await expectLater(
-      downloads.download('a2/u01').drain<void>(),
+      downloads.download('c2/u01').drain<void>(),
       stops(offline: false),
     );
   });
