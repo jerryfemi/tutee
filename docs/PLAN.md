@@ -89,7 +89,8 @@ lib/
     srs/due_cards.dart      What to review now, and when more comes
     srs/review_session.dart One sitting of reviews
     srs/lesson_cards.dart   Turns a finished lesson into review cards
-    course/                 The next lesson, what lessons are called, the learner's
+    course/                 The next lesson, what lessons are called, the tip for
+                            a part of a word, the learner's
                             place on the road, and how long lessons and the next
                             level take
     practice/               What can be practised, Pompon's pick, and one session
@@ -308,6 +309,10 @@ Proves the lesson format before writing 50 more units in it.
   - **Recorded:** both stops have Pompon's voice (5.2). *Still to do: a French speaker listens to every pair.* If *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
   - **Telling the learner which sound they said** needs more than Azure. For French it [gives scores without naming the sounds](https://learn.microsoft.com/en-ca/azure/ai-services/speech-service/how-to-pronunciation-assessment). Test a second candidate beside it in 5.4: [wav2vec2-french-phonemizer](https://huggingface.co/Cnam-LMSSC/wav2vec2-french-phonemizer), free (MIT), which writes down the sounds it hears, nasal vowels included. *Its published results are on French speech in general, not on learners, and it would run on our own server, which costs something.*
   - **The test for both:** the pairs said well and said wrong, by several people, West African accents included. Suggested pass mark: a good take is called wrong at most 1 time in 20. Until one passes, the learner judges by ear.
+- [ ] **5.7c Break it down.** A new word can be opened part by part: hear *mer*, hear *ci*, then the whole word, then say it. Extra, with no score. *Done when: every part has a recording in Pompon's new voice, and a French speaker has checked the splits, tips and clips.*
+  - **Built:** the button under a new word, the page (`features/lesson/break_down/`), one tip for each part (`syllable_tip.dart`), and the parts of 316 words and phrases in A1. How to write them is in CURRICULUM.md, section 7.
+  - **Still to do:** record the 308 parts, once A1 has its new voice. `record_voice.yml` finds them; use `--missing`. Until then one test in `voice_recording_test.dart` fails on purpose, so words can't ship in two voices.
+  - **Later, not now** (Oyindamola, 2026-12-31): the course about sounds.
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
 - [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
 
@@ -473,3 +478,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
 | 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
+| 2026-12-31 | Step 5.7c started: "Break it down" on new words, for all of A1. The recordings of the parts are still to come |
