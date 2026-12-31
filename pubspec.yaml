@@ -65,6 +65,7 @@ dev_dependencies:
   riverpod_generator: ^4.0.10
   freezed: ^4.0.3
   json_serializable: ^6.15.2
+  flutter_launcher_icons: ^0.14.4
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

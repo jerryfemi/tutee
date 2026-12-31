@@ -1,0 +1,25 @@
+# The app icon: Pompon in his sailor cap. To change it, edit the drawings in
+# tool/app_icon/, run `node tool/app_icon/render.cjs`, then
+# `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  image_path: tool/app_icon/icon.png
+
+  # Android cuts its icons into a circle, a square or a drop, so the drawing
+  # has room around it. The one-colour version is for themed home screens.
+  android: true
+  min_sdk_android: 24
+  adaptive_icon_background: "#C9D5FF"
+  adaptive_icon_foreground: tool/app_icon/android_foreground.png
+  adaptive_icon_foreground_inset: 0
+  adaptive_icon_monochrome: tool/app_icon/android_monochrome.png
+
+  ios: true
+  remove_alpha_ios: true
+  image_path_ios_dark_transparent: tool/app_icon/ios_dark.png
+  image_path_ios_tinted_grayscale: tool/app_icon/ios_tinted.png
+
+  web:
+    generate: true
+    image_path: tool/app_icon/icon_web.png
+    background_color: "#2F5BFF"
+    theme_color: "#2F5BFF"
