@@ -151,6 +151,7 @@ lib/
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
+    opening/                      The opening screen, over the app once per start
     tour/                         The first look around, over the tabs
     shell/                        The four tabs around their screens, or the sidebar
     onboarding/                   The welcome, one file per step
@@ -421,6 +422,9 @@ Proves the lesson format before writing 50 more units in it.
 
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
+- [x] App icons: Pompon in a sailor cap, for iPhone (light, dark, tinted), Android (adaptive, themed) and web
+- [x] Opening screen: Pompon runs in with "tutee", lands on it and hops off to Home. The phone's launch screen is the same blue
+- [ ] Store screenshots, descriptions
 - [ ] Measure the real store download on Android and iPhone against the 100 MB target
 - [ ] App icons, splash screen, store screenshots, descriptions
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
@@ -538,4 +542,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
 | 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
 | 2026-12-31 | The calendar on Practice grows out of its button and shows the whole week, instead of opening in a sheet. Tap a day to see its theme, and start it on any day. Chosen by Oyindamola from two designs |
+| 2026-12-31 | The app has its own icon, chosen by Oyindamola: Pompon in a French sailor cap. New dev package `flutter_launcher_icons`, at their request, makes every size |
+| 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
 | 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |

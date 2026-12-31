@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 
 import '../motion/flight.dart';
 import 'pompon.dart';
+import 'pompon_landing.dart';
 import 'standing_pompon.dart';
 
 /// Pompon in one of the tabs. He is one character, so when another tab opens
@@ -21,6 +22,9 @@ class TabPompon extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Flight.betweenTabs(
     id: flight,
-    child: StandingPompon(height: height, reaction: reaction),
+    child: PomponLanding(
+      figure: (size) => Offset.zero & size,
+      child: StandingPompon(height: height, reaction: reaction),
+    ),
   );
 }

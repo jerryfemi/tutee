@@ -18,6 +18,7 @@ import 'card_deck_demo.dart';
 import 'finish_pieces_demo.dart';
 import 'lesson_pieces_demo.dart';
 import 'motion_demo.dart';
+import 'opening_demo.dart';
 import 'page_pieces_demo.dart';
 import 'practice_pieces_demo.dart';
 import 'reminders_demo.dart';
@@ -261,6 +262,10 @@ class ComponentsScreen extends HookWidget {
               Text('Road', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const RoadDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Opening screen', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const OpeningDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Waiting and errors', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

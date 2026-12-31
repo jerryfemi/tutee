@@ -24,5 +24,14 @@ Future<void> main() async {
 
   // The Serverpod backend client is set up here in Phase 6 (docs/PLAN.md).
 
-  runApp(const ProviderScope(retry: noAutomaticRetry, child: TuteeApp()));
+  // A link to one page, or a refresh there on the web, goes straight to it.
+  final atHome =
+      WidgetsBinding.instance.platformDispatcher.defaultRouteName == '/';
+
+  runApp(
+    ProviderScope(
+      retry: noAutomaticRetry,
+      child: TuteeApp(opening: atHome),
+    ),
+  );
 }
