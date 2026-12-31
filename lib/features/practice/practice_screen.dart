@@ -20,9 +20,10 @@ import '../review/review_row.dart';
 import '../review/review_words.dart';
 import 'open_practice.dart';
 import 'pick_card.dart';
+import 'planned_day.dart';
 import 'practice_choices.dart';
 import 'practice_words.dart';
-import 'week_sheet.dart';
+import 'week_panel.dart';
 
 /// The Practice tab: Pompon's pick of the day, the words to review, and
 /// anything else the learner would rather do.
@@ -38,7 +39,7 @@ class PracticeScreen extends ConsumerWidget {
         empty: (book) => book.isEmpty
             ? StatusView.empty(
                 french: 'Rien à pratiquer !',
-                message: 'Finish a lesson, then practise it here your way.',
+                message: 'Finish a lesson, then practice it here your way.',
                 actionLabel: 'Go to your lessons',
                 actionIcon: AppIcons.play,
                 onAction: () => context.go('/'),
@@ -76,13 +77,13 @@ class _Practice extends ConsumerWidget {
         title: theme.soon,
         message: lesson == null
             ? 'The lesson that opens this is still being written.'
-            : 'Finish $lesson, then practise ${theme.object} here any time.',
+            : 'Finish $lesson, then practice ${theme.object} here any time.',
         continueLabel: next == null
             ? 'Go to the road'
             : 'Go to ${next.name}',
         onContinue: () =>
             next == null ? context.go('/road') : context.push(next.path),
-        lookLabel: 'Practise ${instead.object}',
+        lookLabel: 'Practice ${instead.object}',
         onLook: () => open(instead),
       );
     }
@@ -112,15 +113,17 @@ class _Practice extends ConsumerWidget {
                 ),
               ),
               const SizedBox(width: AppSpace.sm),
-              SquishyIconButton(
-                icon: AppIcons.calendar,
-                label: "Pompon's week",
-                size: AppSpace.minTouch,
-                onPressed: () => showWeekSheet(
-                  context,
-                  now: now,
-                  pick: pick,
-                  onStart: startPick,
+              // Its own context, because the week grows out of the button.
+              Builder(
+                builder: (context) => SquishyIconButton(
+                  icon: AppIcons.calendar,
+                  label: "Pompon's week",
+                  size: AppSpace.minTouch,
+                  onPressed: () => showWeekPanel(
+                    context,
+                    days: plannedWeek(book),
+                    onStart: open,
+                  ),
                 ),
               ),
             ],

@@ -49,19 +49,20 @@ Agreed with Oyindamola on 2026-12-30 and 2026-12-31. Nothing here is built yet: 
 - **Most learners should never wait.** The first units of the next level download while the learner finishes this one. *Proposed: keep the next two units ready, starting two units before the level ends.*
 - **Going to the next level** can be tapped at any time. If its audio isn't there yet, Pompon prepares it on a waiting screen. This needs internet.
 - ***Proposed:* the waiting screen fetches only the first unit,** then opens it. The rest carries on in the background.
-- ***Proposed:* download on mobile data too,** because a unit is only about 1 to 1.5 MB. A switch in Settings, "Only on Wi-Fi", is off at first.
+- **Download on mobile data too,** because a unit is only about 1 to 1.5 MB. Settings gets a switch, "Only on Wi-Fi", which is off at first. *Agreed 2026-12-31; off at first is Claude's advice.*
 - **Where the files live:** cheap file storage. Serverpod only tells the app which files to get, and doesn't send the audio itself.
 - **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
 - **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
 
-**What the learner sees when audio is missing** (*Proposed wording. Not drawn yet*)
+**What the learner sees when audio is missing.** Drawn on 2026-12-31, waiting for Oyindamola's yes: [Tutee waiting screens](https://claude.ai/artifact/6LMbyBqAei8D3Qv4cjJX65)
 
 | When | Pompon | Words | Button |
 |---|---|---|---|
-| Opening a unit that is still downloading | Thinking, with real progress | *Un instant…* "Pompon is setting things up." | Back |
-| Going to a new level | Thinking, with real progress | *On prépare le niveau A2…* "Preparing your new level." | Back |
-| No internet | Offline | *Pas de connexion.* "You're not connected to the internet. Connect once to get this unit, and it stays on your phone." | Try again, or go back to finished lessons |
-| Something failed on our side | Oops | *Oups !* "This didn't load." | Try again |
+| Going to a new level | Runs along the road from A1 to A2 as it downloads | *On prépare le niveau A2…* "Preparing your new level." | Close |
+| Opening a unit that is still downloading | In his orb, whose ring fills up as it downloads | *Un instant…* "Pompon is setting things up." | Close |
+| No internet | Offline | *Pas de connexion* "You're not connected to the internet. This unit carries on by itself when you're back online." | Try again, or go to finished lessons |
+| "Only on Wi-Fi" is on, and there is no Wi-Fi | Offline | *On attend le Wi-Fi…* "You chose to download only on Wi-Fi. This unit is about 1.4 MB." | Use mobile data this once, or go to finished lessons |
+| Something failed on our side | Oops, as today | *Oups !* "This didn't load." | Try again |
 
 **Sizes**
 
@@ -262,7 +263,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Still to do:** My words with search (the design isn't approved yet), and Past chats (they need live calls).
 - [x] **4.4b Practice by choice.** The learner picks what to do today, or follows Pompon's pick.
   - **The choices:** verbs, speaking, listening, words by topic, and my mistakes. Reviewing words is a row under Pompon's pick.
-  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan.
+  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan. The calendar button grows into the whole week, where any day's theme can be started (`week_panel.dart`).
   - **Only finished lessons are practised.** `PracticeBook._finishedLessons` is the one place that decides it. *To talk about: practising things not reached on the Road.*
   - **A practice has 15 drills,** about 5 minutes. Missed ones come first, then what practice hasn't shown yet, then what it showed longest ago. See `practiceSession`.
   - **A choice needs 8 drills to open,** so verbs open after Lesson 2. My mistakes needs one.
@@ -311,9 +312,9 @@ Proves the lesson format before writing 50 more units in it.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
 - [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
 - [ ] **5.2b Only Pompon's voice.** Take out the phone's own voice everywhere. *Done when: the app has no text-to-speech left, and a test fails if an open lesson has a line without a recording.*
-  - **Record what A1 still lacks.** After PR 67, about 314 lines have no recording: mostly the right answers of "Say it in French", "Build it" and "Say it in writing", and a few "odd one out" words.
+  - **Record what A1 still lacks.** After PR 67, 351 lines have no recording, mostly right answers. They are being recorded on the branch `claude/answers-in-pompons-voice`, which also adds the test for A1.
   - **Then remove the fallback** in `audio_service.dart`, and its package, `flutter_tts`.
-  - ***Proposed:* A2 to C2 say "Soon" on the Road until they are recorded.** Their lessons are open today and none is recorded, so without the phone's voice they would be silent.
+  - **A2 to C2 say "Soon" on the Road until they are recorded.** Agreed 2026-12-31. Their lessons are open today and none is recorded, so without the phone's voice they would be silent.
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -379,7 +380,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 - [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
-  - **Draw the waiting screens first** and show them to Oyindamola. `StatusView` already has the loading and failed looks, and Pompon already has an offline pose. The no-internet screen is new.
+  - **Build the waiting screens as drawn,** once Oyindamola says yes. `StatusView` already has the loading and failed looks, and Pompon already has an offline pose.
   - **Check for the files before a lesson opens,** never in the middle of one.
   - **Download each unit's `mouths.json` with its recordings,** or Pompon's mouth goes back to guessing.
   - **A download that stops carries on where it was,** and the no-internet screen goes away by itself when the internet returns.
@@ -536,4 +537,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
 | 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
+| 2026-12-31 | The calendar on Practice grows out of its button and shows the whole week, instead of opening in a sheet. Tap a day to see its theme, and start it on any day. Chosen by Oyindamola from two designs |
 | 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |

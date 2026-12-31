@@ -56,7 +56,7 @@ class PlanRow extends HookWidget {
       ),
       PlanTask.practice => (
         theme.icon,
-        'Practise ${theme.object}',
+        'Practice ${theme.object}',
         "Pompon's pick for ${dayName(day)}",
       ),
       PlanTask.lesson when done => (
