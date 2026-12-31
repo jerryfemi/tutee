@@ -57,6 +57,8 @@ enum AppIcons {
   eye,
   eyeOff,
   bell,
+  wifi,
+  download,
   // What to practise
   running,
   headphones,
