@@ -7,6 +7,7 @@ import '../features/opening/opening_curtain.dart';
 import 'reminder_providers.dart';
 import 'router.dart';
 import 'theme.dart';
+import 'unit_audio_providers.dart';
 
 class TuteeApp extends ConsumerWidget {
   const TuteeApp({super.key, this.router, this.opening = false});
@@ -20,7 +21,9 @@ class TuteeApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     // Kept up to date for as long as the app is open.
-    ref.listen(plannedRemindersProvider, (_, _) {});
+    ref
+      ..listen(plannedRemindersProvider, (_, _) {})
+      ..listen(audioAheadProvider, (_, _) {});
 
     return MaterialApp.router(
       title: 'Tutee',
