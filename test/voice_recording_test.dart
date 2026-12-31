@@ -42,14 +42,18 @@ void main() {
     });
 
     // Without its file, a line is said by the phone's own voice.
-    test('every word of A1 and its example has a recording', () {
+    test('every word of A1, its parts and its example have a recording', () {
       for (final file in Directory('assets/content/a1').listSync()) {
         if (file is! File || !file.path.contains('unit_')) continue;
         final unit = Unit.fromJson(
           jsonDecode(file.readAsStringSync()) as Map<String, dynamic>,
         );
         for (final item in unit.allItems) {
-          for (final path in [item.audio, item.exampleAudio]) {
+          for (final path in [
+            item.audio,
+            item.exampleAudio,
+            for (final part in item.syllables) part.audio,
+          ]) {
             expect(path, isNotNull, reason: '${unit.id} ${item.id}');
             expect(File(path!).existsSync(), isTrue, reason: path);
           }
