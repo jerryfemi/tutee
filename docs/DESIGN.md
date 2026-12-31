@@ -51,6 +51,8 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Practice** has Pompon's pick of the day in the blue card, then everything else as `PracticeTile`s: on an edge, because they are buttons. A locked one lies flat, and says what opens it when pressed.
 - **`Celebration`** is the blue end screen of a lesson, a practice or a review. Confetti is for lessons only.
 - **Sheets** go through `showAppSheet`.
+- **`showGrowingPanel`** is for something that belongs to one round button, such as Pompon's week. The button grows into the panel, and its close button sits where the button was.
+- **Pompon's week** shows all seven days. One is open: it swells, turns blue, and has Pompon and a Start button. Any day's theme can be started today.
 - **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 - **Settings** pages use `SettingsPage`. A row that turns something on has an `AppSwitch`, and the whole row can be tapped.
 - **Pages that ask for something** use `FormPage`: the buttons stand at the bottom, by the thumb.
