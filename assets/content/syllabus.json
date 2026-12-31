@@ -118,70 +118,80 @@
           "number": 1,
           "title": "Last weekend",
           "focus": "Passé composé with avoir",
-          "contentPath": "assets/content/a2/unit_01.json"
+          "contentPath": "assets/content/a2/unit_01.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u02",
           "number": 2,
           "title": "Trips",
           "focus": "Passé composé with être",
-          "contentPath": "assets/content/a2/unit_02.json"
+          "contentPath": "assets/content/a2/unit_02.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u03",
           "number": 3,
           "title": "Daily habits",
           "focus": "Reflexive verbs",
-          "contentPath": "assets/content/a2/unit_03.json"
+          "contentPath": "assets/content/a2/unit_03.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u04",
           "number": 4,
           "title": "Body & health",
           "focus": "At the doctor",
-          "contentPath": "assets/content/a2/unit_04.json"
+          "contentPath": "assets/content/a2/unit_04.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u05",
           "number": 5,
           "title": "Travel & bookings",
           "focus": "Transport, hotels",
-          "contentPath": "assets/content/a2/unit_05.json"
+          "contentPath": "assets/content/a2/unit_05.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u06",
           "number": 6,
           "title": "Weather",
           "focus": "Seasons, comparisons",
-          "contentPath": "assets/content/a2/unit_06.json"
+          "contentPath": "assets/content/a2/unit_06.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u07",
           "number": 7,
           "title": "Childhood",
           "focus": "Imparfait introduction",
-          "contentPath": "assets/content/a2/unit_07.json"
+          "contentPath": "assets/content/a2/unit_07.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u08",
           "number": 8,
           "title": "Clothes",
           "focus": "le/la/lui pronouns",
-          "contentPath": "assets/content/a2/unit_08.json"
+          "contentPath": "assets/content/a2/unit_08.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u09",
           "number": 9,
           "title": "Invitations",
           "focus": "Futur simple",
-          "contentPath": "assets/content/a2/unit_09.json"
+          "contentPath": "assets/content/a2/unit_09.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u10",
           "number": 10,
           "title": "Work & study",
           "focus": "il faut, giving advice",
-          "contentPath": "assets/content/a2/unit_10.json"
+          "contentPath": "assets/content/a2/unit_10.json",
+          "isRecorded": true
         },
         {
           "id": "a2-u11",
