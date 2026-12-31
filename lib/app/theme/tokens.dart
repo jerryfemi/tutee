@@ -90,6 +90,9 @@ abstract final class AppMotion {
   /// A device voice that is silent for this long is not coming.
   static const voiceStart = Duration(seconds: 4);
 
+  /// Between the parts of a word that are heard one after the other.
+  static const betweenParts = Duration(milliseconds: 350);
+
   /// How early Pompon's mouth moves, because a change of shape takes 60 ms
   /// (tool/pompon/quick_mouth.dart).
   static const mouthLead = Duration(milliseconds: 40);
