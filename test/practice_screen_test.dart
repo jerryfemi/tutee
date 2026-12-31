@@ -90,7 +90,7 @@ void main() {
     expect(find.text('1 to fix'), findsOneWidget);
     await tapOn(tester, choice('My mistakes'));
     await playRight(tester, byId[missed]!);
-    expect(find.text('Practise my mistakes again'), findsNothing);
+    expect(find.text('Practice my mistakes again'), findsNothing);
     await tap(tester, 'Back to practice');
     await tester.pump(AppMotion.streakTick);
     await tap(tester, 'Keep going');
@@ -114,14 +114,14 @@ void main() {
     await tap(tester, 'Next');
     // Right the second time only, so it stays.
     expect(find.text('Saved in My mistakes'), findsOneWidget);
-    await tap(tester, 'Practise my mistakes again');
+    await tap(tester, 'Practice my mistakes again');
     await tester.pump(AppMotion.streakTick);
     await tap(tester, 'Keep going');
 
     // A new round, and leaving it.
     expect(tile(e.answer), findsOneWidget);
     await tapOn(tester, find.byTooltip('Leave the lesson'));
-    expect(find.text('Stop practising?'), findsOneWidget);
+    expect(find.text('Stop practicing?'), findsOneWidget);
     await tap(tester, 'Leave for now');
     expect(find.text('1 to fix'), findsOneWidget);
   });
@@ -173,7 +173,7 @@ void main() {
       overrides: [nowProvider.overrideWithValue(monday)],
     );
     expect(find.text("Pompon's pick for Monday"), findsOneWidget);
-    await tap(tester, 'Practise verbs');
+    await tap(tester, 'Practice verbs');
     expect(router.location, '/practice/verbs');
   });
 
