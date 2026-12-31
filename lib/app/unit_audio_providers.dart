@@ -7,6 +7,7 @@ import '../core/services/audio_downloads.dart';
 import '../core/services/connection_service.dart';
 import '../domain/audio/audio_place.dart';
 import '../domain/audio/unit_audio.dart';
+import '../features/lesson/lines_played.dart';
 import 'audio_files_providers.dart';
 import 'course_providers.dart';
 import 'providers.dart';
@@ -35,6 +36,21 @@ class MobileDataOnce extends _$MobileDataOnce {
 Future<bool> wifiOnly(Ref ref) =>
     ref.watch(progressProvider.selectAsync((p) => p.settings.wifiOnly));
 
+/// The folders of every recording a unit plays that doesn't come with the app.
+/// Its own, and those of earlier units, whose lines aren't recorded twice.
+@riverpod
+Future<Set<String>> audioFolders(Ref ref, String unitId) async {
+  final loading = ref.watch(unitProvider(unitId).future);
+  final recordings = await ref.watch(recordingsProvider.future);
+  final unit = await loading;
+  return {
+    AudioPlace.folderOf(unitId),
+    for (final (french, audio) in linesPlayedIn(unit))
+      if (audio ?? recordings[french] case final path?)
+        AudioPlace.of(path).folder,
+  }.where((folder) => !AudioPlace.isInApp(folder)).toSet();
+}
+
 /// Brings a unit's recordings to the phone if they aren't there, and says how
 /// that goes. It starts again by itself when the connection or the setting
 /// changes, and carries on where it was.
@@ -42,8 +58,7 @@ Future<bool> wifiOnly(Ref ref) =>
 /// An error means that something is wrong on our side, or the phone is full.
 @Riverpod(keepAlive: true)
 Stream<UnitAudio> unitAudio(Ref ref, String unitId) async* {
-  final folder = AudioPlace.folderOf(unitId);
-  if (kIsWeb || AudioPlace.isInApp(folder)) {
+  if (kIsWeb || AudioPlace.isInApp(AudioPlace.folderOf(unitId))) {
     yield const UnitAudio.ready();
     return;
   }
@@ -52,8 +67,13 @@ Stream<UnitAudio> unitAudio(Ref ref, String unitId) async* {
   final connecting = ref.watch(connectionProvider.future);
   final choosing = ref.watch(wifiOnlyProvider.future);
   final once = ref.watch(mobileDataOnceProvider(unitId));
+  final finding = ref.watch(audioFoldersProvider(unitId).future);
   final downloads = await ref.watch(audioDownloadsProvider.future);
-  if (await downloads.isReady(folder)) {
+  final missing = [
+    for (final folder in await finding)
+      if (!await downloads.isReady(folder)) folder,
+  ];
+  if (missing.isEmpty) {
     yield const UnitAudio.ready();
     return;
   }
@@ -62,14 +82,20 @@ Stream<UnitAudio> unitAudio(Ref ref, String unitId) async* {
   final waits = onMobileData && await choosing && !once;
   try {
     if (waits) {
-      yield UnitAudio.waitingForWifi(await downloads.missingBytes(folder));
+      var bytes = 0;
+      for (final folder in missing) {
+        bytes += await downloads.missingBytes(folder);
+      }
+      yield UnitAudio.waitingForWifi(bytes);
       return;
     }
-    await for (final progress in downloads.download(folder)) {
-      yield progress == 1
-          ? const UnitAudio.ready()
-          : UnitAudio.preparing(progress);
+    for (final (done, folder) in missing.indexed) {
+      await for (final progress in downloads.download(folder)) {
+        final all = (done + progress) / missing.length;
+        if (all < 1) yield UnitAudio.preparing(all);
+      }
     }
+    yield const UnitAudio.ready();
   } on DownloadStopped catch (e) {
     debugPrint('$unitId: $e');
     if (!e.isOffline) rethrow;
