@@ -30,13 +30,14 @@ import torch
 from faster_whisper import WhisperModel
 
 from judge_take import (
-    LEAST_MELODY, RATE, Track, alike, noises, sounds_of, syllables,
-    without_strays,
+    LEAST_MELODY, RATE, Track, alike, noises, readings_of, sounds_of,
+    syllables, without_strays,
 )  # fmt: skip
 from kyutai_voice import load_voice, say_raw, without_noise
 
-# With the listener beside the voice, more wouldn't fit in 16 GB.
-MOST_TOGETHER = 8
+# With the listener beside the voice, more wouldn't fit in 16 GB. A graphics
+# card has its own memory, and is hardly slower with more at once.
+MOST_TOGETHER = 24 if torch.cuda.is_available() else 8
 
 # What he says before the line. None: nothing.
 ROUNDS = [
@@ -92,6 +93,16 @@ def cut_out(samples, has_lead):
 class Listener:
     def __init__(self):
         self.model = WhisperModel("small", device="cpu", compute_type="int8")
+        if torch.cuda.is_available():
+            on_cpu = self.model
+            try:
+                self.model = WhisperModel(
+                    "small", device="cuda", compute_type="float16"
+                )
+                self.hears(np.random.default_rng(0).normal(0, 0.1, RATE))
+            except (RuntimeError, ValueError) as error:
+                print(f"The listener stays off the graphics card: {error}")
+                self.model = on_cpu
 
     def hears(self, samples):
         # It listens at 16 kHz.
@@ -116,7 +127,7 @@ def judge(samples, line, listener, pitch):
     wrong = noises(samples, line)
     melody, usual = Track(samples).melody()
     heard = listener.hears(samples)
-    words = alike(sounds_of(line), sounds_of(heard))
+    words = max(alike(sounds_of(line), said) for said in readings_of(heard))
     if words < 0.985:
         wrong.append("other words")
 
@@ -147,13 +158,16 @@ def judge(samples, line, listener, pitch):
 
 
 def main():
+    job_start = time.time()
     job = json.load(sys.stdin)
     lines, out = job["lines"], Path(job["out"])
     out.mkdir(parents=True, exist_ok=True)
     tts, voice = load_voice(job)
     listener = Listener()
     best = {}
+    print(f"Ready to speak after {time.time() - job_start:.0f} seconds", flush=True)
     started = time.time()
+    speaking = takes = 0
     for turn in range(job["rounds"]):
         torch.manual_seed(1000 * job["seed"] + turn + 1)
         leads = ROUNDS[turn % len(ROUNDS)]
@@ -173,7 +187,11 @@ def main():
                 " ".join(filter(None, [lead, spelled_for_voice(lines[i]), "Voilà !"]))
                 for i, lead in group
             ]
-            for (i, lead), (raw, rate) in zip(group, say_raw(tts, voice, asked)):
+            before = time.time()
+            said = list(say_raw(tts, voice, asked))
+            speaking += time.time() - before
+            takes += len(group)
+            for (i, lead), (raw, rate) in zip(group, said):
                 line = cut_out(raw, lead is not None)
                 if line is None:
                     continue
@@ -195,6 +213,12 @@ def main():
             f"something wrong, after {minutes:.0f} minutes",
             flush=True,
         )
+    total = time.time() - started
+    print(
+        f"{takes} takes of {len(lines)} lines in {total:.0f} seconds: "
+        f"{speaking:.0f} speaking, {total - speaking:.0f} checking",
+        flush=True,
+    )
     report = [
         {"french": line, **best.get(i, {"wrong": ["no take"]})}
         for i, line in enumerate(lines)
