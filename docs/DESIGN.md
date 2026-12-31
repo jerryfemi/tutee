@@ -29,6 +29,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Beside each other on a wide screen.** `StageAndPanel` puts what there is to look at on the left and the white panel on the right, as a card. An upright tablet keeps the phone's arrangement, with answers at most 560 wide. It also does the intro, new words, speaking and every celebration. The welcome uses `TwoHalves`, without a panel.
 - **Blue screens** are for meeting a word and for Word flash. A new word is a white card on top of a deck, and the words still to come wait behind it.
 - **Feedback** appears under the answers with the Next button. Above the panel, Pompon steps aside to make room, as he does for the keyboard when the answer is typed. Beside it he stays.
+- **Break it down** opens from a new word, on blue. One tile for each part, the part being played lit, silent letters pale, and one tip at a time. It is an extra: no score, and closing it goes back to the word.
 - **A sound stop** looks like a lesson. Its sound card is a word card with numbered steps for the mouth. After `soundAlike`, each option shows its meaning and has its own play button.
 - **The progress bar has one part per phase** of the lesson.
 - **No lesson stops halfway,** not even the first one.
