@@ -177,8 +177,13 @@ def main():
                 line = cut_out(raw, lead is not None)
                 if line is None:
                     continue
-                line = without_strays(without_noise(line, rate), lines[i])
-                take = judge(line, lines[i], listener, job["pitch"])
+                try:
+                    line = without_strays(without_noise(line, rate), lines[i])
+                    take = judge(line, lines[i], listener, job["pitch"])
+                except (IndexError, ValueError) as error:
+                    # One strange take must not cost hours of good ones.
+                    print(f"Skipped a take of {lines[i]!r}: {error}", flush=True)
+                    continue
                 take["asked"] = f"{lead} (round {turn + 1})"
                 if i not in best or take["score"] > best[i]["score"]:
                     best[i] = take
