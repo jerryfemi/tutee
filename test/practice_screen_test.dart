@@ -6,7 +6,10 @@ import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/features/lesson/drill_player.dart';
+import 'package:tutee/features/practice/day_row.dart';
 import 'package:tutee/features/practice/practice_tile.dart';
+import 'package:tutee/features/practice/practice_words.dart';
+import 'package:tutee/features/practice/week_panel.dart';
 import 'package:tutee/features/streak/streak_screen.dart';
 
 import 'support/app_helpers.dart';
@@ -28,6 +31,17 @@ void main() {
 
   Finder choice(String title) =>
       find.byWidgetPredicate((w) => w is PracticeTile && w.title == title);
+
+  final week = find.byTooltip("Pompon's week");
+  Finder inWeek(String text) =>
+      find.descendant(of: find.byType(WeekPanel), matching: find.text(text));
+
+  /// The one day that shows its plan.
+  String opened(WidgetTester tester) => tester
+      .widgetList<DayRow>(find.byType(DayRow))
+      .singleWhere((row) => row.isOpen)
+      .day
+      .name;
 
   Exercise onScreen(WidgetTester tester, Set<String> done) {
     final player = tester.widget<DrillPlayer>(find.byType(DrillPlayer));
@@ -90,7 +104,7 @@ void main() {
     expect(find.text('1 to fix'), findsOneWidget);
     await tapOn(tester, choice('My mistakes'));
     await playRight(tester, byId[missed]!);
-    expect(find.text('Practise my mistakes again'), findsNothing);
+    expect(find.text('Practice my mistakes again'), findsNothing);
     await tap(tester, 'Back to practice');
     await tester.pump(AppMotion.streakTick);
     await tap(tester, 'Keep going');
@@ -114,14 +128,14 @@ void main() {
     await tap(tester, 'Next');
     // Right the second time only, so it stays.
     expect(find.text('Saved in My mistakes'), findsOneWidget);
-    await tap(tester, 'Practise my mistakes again');
+    await tap(tester, 'Practice my mistakes again');
     await tester.pump(AppMotion.streakTick);
     await tap(tester, 'Keep going');
 
     // A new round, and leaving it.
     expect(tile(e.answer), findsOneWidget);
     await tapOn(tester, find.byTooltip('Leave the lesson'));
-    expect(find.text('Stop practising?'), findsOneWidget);
+    expect(find.text('Stop practicing?'), findsOneWidget);
     await tap(tester, 'Leave for now');
     expect(find.text('1 to fix'), findsOneWidget);
   });
@@ -153,17 +167,63 @@ void main() {
     expect(player.lesson.title, 'Names');
   });
 
-  testWidgets("Pompon's week starts today's theme", (tester) async {
+  testWidgets("Pompon's week opens on today, which starts", (tester) async {
     final router = await openApp(
       tester,
       location: '/practice',
       progress: after(5),
       overrides: [nowProvider.overrideWithValue(monday)],
     );
-    await tapOn(tester, find.byTooltip("Pompon's week"));
-    expect(find.text('Today'), findsOneWidget);
-    await tap(tester, 'Start verbs');
+    await tapOn(tester, week);
+    expect(opened(tester), 'Monday');
+    expect(find.text('Verbs · 5 min'), findsOneWidget);
+    await tapOn(tester, inWeek('Start'));
+    expect(find.byType(WeekPanel), findsNothing);
     expect(router.location, '/practice/verbs');
+  });
+
+  testWidgets("another day's theme starts today", (tester) async {
+    final router = await openApp(
+      tester,
+      location: '/practice',
+      progress: after(5),
+      overrides: [nowProvider.overrideWithValue(monday)],
+    );
+    await tapOn(tester, week);
+    await tapOn(tester, inWeek('Tuesday'));
+    expect(opened(tester), 'Tuesday');
+    // One day at a time.
+    expect(inWeek('Start'), findsOneWidget);
+    await tapOn(tester, inWeek('Start'));
+    expect(router.location, '/practice/listening');
+  });
+
+  testWidgets('a day that is not open yet says why', (tester) async {
+    await openApp(
+      tester,
+      location: '/practice',
+      progress: after(1),
+      overrides: [nowProvider.overrideWithValue(monday)],
+    );
+    await tapOn(tester, week);
+    await tapOn(tester, inWeek('Saturday'));
+    expect(find.text('Verbs · Opens in lesson 2'), findsOneWidget);
+    expect(inWeek('Start'), findsNothing);
+    await tapOn(tester, inWeek('Friday'));
+    expect(find.text('My mistakes · Nothing to fix'), findsOneWidget);
+    expect(inWeek('Start'), findsNothing);
+  });
+
+  testWidgets("today's theme can be done again", (tester) async {
+    await openApp(
+      tester,
+      location: '/practice',
+      progress: after(5).copyWith(lastPickDate: monday),
+      overrides: [nowProvider.overrideWithValue(monday)],
+    );
+    await tapOn(tester, week);
+    expect(find.text('Verbs · Done for today'), findsOneWidget);
+    expect(inWeek('Again'), findsOneWidget);
   });
 
   testWidgets('Home has the pick, and it opens', (tester) async {
@@ -173,7 +233,7 @@ void main() {
       overrides: [nowProvider.overrideWithValue(monday)],
     );
     expect(find.text("Pompon's pick for Monday"), findsOneWidget);
-    await tap(tester, 'Practise verbs');
+    await tap(tester, 'Practice verbs');
     expect(router.location, '/practice/verbs');
   });
 
@@ -197,9 +257,13 @@ void main() {
       overrides: [nowProvider.overrideWithValue(monday)],
     );
     expect(tester.takeException(), isNull);
-    await tapOn(tester, find.byTooltip("Pompon's week"));
+    await tapOn(tester, week);
+    for (final day in weekdays.reversed) {
+      await tapOn(tester, inWeek(day));
+      expect(opened(tester), day);
+    }
     expect(tester.takeException(), isNull);
-    await tap(tester, 'Start verbs');
+    await tapOn(tester, inWeek('Start'));
     expect(tester.takeException(), isNull);
   });
 }
