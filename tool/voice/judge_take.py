@@ -81,15 +81,17 @@ class Track:
             power = np.abs(np.fft.rfft(part * window, 2048)) ** 2
             same = np.fft.irfft(power)
             repeats = same[60:330] / alone[60:330] * alone[0] / same[0]
+            self.deep[i] = (
+                power[(tones > 60) & (tones < 900)].sum()
+                / power[tones > 60].sum()
+            )
+            if repeats.max() <= 0:
+                continue  # Nothing repeats in a hiss.
             self.hum[i] = repeats.max()
             # The shortest good match: a longer one is an octave too low.
             first = np.flatnonzero(repeats > 0.92 * repeats.max())[0]
             top = first + repeats[first : first + 12].argmax()
             self.pitch[i] = RATE / (60 + top)
-            self.deep[i] = (
-                power[(tones > 60) & (tones < 900)].sum()
-                / power[tones > 60].sum()
-            )
         self.loud -= self.loud.max()
 
     @property
