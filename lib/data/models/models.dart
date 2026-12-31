@@ -6,6 +6,7 @@ export 'learner_plan.dart';
 export 'learner_settings.dart';
 export 'lesson_item.dart';
 export 'lesson_run.dart';
+export 'recorded_line.dart';
 export 'reminders.dart';
 export 'roleplay_scenario.dart';
 export 'speech_check.dart';
