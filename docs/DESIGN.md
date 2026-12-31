@@ -11,6 +11,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Sentence case.** No all-caps.
 - **Fredoka** for headings, buttons and French lines. **Nunito** for reading. Nothing under 12px, and reading text at least 14px.
 - **French first,** with the English smaller and muted underneath.
+- **Write "practice" everywhere,** also as a verb ("Practice verbs", "Stop practicing?"). Mixing it with "practise" looked like a mistake.
 - **Mobile first,** designed at 390 x 844. Touch targets are at least 44 x 44.
 
 ## Colour
