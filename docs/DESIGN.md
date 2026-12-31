@@ -43,6 +43,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **`PinnedPage`** is for a list that belongs to one thing, such as a level and its units. On a wide screen that thing and its main button stay on the left while the list scrolls on the right. On a phone and an upright tablet it is one column. Levels, units and Practice use it.
 - **Sizes** come from `ScreenSize`: phone, tablet or desktop. Only big pieces ask for it. Smaller ones use a `LayoutBuilder`.
 - **`AppSideBar`** replaces the tab bar from tablet up: slim with labels under the icons, or full on a desktop. Lessons and the welcome hide both.
+- **The opening screen** is blue: Pompon pops up over the name. Two seconds, once per start, and a tap skips it. The phone's launch screen before it is the same blue.
 - **The road** runs up a phone and across a wide screen.
 - **`HeroCard`** is the one strong block of colour, with the main button in it.
 - **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
