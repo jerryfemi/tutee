@@ -98,7 +98,7 @@ class PracticePiecesDemo extends StatelessWidget {
                   minutes: 5,
                   score: 87,
                   missed: const ['Vous êtes', 'Ils sont'],
-                  againLabel: 'Practise verbs again',
+                  againLabel: 'Practice verbs again',
                   onDone: () => Navigator.pop(context),
                   onAgain: () => Navigator.pop(context),
                 ),
