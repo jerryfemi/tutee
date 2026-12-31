@@ -4,6 +4,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../data/models/models.dart';
 import '../domain/course/course_map.dart';
 import '../domain/course/next_lesson.dart';
+import '../domain/course/recordings.dart';
 import 'providers.dart';
 
 part 'course_providers.g.dart';
@@ -41,14 +42,10 @@ Future<Map<String, LessonItem>> lessonItems(Ref ref) async => {
     for (final item in unit.allItems) item.id: item,
 };
 
-/// Pompon's recording of each word taught and of its example, by the French.
+/// Pompon's recordings of words, examples and right answers, by the French.
 @riverpod
-Future<Map<String, String>> wordRecordings(Ref ref) async => {
-  for (final item in (await ref.watch(lessonItemsProvider.future)).values) ...{
-    item.french: ?item.audio,
-    ?item.exampleFrench: ?item.exampleAudio,
-  },
-};
+Future<Recordings> recordings(Ref ref) async =>
+    Recordings.inUnits(await ref.watch(writtenUnitsProvider.future));
 
 /// Null when every written lesson is done.
 @riverpod

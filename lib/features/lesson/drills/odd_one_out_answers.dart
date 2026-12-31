@@ -26,7 +26,7 @@ class OddOneOutAnswers extends HookConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final order = useMemoized(() => mix(exercise.options, random: Random()));
     final picked = useState<String?>(null);
-    final recordings = ref.watch(wordRecordingsProvider).value;
+    final recordings = ref.watch(recordingsProvider).value;
 
     Widget tile(String word) => WordPickTile(
       word,
