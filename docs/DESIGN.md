@@ -11,6 +11,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Sentence case.** No all-caps.
 - **Fredoka** for headings, buttons and French lines. **Nunito** for reading. Nothing under 12px, and reading text at least 14px.
 - **French first,** with the English smaller and muted underneath.
+- **Write "practice" everywhere,** also as a verb ("Practice verbs", "Stop practicing?"). Mixing it with "practise" looked like a mistake.
 - **Mobile first,** designed at 390 x 844. Touch targets are at least 44 x 44.
 
 ## Colour
@@ -43,6 +44,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **`PinnedPage`** is for a list that belongs to one thing, such as a level and its units. On a wide screen that thing and its main button stay on the left while the list scrolls on the right. On a phone and an upright tablet it is one column. Levels, units and Practice use it.
 - **Sizes** come from `ScreenSize`: phone, tablet or desktop. Only big pieces ask for it. Smaller ones use a `LayoutBuilder`.
 - **`AppSideBar`** replaces the tab bar from tablet up: slim with labels under the icons, or full on a desktop. Lessons and the welcome hide both.
+- **The opening screen** is blue. Pompon runs in and "tutee" pops up behind him, he leaps back and lands on it so the letters ripple, then he hops off to his own place on the page that opens (`PomponLanding`). 2.3 seconds, once per start, and a tap skips it. With "reduce motion" on he stands on the name and waves. The phone's launch screen before it is the same blue.
 - **The road** runs up a phone and across a wide screen.
 - **`HeroCard`** is the one strong block of colour, with the main button in it.
 - **`RowTile`** is every list row. It lies flat: only buttons sit on an edge. Mint when done, muted when not open yet.
@@ -51,6 +53,8 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 - **Practice** has Pompon's pick of the day in the blue card, then everything else as `PracticeTile`s: on an edge, because they are buttons. A locked one lies flat, and says what opens it when pressed.
 - **`Celebration`** is the blue end screen of a lesson, a practice or a review. Confetti is for lessons only.
 - **Sheets** go through `showAppSheet`.
+- **`showGrowingPanel`** is for something that belongs to one round button, such as Pompon's week. The button grows into the panel, and its close button sits where the button was.
+- **Pompon's week** shows all seven days. One is open: it swells, turns blue, and has Pompon and a Start button. Any day's theme can be started today.
 - **Questions about the learner** use `ChoiceRow` and `ChoiceTile`: blue when chosen, never right or wrong. `OptionTile` is for drills.
 - **Settings** pages use `SettingsPage`. A row that turns something on has an `AppSwitch`, and the whole row can be tapped.
 - **Pages that ask for something** use `FormPage`: the buttons stand at the bottom, by the thumb.
@@ -72,8 +76,11 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 | Sad | The learner may leave: a lesson, a call, their account. Never for a wrong answer |
 | Oops | Something failed on our side |
 | Offline | No connection |
-| Splash | The app opens. With "reduce motion" on, wave instead |
+| Splash | Not used now: the opening screen moves all of him instead |
 
+
+## App icon
+Pompon in a French sailor cap, whose red ball is a "pompon", on soft blue `#C9D5FF`. The cap is for the icon only. The drawings are in `tool/app_icon/`, and `flutter_launcher_icons.yaml` says how to make every size again. After running it, undo its change to `ios/Runner.xcodeproj`: version 0.14.4 breaks a setting there.
 
 ## Waiting, empty and error
 - Anything that loads goes through `AsyncView`. It shows Pompon while it loads, when it fails, and when there is nothing in it.
@@ -92,7 +99,7 @@ Motion explains what happened. With "reduce motion" on, use a fade or no movemen
 - **`Hop`:** Pompon jumps at a right answer, once it is in its place. **`Nudge`:** the small shake of an answer that isn't the one. Pompon never reacts to a miss.
 - **`CardDeck`:** new words and reviews. "Got it" tosses a card to the left, a remembered review goes to the right, and "Again" slides back under the pile, because it returns.
 - **`Arrive`:** something new comes in with a short slide and fade, such as the next question and its answers. Pompon stays where he is. Only what is new moves in: the old question is simply gone.
-- **`GrowingPage`:** what opens from a card or a circle grows out of the spot that was tapped, and folds back into it. Settings and sign-in change the phone's usual way.
+- **`GrowingPage`:** only for a level on the Road. It grows out of the circle that was tapped, and folds back into it. Every other page, lessons too, changes the phone's usual way: on every tap it was too much.
 - **On the Road** Pompon walks from where he was last seen, with small jumps. He only celebrates a new level.
 - **`Crowd`:** the words of a new lesson come out from behind Pompon and stand around him. Up to six, and tapping one opens it. `CountUp` counts the results. This is seen once, so it may take a second.
 - **On Home** a finished row gets its tick with a `Pop`, then its flame flies into the streak and the number goes up. Once a day at most.

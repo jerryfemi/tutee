@@ -28,6 +28,8 @@ LEAST_MELODY = 2.2
 
 def sounds_of(text):
     """The sounds of [text], so "Ça va" and "sa va" are the same."""
+    # The s is heard, which espeak doesn't know.
+    text = re.sub(r"\bLagos\b", "Lagosse", text)
     text = re.sub(r"\b(\d{1,2}) ?h ?(\d\d)?\b", r"\1 heures \2", text)
     text = re.sub(r"(\d+)[,.]?(\d*) ?€", r"\1 euros \2", text)
     text = re.sub(r"[^\w\s'’-]", " ", text).replace("’", "'")

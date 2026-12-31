@@ -83,7 +83,7 @@ class PracticePlayer extends HookConsumerWidget {
       lesson: lesson,
       tag: DrillTag(topic == null ? theme.icon : topicIcon(topic!), name),
       leaving: (
-        title: 'Stop practising?',
+        title: 'Stop practicing?',
         message: 'What you did so far is saved.',
       ),
       onLeave: onLeave,
@@ -102,7 +102,7 @@ class PracticePlayer extends HookConsumerWidget {
               if (run.everMissedIds.contains(exercise.id))
                 mistakeName(exercise, items),
           }.toList(),
-          againLabel: 'Practise ${topic?.toLowerCase() ?? theme.object} again',
+          againLabel: 'Practice ${topic?.toLowerCase() ?? theme.object} again',
           onDone: () => go(onLeave),
           onAgain: nothingLeft ? null : () => go(onAgain),
         );

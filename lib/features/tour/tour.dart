@@ -9,7 +9,7 @@ enum TourStep {
   home('This is Home', 'Your next lesson and a small plan for today.'),
   road('This is your Road', 'Every unit on the way, in order.'),
   practice(
-    'Practise any time',
+    'Practice any time',
     'Words you learn come here, so you keep them.',
   ),
   me('Me is for you', 'Your plan, how fast I speak, and help.'),

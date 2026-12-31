@@ -100,6 +100,7 @@ lib/
     drills/                 The logic of a drill, without its screen: MatchRound,
                             SpeedRound, SentenceBuild, and mix (shuffling)
   features/
+    opening/                      The opening screen, over the app once per start
     tour/                         The first look around, over the tabs
     shell/                        The four tabs around their screens, or the sidebar
     onboarding/                   The welcome, one file per step
@@ -212,7 +213,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Still to do:** My words with search (the design isn't approved yet), and Past chats (they need live calls).
 - [x] **4.4b Practice by choice.** The learner picks what to do today, or follows Pompon's pick.
   - **The choices:** verbs, speaking, listening, words by topic, and my mistakes. Reviewing words is a row under Pompon's pick.
-  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan.
+  - **Pompon's week:** Monday verbs, Tuesday listening, Wednesday a topic, Thursday speaking, Friday mistakes, Saturday verbs, Sunday a bit of everything. When a day's theme isn't open, the next day's takes its place. The pick is also on Home's plan. The calendar button grows into the whole week, where any day's theme can be started (`week_panel.dart`).
   - **Only finished lessons are practised.** `PracticeBook._finishedLessons` is the one place that decides it. *To talk about: practising things not reached on the Road.*
   - **A practice has 15 drills,** about 5 minutes. Missed ones come first, then what practice hasn't shown yet, then what it showed longest ago. See `practiceSession`.
   - **A choice needs 8 drills to open,** so verbs open after Lesson 2. My mistakes needs one.
@@ -252,7 +253,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
   - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
   - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
-  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
+  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; a level opens from its circle (lessons and other pages did too until 2026-12-31).
   - [x] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
   - [x] **Batch 5:** Pompon runs from tab to tab.
 
@@ -358,7 +359,9 @@ Proves the lesson format before writing 50 more units in it.
 
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
-- [ ] App icons, splash screen, store screenshots, descriptions
+- [x] App icons: Pompon in a sailor cap, for iPhone (light, dark, tinted), Android (adaptive, themed) and web
+- [x] Opening screen: Pompon runs in with "tutee", lands on it and hops off to Home. The phone's launch screen is the same blue
+- [ ] Store screenshots, descriptions
 - [ ] Privacy policy and terms (the app records voice: say how audio is used)
 - [ ] Permissions: microphone text on iOS and Android (added), speech recognition if used
 - [ ] In-app purchases for paid tiers (Apple and Google require their own billing in store apps)
@@ -473,4 +476,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
 | 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
 | 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
+| 2026-12-31 | The calendar on Practice grows out of its button and shows the whole week, instead of opening in a sheet. Tap a day to see its theme, and start it on any day. Chosen by Oyindamola from two designs |
+| 2026-12-31 | The app has its own icon, chosen by Oyindamola: Pompon in a French sailor cap. New dev package `flutter_launcher_icons`, at their request, makes every size |
+| 2026-12-31 | The app opens on blue, as Oyindamola chose: Pompon runs in and "tutee" pops up behind him, he lands on it, the letters ripple, and he hops off to his place on Home or the welcome. 2.3 seconds, and a tap skips it. A link to a page goes straight there |
 | 2026-12-31 | Pompon has a livelier voice in the lessons (5.1), and all of A1 is recorded again in it on GitHub's computers (5.2). The example under a new word has his voice too, not the phone's |

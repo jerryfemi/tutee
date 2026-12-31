@@ -57,35 +57,33 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
       path: '/road/:level',
       // An unknown level goes back to the whole road.
       redirect: (context, state) => _level(state) == null ? '/road' : null,
-      pageBuilder: (context, state) =>
-          _growing(state, LevelScreen(level: _level(state)!)),
+      // Grows out of its circle on the road. Other pages change the usual way.
+      pageBuilder: (context, state) => GrowingPage(
+        key: state.pageKey,
+        name: state.name,
+        child: LevelScreen(level: _level(state)!),
+      ),
     ),
     GoRoute(
       path: '/practice/:theme',
       // An unknown choice goes back to all of them.
       redirect: (context, state) =>
           _practice(state) == null ? '/practice' : null,
-      pageBuilder: (context, state) => _growing(
-        state,
-        PracticeSessionScreen(
-          theme: _practice(state)!,
-          topic: state.uri.queryParameters['name'],
-        ),
+      builder: (context, state) => PracticeSessionScreen(
+        theme: _practice(state)!,
+        topic: state.uri.queryParameters['name'],
       ),
     ),
     GoRoute(
       path: '/unit/:unitId',
-      pageBuilder: (context, state) =>
-          _growing(state, UnitScreen(unitId: state.pathParameters['unitId']!)),
+      builder: (context, state) =>
+          UnitScreen(unitId: state.pathParameters['unitId']!),
       routes: [
         GoRoute(
           path: 'lesson/:lessonId',
-          pageBuilder: (context, state) => _growing(
-            state,
-            LessonScreen(
-              unitId: state.pathParameters['unitId']!,
-              lessonId: state.pathParameters['lessonId']!,
-            ),
+          builder: (context, state) => LessonScreen(
+            unitId: state.pathParameters['unitId']!,
+            lessonId: state.pathParameters['lessonId']!,
           ),
         ),
         GoRoute(
@@ -97,7 +95,7 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
     ),
     GoRoute(
       path: '/review',
-      pageBuilder: (context, state) => _growing(state, const ReviewScreen()),
+      builder: (context, state) => const ReviewScreen(),
     ),
     for (final (page, screen) in const [
       ('reminders', RemindersScreen()),
@@ -121,10 +119,6 @@ GoRouter buildRouter({String initialLocation = '/'}) => GoRouter(
     ),
   ],
 );
-
-/// For what opens from a card or a circle. Settings change the usual way.
-Page<void> _growing(GoRouterState state, Widget screen) =>
-    GrowingPage(key: state.pageKey, name: state.name, child: screen);
 
 StatefulShellBranch _tab(
   String path,

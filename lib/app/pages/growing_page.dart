@@ -7,6 +7,8 @@ import '../theme.dart';
 /// A page that grows out of what was tapped and folds back into it. The page
 /// under it stays still.
 ///
+/// Only for a level on the Road. On every tap it was too much.
+///
 /// Swiping back works as it does everywhere else on the phone: while a finger
 /// drags the page, it moves the phone's own way.
 class GrowingPage<T> extends Page<T> {

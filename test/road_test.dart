@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/widgets/motion/grow.dart';
 import 'package:tutee/core/widgets/pompon/pompon.dart';
 import 'package:tutee/core/widgets/pompon/standing_pompon.dart';
 import 'package:tutee/data/models/models.dart';
@@ -40,6 +43,26 @@ void main() {
     expect(router.location, '/road/a1');
     await tapOn(tester, find.text('Bonjour !').last);
     expect(router.location, '/unit/a1-u01');
+  });
+
+  testWidgets('only a level grows out of the road', (tester) async {
+    for (final (path, grows) in [
+      ('/road/a1', true),
+      ('/unit/a1-u01', false),
+      ('/unit/a1-u01/lesson/a1-u01-l1', false),
+      ('/practice/verbs', false),
+      ('/review', false),
+    ]) {
+      final router = await openApp(tester, location: '/road');
+      unawaited(router.push(path));
+      await tester.pumpAndSettle();
+      expect(router.location, path);
+      expect(
+        find.byType(Grow),
+        grows ? findsOneWidget : findsNothing,
+        reason: path,
+      );
+    }
   });
 
   testWidgets('an unknown level goes back to the road', (tester) async {
