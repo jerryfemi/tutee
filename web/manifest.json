@@ -3,9 +3,9 @@
     "short_name": "tutee",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#2F5BFF",
+    "theme_color": "#2F5BFF",
+    "description": "Learn French out loud with Pompon, your French tutor.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
