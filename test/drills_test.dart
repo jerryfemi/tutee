@@ -94,6 +94,28 @@ void main() {
     expect(grades, [AnswerGrade.correct]);
   });
 
+  testWidgets('building: nobody waits for a word to land', (tester) async {
+    const build = BuildSentenceExercise(
+      id: 'b',
+      english: 'Goodbye, see you soon!',
+      tiles: ['bientôt', 'au', 'à', 'revoir'],
+      answer: 'Au revoir, à bientôt !',
+    );
+    final grades = await showDrill(
+      tester,
+      (onAnswer) =>
+          BuildAnswers(exercise: build, tiles: build.tiles, onAnswer: onAnswer),
+    );
+    for (final word in ['au', 'revoir', 'à', 'bientôt']) {
+      await tester.tap(bankTile(word));
+      await tester.pump();
+    }
+    expect(tester.hasRunningAnimations, isTrue);
+    await tester.tap(find.text('Check'));
+    await tester.pumpAndSettle();
+    expect(grades, [AnswerGrade.correct]);
+  });
+
   group('fixing', () {
     const fix = FixTheMistakeExercise(
       id: 'f',

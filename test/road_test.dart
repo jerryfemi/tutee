@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/widgets/pompon/pompon.dart';
+import 'package:tutee/core/widgets/pompon/standing_pompon.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/data/repositories/progress_repository.dart';
 import 'package:tutee/domain/course/course_map.dart';
 import 'package:tutee/features/dev/road_demo.dart';
 import 'package:tutee/features/road/road_map.dart';
+import 'package:tutee/features/road/road_shape.dart';
 import 'package:tutee/features/road/road_stop.dart';
 
 import 'support/app_helpers.dart';
@@ -54,13 +56,64 @@ void main() {
       PomponReaction.none,
     );
     final saved = await ProgressRepository().loadProgress();
-    expect(saved.lastSeenLevel, CefrLevel.a1);
+    expect(saved.lastRoadPlace, 0);
+  });
+
+  testWidgets('he takes a step for a lesson done since the last visit', (
+    tester,
+  ) async {
+    await openApp(
+      tester,
+      location: '/road',
+      progress: const UserProgress(
+        completedLessonIds: {'a1-u01-l1'},
+        lastRoadPlace: 0,
+      ),
+    );
+    await tester.pumpAndSettle();
+    final saved = await ProgressRepository().loadProgress();
+    expect(saved.lastRoadPlace, inExclusiveRange(0, 0.1));
+  });
+
+  test('a level saved by an older version is still known', () {
+    final old = UserProgress.fromJson({'lastSeenLevel': 'b1'});
+    expect(old.lastRoadPlace, 2);
+    expect(UserProgress.fromJson(old.toJson()), old);
+  });
+
+  test('on a phone he never covers the names', () {
+    const size = 74.0;
+    const shape = RoadUp(
+      width: 390,
+      stops: 6,
+      step: 100,
+      gutter: 20,
+      here: 1,
+    );
+    for (var done = 0.0; done <= 1; done += 0.05) {
+      final him = Rect.fromCircle(
+        center: shape.walker(1 + done, reach: 71, size: size),
+        radius: size / 2,
+      ).deflate(8); // he is round
+      for (final stop in [1, 2]) {
+        // Two lines of text in the middle of their box.
+        final name = shape.nameBox(stop, gap: 58);
+        final words = Rect.fromCenter(
+          center: name.center,
+          width: name.width,
+          height: 44,
+        );
+        expect(him.overlaps(words), isFalse, reason: '$done, stop $stop');
+      }
+    }
   });
 
   group('moving up', () {
     Future<void> show(
       WidgetTester tester, {
       required VoidCallback onArrived,
+      int lessons = 8,
+      double from = 1,
       bool still = false,
     }) => tester.pumpWidget(
       MaterialApp(
@@ -72,8 +125,8 @@ void main() {
         home: Scaffold(
           body: SingleChildScrollView(
             child: RoadMap(
-              course: roadAt(2),
-              from: 1,
+              course: roadAfter(lessons),
+              from: from,
               onLevel: (_) {},
               onArrived: onArrived,
             ),
@@ -97,6 +150,27 @@ void main() {
       expect(
         tester.widget<Pompon>(find.byType(Pompon)).reaction,
         PomponReaction.happy,
+      );
+    });
+
+    testWidgets('after a lesson he takes a step, without a celebration', (
+      tester,
+    ) async {
+      var arrived = 0;
+      double along() => tester.getCenter(find.byType(StandingPompon)).dx;
+
+      await show(tester, onArrived: () => arrived++, lessons: 6, from: 1.25);
+      expect(
+        tester.widget<RoadStop>(stop(CefrLevel.a2)).state,
+        CourseState.now,
+      );
+      final before = along();
+      await tester.pumpAndSettle();
+      expect(along(), greaterThan(before));
+      expect(arrived, 1);
+      expect(
+        tester.widget<Pompon>(find.byType(Pompon)).reaction,
+        PomponReaction.none,
       );
     });
 

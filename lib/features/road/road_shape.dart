@@ -67,10 +67,15 @@ class RoadUp extends RoadShape {
     required super.stops,
     required this.step,
     required this.gutter,
+    required this.here,
   });
 
   /// From one stop to the next, upwards.
   final double step;
+
+  /// The stop the learner has reached. The road after it is longer, so that
+  /// Pompon has room between the names.
+  final int here;
 
   /// Between a name and the edge.
   final double gutter;
@@ -78,15 +83,21 @@ class RoadUp extends RoadShape {
   /// Room above the last stop and below the first one.
   static const _margin = 60.0;
 
+  /// How much longer the road after [here] is, in steps.
+  static const _extra = 0.6;
+
   @override
-  double get height => step * (stops - 1) + 2 * _margin;
+  double get height => _up(stops - 1) + 2 * _margin;
+
+  /// From the first stop up to this one.
+  double _up(int stop) => step * (stop > here ? stop + _extra : stop);
 
   bool _isLeft(int stop) => stop.isEven;
 
   @override
   Offset centre(int stop) => Offset(
     width * (_isLeft(stop) ? 0.28 : 0.70),
-    height - _margin - step * stop,
+    height - _margin - _up(stop),
   );
 
   @override
@@ -117,7 +128,7 @@ class RoadUp extends RoadShape {
   Path piece(int from) {
     final a = centre(from);
     final b = centre(from + 1);
-    final bend = step * 0.6;
+    final bend = (a.dy - b.dy) * 0.6;
     return Path()
       ..moveTo(a.dx, a.dy)
       ..cubicTo(a.dx, a.dy - bend, b.dx, b.dy + bend, b.dx, b.dy);

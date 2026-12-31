@@ -82,12 +82,12 @@ class RoadScreen extends ConsumerWidget {
             ),
             main: [
               RoadMap(
-                // Walks again if the learner moves up while this stays open.
-                key: ValueKey(course.currentIndex),
+                // Walks again after each lesson, while this stays open.
+                key: ValueKey(course.position),
                 course: course,
-                from: progress.lastSeenLevel?.index,
+                from: progress.lastRoadPlace,
                 onArrived: () =>
-                    ref.read(progressProvider.notifier).sawLevel(here.code),
+                    ref.read(progressProvider.notifier).sawRoad(course.position),
                 onLevel: open,
               ),
               if (size != ScreenSize.phone)

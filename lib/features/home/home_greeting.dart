@@ -4,7 +4,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import '../../app/theme.dart';
 import '../../core/text/french_text.dart';
 import '../../core/text/time_text.dart';
-import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/pompon/tab_pompon.dart';
 import '../../core/widgets/speech_bubble.dart';
 import 'use_hello_wave.dart';
 
@@ -131,6 +131,6 @@ class _Pompon extends HookWidget {
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
-    child: StandingPompon(height: 150, reaction: useHelloWave()),
+    child: TabPompon(height: 150, reaction: useHelloWave()),
   );
 }

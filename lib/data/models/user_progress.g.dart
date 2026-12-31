@@ -55,7 +55,7 @@ _UserProgress _$UserProgressFromJson(
   lastPickDate: json['lastPickDate'] == null
       ? null
       : DateTime.parse(json['lastPickDate'] as String),
-  lastSeenLevel: $enumDecodeNullable(_$CefrLevelEnumMap, json['lastSeenLevel']),
+  lastRoadPlace: (_readRoadPlace(json, 'lastRoadPlace') as num?)?.toDouble(),
   untimedWordFlash: json['untimedWordFlash'] as bool? ?? false,
 );
 
@@ -77,15 +77,6 @@ Map<String, dynamic> _$UserProgressToJson(_UserProgress instance) =>
       'mistakeIds': instance.mistakeIds.toList(),
       'practisedIds': instance.practisedIds.toList(),
       'lastPickDate': ?instance.lastPickDate?.toIso8601String(),
-      'lastSeenLevel': ?_$CefrLevelEnumMap[instance.lastSeenLevel],
+      'lastRoadPlace': ?instance.lastRoadPlace,
       'untimedWordFlash': instance.untimedWordFlash,
     };
-
-const _$CefrLevelEnumMap = {
-  CefrLevel.a1: 'A1',
-  CefrLevel.a2: 'A2',
-  CefrLevel.b1: 'B1',
-  CefrLevel.b2: 'B2',
-  CefrLevel.c1: 'C1',
-  CefrLevel.c2: 'C2',
-};

@@ -2,12 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../../../app/theme.dart';
 import '../../../core/services/sound.dart';
+import '../../../core/widgets/motion/card_deck.dart';
 import '../../../core/widgets/squishy_button.dart';
 import '../../../core/widgets/stage_and_panel.dart';
 import '../../../data/models/models.dart';
-import 'blue_word.dart';
+import 'word_face.dart';
 
-/// Meeting a sound: big and out loud on blue, and what the mouth does in the
+/// Meeting a sound: big and out loud on a card, and what the mouth does in the
 /// panel.
 /// Belongs on [AppColors.primary].
 class SoundCard extends StatelessWidget {
@@ -21,11 +22,15 @@ class SoundCard extends StatelessWidget {
     return StageAndPanel(
       stageAlignment: MainAxisAlignment.center,
       stage: [
-        BlueWord(
-          tag: 'New sound',
-          word: exercise.title,
-          guide: 'as in ${exercise.french.toLowerCase()}',
-          sound: FrenchSound(exercise.french, asset: exercise.audio),
+        CardDeck(
+          turn: exercise.id,
+          waiting: 0,
+          card: WordFace(
+            tag: 'New sound',
+            word: exercise.title,
+            guide: 'as in ${exercise.french.toLowerCase()}',
+            sound: FrenchSound(exercise.french, asset: exercise.audio),
+          ),
         ),
       ],
       panel: Column(

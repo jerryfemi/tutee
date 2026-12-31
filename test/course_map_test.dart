@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/course/course_map.dart';
+import 'package:tutee/domain/course/lesson_name.dart';
 import 'package:tutee/domain/course/next_lesson.dart';
 
 import 'support/app_helpers.dart';
@@ -38,6 +39,16 @@ void main() {
     expect(map.current.wordsLearned, unit1.allItems.length);
     expect(map.current.now!.summary.id, 'a1-u02');
     expect(map.unitsBefore(map.level(CefrLevel.a2)), 10);
+  });
+
+  test('the place on the road moves with every lesson', () {
+    final units = syllabus.levels.first.units.length;
+    expect(course({}).position, 0);
+    expect(
+      course({'a1-u01-l1'}).position,
+      closeTo(1 / unit1.numberedLessons.length / units, 0.001),
+    );
+    expect(course(everyLesson).position, closeTo(1 / units, 0.001));
   });
 
   group('with everything that is written', () {

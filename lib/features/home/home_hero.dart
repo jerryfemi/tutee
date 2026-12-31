@@ -3,7 +3,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
 import '../../core/widgets/hero_card.dart';
-import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/pompon/tab_pompon.dart';
 import 'use_hello_wave.dart';
 
 /// The blue card on Home. On a phone Pompon is in the greeting above it. On a
@@ -89,6 +89,6 @@ class _Pompon extends HookWidget {
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
-    child: StandingPompon(height: height, reaction: useHelloWave()),
+    child: TabPompon(height: height, reaction: useHelloWave()),
   );
 }

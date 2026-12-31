@@ -14,8 +14,10 @@ import '../../core/widgets/word_chip.dart';
 import 'account_demo.dart';
 import 'answer_pieces_demo.dart';
 import 'choice_demo.dart';
+import 'card_deck_demo.dart';
 import 'finish_pieces_demo.dart';
 import 'lesson_pieces_demo.dart';
+import 'motion_demo.dart';
 import 'page_pieces_demo.dart';
 import 'practice_pieces_demo.dart';
 import 'reminders_demo.dart';
@@ -197,6 +199,12 @@ class ComponentsScreen extends HookWidget {
               Text('Answer pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const AnswerPiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Movement', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const MotionDemo(),
+              const SizedBox(height: AppSpace.md),
+              const CardDeckDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Lesson pieces', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),

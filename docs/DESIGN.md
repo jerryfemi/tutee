@@ -27,7 +27,7 @@ The working rules for building UI. The full guide is `tutee-design-guide-v2.md` 
 ## Lessons
 - **Pompon asks, the thumb answers.** His question is in a speech bubble at the top, and the answers sit in a white sheet at the bottom. `DrillLayout` does this for every drill.
 - **Beside each other on a wide screen.** `StageAndPanel` puts what there is to look at on the left and the white panel on the right, as a card. An upright tablet keeps the phone's arrangement, with answers at most 560 wide. It also does the intro, new words, speaking and every celebration. The welcome uses `TwoHalves`, without a panel.
-- **Blue screens** are for meeting a word and for Word flash.
+- **Blue screens** are for meeting a word and for Word flash. A new word is a white card on top of a deck, and the words still to come wait behind it.
 - **Feedback** appears under the answers with the Next button. Above the panel, Pompon steps aside to make room, as he does for the keyboard when the answer is typed. Beside it he stays.
 - **A sound stop** looks like a lesson. Its sound card is a word card with numbered steps for the mouth. After `soundAlike`, each option shows its meaning and has its own play button.
 - **The progress bar has one part per phase** of the lesson.
@@ -68,7 +68,7 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 | Reaction | When |
 |---|---|
 | Wave | Hello: Home, the start of a call, coming back after a break |
-| Happy | A finished lesson, the streak, a good choice |
+| Happy | A right answer, a finished lesson, the streak, a good choice |
 | Sad | The learner may leave: a lesson, a call, their account. Never for a wrong answer |
 | Oops | Something failed on our side |
 | Offline | No connection |
@@ -87,6 +87,18 @@ Solar, through `AppIcons`. Solid for controls. Two-tone only at 40px and larger.
 
 ## Motion
 Motion explains what happened. With "reduce motion" on, use a fade or no movement.
+- **Use the pieces in `core/widgets/motion/`** before writing an animation. Their speeds are in `AppMotion`.
+- **`Flight`:** something that goes to a new place travels there, inside a `FlightArea`. Word tiles fly into the sentence and back, and a right answer flies into the gap. `FlightStart` marks where a copy leaves from.
+- **`Hop`:** Pompon jumps at a right answer, once it is in its place. **`Nudge`:** the small shake of an answer that isn't the one. Pompon never reacts to a miss.
+- **`CardDeck`:** new words and reviews. "Got it" tosses a card to the left, a remembered review goes to the right, and "Again" slides back under the pile, because it returns.
+- **`Arrive`:** something new comes in with a short slide and fade, such as the next question and its answers. Pompon stays where he is. Only what is new moves in: the old question is simply gone.
+- **`GrowingPage`:** what opens from a card or a circle grows out of the spot that was tapped, and folds back into it. Settings and sign-in change the phone's usual way.
+- **On the Road** Pompon walks from where he was last seen, with small jumps. He only celebrates a new level.
+- **`Crowd`:** the words of a new lesson come out from behind Pompon and stand around him. Up to six, and tapping one opens it. `CountUp` counts the results. This is seen once, so it may take a second.
+- **On Home** a finished row gets its tick with a `Pop`, then its flame flies into the streak and the number goes up. Once a day at most.
+- **Pompon is one character.** In a tab he is a `TabPompon`, and runs from his place in one tab to his place in the next. On Me he dives behind the tab bar.
+- **Nobody waits for motion.** A tap counts at once, and the movement follows it. Most take about a third of a second.
+- **One thing leads,** and the details come a moment later. No long spins, no text that writes itself.
 
 ## Avoid
 Red Xs, gradients, glass effects, grey boxes in a grid, stock Material widgets showing through.

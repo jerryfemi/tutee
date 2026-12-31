@@ -5,6 +5,9 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../../app/providers.dart';
 import '../../app/theme.dart';
 import '../../core/lip_sync/use_lip_sync.dart';
+import '../../core/widgets/motion/arrive.dart';
+import '../../core/widgets/motion/flight.dart';
+import '../../core/widgets/motion/hop.dart';
 import '../../core/widgets/pompon/pompon.dart';
 import '../../core/widgets/pompon/standing_pompon.dart';
 import '../../core/widgets/pompon/use_pompon_controller.dart';
@@ -21,6 +24,7 @@ import 'drill_tag.dart';
 class DrillLayout extends HookConsumerWidget {
   const DrillLayout({
     super.key,
+    this.turn = 0,
     required this.label,
     this.tag,
     required this.question,
@@ -30,6 +34,8 @@ class DrillLayout extends HookConsumerWidget {
     this.feedback,
   });
 
+  /// A new one brings in its question. Pompon stays.
+  final int turn;
   final String label;
 
   /// What a practice is about. Lessons have none.
@@ -38,7 +44,7 @@ class DrillLayout extends HookConsumerWidget {
   final Widget answers;
   final bool compact;
 
-  /// How Pompon feels about it.
+  /// How Pompon feels about it. He hops when he is happy.
   final PomponReaction reaction;
 
   /// How the answer went, once there is one.
@@ -53,6 +59,7 @@ class DrillLayout extends HookConsumerWidget {
     // Moves the same Pompon between the two arrangements. A new one would
     // have to load again, and blink.
     final pomponKey = useMemoized(GlobalKey.new);
+    final bubbleKey = useMemoized(GlobalKey.new, [turn]);
     final controller = usePomponController();
     useLipSync(controller, ref.watch(audioServiceProvider).speaking);
     useEffect(() {
@@ -61,13 +68,25 @@ class DrillLayout extends HookConsumerWidget {
     }, [reaction]);
 
     Widget pompon(double height) => ExcludeSemantics(
-      child: StandingPompon(
+      child: Flight(
         key: pomponKey,
-        height: height,
-        controller: controller,
+        id: #pompon,
+        resizes: true,
+        child: Hop(
+          when: reaction == PomponReaction.happy,
+          // Once he and the answer are in their places.
+          delay: AppMotion.fly,
+          child: StandingPompon(height: height, controller: controller),
+        ),
       ),
     );
-    final bubble = SpeechBubble(label: label, corner: tag, child: question);
+    final bubble = Flight(
+      key: bubbleKey,
+      id: (#bubble, turn),
+      child: Arrive.next(
+        child: SpeechBubble(label: label, corner: tag, child: question),
+      ),
+    );
 
     return StageAndPanel(
       stage: aside

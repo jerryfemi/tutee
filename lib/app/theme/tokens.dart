@@ -98,6 +98,29 @@ abstract final class AppMotion {
   static const spring = Cubic(0.34, 1.4, 0.64, 1);
   static const progress = Duration(milliseconds: 400);
 
+  /// Something travelling to its new place, such as a word into a sentence.
+  static const fly = Duration(milliseconds: 340);
+  /// Pompon running to his place in another tab.
+  static const run = Duration(milliseconds: 420);
+  static const settle = Cubic(0.3, 0.1, 0.2, 1);
+  /// Something new coming in, and the moment between two that come together.
+  static const arrive = Duration(milliseconds: 280);
+  static const arriveStep = Duration(milliseconds: 45);
+  /// The words of a lesson coming together around Pompon, and its results
+  /// counting up. Seen once, so they take their time.
+  static const gather = Duration(milliseconds: 520);
+  static const countUp = Duration(milliseconds: 1000);
+  /// Home is back and the row has its tick. Then the flame leaves for the streak.
+  static const flameWait = Duration(milliseconds: 600);
+  /// One card leaving a deck and the next one stepping forward.
+  static const deal = Duration(milliseconds: 420);
+  /// A page growing out of what was tapped, and folding back.
+  static const open = Duration(milliseconds: 320);
+  static const close = Duration(milliseconds: 280);
+  /// Pompon's jump at a right answer, and the shake of one that isn't.
+  static const hop = Duration(milliseconds: 520);
+  static const nudge = Duration(milliseconds: 260);
+
   /// Loading shows nothing for this long, so quick loads don't flicker.
   static const loadingDelay = Duration(milliseconds: 300);
   /// How long Pompon waves hello.
@@ -108,6 +131,8 @@ abstract final class AppMotion {
   static const streakTick = Duration(milliseconds: 1000);
   static const confetti = Duration(milliseconds: 3200);
   static const levelUp = Duration(milliseconds: 1600);
+  /// Pompon's step on the road after a lesson, with a moment to look first.
+  static const roadStep = Duration(milliseconds: 1200);
   static const ease = Cubic(0.45, 0, 0.25, 1);
 }
 

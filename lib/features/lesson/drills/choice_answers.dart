@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../../app/theme.dart';
+import '../../../core/widgets/motion/arrive.dart';
+import '../../../core/widgets/motion/flight.dart';
 import '../../../core/widgets/option_tile.dart';
 import '../../../data/models/models.dart';
 import '../../../domain/drills/mix.dart';
@@ -32,15 +34,21 @@ class ChoiceAnswers extends HookWidget {
       children: [
         for (final (i, option) in order.indexed) ...[
           if (i > 0) const SizedBox(height: AppSpace.md),
-          OptionTile(
-            option,
-            state: optionState(exercise, option, picked: picked.value),
-            onPressed: picked.value != null
-                ? null
-                : () {
-                    picked.value = option;
-                    onAnswer(exercise.grade(option));
-                  },
+          Arrive(
+            order: i,
+            child: FlightStart(
+              id: option,
+              child: OptionTile(
+                option,
+                state: optionState(exercise, option, picked: picked.value),
+                onPressed: picked.value != null
+                    ? null
+                    : () {
+                        picked.value = option;
+                        onAnswer(exercise.grade(option));
+                      },
+              ),
+            ),
           ),
         ],
       ],

@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/app/theme.dart';
+import 'package:tutee/core/icons/app_icons.dart';
+import 'package:tutee/core/widgets/app_tab.dart';
 import 'package:tutee/core/widgets/app_tab_bar.dart';
+import 'package:tutee/core/widgets/pompon/standing_pompon.dart';
+import 'package:tutee/core/widgets/pompon/tab_pompon.dart';
 import 'package:tutee/data/models/models.dart';
 
 import 'support/app_helpers.dart';
@@ -23,6 +28,24 @@ void main() {
     }
   });
 
+  testWidgets('Pompon is in every tab but Me, where he dives away', (
+    tester,
+  ) async {
+    await openApp(
+      tester,
+      progress: const UserProgress(completedLessonIds: {'a1-u01-l1'}),
+    );
+    for (final label in ['Road', 'Practice', 'Home']) {
+      await tapOn(tester, tab(label));
+      expect(find.byType(TabPompon), findsOneWidget, reason: label);
+    }
+    await tapOn(tester, tab('Me'));
+    await tester.pump(AppMotion.run * 2);
+    expect(find.byType(StandingPompon), findsNothing);
+    await tapOn(tester, tab('Home'));
+    expect(find.byType(TabPompon), findsOneWidget);
+  });
+
   testWidgets('says how many words wait, and which tab is open', (
     tester,
   ) async {
@@ -39,6 +62,22 @@ void main() {
     await tapOn(tester, tab('Practice'));
     expect(tab('9'), findsNothing);
     semantics.dispose();
+  });
+
+  testWidgets('the number pops away when no word waits', (tester) async {
+    Widget icon(int count) => MaterialApp(
+      home: TabIcon(
+        AppTab(AppIcons.cards, 'Practice', count: count),
+        on: false,
+        duration: AppMotion.tabSlide,
+      ),
+    );
+    await tester.pumpWidget(icon(4));
+    await tester.pumpWidget(icon(0));
+    await tester.pump(AppMotion.tabSlide ~/ 4);
+    expect(find.text('4'), findsOneWidget);
+    await tester.pumpAndSettle();
+    expect(find.text('4'), findsNothing);
   });
 
   testWidgets('a lesson covers the bar', (tester) async {

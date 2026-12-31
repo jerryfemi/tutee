@@ -11,11 +11,13 @@ import '../../app/theme.dart';
 import '../../core/widgets/app_side_bar.dart';
 import '../../core/widgets/app_tab.dart';
 import '../../core/widgets/app_tab_bar.dart';
+import '../../core/widgets/motion/flight_area.dart';
 import '../../domain/srs/due_cards.dart';
 import '../home/continue_card.dart';
 import '../tour/bubble_place.dart';
 import '../tour/tour.dart';
 import '../tour/tour_layer.dart';
+import 'ducking_pompon.dart';
 
 /// The four main screens, with the tab bar floating over them on a phone and
 /// the sidebar beside them on anything wider. The tour goes over the screens
@@ -24,6 +26,9 @@ class TabShell extends HookConsumerWidget {
   const TabShell({super.key, required this.shell});
 
   final StatefulNavigationShell shell;
+
+  /// The calm tab, without a Pompon.
+  static const _me = 3;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -92,7 +97,20 @@ class TabShell extends HookConsumerWidget {
                 child: Stack(
                   fit: StackFit.expand,
                   children: [
-                    _OutOfReach(when: tour != null, child: shell),
+                    _OutOfReach(
+                      when: tour != null,
+                      // Pompon runs through it from tab to tab.
+                      child: FlightArea(
+                        child: Stack(
+                          fit: StackFit.expand,
+                          children: [
+                            shell,
+                            if (shell.currentIndex == _me)
+                              const DuckingPompon(),
+                          ],
+                        ),
+                      ),
+                    ),
                     if (tour != null)
                       TourLayer(
                         step: tour,

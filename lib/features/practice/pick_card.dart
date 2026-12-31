@@ -5,7 +5,7 @@ import '../../core/icons/app_icons.dart';
 import '../../core/text/french_text.dart';
 import '../../core/widgets/hero_card.dart';
 import '../../core/widgets/pompon/pompon.dart';
-import '../../core/widgets/pompon/standing_pompon.dart';
+import '../../core/widgets/pompon/tab_pompon.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../domain/practice/practice_theme.dart';
 import 'practice_words.dart';
@@ -115,7 +115,7 @@ class _WithPompon extends StatelessWidget {
         ),
         const SizedBox(width: AppSpace.sm),
         ExcludeSemantics(
-          child: StandingPompon(height: 96, reaction: reaction),
+          child: TabPompon(height: 96, reaction: reaction),
         ),
       ],
     );

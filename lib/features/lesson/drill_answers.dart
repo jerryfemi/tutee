@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../../core/icons/app_icons.dart';
 import '../../core/services/sound.dart';
+import '../../core/widgets/motion/arrive.dart';
 import '../../core/widgets/speaker_button.dart';
 import '../../data/models/models.dart';
 import 'drills/build_answers.dart';
@@ -34,6 +35,12 @@ class DrillAnswers extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final answers = _answers();
+    // Choices arrive one by one, by themselves.
+    return answers is ChoiceAnswers ? answers : Arrive(child: answers);
+  }
+
+  Widget _answers() {
     final exercise = this.exercise;
     return switch (exercise) {
       MultipleChoiceExercise(:final options) || FillGapExercise(:final options)

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../core/widgets/motion/tap_spot.dart';
 import 'reminder_providers.dart';
 import 'router.dart';
 import 'theme.dart';
@@ -24,6 +25,7 @@ class TuteeApp extends ConsumerWidget {
       // Dark theme isn't designed yet, so the app stays light for now.
       themeMode: ThemeMode.light,
       routerConfig: router ?? appRouter,
+      builder: (context, child) => TapSpot(child: child!),
     );
   }
 }

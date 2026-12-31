@@ -21,8 +21,8 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Icons | Solar by 480 Design (CC BY 4.0, credit required). Solid everywhere, two-tone at 40px and larger. Copied in one by one, no icon package |
 | Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool`, `visemes` and `reaction`). `tool/pompon/` adds the reactions to the file and makes his mouth quick enough for speech, without the Rive editor. His orb rings show his state; no status text pills |
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
-| Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Browser/phone French voice as a fallback |
-| App size | At most 100 MB to download from the store. A1's audio ships in the app, and A2's too if it fits. From B1, audio downloads one unit ahead and stays on the phone. See "App size and downloads" below |
+| Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Never the phone's or browser's own voice, decided 2026-12-31. *The app still falls back to it: see 5.2b* |
+| App size | At most 100 MB to download from the store. A1's audio ships in the app. From A2, audio downloads ahead in the background and stays on the phone. See "App size and downloads" below |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
 | Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
@@ -31,35 +31,49 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 
 ### App size and downloads
 
-Agreed with Oyindamola on 2026-12-30. Nothing here is built yet: the building is step 6.6.
+Agreed with Oyindamola on 2026-12-30 and 2026-12-31. Nothing here is built yet: the building is steps 5.2b and 6.6. Lines marked *Proposed* wait for their yes.
 
-**The target is 100 MB to download from the store.** Earlier limits were 90 MB on Android and 150 MB on iPhone. *To confirm: does 100 MB replace both? Until then, stay under 90 MB on Android and 100 MB on iPhone.*
+**The target is 100 MB to download from the store.** Earlier limits were 90 MB on Android and 150 MB on iPhone. The Android estimate below is under all of them.
 
 | What | In the app | Downloaded |
 |---|---|---|
 | Lesson text, every level | Yes, as today | |
 | A1 audio | Yes, so A1 always works offline | |
-| A2 audio | Yes, if it fits. Oyindamola said "maybe"; Claude recommends it. *Not recorded yet* | |
-| B1 to C2 audio | | One unit ahead of the learner, on Wi-Fi where possible. It stays on the phone |
+| A2 to C2 audio | | Ahead of the learner, in the background. It stays on the phone |
 | Story text | Yes | |
 | Story audio | Two or three A1 stories (*Claude's suggestion*) | When the learner opens the story. It stays on the phone |
 | Our own podcast episodes | | Once, then it stays on the phone |
 | Other people's podcasts | | Never. They stream from the show's own servers, so they need internet. Ask each show for permission first |
 
+- **Only Pompon's voice.** Never the phone's or browser's own voice. When a recording isn't on the phone, the app fetches it or says why it can't.
+- **Most learners should never wait.** The first units of the next level download while the learner finishes this one. *Proposed: keep the next two units ready, starting two units before the level ends.*
+- **Going to the next level** can be tapped at any time. If its audio isn't there yet, Pompon prepares it on a waiting screen. This needs internet.
+- ***Proposed:* the waiting screen fetches only the first unit,** then opens it. The rest carries on in the background.
+- ***Proposed:* download on mobile data too,** because a unit is only about 1 to 1.5 MB. A switch in Settings, "Only on Wi-Fi", is off at first.
 - **Where the files live:** cheap file storage. Serverpod only tells the app which files to get, and doesn't send the audio itself.
 - **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
 - **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
+
+**What the learner sees when audio is missing** (*Proposed wording. Not drawn yet*)
+
+| When | Pompon | Words | Button |
+|---|---|---|---|
+| Opening a unit that is still downloading | Thinking, with real progress | *Un instant…* "Pompon is setting things up." | Back |
+| Going to a new level | Thinking, with real progress | *On prépare le niveau A2…* "Preparing your new level." | Back |
+| No internet | Offline | *Pas de connexion.* "You're not connected to the internet. Connect once to get this unit, and it stays on your phone." | Try again, or go back to finished lessons |
+| Something failed on our side | Oops | *Oups !* "This didn't load." | Try again |
 
 **Sizes**
 
 | Part | Size | How we know |
 |---|---|---|
-| A1 audio | 8.2 MB | Measured, 2026-12-30 |
-| Android download for one phone, with all of A1 | about 24 MB | Measured from the Android build of 2026-12-30 |
+| A1 audio in the livelier voice, with examples | 11.5 MB, so 0.8 to 1.3 MB a unit | Measured on 2026-12-31, on the branch of PR 67 |
+| The A1 lines that still have no recording (5.2b) | 3 to 4 MB | Estimate |
+| Android download for one phone, with A1 in the earlier voice | about 24 MB | Measured from the Android build of 2026-12-30 |
 | Serverpod, sign-in and payments | 2 to 5 MB | Estimate |
 | Live calls | 3 to 10 MB | Estimate |
-| Android download with A1, A2 and the two rows above | 40 to 50 MB | Estimate |
-| iPhone download | 40 to 60 MB with half of A1, so more with A1 and A2 | Rough guess: no iPhone build has been measured |
+| Android download with all of the above | 35 to 50 MB | Estimate |
+| iPhone download | Not known | No iPhone build has been measured |
 | Audio for one short story | 1 to 2 MB | Estimate |
 
 The test APK is much bigger (96 MB) because it carries three phone types in one file. The Play Store sends each phone only its own.
@@ -100,6 +114,7 @@ lib/
     widgets/pompon/pompon_orb.dart  Pompon inside his state rings
     widgets/pompon/standing_pompon.dart  Pompon without his orb, standing on a sheet
     widgets/pompon/use_pompon_controller.dart  Hook: a controller that disposes itself
+    widgets/motion/               Things that move: Flight (and FlightArea), Hop, Nudge
     widgets/                      PhraseCard, WordChip, OptionTile, WordTile, FrenchTextField,
                                   FeedbackPanel, PopIn, AsyncView, StatusView, FocusRing,
                                   SoundBuilder, SpeakerButton, ListenButton, SoundLink,
@@ -237,7 +252,7 @@ Proves the lesson format before writing 50 more units in it.
   - **"9 minutes left today"** counts finished lessons and reviews against the daily goal.
 - [x] **4.3 Road.** Level stops, dotted road, level details, unit page, level-up animation.
   - **Units and lessons open in order.** A locked one says what comes first. Any level can be looked at. See `CourseMap`.
-  - **Pompon walks to a new level** the next time the Road opens (`lastSeenLevel`).
+  - **Pompon walks to a new level** the next time the Road opens (`lastRoadPlace`), and takes a step after each lesson (4.9).
   - **Level names and "you can" lists** are in `syllabus.json`. Each ability is ticked by finishing its unit.
   - **The role-play is locked** until live calls (Phase 7). Its placeholder is still at `/unit/a1-u01/tutor`.
 - [x] **4.4 Review.** Due cards with again, hard, good, easy, and the Practice tab.
@@ -284,10 +299,21 @@ Proves the lesson format before writing 50 more units in it.
   - **Left out of the design:** "Next badge" (there are no badges) and dates on the road.
   - **Next:** wide designs for the other screens, approved first. Until then Me, streak, review, account, and the name and goal questions keep one column of at most 560. Level and unit pages cover the sidebar.
 
+- [ ] **4.9 Livelier movement.** Ten ideas chosen by Oyindamola, in five batches. No animation package: Flutter's own tools are enough, and Pompon has Rive. *Done when: all ten are in, and they are smooth on an older Android phone.*
+  - [x] **Batch 1:** words fly into the sentence or the gap, and Pompon hops at a right answer.
+  - [x] **Batch 2:** a smooth change between questions; new words and review cards come off a deck.
+  - [x] **Batch 3:** Pompon takes a step on the Road after each lesson; pages open from what was tapped.
+  - [x] **Batch 4:** the learned words gather around Pompon at the end of a lesson; the flame flies into the streak on Home.
+  - [x] **Batch 5:** Pompon runs from tab to tab.
+
 ### Phase 5: Rest of Unit 1, Pompon's voice, speaking
 - [x] **5.1 Choose Pompon's voice.** "Fabieng" from Kyutai TTS, a French man's voice, for everything recorded. Chosen by ear on 2026-12-29 over Paris (`fr-fr-concierge-2`), which Google limits to 10 recordings a day. Free for apps that credit Kyutai, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
 - [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. **Every lesson of A1 is recorded.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
+- [ ] **5.2b Only Pompon's voice.** Take out the phone's own voice everywhere. *Done when: the app has no text-to-speech left, and a test fails if an open lesson has a line without a recording.*
+  - **Record what A1 still lacks.** After PR 67, about 314 lines have no recording: mostly the right answers of "Say it in French", "Build it" and "Say it in writing", and a few "odd one out" words.
+  - **Then remove the fallback** in `audio_service.dart`, and its package, `flutter_tts`.
+  - ***Proposed:* A2 to C2 say "Soon" on the Road until they are recorded.** Their lessons are open today and none is recorded, so without the phone's voice they would be silent.
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
@@ -352,11 +378,14 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.3 Save progress and review cards** on the server; move what is already on the device.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
-- [ ] **6.6 Audio downloads.** The rules are in section 1, "App size and downloads". *Done when: a B1 unit downloads ahead on Wi-Fi, then plays with the phone offline.*
+- [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
+  - **Draw the waiting screens first** and show them to Oyindamola. `StatusView` already has the loading and failed looks, and Pompon already has an offline pose. The no-internet screen is new.
+  - **Check for the files before a lesson opens,** never in the middle of one.
   - **Download each unit's `mouths.json` with its recordings,** or Pompon's mouth goes back to guessing.
-  - **When a unit isn't on the phone yet,** the lesson still opens and uses the phone's French voice, as it does today for lines without a recording. *Claude's suggestion.*
+  - **A download that stops carries on where it was,** and the no-internet screen goes away by itself when the internet returns.
+  - **Reviews and Practice** only use words whose recording is on the phone.
   - **Ask Oyindamola first:** which file storage to use, because it may cost money, and any new package for downloading.
-  - **Until this is built,** don't add B1 or later recordings to the app.
+  - **Until this is built,** don't add A2 or later recordings to the app.
 
 ### Phase 7: Live conversation with Pompon
 
@@ -427,7 +456,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Premium: at what price, and lower in which countries? See 7.0 and Phase 8.
 - Is detailed speech scoring for premium only? See 5.4.
-- More playful movement, such as how cards and words come in. Oyindamola will send animations they like.
 
 ## 6. Change log
 
@@ -503,4 +531,9 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-30 | The tour comes right after the welcome and ends at the first lesson, "Start here". Lesson 1 no longer stops after the new words |
 | 2026-12-30 | Pompon shows in the Android films: they start the app from `tool/simulator/main.dart`, where Flutter draws him, because Rive's own renderer draws nothing on the emulator. Phones are unchanged. Films are only recorded by hand, with "Run workflow" |
 | 2026-12-30 | A1 Units 6 to 10 have Pompon's voice (5.2), so all of A1 is recorded. Every clip was checked for noise before the first word and after the last one, and five earlier clips lost a tiny sound before the word. The 23 lines of the first two nasal sound stops (5.7b) are recorded too |
-| 2026-12-30 | Planned the app's size: at most 100 MB from the store, A1 audio in the app (A2 too if it fits), and later units downloaded ahead. New step 6.6. Nothing is built yet |
+| 2026-12-30 | Step 4.9 started, livelier movement: words fly into the sentence and into the gap, Pompon hops at a right answer, and a miss gets a small nudge. The shared pieces are in `core/widgets/motion/`, with no new package |
+| 2026-12-30 | Step 4.9, batch 2: the next question slides in while Pompon stays, and new words and reviews are a deck of cards. New words are now white cards on blue |
+| 2026-12-30 | Step 4.9, batch 3: Pompon takes a step on the Road after each lesson, and levels, units, lessons, practices and reviews grow out of what was tapped. The saved `lastSeenLevel` became `lastRoadPlace`; old progress is still read |
+| 2026-12-30 | Step 4.9, batch 4: at the end of a lesson its words gather around Pompon and the results count up. On Home, the flame of today's plan flies into the streak, and the number on Practice pops away |
+| 2026-12-30 | Step 4.9, batch 5: Pompon runs from tab to tab, and dives behind the bar on Me. All ten ideas are in. Still to do: see them on an older Android phone |
+| 2026-12-31 | Planned the app's size: at most 100 MB from the store, A1 audio in the app, and later levels downloaded ahead (6.6). Decided: only Pompon's voice, never the phone's (5.2b). Nothing is built yet |

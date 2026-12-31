@@ -63,12 +63,17 @@ class HomeScreen extends ConsumerWidget {
                 const SizedBox(height: AppSpace.md),
                 PlanRow(
                   step,
+                  key: ValueKey(step.task),
                   day: home.now,
                   onTap: switch (step) {
-                    PlanStep(task: PlanTask.review) => () =>
-                        context.push('/review'),
-                    PlanStep(:final theme?) => () =>
-                        openPractice(context, home.practice, theme),
+                    PlanStep(task: PlanTask.review) => () => context.push(
+                      '/review',
+                    ),
+                    PlanStep(:final theme?) => () => openPractice(
+                      context,
+                      home.practice,
+                      theme,
+                    ),
                     _ => learn,
                   },
                 ),

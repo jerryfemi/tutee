@@ -4,9 +4,11 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/text/french_text.dart';
 import 'package:tutee/core/widgets/confetti.dart';
 import 'package:tutee/core/widgets/pompon/pompon.dart';
+import 'package:tutee/core/widgets/pompon/standing_pompon.dart';
 import 'package:tutee/core/widgets/week_row.dart';
 import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/streak.dart';
+import 'package:tutee/features/lesson/finish/lesson_complete.dart';
 import 'package:tutee/features/lesson/finish/lesson_finished.dart';
 import 'package:tutee/features/lesson/finish/lesson_result.dart';
 import 'package:tutee/features/streak/streak_screen.dart';
@@ -60,6 +62,7 @@ void main() {
       tester,
     ) async {
       await show(tester, finished(streak: _streak(StreakKind.ordinary, 2)));
+      await tester.pumpAndSettle();
       expect(find.text('92%'), findsOneWidget);
       await tester.tap(find.text('Next lesson'));
       await tester.pumpAndSettle();
@@ -82,6 +85,71 @@ void main() {
       expect(find.text('Next lesson'), findsNothing);
       await tester.tap(find.text('Done for today'));
       expect(went, ['done']);
+    });
+  });
+
+  group('the words of the lesson', () {
+    const words = ['Salut', 'Merci', 'Pardon', 'Ça va ?', 'Enchanté', 'Oui'];
+
+    Widget complete({bool isNew = true}) => LessonComplete(
+      result: LessonResult(
+        lesson: Lesson(
+          id: 'l',
+          title: '',
+          items: [
+            for (final word in words)
+              LessonItem(
+                id: word,
+                type: LessonItemType.word,
+                french: word,
+                english: 'meaning of $word',
+              ),
+          ],
+          exercises: const [],
+        ),
+        score: 92,
+        minutes: 6,
+        isNew: isNew,
+        streak: null,
+      ),
+      onNext: () {},
+      onDone: () {},
+    );
+
+    testWidgets('gather around Pompon, and the numbers count up', (
+      tester,
+    ) async {
+      await show(tester, complete());
+      expect(find.text('0%'), findsOneWidget);
+      await tester.pumpAndSettle();
+      expect(find.text('92%'), findsOneWidget);
+
+      final him = tester.getRect(find.byType(StandingPompon));
+      final places = [
+        for (final word in words)
+          tester.getRect(find.text(word.withFrenchSpacing)),
+      ];
+      for (final (i, place) in places.indexed) {
+        expect(place.overlaps(him), isFalse);
+        expect(place.left, greaterThan(0));
+        expect(place.right, lessThan(390));
+        for (final other in places.skip(i + 1)) {
+          expect(place.overlaps(other), isFalse);
+        }
+      }
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('are there at once with reduce motion on', (tester) async {
+      await show(tester, complete(), still: true);
+      expect(find.text('92%'), findsOneWidget);
+      expect(find.text('Oui'), findsOneWidget);
+    });
+
+    testWidgets('stay away when the lesson is played again', (tester) async {
+      await show(tester, complete(isNew: false));
+      await tester.pumpAndSettle();
+      expect(find.text('Salut'), findsNothing);
     });
   });
 

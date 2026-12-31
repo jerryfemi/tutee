@@ -48,6 +48,7 @@ class CourseMap {
                   _ => CourseState.later,
                 },
                 words: byId[unit.id]?.allItems.length ?? 0,
+                share: byId[unit.id]?.shareDoneIn(progress) ?? 0,
                 isSkipped: skipped.contains(unit.id),
               ),
           ],
@@ -69,6 +70,11 @@ class CourseMap {
   final UserProgress progress;
 
   LevelProgress get current => levels[currentIndex];
+
+  /// How far along the road the learner is, counted in levels: 1.5 is halfway
+  /// from the second to the third.
+  double get position =>
+      min(currentIndex + current.share, levels.length - 1);
 
   LevelProgress level(CefrLevel level) =>
       levels.firstWhere((l) => l.code == level);
@@ -103,6 +109,13 @@ class LevelProgress {
       .where((u) => u.state != CourseState.done && !u.isSkipped)
       .length;
 
+  /// How much of it is done, from 0 to 1. Every unit counts the same.
+  double get share {
+    final open = units.where((u) => !u.isSkipped);
+    if (open.isEmpty) return 0;
+    return open.fold(0.0, (sum, u) => sum + u.share) / open.length;
+  }
+
   int get wordsLearned => units
       .where((u) => u.state == CourseState.done)
       .fold(0, (sum, u) => sum + u.words);
@@ -117,6 +130,7 @@ class UnitProgress {
     this.summary,
     this.state, {
     required this.words,
+    required this.share,
     this.isSkipped = false,
   });
 
@@ -125,6 +139,9 @@ class UnitProgress {
 
   /// How many words and phrases it teaches. 0 until it is written.
   final int words;
+
+  /// How many of its lessons are done, from 0 to 1.
+  final double share;
 
   /// Not written yet, while units after it are, such as a practice exam. The
   /// learner goes past it.
@@ -136,6 +153,10 @@ class UnitProgress {
 extension UnitDone on Unit {
   bool isDoneIn(UserProgress progress) =>
       lessons.isNotEmpty && lessonsDoneIn(progress) == numberedLessons.length;
+
+  double shareDoneIn(UserProgress progress) => numberedLessons.isEmpty
+      ? 0
+      : lessonsDoneIn(progress) / numberedLessons.length;
 
   int lessonsDoneIn(UserProgress progress) => numberedLessons
       .where((l) => progress.completedLessonIds.contains(l.id))
