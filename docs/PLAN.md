@@ -387,14 +387,13 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 - [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
   - **Built:** a lesson after A1 opens only when its unit is on the phone. Until then `UnitAudioGate` shows the right waiting screen. A download that stops carries on where it was, and by itself. The next two units download in the background. Settings gets "Only on Wi-Fi" as soon as a level after A1 is recorded.
-  - **How it fits together:** `unitAudioProvider` says whether a unit is ready, `AudioDownloads` fetches it, and `AudioPlace` decides what comes with the app (A1) and what doesn't. A unit's `mouths.json` is also its list of files and sizes. Two packages, approved by Oyindamola on 2026-12-31: `path_provider` and `connectivity_plus`.
+  - **How it fits together:** `unitAudioProvider` says whether a unit is ready, `AudioDownloads` fetches it, and `AudioPlace` decides what comes with the app (A1) and what doesn't. A unit's `mouths.json` is also its list of files, sizes and versions. Each time the app runs, `audioUpdatesProvider` compares the list of every downloaded unit with the one online, and fetches the recordings that were corrected or added. Two packages, approved by Oyindamola on 2026-12-31: `path_provider` and `connectivity_plus`.
   - **Not tried on a phone yet.** The test bench has "Download Unit 1 for real", which gets A1 Unit 1 from the web version for free.
   - **A unit may play an earlier unit's recordings,** because a line is recorded only once. `audioFoldersProvider` finds every folder a unit needs, so opening a unit out of order gets those too.
   - **Downloads run while the app is open,** not after it is closed. Closing it loses nothing.
   - **Still to do before A2 has audio:**
     - **A2's recordings** (recorded 2026-12-31). They stay in `assets/audio/a2/`. Every merge to main puts that folder online with the web version (`web.yml`), and the phones download it from there. The app itself carries only A1, so `pubspec.yaml` needs no change.
     - **Reviews and Practice** should only use words whose recording is on the phone.
-    - **When a recording is replaced,** phones that already have the unit keep the old one.
     - **iPhone backups:** keep the downloaded folder out of them.
   - **To move the files later:** copy the folders, keep their names, and change one address, `_audioSource` in `audio_files_providers.dart`. Phones keep what they have. Installed apps ask the old address until they are updated, so leave the files there for a while. The web version keeps its own copy until `web.yml` stops making it.
 
