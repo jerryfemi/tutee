@@ -86,6 +86,57 @@ final class UnitIsOpenFamily extends $Family
   String toString() => r'unitIsOpenProvider';
 }
 
+/// Whether every recorded unit and lesson is open from the start. Only in a
+/// test build, made with `--dart-define=UNLOCK_ALL=true`, so that later levels
+/// can be tried on a phone without finishing the ones before them.
+
+@ProviderFor(unlockAll)
+final unlockAllProvider = UnlockAllProvider._();
+
+/// Whether every recorded unit and lesson is open from the start. Only in a
+/// test build, made with `--dart-define=UNLOCK_ALL=true`, so that later levels
+/// can be tried on a phone without finishing the ones before them.
+
+final class UnlockAllProvider extends $FunctionalProvider<bool, bool, bool>
+    with $Provider<bool> {
+  /// Whether every recorded unit and lesson is open from the start. Only in a
+  /// test build, made with `--dart-define=UNLOCK_ALL=true`, so that later levels
+  /// can be tried on a phone without finishing the ones before them.
+  UnlockAllProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'unlockAllProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$unlockAllHash();
+
+  @$internal
+  @override
+  $ProviderElement<bool> $createElement($ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  bool create(Ref ref) {
+    return unlockAll(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(bool value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<bool>(value),
+    );
+  }
+}
+
+String _$unlockAllHash() => r'6c96b05e5d230b35d60d3c67be32468ea67867fe';
+
 /// Every unit that is written and recorded, in course order.
 
 @ProviderFor(writtenUnits)
