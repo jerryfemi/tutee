@@ -620,3 +620,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2027-01-01 | Notes on stories, podcasts and their audio storage, with a reminder to raise them with Oyindamola before that work starts. Nothing built |
 | 2027-01-01 | Review cards ask before they tell: say the word, then pick its meaning (4.4). "Show answer" is gone |
 | 2027-01-01 | The phone's own speech recognition is the default speech check (5.4) for free and Premium learners. Azure scoring is only a suggested later extra. Nothing built |
+| 2027-01-01 | A test build with every recorded unit and lesson open: "Run workflow" with `unlock_all` ticked, on Android APK or iOS IPA. Normal builds are unchanged |
