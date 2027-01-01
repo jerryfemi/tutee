@@ -456,6 +456,31 @@ Drawn, but not approved for building. No step number or place in the order yet.
 
 **Check before building:** each show's terms may limit streaming or caching its episodes. Ask each show for permission first.
 
+#### Parked for later: "Missed a word?" on other people's shows
+
+*Oyindamola, 2027-01-01: for later, possibly months from now. Do not build it until they say so.*
+
+**The drawing:** on the player for someone else's show, a card says "Missed a word? Stop, and ask Pompon". As drawn, the learner pauses, types or says what they heard, and Pompon explains the word. It needs the backend. The picture is `stories-and-podcasts/4-podcasts.png` in the Tutee project's files, not in this repo.
+
+**A smarter version, talked about the same day**
+1. While the show plays, the app keeps only the last few seconds of audio in memory.
+2. The learner taps the card, and that clip goes to our backend.
+3. The backend turns it into text and the app shows the sentence.
+4. The learner taps a word, and Pompon explains it in their language.
+
+**Clip length:** Oyindamola said to make it the last 10 seconds, or even 5, instead of 20. Claude suggested 10, because at 5 the word may already be cut off.
+
+**Cost, rough and unchecked:** if turning speech into text costs 1 cent a minute, 10 taps a day of 10 seconds each is about 50 cents a month for one learner, plus the explanations. Oyindamola's first reaction was that this looks like too much cost. Check real prices before deciding.
+
+**Suggested, not decided**
+- Premium only, with a daily cap.
+- Until it is built, keep "ask Pompon" on our own episodes and leave the card off other shows, so the app promises nothing it can't do.
+
+**Settle first**
+- Whether copying a clip from someone else's show and turning it into text needs the show's permission.
+- Whether the cost fits the Premium price (7.0).
+- What the privacy policy has to say, since audio goes to our backend.
+
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
 - [x] App icons: Pompon in a sailor cap, for iPhone (light, dark, tinted), Android (adaptive, themed) and web
