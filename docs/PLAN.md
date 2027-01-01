@@ -24,7 +24,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Never the phone's or browser's own voice, decided 2026-12-31. A line without a recording is silent |
 | App size | At most 100 MB to download from the store. A1's audio ships in the app. From A2, audio downloads ahead in the background and stays on the phone. See "App size and downloads" below |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
-| Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
+| Speech checking | In lessons, the phone's own speech recognition checks that the right words were said, not the accent. The default for free and Premium learners, decided 2027-01-01. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
 | Cost control | Live-minute limits for each user, a day and a month, set by tier (free / paid), enforced by the backend. See 7.0 |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
@@ -199,7 +199,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 5.5. The chat bubble.** (5.4 is waiting for the backend and a choice of speech checker. 3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 5.5. The chat bubble.** (5.4 is waiting for a yes to its new package. 3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -325,12 +325,15 @@ Proves the lesson format before writing 50 more units in it.
   - **The Rive file was too slow for speech:** a change of shape took half a second, and he stopped talking by himself. `tool/pompon/quick_mouth.dart` fixes both.
   - **A recording without times** still moves his mouth, from a guess spread over its length.
   - *Still to do: look at it on a real phone, also with wireless headphones, which play sound late.*
-- [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
+- [ ] **5.4 Speech checking in lessons.** The phone's own speech recognition marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
+  - **Decided (Oyindamola, 2027-01-01):** the phone's own speech recognition is the default for free and Premium learners.
+  - **What it can't do:** it checks whether the right words were said, not the accent. It guesses from context, so it may pass a word that was only half right.
+  - **Needs a new package,** not approved yet. `speech_to_text` was suggested.
   - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
-  - **First, a test on real recordings:** does Azure mark a beginner's French fairly? It gives French words a score, but doesn't name the sound that went wrong.
-  - **Then connect it.** The key stays on the backend, so this needs 6.1 and an endpoint with a daily limit like 6.5.
-  - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because recordings leave the device.
-  - **Idea, not decided: detailed scoring for premium only.** Everyone could start with the phone's own speech recognition, which checks the words but not the accent. *Try it on real phones first: it needs its own package, and may send speech to Apple or Google.*
+  - **First, a test on real phones:** does it pass a beginner's French fairly, on Android, iPhone and the web?
+  - **Then connect it.** It needs no key.
+  - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because the phone may send speech to Apple or Google.
+  - **Later, suggested and not decided: Azure scoring as a Premium extra.** It gives French words a score, but doesn't name the sound that went wrong. Its key would stay on the backend, so it needs 6.1 and an endpoint with a daily limit like 6.5. Test it on real recordings before paying for anything.
   - **Azure's price, to verify before choosing:** [5 free hours a month](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/), then roughly $1 to $1.30 an hour of audio. The second figure isn't from Microsoft's price list. At $1 an hour, 50 three-second tries a day is about 4 cents, or a bit over $1 a month for each learner.
 - [ ] **5.4b Intonation.** Draw the melody of the learner's voice over Pompon's, so they see where his rises. Worked out on the device from the two recordings. Needs his recorded voice (5.2). Used by `shadowing` and `intonation`.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
@@ -521,7 +524,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Premium: at what price, and lower in which countries? See 7.0 and Phase 8.
-- Is detailed speech scoring for premium only? See 5.4.
+- Is detailed speech scoring (Azure) added later as a Premium extra? See 5.4.
 
 ## 6. Change log
 
@@ -617,3 +620,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | A2 is recorded in Pompon's voice (1,627 clips, about 20 MB) and is no longer marked "Soon". A line that A1 or an earlier unit already says plays that clip |
 | 2027-01-01 | Notes on stories, podcasts and their audio storage, with a reminder to raise them with Oyindamola before that work starts. Nothing built |
 | 2027-01-01 | Review cards ask before they tell: say the word, then pick its meaning (4.4). "Show answer" is gone |
+| 2027-01-01 | The phone's own speech recognition is the default speech check (5.4) for free and Premium learners. Azure scoring is only a suggested later extra. Nothing built |
