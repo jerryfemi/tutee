@@ -55,6 +55,7 @@ Agreed with Oyindamola on 2026-12-30 and 2026-12-31. The downloads themselves ar
   - Cloudflare R2 came out cheapest: $0 and about $290, plus about $11 a year for our own web address. *Prices of 2026-12-31. Check them again before choosing.*
 - **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
 - **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
+- **Remind Oyindamola** about "Later: stories and podcasts" (section 3) before any work on either starts. They asked to be reminded.
 
 **What the learner sees when audio is missing.** Approved by Oyindamola on 2026-12-31: [Tutee waiting screens](https://claude.ai/artifact/6LMbyBqAei8D3Qv4cjJX65). Built in `lib/features/waiting`, and on the test bench until the downloads exist
 
@@ -386,6 +387,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 - [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
+  - **Remind Oyindamola before choosing or moving storage.** They asked to be reminded. The same place would hold story audio and our own podcasts: see "Later: stories and podcasts" below.
   - **Built:** a lesson after A1 opens only when its unit is on the phone. Until then `UnitAudioGate` shows the right waiting screen. A download that stops carries on where it was, and by itself. The next two units download in the background. Settings gets "Only on Wi-Fi" as soon as a level after A1 is recorded.
   - **How it fits together:** `unitAudioProvider` says whether a unit is ready, `AudioDownloads` fetches it, and `AudioPlace` decides what comes with the app (A1) and what doesn't. A unit's `mouths.json` is also its list of files and sizes. Two packages, approved by Oyindamola on 2026-12-31: `path_provider` and `connectivity_plus`.
   - **Not tried on a phone yet.** The test bench has "Download Unit 1 for real", which gets A1 Unit 1 from the web version for free.
@@ -428,6 +430,31 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **7.4b Quiz in a call.** The app gives him words from finished lessons. He asks "How do you say window in French?", reacts, gives the answer slowly and asks for one retry, then celebrates. After two misses he encourages and moves on, and the word goes to the review deck. *Done when: a wrong answer, a right one, two misses and a skip have each been tried on a real call.*
 - [ ] **7.5 Session summary** and mistake review.
 - [ ] **7.6 Unit role-plays** on the same screen.
+
+### Later: stories and podcasts
+
+> **Stop and remind Oyindamola first.** Before any work on stories, podcasts or where their audio is kept, go through these notes with them and ask for the open choices. They asked to be reminded, in case they forget.
+
+Drawn, but not approved for building. No step number or place in the order yet.
+
+**What Oyindamola said (2027-01-01)**
+- We make the stories ourselves, in Pompon's voice.
+- Our own podcast episodes are uploaded to our storage.
+- Free podcasts from other people are streamed, so they don't need to be on our server.
+- Streamed audio should be cached, so learners don't use data to load it again.
+
+**To settle with them:** "App size and downloads" (section 1) says other people's podcasts are never kept on the phone. Caching them would change that, so the decision stands until they say otherwise.
+
+**Suggestions from the same talk, not decisions**
+- Limit the cache to a few hundred MB, and clear the oldest episodes first.
+- A "download on Wi-Fi" button. Settings already has an "Only on Wi-Fi" switch for lesson audio (6.6).
+- Cloudflare R2 for A2 to C2 audio, story audio and our own episodes. [Prices](https://developers.cloudflare.com/r2/pricing/), checked 2027-01-01, standard storage:
+  - Free each month: 10 GB stored, 1 million writes and 10 million reads.
+  - After that: $0.0185 per GB a month, $4.50 per million writes and $0.36 per million reads.
+  - No charge for downloads.
+  - The comparison in section 1 was made the day before. Check its figures again before choosing.
+
+**Check before building:** each show's terms may limit streaming or caching its episodes. Ask each show for permission first.
 
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
@@ -563,3 +590,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The recordings after A1 live on GitHub for now, beside the web version, and must move before the app charges money. They are out of the app itself. A unit also downloads the earlier recordings it reuses (6.6) |
 | 2026-12-31 | Only Pompon's voice (5.2b): the phone's and browser's own voice is gone, with the `flutter_tts` package. A test fails if a unit the learner can open has a line without a recording |
 | 2026-12-31 | A2 is recorded in Pompon's voice (1,627 clips, about 20 MB) and is no longer marked "Soon". A line that A1 or an earlier unit already says plays that clip |
+| 2027-01-01 | Notes on stories, podcasts and their audio storage, with a reminder to raise them with Oyindamola before that work starts. Nothing built |
