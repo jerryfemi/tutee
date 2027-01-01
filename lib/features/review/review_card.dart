@@ -1,30 +1,39 @@
 import 'package:flutter/material.dart';
 
 import '../../app/theme.dart';
-import '../../core/services/sound.dart';
+import '../../core/icons/app_icons.dart';
 import '../../core/text/french_text.dart';
 import '../../core/widgets/example_card.dart';
 import '../../core/widgets/motion/arrive.dart';
-import '../../core/widgets/speaker_button.dart';
 import '../../data/models/models.dart';
 
-/// The word on a white card. Its meaning shows once [open].
+/// The word on a white card. Until the learner has [picked] a meaning it holds
+/// a [question]; then it shows the answer and how they did.
 class ReviewCard extends StatelessWidget {
   const ReviewCard({
     super.key,
     required this.card,
     required this.item,
-    required this.open,
+    this.picked,
+    required this.label,
+    required this.question,
   });
 
   final VocabCard card;
 
   /// Where the word was taught. Null when that lesson changed since.
   final LessonItem? item;
-  final bool open;
+
+  /// The meaning the learner chose. Null while they haven't.
+  final String? picked;
+
+  /// What to do now, above the word.
+  final String label;
+  final Widget question;
 
   @override
   Widget build(BuildContext context) {
+    final open = picked != null;
     return Container(
       constraints: const BoxConstraints(minHeight: 420),
       padding: const EdgeInsets.all(AppSpace.xl),
@@ -40,7 +49,7 @@ class ReviewCard extends StatelessWidget {
         children: [
           if (!open) ...[
             Text(
-              'What does it mean?',
+              label,
               style: AppText.label.copyWith(color: AppColors.primaryText),
               textAlign: TextAlign.center,
             ),
@@ -54,37 +63,23 @@ class ReviewCard extends StatelessWidget {
             style: AppText.heading1,
             textAlign: TextAlign.center,
           ),
-          if (open)
+          if (picked case final picked?)
             Arrive(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: _answer(),
+                children: _answer(picked),
               ),
             )
-          else
-            ..._prompt(),
+          else ...[
+            const SizedBox(height: AppSpace.lg),
+            question,
+          ],
         ],
       ),
     );
   }
 
-  List<Widget> _prompt() => [
-    const SizedBox(height: AppSpace.lg),
-    Center(
-      child: ListenButton(
-        Sound.french(card.french, asset: card.audio),
-        size: 72,
-      ),
-    ),
-    const SizedBox(height: AppSpace.lg),
-    Text(
-      'Say it out loud first',
-      style: AppText.caption.copyWith(color: AppColors.textMuted),
-      textAlign: TextAlign.center,
-    ),
-  ];
-
-  List<Widget> _answer() => [
+  List<Widget> _answer(String picked) => [
     if (item?.pronunciation case final guide?)
       Text(
         guide,
@@ -97,6 +92,8 @@ class ReviewCard extends StatelessWidget {
       style: AppText.heading2.copyWith(color: AppColors.primaryText),
       textAlign: TextAlign.center,
     ),
+    const SizedBox(height: AppSpace.md),
+    _Verdict(picked: picked, right: picked == card.english),
     if (item?.exampleFrench case final french?) ...[
       const SizedBox(height: AppSpace.xl),
       ExampleCard(
@@ -106,4 +103,35 @@ class ReviewCard extends StatelessWidget {
       ),
     ],
   ];
+}
+
+/// Never that the learner was wrong, and never by colour alone.
+class _Verdict extends StatelessWidget {
+  const _Verdict({required this.picked, required this.right});
+
+  final String picked;
+  final bool right;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = right ? AppColors.successText : AppColors.accentText;
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        AppIcon(
+          right ? AppIcons.done : AppIcons.replay,
+          size: 20,
+          color: color,
+        ),
+        const SizedBox(width: AppSpace.sm),
+        Flexible(
+          child: Text(
+            right ? 'You got it!' : 'So close. You picked “$picked”.',
+            style: AppText.label.copyWith(color: color),
+            textAlign: TextAlign.center,
+          ),
+        ),
+      ],
+    );
+  }
 }
