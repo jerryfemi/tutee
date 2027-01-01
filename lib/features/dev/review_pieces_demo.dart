@@ -2,13 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
+import '../../core/services/sound.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../data/models/models.dart';
 import '../../domain/srs/sm2.dart';
 import '../review/grade_buttons.dart';
+import '../review/pick_meaning.dart';
 import '../review/review_card.dart';
+import '../review/say_step.dart';
 
-/// A review card with its answer and grades.
+/// A review card: say it, pick the meaning, then grade it.
 class ReviewPiecesDemo extends HookWidget {
   const ReviewPiecesDemo({super.key});
 
@@ -32,25 +35,50 @@ class ReviewPiecesDemo extends HookWidget {
 
   @override
   Widget build(BuildContext context) {
-    final open = useState(false);
+    final said = useState(false);
+    final picked = useState<String?>(null);
+    final sound = FrenchSound(_card.french, asset: _card.audio);
+    void restart() {
+      said.value = false;
+      picked.value = null;
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ReviewCard(card: _card, item: _item, open: open.value),
+        ReviewCard(
+          card: _card,
+          item: _item,
+          picked: picked.value,
+          label: said.value ? 'What does it mean?' : 'Say it out loud',
+          question: said.value
+              ? PickMeaning(
+                  sound: sound,
+                  choices: const ['Good morning', 'Good evening', 'Goodbye'],
+                  onPick: (meaning) => picked.value = meaning,
+                )
+              : SayStep(
+                  sound: sound,
+                  onDone: () => said.value = true,
+                  onSkip: () => said.value = true,
+                ),
+        ),
         const SizedBox(height: AppSpace.lg),
-        if (open.value)
+        if (picked.value == _card.english)
           GradeButtons(
+            grades: const [
+              ReviewGrade.hard,
+              ReviewGrade.good,
+              ReviewGrade.easy,
+            ],
             daysFor: (grade) => scheduleReview(
               const SrsState(repetitions: 1, intervalDays: 1),
               grade,
             ).intervalDays,
-            onGrade: (_) => open.value = false,
+            onGrade: (_) => restart(),
           )
-        else
-          SquishyButton(
-            label: 'Show answer',
-            onPressed: () => open.value = true,
-          ),
+        else if (picked.value != null)
+          SquishyButton(label: 'Next', onPressed: restart),
       ],
     );
   }

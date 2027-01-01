@@ -260,7 +260,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Pompon walks to a new level** the next time the Road opens (`lastRoadPlace`), and takes a step after each lesson (4.9).
   - **Level names and "you can" lists** are in `syllabus.json`. Each ability is ticked by finishing its unit.
   - **The role-play is locked** until live calls (Phase 7). Its placeholder is still at `/unit/a1-u01/tutor`.
-- [x] **4.4 Review.** Due cards with again, hard, good, easy, and the Practice tab.
+- [x] **4.4 Review.** Due cards with again, hard, good, easy, and the Practice tab. The learner says the word, hears both takes, then picks its meaning from three: a wrong pick is "again", a right one is graded hard, good or easy.
   - **At most 20 words at a time,** longest waiting first. A forgotten one returns until it is remembered.
   - **Hard and easy change the next date too,** not only later ones as in plain SM-2.
   - **A finished review counts for the streak.** The plan on Home still asks for a lesson.
@@ -563,3 +563,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The recordings after A1 live on GitHub for now, beside the web version, and must move before the app charges money. They are out of the app itself. A unit also downloads the earlier recordings it reuses (6.6) |
 | 2026-12-31 | Only Pompon's voice (5.2b): the phone's and browser's own voice is gone, with the `flutter_tts` package. A test fails if a unit the learner can open has a line without a recording |
 | 2026-12-31 | A2 is recorded in Pompon's voice (1,627 clips, about 20 MB) and is no longer marked "Soon". A line that A1 or an earlier unit already says plays that clip |
+| 2027-01-01 | Review cards ask before they tell: say the word, then pick its meaning (4.4). "Show answer" is gone |
