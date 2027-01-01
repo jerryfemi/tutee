@@ -43,8 +43,16 @@ class _Downloads extends Fake implements AudioDownloads {
     _now.close();
   }
 
+  final updated = <String>[];
+
   @override
   Future<bool> isReady(String unit) async => ready.contains(unit);
+
+  @override
+  Future<List<String>> downloadedUnits() async => ready.toList();
+
+  @override
+  Future<void> update(String unit) async => updated.add(unit);
 
   @override
   Future<int> missingBytes(String unit) async => 1400000;
@@ -387,6 +395,36 @@ void main() {
       await _settle(tester);
       expect(downloads.asked, ['a2/u03']);
       expect(find.byType(LessonIntro), findsOneWidget);
+    });
+  });
+
+  group('recordings corrected since the download', () {
+    Future<void> open(WidgetTester tester, {bool wifiOnly = false}) async {
+      downloads.ready.add('a2/u01');
+      await openApp(
+        tester,
+        progress: UserProgress(
+          plan: const LearnerPlan(),
+          settings: LearnerSettings(wifiOnly: wifiOnly),
+        ),
+        overrides: overrides(),
+        settle: false,
+      );
+      await _settle(tester);
+    }
+
+    testWidgets('are fetched when the app opens', (tester) async {
+      await open(tester);
+      expect(downloads.updated, ['a2/u01']);
+    });
+
+    testWidgets('wait for Wi-Fi if the learner chose that', (tester) async {
+      connection = _Connection(Connection.mobileData);
+      await open(tester, wifiOnly: true);
+      expect(downloads.updated, isEmpty);
+      connection.change(Connection.wifi);
+      await _settle(tester);
+      expect(downloads.updated, ['a2/u01']);
     });
   });
 
