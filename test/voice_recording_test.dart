@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/course/recordings.dart';
 
 import '../tool/voice/kyutai_voice.dart';
