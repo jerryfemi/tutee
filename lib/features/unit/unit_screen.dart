@@ -29,6 +29,8 @@ class UnitScreen extends ConsumerWidget {
     // A link can lead to a unit that the road keeps closed.
     final isOpen = ref.watch(unitIsOpenProvider(unitId)).value ?? true;
 
+    final unlocked = ref.watch(unlockAllProvider);
+
     return Scaffold(
       body: AsyncView(
         value: ref.watch(unitProvider(unitId)),
@@ -53,7 +55,9 @@ class UnitScreen extends ConsumerWidget {
               unit: unit,
               lessonsDone: unit.lessonsDoneIn(progress),
             ),
-            children: [_Lessons(unit: unit, progress: progress)],
+            children: [
+              _Lessons(unit: unit, progress: progress, unlocked: unlocked),
+            ],
           ),
         ),
       ),
@@ -62,10 +66,17 @@ class UnitScreen extends ConsumerWidget {
 }
 
 class _Lessons extends StatelessWidget {
-  const _Lessons({required this.unit, required this.progress});
+  const _Lessons({
+    required this.unit,
+    required this.progress,
+    required this.unlocked,
+  });
 
   final Unit unit;
   final UserProgress progress;
+
+  /// Opens every written lesson, in a test build.
+  final bool unlocked;
 
   @override
   Widget build(BuildContext context) {
@@ -84,10 +95,10 @@ class _Lessons extends StatelessWidget {
         run: now!.run,
         onPressed: () => open(lesson),
       ),
-      _ when unit.isSkipped(lesson, progress) => OpenLessonRow(
-        lesson: lesson,
-        onTap: () => open(lesson),
-      ),
+      _
+          when unit.isSkipped(lesson, progress) ||
+              (unlocked && lesson.exercises.isNotEmpty) =>
+        OpenLessonRow(lesson: lesson, onTap: () => open(lesson)),
       _ => LockedLessonRow(
         lesson: lesson,
         onTap: now == null
