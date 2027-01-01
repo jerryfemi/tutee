@@ -29,6 +29,7 @@
           "audio": "assets/audio/a2/u04/jai_mal_a_la_tete.mp3",
           "note": "\"I have pain at the head.\" Put any part of the body at the end.",
           "exampleFrench": "J'ai mal à la tête ce matin.",
+          "exampleAudio": "assets/audio/a2/u04/jai_mal_a_la_tete_ce_matin.mp3",
           "exampleEnglish": "I have a headache this morning."
         },
         {
@@ -41,6 +42,7 @@
           "audio": "assets/audio/a2/u04/jai_mal_au_ventre.mp3",
           "note": "À + le becomes au, and à + les becomes aux: au ventre, aux dents.",
           "exampleFrench": "J'ai trop mangé, j'ai mal au ventre.",
+          "exampleAudio": "assets/audio/a2/u04/jai_trop_mange_jai_mal_au_ventre.mp3",
           "exampleEnglish": "I ate too much, I have a stomach ache."
         },
         {
@@ -53,6 +55,7 @@
           "audio": "assets/audio/a2/u04/tu_as_mal_ou.mp3",
           "note": "A doctor says: Où est-ce que vous avez mal ?",
           "exampleFrench": "Tu as mal où ? Au bras ?",
+          "exampleAudio": "assets/audio/a2/u04/tu_as_mal_ou_au_bras.mp3",
           "exampleEnglish": "Where does it hurt? In your arm?"
         },
         {
@@ -64,6 +67,7 @@
           "audio": "assets/audio/a2/u04/la_gorge.mp3",
           "note": "A sore throat is mal à la gorge.",
           "exampleFrench": "J'ai mal à la gorge quand je parle.",
+          "exampleAudio": "assets/audio/a2/u04/jai_mal_a_la_gorge_quand_je_parle.mp3",
           "exampleEnglish": "My throat hurts when I speak."
         },
         {
@@ -75,6 +79,7 @@
           "audio": "assets/audio/a2/u04/le_dos.mp3",
           "note": "The s is silent.",
           "exampleFrench": "Mon père a mal au dos.",
+          "exampleAudio": "assets/audio/a2/u04/mon_pere_a_mal_au_dos.mp3",
           "exampleEnglish": "My father has a bad back."
         },
         {
@@ -86,6 +91,7 @@
           "audio": "assets/audio/a2/u04/la_jambe.mp3",
           "note": "From hip to foot.",
           "exampleFrench": "J'ai couru, j'ai mal aux jambes.",
+          "exampleAudio": "assets/audio/a2/u04/jai_couru_jai_mal_aux_jambes.mp3",
           "exampleEnglish": "I ran, my legs hurt."
         },
         {
@@ -97,6 +103,7 @@
           "audio": "assets/audio/a2/u04/le_bras.mp3",
           "note": "The s is silent. The hand is la main.",
           "exampleFrench": "Il a mal au bras droit.",
+          "exampleAudio": "assets/audio/a2/u04/il_a_mal_au_bras_droit.mp3",
           "exampleEnglish": "His right arm hurts."
         },
         {
@@ -108,6 +115,7 @@
           "audio": "assets/audio/a2/u04/les_yeux.mp3",
           "note": "One eye is un œil. It has a very different plural.",
           "exampleFrench": "Elle a les yeux noirs.",
+          "exampleAudio": "assets/audio/a2/u04/elle_a_les_yeux_noirs.mp3",
           "exampleEnglish": "She has black eyes."
         },
         {
@@ -119,6 +127,7 @@
           "audio": "assets/audio/a2/u04/la_bouche.mp3",
           "note": "You will hear it at the doctor's and the dentist's.",
           "exampleFrench": "Ne parle pas la bouche pleine !",
+          "exampleAudio": "assets/audio/a2/u04/ne_parle_pas_la_bouche_pleine.mp3",
           "exampleEnglish": "Don't talk with your mouth full!"
         },
         {
@@ -130,6 +139,7 @@
           "audio": "assets/audio/a2/u04/le_corps.mp3",
           "note": "The p and the s are silent.",
           "exampleFrench": "Le corps a besoin de sommeil.",
+          "exampleAudio": "assets/audio/a2/u04/le_corps_a_besoin_de_sommeil.mp3",
           "exampleEnglish": "The body needs sleep."
         }
       ],
@@ -650,6 +660,7 @@
           "audio": "assets/audio/a2/u04/je_me_sens_mal.mp3",
           "note": "From se sentir. Never say je suis mal for this.",
           "exampleFrench": "Je me sens mal ce soir.",
+          "exampleAudio": "assets/audio/a2/u04/je_me_sens_mal_ce_soir.mp3",
           "exampleEnglish": "I feel unwell this evening."
         },
         {
@@ -661,6 +672,7 @@
           "audio": "assets/audio/a2/u04/malade.mp3",
           "note": "The same for a man and a woman. Un malade is a patient.",
           "exampleFrench": "Ma fille est malade.",
+          "exampleAudio": "assets/audio/a2/u04/ma_fille_est_malade.mp3",
           "exampleEnglish": "My daughter is ill."
         },
         {
@@ -673,6 +685,7 @@
           "audio": "assets/audio/a2/u04/jai_de_la_fievre.mp3",
           "note": "French \"has fever\". From 38 degrees, it counts.",
           "exampleFrench": "Il a de la fièvre depuis hier.",
+          "exampleAudio": "assets/audio/a2/u04/il_a_de_la_fievre_depuis_hier.mp3",
           "exampleEnglish": "He has had a temperature since yesterday."
         },
         {
@@ -685,6 +698,7 @@
           "audio": "assets/audio/a2/u04/je_tousse.mp3",
           "note": "From tousser. A regular -er verb.",
           "exampleFrench": "Je tousse beaucoup la nuit.",
+          "exampleAudio": "assets/audio/a2/u04/je_tousse_beaucoup_la_nuit.mp3",
           "exampleEnglish": "I cough a lot at night."
         },
         {
@@ -696,6 +710,7 @@
           "audio": "assets/audio/a2/u04/un_rhume.mp3",
           "note": "To have a cold: avoir un rhume, or être enrhumé.",
           "exampleFrench": "Ce n'est qu'un petit rhume.",
+          "exampleAudio": "assets/audio/a2/u04/ce_nest_quun_petit_rhume.mp3",
           "exampleEnglish": "It's only a little cold."
         },
         {
@@ -708,6 +723,7 @@
           "audio": "assets/audio/a2/u04/je_suis_tombe.mp3",
           "note": "Tomber uses être in the past. A woman writes tombée. Tomber malade is to fall ill.",
           "exampleFrench": "Je suis tombé dans la rue.",
+          "exampleAudio": "assets/audio/a2/u04/je_suis_tombe_dans_la_rue.mp3",
           "exampleEnglish": "I fell in the street."
         },
         {
@@ -720,6 +736,7 @@
           "audio": "assets/audio/a2/u04/ca_fait_mal.mp3",
           "note": "For the thing that hurts. As a question: Ça fait mal ?",
           "exampleFrench": "Aïe, ça fait mal !",
+          "exampleAudio": "assets/audio/a2/u04/aie_ca_fait_mal.mp3",
           "exampleEnglish": "Ouch, it hurts!"
         },
         {
@@ -731,6 +748,7 @@
           "audio": "assets/audio/a2/u04/depuis_quand.mp3",
           "note": "You know depuis. The answer uses it too: depuis trois jours.",
           "exampleFrench": "Vous toussez depuis quand ?",
+          "exampleAudio": "assets/audio/a2/u04/vous_toussez_depuis_quand.mp3",
           "exampleEnglish": "How long have you been coughing?"
         },
         {
@@ -742,6 +760,7 @@
           "audio": "assets/audio/a2/u04/fort.mp3",
           "note": "With a feminine word, forte, and then you hear the t.",
           "exampleFrench": "J'ai une forte fièvre.",
+          "exampleAudio": "assets/audio/a2/u04/jai_une_forte_fievre.mp3",
           "exampleEnglish": "I have a high temperature."
         },
         {
@@ -753,6 +772,7 @@
           "audio": "assets/audio/a2/u04/trop.mp3",
           "note": "You know trop cher. After a verb it means \"too much\".",
           "exampleFrench": "Tu travailles trop.",
+          "exampleAudio": "assets/audio/a2/u04/tu_travailles_trop_2.mp3",
           "exampleEnglish": "You work too much."
         }
       ],
@@ -1269,6 +1289,7 @@
           "audio": "assets/audio/a2/u04/un_rendez_vous.mp3",
           "note": "For the doctor or the bank, and for a date too.",
           "exampleFrench": "J'ai un rendez-vous à dix heures.",
+          "exampleAudio": "assets/audio/a2/u04/jai_un_rendez_vous_a_dix_heures.mp3",
           "exampleEnglish": "I have an appointment at ten."
         },
         {
@@ -1280,6 +1301,7 @@
           "audio": "assets/audio/a2/u04/une_ordonnance.mp3",
           "note": "The doctor writes it, and you take it to the pharmacy.",
           "exampleFrench": "Voici votre ordonnance.",
+          "exampleAudio": "assets/audio/a2/u04/voici_votre_ordonnance.mp3",
           "exampleEnglish": "Here is your prescription."
         },
         {
@@ -1291,6 +1313,7 @@
           "audio": "assets/audio/a2/u04/un_medicament.mp3",
           "note": "A doctor is un médecin. The medicine is un médicament.",
           "exampleFrench": "Ce médicament est très bon.",
+          "exampleAudio": "assets/audio/a2/u04/ce_medicament_est_tres_bon.mp3",
           "exampleEnglish": "This medicine is very good."
         },
         {
@@ -1303,6 +1326,7 @@
           "audio": "assets/audio/a2/u04/prenez.mp3",
           "note": "To give an order, use the vous form without vous. To a friend: prends.",
           "exampleFrench": "Prenez ce médicament le soir.",
+          "exampleAudio": "assets/audio/a2/u04/prenez_ce_medicament_le_soir.mp3",
           "exampleEnglish": "Take this medicine in the evening."
         },
         {
@@ -1315,6 +1339,7 @@
           "audio": "assets/audio/a2/u04/restez_au_lit.mp3",
           "note": "To a friend: Reste au lit. With tu, -er verbs lose their s in an order.",
           "exampleFrench": "Restez au lit pendant deux jours.",
+          "exampleAudio": "assets/audio/a2/u04/restez_au_lit_pendant_deux_jours.mp3",
           "exampleEnglish": "Stay in bed for two days."
         },
         {
@@ -1327,6 +1352,7 @@
           "audio": "assets/audio/a2/u04/reposez_vous.mp3",
           "note": "The order from se reposer. To a friend: repose-toi.",
           "exampleFrench": "Rentrez et reposez-vous.",
+          "exampleAudio": "assets/audio/a2/u04/rentrez_et_reposez_vous.mp3",
           "exampleEnglish": "Go home and get some rest."
         },
         {
@@ -1339,6 +1365,7 @@
           "audio": "assets/audio/a2/u04/ne_sortez_pas.mp3",
           "note": "An order with no: ne and pas around the verb.",
           "exampleFrench": "Ne sortez pas ce soir, il fait froid.",
+          "exampleAudio": "assets/audio/a2/u04/ne_sortez_pas_ce_soir_il_fait_froid.mp3",
           "exampleEnglish": "Don't go out tonight, it's cold."
         },
         {
@@ -1351,6 +1378,7 @@
           "audio": "assets/audio/a2/u04/respirez.mp3",
           "note": "From respirer. The doctor says it with a cold thing on your back.",
           "exampleFrench": "Respirez bien fort.",
+          "exampleAudio": "assets/audio/a2/u04/respirez_bien_fort.mp3",
           "exampleEnglish": "Take a deep breath."
         },
         {
@@ -1362,6 +1390,7 @@
           "audio": "assets/audio/a2/u04/trois_fois_par_jour.mp3",
           "note": "Une fois is once, deux fois is twice.",
           "exampleFrench": "Prenez-le trois fois par jour.",
+          "exampleAudio": "assets/audio/a2/u04/prenez_le_trois_fois_par_jour.mp3",
           "exampleEnglish": "Take it three times a day."
         },
         {
@@ -1373,6 +1402,7 @@
           "audio": "assets/audio/a2/u04/un_dentiste.mp3",
           "note": "For a woman: une dentiste.",
           "exampleFrench": "Je vais chez le dentiste.",
+          "exampleAudio": "assets/audio/a2/u04/je_vais_chez_le_dentiste.mp3",
           "exampleEnglish": "I'm going to the dentist's."
         }
       ],
@@ -1895,6 +1925,7 @@
           "audio": "assets/audio/a2/u04/jai_besoin_de.mp3",
           "note": "A thing or a verb can follow: besoin d'eau, besoin de dormir.",
           "exampleFrench": "J'ai besoin de dormir.",
+          "exampleAudio": "assets/audio/a2/u04/jai_besoin_de_dormir.mp3",
           "exampleEnglish": "I need to sleep."
         },
         {
@@ -1907,6 +1938,7 @@
           "audio": "assets/audio/a2/u04/ca_va_mieux.mp3",
           "note": "Mieux is the \"better\" of bien. The x is silent.",
           "exampleFrench": "Ça va mieux ce matin ?",
+          "exampleAudio": "assets/audio/a2/u04/ca_va_mieux_ce_matin.mp3",
           "exampleEnglish": "Are you feeling better this morning?"
         },
         {
@@ -1919,6 +1951,7 @@
           "audio": "assets/audio/a2/u04/soigne_toi_bien.mp3",
           "note": "With vous: soignez-vous bien ! Another one: Bon rétablissement !",
           "exampleFrench": "Tu es malade ? Soigne-toi bien !",
+          "exampleAudio": "assets/audio/a2/u04/tu_es_malade_soigne_toi_bien.mp3",
           "exampleEnglish": "You're ill? Look after yourself!"
         },
         {
@@ -1930,6 +1963,7 @@
           "audio": "assets/audio/a2/u04/bon_courage.mp3",
           "note": "For something hard: a long day, a night at work. For an exam or a game: Bonne chance !",
           "exampleFrench": "Tu travailles dimanche ? Bon courage !",
+          "exampleAudio": "assets/audio/a2/u04/tu_travailles_dimanche_bon_courage.mp3",
           "exampleEnglish": "You're working on Sunday? Hang in there!"
         },
         {
@@ -1941,6 +1975,7 @@
           "audio": "assets/audio/a2/u04/au_secours.mp3",
           "note": "You shout it. For a little help, say Vous pouvez m'aider ?",
           "exampleFrench": "Au secours, il est tombé !",
+          "exampleAudio": "assets/audio/a2/u04/au_secours_il_est_tombe.mp3",
           "exampleEnglish": "Help, he's fallen!"
         },
         {
@@ -1953,6 +1988,7 @@
           "audio": "assets/audio/a2/u04/appelez.mp3",
           "note": "From appeler, like je m'appelle. In Europe, 112 is the number for all emergencies.",
           "exampleFrench": "Appelez un médecin, vite !",
+          "exampleAudio": "assets/audio/a2/u04/appelez_un_medecin_vite.mp3",
           "exampleEnglish": "Call a doctor, quickly!"
         },
         {
@@ -1964,6 +2000,7 @@
           "audio": "assets/audio/a2/u04/les_urgences.mp3",
           "note": "Always plural. One emergency: une urgence.",
           "exampleFrench": "Il est allé aux urgences.",
+          "exampleAudio": "assets/audio/a2/u04/il_est_alle_aux_urgences.mp3",
           "exampleEnglish": "He went to A&E."
         },
         {
@@ -1975,6 +2012,7 @@
           "audio": "assets/audio/a2/u04/grave.mp3",
           "note": "Ce n'est pas grave is also how you say \"never mind\".",
           "exampleFrench": "Ce n'est pas grave.",
+          "exampleAudio": "assets/audio/a2/u04/ce_nest_pas_grave.mp3",
           "exampleEnglish": "It's not serious."
         },
         {
@@ -1986,6 +2024,7 @@
           "audio": "assets/audio/a2/u04/en_forme.mp3",
           "note": "For how you feel today, not only for sport.",
           "exampleFrench": "Je suis en forme ce matin !",
+          "exampleAudio": "assets/audio/a2/u04/je_suis_en_forme_ce_matin.mp3",
           "exampleEnglish": "I'm full of energy this morning!"
         },
         {
@@ -1997,6 +2036,7 @@
           "audio": "assets/audio/a2/u04/la_sante.mp3",
           "note": "When people raise their glasses, they say it too: Santé !",
           "exampleFrench": "Nager, c'est bon pour la santé.",
+          "exampleAudio": "assets/audio/a2/u04/nager_cest_bon_pour_la_sante.mp3",
           "exampleEnglish": "Swimming is good for your health."
         }
       ],
@@ -2978,5 +3018,40 @@
       "C'est grave ?"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Ma mère a mal à la tête.","audio":"assets/audio/a2/u04/ma_mere_a_mal_a_la_tete.mp3"},
+    {"french":"Il a mal au bras droit depuis lundi.","audio":"assets/audio/a2/u04/il_a_mal_au_bras_droit_depuis_lundi.mp3"},
+    {"french":"Le corps a besoin d'eau tous les jours.","audio":"assets/audio/a2/u04/le_corps_a_besoin_deau_tous_les_jours.mp3"},
+    {"french":"J'ai mal au dos.","audio":"assets/audio/a2/u04/jai_mal_au_dos.mp3"},
+    {"french":"J'ai mal aux yeux.","audio":"assets/audio/a2/u04/jai_mal_aux_yeux.mp3"},
+    {"french":"J'ai mal…","audio":"assets/audio/a2/u04/jai_mal.mp3"},
+    {"french":"Je tombe","audio":"assets/audio/a2/u04/je_tombe.mp3"},
+    {"french":"Ma fille a de la fièvre et elle tousse.","audio":"assets/audio/a2/u04/ma_fille_a_de_la_fievre_et_elle_tousse.mp3"},
+    {"french":"Je tousse beaucoup.","audio":"assets/audio/a2/u04/je_tousse_beaucoup.mp3"},
+    {"french":"Il est malade, il a un rhume.","audio":"assets/audio/a2/u04/il_est_malade_il_a_un_rhume.mp3"},
+    {"french":"J'ai trop mangé hier soir.","audio":"assets/audio/a2/u04/jai_trop_mange_hier_soir.mp3"},
+    {"french":"Je suis malade.","audio":"assets/audio/a2/u04/je_suis_malade.mp3"},
+    {"french":"J'ai un rhume.","audio":"assets/audio/a2/u04/jai_un_rhume.mp3"},
+    {"french":"Je… et j'ai… depuis…","audio":"assets/audio/a2/u04/je_et_jai_depuis.mp3"},
+    {"french":"Un médecin","audio":"assets/audio/a2/u04/un_medecin.mp3"},
+    {"french":"Un infirmier","audio":"assets/audio/a2/u04/un_infirmier.mp3"},
+    {"french":"Prenez ce médicament deux fois par jour.","audio":"assets/audio/a2/u04/prenez_ce_medicament_deux_fois_par_jour.mp3"},
+    {"french":"La pharmacie a besoin de votre ordonnance.","audio":"assets/audio/a2/u04/la_pharmacie_a_besoin_de_votre_ordonnance.mp3"},
+    {"french":"J'ai un rendez-vous avec le dentiste demain.","audio":"assets/audio/a2/u04/jai_un_rendez_vous_avec_le_dentiste_demain.mp3"},
+    {"french":"Je cherche un médicament.","audio":"assets/audio/a2/u04/je_cherche_un_medicament.mp3"},
+    {"french":"Reste… et prends…","audio":"assets/audio/a2/u04/reste_et_prends.mp3"},
+    {"french":"Vite, appelez un médecin !","audio":"assets/audio/a2/u04/vite_appelez_un_medecin.mp3"},
+    {"french":"Le sport, c'est bon pour la santé.","audio":"assets/audio/a2/u04/le_sport_cest_bon_pour_la_sante.mp3"},
+    {"french":"J'ai besoin de me reposer.","audio":"assets/audio/a2/u04/jai_besoin_de_me_reposer.mp3"},
+    {"french":"C'est grave ?","audio":"assets/audio/a2/u04/cest_grave.mp3"},
+    {"french":"Pour la santé, je… et je…","audio":"assets/audio/a2/u04/pour_la_sante_je_et_je.mp3"},
+    {"french":"J'ai mal à la tête et je tousse.","audio":"assets/audio/a2/u04/jai_mal_a_la_tete_et_je_tousse.mp3"},
+    {"french":"J'ai de la fièvre depuis hier.","audio":"assets/audio/a2/u04/jai_de_la_fievre_depuis_hier.mp3"},
+    {"french":"Reposez-vous pendant trois jours.","audio":"assets/audio/a2/u04/reposez_vous_pendant_trois_jours.mp3"},
+    {"french":"La tête","audio":"assets/audio/a2/u04/la_tete.mp3"},
+    {"french":"Au secours ! Appelez un médecin !","audio":"assets/audio/a2/u04/au_secours_appelez_un_medecin.mp3"},
+    {"french":"Tu parles trop fort.","audio":"assets/audio/a2/u04/tu_parles_trop_fort.mp3"},
+    {"french":"J'ai mal… depuis… Je me sens…","audio":"assets/audio/a2/u04/jai_mal_depuis_je_me_sens.mp3"}
+  ]
 }

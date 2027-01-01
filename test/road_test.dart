@@ -35,10 +35,27 @@ Future<Syllabus> _allRecorded() async {
   );
 }
 
-void main() {
-  Finder stop(CefrLevel level) => find.byWidgetPredicate(
-    (w) => w is RoadStop && w.level.code == level,
+/// The course while only A1 has Pompon's voice.
+Future<Syllabus> _onlyA1Recorded() async {
+  final syllabus = await fileContent().loadSyllabus();
+  return syllabus.copyWith(
+    levels: [
+      for (final level in syllabus.levels)
+        level.copyWith(
+          units: [
+            for (final unit in level.units)
+              unit.copyWith(
+                isRecorded: unit.isWritten && level.level == CefrLevel.a1,
+              ),
+          ],
+        ),
+    ],
   );
+}
+
+void main() {
+  Finder stop(CefrLevel level) =>
+      find.byWidgetPredicate((w) => w is RoadStop && w.level.code == level);
 
   testWidgets('a locked level says what opens it, and can be looked at', (
     tester,
@@ -72,7 +89,11 @@ void main() {
     );
 
     testWidgets('says Soon on the road, and why', (tester) async {
-      final router = await openApp(tester, location: '/road');
+      final router = await openApp(
+        tester,
+        location: '/road',
+        overrides: [syllabusProvider.overrideWith((_) => _onlyA1Recorded())],
+      );
       // Every level after A1, except the one marked as the goal.
       expect(find.text('Soon'), findsNWidgets(4));
       await tapOn(tester, stop(CefrLevel.a2));
@@ -91,6 +112,7 @@ void main() {
         tester,
         location: '/road/a2',
         progress: afterA1,
+        overrides: [syllabusProvider.overrideWith((_) => _onlyA1Recorded())],
       );
       expect(find.text("You're here"), findsOneWidget);
       expect(
@@ -104,7 +126,12 @@ void main() {
 
     for (final path in ['/unit/a2-u01', '/unit/a2-u01/lesson/a2-u01-l1']) {
       testWidgets('$path does not play either', (tester) async {
-        await openApp(tester, location: path, progress: afterA1);
+        await openApp(
+          tester,
+          location: path,
+          progress: afterA1,
+          overrides: [syllabusProvider.overrideWith((_) => _onlyA1Recorded())],
+        );
         expect(find.textContaining('Bientôt'), findsOneWidget);
       });
     }
@@ -179,13 +206,7 @@ void main() {
 
   test('on a phone he never covers the names', () {
     const size = 74.0;
-    const shape = RoadUp(
-      width: 390,
-      stops: 6,
-      step: 100,
-      gutter: 20,
-      here: 1,
-    );
+    const shape = RoadUp(width: 390, stops: 6, step: 100, gutter: 20, here: 1);
     for (var done = 0.0; done <= 1; done += 0.05) {
       final him = Rect.fromCircle(
         center: shape.walker(1 + done, reach: 71, size: size),

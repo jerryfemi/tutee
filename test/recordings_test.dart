@@ -43,4 +43,18 @@ void main() {
     expect(recordings['Bonjour, madame.'], 'example.mp3');
     expect(recordings['Merci, Awa !'], 'answer.mp3');
   });
+
+  test('uses the earliest unit for a line that several units say', () {
+    Unit unit(int number) => Unit(
+      id: 'a2-u0$number',
+      level: CefrLevel.a2,
+      number: number,
+      title: 'Unit $number',
+      goals: [],
+      lessons: [],
+      answers: [RecordedLine(french: "C'est vrai", audio: 'u$number.mp3')],
+    );
+    final recordings = Recordings.inUnits([unit(1), unit(2)]);
+    expect(recordings["C'est vrai."], 'u1.mp3');
+  });
 }

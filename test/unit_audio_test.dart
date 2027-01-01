@@ -86,8 +86,8 @@ void main() {
     connection = _Connection(Connection.wifi);
   });
 
-  /// As if A2 was recorded.
-  Future<Syllabus> syllabusWithA2() async {
+  /// The course with A2 recorded or not. Nothing else after A1 is changed.
+  Future<Syllabus> syllabusWith({required bool a2Recorded}) async {
     final syllabus = await fileContent().loadSyllabus();
     return syllabus.copyWith(
       levels: [
@@ -96,13 +96,17 @@ void main() {
             units: [
               for (final unit in level.units)
                 unit.copyWith(
-                  isRecorded: unit.isRecorded || level.level == CefrLevel.a2,
+                  isRecorded: level.level == CefrLevel.a2
+                      ? a2Recorded
+                      : unit.isRecorded,
                 ),
             ],
           ),
       ],
     );
   }
+
+  Future<Syllabus> syllabusWithA2() => syllabusWith(a2Recorded: true);
 
   List<Override> overrides() => [
     audioDownloadsProvider.overrideWith((ref) => downloads),
@@ -251,7 +255,17 @@ void main() {
     testWidgets('Settings has the switch only when there are downloads', (
       tester,
     ) async {
-      await openApp(tester, location: '/me', overrides: overrides());
+      final onlyA1 = await tester.runAsync(
+        () => syllabusWith(a2Recorded: false),
+      );
+      await openApp(
+        tester,
+        location: '/me',
+        overrides: [
+          ...overrides(),
+          syllabusProvider.overrideWith((ref) async => onlyA1!),
+        ],
+      );
       expect(find.text('Only on Wi-Fi'), findsNothing);
       await tester.pumpWidget(const SizedBox());
 

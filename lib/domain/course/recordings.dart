@@ -8,8 +8,10 @@ class Recordings {
         for (final MapEntry(:key, :value) in byFrench.entries) _key(key): value,
       };
 
+  /// For a line that several units say, the earliest one counts: its recordings
+  /// are on the phone by the time a later unit needs them.
   factory Recordings.inUnits(Iterable<Unit> units) => Recordings({
-    for (final unit in units) ...{
+    for (final unit in units.toList().reversed) ...{
       for (final answer in unit.answers) answer.french: answer.audio,
       for (final item in unit.allItems) ...{
         ?item.exampleFrench: ?item.exampleAudio,
