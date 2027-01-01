@@ -381,6 +381,50 @@ final class AudioAheadProvider
 
 String _$audioAheadHash() => r'daaf150724ea52c414856efc4d7cbab92f52b76c';
 
+/// Brings the recordings that were corrected or added since a unit was
+/// downloaded. Each unit is looked at once each time the app runs. The learner
+/// sees nothing of it: whatever goes wrong, the old recordings still play.
+
+@ProviderFor(audioUpdates)
+final audioUpdatesProvider = AudioUpdatesProvider._();
+
+/// Brings the recordings that were corrected or added since a unit was
+/// downloaded. Each unit is looked at once each time the app runs. The learner
+/// sees nothing of it: whatever goes wrong, the old recordings still play.
+
+final class AudioUpdatesProvider
+    extends $FunctionalProvider<AsyncValue<void>, void, FutureOr<void>>
+    with $FutureModifier<void>, $FutureProvider<void> {
+  /// Brings the recordings that were corrected or added since a unit was
+  /// downloaded. Each unit is looked at once each time the app runs. The learner
+  /// sees nothing of it: whatever goes wrong, the old recordings still play.
+  AudioUpdatesProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'audioUpdatesProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$audioUpdatesHash();
+
+  @$internal
+  @override
+  $FutureProviderElement<void> $createElement($ProviderPointer pointer) =>
+      $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<void> create(Ref ref) {
+    return audioUpdates(ref);
+  }
+}
+
+String _$audioUpdatesHash() => r'1d76b651aa62a75a4487450c3d290260b568824c';
+
 /// Whether the learner has anything to download, now or later. Until a level
 /// after A1 is recorded there is nothing, and Settings leaves the switch out.
 

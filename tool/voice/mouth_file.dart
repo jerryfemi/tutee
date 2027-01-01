@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:tutee/core/lip_sync/mouth_sound.dart';
+import 'package:tutee/core/services/clip_version.dart';
 
 import 'hear_line.dart';
 import 'match_sounds.dart';
@@ -46,7 +47,19 @@ void _write(String folder, Map<String, Object?> timed) {
   final names = timed.keys.where((n) => File('$folder/$n').existsSync()).toList()
     ..sort();
   final rows = [
-    for (final name in names) '  ${jsonEncode(name)}: ${jsonEncode(timed[name])}',
+    for (final name in names)
+      '  ${jsonEncode(name)}: '
+          '${jsonEncode(_versioned('$folder/$name', timed[name]! as Map))}',
   ];
   File('$folder/$mouthFileName').writeAsStringSync('{\n${rows.join(',\n')}\n}\n');
+}
+
+/// The line of a recording, with the version of the file as it is now.
+Map<String, Object?> _versioned(String recording, Map timed) {
+  final bytes = File(recording).readAsBytesSync();
+  return {
+    'bytes': bytes.length,
+    'version': clipVersion(bytes),
+    'sounds': timed['sounds'],
+  };
 }
