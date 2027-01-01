@@ -2,12 +2,12 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tutee/data/models/models.dart';
 import 'package:tutee/domain/course/recordings.dart';
 
 import '../tool/voice/kyutai_voice.dart';
 import '../tool/voice/lines_played.dart';
 import '../tool/voice/spoken_line.dart';
+import 'support/written_units.dart';
 
 void main() {
   group('lines to record', () {
@@ -44,17 +44,12 @@ void main() {
     });
 
     // Pompon has one voice: the phone's own must never be heard.
-    test('everything Pompon says in A1 has a recording', () {
-      final units = [
-        for (final file in Directory('assets/content/a1').listSync())
-          if (file is File && file.path.contains('unit_'))
-            Unit.fromJson(
-              jsonDecode(file.readAsStringSync()) as Map<String, dynamic>,
-            ),
-      ];
-      expect(units, hasLength(10));
-      final recordings = Recordings.inUnits(units);
-      for (final unit in units) {
+    test('everything Pompon says in an open unit has a recording', () {
+      final open = openUnits;
+      expect(open.length, greaterThanOrEqualTo(10));
+      // A line can be recorded in an earlier unit, so all are looked through.
+      final recordings = Recordings.inUnits(writtenUnits);
+      for (final unit in open) {
         for (final (french, audio) in linesPlayedIn(unit)) {
           final path = audio ?? recordings[french];
           expect(path, isNotNull, reason: '${unit.id}: $french');

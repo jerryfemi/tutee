@@ -21,7 +21,7 @@ class WordPickTile extends StatelessWidget {
 
   final String word;
 
-  /// Its recording. Without one, the device's voice says it.
+  /// Its recording. Without one, the button is silent.
   final String? audio;
   final OptionTileState state;
 

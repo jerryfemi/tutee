@@ -11,6 +11,13 @@ final List<Unit> writtenUnits = [
       if (unit.contentPath case final path?) Unit.fromJson(_read(path)),
 ];
 
+/// The units a learner can open: written, and recorded in Pompon's voice.
+final List<Unit> openUnits = [
+  for (final level in _syllabus.levels)
+    for (final unit in level.units)
+      if (unit.isAvailable) Unit.fromJson(_read(unit.contentPath!)),
+];
+
 final _syllabus = Syllabus.fromJson(_read('assets/content/syllabus.json'));
 
 Json _read(String path) => jsonDecode(File(path).readAsStringSync()) as Json;

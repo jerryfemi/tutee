@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
+import '../../app/course_providers.dart';
 import '../../app/providers.dart';
 import '../../core/services/sound.dart';
 import '../../core/widgets/motion/card_deck.dart';
@@ -50,7 +51,10 @@ class ReviewPlayer extends HookConsumerWidget {
     final streak = useRef<StreakDay?>(null);
     final celebrating = useState(false);
 
-    final card = session.value.current;
+    final recordings = ref.watch(recordingsProvider).value;
+    // A card saved before its word was recorded has no recording of its own.
+    final saved = session.value.current;
+    final card = saved?.copyWith(audio: saved.audio ?? recordings?[saved.french]);
     final audio = ref.watch(audioServiceProvider);
     useEffect(() {
       if (card != null) {

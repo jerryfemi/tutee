@@ -31,7 +31,7 @@ class FeedbackPanel extends StatelessWidget {
   /// be heard too.
   final String? answer;
 
-  /// The answer's recording. Without one, the device's voice says it.
+  /// The answer's recording. Without one, the button is silent.
   final String? audio;
 
   /// A short reason, such as "In French you have an age."

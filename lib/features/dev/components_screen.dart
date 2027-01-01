@@ -181,11 +181,14 @@ class ComponentsScreen extends HookWidget {
                 french: "Je m'appelle Ada.",
                 pronunciation: 'zhuh mah-pell ah-dah',
                 english: 'My name is Ada.',
+                audioAsset: 'assets/audio/a1/u01/je_mappelle_ada.mp3',
               ),
               const SizedBox(height: AppSpace.md),
               const PhraseCard(
                 label: 'Listen',
-                french: "Est-ce que vous pouvez répéter plus lentement, s'il vous plaît ?",
+                french: "Pour moi, du poulet avec des légumes, s'il vous plaît.",
+                audioAsset:
+                    'assets/audio/a1/u07/pour_moi_du_poulet_avec_des_legumes_sil_vous_plait.mp3',
               ),
               const SizedBox(height: AppSpace.xxl),
               Text('Word chips', style: AppText.heading2),

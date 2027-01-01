@@ -7,7 +7,7 @@ class MouthTrack {
   /// From the times the sounds were heard in his recording.
   MouthTrack.heard(List<MouthCue> cues)
     : _steps = [
-        for (final cue in cues) (sound: cue.sound, at: cue.at, wordStart: 0),
+        for (final cue in cues) (sound: cue.sound, at: cue.at),
       ];
 
   /// From the spelling, spread over the time it takes to say it.
@@ -15,7 +15,7 @@ class MouthTrack {
     : _steps = _spread(mouthShapesFor(french), length);
 
   /// In order. The last one stays.
-  final List<({MouthSound sound, Duration at, int wordStart})> _steps;
+  final List<({MouthSound sound, Duration at})> _steps;
 
   /// The mouth at this moment. Closed before and after the line.
   MouthSound soundAt(Duration time) {
@@ -27,25 +27,13 @@ class MouthTrack {
     return sound;
   }
 
-  /// When the word that begins at this letter is said.
-  Duration startOf(int letter) {
-    for (final step in _steps) {
-      if (step.wordStart >= letter) return step.at;
-    }
-    return _steps.lastOrNull?.at ?? Duration.zero;
-  }
-
-  /// How long a line is, in beats. A consonant is one beat.
-  static double beatsIn(String french) =>
-      mouthShapesFor(french).fold(0, (sum, shape) => sum + _beats(shape.sound));
-
   static double _beats(MouthSound sound) => switch (sound.kind) {
     SoundKind.vowel => 1.6,
     SoundKind.silence => 3,
     _ => 1,
   };
 
-  static List<({MouthSound sound, Duration at, int wordStart})> _spread(
+  static List<({MouthSound sound, Duration at})> _spread(
     List<MouthShape> shapes,
     Duration length,
   ) {
@@ -57,13 +45,11 @@ class MouthTrack {
           sound: shape.sound,
           at: length * ((before += _beats(shape.sound)) / all) -
               length * (_beats(shape.sound) / all),
-          wordStart: shape.wordStart,
         ),
     ];
     return [
       ...steps,
-      if (steps.isNotEmpty)
-        (sound: MouthSound.pause, at: length, wordStart: 1 << 30),
+      if (steps.isNotEmpty) (sound: MouthSound.pause, at: length),
     ];
   }
 }
