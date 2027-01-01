@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tutee/app/course_providers.dart' show unlockAllProvider;
 import 'package:tutee/app/providers.dart';
 import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/widgets/motion/grow.dart';
@@ -14,6 +15,8 @@ import 'package:tutee/features/dev/road_demo.dart';
 import 'package:tutee/features/road/road_map.dart';
 import 'package:tutee/features/road/road_shape.dart';
 import 'package:tutee/features/road/road_stop.dart';
+import 'package:tutee/features/road/unit_row.dart';
+import 'package:tutee/features/unit/lesson_rows.dart';
 
 import 'support/app_helpers.dart';
 import 'support/lesson_helpers.dart';
@@ -135,6 +138,28 @@ void main() {
         expect(find.textContaining('Bientôt'), findsOneWidget);
       });
     }
+  });
+
+  testWidgets('a test build opens every recorded unit and lesson', (
+    tester,
+  ) async {
+    final router = await openApp(
+      tester,
+      location: '/road',
+      progress: const UserProgress(completedLessonIds: {'a1-u01-l1'}),
+      overrides: [
+        syllabusProvider.overrideWith((_) => _allRecorded()),
+        unlockAllProvider.overrideWithValue(true),
+      ],
+    );
+    router.go('/road/a2');
+    await tester.pumpAndSettle();
+    expect(find.text('Locked'), findsNothing);
+    await tapOn(tester, find.byType(UnitRow).first);
+    expect(router.location, '/unit/a2-u01');
+    await tester.tap(find.byType(OpenLessonRow).at(0));
+    await tester.pumpAndSettle();
+    expect(router.location, startsWith('/unit/a2-u01/lesson/a2-u01-'));
   });
 
   testWidgets('the current level leads to its lesson and unit', (tester) async {

@@ -11,11 +11,15 @@ class UnitRow extends StatelessWidget {
     required this.unit,
     required this.levelIsOpen,
     required this.onTap,
+    this.unlocked = false,
   });
 
   final UnitProgress unit;
   final bool levelIsOpen;
   final VoidCallback onTap;
+
+  /// Opens it before the learner gets there, in a test build.
+  final bool unlocked;
 
   @override
   Widget build(BuildContext context) {
@@ -30,10 +34,12 @@ class UnitRow extends StatelessWidget {
       // Still being written or recorded.
       _ when !summary.isAvailable => 'Soon',
       CourseState.now => 'Now',
+      CourseState.later when unlocked => 'Open',
       CourseState.later when !levelIsOpen => 'Locked',
       CourseState.later => 'Next',
     };
-    final open = state != CourseState.later && summary.isAvailable;
+    final open =
+        (state != CourseState.later || unlocked) && summary.isAvailable;
 
     return RowTile(
       leading: Container(
@@ -51,7 +57,7 @@ class UnitRow extends StatelessWidget {
       ),
       title: summary.title,
       note: summary.focus,
-      muted: levelIsOpen && state == CourseState.later,
+      muted: levelIsOpen && state == CourseState.later && !open,
       outlined: state == CourseState.now,
       trailing: Text(
         end,

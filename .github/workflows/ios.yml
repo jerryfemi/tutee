@@ -10,6 +10,11 @@ on:
     branches: [main]
   # The "Run workflow" button, for building any branch that has this file.
   workflow_dispatch:
+    inputs:
+      unlock_all:
+        description: A test build with every recorded unit open
+        type: boolean
+        default: false
   # Checks a change to this file before it is merged.
   pull_request:
     paths: ['.github/workflows/ios.yml']
@@ -38,7 +43,10 @@ jobs:
       - run: flutter pub get --enforce-lockfile
 
       # The run number is the build number, so each build is newer than the last.
-      - run: flutter build ios --release --no-codesign --build-number=${{ github.run_number }}
+      - run: >-
+          flutter build ios --release --no-codesign
+          --build-number=${{ github.run_number }}
+          --dart-define=UNLOCK_ALL=${{ inputs.unlock_all == true }}
 
       # An IPA is a zip with the app inside a folder called Payload.
       # `flutter build ipa` can't make one without signing.

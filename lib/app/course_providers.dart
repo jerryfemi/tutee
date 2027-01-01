@@ -16,6 +16,12 @@ Future<bool> unitIsOpen(Ref ref, String unitId) async {
   return syllabus.findUnit(unitId)?.isAvailable ?? false;
 }
 
+/// Whether every recorded unit and lesson is open from the start. Only in a
+/// test build, made with `--dart-define=UNLOCK_ALL=true`, so that later levels
+/// can be tried on a phone without finishing the ones before them.
+@riverpod
+bool unlockAll(Ref ref) => const bool.fromEnvironment('UNLOCK_ALL');
+
 /// Every unit that is written and recorded, in course order.
 @riverpod
 Future<List<Unit>> writtenUnits(Ref ref) async {
