@@ -23,6 +23,7 @@ class RoadScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final next = ref.watch(nextLessonProvider).value;
     final now = ref.watch(nowProvider);
+    final unlocked = ref.watch(unlockAllProvider);
 
     return Scaffold(
       backgroundColor: AppColors.primarySoft,
@@ -37,7 +38,9 @@ class RoadScreen extends ConsumerWidget {
               context.push('/road/${level.code.code.toLowerCase()}');
 
           void open(LevelProgress level) {
-            if (level.state != CourseState.later) return look(level);
+            if (unlocked || level.state != CourseState.later) {
+              return look(level);
+            }
             final before = course.levels[course.levels.indexOf(level) - 1];
             final units = course.unitsBefore(level);
             showNotYetSheet(
