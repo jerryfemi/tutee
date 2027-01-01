@@ -28,6 +28,7 @@
           "audio": "assets/audio/b1/u09/une_femme_qui_chante.mp3",
           "note": "Qui is followed by a verb. It works for people and things.",
           "exampleFrench": "C'est un ami qui habite à Lyon.",
+          "exampleAudio": "assets/audio/b1/u09/cest_un_ami_qui_habite_a_lyon.mp3",
           "exampleEnglish": "He's a friend who lives in Lyon."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/b1/u09/le_film_que_jai_vu.mp3",
           "note": "Que is followed by a person and a verb. English can drop \"that\", French can't.",
           "exampleFrench": "C'est le livre que je préfère.",
+          "exampleAudio": "assets/audio/b1/u09/cest_le_livre_que_je_prefere.mp3",
           "exampleEnglish": "It's the book I like best."
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/b1/u09/la_ville_ou_je_suis_ne.mp3",
           "note": "Où also works for time: le jour où, \"the day when\".",
           "exampleFrench": "C'est le jour où on s'est rencontrés.",
+          "exampleAudio": "assets/audio/b1/u09/cest_le_jour_ou_on_sest_rencontres.mp3",
           "exampleEnglish": "It's the day we met."
         },
         {
@@ -61,6 +64,7 @@
           "audio": "assets/audio/b1/u09/un_objet.mp3",
           "note": "Informally, for any object: un truc.",
           "exampleFrench": "À quoi sert cet objet ?",
+          "exampleAudio": "assets/audio/b1/u09/a_quoi_sert_cet_objet.mp3",
           "exampleEnglish": "What is this object for?"
         },
         {
@@ -72,6 +76,7 @@
           "audio": "assets/audio/b1/u09/un_outil.mp3",
           "note": "The l is silent.",
           "exampleFrench": "Il me manque un outil.",
+          "exampleAudio": "assets/audio/b1/u09/il_me_manque_un_outil.mp3",
           "exampleEnglish": "I'm missing a tool."
         },
         {
@@ -84,6 +89,7 @@
           "audio": "assets/audio/b1/u09/se_servir_de.mp3",
           "note": "Je me sers de mon téléphone. Utiliser means the same.",
           "exampleFrench": "Je me sers de cet outil.",
+          "exampleAudio": "assets/audio/b1/u09/je_me_sers_de_cet_outil.mp3",
           "exampleEnglish": "I use this tool."
         },
         {
@@ -96,6 +102,7 @@
           "audio": "assets/audio/b1/u09/ca_sert_a.mp3",
           "note": "With a verb: ça sert à couper. Ça ne sert à rien: it's no use.",
           "exampleFrench": "Ça sert à ouvrir les bouteilles.",
+          "exampleAudio": "assets/audio/b1/u09/ca_sert_a_ouvrir_les_bouteilles.mp3",
           "exampleEnglish": "It's used for opening bottles."
         },
         {
@@ -107,6 +114,7 @@
           "audio": "assets/audio/b1/u09/pratique.mp3",
           "note": "For a thing that makes life easier.",
           "exampleFrench": "C'est petit et très pratique.",
+          "exampleAudio": "assets/audio/b1/u09/cest_petit_et_tres_pratique.mp3",
           "exampleEnglish": "It's small and very handy."
         },
         {
@@ -118,6 +126,7 @@
           "audio": "assets/audio/b1/u09/leger.mp3",
           "note": "A feminine thing: légère. The opposite is lourd.",
           "exampleFrench": "Cette valise est légère.",
+          "exampleAudio": "assets/audio/b1/u09/cette_valise_est_legere.mp3",
           "exampleEnglish": "This suitcase is light."
         },
         {
@@ -130,6 +139,7 @@
           "audio": "assets/audio/b1/u09/fabriquer.mp3",
           "note": "By hand or in a factory.",
           "exampleFrench": "Mon oncle fabrique des meubles.",
+          "exampleAudio": "assets/audio/b1/u09/mon_oncle_fabrique_des_meubles.mp3",
           "exampleEnglish": "My uncle makes furniture."
         }
       ],
@@ -655,6 +665,7 @@
           "audio": "assets/audio/b1/u09/le_livre_dont_je_parle.mp3",
           "note": "Dont replaces de and a thing: je parle de ce livre.",
           "exampleFrench": "C'est l'outil dont j'ai besoin.",
+          "exampleAudio": "assets/audio/b1/u09/cest_loutil_dont_jai_besoin.mp3",
           "exampleEnglish": "It's the tool I need."
         },
         {
@@ -666,6 +677,7 @@
           "audio": "assets/audio/b1/u09/celui_ci.mp3",
           "note": "A feminine thing: celle-ci. Celui-là is that one.",
           "exampleFrench": "Je préfère celui-ci.",
+          "exampleAudio": "assets/audio/b1/u09/je_prefere_celui_ci.mp3",
           "exampleEnglish": "I prefer this one."
         },
         {
@@ -677,6 +689,7 @@
           "audio": "assets/audio/b1/u09/celui_de_karim.mp3",
           "note": "Celui de and a person: whose it is. Feminine: celle de.",
           "exampleFrench": "Ce n'est pas mon sac, c'est celui de Karim.",
+          "exampleAudio": "assets/audio/b1/u09/ce_nest_pas_mon_sac_cest_celui_de_karim.mp3",
           "exampleEnglish": "It's not my bag, it's Karim's."
         },
         {
@@ -688,6 +701,7 @@
           "audio": "assets/audio/b1/u09/ceux_qui.mp3",
           "note": "Several people or things. Feminine: celles qui.",
           "exampleFrench": "Ceux qui veulent partir peuvent partir.",
+          "exampleAudio": "assets/audio/b1/u09/ceux_qui_veulent_partir_peuvent_partir.mp3",
           "exampleEnglish": "Those who want to leave can leave."
         },
         {
@@ -700,6 +714,7 @@
           "audio": "assets/audio/b1/u09/jen_ai_besoin.mp3",
           "note": "En replaces de and a thing: j'ai besoin de ça.",
           "exampleFrench": "Rends-moi ma clé, j'en ai besoin !",
+          "exampleAudio": "assets/audio/b1/u09/rends_moi_ma_cle_jen_ai_besoin.mp3",
           "exampleEnglish": "Give me back my key, I need it!"
         },
         {
@@ -712,6 +727,7 @@
           "audio": "assets/audio/b1/u09/jy_pense.mp3",
           "note": "Y replaces à and a thing: penser à ça.",
           "exampleFrench": "Oui, j'y pense souvent.",
+          "exampleAudio": "assets/audio/b1/u09/oui_jy_pense_souvent.mp3",
           "exampleEnglish": "Yes, I often think about it."
         },
         {
@@ -724,6 +740,7 @@
           "audio": "assets/audio/b1/u09/jy_vais.mp3",
           "note": "Y also replaces a place. On its own, it means you're leaving.",
           "exampleFrench": "Bon, j'y vais, à demain !",
+          "exampleAudio": "assets/audio/b1/u09/bon_jy_vais_a_demain.mp3",
           "exampleEnglish": "Right, I'm off, see you tomorrow!"
         },
         {
@@ -736,6 +753,7 @@
           "audio": "assets/audio/b1/u09/preter.mp3",
           "note": "You give, and you want it back. The opposite is emprunter.",
           "exampleFrench": "Tu me prêtes ton stylo ?",
+          "exampleAudio": "assets/audio/b1/u09/tu_me_pretes_ton_stylo.mp3",
           "exampleEnglish": "Will you lend me your pen?"
         },
         {
@@ -748,6 +766,7 @@
           "audio": "assets/audio/b1/u09/emprunter.mp3",
           "note": "Emprunter à: to borrow from somebody.",
           "exampleFrench": "J'ai emprunté sa voiture.",
+          "exampleAudio": "assets/audio/b1/u09/jai_emprunte_sa_voiture.mp3",
           "exampleEnglish": "I borrowed their car."
         },
         {
@@ -760,6 +779,7 @@
           "audio": "assets/audio/b1/u09/rendre.mp3",
           "note": "You know ça me rend triste. This is its first meaning.",
           "exampleFrench": "Rends-moi mon livre !",
+          "exampleAudio": "assets/audio/b1/u09/rends_moi_mon_livre.mp3",
           "exampleEnglish": "Give me back my book!"
         }
       ],
@@ -1279,6 +1299,7 @@
           "audio": "assets/audio/b1/u09/ce_qui_me_plait.mp3",
           "note": "Ce qui with a verb, ce que with a person: ce que j'aime.",
           "exampleFrench": "Ce qui me plaît ici, c'est le calme.",
+          "exampleAudio": "assets/audio/b1/u09/ce_qui_me_plait_ici_cest_le_calme.mp3",
           "exampleEnglish": "What I like here is the quiet."
         },
         {
@@ -1291,6 +1312,7 @@
           "audio": "assets/audio/b1/u09/ce_que_je_veux_dire_cest_que.mp3",
           "note": "It gives you time, and a second chance.",
           "exampleFrench": "Ce que je veux dire, c'est que j'ai peur.",
+          "exampleAudio": "assets/audio/b1/u09/ce_que_je_veux_dire_cest_que_jai_peur.mp3",
           "exampleEnglish": "What I mean is that I'm scared."
         },
         {
@@ -1302,6 +1324,7 @@
           "audio": "assets/audio/b1/u09/cest_a_dire.mp3",
           "note": "Say the t. As a question, it asks for more: C'est-à-dire ?",
           "exampleFrench": "Je pars tôt, c'est-à-dire à cinq heures.",
+          "exampleAudio": "assets/audio/b1/u09/je_pars_tot_cest_a_dire_a_cinq_heures.mp3",
           "exampleEnglish": "I'm leaving early, that is, at five."
         },
         {
@@ -1313,6 +1336,7 @@
           "audio": "assets/audio/b1/u09/bref.mp3",
           "note": "It closes a long story.",
           "exampleFrench": "Bref, on est rentrés à pied.",
+          "exampleAudio": "assets/audio/b1/u09/bref_on_est_rentres_a_pied.mp3",
           "exampleEnglish": "Anyway, we walked home."
         },
         {
@@ -1324,6 +1348,7 @@
           "audio": "assets/audio/b1/u09/en_effet.mp3",
           "note": "You agree, or you give the proof. Not the same as en fait!",
           "exampleFrench": "En effet, vous avez raison.",
+          "exampleAudio": "assets/audio/b1/u09/en_effet_vous_avez_raison.mp3",
           "exampleEnglish": "Indeed, you're right."
         },
         {
@@ -1335,6 +1360,7 @@
           "audio": "assets/audio/b1/u09/une_sorte_de.mp3",
           "note": "Your best friend when you miss a word.",
           "exampleFrench": "C'est une sorte de grande cuillère.",
+          "exampleAudio": "assets/audio/b1/u09/cest_une_sorte_de_grande_cuillere.mp3",
           "exampleEnglish": "It's a kind of big spoon."
         },
         {
@@ -1347,6 +1373,7 @@
           "audio": "assets/audio/b1/u09/je_cherche_mes_mots.mp3",
           "note": "Said while you think. Le mot juste is the perfect word.",
           "exampleFrench": "Attends, je cherche mes mots.",
+          "exampleAudio": "assets/audio/b1/u09/attends_je_cherche_mes_mots.mp3",
           "exampleEnglish": "Wait, I'm trying to find the words."
         },
         {
@@ -1358,6 +1385,7 @@
           "audio": "assets/audio/b1/u09/un_detail.mp3",
           "note": "The ending sounds like \"eye\". Several: des détails.",
           "exampleFrench": "Donne-moi des détails !",
+          "exampleAudio": "assets/audio/b1/u09/donne_moi_des_details.mp3",
           "exampleEnglish": "Give me details!"
         },
         {
@@ -1369,6 +1397,7 @@
           "audio": "assets/audio/b1/u09/precis.mp3",
           "note": "A feminine thing: précise, and you hear a z sound.",
           "exampleFrench": "Pouvez-vous être plus précis ?",
+          "exampleAudio": "assets/audio/b1/u09/pouvez_vous_etre_plus_precis.mp3",
           "exampleEnglish": "Could you be more specific?"
         },
         {
@@ -1381,6 +1410,7 @@
           "audio": "assets/audio/b1/u09/se_rappeler.mp3",
           "note": "Je me rappelle, with two l's. With no de: je me rappelle son nom.",
           "exampleFrench": "Je ne me rappelle plus le mot.",
+          "exampleAudio": "assets/audio/b1/u09/je_ne_me_rappelle_plus_le_mot.mp3",
           "exampleEnglish": "I can't remember the word any more."
         }
       ],
@@ -1908,6 +1938,7 @@
           "audio": "assets/audio/b1/u09/shabituer_a.mp3",
           "note": "Slow change. Once it's done: j'ai l'habitude.",
           "exampleFrench": "Je m'habitue au froid.",
+          "exampleAudio": "assets/audio/b1/u09/je_mhabitue_au_froid.mp3",
           "exampleEnglish": "I'm getting used to the cold."
         },
         {
@@ -1920,6 +1951,7 @@
           "audio": "assets/audio/b1/u09/soccuper_de.mp3",
           "note": "Je m'en occupe ! is \"I'll take care of it!\"",
           "exampleFrench": "Elle s'occupe de ses parents.",
+          "exampleAudio": "assets/audio/b1/u09/elle_soccupe_de_ses_parents.mp3",
           "exampleEnglish": "She takes care of her parents."
         },
         {
@@ -1932,6 +1964,7 @@
           "audio": "assets/audio/b1/u09/se_souvenir_de.mp3",
           "note": "The same as se rappeler, but with de.",
           "exampleFrench": "Tu te souviens de moi ?",
+          "exampleAudio": "assets/audio/b1/u09/tu_te_souviens_de_moi.mp3",
           "exampleEnglish": "Do you remember me?"
         },
         {
@@ -1944,6 +1977,7 @@
           "audio": "assets/audio/b1/u09/profiter_de.mp3",
           "note": "A sunny day, a holiday, your youth. Profites-en !: enjoy it!",
           "exampleFrench": "Profite de tes vacances !",
+          "exampleAudio": "assets/audio/b1/u09/profite_de_tes_vacances.mp3",
           "exampleEnglish": "Make the most of your holiday!"
         },
         {
@@ -1956,6 +1990,7 @@
           "audio": "assets/audio/b1/u09/rever_de.mp3",
           "note": "At night, or with your eyes open.",
           "exampleFrench": "Je rêve de vivre à la montagne.",
+          "exampleAudio": "assets/audio/b1/u09/je_reve_de_vivre_a_la_montagne.mp3",
           "exampleEnglish": "I dream of living in the mountains."
         },
         {
@@ -1968,6 +2003,7 @@
           "audio": "assets/audio/b1/u09/reussir_a.mp3",
           "note": "You know réussir. With a verb, add à.",
           "exampleFrench": "J'ai réussi à le réparer.",
+          "exampleAudio": "assets/audio/b1/u09/jai_reussi_a_le_reparer.mp3",
           "exampleEnglish": "I managed to repair it."
         },
         {
@@ -1980,6 +2016,7 @@
           "audio": "assets/audio/b1/u09/continuer_a.mp3",
           "note": "Continuer de is also right.",
           "exampleFrench": "Continue à parler, je t'écoute.",
+          "exampleAudio": "assets/audio/b1/u09/continue_a_parler_je_tecoute.mp3",
           "exampleEnglish": "Carry on talking, I'm listening."
         },
         {
@@ -1992,6 +2029,7 @@
           "audio": "assets/audio/b1/u09/refuser_de.mp3",
           "note": "The opposite is accepter de.",
           "exampleFrench": "Il refuse de m'écouter.",
+          "exampleAudio": "assets/audio/b1/u09/il_refuse_de_mecouter.mp3",
           "exampleEnglish": "He refuses to listen to me."
         },
         {
@@ -2004,6 +2042,7 @@
           "audio": "assets/audio/b1/u09/essayer_de.mp3",
           "note": "You know essayer for clothes. With a verb, add de.",
           "exampleFrench": "Essaie de dormir un peu.",
+          "exampleAudio": "assets/audio/b1/u09/essaie_de_dormir_un_peu.mp3",
           "exampleEnglish": "Try to sleep a little."
         },
         {
@@ -2015,6 +2054,7 @@
           "audio": "assets/audio/b1/u09/lourd.mp3",
           "note": "The opposite of léger. A feminine thing: lourde, and you hear the d.",
           "exampleFrench": "Ce carton est trop lourd.",
+          "exampleAudio": "assets/audio/b1/u09/ce_carton_est_trop_lourd.mp3",
           "exampleEnglish": "This box is too heavy."
         }
       ],
@@ -2998,5 +3038,47 @@
       "Ça ressemble à…"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Se servir","audio":"assets/audio/b1/u09/se_servir.mp3"},
+    {"french":"C'est le livre que je lis en ce moment.","audio":"assets/audio/b1/u09/cest_le_livre_que_je_lis_en_ce_moment.mp3"},
+    {"french":"Je me sers de cet outil tous les jours.","audio":"assets/audio/b1/u09/je_me_sers_de_cet_outil_tous_les_jours.mp3"},
+    {"french":"Cette valise est plus légère que l'autre.","audio":"assets/audio/b1/u09/cette_valise_est_plus_legere_que_lautre.mp3"},
+    {"french":"On fabrique ces chaussures en Italie.","audio":"assets/audio/b1/u09/on_fabrique_ces_chaussures_en_italie.mp3"},
+    {"french":"C'est très pratique.","audio":"assets/audio/b1/u09/cest_tres_pratique.mp3"},
+    {"french":"Ça sert à quoi ?","audio":"assets/audio/b1/u09/ca_sert_a_quoi.mp3"},
+    {"french":"C'est le film que j'ai vu hier.","audio":"assets/audio/b1/u09/cest_le_film_que_jai_vu_hier.mp3"},
+    {"french":"C'est la ville où je suis né.","audio":"assets/audio/b1/u09/cest_la_ville_ou_je_suis_ne.mp3"},
+    {"french":"C'est un objet qui… Ça sert à…","audio":"assets/audio/b1/u09/cest_un_objet_qui_ca_sert_a.mp3"},
+    {"french":"Ce n'est pas mon téléphone, c'est celui de mon frère.","audio":"assets/audio/b1/u09/ce_nest_pas_mon_telephone_cest_celui_de_mon_frere.mp3"},
+    {"french":"J'ai emprunté ce livre à la bibliothèque.","audio":"assets/audio/b1/u09/jai_emprunte_ce_livre_a_la_bibliotheque.mp3"},
+    {"french":"Penses-y avant de dire oui.","audio":"assets/audio/b1/u09/penses_y_avant_de_dire_oui.mp3"},
+    {"french":"Rends-moi mes clés !","audio":"assets/audio/b1/u09/rends_moi_mes_cles.mp3"},
+    {"french":"Bon, j'y vais !","audio":"assets/audio/b1/u09/bon_jy_vais.mp3"},
+    {"french":"C'est celui de Louise.","audio":"assets/audio/b1/u09/cest_celui_de_louise.mp3"},
+    {"french":"Je préfère celui-ci, parce que…","audio":"assets/audio/b1/u09/je_prefere_celui_ci_parce_que.mp3"},
+    {"french":"Ce que je veux dire, c'est qu'on a besoin de plus de temps.","audio":"assets/audio/b1/u09/ce_que_je_veux_dire_cest_quon_a_besoin_de_plus_de_temps.mp3"},
+    {"french":"On se retrouve dans deux semaines, c'est-à-dire le quinze mai.","audio":"assets/audio/b1/u09/on_se_retrouve_dans_deux_semaines_cest_a_dire_le_quinze_mai.mp3"},
+    {"french":"Bref, tout s'est bien passé.","audio":"assets/audio/b1/u09/bref_tout_sest_bien_passe.mp3"},
+    {"french":"Je ne me rappelle plus son nom.","audio":"assets/audio/b1/u09/je_ne_me_rappelle_plus_son_nom.mp3"},
+    {"french":"C'est-à-dire ?","audio":"assets/audio/b1/u09/cest_a_dire_2.mp3"},
+    {"french":"Ce que je fais, c'est… C'est une sorte de…","audio":"assets/audio/b1/u09/ce_que_je_fais_cest_cest_une_sorte_de.mp3"},
+    {"french":"Essayer","audio":"assets/audio/b1/u09/essayer.mp3"},
+    {"french":"Réussir","audio":"assets/audio/b1/u09/reussir.mp3"},
+    {"french":"Rêver","audio":"assets/audio/b1/u09/rever.mp3"},
+    {"french":"Tu te souviens de notre premier voyage ?","audio":"assets/audio/b1/u09/tu_te_souviens_de_notre_premier_voyage.mp3"},
+    {"french":"Il continue à apprendre le français tous les jours.","audio":"assets/audio/b1/u09/il_continue_a_apprendre_le_francais_tous_les_jours.mp3"},
+    {"french":"Ce carton est lourd, occupe-toi des autres.","audio":"assets/audio/b1/u09/ce_carton_est_lourd_occupe_toi_des_autres.mp3"},
+    {"french":"Ne t'inquiète pas, je m'en occupe.","audio":"assets/audio/b1/u09/ne_tinquiete_pas_je_men_occupe.mp3"},
+    {"french":"Je me suis habitué à… Je refuse de…","audio":"assets/audio/b1/u09/je_me_suis_habitue_a_je_refuse_de.mp3"},
+    {"french":"Ce qui me plaît, c'est d'apprendre à fabriquer des choses.","audio":"assets/audio/b1/u09/ce_qui_me_plait_cest_dapprendre_a_fabriquer_des_choses.mp3"},
+    {"french":"J'ai réussi à l'expliquer.","audio":"assets/audio/b1/u09/jai_reussi_a_lexpliquer.mp3"},
+    {"french":"Un truc","audio":"assets/audio/b1/u09/un_truc.mp3"},
+    {"french":"Ce n'est pas le mien, c'est celui de mon voisin.","audio":"assets/audio/b1/u09/ce_nest_pas_le_mien_cest_celui_de_mon_voisin.mp3"},
+    {"french":"Je m'y habitue.","audio":"assets/audio/b1/u09/je_my_habitue.mp3"},
+    {"french":"Tu me prêtes cet outil ?","audio":"assets/audio/b1/u09/tu_me_pretes_cet_outil.mp3"},
+    {"french":"Continue !","audio":"assets/audio/b1/u09/continue.mp3"},
+    {"french":"Ce que je veux dire, c'est que c'est trop lourd.","audio":"assets/audio/b1/u09/ce_que_je_veux_dire_cest_que_cest_trop_lourd.mp3"},
+    {"french":"C'est un objet qui… On s'en sert quand…","audio":"assets/audio/b1/u09/cest_un_objet_qui_on_sen_sert_quand.mp3"}
+  ]
 }
