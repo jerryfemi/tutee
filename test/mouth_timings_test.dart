@@ -9,6 +9,7 @@ import 'package:tutee/app/theme.dart';
 import 'package:tutee/core/lip_sync/french_mouth.dart';
 import 'package:tutee/core/lip_sync/mouth_sound.dart';
 import 'package:tutee/core/lip_sync/mouth_timings.dart';
+import 'package:tutee/core/services/clip_version.dart';
 
 import '../tool/pompon/quick_mouth.dart';
 import '../tool/pompon/rive_format.dart';
@@ -85,6 +86,11 @@ void main() {
       expect(
         timed!['bytes'],
         recording.lengthSync(),
+        reason: '${line.path} was replaced',
+      );
+      expect(
+        timed['version'],
+        clipVersion(recording.readAsBytesSync()),
         reason: '${line.path} was replaced',
       );
       final sounds = [
