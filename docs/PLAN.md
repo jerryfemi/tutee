@@ -24,7 +24,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Never the phone's or browser's own voice, decided 2026-12-31. A line without a recording is silent |
 | App size | At most 100 MB to download from the store. A1's audio ships in the app. From A2, audio downloads ahead in the background and stays on the phone. See "App size and downloads" below |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
-| Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
+| Speech checking | In lessons, the phone's own speech recognition checks that the right words were said, not the accent. The default for free and Premium learners, decided 2027-01-01. Intonation is compared on the device, for free |
 | Backend | **Serverpod** (Dart), added in Phase 6. Free to develop locally; $5/month Serverpod Cloud Starter once online, $20 Growth for real traffic, custom domain and scheduled jobs |
 | Cost control | Live-minute limits for each user, a day and a month, set by tier (free / paid), enforced by the backend. See 7.0 |
 | Not used | Firebase (removed), platform-adaptive widgets (not needed: the look is custom) |
@@ -55,6 +55,7 @@ Agreed with Oyindamola on 2026-12-30 and 2026-12-31. The downloads themselves ar
   - Cloudflare R2 came out cheapest: $0 and about $290, plus about $11 a year for our own web address. *Prices of 2026-12-31. Check them again before choosing.*
 - **Why download instead of stream:** a replay costs us nothing and works offline. Someone who stops early never downloads the later units.
 - **Stories and podcasts are drawn, but not approved for building.** This only settles how their files reach the phone.
+- **Remind Oyindamola** about "Later: stories and podcasts" (section 3) before any work on either starts. They asked to be reminded.
 
 **What the learner sees when audio is missing.** Approved by Oyindamola on 2026-12-31: [Tutee waiting screens](https://claude.ai/artifact/6LMbyBqAei8D3Qv4cjJX65). Built in `lib/features/waiting`, and on the test bench until the downloads exist
 
@@ -198,7 +199,7 @@ CLAUDE.md                   Where an AI agent starts: what to read, what "done" 
 ## 3. Implementation steps
 
 Work from top to bottom, one step at a time. A step is finished when its "Done when" is true; then tick it.
-**Next step: 5.5. The chat bubble.** (5.4 is waiting for the backend and a choice of speech checker. 3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
+**Next step: 5.5. The chat bubble.** (5.4 is waiting for a yes to its new package. 3.8 is waiting for a real beginner. 3.1 is written; a French speaker must check it before real learners use it)
 
 ### Phase 1: Foundation (done)
 - [x] Architecture, models, repositories, router, syllabus outline A1-C2, A1 Unit 1 sample, review scheduler with tests, tutor instructions, French voice fallback
@@ -324,12 +325,15 @@ Proves the lesson format before writing 50 more units in it.
   - **The Rive file was too slow for speech:** a change of shape took half a second, and he stopped talking by himself. `tool/pompon/quick_mouth.dart` fixes both.
   - **A recording without times** still moves his mouth, from a guess spread over its length.
   - *Still to do: look at it on a real phone, also with wireless headphones, which play sound late.*
-- [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
+- [ ] **5.4 Speech checking in lessons.** The phone's own speech recognition marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
+  - **Decided (Oyindamola, 2027-01-01):** the phone's own speech recognition is the default for free and Premium learners.
+  - **What it can't do:** it checks whether the right words were said, not the accent. It guesses from context, so it may pass a word that was only half right.
+  - **Needs a new package,** not approved yet. `speech_to_text` was suggested.
   - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
-  - **First, a test on real recordings:** does Azure mark a beginner's French fairly? It gives French words a score, but doesn't name the sound that went wrong.
-  - **Then connect it.** The key stays on the backend, so this needs 6.1 and an endpoint with a daily limit like 6.5.
-  - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because recordings leave the device.
-  - **Idea, not decided: detailed scoring for premium only.** Everyone could start with the phone's own speech recognition, which checks the words but not the accent. *Try it on real phones first: it needs its own package, and may send speech to Apple or Google.*
+  - **First, a test on real phones:** does it pass a beginner's French fairly, on Android, iPhone and the web?
+  - **Then connect it.** It needs no key.
+  - **With it:** count speaking in the lesson score, and change the privacy texts (4.5 and 4.6), because the phone may send speech to Apple or Google.
+  - **Later, suggested and not decided: Azure scoring as a Premium extra.** It gives French words a score, but doesn't name the sound that went wrong. Its key would stay on the backend, so it needs 6.1 and an endpoint with a daily limit like 6.5. Test it on real recordings before paying for anything.
   - **Azure's price, to verify before choosing:** [5 free hours a month](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/), then roughly $1 to $1.30 an hour of audio. The second figure isn't from Microsoft's price list. At $1 an hour, 50 three-second tries a day is about 4 cents, or a bit over $1 a month for each learner.
 - [ ] **5.4b Intonation.** Draw the melody of the learner's voice over Pompon's, so they see where his rises. Worked out on the device from the two recordings. Needs his recorded voice (5.2). Used by `shadowing` and `intonation`.
 - [ ] **5.5 Chat bubble.** Pompon, learner, learner with correction (wavy underline and tip card). Needed by `chatFill` in Lesson 5, then by live conversation. *Done when: all three are on the test bench, and long text wraps without clipping.*
@@ -386,6 +390,7 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **6.4 Tiers and live-minute limits** per user. Free: one call of 3 minutes, one time only. Premium: 20 minutes a day and 300 minutes a month, whichever comes first. *Keep the numbers in one setting. Show Oyindamola the cost plan in 7.0 first, as they asked.*
 - [ ] **6.5 Live-session token endpoint** that checks the limit first.
 - [ ] **6.6 Audio downloads.** The rules and the waiting screens are in section 1, "App size and downloads". *Done when: A2 Unit 1 downloads while the learner is still in A1, then plays with the phone offline; and with no internet and no download, the learner sees the no-internet screen.*
+  - **Remind Oyindamola before choosing or moving storage.** They asked to be reminded. The same place would hold story audio and our own podcasts: see "Later: stories and podcasts" below.
   - **Built:** a lesson after A1 opens only when its unit is on the phone. Until then `UnitAudioGate` shows the right waiting screen. A download that stops carries on where it was, and by itself. The next two units download in the background. Settings gets "Only on Wi-Fi" as soon as a level after A1 is recorded.
   - **How it fits together:** `unitAudioProvider` says whether a unit is ready, `AudioDownloads` fetches it, and `AudioPlace` decides what comes with the app (A1) and what doesn't. A unit's `mouths.json` is also its list of files and sizes. Two packages, approved by Oyindamola on 2026-12-31: `path_provider` and `connectivity_plus`.
   - **Not tried on a phone yet.** The test bench has "Download Unit 1 for real", which gets A1 Unit 1 from the web version for free.
@@ -429,6 +434,56 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **7.5 Session summary** and mistake review.
 - [ ] **7.6 Unit role-plays** on the same screen.
 
+### Later: stories and podcasts
+
+> **Stop and remind Oyindamola first.** Before any work on stories, podcasts or where their audio is kept, go through these notes with them and ask for the open choices. They asked to be reminded, in case they forget.
+
+Drawn, but not approved for building. No step number or place in the order yet.
+
+**What Oyindamola said (2027-01-01)**
+- We make the stories ourselves, in Pompon's voice.
+- Our own podcast episodes are uploaded to our storage.
+- Free podcasts from other people are streamed, so they don't need to be on our server.
+- Streamed audio should be cached, so learners don't use data to load it again.
+
+**To settle with them:** "App size and downloads" (section 1) says other people's podcasts are never kept on the phone. Caching them would change that, so the decision stands until they say otherwise.
+
+**Suggestions from the same talk, not decisions**
+- Limit the cache to a few hundred MB, and clear the oldest episodes first.
+- A "download on Wi-Fi" button. Settings already has an "Only on Wi-Fi" switch for lesson audio (6.6).
+- Cloudflare R2 for A2 to C2 audio, story audio and our own episodes. [Prices](https://developers.cloudflare.com/r2/pricing/), checked 2027-01-01, standard storage:
+  - Free each month: 10 GB stored, 1 million writes and 10 million reads.
+  - After that: $0.0185 per GB a month, $4.50 per million writes and $0.36 per million reads.
+  - No charge for downloads.
+  - The comparison in section 1 was made the day before. Check its figures again before choosing.
+
+**Check before building:** each show's terms may limit streaming or caching its episodes. Ask each show for permission first.
+
+#### Parked for later: "Missed a word?" on other people's shows
+
+*Oyindamola, 2027-01-01: for later, possibly months from now. Do not build it until they say so.*
+
+**The drawing:** on the player for someone else's show, a card says "Missed a word? Stop, and ask Pompon". As drawn, the learner pauses, types or says what they heard, and Pompon explains the word. It needs the backend. The picture is `stories-and-podcasts/4-podcasts.png` in the Tutee project's files, not in this repo.
+
+**A smarter version, talked about the same day**
+1. While the show plays, the app keeps only the last few seconds of audio in memory.
+2. The learner taps the card, and that clip goes to our backend.
+3. The backend turns it into text and the app shows the sentence.
+4. The learner taps a word, and Pompon explains it in their language.
+
+**Clip length:** Oyindamola said to make it the last 10 seconds, or even 5, instead of 20. Claude suggested 10, because at 5 the word may already be cut off.
+
+**Cost, rough and unchecked:** if turning speech into text costs 1 cent a minute, 10 taps a day of 10 seconds each is about 50 cents a month for one learner, plus the explanations. Oyindamola's first reaction was that this looks like too much cost. Check real prices before deciding.
+
+**Suggested, not decided**
+- Premium only, with a daily cap.
+- Until it is built, keep "ask Pompon" on our own episodes and leave the card off other shows, so the app promises nothing it can't do.
+
+**Settle first**
+- Whether copying a clip from someone else's show and turning it into text needs the show's permission.
+- Whether the cost fits the Premium price (7.0).
+- What the privacy policy has to say, since audio goes to our backend.
+
 ### Phase 8: Store release
 - [ ] Change the app id from `com.example.tutee` to the real one (e.g. `app.tutee`) before the first store upload
 - [x] App icons: Pompon in a sailor cap, for iPhone (light, dark, tinted), Android (adaptive, themed) and web
@@ -469,7 +524,7 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 
 - Which French first: France, Canada or West Africa? Decides Pompon's voice and accent instructions.
 - Premium: at what price, and lower in which countries? See 7.0 and Phase 8.
-- Is detailed speech scoring for premium only? See 5.4.
+- Is detailed speech scoring (Azure) added later as a Premium extra? See 5.4.
 
 ## 6. Change log
 
@@ -563,4 +618,6 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | The recordings after A1 live on GitHub for now, beside the web version, and must move before the app charges money. They are out of the app itself. A unit also downloads the earlier recordings it reuses (6.6) |
 | 2026-12-31 | Only Pompon's voice (5.2b): the phone's and browser's own voice is gone, with the `flutter_tts` package. A test fails if a unit the learner can open has a line without a recording |
 | 2026-12-31 | A2 is recorded in Pompon's voice (1,627 clips, about 20 MB) and is no longer marked "Soon". A line that A1 or an earlier unit already says plays that clip |
+| 2027-01-01 | Notes on stories, podcasts and their audio storage, with a reminder to raise them with Oyindamola before that work starts. Nothing built |
 | 2027-01-01 | Review cards ask before they tell: say the word, then pick its meaning (4.4). "Show answer" is gone |
+| 2027-01-01 | The phone's own speech recognition is the default speech check (5.4) for free and Premium learners. Azure scoring is only a suggested later extra. Nothing built |
