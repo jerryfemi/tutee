@@ -122,6 +122,36 @@ Future<void> audioAhead(Ref ref) async {
   }
 }
 
+/// Brings the recordings that were corrected or added since a unit was
+/// downloaded. Each unit is looked at once each time the app runs. The learner
+/// sees nothing of it: whatever goes wrong, the old recordings still play.
+@Riverpod(keepAlive: true)
+Future<void> audioUpdates(Ref ref) async {
+  if (kIsWeb) return;
+  try {
+    final downloads = await ref.watch(audioDownloadsProvider.future);
+    final units = await downloads.downloadedUnits();
+    if (units.isEmpty) return;
+
+    final connection = await ref.watch(connectionProvider.future);
+    if (connection == Connection.none) return;
+    if (connection == Connection.mobileData &&
+        await ref.watch(wifiOnlyProvider.future)) {
+      return;
+    }
+    for (final unit in units) {
+      try {
+        await downloads.update(unit);
+      } on DownloadStopped catch (e) {
+        debugPrint('$unit: $e');
+        if (e.isOffline) return;
+      }
+    }
+  } catch (e) {
+    debugPrint('Recordings not updated: $e');
+  }
+}
+
 /// Whether the learner has anything to download, now or later. Until a level
 /// after A1 is recorded there is nothing, and Settings leaves the switch out.
 @riverpod
