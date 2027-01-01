@@ -5,9 +5,17 @@ import '../../core/icons/app_icons.dart';
 import '../../core/widgets/squishy_button.dart';
 import '../../domain/srs/sm2.dart';
 
-/// Again, hard, good or easy, each with when the word comes back.
+/// How well it went, each with when the word comes back.
 class GradeButtons extends StatelessWidget {
-  const GradeButtons({super.key, required this.daysFor, required this.onGrade});
+  const GradeButtons({
+    super.key,
+    this.grades = ReviewGrade.values,
+    required this.daysFor,
+    required this.onGrade,
+  });
+
+  /// Which to offer.
+  final List<ReviewGrade> grades;
 
   /// Days until the word returns after a grade.
   final int Function(ReviewGrade) daysFor;
@@ -24,7 +32,7 @@ class GradeButtons extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              for (final (i, grade) in ReviewGrade.values.indexed) ...[
+              for (final (i, grade) in grades.indexed) ...[
                 if (i > 0) const SizedBox(width: AppSpace.sm),
                 Expanded(
                   child: _GradeButton(
