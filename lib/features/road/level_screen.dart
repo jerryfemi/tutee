@@ -23,6 +23,7 @@ class LevelScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final next = ref.watch(nextLessonProvider).value;
+    final unlocked = ref.watch(unlockAllProvider);
 
     return Scaffold(
       body: AsyncView(
@@ -71,6 +72,7 @@ class LevelScreen extends ConsumerWidget {
                 UnitRow(
                   unit: unit,
                   levelIsOpen: shown.state != CourseState.later,
+                  unlocked: unlocked,
                   onTap: () => context.push('/unit/${unit.summary.id}'),
                 ),
               ],
