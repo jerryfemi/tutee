@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/core/services/audio_downloads.dart';
+import 'package:tutee/core/services/clip_version.dart';
 
 /// Downloads A1 Unit 1's real recordings from a small server on this computer.
 void main() {
@@ -81,6 +82,71 @@ void main() {
     await server.close(force: true);
     expect(await downloads.download(unit).toList(), [1]);
     expect(asked, isEmpty);
+  });
+
+  /// Puts a unit on the phone, then makes it as if [name] had since been
+  /// recorded again: same size, other sound.
+  Future<List<int>> recordAgain(String name) async {
+    await downloads.download(unit).drain<void>();
+    final bytes = File('${source.path}/$unit/$name').readAsBytesSync();
+    final again = [...bytes]..last ^= 1;
+    final list = File('${source.path}/$unit/mouths.json').readAsStringSync();
+    final newList = utf8.encode(
+      list.replaceFirst(clipVersion(bytes), clipVersion(again)),
+    );
+    answer = (asked) => asked == name
+        ? again
+        : asked == 'mouths.json'
+        ? newList
+        : null;
+    asked.clear();
+    return again;
+  }
+
+  test('only a recording that was recorded again is fetched', () async {
+    final name = recordings.first;
+    final again = await recordAgain(name);
+    await downloads.update(unit);
+    expect(asked, ['mouths.json', name]);
+    expect(downloads.fileOf(unit, name).readAsBytesSync(), again);
+    expect(await downloads.downloadedUnits(), [unit]);
+
+    // Once is enough until the app starts again.
+    asked.clear();
+    await downloads.update(unit);
+    expect(asked, isEmpty);
+  });
+
+  test('nothing new online, nothing fetched', () async {
+    await downloads.download(unit).drain<void>();
+    asked.clear();
+    await downloads.update(unit);
+    expect(asked, ['mouths.json']);
+  });
+
+  test('a list from before there were versions is no reason to fetch', () async {
+    await downloads.download(unit).drain<void>();
+    final list = downloads.fileOf(unit, 'mouths.json');
+    list.writeAsStringSync(
+      list.readAsStringSync().replaceAll(RegExp(r'"version":"[0-9a-f]+",'), ''),
+    );
+    asked.clear();
+    await downloads.update(unit);
+    expect(asked, ['mouths.json']);
+    expect(list.readAsStringSync(), contains('"version"'));
+  });
+
+  test('without internet the unit keeps what it has', () async {
+    await downloads.download(unit).drain<void>();
+    await server.close(force: true);
+    await expectLater(downloads.update(unit), stops(offline: true));
+    expect(await downloads.isReady(unit), isTrue);
+  });
+
+  test('a unit that was never downloaded is left alone', () async {
+    await downloads.update(unit);
+    expect(asked, isEmpty);
+    expect(await downloads.downloadedUnits(), isEmpty);
   });
 
   test('it carries on where it stopped', () async {
