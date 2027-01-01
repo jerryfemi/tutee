@@ -24,7 +24,7 @@ abstract class LessonItem with _$LessonItem {
     @Default(<Syllable>[]) List<Syllable> syllables,
 
     /// Asset path of the pre-generated MP3, e.g. "assets/audio/a1/u01/bonjour.mp3".
-    /// When null (or the file is missing) the app falls back to a TTS voice.
+    /// When null, the line is looked up among the other recordings.
     String? audio,
 
     /// Short explanation in English (usage, register, pronunciation tip).

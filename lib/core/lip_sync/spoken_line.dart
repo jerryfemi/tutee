@@ -10,16 +10,14 @@ abstract class SpokenLine with _$SpokenLine {
   const factory SpokenLine({
     required String french,
 
-    /// How long it takes: known for a recording, a guess for a device voice.
+    /// How long the recording takes.
     required Duration length,
-
-    /// Where the word being said begins in [french]. Some voices tell us.
-    @Default(0) int letter,
 
     /// When each sound is heard. Only for a recording that has been timed.
     List<MouthCue>? mouth,
 
-    /// How far the recording has played. Null for a device voice.
+    /// How far the recording has played. Without it, his mouth goes by the
+    /// clock.
     Duration Function()? position,
   }) = _SpokenLine;
 }

@@ -75,7 +75,10 @@ class LessonPiecesDemo extends HookWidget {
               ),
               const SizedBox(height: AppSpace.lg),
               const ListenButton(
-                Sound.french('Bonjour, comment allez-vous ?'),
+                Sound.french(
+                  'Comment allez-vous ?',
+                  asset: 'assets/audio/a1/u01/comment_allez_vous.mp3',
+                ),
                 variant: SquishyVariant.onBlue,
                 size: 88,
               ),
@@ -117,6 +120,7 @@ class LessonPiecesDemo extends HookWidget {
               answer: 'Bonsoir, madame.',
             ),
             item: null,
+            audio: 'assets/audio/a1/u01/bonsoir_madame.mp3',
             onDone: () {},
             onSkip: () {},
           ),

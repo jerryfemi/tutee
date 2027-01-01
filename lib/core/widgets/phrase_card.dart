@@ -26,7 +26,7 @@ class PhraseCard extends StatelessWidget {
   final String? english;
   final String label;
 
-  /// The recorded clip. Without one, the device's French voice is used.
+  /// The recorded clip. Without one, the button is silent.
   final String? audioAsset;
 
   @override

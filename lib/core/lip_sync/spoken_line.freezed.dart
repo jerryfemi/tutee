@@ -15,10 +15,10 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpokenLine {
 
- String get french;/// How long it takes: known for a recording, a guess for a device voice.
- Duration get length;/// Where the word being said begins in [french]. Some voices tell us.
- int get letter;/// When each sound is heard. Only for a recording that has been timed.
- List<MouthCue>? get mouth;/// How far the recording has played. Null for a device voice.
+ String get french;/// How long the recording takes.
+ Duration get length;/// When each sound is heard. Only for a recording that has been timed.
+ List<MouthCue>? get mouth;/// How far the recording has played. Without it, his mouth goes by the
+/// clock.
  Duration Function()? get position;
 /// Create a copy of SpokenLine
 /// with the given fields replaced by the non-null parameter values.
@@ -31,20 +31,20 @@ $SpokenLineCopyWith<SpokenLine> get copyWith => _$SpokenLineCopyWithImpl<SpokenL
 @override
 bool operator ==(Object other) {
   final _this = this as SpokenLine;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SpokenLine&&(identical(other.french, _this.french) || other.french == _this.french)&&(identical(other.length, _this.length) || other.length == _this.length)&&(identical(other.letter, _this.letter) || other.letter == _this.letter)&&const DeepCollectionEquality().equals(other.mouth, _this.mouth)&&(identical(other.position, _this.position) || other.position == _this.position));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SpokenLine&&(identical(other.french, _this.french) || other.french == _this.french)&&(identical(other.length, _this.length) || other.length == _this.length)&&const DeepCollectionEquality().equals(other.mouth, _this.mouth)&&(identical(other.position, _this.position) || other.position == _this.position));
 }
 
 
 @override
 int get hashCode {
   final _this = this as SpokenLine;
-  return Object.hash(runtimeType,_this.french,_this.length,_this.letter,const DeepCollectionEquality().hash(_this.mouth),_this.position);
+  return Object.hash(runtimeType,_this.french,_this.length,const DeepCollectionEquality().hash(_this.mouth),_this.position);
 }
 
 @override
 String toString() {
   final _this = this as SpokenLine;
-  return 'SpokenLine(french: ${_this.french}, length: ${_this.length}, letter: ${_this.letter}, mouth: ${_this.mouth}, position: ${_this.position})';
+  return 'SpokenLine(french: ${_this.french}, length: ${_this.length}, mouth: ${_this.mouth}, position: ${_this.position})';
 }
 
 
@@ -55,7 +55,7 @@ abstract mixin class $SpokenLineCopyWith<$Res>  {
   factory $SpokenLineCopyWith(SpokenLine value, $Res Function(SpokenLine) _then) = _$SpokenLineCopyWithImpl;
 @useResult
 $Res call({
- String french, Duration length, int letter, List<MouthCue>? mouth, Duration Function()? position
+ String french, Duration length, List<MouthCue>? mouth, Duration Function()? position
 });
 
 
@@ -72,12 +72,11 @@ class _$SpokenLineCopyWithImpl<$Res>
 
 /// Create a copy of SpokenLine
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? french = null,Object? length = null,Object? letter = null,Object? mouth = freezed,Object? position = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? french = null,Object? length = null,Object? mouth = freezed,Object? position = freezed,}) {
   return _then(SpokenLine(
 french: null == french ? _self.french : french // ignore: cast_nullable_to_non_nullable
 as String,length: null == length ? _self.length : length // ignore: cast_nullable_to_non_nullable
-as Duration,letter: null == letter ? _self.letter : letter // ignore: cast_nullable_to_non_nullable
-as int,mouth: freezed == mouth ? _self.mouth : mouth // ignore: cast_nullable_to_non_nullable
+as Duration,mouth: freezed == mouth ? _self.mouth : mouth // ignore: cast_nullable_to_non_nullable
 as List<MouthCue>?,position: freezed == position ? _self.position : position // ignore: cast_nullable_to_non_nullable
 as Duration Function()?,
   ));
@@ -164,10 +163,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String french,  Duration length,  int letter,  List<MouthCue>? mouth,  Duration Function()? position)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String french,  Duration length,  List<MouthCue>? mouth,  Duration Function()? position)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpokenLine() when $default != null:
-return $default(_that.french,_that.length,_that.letter,_that.mouth,_that.position);case _:
+return $default(_that.french,_that.length,_that.mouth,_that.position);case _:
   return orElse();
 
 }
@@ -185,10 +184,10 @@ return $default(_that.french,_that.length,_that.letter,_that.mouth,_that.positio
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String french,  Duration length,  int letter,  List<MouthCue>? mouth,  Duration Function()? position)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String french,  Duration length,  List<MouthCue>? mouth,  Duration Function()? position)  $default,) {final _that = this;
 switch (_that) {
 case _SpokenLine():
-return $default(_that.french,_that.length,_that.letter,_that.mouth,_that.position);case _:
+return $default(_that.french,_that.length,_that.mouth,_that.position);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -205,10 +204,10 @@ return $default(_that.french,_that.length,_that.letter,_that.mouth,_that.positio
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String french,  Duration length,  int letter,  List<MouthCue>? mouth,  Duration Function()? position)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String french,  Duration length,  List<MouthCue>? mouth,  Duration Function()? position)?  $default,) {final _that = this;
 switch (_that) {
 case _SpokenLine() when $default != null:
-return $default(_that.french,_that.length,_that.letter,_that.mouth,_that.position);case _:
+return $default(_that.french,_that.length,_that.mouth,_that.position);case _:
   return null;
 
 }
@@ -220,14 +219,12 @@ return $default(_that.french,_that.length,_that.letter,_that.mouth,_that.positio
 
 
 class _SpokenLine implements SpokenLine {
-  const _SpokenLine({required this.french, required this.length, this.letter = 0,  List<MouthCue>? mouth, this.position}): _mouth = mouth;
+  const _SpokenLine({required this.french, required this.length,  List<MouthCue>? mouth, this.position}): _mouth = mouth;
   
 
 @override final  String french;
-/// How long it takes: known for a recording, a guess for a device voice.
+/// How long the recording takes.
 @override final  Duration length;
-/// Where the word being said begins in [french]. Some voices tell us.
-@override@JsonKey() final  int letter;
 /// When each sound is heard. Only for a recording that has been timed.
  final  List<MouthCue>? _mouth;
 /// When each sound is heard. Only for a recording that has been timed.
@@ -239,7 +236,8 @@ class _SpokenLine implements SpokenLine {
   return EqualUnmodifiableListView(value);
 }
 
-/// How far the recording has played. Null for a device voice.
+/// How far the recording has played. Without it, his mouth goes by the
+/// clock.
 @override final  Duration Function()? position;
 
 /// Create a copy of SpokenLine
@@ -252,18 +250,18 @@ _$SpokenLineCopyWith<_SpokenLine> get copyWith => __$SpokenLineCopyWithImpl<_Spo
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SpokenLine&&(identical(other.french, french) || other.french == french)&&(identical(other.length, length) || other.length == length)&&(identical(other.letter, letter) || other.letter == letter)&&const DeepCollectionEquality().equals(other.mouth, _mouth)&&(identical(other.position, position) || other.position == position));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SpokenLine&&(identical(other.french, french) || other.french == french)&&(identical(other.length, length) || other.length == length)&&const DeepCollectionEquality().equals(other.mouth, _mouth)&&(identical(other.position, position) || other.position == position));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,french,length,letter,const DeepCollectionEquality().hash(_mouth),position);
+    return Object.hash(runtimeType,french,length,const DeepCollectionEquality().hash(_mouth),position);
 }
 
 @override
 String toString() {
-    return 'SpokenLine(french: $french, length: $length, letter: $letter, mouth: $mouth, position: $position)';
+    return 'SpokenLine(french: $french, length: $length, mouth: $mouth, position: $position)';
 }
 
 
@@ -274,7 +272,7 @@ abstract mixin class _$SpokenLineCopyWith<$Res> implements $SpokenLineCopyWith<$
   factory _$SpokenLineCopyWith(_SpokenLine value, $Res Function(_SpokenLine) _then) = __$SpokenLineCopyWithImpl;
 @override @useResult
 $Res call({
- String french, Duration length, int letter, List<MouthCue>? mouth, Duration Function()? position
+ String french, Duration length, List<MouthCue>? mouth, Duration Function()? position
 });
 
 
@@ -291,12 +289,11 @@ class __$SpokenLineCopyWithImpl<$Res>
 
 /// Create a copy of SpokenLine
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? french = null,Object? length = null,Object? letter = null,Object? mouth = freezed,Object? position = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? french = null,Object? length = null,Object? mouth = freezed,Object? position = freezed,}) {
   return _then(_SpokenLine(
 french: null == french ? _self.french : french // ignore: cast_nullable_to_non_nullable
 as String,length: null == length ? _self.length : length // ignore: cast_nullable_to_non_nullable
-as Duration,letter: null == letter ? _self.letter : letter // ignore: cast_nullable_to_non_nullable
-as int,mouth: freezed == mouth ? _self._mouth : mouth // ignore: cast_nullable_to_non_nullable
+as Duration,mouth: freezed == mouth ? _self._mouth : mouth // ignore: cast_nullable_to_non_nullable
 as List<MouthCue>?,position: freezed == position ? _self.position : position // ignore: cast_nullable_to_non_nullable
 as Duration Function()?,
   ));

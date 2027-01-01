@@ -6,8 +6,8 @@ part 'sound.freezed.dart';
 /// button for it can show that it is playing.
 @freezed
 sealed class Sound with _$Sound {
-  /// Pompon saying [french]: his recording in [asset], or else the device's
-  /// French voice. [slow] is for hearing each sound.
+  /// Pompon saying [french]: his recording in [asset]. Without one, nothing is
+  /// heard. [slow] is for hearing each sound.
   const factory Sound.french(
     String french, {
     String? asset,

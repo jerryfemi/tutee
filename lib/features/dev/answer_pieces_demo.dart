@@ -192,7 +192,11 @@ class _GridTiles extends StatelessWidget {
     return Row(
       children: [
         Expanded(
-          child: WordPickTile('Oui', onPressed: () {}),
+          child: WordPickTile(
+            'Oui',
+            audio: 'assets/audio/a1/u03/oui.mp3',
+            onPressed: () {},
+          ),
         ),
         const SizedBox(width: AppSpace.md),
         Expanded(

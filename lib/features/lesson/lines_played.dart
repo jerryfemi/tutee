@@ -20,6 +20,13 @@ Iterable<(String, String?)> linesPlayedIn(Unit unit) sync* {
       final sound = drillSound(exercise, items[exercise.itemId]);
       if (sound != null) yield sound;
 
+      // Every choice can be heard, not only the right one.
+      if (exercise is SoundAlikeExercise) {
+        for (final option in exercise.options) {
+          yield (option.french, option.audio);
+        }
+      }
+
       if (exercise is OddOneOutExercise) {
         for (final word in exercise.options) {
           yield (word, null);

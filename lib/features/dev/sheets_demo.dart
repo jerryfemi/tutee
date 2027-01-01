@@ -25,6 +25,7 @@ class SheetsDemo extends HookWidget {
     pronunciation: 'mah-DAHM',
     exampleFrench: 'Merci, madame.',
     exampleEnglish: "Thank you, ma'am.",
+    exampleAudio: 'assets/audio/a1/u01/merci_madame.mp3',
   );
 
   @override

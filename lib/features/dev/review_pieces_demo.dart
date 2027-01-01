@@ -17,6 +17,7 @@ class ReviewPiecesDemo extends HookWidget {
     deck: Deck.lesson,
     french: 'Bonsoir',
     english: 'Good evening',
+    audio: 'assets/audio/a1/u01/bonsoir.mp3',
   );
   static const _item = LessonItem(
     id: 'bonsoir',
@@ -26,6 +27,7 @@ class ReviewPiecesDemo extends HookWidget {
     pronunciation: 'bon-SWAHR',
     exampleFrench: 'Bonsoir, monsieur.',
     exampleEnglish: 'Good evening, sir.',
+    exampleAudio: 'assets/audio/a1/u01/bonsoir_monsieur.mp3',
   );
 
   @override

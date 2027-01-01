@@ -9,10 +9,11 @@ const _word = LessonItem(
   french: "S'il vous plaît",
   english: 'Please',
   pronunciation: 'seel voo PLEH',
+  audio: 'assets/audio/a1/u01/sil_vous_plait.mp3',
   syllables: [
-    Syllable(letters: "s'il", guide: 'seel', french: "s'il"),
-    Syllable(letters: 'vou(s)', guide: 'voo', french: 'vous'),
-    Syllable(letters: 'plaî(t)', guide: 'PLEH', french: 'plaît'),
+    Syllable(letters: "s'il", guide: 'seel', french: "s'il", audio: 'assets/audio/a1/u01/part_sil.mp3'),
+    Syllable(letters: 'vou(s)', guide: 'voo', french: 'vous', audio: 'assets/audio/a1/u01/part_vous.mp3'),
+    Syllable(letters: 'plaî(t)', guide: 'PLEH', french: 'plaît', audio: 'assets/audio/a1/u01/part_plait.mp3'),
   ],
 );
 

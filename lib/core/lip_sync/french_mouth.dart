@@ -6,7 +6,7 @@ typedef MouthShape = ({MouthSound sound, int wordStart});
 /// Works out the mouth shapes for a French line from its spelling.
 ///
 /// It knows the order of the shapes. When each one comes is heard in Pompon's
-/// recordings (tool/voice/time_mouths.dart), or guessed for a device voice.
+/// recordings (tool/voice/time_mouths.dart), or guessed where that is missing.
 List<MouthShape> mouthShapesFor(String french) => [
   for (final match in _wordsAndPauses.allMatches(french.toLowerCase()))
     if (match[1] case final word?)

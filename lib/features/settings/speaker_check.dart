@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 import '../../app/theme.dart';
+import '../../core/services/app_lines.dart';
 import '../../core/services/sound.dart';
 import '../../core/widgets/speaker_button.dart';
 import '../../core/widgets/squishy_button.dart';
@@ -29,8 +30,11 @@ class SpeakerCheck extends HookWidget {
       children: [
         Row(
           children: [
-            const ListenButton(
-              Sound.french("Bonjour ! Tu m'entends ?"),
+            ListenButton(
+              Sound.french(
+                AppLines.speedSample.french,
+                asset: AppLines.speedSample.audio,
+              ),
               label: 'Play a short line',
             ),
             const SizedBox(width: AppSpace.md),

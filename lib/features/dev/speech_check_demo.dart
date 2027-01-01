@@ -14,7 +14,7 @@ import '../lesson/drills/speaking/compare_takes.dart';
 class SpeechCheckDemo extends HookWidget {
   const SpeechCheckDemo({super.key});
 
-  static const _words = ['Bonsoir', 'madame', 'merci'];
+  static const _words = ['Bonsoir', 'madame'];
 
   @override
   Widget build(BuildContext context) {
@@ -59,9 +59,16 @@ class SpeechCheckDemo extends HookWidget {
                 : PomponReaction.none,
             compact: false,
             answers: CompareTakes(
-              pompon: const FrenchSound('Bonsoir madame, merci.'),
+              pompon: const FrenchSound(
+                'Bonsoir, madame.',
+                asset: 'assets/audio/a1/u01/bonsoir_madame.mp3',
+              ),
               // No recording here, so the slow line stands in for the learner.
-              mine: const Sound.french('Bonsoir madame, merci.', slow: true),
+              mine: const Sound.french(
+                'Bonsoir, madame.',
+                asset: 'assets/audio/a1/u01/bonsoir_madame.mp3',
+                slow: true,
+              ),
               seconds: 2,
               check: check,
               onAgain: () {},

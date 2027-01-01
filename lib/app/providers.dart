@@ -37,7 +37,6 @@ AudioService audioService(Ref ref) {
   final service = AudioService(
     null,
     null,
-    null,
     ref.watch(findDownloadedProvider),
   );
   ref.listen(

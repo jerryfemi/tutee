@@ -21,7 +21,7 @@ A French learning app with **Pompon**, an animated tutor you talk to out loud. I
 | Icons | Solar by 480 Design (CC BY 4.0, credit required). Solid everywhere, two-tone at 40px and larger. Copied in one by one, no icon package |
 | Mascot | Pompon, animated with Rive (`assets/rive/pompon.riv`, state machine "State Machine 1", properties `talkPoseBool`, `visemes` and `reaction`). `tool/pompon/` adds the reactions to the file and makes his mouth quick enough for speech, without the Rive editor. His orb rings show his state; no status text pills |
 | Lesson content | JSON files bundled in `assets/content/`, so it works offline and needs no database |
-| Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Never the phone's or browser's own voice, decided 2026-12-31. *The app still falls back to it: see 5.2b* |
+| Pronunciation audio | Pre-generated MP3s in `assets/audio/`, in Pompon's voice. Never the phone's or browser's own voice, decided 2026-12-31. A line without a recording is silent |
 | App size | At most 100 MB to download from the store. A1's audio ships in the app. From A2, audio downloads ahead in the background and stays on the phone. See "App size and downloads" below |
 | Live conversation | Gemini Live API, real-time two-way speech. The app connects with a short-lived token from our backend |
 | Speech checking | In lessons, a real pronunciation checker marks each word, called from our backend. Azure Speech is the first one to test: it scores French words, with 5 free hours a month. Intonation is compared on the device, for free |
@@ -102,7 +102,7 @@ lib/
     theme/typography.dart   Fredoka and Nunito text styles
   core/
     icons/app_icons.dart          AppIcons (every icon by name) and the AppIcon widget
-    services/audio_service.dart   Plays MP3 assets, falls back to a French TTS voice.
+    services/audio_service.dart   Plays Pompon's recordings and the learner's own.
                                   `speaking` says what Pompon is saying right now,
                                   `playing` which sound is on, for the play buttons
     services/sound.dart           What a play button plays: a French line or a recording
@@ -315,16 +315,14 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **5.1 Choose Pompon's voice.** A lively French man from the CML-TTS readings, said by Kyutai TTS, for everything recorded. Chosen by ear on 2026-12-31 over "Fabieng", who sounded flat. Free for apps that credit both, which Settings does. It is one setting: `tool/voice/pompon_voice.dart`.
   - **Live calls (Phase 7) will have another voice,** because Gemini Live only takes Google's, such as Paris. So the live tutor will be another Pompon, with his own outfit and name. *To choose before 7.1.*
 - [x] **5.2 Audio script** in `tool/`: reads a unit file, generates every clip, skips ones that exist. `tool/voice/record_lines.dart`, one lesson at a time, runs on our own computer with no key and no daily limit. For a whole unit, `record_best.dart` says each line several ways and keeps the best: right words, no noise, lively, and always the same pitch and tempo. The workflow "Record voice" runs it on GitHub's computers, one per unit. **Every lesson of A1 is recorded, with the example under each new word.** *Still to do: each later lesson once it is written, and a French speaker listens to the clips.*
-- [ ] **5.2b Only Pompon's voice.** Take out the phone's own voice everywhere. *Done when: the app has no text-to-speech left, and a test fails if an open lesson has a line without a recording.*
-  - **A1 is recorded,** the right answers too, and a test fails when a line of A1 has no recording.
-  - **Then remove the fallback** in `audio_service.dart`, and its package, `flutter_tts`.
-  - **A2 to C2 say "Soon" until they are recorded.** Built. A unit opens when `syllabus.json` says `"isRecorded": true`, so set that once all its lines have Pompon's voice.
+- [x] **5.2b Only Pompon's voice.** The phone's and browser's own voice is out of the app, and so is `flutter_tts`. A line without a recording is silent, and a test fails if an open unit has one. The speaker check in Settings plays the speed sample.
+  - **A2 to C2 say "Soon" until they are recorded.** A unit opens when `syllabus.json` says `"isRecorded": true`, so set that once all its lines have Pompon's voice.
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
   - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
   - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
   - **His mouth follows the player's position,** so it stays right at any speed.
   - **The Rive file was too slow for speech:** a change of shape took half a second, and he stopped talking by himself. `tool/pompon/quick_mouth.dart` fixes both.
-  - **The device's voice still uses a guess,** because there is nothing to listen to beforehand.
+  - **A recording without times** still moves his mouth, from a guess spread over its length.
   - *Still to do: look at it on a real phone, also with wireless headphones, which play sound late.*
 - [ ] **5.4 Speech checking in lessons.** A pronunciation checker marks each word: clear, or try again. Pompon is happy when all are clear, and never sad about a word. Both takes can still be played.
   - **Ready:** the screen, and the `SpeechChecker` interface behind it. `speechCheckerProvider` is null, so nothing is checked yet and the learner judges by ear.
@@ -563,3 +561,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2026-12-31 | Audio after A1 downloads by itself, ahead of the learner, and the waiting screens show how far it is (6.6). New packages, approved by Oyindamola: `path_provider` and `connectivity_plus`. Learners see none of it until a later level is recorded |
 | 2026-12-31 | "Break it down" on new words (5.7c), for all of A1: 316 words and phrases in parts, and a recording in Pompon's voice for each of the 308 parts |
 | 2026-12-31 | The recordings after A1 live on GitHub for now, beside the web version, and must move before the app charges money. They are out of the app itself. A unit also downloads the earlier recordings it reuses (6.6) |
+| 2026-12-31 | Only Pompon's voice (5.2b): the phone's and browser's own voice is gone, with the `flutter_tts` package. A test fails if a unit the learner can open has a line without a recording |

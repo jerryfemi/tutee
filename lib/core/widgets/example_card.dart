@@ -22,7 +22,7 @@ class ExampleCard extends HookConsumerWidget {
 
   final String french;
 
-  /// His recording of [french]. Without one, the device's voice says it.
+  /// His recording of [french]. Without one, the button is silent.
   final String? audio;
   final String? english;
 
