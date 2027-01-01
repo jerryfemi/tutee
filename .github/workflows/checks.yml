@@ -1,0 +1,77 @@
+# Runs flutter analyze and flutter test on every pull request, and on main.
+#
+# To stop a pull request that fails from being merged: Settings, Rules, add a
+# ruleset for main that requires the status check "All checks passed".
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push replaces checks that are still running.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze-and-test:
+    name: Analyze and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          channel: stable
+          flutter-version: 3.47.2
+          cache: true
+
+      - run: flutter pub get --enforce-lockfile
+
+      - run: flutter analyze
+
+      # Every test file but the lesson player's, which is run below.
+      - run: flutter test $(ls test/*_test.dart | grep -v /lesson_player_test.dart)
+
+  # All the lessons in one go run out of memory, so they are split up.
+  lessons:
+    name: Lessons ${{ matrix.part }} of 6
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          channel: stable
+          flutter-version: 3.47.2
+          cache: true
+
+      - run: flutter pub get --enforce-lockfile
+
+      # Shards count from 0.
+      - run: >-
+          flutter test test/lesson_player_test.dart
+          --total-shards 6 --shard-index $(( ${{ matrix.part }} - 1 ))
+
+  # One name to require, however the jobs above are split.
+  passed:
+    name: All checks passed
+    if: always()
+    needs: [analyze-and-test, lessons]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: >-
+          test "${{ needs.analyze-and-test.result }}" = success
+          && test "${{ needs.lessons.result }}" = success
