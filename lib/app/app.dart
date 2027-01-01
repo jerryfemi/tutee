@@ -23,7 +23,8 @@ class TuteeApp extends ConsumerWidget {
     // Kept up to date for as long as the app is open.
     ref
       ..listen(plannedRemindersProvider, (_, _) {})
-      ..listen(audioAheadProvider, (_, _) {});
+      ..listen(audioAheadProvider, (_, _) {})
+      ..listen(audioUpdatesProvider, (_, _) {});
 
     return MaterialApp.router(
       title: 'Tutee',
