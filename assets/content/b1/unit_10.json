@@ -2588,9 +2588,96 @@
       "id": "b1-u10-l5",
       "title": "The broken kettle",
       "outcome": "You can solve a problem with a company by phone and by email.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u10-l5-g1",
+          "type": "ruleCard",
+          "title": "In spite of it",
+          "question": "How do you say “in spite of the rain”?",
+          "note": "You already know “À cause de la pluie.”",
+          "answer": "malgré la pluie",
+          "options": [
+            "pourtant la pluie",
+            "malgré la pluie",
+            "cependant la pluie"
+          ],
+          "points": [
+            {
+              "word": "malgré",
+              "rule": "goes before a thing",
+              "french": "Malgré mes trois messages, rien.",
+              "english": "Despite my three messages, nothing.",
+              "highlight": "Malgré"
+            },
+            {
+              "word": "pourtant",
+              "rule": "joins two sentences, like “and yet”",
+              "french": "J'ai pourtant payé !",
+              "english": "And yet I paid!",
+              "highlight": "pourtant"
+            },
+            {
+              "word": "formal",
+              "rule": "writing says cependant, and asks with veuillez",
+              "french": "Cependant, je n'ai rien reçu.",
+              "english": "However, I have received nothing.",
+              "highlight": "Cependant"
+            }
+          ],
+          "drills": [
+            "b1-u10-l5-g2",
+            "b1-u10-l5-g3",
+            "b1-u10-l5-g4",
+            "b1-u10-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u10-l5-g2",
+          "type": "fillGap",
+          "prompt": "___ mes appels, personne ne répond.",
+          "answer": "Malgré",
+          "options": [
+            "Pourtant",
+            "Cependant",
+            "Malgré"
+          ]
+        },
+        {
+          "id": "b1-u10-l5-g3",
+          "type": "fillGap",
+          "prompt": "Veuillez ___, s'il vous plaît.",
+          "answer": "patienter",
+          "options": [
+            "patienter",
+            "patientez",
+            "patienté"
+          ]
+        },
+        {
+          "id": "b1-u10-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "Which belongs in a formal email?",
+          "answer": "Je vous remercie de votre réponse.",
+          "options": [
+            "Merci pour ta réponse !",
+            "Je vous remercie de votre réponse.",
+            "Salut, merci !"
+          ]
+        },
+        {
+          "id": "b1-u10-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "C'est la dame que vend des fleurs.",
+          "answer": "C'est la dame qui vend des fleurs.",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "why": "Before a verb, use qui."
+        },
         {
           "id": "b1-u10-l5-e1",
           "type": "speedRound",
