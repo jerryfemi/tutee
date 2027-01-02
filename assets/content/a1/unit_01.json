@@ -2353,9 +2353,87 @@
       "id": "a1-u01-l5",
       "title": "At the party",
       "outcome": "You can have a first chat in French.",
-      "phaseSizes": [4, 8, 7, 6, 9, 3],
+      "phaseSizes": [9, 8, 7, 6, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u01-l5-g1",
+          "type": "ruleCard",
+          "title": "Tu or toi?",
+          "question": "How do you say “with you”?",
+          "note": "You already know “Et toi ?” (And you?)",
+          "answer": "Avec toi",
+          "options": [
+            "Avec tu",
+            "Avec toi",
+            "Avec es"
+          ],
+          "points": [
+            {
+              "word": "tu",
+              "rule": "goes right before a verb",
+              "french": "Tu es de Paris ?",
+              "english": "Are you from Paris?",
+              "highlight": "es"
+            },
+            {
+              "word": "toi",
+              "rule": "comes after avec, pour, chez or et, or stands alone",
+              "french": "Et toi ?",
+              "english": "And you?",
+              "highlight": "Et"
+            }
+          ],
+          "drills": [
+            "a1-u01-l5-g2",
+            "a1-u01-l5-g3",
+            "a1-u01-l5-g4",
+            "a1-u01-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u01-l5-g2",
+          "type": "fillGap",
+          "prompt": "Je suis avec ___.",
+          "answer": "toi",
+          "options": [
+            "toi",
+            "tu"
+          ]
+        },
+        {
+          "id": "a1-u01-l5-g3",
+          "type": "fillGap",
+          "prompt": "___ es de Lagos ?",
+          "answer": "Tu",
+          "options": [
+            "Toi",
+            "Tu"
+          ]
+        },
+        {
+          "id": "a1-u01-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "Someone gives you a coffee and says it is “for you”. Which is it?",
+          "answer": "C'est pour toi.",
+          "options": [
+            "C'est pour tu.",
+            "C'est pour toi.",
+            "C'est pour es."
+          ]
+        },
+        {
+          "id": "a1-u01-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Moi, je suis fatigué. Et tu ?",
+          "answer": "Moi, je suis fatigué. Et toi ?",
+          "options": [
+            "toi",
+            "tu es",
+            "es"
+          ],
+          "why": "Nothing follows it here, so it is toi."
+        },
         {
           "id": "a1-u01-l5-e1",
           "type": "speedRound",

@@ -16,12 +16,15 @@ import 'drill_layout.dart';
 import 'drill_question.dart';
 import 'drill_tag.dart';
 import 'drill_text.dart';
+import 'drills/rule_card.dart';
+import 'drills/rule_guess.dart';
 import 'drills/sound_card.dart';
 import 'drills/speaking/speaking_drill.dart';
 import 'drills/word_card.dart';
 import 'drills/word_flash.dart';
 import 'hint_sheet.dart';
 import 'lesson_header.dart';
+import 'rule_sheet.dart';
 
 /// What the learner reads when they are about to leave.
 typedef LeaveWords = ({String title, String message});
@@ -63,6 +66,8 @@ class DrillPlayer extends HookConsumerWidget {
     final shown = useState(saved.next(lesson));
     final grade = useState<AnswerGrade?>(null);
     final turn = useState(0);
+    // The turn whose guess was made, so its rule is on screen.
+    final guessed = useState<int?>(null);
     final timer = useMemoized(() => Stopwatch()..start(), [turn.value]);
     final audio = ref.watch(audioServiceProvider);
 
@@ -137,6 +142,11 @@ class DrillPlayer extends HookConsumerWidget {
         onNext: next,
       ),
     };
+    // The rule this drill practises, to look at again.
+    final rule = lesson.exercises
+        .whereType<RuleCardExercise>()
+        .where((card) => card.drills.contains(exercise.id))
+        .firstOrNull;
     // A fresh drill each turn, even when the same one returns.
     final drillKey = ValueKey(turn.value);
     // Drills with a screen of their own. The rest share Pompon's layout.
@@ -152,6 +162,15 @@ class DrillPlayer extends HookConsumerWidget {
         key: drillKey,
         exercise: exercise,
         onDone: () => answer(AnswerGrade.correct),
+      ),
+      RuleCardExercise() when guessed.value == turn.value => RuleCard(
+        exercise: exercise,
+        onDone: () => answer(AnswerGrade.correct),
+      ),
+      RuleCardExercise() => RuleGuess(
+        key: drillKey,
+        exercise: exercise,
+        onNext: () => guessed.value = turn.value,
       ),
       SpeedRoundExercise() => WordFlash(
         key: drillKey,
@@ -172,6 +191,7 @@ class DrillPlayer extends HookConsumerWidget {
     final onBlue =
         ownScreen is WordCard ||
         ownScreen is SoundCard ||
+        ownScreen is RuleCard ||
         ownScreen is WordFlash;
 
     final drill =
@@ -180,7 +200,13 @@ class DrillPlayer extends HookConsumerWidget {
           turn: turn.value,
           label: drillLabel(exercise),
           tag: tag,
-          question: DrillQuestion(exercise, answered: answered, sound: sound),
+          question: switch (rule) {
+            null => DrillQuestion(exercise, answered: answered, sound: sound),
+            final rule => RuleLink(
+              rule,
+              child: DrillQuestion(exercise, answered: answered, sound: sound),
+            ),
+          },
           compact: answered || exercise.isTyped,
           // Never sad about a miss.
           reaction: grade.value?.passes ?? false

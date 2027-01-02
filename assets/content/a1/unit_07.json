@@ -2702,9 +2702,95 @@
       "id": "a1-u07-l5",
       "title": "Lunch in Abidjan",
       "outcome": "You can have a whole meal at a restaurant in French.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u07-l5-g1",
+          "type": "ruleCard",
+          "title": "A, the or some?",
+          "question": "You want some bread. Which is it?",
+          "note": "You already know “Un croissant.”",
+          "answer": "Je voudrais du pain.",
+          "options": [
+            "Je voudrais un pain de.",
+            "Je voudrais du pain.",
+            "Je voudrais des pain."
+          ],
+          "points": [
+            {
+              "word": "un, une",
+              "rule": "mean one whole thing",
+              "french": "Je mange un croissant.",
+              "english": "I'm eating a croissant.",
+              "highlight": "un"
+            },
+            {
+              "word": "le, la, les",
+              "rule": "mean “the”, or a thing in general",
+              "french": "Je prends le poulet.",
+              "english": "I'll have the chicken.",
+              "highlight": "le"
+            },
+            {
+              "word": "du, de la, des",
+              "rule": "mean some of it",
+              "french": "Je voudrais du pain, s'il vous plaît.",
+              "english": "I'd like some bread, please.",
+              "highlight": "du"
+            }
+          ],
+          "drills": [
+            "a1-u07-l5-g2",
+            "a1-u07-l5-g3",
+            "a1-u07-l5-g4",
+            "a1-u07-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u07-l5-g2",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ eau.",
+          "answer": "de l'",
+          "options": [
+            "du",
+            "de la",
+            "de l'"
+          ]
+        },
+        {
+          "id": "a1-u07-l5-g3",
+          "type": "fillGap",
+          "prompt": "Il mange souvent ___ viande.",
+          "answer": "de la",
+          "options": [
+            "de la",
+            "du",
+            "des"
+          ]
+        },
+        {
+          "id": "a1-u07-l5-g4",
+          "type": "fixTheMistake",
+          "wrong": "Je ne mange pas des viande.",
+          "answer": "Je ne mange pas de viande.",
+          "options": [
+            "de",
+            "des",
+            "du"
+          ],
+          "why": "After ne… pas, “some” is always de."
+        },
+        {
+          "id": "a1-u07-l5-g5",
+          "type": "fillGap",
+          "prompt": "Pour moi, un café. Et pour ___ ?",
+          "answer": "toi",
+          "options": [
+            "tu",
+            "toi"
+          ]
+        },
         {
           "id": "a1-u07-l5-e1",
           "type": "speedRound",

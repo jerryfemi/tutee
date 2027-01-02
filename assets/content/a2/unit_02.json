@@ -2548,9 +2548,89 @@
       "id": "a2-u02-l5",
       "title": "Back from a trip",
       "outcome": "You can ask about a trip, and tell the story of your own.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u02-l5-g1",
+          "type": "ruleCard",
+          "title": "Which verbs take être?",
+          "question": "How do you say “She arrived”?",
+          "note": "You already know “J'ai mangé.”",
+          "answer": "Elle est arrivée.",
+          "options": [
+            "Elle a arrivée.",
+            "Elle est arrivée.",
+            "Elle a arrivé."
+          ],
+          "points": [
+            {
+              "word": "être",
+              "rule": "is used by verbs of moving such as aller, venir, partir, arriver, sortir, rentrer, monter, descendre, rester, tomber, naître",
+              "french": "Je suis allé au marché.",
+              "english": "I went to the market.",
+              "highlight": "suis"
+            },
+            {
+              "word": "-e, -s",
+              "rule": "are added to match who it is",
+              "french": "Elle est arrivée hier soir.",
+              "english": "She arrived last night.",
+              "highlight": "arrivée"
+            }
+          ],
+          "drills": [
+            "a2-u02-l5-g2",
+            "a2-u02-l5-g3",
+            "a2-u02-l5-g4",
+            "a2-u02-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u02-l5-g2",
+          "type": "fillGap",
+          "prompt": "Nous ___ restés à la maison.",
+          "answer": "sommes",
+          "options": [
+            "avons",
+            "ont",
+            "sommes"
+          ]
+        },
+        {
+          "id": "a2-u02-l5-g3",
+          "type": "fillGap",
+          "prompt": "J'___ visité un vieux musée.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "suis",
+            "as"
+          ]
+        },
+        {
+          "id": "a2-u02-l5-g4",
+          "type": "fillGap",
+          "prompt": "Ma sœur est ___ hier.",
+          "answer": "venue",
+          "options": [
+            "venu",
+            "venue",
+            "venus"
+          ]
+        },
+        {
+          "id": "a2-u02-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Ils ont partis en train.",
+          "answer": "Ils sont partis en train.",
+          "options": [
+            "sont",
+            "ont",
+            "avons"
+          ],
+          "why": "Partir uses être."
+        },
         {
           "id": "a2-u02-l5-e1",
           "type": "speedRound",

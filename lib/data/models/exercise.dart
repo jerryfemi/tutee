@@ -218,6 +218,29 @@ sealed class Exercise with _$Exercise {
     String? hint,
   }) = TranslateExercise;
 
+  /// A grammar rule, after a guess at it. The guess is never marked. It starts
+  /// a unit's grammar review.
+  const factory Exercise.ruleCard({
+    required String id,
+
+    /// What the rule is about, such as "Tu or toi?".
+    required String title,
+
+    /// Asked before the rule is shown.
+    required String question,
+    required String answer,
+    required List<String> options,
+    required List<RulePoint> points,
+
+    /// Something the learner already knows, to guess from.
+    String? note,
+
+    /// Exercises of the same lesson that can show the rule again.
+    @Default(<String>[]) List<String> drills,
+    String? itemId,
+    String? hint,
+  }) = RuleCardExercise;
+
   // ---- Speak ----------------------------------------------------------------------
 
   /// Hear the phrase, record yourself, get word-by-word feedback.
@@ -306,6 +329,28 @@ sealed class Exercise with _$Exercise {
 
   factory Exercise.fromJson(Map<String, dynamic> json) =>
       _$ExerciseFromJson(json);
+}
+
+/// One part of the rule in a [RuleCardExercise], with an example.
+@freezed
+abstract class RulePoint with _$RulePoint {
+  const factory RulePoint({
+    /// The word or pattern the rule is for, such as "tu".
+    required String word,
+
+    /// In plain words, going on from [word].
+    required String rule,
+
+    /// A line Pompon has already recorded.
+    required String french,
+    required String english,
+
+    /// The part of [french] that shows the rule.
+    String? highlight,
+  }) = _RulePoint;
+
+  factory RulePoint.fromJson(Map<String, dynamic> json) =>
+      _$RulePointFromJson(json);
 }
 
 /// One of the words in a [SoundAlikeExercise].

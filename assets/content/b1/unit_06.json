@@ -2584,9 +2584,96 @@
       "id": "b1-u06-l5",
       "title": "If you won a million",
       "outcome": "You can dream out loud, and give advice in someone's place.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u06-l5-g1",
+          "type": "ruleCard",
+          "title": "Three kinds of “if”",
+          "question": "How do you say “If I were rich”?",
+          "note": "You already know “Je serais” (I would be).",
+          "answer": "Si j'étais riche",
+          "options": [
+            "Si je serais riche",
+            "Si j'étais riche",
+            "Si je suis été riche"
+          ],
+          "points": [
+            {
+              "word": "si + présent",
+              "rule": "then the future: it may well happen",
+              "french": "S'il pleut, on restera à la maison.",
+              "english": "If it rains, we'll stay at home.",
+              "highlight": "restera"
+            },
+            {
+              "word": "si + imparfait",
+              "rule": "then the conditional: only imagine it",
+              "french": "Si j'étais riche, j'aurais un bateau.",
+              "english": "If I were rich, I'd have a boat.",
+              "highlight": "j'aurais"
+            },
+            {
+              "word": "never",
+              "rule": "put the conditional straight after si",
+              "french": "Si j'avais le temps, je lirais plus.",
+              "english": "If I had time, I would read more.",
+              "highlight": "j'avais"
+            }
+          ],
+          "drills": [
+            "b1-u06-l5-g2",
+            "b1-u06-l5-g3",
+            "b1-u06-l5-g4",
+            "b1-u06-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u06-l5-g2",
+          "type": "fillGap",
+          "prompt": "Si j'___ le temps, je lirais plus.",
+          "answer": "avais",
+          "options": [
+            "aurais",
+            "aurai",
+            "avais"
+          ]
+        },
+        {
+          "id": "b1-u06-l5-g3",
+          "type": "fillGap",
+          "prompt": "Si tu étais riche, tu ___ où ?",
+          "answer": "irais",
+          "options": [
+            "irais",
+            "iras",
+            "allais"
+          ]
+        },
+        {
+          "id": "b1-u06-l5-g4",
+          "type": "fillGap",
+          "prompt": "S'il fait beau demain, on ___ à la plage.",
+          "answer": "ira",
+          "options": [
+            "irait",
+            "ira",
+            "allait"
+          ]
+        },
+        {
+          "id": "b1-u06-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Si on serait riches, on voyagerait.",
+          "answer": "Si on était riches, on voyagerait.",
+          "options": [
+            "était",
+            "serait",
+            "sera"
+          ],
+          "why": "After si, never the conditional."
+        },
         {
           "id": "b1-u06-l5-e1",
           "type": "speedRound",

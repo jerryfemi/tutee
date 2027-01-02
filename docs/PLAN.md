@@ -374,6 +374,10 @@ Proves the lesson format before writing 50 more units in it.
   - **Built:** the button under a new word, the page (`features/lesson/break_down/`), one tip for each part (`syllable_tip.dart`), and the parts of 316 words and phrases in A1. How to write them is in CURRICULUM.md, section 7.
   - **Recorded:** all 308 parts, in Pompon's voice. *Still to do: a French speaker checks the splits, tips and clips.*
   - **Later, not now** (Oyindamola, 2026-12-31): the course about sounds.
+- [x] **5.7d Grammar reviews.** Grammar stays in the topic units, and each unit's review lesson starts with its one grammar point: a guess, a rule card, then 4 drills with "See the rule". A1 to B1 (30 units). *Done when: every one of those review lessons has it and plays through.*
+  - **Decided by Oyindamola, 2027-01-02:** no separate grammar lessons, and no grammar choice on Practice, which would only replay the lesson. The guess never counts as a miss.
+  - **No new audio:** every rule example is a line Pompon had already recorded.
+  - *Still to do: a French speaker checks the rules and drills. B2 to C2 have no grammar review yet.*
 - [ ] **5.8 Question-words mini-lesson and the first word packs** of the top 1,000.
 - [ ] **5.9 Level check in the welcome.** Once the rest of Unit 1 and Unit 2 are written. "How much French do you have?" returns. Zero starts at Lesson 1. Any other answer offers a short check, tapping and typing for about 2 minutes, and unlocks the lessons they already know. It doesn't need Pompon to listen. The answer also sets how much English help he gives.
 
@@ -628,3 +632,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2027-01-01 | A test build with every recorded unit and lesson open: "Run workflow" with `unlock_all` ticked, on Android APK or iOS IPA. Normal builds are unchanged |
 | 2027-01-01 | Live calls and the daily goal: call minutes count towards the goal, and only the call limit ends a call (7.3). Decided with Oyindamola. Nothing built |
 | 2027-01-02 | B1 is recorded in Pompon's voice (1,670 clips) and is no longer marked "Soon" |
+| 2027-01-02 | Grammar reviews (5.7d): the rule card, and one grammar point at the start of each review lesson from A1 to B1 |

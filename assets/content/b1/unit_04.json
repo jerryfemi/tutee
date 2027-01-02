@@ -2578,9 +2578,96 @@
       "id": "b1-u04-l5",
       "title": "A hard week",
       "outcome": "You can talk about feelings, and be there for a friend.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u04-l5-g1",
+          "type": "ruleCard",
+          "title": "When “que” changes the verb",
+          "question": "How do you say “You have to be on time”?",
+          "note": "You already know “Il faut” and “tu es”.",
+          "answer": "Il faut que tu sois à l'heure.",
+          "options": [
+            "Il faut que tu es à l'heure.",
+            "Il faut que tu sois à l'heure.",
+            "Il faut tu sois à l'heure."
+          ],
+          "points": [
+            {
+              "word": "il faut que",
+              "rule": "takes the subjunctive, a special form of the verb",
+              "french": "Il faut que tu viennes me voir.",
+              "english": "You must come and see me.",
+              "highlight": "viennes"
+            },
+            {
+              "word": "feelings",
+              "rule": "and wishes with que take it too",
+              "french": "Je suis content que tu sois là.",
+              "english": "I'm happy you're here.",
+              "highlight": "sois"
+            },
+            {
+              "word": "je crois que",
+              "rule": "does not: what you believe stays as usual",
+              "french": "Je crois qu'il a raison.",
+              "english": "I think he's right.",
+              "highlight": "a"
+            }
+          ],
+          "drills": [
+            "b1-u04-l5-g2",
+            "b1-u04-l5-g3",
+            "b1-u04-l5-g4",
+            "b1-u04-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u04-l5-g2",
+          "type": "fillGap",
+          "prompt": "Il faut que tu ___ attention.",
+          "answer": "fasses",
+          "options": [
+            "fais",
+            "faire",
+            "fasses"
+          ]
+        },
+        {
+          "id": "b1-u04-l5-g3",
+          "type": "fixTheMistake",
+          "wrong": "Je veux que tu es heureuse.",
+          "answer": "Je veux que tu sois heureuse.",
+          "options": [
+            "sois",
+            "es",
+            "est"
+          ],
+          "why": "After je veux que: que tu sois."
+        },
+        {
+          "id": "b1-u04-l5-g4",
+          "type": "fillGap",
+          "prompt": "Il faut que j'___ chez le médecin.",
+          "answer": "aille",
+          "options": [
+            "vais",
+            "aille",
+            "aller"
+          ]
+        },
+        {
+          "id": "b1-u04-l5-g5",
+          "type": "fillGap",
+          "prompt": "Je crois qu'il ___ raison.",
+          "answer": "a",
+          "options": [
+            "ait",
+            "avoir",
+            "a"
+          ]
+        },
         {
           "id": "b1-u04-l5-e1",
           "type": "speedRound",

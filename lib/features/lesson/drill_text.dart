@@ -4,6 +4,7 @@ import '../../data/models/models.dart';
 String drillLabel(Exercise exercise) => switch (exercise) {
   WordCardExercise() => 'New word',
   SoundCardExercise() => 'New sound',
+  RuleCardExercise() => 'Take a guess',
   ShadowingExercise() => 'Say it with Pompon',
   MultipleChoiceExercise() => 'Pick one',
   ListenAndChooseExercise(:final prompt) => prompt,

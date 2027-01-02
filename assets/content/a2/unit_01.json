@@ -2551,9 +2551,89 @@
       "id": "a2-u01-l5",
       "title": "Monday at the office",
       "outcome": "You can tell a colleague about your weekend.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u01-l5-g1",
+          "type": "ruleCard",
+          "title": "Saying what you did",
+          "question": "How do you say “I ate”?",
+          "note": "You already know “J'ai” (I have).",
+          "answer": "J'ai mangé.",
+          "options": [
+            "Je mangé.",
+            "J'ai mangé.",
+            "J'ai manger."
+          ],
+          "points": [
+            {
+              "word": "avoir",
+              "rule": "plus the past form says what happened",
+              "french": "Hier, j'ai travaillé.",
+              "english": "Yesterday I worked.",
+              "highlight": "j'ai travaillé"
+            },
+            {
+              "word": "ne… pas",
+              "rule": "goes round avoir, not the whole thing",
+              "french": "Je n'ai pas dormi cette nuit.",
+              "english": "I didn't sleep last night.",
+              "highlight": "n'ai pas"
+            }
+          ],
+          "drills": [
+            "a2-u01-l5-g2",
+            "a2-u01-l5-g3",
+            "a2-u01-l5-g4",
+            "a2-u01-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u01-l5-g2",
+          "type": "fillGap",
+          "prompt": "Nous ___ vu un concert.",
+          "answer": "avons",
+          "options": [
+            "sommes",
+            "ont",
+            "avons"
+          ]
+        },
+        {
+          "id": "a2-u01-l5-g3",
+          "type": "fillGap",
+          "prompt": "J'ai ___ le bus.",
+          "answer": "pris",
+          "options": [
+            "pris",
+            "prendre",
+            "prends"
+          ]
+        },
+        {
+          "id": "a2-u01-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "How do you say “I didn't see the film”?",
+          "answer": "Je n'ai pas vu le film.",
+          "options": [
+            "Je n'ai vu pas le film.",
+            "Je n'ai pas vu le film.",
+            "Je ne vu pas le film."
+          ]
+        },
+        {
+          "id": "a2-u01-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Tu as regarder le match ?",
+          "answer": "Tu as regardé le match ?",
+          "options": [
+            "regardé",
+            "regarder",
+            "regardes"
+          ],
+          "why": "After avoir, use the past form with -é."
+        },
         {
           "id": "a2-u01-l5-e1",
           "type": "speedRound",

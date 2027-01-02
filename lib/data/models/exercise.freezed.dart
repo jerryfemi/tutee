@@ -84,6 +84,10 @@ Exercise _$ExerciseFromJson(
           return TranslateExercise.fromJson(
             json
           );
+                case 'ruleCard':
+          return RuleCardExercise.fromJson(
+            json
+          );
                 case 'repeatAfterMe':
           return RepeatAfterMeExercise.fromJson(
             json
@@ -212,7 +216,7 @@ extension ExercisePatterns on Exercise {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( WordCardExercise value)?  wordCard,TResult Function( ShadowingExercise value)?  shadowing,TResult Function( SoundCardExercise value)?  soundCard,TResult Function( ListenAndChooseExercise value)?  listenAndChoose,TResult Function( SpeedRoundExercise value)?  speedRound,TResult Function( SoundAlikeExercise value)?  soundAlike,TResult Function( DictationExercise value)?  dictation,TResult Function( OddOneOutExercise value)?  oddOneOut,TResult Function( MultipleChoiceExercise value)?  multipleChoice,TResult Function( MatchExercise value)?  match,TResult Function( QuestionForAnswerExercise value)?  questionForAnswer,TResult Function( FillGapExercise value)?  fillGap,TResult Function( BuildSentenceExercise value)?  buildSentence,TResult Function( RegisterSortExercise value)?  registerSort,TResult Function( FixTheMistakeExercise value)?  fixTheMistake,TResult Function( TransformExercise value)?  transform,TResult Function( TranslateExercise value)?  translate,TResult Function( RepeatAfterMeExercise value)?  repeatAfterMe,TResult Function( SayItExercise value)?  sayIt,TResult Function( IntonationExercise value)?  intonation,TResult Function( AnswerPomponExercise value)?  answerPompon,TResult Function( InterviewPomponExercise value)?  interviewPompon,TResult Function( ChatFillExercise value)?  chatFill,TResult Function( GuessGameExercise value)?  guessGame,TResult Function( DetectiveExercise value)?  detective,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( WordCardExercise value)?  wordCard,TResult Function( ShadowingExercise value)?  shadowing,TResult Function( SoundCardExercise value)?  soundCard,TResult Function( ListenAndChooseExercise value)?  listenAndChoose,TResult Function( SpeedRoundExercise value)?  speedRound,TResult Function( SoundAlikeExercise value)?  soundAlike,TResult Function( DictationExercise value)?  dictation,TResult Function( OddOneOutExercise value)?  oddOneOut,TResult Function( MultipleChoiceExercise value)?  multipleChoice,TResult Function( MatchExercise value)?  match,TResult Function( QuestionForAnswerExercise value)?  questionForAnswer,TResult Function( FillGapExercise value)?  fillGap,TResult Function( BuildSentenceExercise value)?  buildSentence,TResult Function( RegisterSortExercise value)?  registerSort,TResult Function( FixTheMistakeExercise value)?  fixTheMistake,TResult Function( TransformExercise value)?  transform,TResult Function( TranslateExercise value)?  translate,TResult Function( RuleCardExercise value)?  ruleCard,TResult Function( RepeatAfterMeExercise value)?  repeatAfterMe,TResult Function( SayItExercise value)?  sayIt,TResult Function( IntonationExercise value)?  intonation,TResult Function( AnswerPomponExercise value)?  answerPompon,TResult Function( InterviewPomponExercise value)?  interviewPompon,TResult Function( ChatFillExercise value)?  chatFill,TResult Function( GuessGameExercise value)?  guessGame,TResult Function( DetectiveExercise value)?  detective,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case WordCardExercise() when wordCard != null:
@@ -232,7 +236,8 @@ return buildSentence(_that);case RegisterSortExercise() when registerSort != nul
 return registerSort(_that);case FixTheMistakeExercise() when fixTheMistake != null:
 return fixTheMistake(_that);case TransformExercise() when transform != null:
 return transform(_that);case TranslateExercise() when translate != null:
-return translate(_that);case RepeatAfterMeExercise() when repeatAfterMe != null:
+return translate(_that);case RuleCardExercise() when ruleCard != null:
+return ruleCard(_that);case RepeatAfterMeExercise() when repeatAfterMe != null:
 return repeatAfterMe(_that);case SayItExercise() when sayIt != null:
 return sayIt(_that);case IntonationExercise() when intonation != null:
 return intonation(_that);case AnswerPomponExercise() when answerPompon != null:
@@ -258,7 +263,7 @@ return detective(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( WordCardExercise value)  wordCard,required TResult Function( ShadowingExercise value)  shadowing,required TResult Function( SoundCardExercise value)  soundCard,required TResult Function( ListenAndChooseExercise value)  listenAndChoose,required TResult Function( SpeedRoundExercise value)  speedRound,required TResult Function( SoundAlikeExercise value)  soundAlike,required TResult Function( DictationExercise value)  dictation,required TResult Function( OddOneOutExercise value)  oddOneOut,required TResult Function( MultipleChoiceExercise value)  multipleChoice,required TResult Function( MatchExercise value)  match,required TResult Function( QuestionForAnswerExercise value)  questionForAnswer,required TResult Function( FillGapExercise value)  fillGap,required TResult Function( BuildSentenceExercise value)  buildSentence,required TResult Function( RegisterSortExercise value)  registerSort,required TResult Function( FixTheMistakeExercise value)  fixTheMistake,required TResult Function( TransformExercise value)  transform,required TResult Function( TranslateExercise value)  translate,required TResult Function( RepeatAfterMeExercise value)  repeatAfterMe,required TResult Function( SayItExercise value)  sayIt,required TResult Function( IntonationExercise value)  intonation,required TResult Function( AnswerPomponExercise value)  answerPompon,required TResult Function( InterviewPomponExercise value)  interviewPompon,required TResult Function( ChatFillExercise value)  chatFill,required TResult Function( GuessGameExercise value)  guessGame,required TResult Function( DetectiveExercise value)  detective,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( WordCardExercise value)  wordCard,required TResult Function( ShadowingExercise value)  shadowing,required TResult Function( SoundCardExercise value)  soundCard,required TResult Function( ListenAndChooseExercise value)  listenAndChoose,required TResult Function( SpeedRoundExercise value)  speedRound,required TResult Function( SoundAlikeExercise value)  soundAlike,required TResult Function( DictationExercise value)  dictation,required TResult Function( OddOneOutExercise value)  oddOneOut,required TResult Function( MultipleChoiceExercise value)  multipleChoice,required TResult Function( MatchExercise value)  match,required TResult Function( QuestionForAnswerExercise value)  questionForAnswer,required TResult Function( FillGapExercise value)  fillGap,required TResult Function( BuildSentenceExercise value)  buildSentence,required TResult Function( RegisterSortExercise value)  registerSort,required TResult Function( FixTheMistakeExercise value)  fixTheMistake,required TResult Function( TransformExercise value)  transform,required TResult Function( TranslateExercise value)  translate,required TResult Function( RuleCardExercise value)  ruleCard,required TResult Function( RepeatAfterMeExercise value)  repeatAfterMe,required TResult Function( SayItExercise value)  sayIt,required TResult Function( IntonationExercise value)  intonation,required TResult Function( AnswerPomponExercise value)  answerPompon,required TResult Function( InterviewPomponExercise value)  interviewPompon,required TResult Function( ChatFillExercise value)  chatFill,required TResult Function( GuessGameExercise value)  guessGame,required TResult Function( DetectiveExercise value)  detective,}){
 final _that = this;
 switch (_that) {
 case WordCardExercise():
@@ -278,7 +283,8 @@ return buildSentence(_that);case RegisterSortExercise():
 return registerSort(_that);case FixTheMistakeExercise():
 return fixTheMistake(_that);case TransformExercise():
 return transform(_that);case TranslateExercise():
-return translate(_that);case RepeatAfterMeExercise():
+return translate(_that);case RuleCardExercise():
+return ruleCard(_that);case RepeatAfterMeExercise():
 return repeatAfterMe(_that);case SayItExercise():
 return sayIt(_that);case IntonationExercise():
 return intonation(_that);case AnswerPomponExercise():
@@ -300,7 +306,7 @@ return detective(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( WordCardExercise value)?  wordCard,TResult? Function( ShadowingExercise value)?  shadowing,TResult? Function( SoundCardExercise value)?  soundCard,TResult? Function( ListenAndChooseExercise value)?  listenAndChoose,TResult? Function( SpeedRoundExercise value)?  speedRound,TResult? Function( SoundAlikeExercise value)?  soundAlike,TResult? Function( DictationExercise value)?  dictation,TResult? Function( OddOneOutExercise value)?  oddOneOut,TResult? Function( MultipleChoiceExercise value)?  multipleChoice,TResult? Function( MatchExercise value)?  match,TResult? Function( QuestionForAnswerExercise value)?  questionForAnswer,TResult? Function( FillGapExercise value)?  fillGap,TResult? Function( BuildSentenceExercise value)?  buildSentence,TResult? Function( RegisterSortExercise value)?  registerSort,TResult? Function( FixTheMistakeExercise value)?  fixTheMistake,TResult? Function( TransformExercise value)?  transform,TResult? Function( TranslateExercise value)?  translate,TResult? Function( RepeatAfterMeExercise value)?  repeatAfterMe,TResult? Function( SayItExercise value)?  sayIt,TResult? Function( IntonationExercise value)?  intonation,TResult? Function( AnswerPomponExercise value)?  answerPompon,TResult? Function( InterviewPomponExercise value)?  interviewPompon,TResult? Function( ChatFillExercise value)?  chatFill,TResult? Function( GuessGameExercise value)?  guessGame,TResult? Function( DetectiveExercise value)?  detective,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( WordCardExercise value)?  wordCard,TResult? Function( ShadowingExercise value)?  shadowing,TResult? Function( SoundCardExercise value)?  soundCard,TResult? Function( ListenAndChooseExercise value)?  listenAndChoose,TResult? Function( SpeedRoundExercise value)?  speedRound,TResult? Function( SoundAlikeExercise value)?  soundAlike,TResult? Function( DictationExercise value)?  dictation,TResult? Function( OddOneOutExercise value)?  oddOneOut,TResult? Function( MultipleChoiceExercise value)?  multipleChoice,TResult? Function( MatchExercise value)?  match,TResult? Function( QuestionForAnswerExercise value)?  questionForAnswer,TResult? Function( FillGapExercise value)?  fillGap,TResult? Function( BuildSentenceExercise value)?  buildSentence,TResult? Function( RegisterSortExercise value)?  registerSort,TResult? Function( FixTheMistakeExercise value)?  fixTheMistake,TResult? Function( TransformExercise value)?  transform,TResult? Function( TranslateExercise value)?  translate,TResult? Function( RuleCardExercise value)?  ruleCard,TResult? Function( RepeatAfterMeExercise value)?  repeatAfterMe,TResult? Function( SayItExercise value)?  sayIt,TResult? Function( IntonationExercise value)?  intonation,TResult? Function( AnswerPomponExercise value)?  answerPompon,TResult? Function( InterviewPomponExercise value)?  interviewPompon,TResult? Function( ChatFillExercise value)?  chatFill,TResult? Function( GuessGameExercise value)?  guessGame,TResult? Function( DetectiveExercise value)?  detective,}){
 final _that = this;
 switch (_that) {
 case WordCardExercise() when wordCard != null:
@@ -320,7 +326,8 @@ return buildSentence(_that);case RegisterSortExercise() when registerSort != nul
 return registerSort(_that);case FixTheMistakeExercise() when fixTheMistake != null:
 return fixTheMistake(_that);case TransformExercise() when transform != null:
 return transform(_that);case TranslateExercise() when translate != null:
-return translate(_that);case RepeatAfterMeExercise() when repeatAfterMe != null:
+return translate(_that);case RuleCardExercise() when ruleCard != null:
+return ruleCard(_that);case RepeatAfterMeExercise() when repeatAfterMe != null:
 return repeatAfterMe(_that);case SayItExercise() when sayIt != null:
 return sayIt(_that);case IntonationExercise() when intonation != null:
 return intonation(_that);case AnswerPomponExercise() when answerPompon != null:
@@ -345,7 +352,7 @@ return detective(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id,  String? itemId,  String? hint)?  wordCard,TResult Function( String id,  String french,  String? audio,  String? itemId,  String? hint)?  shadowing,TResult Function( String id,  String title,  String french,  List<String> steps,  String? audio,  String? itemId,  String? hint)?  soundCard,TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? french,  String? audio,  String? itemId,  String? hint)?  listenAndChoose,TResult Function( String id,  Map<String, String> pairs,  int secondsPerWord,  String? itemId,  String? hint)?  speedRound,TResult Function( String id,  String answer,  List<SoundOption> options,  String? itemId,  String? hint)?  soundAlike,TResult Function( String id,  String answer,  String? audio,  String? itemId,  String? hint)?  dictation,TResult Function( String id,  List<String> options,  String answer,  String? why,  String? itemId,  String? hint)?  oddOneOut,TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  multipleChoice,TResult Function( String id,  String prompt,  Map<String, String> pairs,  String? itemId,  String? hint)?  match,TResult Function( String id,  String reply,  String answer,  List<String> options,  String? itemId,  String? hint)?  questionForAnswer,TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  fillGap,TResult Function( String id,  String english,  List<String> tiles,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  buildSentence,TResult Function( String id,  String english,  List<String> casualToFormal,  String? itemId,  String? hint)?  registerSort,TResult Function( String id,  String wrong,  String answer,  String why,  List<String> options,  List<String> alsoCorrect,  String? itemId,  String? hint)?  fixTheMistake,TResult Function( String id,  String instruction,  String prompt,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  transform,TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  List<String> tiles,  String? itemId,  String? hint)?  translate,TResult Function( String id,  String prompt,  String answer,  String? audio,  String? itemId,  String? hint)?  repeatAfterMe,TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  sayIt,TResult Function( String id,  String statement,  String question,  String? audio,  String? itemId,  String? hint)?  intonation,TResult Function( String id,  String question,  String english,  List<String> sampleAnswers,  String? audio,  String? itemId,  String? hint)?  answerPompon,TResult Function( String id,  String goal,  List<String> mustUse,  int questionCount,  String? itemId,  String? hint)?  interviewPompon,TResult Function( String id,  List<ChatLine> lines,  List<String> options,  String? itemId,  String? hint)?  chatFill,TResult Function( String id,  String secret,  String secretEnglish,  List<String> usefulQuestions,  String? itemId,  String? hint)?  guessGame,TResult Function( String id,  String story,  List<Suspect> suspects,  String answer,  String? itemId,  String? hint)?  detective,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id,  String? itemId,  String? hint)?  wordCard,TResult Function( String id,  String french,  String? audio,  String? itemId,  String? hint)?  shadowing,TResult Function( String id,  String title,  String french,  List<String> steps,  String? audio,  String? itemId,  String? hint)?  soundCard,TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? french,  String? audio,  String? itemId,  String? hint)?  listenAndChoose,TResult Function( String id,  Map<String, String> pairs,  int secondsPerWord,  String? itemId,  String? hint)?  speedRound,TResult Function( String id,  String answer,  List<SoundOption> options,  String? itemId,  String? hint)?  soundAlike,TResult Function( String id,  String answer,  String? audio,  String? itemId,  String? hint)?  dictation,TResult Function( String id,  List<String> options,  String answer,  String? why,  String? itemId,  String? hint)?  oddOneOut,TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  multipleChoice,TResult Function( String id,  String prompt,  Map<String, String> pairs,  String? itemId,  String? hint)?  match,TResult Function( String id,  String reply,  String answer,  List<String> options,  String? itemId,  String? hint)?  questionForAnswer,TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  fillGap,TResult Function( String id,  String english,  List<String> tiles,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  buildSentence,TResult Function( String id,  String english,  List<String> casualToFormal,  String? itemId,  String? hint)?  registerSort,TResult Function( String id,  String wrong,  String answer,  String why,  List<String> options,  List<String> alsoCorrect,  String? itemId,  String? hint)?  fixTheMistake,TResult Function( String id,  String instruction,  String prompt,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  transform,TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  List<String> tiles,  String? itemId,  String? hint)?  translate,TResult Function( String id,  String title,  String question,  String answer,  List<String> options,  List<RulePoint> points,  String? note,  List<String> drills,  String? itemId,  String? hint)?  ruleCard,TResult Function( String id,  String prompt,  String answer,  String? audio,  String? itemId,  String? hint)?  repeatAfterMe,TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  sayIt,TResult Function( String id,  String statement,  String question,  String? audio,  String? itemId,  String? hint)?  intonation,TResult Function( String id,  String question,  String english,  List<String> sampleAnswers,  String? audio,  String? itemId,  String? hint)?  answerPompon,TResult Function( String id,  String goal,  List<String> mustUse,  int questionCount,  String? itemId,  String? hint)?  interviewPompon,TResult Function( String id,  List<ChatLine> lines,  List<String> options,  String? itemId,  String? hint)?  chatFill,TResult Function( String id,  String secret,  String secretEnglish,  List<String> usefulQuestions,  String? itemId,  String? hint)?  guessGame,TResult Function( String id,  String story,  List<Suspect> suspects,  String answer,  String? itemId,  String? hint)?  detective,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case WordCardExercise() when wordCard != null:
 return wordCard(_that.id,_that.itemId,_that.hint);case ShadowingExercise() when shadowing != null:
@@ -364,7 +371,8 @@ return buildSentence(_that.id,_that.english,_that.tiles,_that.answer,_that.alsoC
 return registerSort(_that.id,_that.english,_that.casualToFormal,_that.itemId,_that.hint);case FixTheMistakeExercise() when fixTheMistake != null:
 return fixTheMistake(_that.id,_that.wrong,_that.answer,_that.why,_that.options,_that.alsoCorrect,_that.itemId,_that.hint);case TransformExercise() when transform != null:
 return transform(_that.id,_that.instruction,_that.prompt,_that.answer,_that.alsoCorrect,_that.itemId,_that.hint);case TranslateExercise() when translate != null:
-return translate(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.tiles,_that.itemId,_that.hint);case RepeatAfterMeExercise() when repeatAfterMe != null:
+return translate(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.tiles,_that.itemId,_that.hint);case RuleCardExercise() when ruleCard != null:
+return ruleCard(_that.id,_that.title,_that.question,_that.answer,_that.options,_that.points,_that.note,_that.drills,_that.itemId,_that.hint);case RepeatAfterMeExercise() when repeatAfterMe != null:
 return repeatAfterMe(_that.id,_that.prompt,_that.answer,_that.audio,_that.itemId,_that.hint);case SayItExercise() when sayIt != null:
 return sayIt(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.itemId,_that.hint);case IntonationExercise() when intonation != null:
 return intonation(_that.id,_that.statement,_that.question,_that.audio,_that.itemId,_that.hint);case AnswerPomponExercise() when answerPompon != null:
@@ -390,7 +398,7 @@ return detective(_that.id,_that.story,_that.suspects,_that.answer,_that.itemId,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id,  String? itemId,  String? hint)  wordCard,required TResult Function( String id,  String french,  String? audio,  String? itemId,  String? hint)  shadowing,required TResult Function( String id,  String title,  String french,  List<String> steps,  String? audio,  String? itemId,  String? hint)  soundCard,required TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? french,  String? audio,  String? itemId,  String? hint)  listenAndChoose,required TResult Function( String id,  Map<String, String> pairs,  int secondsPerWord,  String? itemId,  String? hint)  speedRound,required TResult Function( String id,  String answer,  List<SoundOption> options,  String? itemId,  String? hint)  soundAlike,required TResult Function( String id,  String answer,  String? audio,  String? itemId,  String? hint)  dictation,required TResult Function( String id,  List<String> options,  String answer,  String? why,  String? itemId,  String? hint)  oddOneOut,required TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)  multipleChoice,required TResult Function( String id,  String prompt,  Map<String, String> pairs,  String? itemId,  String? hint)  match,required TResult Function( String id,  String reply,  String answer,  List<String> options,  String? itemId,  String? hint)  questionForAnswer,required TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)  fillGap,required TResult Function( String id,  String english,  List<String> tiles,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)  buildSentence,required TResult Function( String id,  String english,  List<String> casualToFormal,  String? itemId,  String? hint)  registerSort,required TResult Function( String id,  String wrong,  String answer,  String why,  List<String> options,  List<String> alsoCorrect,  String? itemId,  String? hint)  fixTheMistake,required TResult Function( String id,  String instruction,  String prompt,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)  transform,required TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  List<String> tiles,  String? itemId,  String? hint)  translate,required TResult Function( String id,  String prompt,  String answer,  String? audio,  String? itemId,  String? hint)  repeatAfterMe,required TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)  sayIt,required TResult Function( String id,  String statement,  String question,  String? audio,  String? itemId,  String? hint)  intonation,required TResult Function( String id,  String question,  String english,  List<String> sampleAnswers,  String? audio,  String? itemId,  String? hint)  answerPompon,required TResult Function( String id,  String goal,  List<String> mustUse,  int questionCount,  String? itemId,  String? hint)  interviewPompon,required TResult Function( String id,  List<ChatLine> lines,  List<String> options,  String? itemId,  String? hint)  chatFill,required TResult Function( String id,  String secret,  String secretEnglish,  List<String> usefulQuestions,  String? itemId,  String? hint)  guessGame,required TResult Function( String id,  String story,  List<Suspect> suspects,  String answer,  String? itemId,  String? hint)  detective,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id,  String? itemId,  String? hint)  wordCard,required TResult Function( String id,  String french,  String? audio,  String? itemId,  String? hint)  shadowing,required TResult Function( String id,  String title,  String french,  List<String> steps,  String? audio,  String? itemId,  String? hint)  soundCard,required TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? french,  String? audio,  String? itemId,  String? hint)  listenAndChoose,required TResult Function( String id,  Map<String, String> pairs,  int secondsPerWord,  String? itemId,  String? hint)  speedRound,required TResult Function( String id,  String answer,  List<SoundOption> options,  String? itemId,  String? hint)  soundAlike,required TResult Function( String id,  String answer,  String? audio,  String? itemId,  String? hint)  dictation,required TResult Function( String id,  List<String> options,  String answer,  String? why,  String? itemId,  String? hint)  oddOneOut,required TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)  multipleChoice,required TResult Function( String id,  String prompt,  Map<String, String> pairs,  String? itemId,  String? hint)  match,required TResult Function( String id,  String reply,  String answer,  List<String> options,  String? itemId,  String? hint)  questionForAnswer,required TResult Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)  fillGap,required TResult Function( String id,  String english,  List<String> tiles,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)  buildSentence,required TResult Function( String id,  String english,  List<String> casualToFormal,  String? itemId,  String? hint)  registerSort,required TResult Function( String id,  String wrong,  String answer,  String why,  List<String> options,  List<String> alsoCorrect,  String? itemId,  String? hint)  fixTheMistake,required TResult Function( String id,  String instruction,  String prompt,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)  transform,required TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  List<String> tiles,  String? itemId,  String? hint)  translate,required TResult Function( String id,  String title,  String question,  String answer,  List<String> options,  List<RulePoint> points,  String? note,  List<String> drills,  String? itemId,  String? hint)  ruleCard,required TResult Function( String id,  String prompt,  String answer,  String? audio,  String? itemId,  String? hint)  repeatAfterMe,required TResult Function( String id,  String english,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)  sayIt,required TResult Function( String id,  String statement,  String question,  String? audio,  String? itemId,  String? hint)  intonation,required TResult Function( String id,  String question,  String english,  List<String> sampleAnswers,  String? audio,  String? itemId,  String? hint)  answerPompon,required TResult Function( String id,  String goal,  List<String> mustUse,  int questionCount,  String? itemId,  String? hint)  interviewPompon,required TResult Function( String id,  List<ChatLine> lines,  List<String> options,  String? itemId,  String? hint)  chatFill,required TResult Function( String id,  String secret,  String secretEnglish,  List<String> usefulQuestions,  String? itemId,  String? hint)  guessGame,required TResult Function( String id,  String story,  List<Suspect> suspects,  String answer,  String? itemId,  String? hint)  detective,}) {final _that = this;
 switch (_that) {
 case WordCardExercise():
 return wordCard(_that.id,_that.itemId,_that.hint);case ShadowingExercise():
@@ -409,7 +417,8 @@ return buildSentence(_that.id,_that.english,_that.tiles,_that.answer,_that.alsoC
 return registerSort(_that.id,_that.english,_that.casualToFormal,_that.itemId,_that.hint);case FixTheMistakeExercise():
 return fixTheMistake(_that.id,_that.wrong,_that.answer,_that.why,_that.options,_that.alsoCorrect,_that.itemId,_that.hint);case TransformExercise():
 return transform(_that.id,_that.instruction,_that.prompt,_that.answer,_that.alsoCorrect,_that.itemId,_that.hint);case TranslateExercise():
-return translate(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.tiles,_that.itemId,_that.hint);case RepeatAfterMeExercise():
+return translate(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.tiles,_that.itemId,_that.hint);case RuleCardExercise():
+return ruleCard(_that.id,_that.title,_that.question,_that.answer,_that.options,_that.points,_that.note,_that.drills,_that.itemId,_that.hint);case RepeatAfterMeExercise():
 return repeatAfterMe(_that.id,_that.prompt,_that.answer,_that.audio,_that.itemId,_that.hint);case SayItExercise():
 return sayIt(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.itemId,_that.hint);case IntonationExercise():
 return intonation(_that.id,_that.statement,_that.question,_that.audio,_that.itemId,_that.hint);case AnswerPomponExercise():
@@ -431,7 +440,7 @@ return detective(_that.id,_that.story,_that.suspects,_that.answer,_that.itemId,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id,  String? itemId,  String? hint)?  wordCard,TResult? Function( String id,  String french,  String? audio,  String? itemId,  String? hint)?  shadowing,TResult? Function( String id,  String title,  String french,  List<String> steps,  String? audio,  String? itemId,  String? hint)?  soundCard,TResult? Function( String id,  String prompt,  String answer,  List<String> options,  String? french,  String? audio,  String? itemId,  String? hint)?  listenAndChoose,TResult? Function( String id,  Map<String, String> pairs,  int secondsPerWord,  String? itemId,  String? hint)?  speedRound,TResult? Function( String id,  String answer,  List<SoundOption> options,  String? itemId,  String? hint)?  soundAlike,TResult? Function( String id,  String answer,  String? audio,  String? itemId,  String? hint)?  dictation,TResult? Function( String id,  List<String> options,  String answer,  String? why,  String? itemId,  String? hint)?  oddOneOut,TResult? Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  multipleChoice,TResult? Function( String id,  String prompt,  Map<String, String> pairs,  String? itemId,  String? hint)?  match,TResult? Function( String id,  String reply,  String answer,  List<String> options,  String? itemId,  String? hint)?  questionForAnswer,TResult? Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  fillGap,TResult? Function( String id,  String english,  List<String> tiles,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  buildSentence,TResult? Function( String id,  String english,  List<String> casualToFormal,  String? itemId,  String? hint)?  registerSort,TResult? Function( String id,  String wrong,  String answer,  String why,  List<String> options,  List<String> alsoCorrect,  String? itemId,  String? hint)?  fixTheMistake,TResult? Function( String id,  String instruction,  String prompt,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  transform,TResult? Function( String id,  String english,  String answer,  List<String> alsoCorrect,  List<String> tiles,  String? itemId,  String? hint)?  translate,TResult? Function( String id,  String prompt,  String answer,  String? audio,  String? itemId,  String? hint)?  repeatAfterMe,TResult? Function( String id,  String english,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  sayIt,TResult? Function( String id,  String statement,  String question,  String? audio,  String? itemId,  String? hint)?  intonation,TResult? Function( String id,  String question,  String english,  List<String> sampleAnswers,  String? audio,  String? itemId,  String? hint)?  answerPompon,TResult? Function( String id,  String goal,  List<String> mustUse,  int questionCount,  String? itemId,  String? hint)?  interviewPompon,TResult? Function( String id,  List<ChatLine> lines,  List<String> options,  String? itemId,  String? hint)?  chatFill,TResult? Function( String id,  String secret,  String secretEnglish,  List<String> usefulQuestions,  String? itemId,  String? hint)?  guessGame,TResult? Function( String id,  String story,  List<Suspect> suspects,  String answer,  String? itemId,  String? hint)?  detective,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id,  String? itemId,  String? hint)?  wordCard,TResult? Function( String id,  String french,  String? audio,  String? itemId,  String? hint)?  shadowing,TResult? Function( String id,  String title,  String french,  List<String> steps,  String? audio,  String? itemId,  String? hint)?  soundCard,TResult? Function( String id,  String prompt,  String answer,  List<String> options,  String? french,  String? audio,  String? itemId,  String? hint)?  listenAndChoose,TResult? Function( String id,  Map<String, String> pairs,  int secondsPerWord,  String? itemId,  String? hint)?  speedRound,TResult? Function( String id,  String answer,  List<SoundOption> options,  String? itemId,  String? hint)?  soundAlike,TResult? Function( String id,  String answer,  String? audio,  String? itemId,  String? hint)?  dictation,TResult? Function( String id,  List<String> options,  String answer,  String? why,  String? itemId,  String? hint)?  oddOneOut,TResult? Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  multipleChoice,TResult? Function( String id,  String prompt,  Map<String, String> pairs,  String? itemId,  String? hint)?  match,TResult? Function( String id,  String reply,  String answer,  List<String> options,  String? itemId,  String? hint)?  questionForAnswer,TResult? Function( String id,  String prompt,  String answer,  List<String> options,  String? itemId,  String? hint)?  fillGap,TResult? Function( String id,  String english,  List<String> tiles,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  buildSentence,TResult? Function( String id,  String english,  List<String> casualToFormal,  String? itemId,  String? hint)?  registerSort,TResult? Function( String id,  String wrong,  String answer,  String why,  List<String> options,  List<String> alsoCorrect,  String? itemId,  String? hint)?  fixTheMistake,TResult? Function( String id,  String instruction,  String prompt,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  transform,TResult? Function( String id,  String english,  String answer,  List<String> alsoCorrect,  List<String> tiles,  String? itemId,  String? hint)?  translate,TResult? Function( String id,  String title,  String question,  String answer,  List<String> options,  List<RulePoint> points,  String? note,  List<String> drills,  String? itemId,  String? hint)?  ruleCard,TResult? Function( String id,  String prompt,  String answer,  String? audio,  String? itemId,  String? hint)?  repeatAfterMe,TResult? Function( String id,  String english,  String answer,  List<String> alsoCorrect,  String? itemId,  String? hint)?  sayIt,TResult? Function( String id,  String statement,  String question,  String? audio,  String? itemId,  String? hint)?  intonation,TResult? Function( String id,  String question,  String english,  List<String> sampleAnswers,  String? audio,  String? itemId,  String? hint)?  answerPompon,TResult? Function( String id,  String goal,  List<String> mustUse,  int questionCount,  String? itemId,  String? hint)?  interviewPompon,TResult? Function( String id,  List<ChatLine> lines,  List<String> options,  String? itemId,  String? hint)?  chatFill,TResult? Function( String id,  String secret,  String secretEnglish,  List<String> usefulQuestions,  String? itemId,  String? hint)?  guessGame,TResult? Function( String id,  String story,  List<Suspect> suspects,  String answer,  String? itemId,  String? hint)?  detective,}) {final _that = this;
 switch (_that) {
 case WordCardExercise() when wordCard != null:
 return wordCard(_that.id,_that.itemId,_that.hint);case ShadowingExercise() when shadowing != null:
@@ -450,7 +459,8 @@ return buildSentence(_that.id,_that.english,_that.tiles,_that.answer,_that.alsoC
 return registerSort(_that.id,_that.english,_that.casualToFormal,_that.itemId,_that.hint);case FixTheMistakeExercise() when fixTheMistake != null:
 return fixTheMistake(_that.id,_that.wrong,_that.answer,_that.why,_that.options,_that.alsoCorrect,_that.itemId,_that.hint);case TransformExercise() when transform != null:
 return transform(_that.id,_that.instruction,_that.prompt,_that.answer,_that.alsoCorrect,_that.itemId,_that.hint);case TranslateExercise() when translate != null:
-return translate(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.tiles,_that.itemId,_that.hint);case RepeatAfterMeExercise() when repeatAfterMe != null:
+return translate(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.tiles,_that.itemId,_that.hint);case RuleCardExercise() when ruleCard != null:
+return ruleCard(_that.id,_that.title,_that.question,_that.answer,_that.options,_that.points,_that.note,_that.drills,_that.itemId,_that.hint);case RepeatAfterMeExercise() when repeatAfterMe != null:
 return repeatAfterMe(_that.id,_that.prompt,_that.answer,_that.audio,_that.itemId,_that.hint);case SayItExercise() when sayIt != null:
 return sayIt(_that.id,_that.english,_that.answer,_that.alsoCorrect,_that.itemId,_that.hint);case IntonationExercise() when intonation != null:
 return intonation(_that.id,_that.statement,_that.question,_that.audio,_that.itemId,_that.hint);case AnswerPomponExercise() when answerPompon != null:
@@ -2027,6 +2037,122 @@ as String?,
 /// @nodoc
 @JsonSerializable()
 
+class RuleCardExercise implements Exercise {
+  const RuleCardExercise({required this.id, required this.title, required this.question, required this.answer, required  List<String> options, required  List<RulePoint> points, this.note,  List<String> drills = const <String>[], this.itemId, this.hint,  String? $type}): _options = options,_points = points,_drills = drills,$type = $type ?? 'ruleCard';
+  factory RuleCardExercise.fromJson(Map<String, dynamic> json) => _$RuleCardExerciseFromJson(json);
+
+@override final  String id;
+/// What the rule is about, such as "Tu or toi?".
+ final  String title;
+/// Asked before the rule is shown.
+ final  String question;
+ final  String answer;
+ final  List<String> _options;
+ List<String> get options {
+  if (_options is EqualUnmodifiableListView) return _options;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_options);
+}
+
+ final  List<RulePoint> _points;
+ List<RulePoint> get points {
+  if (_points is EqualUnmodifiableListView) return _points;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_points);
+}
+
+/// Something the learner already knows, to guess from.
+ final  String? note;
+/// Exercises of the same lesson that can show the rule again.
+ final  List<String> _drills;
+/// Exercises of the same lesson that can show the rule again.
+@JsonKey() List<String> get drills {
+  if (_drills is EqualUnmodifiableListView) return _drills;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_drills);
+}
+
+@override final  String? itemId;
+@override final  String? hint;
+
+@JsonKey(name: 'type')
+final String $type;
+
+
+/// Create a copy of Exercise
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RuleCardExerciseCopyWith<RuleCardExercise> get copyWith => _$RuleCardExerciseCopyWithImpl<RuleCardExercise>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$RuleCardExerciseToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is RuleCardExercise&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.question, question) || other.question == question)&&(identical(other.answer, answer) || other.answer == answer)&&const DeepCollectionEquality().equals(other.options, _options)&&const DeepCollectionEquality().equals(other.points, _points)&&(identical(other.note, note) || other.note == note)&&const DeepCollectionEquality().equals(other.drills, _drills)&&(identical(other.itemId, itemId) || other.itemId == itemId)&&(identical(other.hint, hint) || other.hint == hint));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,id,title,question,answer,const DeepCollectionEquality().hash(_options),const DeepCollectionEquality().hash(_points),note,const DeepCollectionEquality().hash(_drills),itemId,hint);
+}
+
+@override
+String toString() {
+    return 'Exercise.ruleCard(id: $id, title: $title, question: $question, answer: $answer, options: $options, points: $points, note: $note, drills: $drills, itemId: $itemId, hint: $hint)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $RuleCardExerciseCopyWith<$Res> implements $ExerciseCopyWith<$Res> {
+  factory $RuleCardExerciseCopyWith(RuleCardExercise value, $Res Function(RuleCardExercise) _then) = _$RuleCardExerciseCopyWithImpl;
+@override @useResult
+$Res call({
+ String id, String title, String question, String answer, List<String> options, List<RulePoint> points, String? note, List<String> drills, String? itemId, String? hint
+});
+
+
+
+
+}
+/// @nodoc
+class _$RuleCardExerciseCopyWithImpl<$Res>
+    implements $RuleCardExerciseCopyWith<$Res> {
+  _$RuleCardExerciseCopyWithImpl(this._self, this._then);
+
+  final RuleCardExercise _self;
+  final $Res Function(RuleCardExercise) _then;
+
+/// Create a copy of Exercise
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? question = null,Object? answer = null,Object? options = null,Object? points = null,Object? note = freezed,Object? drills = null,Object? itemId = freezed,Object? hint = freezed,}) {
+  return _then(RuleCardExercise(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,question: null == question ? _self.question : question // ignore: cast_nullable_to_non_nullable
+as String,answer: null == answer ? _self.answer : answer // ignore: cast_nullable_to_non_nullable
+as String,options: null == options ? _self._options : options // ignore: cast_nullable_to_non_nullable
+as List<String>,points: null == points ? _self._points : points // ignore: cast_nullable_to_non_nullable
+as List<RulePoint>,note: freezed == note ? _self.note : note // ignore: cast_nullable_to_non_nullable
+as String?,drills: null == drills ? _self._drills : drills // ignore: cast_nullable_to_non_nullable
+as List<String>,itemId: freezed == itemId ? _self.itemId : itemId // ignore: cast_nullable_to_non_nullable
+as String?,hint: freezed == hint ? _self.hint : hint // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
 class RepeatAfterMeExercise implements Exercise {
   const RepeatAfterMeExercise({required this.id, required this.prompt, required this.answer, this.audio, this.itemId, this.hint,  String? $type}): $type = $type ?? 'repeatAfterMe';
   factory RepeatAfterMeExercise.fromJson(Map<String, dynamic> json) => _$RepeatAfterMeExerciseFromJson(json);
@@ -2740,6 +2866,296 @@ as String,suspects: null == suspects ? _self._suspects : suspects // ignore: cas
 as List<Suspect>,answer: null == answer ? _self.answer : answer // ignore: cast_nullable_to_non_nullable
 as String,itemId: freezed == itemId ? _self.itemId : itemId // ignore: cast_nullable_to_non_nullable
 as String?,hint: freezed == hint ? _self.hint : hint // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+
+}
+
+
+/// @nodoc
+mixin _$RulePoint {
+
+/// The word or pattern the rule is for, such as "tu".
+ String get word;/// In plain words, going on from [word].
+ String get rule;/// A line Pompon has already recorded.
+ String get french; String get english;/// The part of [french] that shows the rule.
+ String? get highlight;
+/// Create a copy of RulePoint
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RulePointCopyWith<RulePoint> get copyWith => _$RulePointCopyWithImpl<RulePoint>(this as RulePoint, _$identity);
+
+  /// Serializes this RulePoint to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as RulePoint;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RulePoint&&(identical(other.word, _this.word) || other.word == _this.word)&&(identical(other.rule, _this.rule) || other.rule == _this.rule)&&(identical(other.french, _this.french) || other.french == _this.french)&&(identical(other.english, _this.english) || other.english == _this.english)&&(identical(other.highlight, _this.highlight) || other.highlight == _this.highlight));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+  final _this = this as RulePoint;
+  return Object.hash(runtimeType,_this.word,_this.rule,_this.french,_this.english,_this.highlight);
+}
+
+@override
+String toString() {
+  final _this = this as RulePoint;
+  return 'RulePoint(word: ${_this.word}, rule: ${_this.rule}, french: ${_this.french}, english: ${_this.english}, highlight: ${_this.highlight})';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $RulePointCopyWith<$Res>  {
+  factory $RulePointCopyWith(RulePoint value, $Res Function(RulePoint) _then) = _$RulePointCopyWithImpl;
+@useResult
+$Res call({
+ String word, String rule, String french, String english, String? highlight
+});
+
+
+
+
+}
+/// @nodoc
+class _$RulePointCopyWithImpl<$Res>
+    implements $RulePointCopyWith<$Res> {
+  _$RulePointCopyWithImpl(this._self, this._then);
+
+  final RulePoint _self;
+  final $Res Function(RulePoint) _then;
+
+/// Create a copy of RulePoint
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? word = null,Object? rule = null,Object? french = null,Object? english = null,Object? highlight = freezed,}) {
+  return _then(RulePoint(
+word: null == word ? _self.word : word // ignore: cast_nullable_to_non_nullable
+as String,rule: null == rule ? _self.rule : rule // ignore: cast_nullable_to_non_nullable
+as String,french: null == french ? _self.french : french // ignore: cast_nullable_to_non_nullable
+as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
+as String,highlight: freezed == highlight ? _self.highlight : highlight // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [RulePoint].
+extension RulePointPatterns on RulePoint {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _RulePoint value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _RulePoint() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _RulePoint value)  $default,){
+final _that = this;
+switch (_that) {
+case _RulePoint():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _RulePoint value)?  $default,){
+final _that = this;
+switch (_that) {
+case _RulePoint() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String word,  String rule,  String french,  String english,  String? highlight)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _RulePoint() when $default != null:
+return $default(_that.word,_that.rule,_that.french,_that.english,_that.highlight);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String word,  String rule,  String french,  String english,  String? highlight)  $default,) {final _that = this;
+switch (_that) {
+case _RulePoint():
+return $default(_that.word,_that.rule,_that.french,_that.english,_that.highlight);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String word,  String rule,  String french,  String english,  String? highlight)?  $default,) {final _that = this;
+switch (_that) {
+case _RulePoint() when $default != null:
+return $default(_that.word,_that.rule,_that.french,_that.english,_that.highlight);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _RulePoint implements RulePoint {
+  const _RulePoint({required this.word, required this.rule, required this.french, required this.english, this.highlight});
+  factory _RulePoint.fromJson(Map<String, dynamic> json) => _$RulePointFromJson(json);
+
+/// The word or pattern the rule is for, such as "tu".
+@override final  String word;
+/// In plain words, going on from [word].
+@override final  String rule;
+/// A line Pompon has already recorded.
+@override final  String french;
+@override final  String english;
+/// The part of [french] that shows the rule.
+@override final  String? highlight;
+
+/// Create a copy of RulePoint
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$RulePointCopyWith<_RulePoint> get copyWith => __$RulePointCopyWithImpl<_RulePoint>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$RulePointToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RulePoint&&(identical(other.word, word) || other.word == word)&&(identical(other.rule, rule) || other.rule == rule)&&(identical(other.french, french) || other.french == french)&&(identical(other.english, english) || other.english == english)&&(identical(other.highlight, highlight) || other.highlight == highlight));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,word,rule,french,english,highlight);
+}
+
+@override
+String toString() {
+    return 'RulePoint(word: $word, rule: $rule, french: $french, english: $english, highlight: $highlight)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$RulePointCopyWith<$Res> implements $RulePointCopyWith<$Res> {
+  factory _$RulePointCopyWith(_RulePoint value, $Res Function(_RulePoint) _then) = __$RulePointCopyWithImpl;
+@override @useResult
+$Res call({
+ String word, String rule, String french, String english, String? highlight
+});
+
+
+
+
+}
+/// @nodoc
+class __$RulePointCopyWithImpl<$Res>
+    implements _$RulePointCopyWith<$Res> {
+  __$RulePointCopyWithImpl(this._self, this._then);
+
+  final _RulePoint _self;
+  final $Res Function(_RulePoint) _then;
+
+/// Create a copy of RulePoint
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? word = null,Object? rule = null,Object? french = null,Object? english = null,Object? highlight = freezed,}) {
+  return _then(_RulePoint(
+word: null == word ? _self.word : word // ignore: cast_nullable_to_non_nullable
+as String,rule: null == rule ? _self.rule : rule // ignore: cast_nullable_to_non_nullable
+as String,french: null == french ? _self.french : french // ignore: cast_nullable_to_non_nullable
+as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
+as String,highlight: freezed == highlight ? _self.highlight : highlight // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
 }

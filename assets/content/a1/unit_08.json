@@ -2696,9 +2696,89 @@
       "id": "a1-u08-l5",
       "title": "A gift from Dakar",
       "outcome": "You can shop at a market from the first hello to paying.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u08-l5-g1",
+          "type": "ruleCard",
+          "title": "Where the describing word goes",
+          "question": "How do you say “a red bag”?",
+          "note": "You already know “Je voudrais ce sac.”",
+          "answer": "un sac rouge",
+          "options": [
+            "un rouge sac",
+            "un sac rouge",
+            "un sac de rouge"
+          ],
+          "points": [
+            {
+              "word": "after",
+              "rule": "the thing is where colours go",
+              "french": "Je cherche un sac bleu.",
+              "english": "I'm looking for a blue bag.",
+              "highlight": "bleu"
+            },
+            {
+              "word": "before",
+              "rule": "the thing is where nouveau goes",
+              "french": "J'ai un nouveau travail.",
+              "english": "I have a new job.",
+              "highlight": "nouveau"
+            }
+          ],
+          "drills": [
+            "a1-u08-l5-g2",
+            "a1-u08-l5-g3",
+            "a1-u08-l5-g4",
+            "a1-u08-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u08-l5-g2",
+          "type": "fillGap",
+          "prompt": "J'aime ___ couleur.",
+          "answer": "cette",
+          "options": [
+            "ce",
+            "ces",
+            "cette"
+          ]
+        },
+        {
+          "id": "a1-u08-l5-g3",
+          "type": "multipleChoice",
+          "prompt": "How do you say “a black coffee”?",
+          "answer": "un café noir",
+          "options": [
+            "un café noir",
+            "un noir café",
+            "un café noire"
+          ]
+        },
+        {
+          "id": "a1-u08-l5-g4",
+          "type": "fillGap",
+          "prompt": "Tu peux ___ par carte.",
+          "answer": "payer",
+          "options": [
+            "paie",
+            "payer",
+            "paies"
+          ]
+        },
+        {
+          "id": "a1-u08-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Vous peut payer ici.",
+          "answer": "Vous pouvez payer ici.",
+          "options": [
+            "pouvez",
+            "peux",
+            "peut"
+          ],
+          "why": "With vous, the form of pouvoir is pouvez."
+        },
         {
           "id": "a1-u08-l5-e1",
           "type": "speedRound",

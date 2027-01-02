@@ -2555,9 +2555,95 @@
       "id": "a2-u09-l5",
       "title": "The surprise party",
       "outcome": "You can plan a party on the phone, and share the jobs.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u09-l5-g1",
+          "type": "ruleCard",
+          "title": "What will happen",
+          "question": "How do you say “I will go”?",
+          "note": "You already know “Je vais” (I am going).",
+          "answer": "J'irai.",
+          "options": [
+            "Je irai vais.",
+            "J'irai.",
+            "J'allais."
+          ],
+          "points": [
+            {
+              "word": "-ai, -as, -a",
+              "rule": "are the future endings for je, tu and il or elle",
+              "french": "J'aurai trente ans samedi.",
+              "english": "I'll be thirty on Saturday.",
+              "highlight": "J'aurai"
+            },
+            {
+              "word": "-ons, -ez, -ont",
+              "rule": "are for nous, vous and ils or elles",
+              "french": "Nous serons dix à table.",
+              "english": "There will be ten of us at the table.",
+              "highlight": "serons"
+            },
+            {
+              "word": "si",
+              "rule": "takes the present, then the future says what follows",
+              "french": "S'il pleut, on restera à la maison.",
+              "english": "If it rains, we'll stay at home.",
+              "highlight": "pleut"
+            }
+          ],
+          "drills": [
+            "a2-u09-l5-g2",
+            "a2-u09-l5-g3",
+            "a2-u09-l5-g4",
+            "a2-u09-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u09-l5-g2",
+          "type": "fillGap",
+          "prompt": "Demain, j'___ à la banque.",
+          "answer": "irai",
+          "options": [
+            "ira",
+            "iras",
+            "irai"
+          ]
+        },
+        {
+          "id": "a2-u09-l5-g3",
+          "type": "fillGap",
+          "prompt": "Tu ___, c'est facile.",
+          "answer": "verras",
+          "options": [
+            "verras",
+            "verrai",
+            "verra"
+          ]
+        },
+        {
+          "id": "a2-u09-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "How do you say “I will eat after the film”?",
+          "answer": "Je mangerai après le film.",
+          "options": [
+            "Je manger après le film.",
+            "Je mangerai après le film.",
+            "Je mangeais après le film."
+          ]
+        },
+        {
+          "id": "a2-u09-l5-g5",
+          "type": "fillGap",
+          "prompt": "Quand j'___ le temps, je viendrai.",
+          "answer": "aurai",
+          "options": [
+            "ai eu",
+            "avais",
+            "aurai"
+          ]
+        },
         {
           "id": "a2-u09-l5-e1",
           "type": "speedRound",
