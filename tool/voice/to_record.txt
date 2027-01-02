@@ -1,3 +1,3 @@
-a1-u03 a1-u04 a1-u05 a1-u06 a1-u07 a1-u08 a1-u10 a2-u04
+a1-u03 a1-u04 a1-u06 a1-u07 a1-u08 a2-u04
 2
---missing --rounds=3
+--rounds=4 --seed=11 --only=camille_est_francais.mp3,verte.mp3,vert_verte.mp3,cest_la_roue.mp3,tout.mp3,ces_sacs.mp3,roi.mp3,roi_loi.mp3,doux.mp3,bile.mp3,cest_la_paille.mp3,rail.mp3,telephone.mp3
