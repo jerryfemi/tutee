@@ -2780,38 +2780,38 @@
         {
           "id": "a1-u06-s1-e3",
           "type": "soundAlike",
-          "answer": "des",
+          "answer": "j'ai dit",
           "options": [
             {
-              "word": "des",
-              "english": "some",
-              "french": "des",
-              "audio": "assets/audio/a1/u01/part_des.mp3"
+              "word": "j'ai dit",
+              "english": "I said",
+              "french": "J'ai dit",
+              "audio": "assets/audio/a1/u06/jai_dit.mp3"
             },
             {
-              "word": "de",
-              "english": "of",
-              "french": "de",
-              "audio": "assets/audio/a1/u01/part_de.mp3"
+              "word": "je dis",
+              "english": "I say",
+              "french": "Je dis",
+              "audio": "assets/audio/a1/u06/je_dis.mp3"
             }
           ]
         },
         {
           "id": "a1-u06-s1-e4",
           "type": "soundAlike",
-          "answer": "ce",
+          "answer": "les",
           "options": [
             {
-              "word": "ces",
-              "english": "these",
-              "french": "Ces sacs",
-              "audio": "assets/audio/a1/u06/ces_sacs.mp3"
+              "word": "les",
+              "english": "the (more than one)",
+              "french": "Les livres",
+              "audio": "assets/audio/a1/u04/les_livres.mp3"
             },
             {
-              "word": "ce",
-              "english": "this",
-              "french": "Ce sac",
-              "audio": "assets/audio/a1/u06/ce_sac.mp3"
+              "word": "le",
+              "english": "the (one)",
+              "french": "Le livre",
+              "audio": "assets/audio/a1/u06/le_livre.mp3"
             }
           ]
         },
@@ -2829,25 +2829,6 @@
         {
           "id": "a1-u06-s1-e6",
           "type": "soundAlike",
-          "answer": "les",
-          "options": [
-            {
-              "word": "le",
-              "english": "the (one)",
-              "french": "Le livre",
-              "audio": "assets/audio/a1/u06/le_livre.mp3"
-            },
-            {
-              "word": "les",
-              "english": "the (more than one)",
-              "french": "Les livres",
-              "audio": "assets/audio/a1/u04/les_livres.mp3"
-            }
-          ]
-        },
-        {
-          "id": "a1-u06-s1-e7",
-          "type": "soundAlike",
           "answer": "je dis",
           "options": [
             {
@@ -2861,6 +2842,25 @@
               "english": "I said",
               "french": "J'ai dit",
               "audio": "assets/audio/a1/u06/jai_dit.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e7",
+          "type": "soundAlike",
+          "answer": "le",
+          "options": [
+            {
+              "word": "le",
+              "english": "the (one)",
+              "french": "Le livre",
+              "audio": "assets/audio/a1/u06/le_livre.mp3"
+            },
+            {
+              "word": "les",
+              "english": "the (more than one)",
+              "french": "Les livres",
+              "audio": "assets/audio/a1/u04/les_livres.mp3"
             }
           ]
         },
