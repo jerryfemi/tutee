@@ -2547,9 +2547,95 @@
       "id": "a2-u08-l5",
       "title": "Something for a wedding",
       "outcome": "You can shop for clothes, decide, and choose a present.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u08-l5-g1",
+          "type": "ruleCard",
+          "title": "Le, la, les or lui?",
+          "question": "The red dress? How do you say “I'll take it”?",
+          "note": "You already know “Je le prends.”",
+          "answer": "Je la prends.",
+          "options": [
+            "Je le prends.",
+            "Je la prends.",
+            "Je prends la."
+          ],
+          "points": [
+            {
+              "word": "le, la, les",
+              "rule": "stand for the thing or person itself",
+              "french": "La robe rouge ? Je la prends.",
+              "english": "The red dress? I'll take it.",
+              "highlight": "la"
+            },
+            {
+              "word": "lui, leur",
+              "rule": "mean to him, to her, to them",
+              "french": "Je leur parle tous les jours.",
+              "english": "I talk to them every day.",
+              "highlight": "leur"
+            },
+            {
+              "word": "before",
+              "rule": "the verb is where these words go",
+              "french": "Je lui donne un pull.",
+              "english": "I'm giving him a jumper.",
+              "highlight": "lui"
+            }
+          ],
+          "drills": [
+            "a2-u08-l5-g2",
+            "a2-u08-l5-g3",
+            "a2-u08-l5-g4",
+            "a2-u08-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u08-l5-g2",
+          "type": "fillGap",
+          "prompt": "Tes chaussures ? Je ___ aime beaucoup.",
+          "answer": "les",
+          "options": [
+            "la",
+            "leur",
+            "les"
+          ]
+        },
+        {
+          "id": "a2-u08-l5-g3",
+          "type": "fillGap",
+          "prompt": "Ma mère ? Je ___ offre des fleurs.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "la",
+            "leur"
+          ]
+        },
+        {
+          "id": "a2-u08-l5-g4",
+          "type": "fillGap",
+          "prompt": "Ce pull ? Je ne ___ veux pas.",
+          "answer": "le",
+          "options": [
+            "lui",
+            "le",
+            "la"
+          ]
+        },
+        {
+          "id": "a2-u08-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "Your parents called. How do you say “I talk to them”?",
+          "answer": "Je leur parle.",
+          "options": [
+            "Je les parle.",
+            "Je parle leur.",
+            "Je leur parle."
+          ]
+        },
         {
           "id": "a2-u08-l5-e1",
           "type": "speedRound",
