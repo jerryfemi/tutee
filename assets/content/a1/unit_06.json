@@ -2738,6 +2738,242 @@
       ]
     },
     {
+      "id": "a1-u06-s1",
+      "title": "“é” and the quiet “e”",
+      "kind": "sound",
+      "outcome": "You can hear one thing from several: “le” or “les”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u06-s1-e1",
+          "type": "soundCard",
+          "title": "é",
+          "french": "les",
+          "steps": [
+            "For the quiet e of “le”, relax your mouth, lips a little round.",
+            "For “é”, smile a little and keep your lips still: no “y” at the end.",
+            "This one difference is often all that says “one” or “more than one”.",
+            "The mark matters: “é” is this tight sound, “è” is more open, as in “très”."
+          ],
+          "audio": "assets/audio/a1/u01/part_les.mp3"
+        },
+        {
+          "id": "a1-u06-s1-e2",
+          "type": "soundAlike",
+          "answer": "le",
+          "options": [
+            {
+              "word": "les",
+              "english": "the (more than one)",
+              "french": "Les livres",
+              "audio": "assets/audio/a1/u04/les_livres.mp3"
+            },
+            {
+              "word": "le",
+              "english": "the (one)",
+              "french": "Le livre",
+              "audio": "assets/audio/a1/u06/le_livre.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e3",
+          "type": "soundAlike",
+          "answer": "des",
+          "options": [
+            {
+              "word": "des",
+              "english": "some",
+              "french": "des",
+              "audio": "assets/audio/a1/u01/part_des.mp3"
+            },
+            {
+              "word": "de",
+              "english": "of",
+              "french": "de",
+              "audio": "assets/audio/a1/u01/part_de.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e4",
+          "type": "soundAlike",
+          "answer": "ce",
+          "options": [
+            {
+              "word": "ces",
+              "english": "these",
+              "french": "Ces sacs",
+              "audio": "assets/audio/a1/u06/ces_sacs.mp3"
+            },
+            {
+              "word": "ce",
+              "english": "this",
+              "french": "Ce sac",
+              "audio": "assets/audio/a1/u06/ce_sac.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "You hear “lay” before a word. How many are there?",
+          "answer": "More than one",
+          "options": [
+            "More than one",
+            "You can’t tell",
+            "Only one"
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e6",
+          "type": "soundAlike",
+          "answer": "les",
+          "options": [
+            {
+              "word": "le",
+              "english": "the (one)",
+              "french": "Le livre",
+              "audio": "assets/audio/a1/u06/le_livre.mp3"
+            },
+            {
+              "word": "les",
+              "english": "the (more than one)",
+              "french": "Les livres",
+              "audio": "assets/audio/a1/u04/les_livres.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e7",
+          "type": "soundAlike",
+          "answer": "je dis",
+          "options": [
+            {
+              "word": "je dis",
+              "english": "I say",
+              "french": "Je dis",
+              "audio": "assets/audio/a1/u06/je_dis.mp3"
+            },
+            {
+              "word": "j'ai dit",
+              "english": "I said",
+              "french": "J'ai dit",
+              "audio": "assets/audio/a1/u06/jai_dit.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e8",
+          "type": "fillGap",
+          "prompt": "___ livres (more than one)",
+          "answer": "Les",
+          "options": [
+            "La",
+            "Les",
+            "Le"
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e9",
+          "type": "multipleChoice",
+          "prompt": "In “les films”, how do you know there is more than one?",
+          "answer": "From “les”: the s of “films” is silent",
+          "options": [
+            "From “les”: the s of “films” is silent",
+            "You can’t tell",
+            "From the s at the end of “films”"
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e10",
+          "type": "fillGap",
+          "prompt": "___ film (only one)",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "Les",
+            "Des"
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e11",
+          "type": "multipleChoice",
+          "prompt": "Which one has the tight “é” sound?",
+          "answer": "des",
+          "options": [
+            "de",
+            "je",
+            "des"
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e12",
+          "type": "shadowing",
+          "french": "Le film",
+          "hint": "Is your mouth relaxed on “le”?",
+          "audio": "assets/audio/a1/u06/le_film.mp3"
+        },
+        {
+          "id": "a1-u06-s1-e13",
+          "type": "shadowing",
+          "french": "Les films",
+          "hint": "Did you stop before a “y”?",
+          "audio": "assets/audio/a1/u06/les_films.mp3"
+        },
+        {
+          "id": "a1-u06-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Le, les",
+          "hint": "Do your two words sound different?",
+          "audio": "assets/audio/a1/u06/le_les.mp3"
+        },
+        {
+          "id": "a1-u06-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je dis, j'ai dit",
+          "hint": "Can you hear the change?",
+          "audio": "assets/audio/a1/u06/je_dis_jai_dit.mp3"
+        },
+        {
+          "id": "a1-u06-s1-e16",
+          "type": "dictation",
+          "answer": "Les films",
+          "audio": "assets/audio/a1/u06/les_films.mp3"
+        },
+        {
+          "id": "a1-u06-s1-e17",
+          "type": "soundAlike",
+          "answer": "le",
+          "options": [
+            {
+              "word": "les",
+              "english": "the (more than one)",
+              "french": "Les livres",
+              "audio": "assets/audio/a1/u04/les_livres.mp3"
+            },
+            {
+              "word": "le",
+              "english": "the (one)",
+              "french": "Le livre",
+              "audio": "assets/audio/a1/u06/le_livre.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je mange les légumes.",
+          "hint": "Is “les” different from “je”?",
+          "audio": "assets/audio/a1/u06/je_mange_les_legumes.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u06-l5",
       "title": "Your new flatmate",
       "outcome": "You can compare your days and find time together.",
