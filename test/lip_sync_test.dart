@@ -77,6 +77,40 @@ void main() {
     });
   });
 
+  group('Consonants made inside the mouth', () {
+    String shapes(List<MouthSound> sounds) {
+      final track = MouthTrack.heard([
+        for (final (i, sound) in sounds.indexed)
+          (sound: sound, at: Duration(milliseconds: 100 * i)),
+      ]);
+      return [
+        for (var i = 0; i < sounds.length; i++)
+          track.visemeAt(Duration(milliseconds: 100 * i)),
+      ].join(' | ');
+    }
+
+    test('are already round before a round vowel, as in "tu"', () {
+      expect(
+        shapes([MouthSound.tongue, MouthSound.u]),
+        '${Visemes.qwoo} | ${Visemes.qwoo}',
+      );
+    });
+
+    test('stay round after one at the end of a word, as in "bonjour"', () {
+      expect(
+        shapes([MouthSound.u, MouthSound.r, MouthSound.pause, MouthSound.a]),
+        '${Visemes.qwoo} | ${Visemes.qwoo} | ${Visemes.idle} | ${Visemes.aei}',
+      );
+    });
+
+    test('only narrow the mouth beside an open or spread vowel', () {
+      expect(
+        shapes([MouthSound.a, MouthSound.tongue, MouthSound.i]),
+        '${Visemes.aei} | ${Visemes.u} | ${Visemes.ee}',
+      );
+    });
+  });
+
   group("Pompon's mouth", () {
     late PomponController pompon;
     late ValueNotifier<SpokenLine?> speaking;
@@ -104,7 +138,7 @@ void main() {
         seen.add(pompon.viseme);
       }
       expect(seen, containsAll([
-          Visemes.bmp, Visemes.o, Visemes.qwoo, Visemes.consonants, //
+          Visemes.bmp, Visemes.o, Visemes.qwoo, //
         ]));
 
       speaking.value = null;
