@@ -2547,9 +2547,87 @@
       "id": "a2-u03-l5",
       "title": "Late again",
       "outcome": "You can explain why you are late, and talk about your habits.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u03-l5-g1",
+          "type": "ruleCard",
+          "title": "The little word before the verb",
+          "question": "How do you say “I get up”?",
+          "note": "You already know “Je m'appelle Ada.”",
+          "answer": "Je me lève.",
+          "options": [
+            "Je lève me.",
+            "Je me lève.",
+            "Je se lève."
+          ],
+          "points": [
+            {
+              "word": "me, te, se",
+              "rule": "go before the verb and match the person: je me, tu te, il se",
+              "french": "Je me lève à sept heures.",
+              "english": "I get up at seven.",
+              "highlight": "me"
+            },
+            {
+              "word": "être",
+              "rule": "is used for the past of these verbs",
+              "french": "Je me suis levé à cinq heures.",
+              "english": "I got up at five.",
+              "highlight": "suis"
+            }
+          ],
+          "drills": [
+            "a2-u03-l5-g2",
+            "a2-u03-l5-g3",
+            "a2-u03-l5-g4",
+            "a2-u03-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u03-l5-g2",
+          "type": "fillGap",
+          "prompt": "Tu ___ lèves à quelle heure ?",
+          "answer": "te",
+          "options": [
+            "me",
+            "se",
+            "te"
+          ]
+        },
+        {
+          "id": "a2-u03-l5-g3",
+          "type": "fillGap",
+          "prompt": "Nous nous ___ reposés.",
+          "answer": "sommes",
+          "options": [
+            "sommes",
+            "avons",
+            "sont"
+          ]
+        },
+        {
+          "id": "a2-u03-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "How do you say “I'm going to bed”?",
+          "answer": "Je vais me coucher.",
+          "options": [
+            "Je vais se coucher.",
+            "Je vais me coucher.",
+            "Je me vais coucher."
+          ]
+        },
+        {
+          "id": "a2-u03-l5-g5",
+          "type": "match",
+          "prompt": "Match the person to the little word.",
+          "pairs": {
+            "je": "me",
+            "tu": "te",
+            "elle": "se"
+          }
+        },
         {
           "id": "a2-u03-l5-e1",
           "type": "speedRound",
