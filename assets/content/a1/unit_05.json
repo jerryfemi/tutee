@@ -2662,9 +2662,88 @@
       "id": "a1-u05-l5",
       "title": "Finding a day with Awa",
       "outcome": "You can agree on a day and a time with a friend.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u05-l5-g1",
+          "type": "ruleCard",
+          "title": "Saying what you will do",
+          "question": "How do you say “I am going to work”?",
+          "note": "You already know “Je vais à Paris.”",
+          "answer": "Je vais travailler.",
+          "options": [
+            "Je vais travaille.",
+            "Je vais travailler.",
+            "Je travailler."
+          ],
+          "points": [
+            {
+              "word": "aller",
+              "rule": "changes with the person: je vais, tu vas, il va",
+              "french": "Tu vas où ?",
+              "english": "Where are you going?",
+              "highlight": "vas"
+            },
+            {
+              "word": "+ verb",
+              "rule": "keeps its dictionary form after aller",
+              "french": "Demain, je vais travailler.",
+              "english": "Tomorrow I'm going to work.",
+              "highlight": "travailler"
+            }
+          ],
+          "drills": [
+            "a1-u05-l5-g2",
+            "a1-u05-l5-g3",
+            "a1-u05-l5-g4",
+            "a1-u05-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u05-l5-g2",
+          "type": "fillGap",
+          "prompt": "Demain, je vais ___.",
+          "answer": "travailler",
+          "options": [
+            "travaille",
+            "travailles",
+            "travailler"
+          ]
+        },
+        {
+          "id": "a1-u05-l5-g3",
+          "type": "fillGap",
+          "prompt": "Nous ___ à Dakar.",
+          "answer": "allons",
+          "options": [
+            "allons",
+            "allez",
+            "vont"
+          ]
+        },
+        {
+          "id": "a1-u05-l5-g4",
+          "type": "fillGap",
+          "prompt": "Ils ___ au cinéma.",
+          "answer": "vont",
+          "options": [
+            "va",
+            "vont",
+            "vas"
+          ]
+        },
+        {
+          "id": "a1-u05-l5-g5",
+          "type": "match",
+          "prompt": "Match each person to aller.",
+          "pairs": {
+            "je": "vais",
+            "tu": "vas",
+            "il": "va",
+            "vous": "allez"
+          }
+        },
         {
           "id": "a1-u05-l5-e1",
           "type": "speedRound",
