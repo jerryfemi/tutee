@@ -26,6 +26,7 @@ import 'real_download_demo.dart';
 import 'reminders_demo.dart';
 import 'review_pieces_demo.dart';
 import 'road_demo.dart';
+import 'rule_card_demo.dart';
 import 'sheets_demo.dart';
 import 'status_states_demo.dart';
 import 'tab_bar_demo.dart';
@@ -224,6 +225,10 @@ class ComponentsScreen extends HookWidget {
               Text('Sound stops', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
               const SoundPiecesDemo(),
+              const SizedBox(height: AppSpace.xxl),
+              Text('Grammar rules', style: AppText.heading2),
+              const SizedBox(height: AppSpace.md),
+              const RuleCardDemo(),
               const SizedBox(height: AppSpace.xxl),
               Text('Speech checking', style: AppText.heading2),
               const SizedBox(height: AppSpace.md),
