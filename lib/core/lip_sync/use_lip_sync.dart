@@ -26,10 +26,10 @@ void useLipSync(
       // A recording starts late on some devices, so his mouth follows what is
       // heard, not the time since it was asked for.
       final time = position?.call() ?? elapsed;
-      final sound = track!.soundAt(time + AppMotion.mouthLead);
+      final now = time + AppMotion.mouthLead;
       pompon
-        ..viseme = sound.viseme
-        ..loudness = _openness(sound);
+        ..viseme = track!.visemeAt(now)
+        ..loudness = _openness(track!.soundAt(now));
     });
 
     void follow() {

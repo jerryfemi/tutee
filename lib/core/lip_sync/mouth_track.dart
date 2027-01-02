@@ -1,6 +1,7 @@
 import 'french_mouth.dart';
 import 'mouth_sound.dart';
 import 'mouth_timings.dart';
+import 'visemes.dart';
 
 /// Pompon's mouth during one line.
 class MouthTrack {
@@ -17,14 +18,50 @@ class MouthTrack {
   /// In order. The last one stays.
   final List<({MouthSound sound, Duration at})> _steps;
 
-  /// The mouth at this moment. Closed before and after the line.
-  MouthSound soundAt(Duration time) {
-    var sound = MouthSound.pause;
-    for (final step in _steps) {
-      if (step.at > time) break;
-      sound = step.sound;
+  /// The shape of each step.
+  late final List<String> _visemes = [
+    for (var i = 0; i < _steps.length; i++)
+      _steps[i].sound.viseme ?? _besideVowel(i),
+  ];
+
+  /// The shape at this moment. Closed before and after the line.
+  String visemeAt(Duration time) {
+    final step = _stepAt(time);
+    return step < 0 ? Visemes.idle : _visemes[step];
+  }
+
+  /// A consonant made inside the mouth. The lips are already round for a round
+  /// vowel after it (or before it, at the end of a word). Beside any other
+  /// vowel they only narrow.
+  String _besideVowel(int step) {
+    final vowel = _vowelFrom(step, 1) ?? _vowelFrom(step, -1);
+    return vowel == MouthSound.o || vowel == MouthSound.u
+        ? vowel!.viseme!
+        : Visemes.u;
+  }
+
+  /// The nearest vowel after [step] (or before it), without crossing a pause.
+  MouthSound? _vowelFrom(int step, int direction) {
+    for (var i = step; i >= 0 && i < _steps.length; i += direction) {
+      final sound = _steps[i].sound;
+      if (sound.kind == SoundKind.vowel) return sound;
+      if (sound == MouthSound.pause) break;
     }
-    return sound;
+    return null;
+  }
+
+  /// The sound at this moment. A pause before and after the line.
+  MouthSound soundAt(Duration time) {
+    final step = _stepAt(time);
+    return step < 0 ? MouthSound.pause : _steps[step].sound;
+  }
+
+  int _stepAt(Duration time) {
+    var step = -1;
+    while (step + 1 < _steps.length && _steps[step + 1].at <= time) {
+      step++;
+    }
+    return step;
   }
 
   static double _beats(MouthSound sound) => switch (sound.kind) {

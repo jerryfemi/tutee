@@ -104,7 +104,7 @@ jobs:
       - name: Record
         run: |
           set -o pipefail
-          dart run tool/voice/record_best.dart "$UNIT" --part="$PART" $OPTIONS | tee -a "$GITHUB_STEP_SUMMARY"
+          dart run tool/voice/record_best.dart "$UNIT" --part="$PART" --no-mouths $OPTIONS | tee -a "$GITHUB_STEP_SUMMARY"
 
       # The mouth times of a unit are one file, so they are made at the end.
       - name: Pack the recordings
@@ -128,7 +128,7 @@ jobs:
     # Also when one unit failed: the others are worth keeping.
     if: ${{ !cancelled() && needs.record.result != 'skipped' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     permissions:
       contents: write # to save the recordings on this branch
     steps:
@@ -142,6 +142,7 @@ jobs:
           cache: true
       - run: flutter pub get --enforce-lockfile
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pipx install uv # for the speech model that times his mouth
       - uses: actions/download-artifact@v8
         with:
           pattern: voice-*

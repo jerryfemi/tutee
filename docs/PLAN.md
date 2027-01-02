@@ -319,8 +319,8 @@ Proves the lesson format before writing 50 more units in it.
 - [x] **5.2b Only Pompon's voice.** The phone's and browser's own voice is out of the app, and so is `flutter_tts`. A line without a recording is silent, and a test fails if an open unit has one. The speaker check in Settings plays the speed sample.
   - **A2 to C2 say "Soon" until they are recorded.** A unit opens when `syllabus.json` says `"isRecorded": true`, so set that once all its lines have Pompon's voice.
 - [x] **5.3 Lip-sync** from the audio, tested on the orb.
-  - **The order of the shapes comes from the French spelling** (`mouthShapesFor`). The shapes were drawn for English letters, so `MouthSound` picks the one that looks right for each French sound.
-  - **When each one comes is heard in the recording.** `tool/voice/time_mouths.dart` saves the times in `mouths.json`, beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
+  - **What is said, and when, comes from a French speech model** (since 2027-01-02). `tool/voice/time_mouths.dart` takes each line's sounds from eSpeak, finds them in the recording with a free model (`hear_phones.py`), adds the silences, and saves `mouths.json` beside the recordings. `record_lines.dart` does it by itself. A test fails when a recording was replaced but not timed again.
+  - **The shapes were drawn for English letters,** so `MouthSound` picks the one that looks right for each French sound. Consonants made inside the mouth (t, d, n, k, s, l, r) have no shape of their own: the mouth stays as round or as narrow as the vowel beside them, so his teeth don't flash on every letter.
   - **His mouth follows the player's position,** so it stays right at any speed.
   - **The Rive file was too slow for speech:** a change of shape took half a second, and he stopped talking by himself. `tool/pompon/quick_mouth.dart` fixes both.
   - **A recording without times** still moves his mouth, from a guess spread over its length.
@@ -632,4 +632,5 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2027-01-01 | A test build with every recorded unit and lesson open: "Run workflow" with `unlock_all` ticked, on Android APK or iOS IPA. Normal builds are unchanged |
 | 2027-01-01 | Live calls and the daily goal: call minutes count towards the goal, and only the call limit ends a call (7.3). Decided with Oyindamola. Nothing built |
 | 2027-01-02 | B1 is recorded in Pompon's voice (1,670 clips) and is no longer marked "Soon" |
+| 2027-01-02 | Lip-sync (5.3): the sounds of every recording are timed by a French speech model, and consonants follow the shape of the vowel beside them |
 | 2027-01-02 | Grammar reviews (5.7d): the rule card, and one grammar point at the start of each review lesson from A1 to B1 |
