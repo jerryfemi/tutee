@@ -2665,6 +2665,244 @@
       ]
     },
     {
+      "id": "a1-u04-s1",
+      "title": "“ou” and “u”",
+      "kind": "sound",
+      "outcome": "You can tell “tout” from “tu”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u04-s1-e1",
+          "type": "soundCard",
+          "title": "u",
+          "french": "Tu",
+          "steps": [
+            "“ou” is like the “oo” in “food”: lips round, tongue pulled back.",
+            "For “u”, say “ee” and hold your tongue there, near the front.",
+            "Now round your lips as if to whistle, without moving your tongue.",
+            "If it turns into “you” or “oo”, your tongue has slipped back."
+          ],
+          "audio": "assets/audio/a1/u01/tu.mp3"
+        },
+        {
+          "id": "a1-u04-s1-e2",
+          "type": "soundAlike",
+          "answer": "tout",
+          "options": [
+            {
+              "word": "tout",
+              "english": "everything",
+              "french": "Tout",
+              "audio": "assets/audio/a1/u04/tout.mp3"
+            },
+            {
+              "word": "tu",
+              "english": "you",
+              "french": "Tu",
+              "audio": "assets/audio/a1/u01/tu.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e3",
+          "type": "soundAlike",
+          "answer": "vu",
+          "options": [
+            {
+              "word": "vu",
+              "english": "seen",
+              "french": "Vu",
+              "audio": "assets/audio/a1/u04/vu.mp3"
+            },
+            {
+              "word": "vous",
+              "english": "you",
+              "french": "vous",
+              "audio": "assets/audio/a1/u01/part_vous.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e4",
+          "type": "soundAlike",
+          "answer": "dessous",
+          "options": [
+            {
+              "word": "dessous",
+              "english": "underneath",
+              "french": "C'est dessous.",
+              "audio": "assets/audio/a1/u04/cest_dessous.mp3"
+            },
+            {
+              "word": "dessus",
+              "english": "on top",
+              "french": "C'est dessus.",
+              "audio": "assets/audio/a1/u04/cest_dessus.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "How do you get from “ee” to “u”?",
+          "answer": "Keep your tongue and round your lips",
+          "options": [
+            "Pull your tongue back",
+            "Open your jaw",
+            "Keep your tongue and round your lips"
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e6",
+          "type": "soundAlike",
+          "answer": "tu",
+          "options": [
+            {
+              "word": "tout",
+              "english": "everything",
+              "french": "Tout",
+              "audio": "assets/audio/a1/u04/tout.mp3"
+            },
+            {
+              "word": "tu",
+              "english": "you",
+              "french": "Tu",
+              "audio": "assets/audio/a1/u01/tu.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e7",
+          "type": "soundAlike",
+          "answer": "dessus",
+          "options": [
+            {
+              "word": "dessous",
+              "english": "underneath",
+              "french": "C'est dessous.",
+              "audio": "assets/audio/a1/u04/cest_dessous.mp3"
+            },
+            {
+              "word": "dessus",
+              "english": "on top",
+              "french": "C'est dessus.",
+              "audio": "assets/audio/a1/u04/cest_dessus.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e8",
+          "type": "fillGap",
+          "prompt": "Tu habites ___ ?",
+          "answer": "où",
+          "options": [
+            "u",
+            "ou",
+            "où"
+          ],
+          "itemId": "tu-habites-ou"
+        },
+        {
+          "id": "a1-u04-s1-e9",
+          "type": "multipleChoice",
+          "prompt": "Which one means “or”, with no accent?",
+          "answer": "ou",
+          "options": [
+            "où",
+            "ou",
+            "au"
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e10",
+          "type": "fillGap",
+          "prompt": "b___jour",
+          "answer": "on",
+          "options": [
+            "u",
+            "on",
+            "ou"
+          ],
+          "itemId": "bonjour"
+        },
+        {
+          "id": "a1-u04-s1-e11",
+          "type": "oddOneOut",
+          "options": [
+            "Vous",
+            "Douze",
+            "Tu"
+          ],
+          "answer": "Tu",
+          "why": "“Tu” has the “u” sound. The others have “ou”."
+        },
+        {
+          "id": "a1-u04-s1-e12",
+          "type": "shadowing",
+          "french": "Tout",
+          "hint": "Is your tongue far back?",
+          "audio": "assets/audio/a1/u04/tout.mp3"
+        },
+        {
+          "id": "a1-u04-s1-e13",
+          "type": "shadowing",
+          "french": "Tu",
+          "hint": "Did your tongue stay forward?",
+          "audio": "assets/audio/a1/u01/tu.mp3"
+        },
+        {
+          "id": "a1-u04-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous, vu",
+          "hint": "Do your two words sound different?",
+          "audio": "assets/audio/a1/u04/vous_vu.mp3"
+        },
+        {
+          "id": "a1-u04-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "C'est la rue.",
+          "hint": "Is it “u”, and not “you”?",
+          "audio": "assets/audio/a1/u04/cest_la_rue.mp3"
+        },
+        {
+          "id": "a1-u04-s1-e16",
+          "type": "dictation",
+          "answer": "C'est la rue.",
+          "audio": "assets/audio/a1/u04/cest_la_rue.mp3"
+        },
+        {
+          "id": "a1-u04-s1-e17",
+          "type": "soundAlike",
+          "answer": "dessous",
+          "options": [
+            {
+              "word": "dessus",
+              "english": "on top",
+              "french": "C'est dessus.",
+              "audio": "assets/audio/a1/u04/cest_dessus.mp3"
+            },
+            {
+              "word": "dessous",
+              "english": "underneath",
+              "french": "C'est dessous.",
+              "audio": "assets/audio/a1/u04/cest_dessous.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Tu es d'où ?",
+          "hint": "Can you hear both sounds?",
+          "audio": "assets/audio/a1/u03/tu_es_dou.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u04-l5",
       "title": "The family photo",
       "outcome": "You can show a photo and talk about everyone in it.",

@@ -2,6 +2,9 @@
   "awa_cherche_sa_soeur_et_son_pere.mp3": {"bytes":18284,"version":"b4876f24","sounds":[["pause",0],["a",40],["u",220],["a",300],["hush",620],["e",680],["r",740],["hush",820],["hiss",980],["a",1020],["hiss",1200],["o",1280],["r",1340],["i",1460],["hiss",1560],["o",1600],["lips",1680],["e",1860],["r",1960],["pause",2100]]},
   "beaucoup.mp3": {"bytes":5612,"version":"0135e8f4","sounds":[["pause",0],["lips",50],["o",160],["tongue",260],["u",360],["pause",550]]},
   "celibataire.mp3": {"bytes":7916,"version":"d8a0c8f9","sounds":[["pause",0],["hiss",40],["i",160],["l",240],["i",300],["lips",330],["a",420],["tongue",520],["e",600],["r",700],["pause",810]]},
+  "cest_dessous.mp3": {"bytes":7340,"version":"881feaf2","sounds":[["pause",0],["hiss",40],["e",180],["tongue",280],["o",300],["hiss",460],["u",560],["pause",750]]},
+  "cest_dessus.mp3": {"bytes":6764,"version":"16f32ab7","sounds":[["pause",0],["hiss",50],["e",200],["tongue",280],["o",320],["hiss",440],["u",540],["pause",640]]},
+  "cest_la_rue.mp3": {"bytes":10220,"version":"19378b5d","sounds":[["pause",0],["hiss",60],["e",300],["l",480],["a",560],["r",780],["u",880],["pause",1080]]},
   "cest_qui.mp3": {"bytes":5804,"version":"9a34b9b2","sounds":[["pause",0],["hiss",50],["e",180],["tongue",340],["i",420],["pause",580]]},
   "cest_qui_la.mp3": {"bytes":5804,"version":"3c0fc188","sounds":[["pause",0],["hiss",40],["e",180],["tongue",300],["i",360],["l",440],["a",540],["pause",570]]},
   "cest_un_ami.mp3": {"bytes":9068,"version":"66ca93fb","sounds":[["pause",0],["hiss",50],["e",220],["tongue",300],["o",380],["tongue",520],["a",620],["lips",720],["i",800],["pause",980]]},
@@ -142,6 +145,7 @@
   "ta_mere_est_jeune.mp3": {"bytes":9452,"version":"8247a2fd","sounds":[["pause",0],["tongue",40],["a",100],["lips",200],["e",260],["r",380],["e",520],["hush",640],["o",720],["tongue",820],["pause",1020]]},
   "ton_frere_il_est_comment.mp3": {"bytes":11756,"version":"f8ab2c9b","sounds":[["pause",0],["tongue",40],["o",80],["teeth",220],["r",320],["e",360],["r",460],["i",720],["l",760],["e",840],["tongue",980],["o",1040],["lips",1120],["a",1180],["pause",1300]]},
   "ton_pere_est_gentil.mp3": {"bytes":8300,"version":"12b650b6","sounds":[["pause",0],["tongue",40],["o",50],["lips",160],["e",280],["r",320],["e",420],["hush",480],["a",520],["tongue",640],["i",700],["pause",860]]},
+  "tout.mp3": {"bytes":3116,"version":"4bec7a3d","sounds":[["pause",0],["tongue",40],["u",50],["pause",230]]},
   "tu_aimes.mp3": {"bytes":6572,"version":"0757f683","sounds":[["pause",0],["tongue",40],["u",140],["e",300],["lips",400],["pause",650]]},
   "tu_aimes_le_cinema.mp3": {"bytes":8684,"version":"93599a72","sounds":[["pause",0],["tongue",30],["u",80],["e",220],["lips",300],["l",380],["o",420],["hiss",500],["i",560],["tongue",620],["i",680],["lips",740],["a",780],["pause",920]]},
   "tu_aimes_le_cinema_2.mp3": {"bytes":9260,"version":"a3903bbd","sounds":[["pause",0],["tongue",30],["u",100],["e",240],["lips",280],["l",380],["o",400],["hiss",480],["i",540],["tongue",620],["i",680],["lips",720],["a",820],["pause",960]]},
@@ -169,5 +173,7 @@
   "voici_une_photo.mp3": {"bytes":7340,"version":"a5a18293","sounds":[["pause",0],["teeth",50],["u",100],["a",120],["hiss",200],["i",240],["u",320],["tongue",360],["teeth",420],["o",480],["tongue",580],["o",640],["pause",760]]},
   "voici_une_photo_de.mp3": {"bytes":10988,"version":"1e6be954","sounds":[["pause",0],["teeth",50],["u",160],["a",220],["hiss",360],["i",420],["u",500],["tongue",560],["teeth",660],["o",720],["tongue",800],["o",880],["tongue",1040],["o",1100],["pause",1220]]},
   "voici_une_photo_de_ma_famille.mp3": {"bytes":17516,"version":"f0a39165","sounds":[["pause",0],["teeth",50],["u",160],["a",200],["hiss",340],["i",400],["u",500],["tongue",560],["pause",820],["o",840],["tongue",1020],["o",1100],["tongue",1260],["o",1320],["lips",1420],["a",1500],["teeth",1620],["a",1680],["lips",1780],["i",1860],["i",1960],["pause",2020]]},
-  "vous_avez_des_enfants.mp3": {"bytes":9644,"version":"868fdcea","sounds":[["pause",0],["teeth",50],["u",180],["hiss",220],["a",320],["teeth",380],["i",420],["tongue",480],["i",540],["hiss",580],["a",660],["teeth",820],["a",880],["pause",1050]]}
+  "vous_avez_des_enfants.mp3": {"bytes":9644,"version":"868fdcea","sounds":[["pause",0],["teeth",50],["u",180],["hiss",220],["a",320],["teeth",380],["i",420],["tongue",480],["i",540],["hiss",580],["a",660],["teeth",820],["a",880],["pause",1050]]},
+  "vous_vu.mp3": {"bytes":6188,"version":"e8af639b","sounds":[["pause",0],["teeth",50],["u",220],["teeth",380],["u",460],["pause",600]]},
+  "vu.mp3": {"bytes":4844,"version":"53bddaf9","sounds":[["pause",0],["teeth",50],["u",260],["pause",440]]}
 }

@@ -826,7 +826,7 @@
             {"letters": "(h)eur(e)", "guide": "UHR", "french": "heure", "audio": "assets/audio/a1/u05/part_heure.mp3"}
           ],
           "audio": "assets/audio/a1/u05/a_quelle_heure.mp3",
-          "note": "The answer starts with à too: à neuf heures.",
+          "note": "The answer starts with à too: à neuf heures. The accent matters: a without it means “has”.",
           "exampleFrench": "Tu travailles à quelle heure ?",
           "exampleAudio": "assets/audio/a1/u05/tu_travailles_a_quelle_heure.mp3",
           "exampleEnglish": "What time do you work?"
@@ -2655,6 +2655,244 @@
             "Ça commence à…": "It starts at…",
             "J'arrive": "I'm coming"
           }
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-s1",
+      "title": "“oi”",
+      "kind": "sound",
+      "outcome": "You can read “oi” and say it.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u05-s1-e1",
+          "type": "soundCard",
+          "title": "oi",
+          "french": "moi",
+          "steps": [
+            "The two letters “oi” make one sound: “wa”.",
+            "You never hear an “o” or an “i” in it.",
+            "Start with small round lips, then open wide into “ah”.",
+            "So “trois” is “trwah”, and its s is silent."
+          ],
+          "audio": "assets/audio/a1/u01/part_moi.mp3"
+        },
+        {
+          "id": "a1-u05-s1-e2",
+          "type": "soundAlike",
+          "answer": "moi",
+          "options": [
+            {
+              "word": "moi",
+              "english": "me",
+              "french": "moi",
+              "audio": "assets/audio/a1/u01/part_moi.mp3"
+            },
+            {
+              "word": "mais",
+              "english": "but",
+              "french": "Mais",
+              "audio": "assets/audio/a1/u02/mais.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e3",
+          "type": "soundAlike",
+          "answer": "très",
+          "options": [
+            {
+              "word": "très",
+              "english": "very",
+              "french": "très",
+              "audio": "assets/audio/a1/u01/part_tres.mp3"
+            },
+            {
+              "word": "trois",
+              "english": "three",
+              "french": "Trois",
+              "audio": "assets/audio/a1/u02/trois.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e4",
+          "type": "soundAlike",
+          "answer": "froid",
+          "options": [
+            {
+              "word": "frais",
+              "english": "fresh",
+              "french": "C'est frais.",
+              "audio": "assets/audio/a1/u05/cest_frais.mp3"
+            },
+            {
+              "word": "froid",
+              "english": "cold",
+              "french": "C'est froid.",
+              "audio": "assets/audio/a1/u05/cest_froid.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "What do the letters “oi” sound like?",
+          "answer": "“wa”",
+          "options": [
+            "“wa”",
+            "“oh-ee”",
+            "“oy”, as in “boy”"
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e6",
+          "type": "soundAlike",
+          "answer": "trois",
+          "options": [
+            {
+              "word": "trois",
+              "english": "three",
+              "french": "Trois",
+              "audio": "assets/audio/a1/u02/trois.mp3"
+            },
+            {
+              "word": "très",
+              "english": "very",
+              "french": "très",
+              "audio": "assets/audio/a1/u01/part_tres.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e7",
+          "type": "soundAlike",
+          "answer": "lait",
+          "options": [
+            {
+              "word": "loi",
+              "english": "law",
+              "french": "Loi",
+              "audio": "assets/audio/a1/u05/loi.mp3"
+            },
+            {
+              "word": "lait",
+              "english": "milk",
+              "french": "lait",
+              "audio": "assets/audio/a1/u03/part_lait.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e8",
+          "type": "fillGap",
+          "prompt": "tr___s, quatre, cinq",
+          "answer": "oi",
+          "options": [
+            "ai",
+            "ou",
+            "oi"
+          ],
+          "itemId": "trois"
+        },
+        {
+          "id": "a1-u05-s1-e9",
+          "type": "multipleChoice",
+          "prompt": "Do you hear the s at the end of “trois”?",
+          "answer": "No, it is silent",
+          "options": [
+            "Yes, as an s",
+            "No, it is silent",
+            "Yes, as a z"
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e10",
+          "type": "fillGap",
+          "prompt": "Bons___r",
+          "answer": "oi",
+          "options": [
+            "oi",
+            "eu",
+            "ai"
+          ],
+          "itemId": "bonsoir"
+        },
+        {
+          "id": "a1-u05-s1-e11",
+          "type": "oddOneOut",
+          "options": [
+            "Trois",
+            "Toi",
+            "Mais"
+          ],
+          "answer": "Mais",
+          "why": "“Mais” has no “wa” sound."
+        },
+        {
+          "id": "a1-u05-s1-e12",
+          "type": "shadowing",
+          "french": "Trois",
+          "hint": "Can you hear the w?",
+          "audio": "assets/audio/a1/u02/trois.mp3"
+        },
+        {
+          "id": "a1-u05-s1-e13",
+          "type": "shadowing",
+          "french": "moi",
+          "hint": "Did your lips go from round to open?",
+          "audio": "assets/audio/a1/u01/part_moi.mp3"
+        },
+        {
+          "id": "a1-u05-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Moi, mais",
+          "hint": "Do your two words sound different?",
+          "audio": "assets/audio/a1/u05/moi_mais.mp3"
+        },
+        {
+          "id": "a1-u05-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Trois soirs",
+          "hint": "Did you say “wa” twice?",
+          "audio": "assets/audio/a1/u05/trois_soirs.mp3"
+        },
+        {
+          "id": "a1-u05-s1-e16",
+          "type": "dictation",
+          "answer": "C'est moi.",
+          "audio": "assets/audio/a1/u05/cest_moi.mp3"
+        },
+        {
+          "id": "a1-u05-s1-e17",
+          "type": "soundAlike",
+          "answer": "mais",
+          "options": [
+            {
+              "word": "moi",
+              "english": "me",
+              "french": "moi",
+              "audio": "assets/audio/a1/u01/part_moi.mp3"
+            },
+            {
+              "word": "mais",
+              "english": "but",
+              "french": "Mais",
+              "audio": "assets/audio/a1/u02/mais.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Toi et moi",
+          "hint": "Can you hear “wa” twice?",
+          "audio": "assets/audio/a1/u05/toi_et_moi.mp3"
         }
       ]
     },

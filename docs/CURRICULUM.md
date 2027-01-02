@@ -371,7 +371,7 @@ These run alongside the units and feed the review deck.
 | **Slang and informal French** | A2–B2 | ~150 expressions | Each card: slang, meaning, formal version, when it's OK to use | planned |
 | **Themed word packs** | A1–B2 | ~30 words each | Food, travel, work, tech, emotions, body and health, money | planned |
 | **False friends** | A2–B1 | ~40 pairs | *librairie* = bookshop, *actuellement* = currently | planned |
-| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | planned. Nasal vowels are worked out below: 2 of 5 stops are written |
+| **Pronunciation** | A1–A2 | ~10 short lessons | French "r", nasal vowels, silent letters, liaison, question intonation | 10 stops written: nasal *on* and *in*, and eight below. Nasal stops 3 to 5 are on hold |
 | **Conversation fillers** | A2–B1 | ~25 items | *euh, bon, du coup, en fait, bref, genre* | planned |
 | **Texting and registers** | A2–B1 | ~30 items | *mdr, slt, stp, jsp*; tu vs vous; formal emails | planned |
 | **French around the world** | B1–C2 | ~8 lessons | France, Canada, West and Central Africa: accents and local words | planned |
@@ -440,6 +440,23 @@ These run alongside the units and feed the review deck.
 - [A review of its effect on speaking](https://www.cambridge.org/core/product/E38D8F5CE65DC708137B0E95F97C6BC7/core-reader): speaking improves too, but less, and more when the sound is explained first. New words gain little, hence the card first and the warm-ups later.
 - The order, the lengths and the number of drills are our own judgement. Step 3.8, with a real beginner, should test them.
 
+### Eight more sound stops
+
+Added 2027-01-02, from the spelling-to-sound idea of a study guide (ideas only). Same shape as the nasal stops, placed before each unit's review. No French speaker has checked the pairs or clips.
+
+| Stop | Unit | Sound or spelling | Pairs to tell apart |
+|---|---|---|---|
+| Silent endings | A1 3 | the last consonant and e | *sénégalais / sénégalaise*, *petit / petite* |
+| *ou* and *u* | A1 4 | *ou*, *u*, and *où / ou* | *tout / tu*, *vous / vu*, *dessous / dessus* |
+| *oi* | A1 5 | "wa" | *moi / mais*, *trois / très*, *loi / lait* |
+| *é* and the quiet *e* | A1 6 | one or several | *le / les*, *je dis / j'ai dit* |
+| *r* | A1 7 | the French r | *riz / lit*, *roi / loi*, *pour / poule* |
+| *eu* | A1 8 | *eu* against *é* and *ou* | *deux / des*, *peu / pou* |
+| Linking words | A1 10 | liaison, silent and blocking *h* | *ils ont / ils sont*, *vous avez / vous savez* |
+| *ill* | A2 4 | the y sound, and *ville* | *fille / file*, *paille / paix*, *rail / raie* |
+
+Their source is `lessons/source/sounds/` in the project files. *français / française*, *vert / verte*, *roue / rue*, *ce / ces*, *de / des*, *deux / doux* and *bille / bile* were left out, because the recordings couldn't be told apart reliably.
+
 ### Top 1,000 words: packs
 
 | Pack | Words | Written | Audio |
@@ -507,4 +524,5 @@ Ideas from reels, apps, books and friends. When an idea is used, move it into a 
 | 2026-12-29 | C1 written: 320 items and 1944 exercises. No French speaker has checked them. It teaches a few familiar words on purpose, and says when not to use them. |
 | 2026-12-30 | C2 written: 240 items and 1458 exercises. No French speaker has checked them. The whole course, A1 to C2, now has its teaching lessons. |
 | 2026-12-30 | Sound stops 1 (*on*, Unit 1) and 2 (*in*, Unit 2) written: 18 drills each. *Mot / mon* and *fait / faim* were left out, because they don't fit the same short sentence. |
+| 2027-01-02 | Eight more sound stops (section 5). A1 Unit 8 has a sixth lesson, "More colours" (id `a1-u08-l6`, shown as Lesson 5): yellow, pink, grey, brown, purple, orange. Notes on *a / à* and *ou / où*. |
 | 2026-12-31 | 316 words and phrases of A1 split into parts for "Break it down". No French speaker has checked them. |

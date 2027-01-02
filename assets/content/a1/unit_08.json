@@ -2693,10 +2693,778 @@
       ]
     },
     {
+      "id": "a1-u08-l6",
+      "title": "More colours",
+      "topic": "Colours",
+      "outcome": "You can say the colour of the thing you want.",
+      "phaseSizes": [4, 9, 9, 12, 6, 3],
+      "items": [
+        {
+          "id": "jaune",
+          "type": "word",
+          "french": "Jaune",
+          "english": "Yellow",
+          "pronunciation": "zhohn",
+          "audio": "assets/audio/a1/u08/jaune.mp3",
+          "note": "It is the same for a masculine and a feminine word.",
+          "exampleFrench": "Un sac jaune.",
+          "exampleAudio": "assets/audio/a1/u08/un_sac_jaune.mp3",
+          "exampleEnglish": "A yellow bag."
+        },
+        {
+          "id": "rose",
+          "type": "word",
+          "french": "Rose",
+          "english": "Pink",
+          "pronunciation": "rohz",
+          "audio": "assets/audio/a1/u08/rose.mp3",
+          "note": "The same for both. Une rose is also a rose, the flower.",
+          "exampleFrench": "J'aime le sac rose.",
+          "exampleAudio": "assets/audio/a1/u08/jaime_le_sac_rose.mp3",
+          "exampleEnglish": "I like the pink bag."
+        },
+        {
+          "id": "gris",
+          "type": "word",
+          "french": "Gris",
+          "english": "Grey",
+          "pronunciation": "gree",
+          "audio": "assets/audio/a1/u08/gris.mp3",
+          "note": "The s is silent. With a feminine word, grise: there you hear a z.",
+          "exampleFrench": "Je cherche un téléphone gris.",
+          "exampleAudio": "assets/audio/a1/u08/je_cherche_un_telephone_gris.mp3",
+          "exampleEnglish": "I'm looking for a grey phone."
+        },
+        {
+          "id": "marron",
+          "type": "word",
+          "french": "Marron",
+          "english": "Brown",
+          "pronunciation": "ma-ROHN",
+          "syllables": [
+            {"letters": "ma", "guide": "ma", "french": "ma", "audio": "assets/audio/a1/u01/part_ma.mp3"},
+            {"letters": "rron", "guide": "ROHN", "french": "ron", "audio": "assets/audio/a1/u08/part_ron.mp3"}
+          ],
+          "audio": "assets/audio/a1/u08/marron.mp3",
+          "note": "It never changes. Un marron is also a chestnut.",
+          "exampleFrench": "Un sac marron.",
+          "exampleAudio": "assets/audio/a1/u08/un_sac_marron.mp3",
+          "exampleEnglish": "A brown bag."
+        },
+        {
+          "id": "violet",
+          "type": "word",
+          "french": "Violet",
+          "english": "Purple",
+          "pronunciation": "vyoh-LEH",
+          "syllables": [
+            {"letters": "vio", "guide": "vyoh", "french": "vio", "audio": "assets/audio/a1/u08/part_vio.mp3"},
+            {"letters": "le(t)", "guide": "LEH", "french": "lé", "audio": "assets/audio/a1/u08/part_le.mp3"}
+          ],
+          "audio": "assets/audio/a1/u08/violet.mp3",
+          "note": "The t is silent. With a feminine word, violette: there you hear it.",
+          "exampleFrench": "Je préfère le violet.",
+          "exampleAudio": "assets/audio/a1/u08/je_prefere_le_violet.mp3",
+          "exampleEnglish": "I prefer the purple one."
+        },
+        {
+          "id": "orange",
+          "type": "word",
+          "french": "Orange",
+          "english": "Orange",
+          "pronunciation": "oh-RAHNZH",
+          "syllables": [
+            {"letters": "o", "guide": "oh", "french": "eau", "audio": "assets/audio/a1/u08/part_eau.mp3"},
+            {"letters": "range", "guide": "RAHNZH", "french": "range", "audio": "assets/audio/a1/u07/part_range.mp3"}
+          ],
+          "audio": "assets/audio/a1/u08/orange.mp3",
+          "note": "The colour never changes. Une orange is the fruit.",
+          "exampleFrench": "Un téléphone orange.",
+          "exampleAudio": "assets/audio/a1/u08/un_telephone_orange.mp3",
+          "exampleEnglish": "An orange phone."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u08-l6-e1",
+          "type": "speedRound",
+          "pairs": {
+            "Rouge": "Red",
+            "Bleu": "Blue",
+            "Noir": "Black",
+            "Blanc": "White",
+            "Un sac": "A bag",
+            "Une couleur": "A colour"
+          }
+        },
+        {
+          "id": "a1-u08-l6-e2",
+          "type": "fillGap",
+          "prompt": "J'aime cette ___.",
+          "answer": "couleur",
+          "options": [
+            "sac",
+            "couleur",
+            "cadeau"
+          ],
+          "itemId": "une-couleur"
+        },
+        {
+          "id": "a1-u08-l6-e3",
+          "type": "listenAndChoose",
+          "prompt": "Which one does she want?",
+          "french": "Je voudrais le sac noir.",
+          "answer": "The black one",
+          "options": [
+            "The red one",
+            "The black one",
+            "The white one"
+          ],
+          "itemId": "noir",
+          "audio": "assets/audio/a1/u08/je_voudrais_le_sac_noir.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e4",
+          "type": "multipleChoice",
+          "prompt": "Take a guess: \"un sac rose\" is a bag of which colour?",
+          "answer": "Pink",
+          "options": [
+            "Pink",
+            "Red",
+            "Purple"
+          ],
+          "itemId": "rose"
+        },
+        {
+          "id": "a1-u08-l6-e5",
+          "type": "wordCard",
+          "itemId": "jaune"
+        },
+        {
+          "id": "a1-u08-l6-e6",
+          "type": "shadowing",
+          "french": "Jaune",
+          "itemId": "jaune",
+          "audio": "assets/audio/a1/u08/jaune.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e7",
+          "type": "wordCard",
+          "itemId": "rose"
+        },
+        {
+          "id": "a1-u08-l6-e8",
+          "type": "wordCard",
+          "itemId": "gris"
+        },
+        {
+          "id": "a1-u08-l6-e9",
+          "type": "shadowing",
+          "french": "Gris",
+          "itemId": "gris",
+          "audio": "assets/audio/a1/u08/gris.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e10",
+          "type": "wordCard",
+          "itemId": "marron"
+        },
+        {
+          "id": "a1-u08-l6-e11",
+          "type": "wordCard",
+          "itemId": "violet"
+        },
+        {
+          "id": "a1-u08-l6-e12",
+          "type": "shadowing",
+          "french": "Violet",
+          "itemId": "violet",
+          "audio": "assets/audio/a1/u08/violet.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e13",
+          "type": "wordCard",
+          "itemId": "orange"
+        },
+        {
+          "id": "a1-u08-l6-e14",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Jaune": "Yellow",
+            "Rose": "Pink",
+            "Gris": "Grey"
+          }
+        },
+        {
+          "id": "a1-u08-l6-e15",
+          "type": "listenAndChoose",
+          "prompt": "Which bag does he want?",
+          "french": "Je voudrais le sac jaune.",
+          "answer": "The yellow one",
+          "options": [
+            "The yellow one",
+            "The pink one",
+            "The grey one"
+          ],
+          "itemId": "jaune",
+          "audio": "assets/audio/a1/u08/je_voudrais_le_sac_jaune.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e16",
+          "type": "multipleChoice",
+          "prompt": "Which colour is a banana?",
+          "answer": "Jaune",
+          "options": [
+            "Gris",
+            "Jaune",
+            "Violet"
+          ],
+          "itemId": "jaune"
+        },
+        {
+          "id": "a1-u08-l6-e17",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Marron": "Brown",
+            "Violet": "Purple",
+            "Orange": "Orange (the colour)"
+          }
+        },
+        {
+          "id": "a1-u08-l6-e18",
+          "type": "listenAndChoose",
+          "prompt": "What colour is the phone?",
+          "french": "Le téléphone est gris.",
+          "answer": "Grey",
+          "options": [
+            "Brown",
+            "Yellow",
+            "Grey"
+          ],
+          "itemId": "gris",
+          "audio": "assets/audio/a1/u08/le_telephone_est_gris.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e19",
+          "type": "multipleChoice",
+          "prompt": "Which colour do you get from red and blue?",
+          "answer": "Violet",
+          "options": [
+            "Marron",
+            "Orange",
+            "Violet"
+          ],
+          "itemId": "violet"
+        },
+        {
+          "id": "a1-u08-l6-e20",
+          "type": "listenAndChoose",
+          "prompt": "Which one does she prefer?",
+          "french": "Je préfère le marron.",
+          "answer": "The brown one",
+          "options": [
+            "The brown one",
+            "The orange one",
+            "The pink one"
+          ],
+          "itemId": "marron",
+          "audio": "assets/audio/a1/u08/je_prefere_le_marron.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e21",
+          "type": "oddOneOut",
+          "options": [
+            "Sac",
+            "Orange",
+            "Téléphone",
+            "Cadeau"
+          ],
+          "answer": "Orange",
+          "why": "The others are things. Orange is a colour.",
+          "itemId": "orange"
+        },
+        {
+          "id": "a1-u08-l6-e22",
+          "type": "multipleChoice",
+          "prompt": "What do you get from red and yellow?",
+          "answer": "Orange",
+          "options": [
+            "Gris",
+            "Violet",
+            "Orange"
+          ],
+          "itemId": "orange"
+        },
+        {
+          "id": "a1-u08-l6-e23",
+          "type": "fillGap",
+          "prompt": "Un sac ___ (yellow)",
+          "answer": "jaune",
+          "options": [
+            "rose",
+            "gris",
+            "jaune"
+          ],
+          "itemId": "jaune"
+        },
+        {
+          "id": "a1-u08-l6-e24",
+          "type": "buildSentence",
+          "english": "I'm looking for a pink bag.",
+          "tiles": [
+            "cherche",
+            "rose",
+            "un",
+            "sac",
+            "je"
+          ],
+          "answer": "Je cherche un sac rose.",
+          "itemId": "rose"
+        },
+        {
+          "id": "a1-u08-l6-e25",
+          "type": "fixTheMistake",
+          "wrong": "Je voudrais le sac grise.",
+          "answer": "Je voudrais le sac gris.",
+          "options": [
+            "griss",
+            "gris",
+            "grises"
+          ],
+          "why": "Sac is masculine, so there is no extra e: gris.",
+          "itemId": "gris"
+        },
+        {
+          "id": "a1-u08-l6-e26",
+          "type": "buildSentence",
+          "english": "I like the brown bag.",
+          "tiles": [
+            "le",
+            "sac",
+            "marron",
+            "j'aime"
+          ],
+          "answer": "J'aime le sac marron.",
+          "itemId": "marron"
+        },
+        {
+          "id": "a1-u08-l6-e27",
+          "type": "fillGap",
+          "prompt": "Elle a une photo ___ . (purple)",
+          "answer": "violette",
+          "options": [
+            "violets",
+            "violet",
+            "violette"
+          ],
+          "itemId": "violet"
+        },
+        {
+          "id": "a1-u08-l6-e28",
+          "type": "translate",
+          "english": "An orange phone.",
+          "answer": "Un téléphone orange.",
+          "itemId": "orange"
+        },
+        {
+          "id": "a1-u08-l6-e29",
+          "type": "buildSentence",
+          "english": "This yellow bag costs ten euros.",
+          "tiles": [
+            "coûte",
+            "dix",
+            "euros",
+            "sac",
+            "jaune",
+            "ce"
+          ],
+          "answer": "Ce sac jaune coûte dix euros.",
+          "itemId": "jaune"
+        },
+        {
+          "id": "a1-u08-l6-e30",
+          "type": "fillGap",
+          "prompt": "Je préfère le sac ___ . (pink)",
+          "answer": "rose",
+          "options": [
+            "roses",
+            "rouge",
+            "rose"
+          ],
+          "itemId": "rose"
+        },
+        {
+          "id": "a1-u08-l6-e31",
+          "type": "translate",
+          "english": "It's a grey phone.",
+          "answer": "C'est un téléphone gris.",
+          "itemId": "gris"
+        },
+        {
+          "id": "a1-u08-l6-e32",
+          "type": "fixTheMistake",
+          "wrong": "Un sac marronne.",
+          "answer": "Un sac marron.",
+          "options": [
+            "marron",
+            "marrons",
+            "marronnes"
+          ],
+          "why": "Marron never changes.",
+          "itemId": "marron"
+        },
+        {
+          "id": "a1-u08-l6-e33",
+          "type": "translate",
+          "english": "I prefer purple.",
+          "answer": "Je préfère le violet.",
+          "itemId": "violet"
+        },
+        {
+          "id": "a1-u08-l6-e34",
+          "type": "buildSentence",
+          "english": "Do you have this bag in orange? (polite)",
+          "tiles": [
+            "en",
+            "ce",
+            "orange",
+            "sac",
+            "avez",
+            "vous"
+          ],
+          "answer": "Vous avez ce sac en orange ?",
+          "itemId": "orange"
+        },
+        {
+          "id": "a1-u08-l6-e35",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je voudrais le sac jaune.",
+          "itemId": "jaune",
+          "audio": "assets/audio/a1/u08/je_voudrais_le_sac_jaune.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e36",
+          "type": "sayIt",
+          "english": "I like pink.",
+          "answer": "J'aime le rose.",
+          "alsoCorrect": [
+            "J'aime bien le rose."
+          ],
+          "itemId": "rose"
+        },
+        {
+          "id": "a1-u08-l6-e37",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez ce sac en gris ?",
+          "itemId": "gris",
+          "audio": "assets/audio/a1/u08/vous_avez_ce_sac_en_gris.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e38",
+          "type": "sayIt",
+          "english": "A brown bag, please.",
+          "answer": "Un sac marron, s'il vous plaît.",
+          "alsoCorrect": [
+            "S'il vous plaît, un sac marron."
+          ],
+          "itemId": "marron"
+        },
+        {
+          "id": "a1-u08-l6-e39",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je préfère le sac violet.",
+          "itemId": "violet",
+          "audio": "assets/audio/a1/u08/je_prefere_le_sac_violet.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e40",
+          "type": "sayIt",
+          "english": "An orange bag.",
+          "answer": "Un sac orange.",
+          "itemId": "orange"
+        },
+        {
+          "id": "a1-u08-l6-e41",
+          "type": "dictation",
+          "answer": "Un sac jaune.",
+          "itemId": "jaune",
+          "audio": "assets/audio/a1/u08/un_sac_jaune.mp3"
+        },
+        {
+          "id": "a1-u08-l6-e42",
+          "type": "speedRound",
+          "pairs": {
+            "Jaune": "Yellow",
+            "Rose": "Pink",
+            "Gris": "Grey",
+            "Marron": "Brown",
+            "Violet": "Purple",
+            "Orange": "Orange (the colour)"
+          }
+        },
+        {
+          "id": "a1-u08-l6-e43",
+          "type": "multipleChoice",
+          "prompt": "\"Un sac gris\" is which bag?",
+          "answer": "The grey one",
+          "options": [
+            "The green one",
+            "The brown one",
+            "The grey one"
+          ],
+          "itemId": "gris"
+        }
+      ]
+    },
+    {
+      "id": "a1-u08-s1",
+      "title": "“eu”",
+      "kind": "sound",
+      "outcome": "You can tell “deux” from “des”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u08-s1-e1",
+          "type": "soundCard",
+          "title": "eu",
+          "french": "Deux",
+          "steps": [
+            "Say “é”, as in “les”, and keep your tongue exactly there.",
+            "Now round your lips, small, as for “o”.",
+            "That is the “eu” of “deux”. Your tongue is forward, your lips are round.",
+            "Before a sound at the end, as in “peur”, it opens up a little."
+          ],
+          "audio": "assets/audio/a1/u02/deux.mp3"
+        },
+        {
+          "id": "a1-u08-s1-e2",
+          "type": "soundAlike",
+          "answer": "deux",
+          "options": [
+            {
+              "word": "des",
+              "english": "some",
+              "french": "Des euros",
+              "audio": "assets/audio/a1/u08/des_euros.mp3"
+            },
+            {
+              "word": "deux",
+              "english": "two",
+              "french": "Deux euros",
+              "audio": "assets/audio/a1/u08/deux_euros.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e3",
+          "type": "soundAlike",
+          "answer": "peu",
+          "options": [
+            {
+              "word": "pou",
+              "english": "louse",
+              "french": "pou",
+              "audio": "assets/audio/a1/u07/part_pou.mp3"
+            },
+            {
+              "word": "peu",
+              "english": "little",
+              "french": "peu",
+              "audio": "assets/audio/a1/u03/part_peu.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e4",
+          "type": "soundAlike",
+          "answer": "des",
+          "options": [
+            {
+              "word": "deux",
+              "english": "two",
+              "french": "Deux euros",
+              "audio": "assets/audio/a1/u08/deux_euros.mp3"
+            },
+            {
+              "word": "des",
+              "english": "some",
+              "french": "Des euros",
+              "audio": "assets/audio/a1/u08/des_euros.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "How do you get from “é” to “eu”?",
+          "answer": "Keep your tongue and round your lips",
+          "options": [
+            "Pull your tongue back",
+            "Open your jaw wide",
+            "Keep your tongue and round your lips"
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e6",
+          "type": "soundAlike",
+          "answer": "peu",
+          "options": [
+            {
+              "word": "peu",
+              "english": "little",
+              "french": "peu",
+              "audio": "assets/audio/a1/u03/part_peu.mp3"
+            },
+            {
+              "word": "pou",
+              "english": "louse",
+              "french": "pou",
+              "audio": "assets/audio/a1/u07/part_pou.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e7",
+          "type": "soundAlike",
+          "answer": "deux",
+          "options": [
+            {
+              "word": "des",
+              "english": "some",
+              "french": "Des euros",
+              "audio": "assets/audio/a1/u08/des_euros.mp3"
+            },
+            {
+              "word": "deux",
+              "english": "two",
+              "french": "Deux euros",
+              "audio": "assets/audio/a1/u08/deux_euros.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e8",
+          "type": "fillGap",
+          "prompt": "d___x euros",
+          "answer": "eu",
+          "options": [
+            "ou",
+            "é",
+            "eu"
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e9",
+          "type": "fillGap",
+          "prompt": "Je v___x un thé.",
+          "answer": "eu",
+          "options": [
+            "é",
+            "eu",
+            "ou"
+          ],
+          "itemId": "je-veux"
+        },
+        {
+          "id": "a1-u08-s1-e10",
+          "type": "oddOneOut",
+          "options": [
+            "Deux",
+            "Je veux",
+            "Je peux",
+            "Des"
+          ],
+          "answer": "Des",
+          "why": "“Des” has the “é” sound. The others have “eu”."
+        },
+        {
+          "id": "a1-u08-s1-e11",
+          "type": "fillGap",
+          "prompt": "Tu p___x ?",
+          "answer": "eu",
+          "options": [
+            "eu",
+            "ou",
+            "oi"
+          ],
+          "itemId": "tu-peux"
+        },
+        {
+          "id": "a1-u08-s1-e12",
+          "type": "shadowing",
+          "french": "Deux",
+          "hint": "Are your lips round?",
+          "audio": "assets/audio/a1/u02/deux.mp3"
+        },
+        {
+          "id": "a1-u08-s1-e13",
+          "type": "shadowing",
+          "french": "Je veux",
+          "hint": "Is it “eu”, and not “oo”?",
+          "audio": "assets/audio/a1/u07/je_veux.mp3"
+        },
+        {
+          "id": "a1-u08-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Deux euros, des euros",
+          "hint": "Do your two lines sound different?",
+          "audio": "assets/audio/a1/u08/deux_euros_des_euros.mp3"
+        },
+        {
+          "id": "a1-u08-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un peu",
+          "hint": "Is your tongue forward?",
+          "audio": "assets/audio/a1/u03/un_peu.mp3"
+        },
+        {
+          "id": "a1-u08-s1-e16",
+          "type": "dictation",
+          "answer": "Deux euros",
+          "audio": "assets/audio/a1/u08/deux_euros.mp3"
+        },
+        {
+          "id": "a1-u08-s1-e17",
+          "type": "soundAlike",
+          "answer": "des",
+          "options": [
+            {
+              "word": "deux",
+              "english": "two",
+              "french": "Deux euros",
+              "audio": "assets/audio/a1/u08/deux_euros.mp3"
+            },
+            {
+              "word": "des",
+              "english": "some",
+              "french": "Des euros",
+              "audio": "assets/audio/a1/u08/des_euros.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Je peux payer deux euros.",
+          "hint": "Can you hear “eu” twice?",
+          "audio": "assets/audio/a1/u08/je_peux_payer_deux_euros.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u08-l5",
       "title": "A gift from Dakar",
       "outcome": "You can shop at a market from the first hello to paying.",
-      "phaseSizes": [11, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 5],
       "items": [],
       "exercises": [
         {
@@ -3224,6 +3992,26 @@
           "itemId": "et-avec-ca"
         },
         {
+          "id": "a1-u08-l5-c1",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Jaune": "Yellow",
+            "Rose": "Pink",
+            "Gris": "Grey"
+          }
+        },
+        {
+          "id": "a1-u08-l5-c2",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Marron": "Brown",
+            "Violet": "Purple",
+            "Orange": "Orange (the colour)"
+          }
+        },
+        {
           "id": "a1-u08-l5-e39",
           "type": "speedRound",
           "pairs": {
@@ -3298,6 +4086,18 @@
     {"french":"Je cherche un cadeau.","audio":"assets/audio/a1/u08/je_cherche_un_cadeau.mp3"},
     {"french":"Je voudrais ce sac bleu.","audio":"assets/audio/a1/u08/je_voudrais_ce_sac_bleu.mp3"},
     {"french":"Le magasin est ouvert ?","audio":"assets/audio/a1/u08/le_magasin_est_ouvert_2.mp3"},
-    {"french":"Je voudrais… Ça coûte…","audio":"assets/audio/a1/u08/je_voudrais_ca_coute.mp3"}
+    {"french":"Je voudrais… Ça coûte…","audio":"assets/audio/a1/u08/je_voudrais_ca_coute.mp3"},
+    {"french":"Sac","audio":"assets/audio/a1/u08/sac.mp3"},
+    {"french":"Téléphone","audio":"assets/audio/a1/u08/telephone.mp3"},
+    {"french":"Cadeau","audio":"assets/audio/a1/u08/cadeau.mp3"},
+    {"french":"Je cherche un sac rose.","audio":"assets/audio/a1/u08/je_cherche_un_sac_rose.mp3"},
+    {"french":"J'aime le sac marron.","audio":"assets/audio/a1/u08/jaime_le_sac_marron.mp3"},
+    {"french":"Ce sac jaune coûte dix euros.","audio":"assets/audio/a1/u08/ce_sac_jaune_coute_dix_euros.mp3"},
+    {"french":"C'est un téléphone gris.","audio":"assets/audio/a1/u08/cest_un_telephone_gris.mp3"},
+    {"french":"Vous avez ce sac en orange ?","audio":"assets/audio/a1/u08/vous_avez_ce_sac_en_orange.mp3"},
+    {"french":"J'aime le rose.","audio":"assets/audio/a1/u08/jaime_le_rose.mp3"},
+    {"french":"Un sac marron, s'il vous plaît.","audio":"assets/audio/a1/u08/un_sac_marron_sil_vous_plait.mp3"},
+    {"french":"Un sac orange.","audio":"assets/audio/a1/u08/un_sac_orange.mp3"},
+    {"french":"Des","audio":"assets/audio/a1/u08/des.mp3"}
   ]
 }

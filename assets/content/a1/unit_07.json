@@ -2699,6 +2699,245 @@
       ]
     },
     {
+      "id": "a1-u07-s1",
+      "title": "The French “r”",
+      "kind": "sound",
+      "outcome": "You can make the French “r” at the back of your mouth.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u07-s1-e1",
+          "type": "soundCard",
+          "title": "r",
+          "french": "Merci",
+          "steps": [
+            "The French r is made at the back of the mouth, not with the tip of the tongue.",
+            "Rest the tip behind your bottom teeth and leave it there.",
+            "Lift the back of your tongue as for a g, but let air slip through.",
+            "It is soft, like a very light gargle. Start with “gra”, then ease off the g."
+          ],
+          "audio": "assets/audio/a1/u01/merci.mp3"
+        },
+        {
+          "id": "a1-u07-s1-e2",
+          "type": "soundAlike",
+          "answer": "riz",
+          "options": [
+            {
+              "word": "lit",
+              "english": "bed",
+              "french": "C'est le lit.",
+              "audio": "assets/audio/a1/u07/cest_le_lit.mp3"
+            },
+            {
+              "word": "riz",
+              "english": "rice",
+              "french": "C'est le riz.",
+              "audio": "assets/audio/a1/u07/cest_le_riz.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e3",
+          "type": "soundAlike",
+          "answer": "loi",
+          "options": [
+            {
+              "word": "loi",
+              "english": "law",
+              "french": "Loi",
+              "audio": "assets/audio/a1/u05/loi.mp3"
+            },
+            {
+              "word": "roi",
+              "english": "king",
+              "french": "Roi",
+              "audio": "assets/audio/a1/u07/roi.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e4",
+          "type": "soundAlike",
+          "answer": "Marie",
+          "options": [
+            {
+              "word": "Mali",
+              "english": "a country",
+              "french": "Mali",
+              "audio": "assets/audio/a1/u07/mali.mp3"
+            },
+            {
+              "word": "Marie",
+              "english": "a woman’s name",
+              "french": "Marie",
+              "audio": "assets/audio/a1/u07/marie.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "Where is the French r made?",
+          "answer": "At the back of the mouth",
+          "options": [
+            "At the back of the mouth",
+            "With the tip of the tongue",
+            "With the lips"
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e6",
+          "type": "soundAlike",
+          "answer": "lit",
+          "options": [
+            {
+              "word": "lit",
+              "english": "bed",
+              "french": "C'est le lit.",
+              "audio": "assets/audio/a1/u07/cest_le_lit.mp3"
+            },
+            {
+              "word": "riz",
+              "english": "rice",
+              "french": "C'est le riz.",
+              "audio": "assets/audio/a1/u07/cest_le_riz.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e7",
+          "type": "soundAlike",
+          "answer": "pour",
+          "options": [
+            {
+              "word": "pour",
+              "english": "for",
+              "french": "pour",
+              "audio": "assets/audio/a1/u06/part_pour.mp3"
+            },
+            {
+              "word": "poule",
+              "english": "hen",
+              "french": "Poule",
+              "audio": "assets/audio/a1/u07/poule.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e8",
+          "type": "fillGap",
+          "prompt": "me___ci",
+          "answer": "r",
+          "options": [
+            "l",
+            "rr",
+            "r"
+          ],
+          "itemId": "merci"
+        },
+        {
+          "id": "a1-u07-s1-e9",
+          "type": "fillGap",
+          "prompt": "un c___oissant",
+          "answer": "r",
+          "options": [
+            "r",
+            "w",
+            "l"
+          ],
+          "itemId": "un-croissant"
+        },
+        {
+          "id": "a1-u07-s1-e10",
+          "type": "multipleChoice",
+          "prompt": "Where does the tip of your tongue stay for a French r?",
+          "answer": "Behind the bottom teeth",
+          "options": [
+            "Behind the bottom teeth",
+            "Behind the top teeth",
+            "Between the teeth"
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e11",
+          "type": "fillGap",
+          "prompt": "un ve___e",
+          "answer": "rr",
+          "options": [
+            "r",
+            "l",
+            "rr"
+          ],
+          "itemId": "un-verre"
+        },
+        {
+          "id": "a1-u07-s1-e12",
+          "type": "shadowing",
+          "french": "Merci",
+          "hint": "Did the tip of your tongue stay down?",
+          "audio": "assets/audio/a1/u01/merci.mp3"
+        },
+        {
+          "id": "a1-u07-s1-e13",
+          "type": "shadowing",
+          "french": "Très bien",
+          "hint": "Is the r soft, at the back?",
+          "audio": "assets/audio/a1/u01/tres_bien.mp3"
+        },
+        {
+          "id": "a1-u07-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Roi, loi",
+          "hint": "Do your two words sound different?",
+          "audio": "assets/audio/a1/u07/roi_loi.mp3"
+        },
+        {
+          "id": "a1-u07-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Du riz, du pain",
+          "hint": "Does your r come from the back?",
+          "audio": "assets/audio/a1/u07/du_riz_du_pain.mp3"
+        },
+        {
+          "id": "a1-u07-s1-e16",
+          "type": "dictation",
+          "answer": "C'est le riz.",
+          "audio": "assets/audio/a1/u07/cest_le_riz.mp3"
+        },
+        {
+          "id": "a1-u07-s1-e17",
+          "type": "soundAlike",
+          "answer": "roi",
+          "options": [
+            {
+              "word": "roi",
+              "english": "king",
+              "french": "Roi",
+              "audio": "assets/audio/a1/u07/roi.mp3"
+            },
+            {
+              "word": "loi",
+              "english": "law",
+              "french": "Loi",
+              "audio": "assets/audio/a1/u05/loi.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Un croissant, merci.",
+          "hint": "Can you hear both your r sounds?",
+          "audio": "assets/audio/a1/u07/un_croissant_merci.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u07-l5",
       "title": "Lunch in Abidjan",
       "outcome": "You can have a whole meal at a restaurant in French.",
