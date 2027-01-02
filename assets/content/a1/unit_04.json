@@ -2688,7 +2688,7 @@
         {
           "id": "a1-u04-s1-e2",
           "type": "soundAlike",
-          "answer": "tu",
+          "answer": "tout",
           "options": [
             {
               "word": "tout",
@@ -2707,38 +2707,38 @@
         {
           "id": "a1-u04-s1-e3",
           "type": "soundAlike",
-          "answer": "roue",
+          "answer": "vu",
           "options": [
             {
-              "word": "rue",
-              "english": "street",
-              "french": "C'est la rue.",
-              "audio": "assets/audio/a1/u04/cest_la_rue.mp3"
+              "word": "vu",
+              "english": "seen",
+              "french": "Vu",
+              "audio": "assets/audio/a1/u04/vu.mp3"
             },
             {
-              "word": "roue",
-              "english": "wheel",
-              "french": "C'est la roue.",
-              "audio": "assets/audio/a1/u04/cest_la_roue.mp3"
+              "word": "vous",
+              "english": "you",
+              "french": "vous",
+              "audio": "assets/audio/a1/u01/part_vous.mp3"
             }
           ]
         },
         {
           "id": "a1-u04-s1-e4",
           "type": "soundAlike",
-          "answer": "vu",
+          "answer": "dessous",
           "options": [
             {
-              "word": "vous",
-              "english": "you",
-              "french": "vous",
-              "audio": "assets/audio/a1/u01/part_vous.mp3"
+              "word": "dessous",
+              "english": "underneath",
+              "french": "C'est dessous.",
+              "audio": "assets/audio/a1/u04/cest_dessous.mp3"
             },
             {
-              "word": "vu",
-              "english": "seen",
-              "french": "Vu",
-              "audio": "assets/audio/a1/u04/vu.mp3"
+              "word": "dessus",
+              "english": "on top",
+              "french": "C'est dessus.",
+              "audio": "assets/audio/a1/u04/cest_dessus.mp3"
             }
           ]
         },
@@ -2756,7 +2756,7 @@
         {
           "id": "a1-u04-s1-e6",
           "type": "soundAlike",
-          "answer": "tout",
+          "answer": "tu",
           "options": [
             {
               "word": "tout",
@@ -2876,19 +2876,19 @@
         {
           "id": "a1-u04-s1-e17",
           "type": "soundAlike",
-          "answer": "rue",
+          "answer": "dessous",
           "options": [
             {
-              "word": "rue",
-              "english": "street",
-              "french": "C'est la rue.",
-              "audio": "assets/audio/a1/u04/cest_la_rue.mp3"
+              "word": "dessus",
+              "english": "on top",
+              "french": "C'est dessus.",
+              "audio": "assets/audio/a1/u04/cest_dessus.mp3"
             },
             {
-              "word": "roue",
-              "english": "wheel",
-              "french": "C'est la roue.",
-              "audio": "assets/audio/a1/u04/cest_la_roue.mp3"
+              "word": "dessous",
+              "english": "underneath",
+              "french": "C'est dessous.",
+              "audio": "assets/audio/a1/u04/cest_dessous.mp3"
             }
           ]
         },
