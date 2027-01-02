@@ -2547,6 +2547,243 @@
       ]
     },
     {
+      "id": "a2-u04-s1",
+      "title": "“ill”",
+      "kind": "sound",
+      "outcome": "You can tell “fille” from “file”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a2-u04-s1-e1",
+          "type": "soundCard",
+          "title": "ill",
+          "french": "Une fille",
+          "steps": [
+            "After a vowel, “il” and “ill” sound like the “y” of “yes”: “travail”, “oreille”.",
+            "In “fille” you hear “ee” and then the y: “fee-y”. No l at all.",
+            "A few everyday words keep the l: “ville”, “mille” and “village”.",
+            "Keep the tip of your tongue down, so no l slips in."
+          ],
+          "audio": "assets/audio/a1/u04/une_fille.mp3"
+        },
+        {
+          "id": "a2-u04-s1-e2",
+          "type": "soundAlike",
+          "answer": "fille",
+          "options": [
+            {
+              "word": "file",
+              "english": "queue",
+              "french": "C'est la file.",
+              "audio": "assets/audio/a2/u04/cest_la_file.mp3"
+            },
+            {
+              "word": "fille",
+              "english": "girl, daughter",
+              "french": "C'est la fille.",
+              "audio": "assets/audio/a2/u04/cest_la_fille.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e3",
+          "type": "soundAlike",
+          "answer": "bile",
+          "options": [
+            {
+              "word": "bile",
+              "english": "bile",
+              "french": "Bile",
+              "audio": "assets/audio/a2/u04/bile.mp3"
+            },
+            {
+              "word": "bille",
+              "english": "marble",
+              "french": "Bille",
+              "audio": "assets/audio/a2/u04/bille.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e4",
+          "type": "soundAlike",
+          "answer": "paille",
+          "options": [
+            {
+              "word": "paille",
+              "english": "straw",
+              "french": "C'est la paille.",
+              "audio": "assets/audio/a2/u04/cest_la_paille.mp3"
+            },
+            {
+              "word": "paix",
+              "english": "peace",
+              "french": "C'est la paix.",
+              "audio": "assets/audio/a2/u04/cest_la_paix.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "How does the end of “fille” sound?",
+          "answer": "Like the y of “yes”",
+          "options": [
+            "It is silent",
+            "Like a clear l",
+            "Like the y of “yes”"
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e6",
+          "type": "soundAlike",
+          "answer": "file",
+          "options": [
+            {
+              "word": "file",
+              "english": "queue",
+              "french": "C'est la file.",
+              "audio": "assets/audio/a2/u04/cest_la_file.mp3"
+            },
+            {
+              "word": "fille",
+              "english": "girl, daughter",
+              "french": "C'est la fille.",
+              "audio": "assets/audio/a2/u04/cest_la_fille.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e7",
+          "type": "soundAlike",
+          "answer": "rail",
+          "options": [
+            {
+              "word": "rail",
+              "english": "rail",
+              "french": "Rail",
+              "audio": "assets/audio/a2/u04/rail.mp3"
+            },
+            {
+              "word": "raie",
+              "english": "stripe",
+              "french": "raie",
+              "audio": "assets/audio/a1/u10/part_raie.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e8",
+          "type": "oddOneOut",
+          "options": [
+            "La fille",
+            "La famille",
+            "Le travail",
+            "La ville"
+          ],
+          "answer": "La ville",
+          "why": "“Ville” keeps its l. The others end with the y sound."
+        },
+        {
+          "id": "a2-u04-s1-e9",
+          "type": "fillGap",
+          "prompt": "Mon trava___",
+          "answer": "il",
+          "options": [
+            "le",
+            "i",
+            "il"
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e10",
+          "type": "multipleChoice",
+          "prompt": "In which word do you hear an l?",
+          "answer": "Mille",
+          "options": [
+            "Famille",
+            "Fille",
+            "Mille"
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e11",
+          "type": "fillGap",
+          "prompt": "Une f___ et un fils",
+          "answer": "ille",
+          "options": [
+            "ile",
+            "ille",
+            "ie"
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e12",
+          "type": "shadowing",
+          "french": "La famille",
+          "hint": "Did it end on a y, with no l?",
+          "audio": "assets/audio/a2/u04/la_famille.mp3"
+        },
+        {
+          "id": "a2-u04-s1-e13",
+          "type": "shadowing",
+          "french": "La ville",
+          "hint": "Did you say the l this time?",
+          "audio": "assets/audio/a2/u04/la_ville.mp3"
+        },
+        {
+          "id": "a2-u04-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "La fille, la file",
+          "hint": "Do your two words sound different?",
+          "audio": "assets/audio/a2/u04/la_fille_la_file.mp3"
+        },
+        {
+          "id": "a2-u04-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Mon travail",
+          "hint": "Did it end like “eye”?",
+          "audio": "assets/audio/a2/u04/mon_travail.mp3"
+        },
+        {
+          "id": "a2-u04-s1-e16",
+          "type": "dictation",
+          "answer": "C'est la fille.",
+          "audio": "assets/audio/a2/u04/cest_la_fille.mp3"
+        },
+        {
+          "id": "a2-u04-s1-e17",
+          "type": "soundAlike",
+          "answer": "fille",
+          "options": [
+            {
+              "word": "file",
+              "english": "queue",
+              "french": "C'est la file.",
+              "audio": "assets/audio/a2/u04/cest_la_file.mp3"
+            },
+            {
+              "word": "fille",
+              "english": "girl, daughter",
+              "french": "C'est la fille.",
+              "audio": "assets/audio/a2/u04/cest_la_fille.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u04-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ma fille travaille en ville.",
+          "hint": "Two y sounds and one l?",
+          "audio": "assets/audio/a2/u04/ma_fille_travaille_en_ville.mp3"
+        }
+      ]
+    },
+    {
       "id": "a2-u04-l5",
       "title": "A visit to the doctor",
       "outcome": "You can tell a doctor what is wrong, and follow the advice.",
@@ -3138,6 +3375,9 @@
     {"french":"La tête","audio":"assets/audio/a2/u04/la_tete.mp3"},
     {"french":"Au secours ! Appelez un médecin !","audio":"assets/audio/a2/u04/au_secours_appelez_un_medecin.mp3"},
     {"french":"Tu parles trop fort.","audio":"assets/audio/a2/u04/tu_parles_trop_fort.mp3"},
-    {"french":"J'ai mal… depuis… Je me sens…","audio":"assets/audio/a2/u04/jai_mal_depuis_je_me_sens.mp3"}
+    {"french":"J'ai mal… depuis… Je me sens…","audio":"assets/audio/a2/u04/jai_mal_depuis_je_me_sens.mp3"},
+    {"french":"La fille","audio":"assets/audio/a2/u04/la_fille.mp3"},
+    {"french":"La famille","audio":"assets/audio/a2/u04/la_famille.mp3"},
+    {"french":"La ville","audio":"assets/audio/a2/u04/la_ville.mp3"}
   ]
 }
