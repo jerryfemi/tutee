@@ -2550,9 +2550,95 @@
       "id": "a2-u10-l5",
       "title": "A friend needs advice",
       "outcome": "You can talk about work and studies, and give a friend good advice.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u10-l5-g1",
+          "type": "ruleCard",
+          "title": "Giving advice",
+          "question": "Which is the softest way to say “sleep more”?",
+          "note": "You already know “Il faut.”",
+          "answer": "Tu devrais dormir plus.",
+          "options": [
+            "Il faut dormir plus.",
+            "Tu devrais dormir plus.",
+            "Dors plus !"
+          ],
+          "points": [
+            {
+              "word": "il faut",
+              "rule": "means it is needed. il ne faut pas means don't",
+              "french": "Il faut travailler pour réussir.",
+              "english": "You have to work to succeed.",
+              "highlight": "Il faut"
+            },
+            {
+              "word": "tu devrais",
+              "rule": "means you should. It is gentler",
+              "french": "Tu devrais dormir plus.",
+              "english": "You should sleep more.",
+              "highlight": "devrais"
+            },
+            {
+              "word": "ne… plus",
+              "rule": "means no longer",
+              "french": "Je ne travaille plus ici.",
+              "english": "I don't work here any more.",
+              "highlight": "plus"
+            }
+          ],
+          "drills": [
+            "a2-u10-l5-g2",
+            "a2-u10-l5-g3",
+            "a2-u10-l5-g4",
+            "a2-u10-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u10-l5-g2",
+          "type": "fillGap",
+          "prompt": "Vous ___ voir un médecin.",
+          "answer": "devriez",
+          "options": [
+            "devrais",
+            "devez de",
+            "devriez"
+          ]
+        },
+        {
+          "id": "a2-u10-l5-g3",
+          "type": "fillGap",
+          "prompt": "Il faut ___ avant l'examen.",
+          "answer": "manger",
+          "options": [
+            "manger",
+            "mangez",
+            "mange"
+          ]
+        },
+        {
+          "id": "a2-u10-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "How do you say “I no longer work on Sundays”?",
+          "answer": "Je ne travaille plus le dimanche.",
+          "options": [
+            "Je travaille ne plus le dimanche.",
+            "Je ne travaille plus le dimanche.",
+            "Je ne plus travaille le dimanche."
+          ]
+        },
+        {
+          "id": "a2-u10-l5-g5",
+          "type": "fillGap",
+          "prompt": "Il ___ faut pas fumer ici.",
+          "answer": "ne",
+          "options": [
+            "non",
+            "n'est",
+            "ne"
+          ]
+        },
         {
           "id": "a2-u10-l5-e1",
           "type": "speedRound",
