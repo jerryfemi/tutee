@@ -2566,9 +2566,94 @@
       "id": "b1-u02-l5",
       "title": "Town or countryside?",
       "outcome": "You can hold a friendly argument, with reasons and examples.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u02-l5-g1",
+          "type": "ruleCard",
+          "title": "Giving a reason",
+          "question": "The rain made you late. How do you say “because of the rain”?",
+          "note": "You already know “Grâce à toi.”",
+          "answer": "à cause de la pluie",
+          "options": [
+            "grâce à la pluie",
+            "à cause de la pluie",
+            "parce que la pluie"
+          ],
+          "points": [
+            {
+              "word": "à cause de",
+              "rule": "is before a thing that did harm, grâce à one that helped",
+              "french": "J'ai réussi grâce à toi.",
+              "english": "I succeeded thanks to you.",
+              "highlight": "grâce à"
+            },
+            {
+              "word": "puisque",
+              "rule": "gives a reason you both already know",
+              "french": "Puisque tu es là, aide-moi !",
+              "english": "Since you're here, help me!",
+              "highlight": "Puisque"
+            },
+            {
+              "word": "par contre",
+              "rule": "sets a second point against the first",
+              "french": "Il est gentil. Par contre, il parle trop.",
+              "english": "He's kind. On the other hand, he talks too much.",
+              "highlight": "Par contre"
+            }
+          ],
+          "drills": [
+            "b1-u02-l5-g2",
+            "b1-u02-l5-g3",
+            "b1-u02-l5-g4",
+            "b1-u02-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u02-l5-g2",
+          "type": "fillGap",
+          "prompt": "___ mon frère, j'ai trouvé du travail.",
+          "answer": "Grâce à",
+          "options": [
+            "Grâce à",
+            "À cause de"
+          ]
+        },
+        {
+          "id": "b1-u02-l5-g3",
+          "type": "fillGap",
+          "prompt": "On est en retard ___ la pluie.",
+          "answer": "à cause de",
+          "options": [
+            "à cause de",
+            "parce que",
+            "puisque"
+          ]
+        },
+        {
+          "id": "b1-u02-l5-g4",
+          "type": "fillGap",
+          "prompt": "Je sors ___ il pleut.",
+          "answer": "même s'",
+          "options": [
+            "malgré",
+            "même s'",
+            "à cause d'"
+          ]
+        },
+        {
+          "id": "b1-u02-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "How do you say “I think you're wrong”?",
+          "answer": "Je crois que tu as tort.",
+          "options": [
+            "Je crois tu as tort.",
+            "Je crois que tu es tort.",
+            "Je crois que tu as tort."
+          ]
+        },
         {
           "id": "b1-u02-l5-e1",
           "type": "speedRound",
