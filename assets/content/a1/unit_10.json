@@ -2709,9 +2709,96 @@
       "id": "a1-u10-l5",
       "title": "Saturday night in Paris",
       "outcome": "You can make a plan with a friend and talk about yourself in French.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u10-l5-g1",
+          "type": "ruleCard",
+          "title": "Savoir or pouvoir?",
+          "question": "You learned to swim as a child. Which is “I can swim”?",
+          "note": "You already know “Je peux payer ici ?”",
+          "answer": "Je sais nager.",
+          "options": [
+            "Je peux nager.",
+            "Je sais nager.",
+            "Je sais nage."
+          ],
+          "points": [
+            {
+              "word": "savoir",
+              "rule": "is knowing how to do something",
+              "french": "Je sais nager.",
+              "english": "I can swim.",
+              "highlight": "sais"
+            },
+            {
+              "word": "pouvoir",
+              "rule": "is being able or allowed to, here and now",
+              "french": "Désolé, je ne peux pas, je travaille.",
+              "english": "Sorry, I can't, I'm working.",
+              "highlight": "peux"
+            },
+            {
+              "word": "verb + verb",
+              "rule": "the second keeps its dictionary form",
+              "french": "J'aime lire le soir.",
+              "english": "I like reading in the evening.",
+              "highlight": "lire"
+            }
+          ],
+          "drills": [
+            "a1-u10-l5-g2",
+            "a1-u10-l5-g3",
+            "a1-u10-l5-g4",
+            "a1-u10-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u10-l5-g2",
+          "type": "fillGap",
+          "prompt": "Tu ___ danser ?",
+          "answer": "sais",
+          "options": [
+            "peux",
+            "sait",
+            "sais"
+          ]
+        },
+        {
+          "id": "a1-u10-l5-g3",
+          "type": "fillGap",
+          "prompt": "Désolé, je travaille : je ne ___ pas venir.",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "sais",
+            "peut"
+          ]
+        },
+        {
+          "id": "a1-u10-l5-g4",
+          "type": "fillGap",
+          "prompt": "J'aime ___ de la guitare.",
+          "answer": "jouer",
+          "options": [
+            "joue",
+            "jouer",
+            "joues"
+          ]
+        },
+        {
+          "id": "a1-u10-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Nous aimons voyageons.",
+          "answer": "Nous aimons voyager.",
+          "options": [
+            "voyager",
+            "voyage",
+            "voyagez"
+          ],
+          "why": "After aimer, the second verb keeps its dictionary form."
+        },
         {
           "id": "a1-u10-l5-e1",
           "type": "speedRound",
