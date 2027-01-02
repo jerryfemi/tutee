@@ -45,6 +45,7 @@ Every exercise in the app is one of these types. The `id` is the name used in th
 
 | id | Drill | What it trains | Example | Status |
 |---|---|---|---|---|
+| `ruleCard` | **Rule card**: a guess, then the rule in plain words with an example for each part. Never scored | Grammar | *tu* goes before a verb, *toi* after *avec* | built |
 | `fillGap` | **Fill the gap**: type or pick the missing word | Form + meaning | *___ tu t'appelles ?* → *Comment* | model |
 | `buildSentence` | **Build it**: tap word tiles into the right order | Word order | *habites / où / tu / ?* → *Où tu habites ?* | model |
 | `registerSort` | **Casual to formal**: sort versions of the same sentence | Register (tu/vous, spoken/written) | *Tu habites où ?* / *Où est-ce que tu habites ?* / *Où habites-tu ?* | model |
@@ -117,6 +118,47 @@ A unit is about **5 lessons + a role-play + a check**, roughly 1–1.5 hours of 
 | Lesson 5 | Review and games: `chatFill`, `guessGame`, `detective`, plus due review cards |
 | Role-play | Live scene with Pompon using only what the unit taught |
 | Unit check | ~15 mixed questions; pass to unlock the next unit, otherwise targeted practice |
+
+### Grammar review
+
+Grammar is taught inside the topic units. A review lesson starts with the unit's one grammar point, so it is also seen on its own: a guess, a `ruleCard`, then 4 drills that can show the rule again. Done for A1 to B1.
+
+- Rules are in plain words, not grammar terms, and short enough to read on a phone.
+- Every rule example is a line that already has a recording.
+- The drills use only words taught by then.
+
+| Unit | Grammar point |
+|---|---|
+| A1 1 | Tu or toi? |
+| A1 2 | Être or avoir? |
+| A1 3 | Man or woman? |
+| A1 4 | Il est or c'est? |
+| A1 5 | Saying what you will do |
+| A1 6 | Verbs in -er, and saying “not” |
+| A1 7 | A, the or some? |
+| A1 8 | Where the describing word goes |
+| A1 9 | Three ways to ask |
+| A1 10 | Savoir or pouvoir? |
+| A2 1 | Saying what you did |
+| A2 2 | Which verbs take être? |
+| A2 3 | The little word before the verb |
+| A2 4 | Au, à la or aux? |
+| A2 5 | Pendant or depuis? |
+| A2 6 | Comparing |
+| A2 7 | How things used to be |
+| A2 8 | Le, la, les or lui? |
+| A2 9 | What will happen |
+| A2 10 | Giving advice |
+| B1 1 | The scene or the event? |
+| B1 2 | Giving a reason |
+| B1 3 | Passing on what someone said |
+| B1 4 | When “que” changes the verb |
+| B1 5 | Saying how |
+| B1 6 | Three kinds of “if” |
+| B1 7 | Before and after |
+| B1 8 | Going to and coming from |
+| B1 9 | Qui, que, où or dont? |
+| B1 10 | In spite of it |
 
 At the end of each level: a **practice exam** in the style of DELF/DALF and a **checkpoint talk** with Pompon.
 
