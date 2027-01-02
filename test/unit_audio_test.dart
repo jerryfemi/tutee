@@ -94,7 +94,7 @@ void main() {
     connection = _Connection(Connection.wifi);
   });
 
-  /// The course with A2 recorded or not. Nothing else after A1 is changed.
+  /// The course with A2 recorded or not, and no level after it.
   Future<Syllabus> syllabusWith({required bool a2Recorded}) async {
     final syllabus = await fileContent().loadSyllabus();
     return syllabus.copyWith(
@@ -104,9 +104,11 @@ void main() {
             units: [
               for (final unit in level.units)
                 unit.copyWith(
-                  isRecorded: level.level == CefrLevel.a2
-                      ? a2Recorded
-                      : unit.isRecorded,
+                  isRecorded: switch (level.level) {
+                    CefrLevel.a1 => unit.isRecorded,
+                    CefrLevel.a2 => a2Recorded,
+                    _ => false,
+                  },
                 ),
             ],
           ),
