@@ -370,6 +370,8 @@ Proves the lesson format before writing 50 more units in it.
   - **Recorded:** both stops have Pompon's voice (5.2). *Still to do: a French speaker listens to every pair.* If *bon* and *beau* sound alike in the clip, the drill teaches the wrong thing.
   - **Telling the learner which sound they said** needs more than Azure. For French it [gives scores without naming the sounds](https://learn.microsoft.com/en-ca/azure/ai-services/speech-service/how-to-pronunciation-assessment). Test a second candidate beside it in 5.4: [wav2vec2-french-phonemizer](https://huggingface.co/Cnam-LMSSC/wav2vec2-french-phonemizer), free (MIT), which writes down the sounds it hears, nasal vowels included. *Its published results are on French speech in general, not on learners, and it would run on our own server, which costs something.*
   - **The test for both:** the pairs said well and said wrong, by several people, West African accents included. Suggested pass mark: a good take is called wrong at most 1 time in 20. Until one passes, the learner judges by ear.
+- [ ] **5.7e More sound stops.** Eight stops: silent endings, *ou/u*, *oi*, *é*, *r*, *eu*, linking words and *ill* (CURRICULUM.md, section 5). *Done when: they can be played and a French speaker has checked their pairs and recordings.*
+  - **Built and recorded.** *Still to do: a French speaker listens to every pair.*
 - [ ] **5.7c Break it down.** A new word can be opened part by part: hear *mer*, hear *ci*, then the whole word, then say it. Extra, with no score. *Done when: every part has a recording in Pompon's new voice, and a French speaker has checked the splits, tips and clips.*
   - **Built:** the button under a new word, the page (`features/lesson/break_down/`), one tip for each part (`syllable_tip.dart`), and the parts of 316 words and phrases in A1. How to write them is in CURRICULUM.md, section 7.
   - **Recorded:** all 308 parts, in Pompon's voice. *Still to do: a French speaker checks the splits, tips and clips.*
@@ -634,3 +636,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2027-01-02 | B1 is recorded in Pompon's voice (1,670 clips) and is no longer marked "Soon" |
 | 2027-01-02 | Lip-sync (5.3): the sounds of every recording are timed by a French speech model, and consonants follow the shape of the vowel beside them |
 | 2027-01-02 | Grammar reviews (5.7d): the rule card, and one grammar point at the start of each review lesson from A1 to B1 |
+| 2027-01-02 | Step 5.7e: eight more sound stops, a colours lesson in A1 Unit 8, and notes on *a / à* and *ou / où* |
