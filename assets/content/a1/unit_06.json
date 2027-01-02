@@ -2741,9 +2741,96 @@
       "id": "a1-u06-l5",
       "title": "Your new flatmate",
       "outcome": "You can compare your days and find time together.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u06-l5-g1",
+          "type": "ruleCard",
+          "title": "Verbs in -er, and saying “not”",
+          "question": "How do you say “I don't work”?",
+          "note": "You already know “Je travaille.”",
+          "answer": "Je ne travaille pas.",
+          "options": [
+            "Je travaille non.",
+            "Je ne travaille pas.",
+            "Je pas travaille."
+          ],
+          "points": [
+            {
+              "word": "-e, -es, -e",
+              "rule": "are the endings for je, tu and il or elle. You don't hear them apart",
+              "french": "Je travaille avec Marc.",
+              "english": "I work with Marc.",
+              "highlight": "travaille"
+            },
+            {
+              "word": "-ons, -ez, -ent",
+              "rule": "are for nous, vous and ils or elles. The -ent is silent",
+              "french": "Nous mangeons à midi.",
+              "english": "We eat at noon.",
+              "highlight": "mangeons"
+            },
+            {
+              "word": "ne… pas",
+              "rule": "goes round the verb to say “not”",
+              "french": "Je ne travaille pas le dimanche.",
+              "english": "I don't work on Sundays.",
+              "highlight": "ne travaille pas"
+            }
+          ],
+          "drills": [
+            "a1-u06-l5-g2",
+            "a1-u06-l5-g3",
+            "a1-u06-l5-g4",
+            "a1-u06-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u06-l5-g2",
+          "type": "fillGap",
+          "prompt": "Vous ___ la radio ?",
+          "answer": "écoutez",
+          "options": [
+            "écoutes",
+            "écoutent",
+            "écoutez"
+          ]
+        },
+        {
+          "id": "a1-u06-l5-g3",
+          "type": "fillGap",
+          "prompt": "Elles ___ ici.",
+          "answer": "habitent",
+          "options": [
+            "habitent",
+            "habite",
+            "habites"
+          ]
+        },
+        {
+          "id": "a1-u06-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "Say that you never watch football.",
+          "answer": "Je ne regarde jamais le foot.",
+          "options": [
+            "Je regarde ne jamais le foot.",
+            "Je ne regarde jamais le foot.",
+            "Je ne regarde jamais pas le foot."
+          ]
+        },
+        {
+          "id": "a1-u06-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Tu mange à midi ?",
+          "answer": "Tu manges à midi ?",
+          "options": [
+            "manges",
+            "mange",
+            "mangez"
+          ],
+          "why": "With tu, the verb ends in -es."
+        },
         {
           "id": "a1-u06-l5-e1",
           "type": "speedRound",
