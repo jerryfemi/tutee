@@ -2589,9 +2589,88 @@
       "id": "b1-u01-l5",
       "title": "You won't believe it",
       "outcome": "You can tell a whole story, from the scene to the ending.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u01-l5-g1",
+          "type": "ruleCard",
+          "title": "The scene or the event?",
+          "question": "Someone shouted while it was raining. Which verb sets the scene?",
+          "note": "You already know “Il pleuvait et la rue était vide.”",
+          "answer": "Il pleuvait",
+          "options": [
+            "Il a plu",
+            "Il pleuvait",
+            "Il pleut"
+          ],
+          "points": [
+            {
+              "word": "imparfait",
+              "rule": "paints the scene: what was going on",
+              "french": "Pendant que je dormais, il a neigé.",
+              "english": "While I was sleeping, it snowed.",
+              "highlight": "dormais"
+            },
+            {
+              "word": "passé composé",
+              "rule": "is the event that happens in it",
+              "french": "Soudain, la porte s'est ouverte.",
+              "english": "Suddenly, the door opened.",
+              "highlight": "s'est ouverte"
+            }
+          ],
+          "drills": [
+            "b1-u01-l5-g2",
+            "b1-u01-l5-g3",
+            "b1-u01-l5-g4",
+            "b1-u01-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u01-l5-g2",
+          "type": "fillGap",
+          "prompt": "Je dormais quand quelqu'un ___ à la porte.",
+          "answer": "a sonné",
+          "options": [
+            "sonnait",
+            "sonne",
+            "a sonné"
+          ]
+        },
+        {
+          "id": "b1-u01-l5-g3",
+          "type": "fillGap",
+          "prompt": "Il ___ et la rue était vide.",
+          "answer": "pleuvait",
+          "options": [
+            "pleuvait",
+            "a plu soudain",
+            "pleut"
+          ]
+        },
+        {
+          "id": "b1-u01-l5-g4",
+          "type": "fillGap",
+          "prompt": "J'étais en train de ___.",
+          "answer": "cuisiner",
+          "options": [
+            "cuisinais",
+            "cuisiner",
+            "cuisiné"
+          ]
+        },
+        {
+          "id": "b1-u01-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "Which sentence is the scene, not the event?",
+          "answer": "Le bébé pleurait.",
+          "options": [
+            "Quelqu'un a sonné.",
+            "Elle a crié.",
+            "Le bébé pleurait."
+          ]
+        },
         {
           "id": "b1-u01-l5-e1",
           "type": "speedRound",
