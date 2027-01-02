@@ -41,11 +41,13 @@ class PracticeBook {
       if (progress.completedLessonIds.contains(lesson.id)) lesson,
   ];
 
-  /// Word and sound cards are for meeting something, so they stay out.
+  /// Word, sound and rule cards are for meeting something, so they stay out.
   List<PracticeDrill> _drillsOf(Iterable<Lesson> lessons) => [
     for (final lesson in lessons)
       for (final exercise in lesson.exercises)
-        if (exercise is! WordCardExercise && exercise is! SoundCardExercise)
+        if (exercise is! WordCardExercise &&
+            exercise is! SoundCardExercise &&
+            exercise is! RuleCardExercise)
           _labels.label(exercise),
   ];
 
