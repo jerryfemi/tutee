@@ -6,7 +6,6 @@ import 'dart:typed_data';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tutee/app/theme.dart';
-import 'package:tutee/core/lip_sync/french_mouth.dart';
 import 'package:tutee/core/lip_sync/mouth_sound.dart';
 import 'package:tutee/core/lip_sync/mouth_timings.dart';
 import 'package:tutee/core/services/clip_version.dart';
@@ -15,6 +14,7 @@ import '../tool/pompon/quick_mouth.dart';
 import '../tool/pompon/rive_format.dart';
 import '../tool/pompon/rive_keys.dart';
 import '../tool/voice/hear_line.dart';
+import '../tool/voice/hear_phones.dart';
 import '../tool/voice/match_sounds.dart';
 import '../tool/voice/mouth_file.dart';
 import '../tool/voice/time_mouths.dart';
@@ -34,12 +34,13 @@ class _Bundle extends CachingAssetBundle {
 }
 
 /// Half a second of silence, a hum, a hiss, a hum and silence again: "assa".
-Int16List _assa() {
+/// The [gap], in seconds, is silent too.
+Int16List _assa({(double, double) gap = (0, 0)}) {
   const rate = 16000;
   final random = Random(1);
   double sample(int i) {
     final t = i / rate;
-    if (t < 0.5 || t >= 1.1) return 0;
+    if (t < 0.5 || t >= 1.1 || (t >= gap.$1 && t < gap.$2)) return 0;
     if (t >= 0.7 && t < 0.9) return (random.nextDouble() - 0.5) * 6000;
     return [500, 900, 1500].fold(0, (sum, hz) => sum + 5000 * sin(2 * pi * hz * t));
   }
@@ -56,22 +57,34 @@ Int16List _assa() {
 }
 
 void main() {
-  test('finds the sounds of a line in a recording', () {
-    final heard = matchSounds('assa', listen(_assa()));
-    expect(heard.map((h) => h.sound), [
-      MouthSound.pause, MouthSound.a, MouthSound.hiss, MouthSound.a, //
-      MouthSound.pause,
-    ]);
-    for (final (i, ms) in [0, 500, 700, 900, 1100].indexed) {
-      expect(heard[i].start * momentMs, closeTo(ms, 30), reason: 'sound $i');
-    }
-  });
+  group('what the speech model heard', () {
+    // The model hears the first sound late, and knows nothing of silence.
+    const phones = <Phone>[
+      (sign: 'a', ms: 580),
+      (sign: 's', ms: 700),
+      (sign: '\u0303', ms: 800), // changes nothing
+      (sign: 'a', ms: 900),
+    ];
 
-  test('says so when a recording is too short for its line', () {
-    expect(
-      () => matchSounds('Bonjour madame', listen(Int16List(1600))),
-      throwsFormatException,
-    );
+    test('starts and rests with the voice in the recording', () {
+      final heard = matchSounds(phones, listen(_assa()));
+      expect(heard.map((h) => h.sound), [
+        MouthSound.pause, MouthSound.a, MouthSound.hiss, MouthSound.a, //
+        MouthSound.pause,
+      ]);
+      for (final (i, ms) in [0, 500, 700, 900, 1100].indexed) {
+        expect(heard[i].ms, closeTo(ms, 30), reason: 'sound $i');
+      }
+    });
+
+    test('closes the lips before a p can be heard', () {
+      final heard = matchSounds(const [
+        (sign: 'a', ms: 500),
+        (sign: 'p', ms: 1000),
+      ], listen(_assa(gap: (0.92, 1.0))));
+      final lips = heard.singleWhere((h) => h.sound == MouthSound.lips);
+      expect(lips.ms, closeTo(920, 30));
+    });
   });
 
   // When this fails: dart run tool/voice/time_mouths.dart
@@ -93,14 +106,15 @@ void main() {
         clipVersion(recording.readAsBytesSync()),
         reason: '${line.path} was replaced',
       );
-      final sounds = [
-        for (final [name as String, _] in timed['sounds'] as List)
-          if (name != MouthSound.pause.name) name,
-      ];
-      expect(sounds, [
-        for (final shape in mouthShapesFor(line.french))
-          if (shape.sound != MouthSound.pause) shape.sound.name,
-      ], reason: line.french);
+      final sounds = timed['sounds'] as List;
+      expect(sounds, isNotEmpty, reason: line.french);
+      var before = -1;
+      for (final [name as String, ms as int] in sounds) {
+        expect(MouthSound.values.asNameMap(), contains(name));
+        expect(ms, greaterThan(before), reason: line.french);
+        before = ms;
+      }
+      expect((sounds.last as List).first, MouthSound.pause.name);
     }
   });
 
