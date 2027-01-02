@@ -107,6 +107,19 @@ void _everyLesson(Lesson lesson, {required Set<String> taught}) {
     expect(drills.map((e) => e.id).toSet(), hasLength(drills.length));
   });
 
+  test('a rule card comes before the drills that show it again', () {
+    for (final (i, e) in drills.indexed) {
+      if (e is! RuleCardExercise) continue;
+      final after = {for (final d in drills.skip(i + 1)) d.id};
+      expect(after, containsAll(e.drills), reason: e.id);
+      expect(e.drills, isNotEmpty, reason: e.id);
+      expect(e.points, isNotEmpty, reason: e.id);
+      for (final point in e.points) {
+        expect(point.french, contains(point.highlight ?? ''), reason: e.id);
+      }
+    }
+  });
+
   test('every drill can be answered', () {
     for (final e in drills) {
       switch (e) {
@@ -120,6 +133,9 @@ void _everyLesson(Lesson lesson, {required Set<String> taught}) {
             hasLength(1),
             reason: e.id,
           );
+        case RuleCardExercise(:final options, :final answer):
+          expect(options.toSet(), hasLength(options.length), reason: e.id);
+          expect(options, contains(answer), reason: e.id);
         case SoundAlikeExercise(:final options, :final answer):
           final words = {for (final o in options) o.word};
           expect(words, hasLength(options.length), reason: e.id);
