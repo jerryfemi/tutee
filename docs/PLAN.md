@@ -425,6 +425,10 @@ Proves the lesson format before writing 50 more units in it.
 - [ ] **7.1 Connect to Gemini Live** with the token: always-on mic, interruptions. Test on web first, where microphone streaming is least predictable.
 - [ ] **7.2 Live session screen.** Orb states from the real conversation, live caption, transcript, call controls.
 - [ ] **7.3 "Help me say it"**, reconnecting, and the time-limit warning.
+  - **The daily goal and the call limit are separate,** decided 2027-01-01. Call minutes count towards the daily goal, like lessons and stories. Reaching the goal never stops or interrupts a call. Only the call limit ends one (6.4).
+  - **Goal reached during a call:** a small "Daily goal done" tick appears, with no sound, and Pompon carries on. The goal celebration shows after the call.
+  - **Call time running out:** Pompon starts wrapping up about a minute before the end, then says goodbye.
+  - **Example:** 18 of 20 goal minutes done, then a 10-minute call. The goal is reached 2 minutes in, the day ends at 28 of 20, and 10 of the 20 call minutes are left.
 - [ ] **7.4 Gentle corrections.** Pompon corrects the one or two things that matter most and keeps the conversation going; mistakes go to the review deck. *Words and grammar first. Test how well he hears accents before he comments on them.*
   - **Personality:** quick, cheeky and a little sharp. He reacts straight away, repeats the exact slip and makes one short joke about it, then helps.
   - **The line he never crosses:** he teases the answer, never the person. No swearing, no insults, nothing about accent, country or intelligence. If the learner sounds upset, the jokes stop.
@@ -621,3 +625,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2027-01-01 | Review cards ask before they tell: say the word, then pick its meaning (4.4). "Show answer" is gone |
 | 2027-01-01 | The phone's own speech recognition is the default speech check (5.4) for free and Premium learners. Azure scoring is only a suggested later extra. Nothing built |
 | 2027-01-01 | A test build with every recorded unit and lesson open: "Run workflow" with `unlock_all` ticked, on Android APK or iOS IPA. Normal builds are unchanged |
+| 2027-01-01 | Live calls and the daily goal: call minutes count towards the goal, and only the call limit ends a call (7.3). Decided with Oyindamola. Nothing built |
