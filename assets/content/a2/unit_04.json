@@ -2589,38 +2589,38 @@
         {
           "id": "a2-u04-s1-e3",
           "type": "soundAlike",
-          "answer": "bile",
+          "answer": "paix",
           "options": [
             {
-              "word": "bile",
-              "english": "bile",
-              "french": "Bile",
-              "audio": "assets/audio/a2/u04/bile.mp3"
+              "word": "paix",
+              "english": "peace",
+              "french": "C'est la paix.",
+              "audio": "assets/audio/a2/u04/cest_la_paix.mp3"
             },
             {
-              "word": "bille",
-              "english": "marble",
-              "french": "Bille",
-              "audio": "assets/audio/a2/u04/bille.mp3"
+              "word": "paille",
+              "english": "straw",
+              "french": "C'est la paille.",
+              "audio": "assets/audio/a2/u04/cest_la_paille.mp3"
             }
           ]
         },
         {
           "id": "a2-u04-s1-e4",
           "type": "soundAlike",
-          "answer": "paille",
+          "answer": "rail",
           "options": [
             {
-              "word": "paille",
-              "english": "straw",
-              "french": "C'est la paille.",
-              "audio": "assets/audio/a2/u04/cest_la_paille.mp3"
+              "word": "rail",
+              "english": "rail",
+              "french": "Rail",
+              "audio": "assets/audio/a2/u04/rail.mp3"
             },
             {
-              "word": "paix",
-              "english": "peace",
-              "french": "C'est la paix.",
-              "audio": "assets/audio/a2/u04/cest_la_paix.mp3"
+              "word": "raie",
+              "english": "stripe",
+              "french": "raie",
+              "audio": "assets/audio/a1/u10/part_raie.mp3"
             }
           ]
         },
@@ -2657,7 +2657,7 @@
         {
           "id": "a2-u04-s1-e7",
           "type": "soundAlike",
-          "answer": "rail",
+          "answer": "raie",
           "options": [
             {
               "word": "rail",
