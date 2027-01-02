@@ -2706,6 +2706,242 @@
       ]
     },
     {
+      "id": "a1-u10-s1",
+      "title": "Linking words",
+      "kind": "sound",
+      "outcome": "You can hear “ils ont” and “ils sont”.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u10-s1-e1",
+          "type": "soundCard",
+          "title": "‿",
+          "french": "Vous avez",
+          "steps": [
+            "A silent consonant at the end of a word can wake up before a vowel.",
+            "“vous” ends silently, but “vous avez” is said “voo-za-vay”.",
+            "The linked s sounds like z. A real s at the start of a word stays s.",
+            "A silent h lets words link, as in “les hôtels”. A few words block it: “les héros” has no z."
+          ],
+          "audio": "assets/audio/a1/u02/vous_avez.mp3"
+        },
+        {
+          "id": "a1-u10-s1-e2",
+          "type": "soundAlike",
+          "answer": "ils ont",
+          "options": [
+            {
+              "word": "ils sont",
+              "english": "they are",
+              "french": "Ils sont",
+              "audio": "assets/audio/a1/u01/ils_sont.mp3"
+            },
+            {
+              "word": "ils ont",
+              "english": "they have",
+              "french": "Ils ont",
+              "audio": "assets/audio/a1/u02/ils_ont.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e3",
+          "type": "soundAlike",
+          "answer": "ils aiment",
+          "options": [
+            {
+              "word": "ils s'aiment",
+              "english": "they love each other",
+              "french": "Ils s'aiment",
+              "audio": "assets/audio/a1/u10/ils_saiment.mp3"
+            },
+            {
+              "word": "ils aiment",
+              "english": "they like",
+              "french": "Ils aiment",
+              "audio": "assets/audio/a1/u10/ils_aiment.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e4",
+          "type": "soundAlike",
+          "answer": "vous savez",
+          "options": [
+            {
+              "word": "vous avez",
+              "english": "you have",
+              "french": "Vous avez",
+              "audio": "assets/audio/a1/u02/vous_avez.mp3"
+            },
+            {
+              "word": "vous savez",
+              "english": "you know",
+              "french": "Vous savez",
+              "audio": "assets/audio/a1/u10/vous_savez.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "How is the s of “vous avez” said?",
+          "answer": "As a z, joined to “avez”",
+          "options": [
+            "As a z, joined to “avez”",
+            "Not at all",
+            "As an s"
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e6",
+          "type": "soundAlike",
+          "answer": "ils sont",
+          "options": [
+            {
+              "word": "ils sont",
+              "english": "they are",
+              "french": "Ils sont",
+              "audio": "assets/audio/a1/u01/ils_sont.mp3"
+            },
+            {
+              "word": "ils ont",
+              "english": "they have",
+              "french": "Ils ont",
+              "audio": "assets/audio/a1/u02/ils_ont.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e7",
+          "type": "soundAlike",
+          "answer": "deux heures",
+          "options": [
+            {
+              "word": "deux sœurs",
+              "english": "two sisters",
+              "french": "Deux sœurs",
+              "audio": "assets/audio/a1/u10/deux_soeurs.mp3"
+            },
+            {
+              "word": "deux heures",
+              "english": "two o’clock",
+              "french": "Deux heures",
+              "audio": "assets/audio/a1/u10/deux_heures.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e8",
+          "type": "multipleChoice",
+          "prompt": "Which one has a z sound in the middle?",
+          "answer": "Ils ont",
+          "options": [
+            "Ils ont",
+            "Les héros",
+            "Ils sont"
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e9",
+          "type": "multipleChoice",
+          "prompt": "How is “les héros” said?",
+          "answer": "With no z: lay ay-roh",
+          "options": [
+            "With a z: lay zay-roh",
+            "With no z: lay ay-roh",
+            "With an h: lay hay-roh"
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e10",
+          "type": "multipleChoice",
+          "prompt": "Which one links into the next word?",
+          "answer": "Les hôtels",
+          "options": [
+            "Les films",
+            "Les héros",
+            "Les hôtels"
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e11",
+          "type": "fillGap",
+          "prompt": "Vous ___ une minute ?",
+          "answer": "avez",
+          "options": [
+            "savez",
+            "avez",
+            "êtes"
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e12",
+          "type": "shadowing",
+          "french": "Ils ont",
+          "hint": "Is there a z in the middle?",
+          "audio": "assets/audio/a1/u02/ils_ont.mp3"
+        },
+        {
+          "id": "a1-u10-s1-e13",
+          "type": "shadowing",
+          "french": "Ils sont",
+          "hint": "Is it a sharp s?",
+          "audio": "assets/audio/a1/u01/ils_sont.mp3"
+        },
+        {
+          "id": "a1-u10-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vous avez, vous savez",
+          "hint": "z first, then s?",
+          "audio": "assets/audio/a1/u10/vous_avez_vous_savez.mp3"
+        },
+        {
+          "id": "a1-u10-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Les amis, les hôtels",
+          "hint": "Did both link with a z?",
+          "audio": "assets/audio/a1/u10/les_amis_les_hotels.mp3"
+        },
+        {
+          "id": "a1-u10-s1-e16",
+          "type": "dictation",
+          "answer": "Vous avez",
+          "audio": "assets/audio/a1/u02/vous_avez.mp3"
+        },
+        {
+          "id": "a1-u10-s1-e17",
+          "type": "soundAlike",
+          "answer": "ils ont",
+          "options": [
+            {
+              "word": "ils ont",
+              "english": "they have",
+              "french": "Ils ont",
+              "audio": "assets/audio/a1/u02/ils_ont.mp3"
+            },
+            {
+              "word": "ils sont",
+              "english": "they are",
+              "french": "Ils sont",
+              "audio": "assets/audio/a1/u01/ils_sont.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u10-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Ils ont deux heures.",
+          "hint": "Did “ils ont” link?",
+          "audio": "assets/audio/a1/u10/ils_ont_deux_heures.mp3"
+        }
+      ]
+    },
+    {
       "id": "a1-u10-l5",
       "title": "Saturday night in Paris",
       "outcome": "You can make a plan with a friend and talk about yourself in French.",
