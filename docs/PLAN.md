@@ -352,6 +352,7 @@ Proves the lesson format before writing 50 more units in it.
   - **Still to do:** the same as for A1 in 5.6c.
 - [ ] **5.6e B1.** In the order of CURRICULUM.md.
   - **Written:** every teaching unit. A French speaker must check them.
+  - **Recorded:** all ten units, in Pompon's voice (2027-01-02). Oyindamola listened to the clips.
   - **Still to do:** the same as for A1 in 5.6c.
 - [ ] **5.6f B2.** In the order of CURRICULUM.md.
   - **Written:** every teaching unit. A French speaker must check them.
@@ -626,3 +627,4 @@ Open `/dev/components` (e.g. `http://localhost:<port>/#/dev/components`) to see 
 | 2027-01-01 | The phone's own speech recognition is the default speech check (5.4) for free and Premium learners. Azure scoring is only a suggested later extra. Nothing built |
 | 2027-01-01 | A test build with every recorded unit and lesson open: "Run workflow" with `unlock_all` ticked, on Android APK or iOS IPA. Normal builds are unchanged |
 | 2027-01-01 | Live calls and the daily goal: call minutes count towards the goal, and only the call limit ends a call (7.3). Decided with Oyindamola. Nothing built |
+| 2027-01-02 | B1 is recorded in Pompon's voice (1,670 clips) and is no longer marked "Soon" |
