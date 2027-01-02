@@ -6,6 +6,7 @@
 // also those that have a file, unless one of these is given:
 //
 //   --missing       only the lines without a file
+//   --no-mouths     leaves Pompon's mouth times for time_mouths.dart
 //   --only=<names>  only these files, such as --only=tu.mp3,merci.mp3
 //   --rounds=<n>    how often a line may be tried, 4 when left out
 //   --seed=<n>      other takes than last time, for lines that went wrong
@@ -90,7 +91,7 @@ Future<void> main(List<String> args) async {
       final take = File('${work.path}/$i.wav');
       if (take.existsSync()) await saveMp3(await take.readAsBytes(), line.path);
     }
-    await saveMouths(lines);
+    if (!args.contains('--no-mouths')) await saveMouths(lines);
     final doubtful = report.where((take) => (take['wrong'] as List).isNotEmpty);
     stdout.writeln('${doubtful.length} of ${lines.length} to look at:');
     for (final take in doubtful) {
