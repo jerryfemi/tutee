@@ -56,7 +56,7 @@
             {"letters": "d'où", "guide": "DOO", "french": "d'où", "audio": "assets/audio/a1/u03/part_dou.mp3"}
           ],
           "audio": "assets/audio/a1/u03/tu_es_dou.mp3",
-          "note": "Word for word: you are from where? The polite one is Vous êtes d'où ?",
+          "note": "Word for word: you are from where? The polite one is Vous êtes d'où ? Où, with an accent, is “where”. Ou, without one, is “or”. They sound the same.",
           "exampleFrench": "Salut ! Tu es d'où ?",
           "exampleAudio": "assets/audio/a1/u03/salut_tu_es_dou.mp3",
           "exampleEnglish": "Hi! Where are you from?"
@@ -2691,6 +2691,242 @@
             "Parlez lentement, s'il vous plaît": "Speak slowly, please",
             "Le français": "French (the language)"
           }
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-s1",
+      "title": "Silent endings",
+      "kind": "sound",
+      "outcome": "You can hear when the last letter wakes up.",
+      "phaseSizes": [7, 4, 4, 3],
+      "items": [],
+      "exercises": [
+        {
+          "id": "a1-u03-s1-e1",
+          "type": "soundCard",
+          "title": "e",
+          "french": "Français",
+          "steps": [
+            "A consonant at the end of a word is usually silent: “français” stops at “say”.",
+            "So is an s that makes a word plural, and the e at the very end.",
+            "Add an e and the consonant before it wakes up: “française” ends in a z sound.",
+            "c, r, f and l are often said all the same, as in “avec”."
+          ],
+          "audio": "assets/audio/a1/u03/francais.mp3"
+        },
+        {
+          "id": "a1-u03-s1-e2",
+          "type": "soundAlike",
+          "answer": "français",
+          "options": [
+            {
+              "word": "français",
+              "english": "French (a man)",
+              "french": "Camille est français.",
+              "audio": "assets/audio/a1/u03/camille_est_francais.mp3"
+            },
+            {
+              "word": "française",
+              "english": "French (a woman)",
+              "french": "Camille est française.",
+              "audio": "assets/audio/a1/u03/camille_est_francaise.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e3",
+          "type": "soundAlike",
+          "answer": "sénégalaise",
+          "options": [
+            {
+              "word": "sénégalais",
+              "english": "Senegalese (a man)",
+              "french": "Camille est sénégalais.",
+              "audio": "assets/audio/a1/u03/camille_est_senegalais.mp3"
+            },
+            {
+              "word": "sénégalaise",
+              "english": "Senegalese (a woman)",
+              "french": "Camille est sénégalaise.",
+              "audio": "assets/audio/a1/u03/camille_est_senegalaise.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e4",
+          "type": "soundAlike",
+          "answer": "vert",
+          "options": [
+            {
+              "word": "verte",
+              "english": "green, with a feminine word",
+              "french": "Verte",
+              "audio": "assets/audio/a1/u03/verte.mp3"
+            },
+            {
+              "word": "vert",
+              "english": "green",
+              "french": "Vert",
+              "audio": "assets/audio/a1/u03/vert.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "Why does “française” end in a z sound?",
+          "answer": "The e after the s wakes it up",
+          "options": [
+            "The e after the s wakes it up",
+            "The a changes it",
+            "Every s sounds like z"
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e6",
+          "type": "soundAlike",
+          "answer": "française",
+          "options": [
+            {
+              "word": "français",
+              "english": "French (a man)",
+              "french": "Camille est français.",
+              "audio": "assets/audio/a1/u03/camille_est_francais.mp3"
+            },
+            {
+              "word": "française",
+              "english": "French (a woman)",
+              "french": "Camille est française.",
+              "audio": "assets/audio/a1/u03/camille_est_francaise.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e7",
+          "type": "soundAlike",
+          "answer": "petite",
+          "options": [
+            {
+              "word": "petit",
+              "english": "small",
+              "french": "Petit",
+              "audio": "assets/audio/a1/u03/petit.mp3"
+            },
+            {
+              "word": "petite",
+              "english": "small, with a feminine word",
+              "french": "Petite",
+              "audio": "assets/audio/a1/u03/petite.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e8",
+          "type": "fillGap",
+          "prompt": "Elle est françai___.",
+          "answer": "se",
+          "options": [
+            "t",
+            "s",
+            "se"
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e9",
+          "type": "oddOneOut",
+          "options": [
+            "Salut",
+            "Beaucoup",
+            "Avec"
+          ],
+          "answer": "Avec",
+          "why": "The c of “avec” is said. In the others the last letter is silent."
+        },
+        {
+          "id": "a1-u03-s1-e10",
+          "type": "fillGap",
+          "prompt": "Il est sénégalai___.",
+          "answer": "s",
+          "options": [
+            "se",
+            "s",
+            "z"
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e11",
+          "type": "multipleChoice",
+          "prompt": "Which letter do you not hear in “salut”?",
+          "answer": "The t",
+          "options": [
+            "The u",
+            "The l",
+            "The t"
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e12",
+          "type": "shadowing",
+          "french": "Camille est français.",
+          "hint": "Does yours end on “say”, with no s?",
+          "audio": "assets/audio/a1/u03/camille_est_francais.mp3"
+        },
+        {
+          "id": "a1-u03-s1-e13",
+          "type": "shadowing",
+          "french": "Camille est française.",
+          "hint": "Can you hear your z?",
+          "audio": "assets/audio/a1/u03/camille_est_francaise.mp3"
+        },
+        {
+          "id": "a1-u03-s1-e14",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Vert, verte",
+          "hint": "Do you only hear the t the second time?",
+          "audio": "assets/audio/a1/u03/vert_verte.mp3"
+        },
+        {
+          "id": "a1-u03-s1-e15",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Salut, beaucoup",
+          "hint": "Did both stop before the last letter?",
+          "audio": "assets/audio/a1/u03/salut_beaucoup.mp3"
+        },
+        {
+          "id": "a1-u03-s1-e16",
+          "type": "dictation",
+          "answer": "Camille est française.",
+          "audio": "assets/audio/a1/u03/camille_est_francaise.mp3"
+        },
+        {
+          "id": "a1-u03-s1-e17",
+          "type": "soundAlike",
+          "answer": "sénégalais",
+          "options": [
+            {
+              "word": "sénégalais",
+              "english": "Senegalese (a man)",
+              "french": "Camille est sénégalais.",
+              "audio": "assets/audio/a1/u03/camille_est_senegalais.mp3"
+            },
+            {
+              "word": "sénégalaise",
+              "english": "Senegalese (a woman)",
+              "french": "Camille est sénégalaise.",
+              "audio": "assets/audio/a1/u03/camille_est_senegalaise.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-e18",
+          "type": "repeatAfterMe",
+          "prompt": "Listen, then say it.",
+          "answer": "Il est français. Elle est française.",
+          "hint": "Do your two endings differ?",
+          "audio": "assets/audio/a1/u03/il_est_francais_elle_est_francaise.mp3"
         }
       ]
     },
