@@ -2668,9 +2668,87 @@
       "id": "a1-u04-l5",
       "title": "The family photo",
       "outcome": "You can show a photo and talk about everyone in it.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u04-l5-g1",
+          "type": "ruleCard",
+          "title": "Il est or c'est?",
+          "question": "How do you say “He is my brother”?",
+          "note": "You already know “C'est un homme.”",
+          "answer": "C'est mon frère.",
+          "options": [
+            "Il est mon frère.",
+            "C'est mon frère.",
+            "Est mon frère."
+          ],
+          "points": [
+            {
+              "word": "c'est",
+              "rule": "comes before mon, ma, un, une or a name",
+              "french": "Voici mon frère.",
+              "english": "This is my brother.",
+              "highlight": "mon"
+            },
+            {
+              "word": "il est",
+              "rule": "or elle est comes before a describing word on its own",
+              "french": "Elle est sympa !",
+              "english": "She's nice!",
+              "highlight": "Elle est"
+            }
+          ],
+          "drills": [
+            "a1-u04-l5-g2",
+            "a1-u04-l5-g3",
+            "a1-u04-l5-g4",
+            "a1-u04-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u04-l5-g2",
+          "type": "fillGap",
+          "prompt": "___ un ami.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Il est"
+          ]
+        },
+        {
+          "id": "a1-u04-l5-g3",
+          "type": "fillGap",
+          "prompt": "___ très gentil.",
+          "answer": "Il est",
+          "options": [
+            "C'est",
+            "Il est"
+          ]
+        },
+        {
+          "id": "a1-u04-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "You show a photo of your mother. What do you say?",
+          "answer": "C'est ma mère.",
+          "options": [
+            "Elle est ma mère.",
+            "C'est ma mère.",
+            "C'est mon mère."
+          ]
+        },
+        {
+          "id": "a1-u04-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Ma mère est très grand.",
+          "answer": "Ma mère est très grande.",
+          "options": [
+            "grande",
+            "grand",
+            "grands"
+          ],
+          "why": "A describing word takes an e for a feminine word such as mère."
+        },
         {
           "id": "a1-u04-l5-e1",
           "type": "speedRound",
