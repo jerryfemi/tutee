@@ -2655,9 +2655,94 @@
       "id": "a1-u09-l5",
       "title": "Lost in Montréal",
       "outcome": "You can find your way to a friend's home and describe it.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u09-l5-g1",
+          "type": "ruleCard",
+          "title": "Three ways to ask",
+          "question": "Which of these asks “Is there a bank?”",
+          "note": "You already know “Il y a un grand jardin.”",
+          "answer": "Est-ce qu'il y a une banque ?",
+          "options": [
+            "Il y a est une banque ?",
+            "Est-ce qu'il y a une banque ?",
+            "Est il y a une banque ?"
+          ],
+          "points": [
+            {
+              "word": "voice",
+              "rule": "alone can ask: say the sentence and let it rise",
+              "french": "C'est près d'ici ?",
+              "english": "Is it near here?"
+            },
+            {
+              "word": "est-ce que",
+              "rule": "goes in front of a sentence to make it a question",
+              "french": "Est-ce qu'il y a une banque ici ?",
+              "english": "Is there a bank here?",
+              "highlight": "Est-ce qu'"
+            },
+            {
+              "word": "où",
+              "rule": "and other question words ask for one thing",
+              "french": "Où est mon sac ?",
+              "english": "Where is my bag?",
+              "highlight": "Où"
+            }
+          ],
+          "drills": [
+            "a1-u09-l5-g2",
+            "a1-u09-l5-g3",
+            "a1-u09-l5-g4",
+            "a1-u09-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u09-l5-g2",
+          "type": "multipleChoice",
+          "prompt": "Turn “Vous tournez à gauche.” into a question.",
+          "answer": "Est-ce que vous tournez à gauche ?",
+          "options": [
+            "Vous est-ce que tournez à gauche ?",
+            "Est-ce vous que tournez à gauche ?",
+            "Est-ce que vous tournez à gauche ?"
+          ]
+        },
+        {
+          "id": "a1-u09-l5-g3",
+          "type": "fillGap",
+          "prompt": "___ est la gare ?",
+          "answer": "Où",
+          "options": [
+            "Où",
+            "Est-ce que",
+            "Quand"
+          ]
+        },
+        {
+          "id": "a1-u09-l5-g4",
+          "type": "fillGap",
+          "prompt": "La clé est ___ la porte.",
+          "answer": "sur",
+          "options": [
+            "dans",
+            "sur",
+            "sous"
+          ]
+        },
+        {
+          "id": "a1-u09-l5-g5",
+          "type": "fillGap",
+          "prompt": "Je dois ___ le bus.",
+          "answer": "prendre",
+          "options": [
+            "prends",
+            "prenez",
+            "prendre"
+          ]
+        },
         {
           "id": "a1-u09-l5-e1",
           "type": "speedRound",
