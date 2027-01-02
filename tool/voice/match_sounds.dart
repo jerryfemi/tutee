@@ -1,173 +1,112 @@
 import 'dart:math';
 
-import 'package:tutee/core/lip_sync/french_mouth.dart';
 import 'package:tutee/core/lip_sync/mouth_sound.dart';
 
 import 'hear_line.dart';
+import 'hear_phones.dart';
 
-/// A sound of a line, and the moments it is heard: from [start] up to [end].
-typedef HeardSound = ({MouthSound sound, int start, int end});
+/// A sound of a line and the millisecond it starts at.
+typedef HeardSound = ({MouthSound sound, int ms});
 
-/// Finds when each sound of [french] is heard in [moments].
-///
-/// The order is known, so only the borders are searched: every way to cut the
-/// recording is scored, and the best one wins. A cut is good when each piece
-/// sounds the same from start to end, sounds like its kind (a vowel is loud, an
-/// s hisses, a p is nearly silent), and lasts about as long as such a sound
-/// does. Silence is allowed at both ends and between words.
-List<HeardSound> matchSounds(String french, List<Moment> moments) {
-  final parts = _parts(french);
-  final count = moments.length;
-  final piece = _Pieces(moments);
+/// Quieter than this in every band, in dB below the loudest moment, is silence.
+const _quiet = -35.0;
 
-  // best[p][t]: the lowest cost of the first p parts filling t moments.
-  final best = [
-    for (var p = 0; p <= parts.length; p++)
-      List.filled(count + 1, double.infinity),
-  ];
-  final from = [
-    for (var p = 0; p <= parts.length; p++) List.filled(count + 1, 0),
-  ];
-  best[0][0] = 0;
-  for (var p = 1; p <= parts.length; p++) {
-    final sound = parts[p - 1];
-    final (shortest, longest) = _limits(sound.kind);
-    // A silence can be left out.
-    if (sound == MouthSound.pause) {
-      for (var t = 0; t <= count; t++) {
-        best[p][t] = best[p - 1][t];
-        from[p][t] = t;
-      }
+/// A shorter silence is part of speaking, such as before a p or a t.
+const _shortestPause = 120;
+
+/// The longest a mouth stays closed before a p or a b is heard.
+const _longestClosing = 100;
+
+/// Turns what the speech model heard into mouth sounds, and adds the silences,
+/// which are measured in the recording itself.
+List<HeardSound> matchSounds(List<Phone> phones, List<Moment> moments) {
+  final silent = [for (final m in moments) m.bands.every((b) => b < _quiet)];
+  final silences = <({int from, int to})>[];
+  var from = 0;
+  for (var i = 0; i <= silent.length; i++) {
+    if (i < silent.length && silent[i]) continue;
+    final atAnEnd = from == 0 || i == silent.length;
+    if (i > from && (atAnEnd || (i - from) * momentMs >= _shortestPause)) {
+      silences.add((from: from * momentMs, to: i * momentMs));
     }
-    for (var end = shortest; end <= count; end++) {
-      for (var start = max(0, end - longest); start <= end - shortest; start++) {
-        final before = best[p - 1][start];
-        if (before == double.infinity) continue;
-        final isLast = p == parts.length - 1;
-        final cost = before + piece.cost(sound.kind, start, end, isLast: isLast);
-        if (cost < best[p][end]) {
-          best[p][end] = cost;
-          from[p][end] = start;
-        }
-      }
+    from = i + 1;
+  }
+
+  final heard = <HeardSound>[(sound: MouthSound.pause, ms: 0)];
+  void add(MouthSound sound, int ms) {
+    final last = heard.last;
+    if (ms > last.ms) {
+      heard.add((sound: sound, ms: ms));
+    } else {
+      // Two sounds at one moment: the later one is what is seen.
+      heard.last = (sound: sound, ms: last.ms);
     }
   }
-  if (best.last[count] == double.infinity) {
-    throw const FormatException('The recording is too short for its line');
-  }
 
-  final heard = <HeardSound>[];
-  var end = count;
-  for (var p = parts.length; p > 0; p--) {
-    final start = from[p][end];
-    if (end > start) heard.add((sound: parts[p - 1], start: start, end: end));
-    end = start;
-  }
-  return heard.reversed.toList();
-}
-
-/// The sounds of [french], with room for silence around every word.
-List<MouthSound> _parts(String french) {
-  final shapes = mouthShapesFor(french);
-  final parts = [MouthSound.pause];
-  void addPause() {
-    if (parts.last != MouthSound.pause) parts.add(MouthSound.pause);
-  }
-
-  for (final (i, shape) in shapes.indexed) {
-    final isNewWord = i > 0 && shape.wordStart != shapes[i - 1].wordStart;
-    // The m of "m'appelle" isn't a word of its own.
-    final isApart = isNewWord && french[shape.wordStart - 1].trim().isEmpty;
-    if (isApart || shape.sound == MouthSound.pause) addPause();
-    if (shape.sound != MouthSound.pause) parts.add(shape.sound);
-  }
-  addPause();
-  return parts;
-}
-
-/// The shortest and longest a sound can be, in moments. Shorter silences are
-/// part of speaking, such as before a p or a t.
-(int, int) _limits(SoundKind kind) => switch (kind) {
-  SoundKind.silence => (8, 200),
-  SoundKind.vowel => (4, 50),
-  _ => (3, 30),
-};
-
-/// Scores a piece of the recording.
-class _Pieces {
-  _Pieces(List<Moment> moments)
-    : _bands = [
-        for (var b = 0; b < moments.first.bands.length; b++)
-          _sums(moments.map((m) => m.bands[b])),
-      ],
-      _squares = [
-        for (var b = 0; b < moments.first.bands.length; b++)
-          _sums(moments.map((m) => m.bands[b] * m.bands[b])),
-      ],
-      _unlike = {
-        for (final kind in SoundKind.values)
-          kind: _sums(moments.map((m) => _unlikeness(kind, m))),
-      };
-
-  final List<List<double>> _bands;
-  final List<List<double>> _squares;
-  final Map<SoundKind, List<double>> _unlike;
-
-  static List<double> _sums(Iterable<double> values) {
-    final sums = [0.0];
-    for (final value in values) {
-      sums.add(sums.last + value);
+  var next = 0; // the next silence
+  var isAfterSilence = true;
+  for (final phone in phones) {
+    final sound = _soundOf(phone.sign);
+    if (sound == null) continue;
+    var at = phone.ms;
+    while (next < silences.length && silences[next].to <= at) {
+      final silence = silences[next++];
+      if (silence.from > 0) add(MouthSound.pause, silence.from);
+      isAfterSilence = true;
     }
-    return sums;
-  }
-
-  double cost(SoundKind kind, int start, int end, {required bool isLast}) {
-    if (start == end) return 0;
-    final sums = _unlike[kind]!;
-    return sums[end] -
-        sums[start] +
-        _unevenness(start, end) +
-        _oddLength(kind, end - start, isLast: isLast);
-  }
-
-  /// How much the sound changes inside the piece.
-  double _unevenness(int start, int end) {
-    var total = 0.0;
-    for (var b = 0; b < _bands.length; b++) {
-      final sum = _bands[b][end] - _bands[b][start];
-      total +=
-          _squares[b][end] - _squares[b][start] - sum * sum / (end - start);
+    // The model hears the first sound after a silence late.
+    if (isAfterSilence) {
+      at = next > 0 ? min(at, silences[next - 1].to) : at;
+    } else if (sound == MouthSound.lips) {
+      at = _closingBefore(at, moments);
     }
-    return total / _bands.length * _unevennessCounts;
+    isAfterSilence = false;
+    add(sound, max(at, heard.last.ms + momentMs));
   }
+  final end =
+      silences.isNotEmpty && silences.last.to >= moments.length * momentMs
+      ? silences.last.from
+      : moments.length * momentMs;
+  add(MouthSound.pause, max(end, heard.last.ms + momentMs));
+  // The first entry is only needed when he doesn't start at once.
+  if (heard[1].ms == momentMs || heard[1].ms == 0) heard.removeAt(0);
+  return heard;
 }
 
-// How much each part of a score counts. Chosen by comparing the borders in
-// 29 recordings with those of a speech recogniser: 97% were within 30 ms.
-const _unevennessCounts = 0.16;
-const _oddLengthCounts = 64;
-
-/// How little a moment sounds like [kind].
-double _unlikeness(SoundKind kind, Moment m) {
-  double off(double value, double usual, double spread) =>
-      pow((value - usual) / spread, 2).toDouble();
-  return switch (kind) {
-    SoundKind.vowel => off(min(m.voice, -5), -5, 7) + off(m.hiss, 0, 0.35),
-    SoundKind.soft => off(m.voice, -14, 9) + off(m.hiss, 0.1, 0.5),
-    SoundKind.stop => off(max(m.voice, -22), -22, 9),
-    SoundKind.hiss => off(m.hiss, 0.9, 0.3) + off(m.voice, -24, 14),
-    SoundKind.silence => off(max(m.voice, -45), -45, 6),
-  };
+/// The lips close before a p or a b can be heard: back over the hush.
+int _closingBefore(int ms, List<Moment> moments) {
+  final heard = min(ms ~/ momentMs, moments.length);
+  bool isHush(int i) => i > 0 && moments[i - 1].voice < -25;
+  var at = heard;
+  // The first moments back may still hold the burst itself.
+  while (at > 1 && heard - at < 3 && !isHush(at)) {
+    at--;
+  }
+  if (!isHush(at)) return ms;
+  while (heard - at < _longestClosing ~/ momentMs && isHush(at)) {
+    at--;
+  }
+  return at * momentMs;
 }
 
-/// How unusual the length is. The last vowel of a French line is drawn out.
-double _oddLength(SoundKind kind, int moments, {required bool isLast}) {
-  final usual = switch (kind) {
-    SoundKind.vowel => isLast ? 20 : 10,
-    SoundKind.soft => 6,
-    SoundKind.stop => 8,
-    SoundKind.hiss => 10,
-    SoundKind.silence => moments,
-  };
-  return _oddLengthCounts * pow(log(moments / usual), 2).toDouble();
+/// Null for a sign that changes nothing, such as the mark for a nasal vowel.
+MouthSound? _soundOf(String sign) {
+  for (final (signs, sound) in const [
+    ('aɑ', MouthSound.a),
+    ('ie', MouthSound.i),
+    ('ɛ', MouthSound.e),
+    ('oɔøœə', MouthSound.o),
+    ('uyw', MouthSound.u),
+    ('j', MouthSound.i),
+    ('bmp', MouthSound.lips),
+    ('fv', MouthSound.teeth),
+    ('ʃʒ', MouthSound.hush),
+    ('sz', MouthSound.hiss),
+    ('tdnkɡɲŋ', MouthSound.tongue),
+    ('l', MouthSound.l),
+    ('ʁr', MouthSound.r),
+  ]) {
+    if (signs.contains(sign)) return sound;
+  }
+  return null;
 }
