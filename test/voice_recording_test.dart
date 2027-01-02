@@ -60,36 +60,42 @@ void main() {
     });
 
     // A learner in Unit 3 may not have Unit 4 on the phone yet.
-    test('everything Pompon says in A2 is recorded in A1 or a unit so far', () {
-      List<Unit> unitsOf(String level) => [
-        for (var n = 1; n <= 10; n++)
-          Unit.fromJson(
-            jsonDecode(
-              File('assets/content/$level/unit_${'$n'.padLeft(2, '0')}.json')
-                  .readAsStringSync(),
-            ) as Map<String, dynamic>,
-          ),
-      ];
-      final soFar = unitsOf('a1');
-      for (final unit in unitsOf('a2')) {
-        soFar.add(unit);
-        final recordings = Recordings.inUnits(soFar);
-        final folders = {
-          for (final known in soFar)
-            'assets/audio/${known.id.replaceFirst('-', '/')}/',
-        };
-        for (final (french, audio) in linesPlayedIn(unit)) {
-          final path = audio ?? recordings[french];
-          expect(path, isNotNull, reason: '${unit.id}: $french');
-          expect(
-            folders.any(path!.startsWith),
-            isTrue,
-            reason: '${unit.id}: $path',
-          );
-          expect(File(path).existsSync(), isTrue, reason: path);
-        }
-      }
-    });
+    for (final level in ['a2', 'b1']) {
+      test(
+        'everything Pompon says in ${level.toUpperCase()} is recorded by then',
+        () {
+          List<Unit> unitsOf(String level) => [
+            for (var n = 1; n <= 10; n++)
+              Unit.fromJson(
+                jsonDecode(
+                  File(
+                    'assets/content/$level/unit_${'$n'.padLeft(2, '0')}.json',
+                  ).readAsStringSync(),
+                ) as Map<String, dynamic>,
+              ),
+          ];
+          final soFar = [...unitsOf('a1'), if (level == 'b1') ...unitsOf('a2')];
+          for (final unit in unitsOf(level)) {
+            soFar.add(unit);
+            final recordings = Recordings.inUnits(soFar);
+            final folders = {
+              for (final known in soFar)
+                'assets/audio/${known.id.replaceFirst('-', '/')}/',
+            };
+            for (final (french, audio) in linesPlayedIn(unit)) {
+              final path = audio ?? recordings[french];
+              expect(path, isNotNull, reason: '${unit.id}: $french');
+              expect(
+                folders.any(path!.startsWith),
+                isTrue,
+                reason: '${unit.id}: $path',
+              );
+              expect(File(path).existsSync(), isTrue, reason: path);
+            }
+          }
+        },
+      );
+    }
 
     test('two different lines cannot share a file', () {
       expect(

@@ -29,6 +29,7 @@
           "audio": "assets/audio/b1/u01/il_pleuvait.mp3",
           "note": "The scene goes in the imparfait: the weather, the place, how people felt. Nothing moves forward yet.",
           "exampleFrench": "Il pleuvait et la rue était vide.",
+          "exampleAudio": "assets/audio/b1/u01/il_pleuvait_et_la_rue_etait_vide.mp3",
           "exampleEnglish": "It was raining and the street was empty."
         },
         {
@@ -40,6 +41,7 @@
           "audio": "assets/audio/b1/u01/soudain.mp3",
           "note": "After soudain comes an event, so use the passé composé.",
           "exampleFrench": "Soudain, la porte s'est ouverte.",
+          "exampleAudio": "assets/audio/b1/u01/soudain_la_porte_sest_ouverte.mp3",
           "exampleEnglish": "Suddenly, the door opened."
         },
         {
@@ -51,6 +53,7 @@
           "audio": "assets/audio/b1/u01/tout_a_coup.mp3",
           "note": "More common than soudain when speaking.",
           "exampleFrench": "Tout à coup, il a crié.",
+          "exampleAudio": "assets/audio/b1/u01/tout_a_coup_il_a_crie.mp3",
           "exampleEnglish": "All of a sudden, he shouted."
         },
         {
@@ -62,6 +65,7 @@
           "audio": "assets/audio/b1/u01/pendant_que.mp3",
           "note": "Pendant goes before a noun, and pendant que before a whole sentence.",
           "exampleFrench": "Pendant que je dormais, il a neigé.",
+          "exampleAudio": "assets/audio/b1/u01/pendant_que_je_dormais_il_a_neige.mp3",
           "exampleEnglish": "While I was sleeping, it snowed."
         },
         {
@@ -74,6 +78,7 @@
           "audio": "assets/audio/b1/u01/jai_couru.mp3",
           "note": "From courir. Like all events, it takes the passé composé.",
           "exampleFrench": "J'ai couru jusqu'à la maison.",
+          "exampleAudio": "assets/audio/b1/u01/jai_couru_jusqua_la_maison.mp3",
           "exampleEnglish": "I ran all the way home."
         },
         {
@@ -86,6 +91,7 @@
           "audio": "assets/audio/b1/u01/jai_entendu.mp3",
           "note": "Entendre is to hear, and écouter is to listen.",
           "exampleFrench": "J'ai entendu un bruit bizarre.",
+          "exampleAudio": "assets/audio/b1/u01/jai_entendu_un_bruit_bizarre.mp3",
           "exampleEnglish": "I heard a strange noise."
         },
         {
@@ -98,6 +104,7 @@
           "audio": "assets/audio/b1/u01/ca_sest_passe.mp3",
           "note": "Say where or when after it.",
           "exampleFrench": "Ça s'est passé un dimanche matin.",
+          "exampleAudio": "assets/audio/b1/u01/ca_sest_passe_un_dimanche_matin.mp3",
           "exampleEnglish": "It happened on a Sunday morning."
         },
         {
@@ -109,6 +116,7 @@
           "audio": "assets/audio/b1/u01/vide.mp3",
           "note": "The same for masculine and feminine. The opposite is plein, full.",
           "exampleFrench": "Le bus était presque vide.",
+          "exampleAudio": "assets/audio/b1/u01/le_bus_etait_presque_vide.mp3",
           "exampleEnglish": "The bus was almost empty."
         },
         {
@@ -120,6 +128,7 @@
           "audio": "assets/audio/b1/u01/bizarre.mp3",
           "note": "Less strong than in English: just \"odd\".",
           "exampleFrench": "C'est bizarre, il ne répond pas.",
+          "exampleAudio": "assets/audio/b1/u01/cest_bizarre_il_ne_repond_pas.mp3",
           "exampleEnglish": "It's odd, he isn't answering."
         },
         {
@@ -131,6 +140,7 @@
           "audio": "assets/audio/b1/u01/jusqua.mp3",
           "note": "For time and for distance: jusqu'à minuit, jusqu'à la gare.",
           "exampleFrench": "Il a marché jusqu'au pont.",
+          "exampleAudio": "assets/audio/b1/u01/il_a_marche_jusquau_pont.mp3",
           "exampleEnglish": "He walked as far as the bridge."
         }
       ],
@@ -671,6 +681,7 @@
           "audio": "assets/audio/b1/u01/jetais_en_train_de.mp3",
           "note": "For an action that was going on. No train here! A whole verb follows.",
           "exampleFrench": "J'étais en train de cuisiner.",
+          "exampleAudio": "assets/audio/b1/u01/jetais_en_train_de_cuisiner.mp3",
           "exampleEnglish": "I was in the middle of cooking."
         },
         {
@@ -683,6 +694,7 @@
           "audio": "assets/audio/b1/u01/je_viens_de.mp3",
           "note": "Venir de and a whole verb, for something that happened a moment ago.",
           "exampleFrench": "Je viens de manger, merci.",
+          "exampleAudio": "assets/audio/b1/u01/je_viens_de_manger_merci.mp3",
           "exampleEnglish": "I've just eaten, thanks."
         },
         {
@@ -695,6 +707,7 @@
           "audio": "assets/audio/b1/u01/je_venais_de.mp3",
           "note": "The same thing, inside a story in the past.",
           "exampleFrench": "Je venais de rentrer quand il a appelé.",
+          "exampleAudio": "assets/audio/b1/u01/je_venais_de_rentrer_quand_il_a_appele.mp3",
           "exampleEnglish": "I had just come home when he called."
         },
         {
@@ -707,6 +720,7 @@
           "audio": "assets/audio/b1/u01/jallais.mp3",
           "note": "Aller in the imparfait and a whole verb.",
           "exampleFrench": "J'allais partir quand tu es arrivé.",
+          "exampleAudio": "assets/audio/b1/u01/jallais_partir_quand_tu_es_arrive.mp3",
           "exampleEnglish": "I was about to leave when you arrived."
         },
         {
@@ -718,6 +732,7 @@
           "audio": "assets/audio/b1/u01/au_moment_ou.mp3",
           "note": "Où is not only for places. It works for time too.",
           "exampleFrench": "Au moment où je sortais, il a plu.",
+          "exampleAudio": "assets/audio/b1/u01/au_moment_ou_je_sortais_il_a_plu.mp3",
           "exampleEnglish": "Just when I was going out, it rained."
         },
         {
@@ -729,6 +744,7 @@
           "audio": "assets/audio/b1/u01/des_que.mp3",
           "note": "Quick and useful: dès que possible is \"as soon as possible\".",
           "exampleFrench": "Dès que je l'ai vu, j'ai compris.",
+          "exampleAudio": "assets/audio/b1/u01/des_que_je_lai_vu_jai_compris.mp3",
           "exampleEnglish": "As soon as I saw him, I understood."
         },
         {
@@ -741,6 +757,7 @@
           "audio": "assets/audio/b1/u01/sonner.mp3",
           "note": "For a phone, an alarm or a doorbell.",
           "exampleFrench": "Quelqu'un a sonné à la porte.",
+          "exampleAudio": "assets/audio/b1/u01/quelquun_a_sonne_a_la_porte.mp3",
           "exampleEnglish": "Someone rang the doorbell."
         },
         {
@@ -753,6 +770,7 @@
           "audio": "assets/audio/b1/u01/crier.mp3",
           "note": "A false friend: to cry is pleurer.",
           "exampleFrench": "Elle a crié mon nom.",
+          "exampleAudio": "assets/audio/b1/u01/elle_a_crie_mon_nom.mp3",
           "exampleEnglish": "She shouted my name."
         },
         {
@@ -765,6 +783,7 @@
           "audio": "assets/audio/b1/u01/pleurer.mp3",
           "note": "For tears. It looks like pleuvoir, and that helps to remember it.",
           "exampleFrench": "Le bébé pleurait depuis une heure.",
+          "exampleAudio": "assets/audio/b1/u01/le_bebe_pleurait_depuis_une_heure.mp3",
           "exampleEnglish": "The baby had been crying for an hour."
         },
         {
@@ -776,6 +795,7 @@
           "audio": "assets/audio/b1/u01/presque.mp3",
           "note": "Before a number, a word or a verb: presque vide, presque fini.",
           "exampleFrench": "J'ai presque fini.",
+          "exampleAudio": "assets/audio/b1/u01/jai_presque_fini.mp3",
           "exampleEnglish": "I've almost finished."
         }
       ],
@@ -1307,6 +1327,7 @@
           "audio": "assets/audio/b1/u01/jai_eu_peur.mp3",
           "note": "French \"has fear\". J'avais peur is the feeling that lasts, and j'ai eu peur is the moment it starts.",
           "exampleFrench": "J'ai eu peur quand il a crié.",
+          "exampleAudio": "assets/audio/b1/u01/jai_eu_peur_quand_il_a_crie.mp3",
           "exampleEnglish": "I got scared when he shouted."
         },
         {
@@ -1319,6 +1340,7 @@
           "audio": "assets/audio/b1/u01/je_me_suis_rendu_compte_que.mp3",
           "note": "From se rendre compte. Réaliser also exists, but this one is always safe.",
           "exampleFrench": "Je me suis rendu compte que j'étais seul.",
+          "exampleAudio": "assets/audio/b1/u01/je_me_suis_rendu_compte_que_jetais_seul.mp3",
           "exampleEnglish": "I realised that I was alone."
         },
         {
@@ -1331,6 +1353,7 @@
           "audio": "assets/audio/b1/u01/jai_decide_de.mp3",
           "note": "De and a whole verb.",
           "exampleFrench": "J'ai décidé de rester.",
+          "exampleAudio": "assets/audio/b1/u01/jai_decide_de_rester.mp3",
           "exampleEnglish": "I decided to stay."
         },
         {
@@ -1342,6 +1365,7 @@
           "audio": "assets/audio/b1/u01/un_voleur.mp3",
           "note": "From voler, which means both to steal and to fly. A woman: une voleuse.",
           "exampleFrench": "Le voleur est parti par la fenêtre.",
+          "exampleAudio": "assets/audio/b1/u01/le_voleur_est_parti_par_la_fenetre.mp3",
           "exampleEnglish": "The thief left through the window."
         },
         {
@@ -1353,6 +1377,7 @@
           "audio": "assets/audio/b1/u01/la_police.mp3",
           "note": "One word for many people, but the verb stays singular: la police arrive.",
           "exampleFrench": "On a appelé la police.",
+          "exampleAudio": "assets/audio/b1/u01/on_a_appele_la_police.mp3",
           "exampleEnglish": "We called the police."
         },
         {
@@ -1364,6 +1389,7 @@
           "audio": "assets/audio/b1/u01/la_fenetre.mp3",
           "note": "A shop window is une vitrine.",
           "exampleFrench": "Il a regardé par la fenêtre.",
+          "exampleAudio": "assets/audio/b1/u01/il_a_regarde_par_la_fenetre.mp3",
           "exampleEnglish": "He looked out of the window."
         },
         {
@@ -1375,6 +1401,7 @@
           "audio": "assets/audio/b1/u01/le_noir.mp3",
           "note": "You know the colour. Dans le noir: in the dark.",
           "exampleFrench": "J'avais peur du noir.",
+          "exampleAudio": "assets/audio/b1/u01/javais_peur_du_noir.mp3",
           "exampleEnglish": "I was afraid of the dark."
         },
         {
@@ -1387,6 +1414,7 @@
           "audio": "assets/audio/b1/u01/se_cacher.mp3",
           "note": "To hide a thing is cacher, without se.",
           "exampleFrench": "Je me suis caché sous le lit.",
+          "exampleAudio": "assets/audio/b1/u01/je_me_suis_cache_sous_le_lit.mp3",
           "exampleEnglish": "I hid under the bed."
         },
         {
@@ -1398,6 +1426,7 @@
           "audio": "assets/audio/b1/u01/doucement.mp3",
           "note": "One word for all three. To someone who goes too fast: Doucement !",
           "exampleFrench": "J'ai ouvert la porte doucement.",
+          "exampleAudio": "assets/audio/b1/u01/jai_ouvert_la_porte_doucement.mp3",
           "exampleEnglish": "I opened the door gently."
         },
         {
@@ -1409,6 +1438,7 @@
           "audio": "assets/audio/b1/u01/en_fait.mp3",
           "note": "You hear the t. Careful: actuellement is not \"actually\", it means \"at the moment\".",
           "exampleFrench": "En fait, c'était le chat !",
+          "exampleAudio": "assets/audio/b1/u01/en_fait_cetait_le_chat.mp3",
           "exampleEnglish": "Actually, it was the cat!"
         }
       ],
@@ -1938,6 +1968,7 @@
           "audio": "assets/audio/b1/u01/incroyable.mp3",
           "note": "From croire, to believe. For good and for bad.",
           "exampleFrench": "Quelle histoire incroyable !",
+          "exampleAudio": "assets/audio/b1/u01/quelle_histoire_incroyable.mp3",
           "exampleEnglish": "What an unbelievable story!"
         },
         {
@@ -1949,6 +1980,7 @@
           "audio": "assets/audio/b1/u01/cest_pas_vrai.mp3",
           "note": "You don't think the person is lying. It's just surprise.",
           "exampleFrench": "Tu as gagné ? C'est pas vrai !",
+          "exampleAudio": "assets/audio/b1/u01/tu_as_gagne_cest_pas_vrai.mp3",
           "exampleEnglish": "You won? No way!"
         },
         {
@@ -1960,6 +1992,7 @@
           "audio": "assets/audio/b1/u01/et_alors.mp3",
           "note": "Said with interest, it means \"go on\". Said coldly, it means \"so what?\"",
           "exampleFrench": "Il a ouvert la porte. Et alors ?",
+          "exampleAudio": "assets/audio/b1/u01/il_a_ouvert_la_porte_et_alors.mp3",
           "exampleEnglish": "He opened the door. And then?"
         },
         {
@@ -1971,6 +2004,7 @@
           "audio": "assets/audio/b1/u01/quelle_chance.mp3",
           "note": "La chance is luck. Bad luck is la malchance, or pas de chance.",
           "exampleFrench": "Tu as retrouvé ton sac ? Quelle chance !",
+          "exampleAudio": "assets/audio/b1/u01/tu_as_retrouve_ton_sac_quelle_chance.mp3",
           "exampleEnglish": "You found your bag? How lucky!"
         },
         {
@@ -1982,6 +2016,7 @@
           "audio": "assets/audio/b1/u01/le_pauvre.mp3",
           "note": "For a woman: la pauvre ! You also say mon pauvre to a friend.",
           "exampleFrench": "Il est à l'hôpital ? Le pauvre !",
+          "exampleAudio": "assets/audio/b1/u01/il_est_a_lhopital_le_pauvre.mp3",
           "exampleEnglish": "He's in hospital? Poor thing!"
         },
         {
@@ -1993,6 +2028,7 @@
           "audio": "assets/audio/b1/u01/finalement.mp3",
           "note": "For how things turned out after all.",
           "exampleFrench": "Finalement, tout s'est bien passé.",
+          "exampleAudio": "assets/audio/b1/u01/finalement_tout_sest_bien_passe.mp3",
           "exampleEnglish": "In the end, everything went well."
         },
         {
@@ -2004,6 +2040,7 @@
           "audio": "assets/audio/b1/u01/un_accident.mp3",
           "note": "The two c's sound like \"ks\".",
           "exampleFrench": "J'ai vu un accident ce matin.",
+          "exampleAudio": "assets/audio/b1/u01/jai_vu_un_accident_ce_matin.mp3",
           "exampleEnglish": "I saw an accident this morning."
         },
         {
@@ -2015,6 +2052,7 @@
           "audio": "assets/audio/b1/u01/blesse.mp3",
           "note": "Not \"blessed\"! As a noun: un blessé, an injured person.",
           "exampleFrench": "Personne n'est blessé.",
+          "exampleAudio": "assets/audio/b1/u01/personne_nest_blesse.mp3",
           "exampleEnglish": "Nobody is hurt."
         },
         {
@@ -2027,6 +2065,7 @@
           "audio": "assets/audio/b1/u01/on_a_ri.mp3",
           "note": "From rire. Il a ri, on a ri. To smile is sourire.",
           "exampleFrench": "On a ri pendant une heure.",
+          "exampleAudio": "assets/audio/b1/u01/on_a_ri_pendant_une_heure.mp3",
           "exampleEnglish": "We laughed for an hour."
         },
         {
@@ -2038,6 +2077,7 @@
           "audio": "assets/audio/b1/u01/donc.mp3",
           "note": "You hear the c when it starts a sentence or stands before a vowel.",
           "exampleFrench": "Il pleuvait, donc on est rentrés.",
+          "exampleAudio": "assets/audio/b1/u01/il_pleuvait_donc_on_est_rentres.mp3",
           "exampleEnglish": "It was raining, so we went home."
         }
       ],
@@ -3030,5 +3070,45 @@
       "Heureusement, …"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"Pendant que je faisais la cuisine, mon frère est sorti.","audio":"assets/audio/b1/u01/pendant_que_je_faisais_la_cuisine_mon_frere_est_sorti.mp3"},
+    {"french":"Tout à coup, quelqu'un a crié.","audio":"assets/audio/b1/u01/tout_a_coup_quelquun_a_crie.mp3"},
+    {"french":"J'ai couru jusqu'au pont.","audio":"assets/audio/b1/u01/jai_couru_jusquau_pont.mp3"},
+    {"french":"Ça s'est passé il y a longtemps, dans un petit village.","audio":"assets/audio/b1/u01/ca_sest_passe_il_y_a_longtemps_dans_un_petit_village.mp3"},
+    {"french":"C'est bizarre.","audio":"assets/audio/b1/u01/cest_bizarre.mp3"},
+    {"french":"J'ai attendu jusqu'à minuit.","audio":"assets/audio/b1/u01/jai_attendu_jusqua_minuit.mp3"},
+    {"french":"C'était un soir… Il… La…","audio":"assets/audio/b1/u01/cetait_un_soir_il_la.mp3"},
+    {"french":"J'étais en train de manger quand tu as appelé.","audio":"assets/audio/b1/u01/jetais_en_train_de_manger_quand_tu_as_appele.mp3"},
+    {"french":"Je viens de manger.","audio":"assets/audio/b1/u01/je_viens_de_manger.mp3"},
+    {"french":"Dès qu'il est arrivé, le bébé a arrêté de pleurer.","audio":"assets/audio/b1/u01/des_quil_est_arrive_le_bebe_a_arrete_de_pleurer.mp3"},
+    {"french":"Quelqu'un a sonné, mais il n'y avait personne à la porte.","audio":"assets/audio/b1/u01/quelquun_a_sonne_mais_il_ny_avait_personne_a_la_porte.mp3"},
+    {"french":"Pourquoi tu cries ?","audio":"assets/audio/b1/u01/pourquoi_tu_cries.mp3"},
+    {"french":"Je viens d'arriver.","audio":"assets/audio/b1/u01/je_viens_darriver.mp3"},
+    {"french":"Je venais de rentrer.","audio":"assets/audio/b1/u01/je_venais_de_rentrer.mp3"},
+    {"french":"Dès que possible.","audio":"assets/audio/b1/u01/des_que_possible.mp3"},
+    {"french":"J'étais en train de… quand…","audio":"assets/audio/b1/u01/jetais_en_train_de_quand.mp3"},
+    {"french":"Je me suis rendu compte que la fenêtre était ouverte.","audio":"assets/audio/b1/u01/je_me_suis_rendu_compte_que_la_fenetre_etait_ouverte.mp3"},
+    {"french":"En fait, c'était le voisin.","audio":"assets/audio/b1/u01/en_fait_cetait_le_voisin.mp3"},
+    {"french":"On a appelé la police, mais le voleur était déjà loin.","audio":"assets/audio/b1/u01/on_a_appele_la_police_mais_le_voleur_etait_deja_loin.mp3"},
+    {"french":"Quand j'étais petit, j'avais peur du noir.","audio":"assets/audio/b1/u01/quand_jetais_petit_javais_peur_du_noir.mp3"},
+    {"french":"J'ai décidé de partir.","audio":"assets/audio/b1/u01/jai_decide_de_partir.mp3"},
+    {"french":"Il y a quelqu'un à la fenêtre !","audio":"assets/audio/b1/u01/il_y_a_quelquun_a_la_fenetre.mp3"},
+    {"french":"Il faisait… Soudain… En fait…","audio":"assets/audio/b1/u01/il_faisait_soudain_en_fait.mp3"},
+    {"french":"C'est une histoire incroyable, mais c'est vrai.","audio":"assets/audio/b1/u01/cest_une_histoire_incroyable_mais_cest_vrai.mp3"},
+    {"french":"Il a ouvert la boîte. Et alors ?","audio":"assets/audio/b1/u01/il_a_ouvert_la_boite_et_alors.mp3"},
+    {"french":"Il y a eu un accident devant l'école.","audio":"assets/audio/b1/u01/il_y_a_eu_un_accident_devant_lecole.mp3"},
+    {"french":"On a beaucoup ri.","audio":"assets/audio/b1/u01/on_a_beaucoup_ri.mp3"},
+    {"french":"Finalement, je suis resté.","audio":"assets/audio/b1/u01/finalement_je_suis_reste.mp3"},
+    {"french":"Il pleuvait, et la rue était vide.","audio":"assets/audio/b1/u01/il_pleuvait_et_la_rue_etait_vide_2.mp3"},
+    {"french":"Je venais de fermer la fenêtre quand quelqu'un a crié.","audio":"assets/audio/b1/u01/je_venais_de_fermer_la_fenetre_quand_quelquun_a_crie.mp3"},
+    {"french":"Je me suis caché dans le noir.","audio":"assets/audio/b1/u01/je_me_suis_cache_dans_le_noir.mp3"},
+    {"french":"J'ai décidé d'ouvrir la porte doucement.","audio":"assets/audio/b1/u01/jai_decide_douvrir_la_porte_doucement.mp3"},
+    {"french":"C'était bizarre.","audio":"assets/audio/b1/u01/cetait_bizarre.mp3"},
+    {"french":"Il a couru jusqu'au matin.","audio":"assets/audio/b1/u01/il_a_couru_jusquau_matin.mp3"},
+    {"french":"Je viens de voir Paul.","audio":"assets/audio/b1/u01/je_viens_de_voir_paul.mp3"},
+    {"french":"J'ai presque fini mon histoire.","audio":"assets/audio/b1/u01/jai_presque_fini_mon_histoire.mp3"},
+    {"french":"J'ai couru jusqu'à la voiture.","audio":"assets/audio/b1/u01/jai_couru_jusqua_la_voiture.mp3"},
+    {"french":"C'était… Soudain… Finalement…","audio":"assets/audio/b1/u01/cetait_soudain_finalement.mp3"}
+  ]
 }

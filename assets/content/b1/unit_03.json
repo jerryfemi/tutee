@@ -28,6 +28,7 @@
           "audio": "assets/audio/b1/u03/les_infos.mp3",
           "note": "Short for les informations. One piece of news: une info.",
           "exampleFrench": "Je regarde les infos à vingt heures.",
+          "exampleAudio": "assets/audio/b1/u03/je_regarde_les_infos_a_vingt_heures.mp3",
           "exampleEnglish": "I watch the news at eight."
         },
         {
@@ -39,6 +40,7 @@
           "audio": "assets/audio/b1/u03/un_journal.mp3",
           "note": "Several: des journaux. On TV: le journal de vingt heures.",
           "exampleFrench": "Mon père lit le journal tous les matins.",
+          "exampleAudio": "assets/audio/b1/u03/mon_pere_lit_le_journal_tous_les_matins.mp3",
           "exampleEnglish": "My father reads the paper every morning."
         },
         {
@@ -50,6 +52,7 @@
           "audio": "assets/audio/b1/u03/un_article.mp3",
           "note": "In a shop, it also means an item.",
           "exampleFrench": "J'ai lu un article sur Lagos.",
+          "exampleAudio": "assets/audio/b1/u03/jai_lu_un_article_sur_lagos.mp3",
           "exampleEnglish": "I read an article about Lagos."
         },
         {
@@ -61,6 +64,7 @@
           "audio": "assets/audio/b1/u03/un_titre.mp3",
           "note": "For a newspaper, a book, a film or a song.",
           "exampleFrench": "Je lis seulement les titres.",
+          "exampleAudio": "assets/audio/b1/u03/je_lis_seulement_les_titres.mp3",
           "exampleEnglish": "I only read the headlines."
         },
         {
@@ -72,6 +76,7 @@
           "audio": "assets/audio/b1/u03/une_emission.mp3",
           "note": "On TV or on the radio. Un programme is the whole list for the day.",
           "exampleFrench": "C'est une émission sur la cuisine.",
+          "exampleAudio": "assets/audio/b1/u03/cest_une_emission_sur_la_cuisine.mp3",
           "exampleEnglish": "It's a show about cooking."
         },
         {
@@ -83,6 +88,7 @@
           "audio": "assets/audio/b1/u03/un_journaliste.mp3",
           "note": "The same word for a woman: une journaliste.",
           "exampleFrench": "Le journaliste pose des questions.",
+          "exampleAudio": "assets/audio/b1/u03/le_journaliste_pose_des_questions.mp3",
           "exampleEnglish": "The journalist asks questions."
         },
         {
@@ -94,6 +100,7 @@
           "audio": "assets/audio/b1/u03/en_direct.mp3",
           "note": "For TV, radio and videos. A concert can also be en live.",
           "exampleFrench": "Le match est en direct.",
+          "exampleAudio": "assets/audio/b1/u03/le_match_est_en_direct.mp3",
           "exampleEnglish": "The match is live."
         },
         {
@@ -106,6 +113,7 @@
           "audio": "assets/audio/b1/u03/je_suis_au_courant.mp3",
           "note": "Le courant is the current. If you are in it, you know the latest.",
           "exampleFrench": "Tu es au courant pour Paul ?",
+          "exampleAudio": "assets/audio/b1/u03/tu_es_au_courant_pour_paul.mp3",
           "exampleEnglish": "Have you heard about Paul?"
         },
         {
@@ -118,6 +126,7 @@
           "audio": "assets/audio/b1/u03/sinformer.mp3",
           "note": "The verb behind les infos.",
           "exampleFrench": "Je m'informe surtout sur mon téléphone.",
+          "exampleAudio": "assets/audio/b1/u03/je_minforme_surtout_sur_mon_telephone.mp3",
           "exampleEnglish": "I mostly get my news on my phone."
         },
         {
@@ -129,6 +138,7 @@
           "audio": "assets/audio/b1/u03/un_evenement.mp3",
           "note": "Big or small: a match, a wedding, an election.",
           "exampleFrench": "C'est l'événement de l'année !",
+          "exampleAudio": "assets/audio/b1/u03/cest_levenement_de_lannee.mp3",
           "exampleEnglish": "It's the event of the year!"
         }
       ],
@@ -655,6 +665,7 @@
           "audio": "assets/audio/b1/u03/il_dit_que.mp3",
           "note": "You can't leave que out. The person changes too: \"J'arrive\" becomes il dit qu'il arrive.",
           "exampleFrench": "Il dit qu'il est fatigué.",
+          "exampleAudio": "assets/audio/b1/u03/il_dit_quil_est_fatigue.mp3",
           "exampleEnglish": "He says he's tired."
         },
         {
@@ -667,6 +678,7 @@
           "audio": "assets/audio/b1/u03/elle_demande_si.mp3",
           "note": "A yes-or-no question becomes si. Before il, it is s'il.",
           "exampleFrench": "Elle demande si tu viens.",
+          "exampleAudio": "assets/audio/b1/u03/elle_demande_si_tu_viens.mp3",
           "exampleEnglish": "She's asking if you're coming."
         },
         {
@@ -679,6 +691,7 @@
           "audio": "assets/audio/b1/u03/il_veut_savoir_ou.mp3",
           "note": "Keep the question word, and lose est-ce que: où tu habites.",
           "exampleFrench": "Il veut savoir où tu habites.",
+          "exampleAudio": "assets/audio/b1/u03/il_veut_savoir_ou_tu_habites.mp3",
           "exampleEnglish": "He wants to know where you live."
         },
         {
@@ -690,6 +703,7 @@
           "audio": "assets/audio/b1/u03/ce_que.mp3",
           "note": "\"Qu'est-ce que tu veux ?\" becomes il demande ce que tu veux.",
           "exampleFrench": "Je ne sais pas ce que je veux.",
+          "exampleAudio": "assets/audio/b1/u03/je_ne_sais_pas_ce_que_je_veux.mp3",
           "exampleEnglish": "I don't know what I want."
         },
         {
@@ -702,6 +716,7 @@
           "audio": "assets/audio/b1/u03/repondre.mp3",
           "note": "Répondre à someone: il m'a répondu.",
           "exampleFrench": "Il n'a pas répondu à ma question.",
+          "exampleAudio": "assets/audio/b1/u03/il_na_pas_repondu_a_ma_question.mp3",
           "exampleEnglish": "He didn't answer my question."
         },
         {
@@ -714,6 +729,7 @@
           "audio": "assets/audio/b1/u03/annoncer.mp3",
           "note": "For news, good or bad. You know une annonce.",
           "exampleFrench": "Ils ont annoncé leur mariage.",
+          "exampleAudio": "assets/audio/b1/u03/ils_ont_annonce_leur_mariage.mp3",
           "exampleEnglish": "They announced their wedding."
         },
         {
@@ -726,6 +742,7 @@
           "audio": "assets/audio/b1/u03/il_explique_que.mp3",
           "note": "Like dire que, with more detail.",
           "exampleFrench": "Il explique que le train est annulé.",
+          "exampleAudio": "assets/audio/b1/u03/il_explique_que_le_train_est_annule.mp3",
           "exampleEnglish": "He explains that the train is cancelled."
         },
         {
@@ -738,6 +755,7 @@
           "audio": "assets/audio/b1/u03/promettre.mp3",
           "note": "It works like mettre. Promis ! means \"I promise!\"",
           "exampleFrench": "Il a promis de m'aider.",
+          "exampleAudio": "assets/audio/b1/u03/il_a_promis_de_maider.mp3",
           "exampleEnglish": "He promised to help me."
         },
         {
@@ -749,6 +767,7 @@
           "audio": "assets/audio/b1/u03/dapres.mp3",
           "note": "Like selon. Good for saying who said it.",
           "exampleFrench": "D'après la météo, il va neiger.",
+          "exampleAudio": "assets/audio/b1/u03/dapres_la_meteo_il_va_neiger.mp3",
           "exampleEnglish": "According to the forecast, it's going to snow."
         },
         {
@@ -760,6 +779,7 @@
           "audio": "assets/audio/b1/u03/un_message.mp3",
           "note": "Texting is envoyer un message.",
           "exampleFrench": "Il m'a laissé un message.",
+          "exampleAudio": "assets/audio/b1/u03/il_ma_laisse_un_message.mp3",
           "exampleEnglish": "He left me a message."
         }
       ],
@@ -1290,6 +1310,7 @@
           "audio": "assets/audio/b1/u03/il_parait_que.mp3",
           "note": "You heard it, but you aren't sure. It only exists with il here.",
           "exampleFrench": "Il paraît que ce film est nul.",
+          "exampleAudio": "assets/audio/b1/u03/il_parait_que_ce_film_est_nul.mp3",
           "exampleEnglish": "Apparently this film is terrible."
         },
         {
@@ -1301,6 +1322,7 @@
           "audio": "assets/audio/b1/u03/une_source.mp3",
           "note": "Where a story comes from. In nature, it's a spring.",
           "exampleFrench": "Quelle est la source de cette info ?",
+          "exampleAudio": "assets/audio/b1/u03/quelle_est_la_source_de_cette_info.mp3",
           "exampleEnglish": "What's the source of this news?"
         },
         {
@@ -1313,6 +1335,7 @@
           "audio": "assets/audio/b1/u03/verifier.mp3",
           "note": "For a fact, a bill or a ticket.",
           "exampleFrench": "Vérifie l'adresse avant de partir.",
+          "exampleAudio": "assets/audio/b1/u03/verifie_ladresse_avant_de_partir.mp3",
           "exampleEnglish": "Check the address before you leave."
         },
         {
@@ -1324,6 +1347,7 @@
           "audio": "assets/audio/b1/u03/fiable.mp3",
           "note": "For a source, a car or a person. The same for masculine and feminine.",
           "exampleFrench": "Ce site n'est pas fiable.",
+          "exampleAudio": "assets/audio/b1/u03/ce_site_nest_pas_fiable.mp3",
           "exampleEnglish": "This site isn't reliable."
         },
         {
@@ -1335,6 +1359,7 @@
           "audio": "assets/audio/b1/u03/une_rumeur.mp3",
           "note": "Everyone repeats it, and nobody knows where it started.",
           "exampleFrench": "Ce n'est qu'une rumeur.",
+          "exampleAudio": "assets/audio/b1/u03/ce_nest_quune_rumeur.mp3",
           "exampleEnglish": "It's only a rumour."
         },
         {
@@ -1347,6 +1372,7 @@
           "audio": "assets/audio/b1/u03/mentir.mp3",
           "note": "Je mens, il ment. A lie is un mensonge. To lie down is s'allonger.",
           "exampleFrench": "Il a menti à ses parents.",
+          "exampleAudio": "assets/audio/b1/u03/il_a_menti_a_ses_parents.mp3",
           "exampleEnglish": "He lied to his parents."
         },
         {
@@ -1358,6 +1384,7 @@
           "audio": "assets/audio/b1/u03/une_fausse_info.mp3",
           "note": "People also say une fake news. The official French word is une infox.",
           "exampleFrench": "C'est une fausse info, ne la partage pas.",
+          "exampleAudio": "assets/audio/b1/u03/cest_une_fausse_info_ne_la_partage_pas.mp3",
           "exampleEnglish": "It's fake news, don't share it."
         },
         {
@@ -1370,6 +1397,7 @@
           "audio": "assets/audio/b1/u03/je_te_crois.mp3",
           "note": "With a person: te, le, la. To believe in something: croire à.",
           "exampleFrench": "Je te crois, mais lui, non.",
+          "exampleAudio": "assets/audio/b1/u03/je_te_crois_mais_lui_non.mp3",
           "exampleEnglish": "I believe you, but not him."
         },
         {
@@ -1381,6 +1409,7 @@
           "audio": "assets/audio/b1/u03/une_image.mp3",
           "note": "Any picture. Une photo is taken with a camera.",
           "exampleFrench": "Cette image est fausse.",
+          "exampleAudio": "assets/audio/b1/u03/cette_image_est_fausse.mp3",
           "exampleEnglish": "This picture is fake."
         },
         {
@@ -1392,6 +1421,7 @@
           "audio": "assets/audio/b1/u03/serieusement.mp3",
           "note": "When you can't believe it. In a sentence, it means \"in a serious way\".",
           "exampleFrench": "Tu y crois, sérieusement ?",
+          "exampleAudio": "assets/audio/b1/u03/tu_y_crois_serieusement.mp3",
           "exampleEnglish": "Do you seriously believe that?"
         }
       ],
@@ -1918,6 +1948,7 @@
           "audio": "assets/audio/b1/u03/les_reseaux_sociaux.mp3",
           "note": "Un réseau is a network. No signal on your phone? Pas de réseau.",
           "exampleFrench": "Je suis peu sur les réseaux sociaux.",
+          "exampleAudio": "assets/audio/b1/u03/je_suis_peu_sur_les_reseaux_sociaux.mp3",
           "exampleEnglish": "I'm not on social media much."
         },
         {
@@ -1930,6 +1961,7 @@
           "audio": "assets/audio/b1/u03/partager.mp3",
           "note": "For a post, and for a cake too.",
           "exampleFrench": "Elle partage tout avec ses amis.",
+          "exampleAudio": "assets/audio/b1/u03/elle_partage_tout_avec_ses_amis.mp3",
           "exampleEnglish": "She shares everything with her friends."
         },
         {
@@ -1942,6 +1974,7 @@
           "audio": "assets/audio/b1/u03/publier.mp3",
           "note": "For a photo online, or for a book. Informally: poster.",
           "exampleFrench": "Il a publié une photo de nous.",
+          "exampleAudio": "assets/audio/b1/u03/il_a_publie_une_photo_de_nous.mp3",
           "exampleEnglish": "He posted a photo of us."
         },
         {
@@ -1953,6 +1986,7 @@
           "audio": "assets/audio/b1/u03/un_ecran.mp3",
           "note": "On a phone, a computer or at the cinema.",
           "exampleFrench": "Les enfants passent trop de temps devant un écran.",
+          "exampleAudio": "assets/audio/b1/u03/les_enfants_passent_trop_de_temps_devant_un_ecran.mp3",
           "exampleEnglish": "Children spend too much time in front of a screen."
         },
         {
@@ -1964,6 +1998,7 @@
           "audio": "assets/audio/b1/u03/un_lien.mp3",
           "note": "Online, and between people: un lien de famille.",
           "exampleFrench": "Ne clique pas sur ce lien !",
+          "exampleAudio": "assets/audio/b1/u03/ne_clique_pas_sur_ce_lien.mp3",
           "exampleEnglish": "Don't click on this link!"
         },
         {
@@ -1976,6 +2011,7 @@
           "audio": "assets/audio/b1/u03/supprimer.mp3",
           "note": "For a message, a photo or an account.",
           "exampleFrench": "J'ai supprimé l'application.",
+          "exampleAudio": "assets/audio/b1/u03/jai_supprime_lapplication.mp3",
           "exampleEnglish": "I deleted the app."
         },
         {
@@ -1987,6 +2023,7 @@
           "audio": "assets/audio/b1/u03/un_mot_de_passe.mp3",
           "note": "Word for word: \"a word to pass\".",
           "exampleFrench": "J'ai oublié mon mot de passe.",
+          "exampleAudio": "assets/audio/b1/u03/jai_oublie_mon_mot_de_passe.mp3",
           "exampleEnglish": "I've forgotten my password."
         },
         {
@@ -1998,6 +2035,7 @@
           "audio": "assets/audio/b1/u03/la_vie_privee.mp3",
           "note": "What belongs to nobody but you.",
           "exampleFrench": "Il faut protéger sa vie privée.",
+          "exampleAudio": "assets/audio/b1/u03/il_faut_proteger_sa_vie_privee.mp3",
           "exampleEnglish": "You have to protect your privacy."
         },
         {
@@ -2010,6 +2048,7 @@
           "audio": "assets/audio/b1/u03/suivre.mp3",
           "note": "Je suis, tu suis, il suit. Yes, je suis is also \"I follow\"!",
           "exampleFrench": "Je suis cette artiste sur Internet.",
+          "exampleAudio": "assets/audio/b1/u03/je_suis_cette_artiste_sur_internet.mp3",
           "exampleEnglish": "I follow this artist online."
         },
         {
@@ -2021,6 +2060,7 @@
           "audio": "assets/audio/b1/u03/connu.mp3",
           "note": "From connaître. Someone very famous is célèbre.",
           "exampleFrench": "C'est un acteur très connu.",
+          "exampleAudio": "assets/audio/b1/u03/cest_un_acteur_tres_connu.mp3",
           "exampleEnglish": "He's a very well-known actor."
         }
       ],
@@ -3017,5 +3057,50 @@
       "À mon avis, c'est faux"
     ],
     "maxTurns": 8
-  }
+  },
+  "answers": [
+    {"french":"J'ai lu un article intéressant dans le journal.","audio":"assets/audio/b1/u03/jai_lu_un_article_interessant_dans_le_journal.mp3"},
+    {"french":"Je regarde les infos tous les soirs.","audio":"assets/audio/b1/u03/je_regarde_les_infos_tous_les_soirs.mp3"},
+    {"french":"Le journaliste a posé une question difficile.","audio":"assets/audio/b1/u03/le_journaliste_a_pose_une_question_difficile.mp3"},
+    {"french":"C'est mon émission préférée à la radio.","audio":"assets/audio/b1/u03/cest_mon_emission_preferee_a_la_radio.mp3"},
+    {"french":"J'ai lu un article là-dessus.","audio":"assets/audio/b1/u03/jai_lu_un_article_la_dessus.mp3"},
+    {"french":"Comment tu t'informes ?","audio":"assets/audio/b1/u03/comment_tu_tinformes.mp3"},
+    {"french":"C'est une bonne émission.","audio":"assets/audio/b1/u03/cest_une_bonne_emission.mp3"},
+    {"french":"Je m'informe… Je regarde…","audio":"assets/audio/b1/u03/je_minforme_je_regarde.mp3"},
+    {"french":"Il dit qu'il n'a pas le temps.","audio":"assets/audio/b1/u03/il_dit_quil_na_pas_le_temps.mp3"},
+    {"french":"Elle n'a pas répondu.","audio":"assets/audio/b1/u03/elle_na_pas_repondu.mp3"},
+    {"french":"Ils veulent savoir à quelle heure tu pars.","audio":"assets/audio/b1/u03/ils_veulent_savoir_a_quelle_heure_tu_pars.mp3"},
+    {"french":"Il a expliqué que le magasin était fermé.","audio":"assets/audio/b1/u03/il_a_explique_que_le_magasin_etait_ferme.mp3"},
+    {"french":"Je t'ai laissé un message.","audio":"assets/audio/b1/u03/je_tai_laisse_un_message.mp3"},
+    {"french":"Il dit qu'il vient.","audio":"assets/audio/b1/u03/il_dit_quil_vient.mp3"},
+    {"french":"Il veut savoir où tu es.","audio":"assets/audio/b1/u03/il_veut_savoir_ou_tu_es.mp3"},
+    {"french":"Promis !","audio":"assets/audio/b1/u03/promis.mp3"},
+    {"french":"Il explique qu'il est malade.","audio":"assets/audio/b1/u03/il_explique_quil_est_malade.mp3"},
+    {"french":"… dit que… et demande si…","audio":"assets/audio/b1/u03/dit_que_et_demande_si.mp3"},
+    {"french":"Vérifie la source avant de partager cet article.","audio":"assets/audio/b1/u03/verifie_la_source_avant_de_partager_cet_article.mp3"},
+    {"french":"Ce n'est qu'une rumeur, je ne suis pas inquiet.","audio":"assets/audio/b1/u03/ce_nest_quune_rumeur_je_ne_suis_pas_inquiet.mp3"},
+    {"french":"Cette image n'est pas de cette année.","audio":"assets/audio/b1/u03/cette_image_nest_pas_de_cette_annee.mp3"},
+    {"french":"Quelle est la source ?","audio":"assets/audio/b1/u03/quelle_est_la_source.mp3"},
+    {"french":"Tu mens !","audio":"assets/audio/b1/u03/tu_mens.mp3"},
+    {"french":"C'est une fausse info.","audio":"assets/audio/b1/u03/cest_une_fausse_info.mp3"},
+    {"french":"Sérieusement ? Je ne te crois pas.","audio":"assets/audio/b1/u03/serieusement_je_ne_te_crois_pas.mp3"},
+    {"french":"Il paraît que… Mais en fait…","audio":"assets/audio/b1/u03/il_parait_que_mais_en_fait.mp3"},
+    {"french":"Elle partage trop de photos sur les réseaux sociaux.","audio":"assets/audio/b1/u03/elle_partage_trop_de_photos_sur_les_reseaux_sociaux.mp3"},
+    {"french":"Je t'envoie le lien.","audio":"assets/audio/b1/u03/je_tenvoie_le_lien.mp3"},
+    {"french":"La vie privée est importante, même sur Internet.","audio":"assets/audio/b1/u03/la_vie_privee_est_importante_meme_sur_internet.mp3"},
+    {"french":"Tu peux partager cet article avec tes amis ?","audio":"assets/audio/b1/u03/tu_peux_partager_cet_article_avec_tes_amis.mp3"},
+    {"french":"Il a publié une photo.","audio":"assets/audio/b1/u03/il_a_publie_une_photo.mp3"},
+    {"french":"Tu devrais supprimer cette photo.","audio":"assets/audio/b1/u03/tu_devrais_supprimer_cette_photo.mp3"},
+    {"french":"C'est ma vie privée.","audio":"assets/audio/b1/u03/cest_ma_vie_privee.mp3"},
+    {"french":"Ne publie pas ça !","audio":"assets/audio/b1/u03/ne_publie_pas_ca.mp3"},
+    {"french":"D'un côté… De l'autre…","audio":"assets/audio/b1/u03/dun_cote_de_lautre.mp3"},
+    {"french":"Il dit qu'un ami lui a envoyé le message.","audio":"assets/audio/b1/u03/il_dit_quun_ami_lui_a_envoye_le_message.mp3"},
+    {"french":"Je ne comprends pas ce que dit cet article.","audio":"assets/audio/b1/u03/je_ne_comprends_pas_ce_que_dit_cet_article.mp3"},
+    {"french":"Le journaliste n'a pas répondu à la question.","audio":"assets/audio/b1/u03/le_journaliste_na_pas_repondu_a_la_question.mp3"},
+    {"french":"Il a promis de vérifier la prochaine fois.","audio":"assets/audio/b1/u03/il_a_promis_de_verifier_la_prochaine_fois.mp3"},
+    {"french":"Ne donne pas ton mot de passe !","audio":"assets/audio/b1/u03/ne_donne_pas_ton_mot_de_passe.mp3"},
+    {"french":"J'ai seulement lu le titre.","audio":"assets/audio/b1/u03/jai_seulement_lu_le_titre.mp3"},
+    {"french":"C'est dans le journal.","audio":"assets/audio/b1/u03/cest_dans_le_journal.mp3"},
+    {"french":"Avant de partager, il faut… Tu devrais…","audio":"assets/audio/b1/u03/avant_de_partager_il_faut_tu_devrais.mp3"}
+  ]
 }
