@@ -2698,9 +2698,86 @@
       "id": "a1-u03-l5",
       "title": "Meeting people in Abidjan",
       "outcome": "You can introduce yourself fully to someone new.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u03-l5-g1",
+          "type": "ruleCard",
+          "title": "Man or woman?",
+          "question": "Awa is a woman. Which is right?",
+          "note": "You already know “Tunde est nigérian.”",
+          "answer": "Awa est nigériane.",
+          "options": [
+            "Awa est nigérian.",
+            "Awa est nigériane.",
+            "Awa est nigérians."
+          ],
+          "points": [
+            {
+              "word": "un",
+              "rule": "goes with a man or a masculine word",
+              "french": "Lagos est une ville.",
+              "english": "Lagos is a city.",
+              "highlight": "une"
+            },
+            {
+              "word": "-e",
+              "rule": "is added to many words for a woman, and you often hear the difference",
+              "french": "Paul est canadien.",
+              "english": "Paul is Canadian.",
+              "highlight": "canadien"
+            }
+          ],
+          "drills": [
+            "a1-u03-l5-g2",
+            "a1-u03-l5-g3",
+            "a1-u03-l5-g4",
+            "a1-u03-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u03-l5-g2",
+          "type": "fillGap",
+          "prompt": "Le Sénégal est ___ pays.",
+          "answer": "un",
+          "options": [
+            "un",
+            "une"
+          ]
+        },
+        {
+          "id": "a1-u03-l5-g3",
+          "type": "fillGap",
+          "prompt": "C'est ___ ville.",
+          "answer": "une",
+          "options": [
+            "un",
+            "une"
+          ]
+        },
+        {
+          "id": "a1-u03-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "Marie is from Canada. What is she?",
+          "answer": "Elle est canadienne.",
+          "options": [
+            "Elle est canadien.",
+            "Elle est canadienne.",
+            "Il est canadienne."
+          ]
+        },
+        {
+          "id": "a1-u03-l5-g5",
+          "type": "match",
+          "prompt": "Match the man's word to the woman's.",
+          "pairs": {
+            "vendeur": "vendeuse",
+            "infirmier": "infirmière",
+            "sénégalais": "sénégalaise",
+            "canadien": "canadienne"
+          }
+        },
         {
           "id": "a1-u03-l5-e1",
           "type": "speedRound",
