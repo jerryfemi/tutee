@@ -3264,54 +3264,24 @@
         {
           "id": "a1-u08-s1-e3",
           "type": "soundAlike",
-          "answer": "deux",
-          "options": [
-            {
-              "word": "doux",
-              "english": "soft, sweet",
-              "french": "Doux",
-              "audio": "assets/audio/a1/u08/doux.mp3"
-            },
-            {
-              "word": "deux",
-              "english": "two",
-              "french": "Deux",
-              "audio": "assets/audio/a1/u02/deux.mp3"
-            }
-          ]
-        },
-        {
-          "id": "a1-u08-s1-e4",
-          "type": "soundAlike",
           "answer": "peu",
           "options": [
-            {
-              "word": "peu",
-              "english": "little",
-              "french": "peu",
-              "audio": "assets/audio/a1/u03/part_peu.mp3"
-            },
             {
               "word": "pou",
               "english": "louse",
               "french": "pou",
               "audio": "assets/audio/a1/u07/part_pou.mp3"
+            },
+            {
+              "word": "peu",
+              "english": "little",
+              "french": "peu",
+              "audio": "assets/audio/a1/u03/part_peu.mp3"
             }
           ]
         },
         {
-          "id": "a1-u08-s1-e5",
-          "type": "multipleChoice",
-          "prompt": "How do you get from “é” to “eu”?",
-          "answer": "Keep your tongue and round your lips",
-          "options": [
-            "Pull your tongue back",
-            "Open your jaw wide",
-            "Keep your tongue and round your lips"
-          ]
-        },
-        {
-          "id": "a1-u08-s1-e6",
+          "id": "a1-u08-s1-e4",
           "type": "soundAlike",
           "answer": "des",
           "options": [
@@ -3330,21 +3300,51 @@
           ]
         },
         {
-          "id": "a1-u08-s1-e7",
+          "id": "a1-u08-s1-e5",
+          "type": "multipleChoice",
+          "prompt": "How do you get from “é” to “eu”?",
+          "answer": "Keep your tongue and round your lips",
+          "options": [
+            "Pull your tongue back",
+            "Open your jaw wide",
+            "Keep your tongue and round your lips"
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e6",
           "type": "soundAlike",
-          "answer": "doux",
+          "answer": "peu",
           "options": [
             {
-              "word": "doux",
-              "english": "soft, sweet",
-              "french": "Doux",
-              "audio": "assets/audio/a1/u08/doux.mp3"
+              "word": "peu",
+              "english": "little",
+              "french": "peu",
+              "audio": "assets/audio/a1/u03/part_peu.mp3"
+            },
+            {
+              "word": "pou",
+              "english": "louse",
+              "french": "pou",
+              "audio": "assets/audio/a1/u07/part_pou.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u08-s1-e7",
+          "type": "soundAlike",
+          "answer": "deux",
+          "options": [
+            {
+              "word": "des",
+              "english": "some",
+              "french": "Des euros",
+              "audio": "assets/audio/a1/u08/des_euros.mp3"
             },
             {
               "word": "deux",
               "english": "two",
-              "french": "Deux",
-              "audio": "assets/audio/a1/u02/deux.mp3"
+              "french": "Deux euros",
+              "audio": "assets/audio/a1/u08/deux_euros.mp3"
             }
           ]
         },
