@@ -17,6 +17,7 @@ class FeedbackPanel extends StatelessWidget {
     required this.grade,
     required this.onNext,
     this.nextLabel = 'Next',
+    this.title,
     this.answer,
     this.audio,
     this.line,
@@ -25,6 +26,9 @@ class FeedbackPanel extends StatelessWidget {
   final AnswerGrade grade;
   final VoidCallback onNext;
   final String nextLabel;
+
+  /// Said instead of the grade's own word, such as "Good guess!".
+  final String? title;
 
   /// The right answer, in full. Null when it is already on screen, as with
   /// tapped options, or when there isn't one answer, as with matching. It can
@@ -39,7 +43,7 @@ class FeedbackPanel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final (background, content, icon, title, fallback) = switch (grade) {
+    final (background, content, icon, heading, fallback) = switch (grade) {
       AnswerGrade.correct => (
         AppColors.successSoft,
         AppColors.successText,
@@ -118,7 +122,7 @@ class FeedbackPanel extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                title,
+                                title ?? heading,
                                 style: AppText.heading2.copyWith(
                                   color: content,
                                 ),
