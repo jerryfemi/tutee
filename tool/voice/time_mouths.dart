@@ -1,12 +1,13 @@
 // Finds when each sound is heard in Pompon's recordings, for his lip-sync.
 //
-//   dart run tool/voice/time_mouths.dart
+//   dart run tool/voice/time_mouths.dart          new and replaced recordings
+//   dart run tool/voice/time_mouths.dart --all    every recording again
 //
-// Run it after replacing recordings by hand, or after changing how a spelling
-// is said in lib/core/lip_sync/french_mouth.dart. record_lines.dart does it
-// for the lines it records. It works for any voice, offline, in a few seconds.
+// Run it after replacing recordings by hand. record_lines.dart does it for the
+// lines it records. A French speech model finds each sound (see
+// hear_phones.py), so it works for any voice. It costs nothing.
 //
-// Needs ffmpeg.
+// Needs ffmpeg and uv.
 
 import 'dart:convert';
 import 'dart:io';
@@ -16,11 +17,11 @@ import 'package:tutee/core/services/app_lines.dart';
 import 'mouth_file.dart';
 import 'spoken_line.dart';
 
-Future<void> main() async {
+Future<void> main(List<String> args) async {
   final lines = everyLine();
-  await saveMouths(lines);
+  await saveMouths(lines, again: args.contains('--all'));
   final timed = lines.where((line) => File(line.path).existsSync()).length;
-  stdout.writeln('Timed $timed recordings');
+  stdout.writeln('$timed recordings have mouth times');
 }
 
 /// All lines of the written units, and those outside the lessons.
