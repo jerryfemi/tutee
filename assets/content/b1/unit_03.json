@@ -2575,9 +2575,95 @@
       "id": "b1-u03-l5",
       "title": "Is it true?",
       "outcome": "You can talk about a news story, say who said what, and check it.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u03-l5-g1",
+          "type": "ruleCard",
+          "title": "Passing on what someone said",
+          "question": "Léa asks, “Are you coming?” How do you report it?",
+          "note": "You already know “Il dit qu'il est fatigué.”",
+          "answer": "Elle demande si tu viens.",
+          "options": [
+            "Elle demande que tu viens.",
+            "Elle demande si tu viens.",
+            "Elle demande est-ce que tu viens."
+          ],
+          "points": [
+            {
+              "word": "que",
+              "rule": "reports something said",
+              "french": "Il dit qu'il est fatigué.",
+              "english": "He says he's tired.",
+              "highlight": "qu'"
+            },
+            {
+              "word": "si",
+              "rule": "reports a yes-or-no question",
+              "french": "Elle demande si tu viens.",
+              "english": "She's asking if you're coming.",
+              "highlight": "si"
+            },
+            {
+              "word": "où, ce que",
+              "rule": "report the other questions",
+              "french": "Il veut savoir où tu habites.",
+              "english": "He wants to know where you live.",
+              "highlight": "où"
+            }
+          ],
+          "drills": [
+            "b1-u03-l5-g2",
+            "b1-u03-l5-g3",
+            "b1-u03-l5-g4",
+            "b1-u03-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u03-l5-g2",
+          "type": "fillGap",
+          "prompt": "Il demande ___ tu es libre ce soir.",
+          "answer": "si",
+          "options": [
+            "que",
+            "ce que",
+            "si"
+          ]
+        },
+        {
+          "id": "b1-u03-l5-g3",
+          "type": "fillGap",
+          "prompt": "Je ne sais pas ___ je veux.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "qu'est-ce que",
+            "si"
+          ]
+        },
+        {
+          "id": "b1-u03-l5-g4",
+          "type": "fillGap",
+          "prompt": "Il explique ___ le train est annulé.",
+          "answer": "que",
+          "options": [
+            "si",
+            "que",
+            "ce que"
+          ]
+        },
+        {
+          "id": "b1-u03-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "“Où tu habites ?” How do you report it?",
+          "answer": "Il veut savoir où tu habites.",
+          "options": [
+            "Il veut savoir où habites-tu.",
+            "Il veut savoir que tu habites.",
+            "Il veut savoir où tu habites."
+          ]
+        },
         {
           "id": "b1-u03-l5-e1",
           "type": "speedRound",

@@ -2575,9 +2575,95 @@
       "id": "b1-u08-l5",
       "title": "The big dinner",
       "outcome": "You can share your culture and ask about someone else's.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u08-l5-g1",
+          "type": "ruleCard",
+          "title": "Going to and coming from",
+          "question": "How do you say “Awa comes from Senegal”?",
+          "note": "You already know “J'habite en France.”",
+          "answer": "Awa vient du Sénégal.",
+          "options": [
+            "Awa vient de le Sénégal.",
+            "Awa vient du Sénégal.",
+            "Awa vient au Sénégal."
+          ],
+          "points": [
+            {
+              "word": "en",
+              "rule": "is to or in a feminine country",
+              "french": "En Belgique, on parle trois langues.",
+              "english": "In Belgium they speak three languages.",
+              "highlight": "En"
+            },
+            {
+              "word": "au, aux",
+              "rule": "are for a masculine country, or more than one",
+              "french": "Il fait chaud au Maroc.",
+              "english": "It's hot in Morocco.",
+              "highlight": "au"
+            },
+            {
+              "word": "du",
+              "rule": "is from a masculine country",
+              "french": "Awa vient du Sénégal.",
+              "english": "Awa comes from Senegal.",
+              "highlight": "du"
+            }
+          ],
+          "drills": [
+            "b1-u08-l5-g2",
+            "b1-u08-l5-g3",
+            "b1-u08-l5-g4",
+            "b1-u08-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u08-l5-g2",
+          "type": "fillGap",
+          "prompt": "Elle habite ___ Antilles.",
+          "answer": "aux",
+          "options": [
+            "en",
+            "au",
+            "aux"
+          ]
+        },
+        {
+          "id": "b1-u08-l5-g3",
+          "type": "fillGap",
+          "prompt": "Mon oncle habite ___ Maroc.",
+          "answer": "au",
+          "options": [
+            "au",
+            "en",
+            "à la"
+          ]
+        },
+        {
+          "id": "b1-u08-l5-g4",
+          "type": "multipleChoice",
+          "prompt": "How do you say “I live in Morocco”?",
+          "answer": "J'habite au Maroc.",
+          "options": [
+            "J'habite en Maroc.",
+            "J'habite au Maroc.",
+            "J'habite à Maroc."
+          ]
+        },
+        {
+          "id": "b1-u08-l5-g5",
+          "type": "fillGap",
+          "prompt": "Il vient ___ Nigeria.",
+          "answer": "du",
+          "options": [
+            "de la",
+            "au",
+            "du"
+          ]
+        },
         {
           "id": "b1-u08-l5-e1",
           "type": "speedRound",

@@ -2567,9 +2567,95 @@
       "id": "b1-u05-l5",
       "title": "The empty field",
       "outcome": "You can describe a problem in your town and defend an idea.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u05-l5-g1",
+          "type": "ruleCard",
+          "title": "Saying how",
+          "question": "How do you say “by sorting”?",
+          "note": "You already know “En marchant.”",
+          "answer": "en triant",
+          "options": [
+            "en trier",
+            "en triant",
+            "par triant"
+          ],
+          "points": [
+            {
+              "word": "en + -ant",
+              "rule": "says how, or at the same time",
+              "french": "J'écoute la radio en marchant.",
+              "english": "I listen to the radio while walking.",
+              "highlight": "en marchant"
+            },
+            {
+              "word": "de plus en plus",
+              "rule": "is more and more",
+              "french": "Il y a de plus en plus de voitures.",
+              "english": "There are more and more cars.",
+              "highlight": "de plus en plus"
+            },
+            {
+              "word": "de moins en moins",
+              "rule": "is less and less",
+              "french": "Il pleut de moins en moins.",
+              "english": "It's raining less and less.",
+              "highlight": "de moins en moins"
+            }
+          ],
+          "drills": [
+            "b1-u05-l5-g2",
+            "b1-u05-l5-g3",
+            "b1-u05-l5-g4",
+            "b1-u05-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u05-l5-g2",
+          "type": "fillGap",
+          "prompt": "On apprend en ___ des erreurs.",
+          "answer": "faisant",
+          "options": [
+            "faire",
+            "fait",
+            "faisant"
+          ]
+        },
+        {
+          "id": "b1-u05-l5-g3",
+          "type": "fillGap",
+          "prompt": "On aide la planète en ___ les déchets.",
+          "answer": "triant",
+          "options": [
+            "triant",
+            "trier",
+            "trié"
+          ]
+        },
+        {
+          "id": "b1-u05-l5-g4",
+          "type": "fillGap",
+          "prompt": "Il y a de moins ___ moins d'oiseaux.",
+          "answer": "en",
+          "options": [
+            "et",
+            "en",
+            "de"
+          ]
+        },
+        {
+          "id": "b1-u05-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "How do you say “There are more and more people”?",
+          "answer": "Il y a de plus en plus de monde.",
+          "options": [
+            "Il y a plus et plus de monde.",
+            "Il y a de plus de plus de monde.",
+            "Il y a de plus en plus de monde."
+          ]
+        },
         {
           "id": "b1-u05-l5-e1",
           "type": "speedRound",

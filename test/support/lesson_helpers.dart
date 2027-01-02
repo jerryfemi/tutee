@@ -165,6 +165,10 @@ Future<void> playRight(WidgetTester tester, Exercise e) async {
   switch (e) {
     case WordCardExercise() || SoundCardExercise():
       return tap(tester, 'Got it');
+    case RuleCardExercise(:final answer):
+      await tapOn(tester, tile(answer));
+      await tap(tester, 'Show me the rule');
+      return tap(tester, 'Got it');
     case ShadowingExercise() || RepeatAfterMeExercise() || SayItExercise():
       await tapMic(tester, 'Start recording');
       await tapMic(tester, 'Stop recording');

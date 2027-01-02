@@ -2550,9 +2550,95 @@
       "id": "a2-u04-l5",
       "title": "A visit to the doctor",
       "outcome": "You can tell a doctor what is wrong, and follow the advice.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u04-l5-g1",
+          "type": "ruleCard",
+          "title": "Au, à la or aux?",
+          "question": "How do you say “I have a sore back”?",
+          "note": "You already know “J'ai mal à la tête.”",
+          "answer": "J'ai mal au dos.",
+          "options": [
+            "J'ai mal à le dos.",
+            "J'ai mal au dos.",
+            "J'ai mal à la dos."
+          ],
+          "points": [
+            {
+              "word": "au",
+              "rule": "is à + le, for masculine words",
+              "french": "Mon père a mal au dos.",
+              "english": "My father has a bad back.",
+              "highlight": "au"
+            },
+            {
+              "word": "aux",
+              "rule": "is à + les, for more than one",
+              "french": "J'ai couru, j'ai mal aux jambes.",
+              "english": "I ran, my legs hurt.",
+              "highlight": "aux"
+            },
+            {
+              "word": "Prenez",
+              "rule": "is an order: the verb starts, with no vous",
+              "french": "Prenez ce médicament le soir.",
+              "english": "Take this medicine in the evening.",
+              "highlight": "Prenez"
+            }
+          ],
+          "drills": [
+            "a2-u04-l5-g2",
+            "a2-u04-l5-g3",
+            "a2-u04-l5-g4",
+            "a2-u04-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u04-l5-g2",
+          "type": "fillGap",
+          "prompt": "J'ai mal ___ ventre.",
+          "answer": "au",
+          "options": [
+            "aux",
+            "à la",
+            "au"
+          ]
+        },
+        {
+          "id": "a2-u04-l5-g3",
+          "type": "fillGap",
+          "prompt": "J'ai mal ___ gorge.",
+          "answer": "à la",
+          "options": [
+            "à la",
+            "au",
+            "aux"
+          ]
+        },
+        {
+          "id": "a2-u04-l5-g4",
+          "type": "fillGap",
+          "prompt": "___ au lit pendant deux jours.",
+          "answer": "Restez",
+          "options": [
+            "Rester",
+            "Restez",
+            "Restes"
+          ]
+        },
+        {
+          "id": "a2-u04-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "Tell your doctor's patient not to go out.",
+          "answer": "Ne sortez pas.",
+          "options": [
+            "Sortez ne pas.",
+            "Ne pas vous sortez.",
+            "Ne sortez pas."
+          ]
+        },
         {
           "id": "a2-u04-l5-e1",
           "type": "speedRound",

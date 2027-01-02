@@ -2564,9 +2564,96 @@
       "id": "b1-u09-l5",
       "title": "What is it called again?",
       "outcome": "You can explain a thing without its name, and link your ideas.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u09-l5-g1",
+          "type": "ruleCard",
+          "title": "Qui, que, où or dont?",
+          "question": "How do you say “the book I need”?",
+          "note": "You already know “J'ai besoin de…”",
+          "answer": "le livre dont j'ai besoin",
+          "options": [
+            "le livre que j'ai besoin",
+            "le livre dont j'ai besoin",
+            "le livre qui j'ai besoin"
+          ],
+          "points": [
+            {
+              "word": "qui",
+              "rule": "is followed by the verb",
+              "french": "C'est un ami qui habite à Lyon.",
+              "english": "It's a friend who lives in Lyon.",
+              "highlight": "qui"
+            },
+            {
+              "word": "que",
+              "rule": "is followed by who does it, où is for a place or a time",
+              "french": "C'est le livre que je préfère.",
+              "english": "It's the book I like best.",
+              "highlight": "que"
+            },
+            {
+              "word": "dont",
+              "rule": "goes with verbs that take de",
+              "french": "C'est l'outil dont j'ai besoin.",
+              "english": "It's the tool I need.",
+              "highlight": "dont"
+            }
+          ],
+          "drills": [
+            "b1-u09-l5-g2",
+            "b1-u09-l5-g3",
+            "b1-u09-l5-g4",
+            "b1-u09-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u09-l5-g2",
+          "type": "fillGap",
+          "prompt": "C'est la ville ___ je suis né.",
+          "answer": "où",
+          "options": [
+            "que",
+            "dont",
+            "où"
+          ]
+        },
+        {
+          "id": "b1-u09-l5-g3",
+          "type": "fixTheMistake",
+          "wrong": "C'est le film que je t'ai parlé.",
+          "answer": "C'est le film dont je t'ai parlé.",
+          "options": [
+            "dont",
+            "que",
+            "qui"
+          ],
+          "why": "Parler de, so use dont."
+        },
+        {
+          "id": "b1-u09-l5-g4",
+          "type": "fillGap",
+          "prompt": "Ceux ___ veulent partir peuvent partir.",
+          "answer": "qui",
+          "options": [
+            "que",
+            "qui",
+            "dont"
+          ]
+        },
+        {
+          "id": "b1-u09-l5-g5",
+          "type": "fillGap",
+          "prompt": "Rends-moi ma clé, j'___ ai besoin !",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en"
+          ]
+        },
         {
           "id": "b1-u09-l5-e1",
           "type": "speedRound",

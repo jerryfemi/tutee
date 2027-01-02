@@ -422,6 +422,41 @@ Map<String, dynamic> _$TranslateExerciseToJson(TranslateExercise instance) =>
       'type': instance.$type,
     };
 
+RuleCardExercise _$RuleCardExerciseFromJson(
+  Map<String, dynamic> json,
+) => RuleCardExercise(
+  id: json['id'] as String,
+  title: json['title'] as String,
+  question: json['question'] as String,
+  answer: json['answer'] as String,
+  options: (json['options'] as List<dynamic>).map((e) => e as String).toList(),
+  points: (json['points'] as List<dynamic>)
+      .map((e) => RulePoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  note: json['note'] as String?,
+  drills:
+      (json['drills'] as List<dynamic>?)?.map((e) => e as String).toList() ??
+      const <String>[],
+  itemId: json['itemId'] as String?,
+  hint: json['hint'] as String?,
+  $type: json['type'] as String?,
+);
+
+Map<String, dynamic> _$RuleCardExerciseToJson(RuleCardExercise instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'title': instance.title,
+      'question': instance.question,
+      'answer': instance.answer,
+      'options': instance.options,
+      'points': instance.points.map((e) => e.toJson()).toList(),
+      'note': ?instance.note,
+      'drills': instance.drills,
+      'itemId': ?instance.itemId,
+      'hint': ?instance.hint,
+      'type': instance.$type,
+    };
+
 RepeatAfterMeExercise _$RepeatAfterMeExerciseFromJson(
   Map<String, dynamic> json,
 ) => RepeatAfterMeExercise(
@@ -622,6 +657,23 @@ Map<String, dynamic> _$DetectiveExerciseToJson(DetectiveExercise instance) =>
       'itemId': ?instance.itemId,
       'hint': ?instance.hint,
       'type': instance.$type,
+    };
+
+_RulePoint _$RulePointFromJson(Map<String, dynamic> json) => _RulePoint(
+  word: json['word'] as String,
+  rule: json['rule'] as String,
+  french: json['french'] as String,
+  english: json['english'] as String,
+  highlight: json['highlight'] as String?,
+);
+
+Map<String, dynamic> _$RulePointToJson(_RulePoint instance) =>
+    <String, dynamic>{
+      'word': instance.word,
+      'rule': instance.rule,
+      'french': instance.french,
+      'english': instance.english,
+      'highlight': ?instance.highlight,
     };
 
 _SoundOption _$SoundOptionFromJson(Map<String, dynamic> json) => _SoundOption(

@@ -2551,9 +2551,96 @@
       "id": "a2-u06-l5",
       "title": "Your town or mine?",
       "outcome": "You can talk about the weather and compare two towns.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u06-l5-g1",
+          "type": "ruleCard",
+          "title": "Comparing",
+          "question": "How do you say “better than” about coffee?",
+          "note": "You already know “Plus grand que.”",
+          "answer": "Meilleur que",
+          "options": [
+            "Plus bon que",
+            "Meilleur que",
+            "Mieux de"
+          ],
+          "points": [
+            {
+              "word": "plus… que",
+              "rule": "is more than. moins… que is less than, aussi… que is as",
+              "french": "Le train est aussi rapide que l'avion.",
+              "english": "The train is as fast as the plane.",
+              "highlight": "aussi"
+            },
+            {
+              "word": "meilleur",
+              "rule": "is the better of a thing, mieux is better for a verb",
+              "french": "Ce café est meilleur que le thé.",
+              "english": "This coffee is better than the tea.",
+              "highlight": "meilleur"
+            },
+            {
+              "word": "le plus",
+              "rule": "is the most. It matches: la plus, les plus",
+              "french": "C'est le plus beau pays du monde.",
+              "english": "It's the most beautiful country in the world.",
+              "highlight": "le plus"
+            }
+          ],
+          "drills": [
+            "a2-u06-l5-g2",
+            "a2-u06-l5-g3",
+            "a2-u06-l5-g4",
+            "a2-u06-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u06-l5-g2",
+          "type": "fillGap",
+          "prompt": "Le bus est ___ cher que le train.",
+          "answer": "moins",
+          "options": [
+            "mieux",
+            "meilleur",
+            "moins"
+          ]
+        },
+        {
+          "id": "a2-u06-l5-g3",
+          "type": "fillGap",
+          "prompt": "Elle chante ___ que moi.",
+          "answer": "mieux",
+          "options": [
+            "mieux",
+            "meilleur",
+            "meilleure"
+          ]
+        },
+        {
+          "id": "a2-u06-l5-g4",
+          "type": "fillGap",
+          "prompt": "C'est ___ plus grande ville du pays.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ]
+        },
+        {
+          "id": "a2-u06-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Cette saison est la meilleur.",
+          "answer": "Cette saison est la meilleure.",
+          "options": [
+            "meilleure",
+            "meilleur",
+            "mieux"
+          ],
+          "why": "Saison is feminine, so it is meilleure."
+        },
         {
           "id": "a2-u06-l5-e1",
           "type": "speedRound",

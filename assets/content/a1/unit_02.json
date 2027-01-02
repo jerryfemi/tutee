@@ -2413,9 +2413,85 @@
       "id": "a1-u02-l5",
       "title": "Signing up for class",
       "outcome": "You can sign up for a class in French.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a1-u02-l5-g1",
+          "type": "ruleCard",
+          "title": "Être or avoir?",
+          "question": "How do you say “I am twenty”?",
+          "note": "You already know “J'ai un café.”",
+          "answer": "J'ai vingt ans.",
+          "options": [
+            "Je suis vingt ans.",
+            "J'ai vingt ans.",
+            "J'ai vingt."
+          ],
+          "points": [
+            {
+              "word": "avoir",
+              "rule": "is for your age: you “have” your years",
+              "french": "J'ai vingt ans",
+              "english": "I'm twenty",
+              "highlight": "J'ai"
+            },
+            {
+              "word": "être",
+              "rule": "is for who you are or how you are",
+              "french": "Je suis fatigué.",
+              "english": "I'm tired.",
+              "highlight": "suis"
+            }
+          ],
+          "drills": [
+            "a1-u02-l5-g2",
+            "a1-u02-l5-g3",
+            "a1-u02-l5-g4",
+            "a1-u02-l5-g5"
+          ]
+        },
+        {
+          "id": "a1-u02-l5-g2",
+          "type": "fillGap",
+          "prompt": "Il ___ dix ans.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est"
+          ]
+        },
+        {
+          "id": "a1-u02-l5-g3",
+          "type": "fillGap",
+          "prompt": "Nous ___ amis.",
+          "answer": "sommes",
+          "options": [
+            "avons",
+            "sommes"
+          ]
+        },
+        {
+          "id": "a1-u02-l5-g4",
+          "type": "fillGap",
+          "prompt": "Tu ___ quel âge ?",
+          "answer": "as",
+          "options": [
+            "as",
+            "es"
+          ]
+        },
+        {
+          "id": "a1-u02-l5-g5",
+          "type": "match",
+          "prompt": "Match the French to the English.",
+          "pairs": {
+            "Je suis": "I am",
+            "J'ai": "I have",
+            "Il est": "He is",
+            "Il a": "He has"
+          }
+        },
         {
           "id": "a1-u02-l5-e1",
           "type": "speedRound",

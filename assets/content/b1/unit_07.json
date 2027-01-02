@@ -2572,9 +2572,96 @@
       "id": "b1-u07-l5",
       "title": "The interview",
       "outcome": "You can go through a whole job interview in French.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "b1-u07-l5-g1",
+          "type": "ruleCard",
+          "title": "Before and after",
+          "question": "How do you say “after arriving”?",
+          "note": "You already know “Je suis arrivé.”",
+          "answer": "après être arrivé",
+          "options": [
+            "après avoir arrivé",
+            "après être arrivé",
+            "après arriver"
+          ],
+          "points": [
+            {
+              "word": "avant de",
+              "rule": "is followed by the dictionary form",
+              "french": "Lis tout avant de signer.",
+              "english": "Read everything before signing.",
+              "highlight": "avant de signer"
+            },
+            {
+              "word": "après avoir",
+              "rule": "plus the past form says after doing it",
+              "french": "Après avoir mangé, il a dormi.",
+              "english": "After eating, he slept.",
+              "highlight": "Après avoir"
+            },
+            {
+              "word": "après être",
+              "rule": "is for the verbs that take être",
+              "french": "Après être rentré, j'ai lu.",
+              "english": "After getting home, I read.",
+              "highlight": "Après être"
+            }
+          ],
+          "drills": [
+            "b1-u07-l5-g2",
+            "b1-u07-l5-g3",
+            "b1-u07-l5-g4",
+            "b1-u07-l5-g5"
+          ]
+        },
+        {
+          "id": "b1-u07-l5-g2",
+          "type": "fillGap",
+          "prompt": "Avant de ___, lave-toi les mains.",
+          "answer": "manger",
+          "options": [
+            "mangé",
+            "manges",
+            "manger"
+          ]
+        },
+        {
+          "id": "b1-u07-l5-g3",
+          "type": "fillGap",
+          "prompt": "Après ___ fini mon travail, je suis sorti.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "être",
+            "de"
+          ]
+        },
+        {
+          "id": "b1-u07-l5-g4",
+          "type": "fillGap",
+          "prompt": "Après ___ partis, ils ont téléphoné.",
+          "answer": "être",
+          "options": [
+            "avoir",
+            "être",
+            "de"
+          ]
+        },
+        {
+          "id": "b1-u07-l5-g5",
+          "type": "fixTheMistake",
+          "wrong": "Avant de signe, lisez tout.",
+          "answer": "Avant de signer, lisez tout.",
+          "options": [
+            "signer",
+            "signé",
+            "signez"
+          ],
+          "why": "After avant de, the verb stays whole."
+        },
         {
           "id": "b1-u07-l5-e1",
           "type": "speedRound",

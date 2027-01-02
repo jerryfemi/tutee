@@ -2559,9 +2559,95 @@
       "id": "a2-u07-l5",
       "title": "The old photo",
       "outcome": "You can talk about your childhood and listen to someone else's.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u07-l5-g1",
+          "type": "ruleCard",
+          "title": "How things used to be",
+          "question": "How do you say “I used to play”?",
+          "note": "You already know “J'étais” (I was).",
+          "answer": "Je jouais.",
+          "options": [
+            "Je jouerai.",
+            "Je jouais.",
+            "J'ai jouer."
+          ],
+          "points": [
+            {
+              "word": "nous",
+              "rule": "gives the start: nous jouons, so jou-",
+              "french": "Nous faisions la cuisine ensemble.",
+              "english": "We used to cook together.",
+              "highlight": "faisions"
+            },
+            {
+              "word": "-ais, -ait",
+              "rule": "are for je, tu, il and elle. They sound the same",
+              "french": "Je jouais dans la rue.",
+              "english": "I used to play in the street.",
+              "highlight": "jouais"
+            },
+            {
+              "word": "-ions, -iez, -aient",
+              "rule": "are for nous, vous, ils and elles",
+              "french": "Mes parents travaillaient beaucoup.",
+              "english": "My parents used to work a lot.",
+              "highlight": "travaillaient"
+            }
+          ],
+          "drills": [
+            "a2-u07-l5-g2",
+            "a2-u07-l5-g3",
+            "a2-u07-l5-g4",
+            "a2-u07-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u07-l5-g2",
+          "type": "fillGap",
+          "prompt": "Quand j'étais petit, j'___ un chien.",
+          "answer": "avais",
+          "options": [
+            "avait",
+            "avions",
+            "avais"
+          ]
+        },
+        {
+          "id": "a2-u07-l5-g3",
+          "type": "fillGap",
+          "prompt": "Nous ___ cinq enfants.",
+          "answer": "étions",
+          "options": [
+            "étions",
+            "étaient",
+            "étais"
+          ]
+        },
+        {
+          "id": "a2-u07-l5-g4",
+          "type": "fillGap",
+          "prompt": "Vous ___ la télé le soir ?",
+          "answer": "regardiez",
+          "options": [
+            "regardions",
+            "regardiez",
+            "regardaient"
+          ]
+        },
+        {
+          "id": "a2-u07-l5-g5",
+          "type": "match",
+          "prompt": "Match each person to the past of être.",
+          "pairs": {
+            "je": "étais",
+            "il": "était",
+            "nous": "étions",
+            "ils": "étaient"
+          }
+        },
         {
           "id": "a2-u07-l5-e1",
           "type": "speedRound",
