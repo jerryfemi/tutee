@@ -2546,9 +2546,93 @@
       "id": "a2-u05-l5",
       "title": "The room isn't right",
       "outcome": "You can check in, complain politely and sort out a trip.",
-      "phaseSizes": [6, 7, 7, 7, 9, 3],
+      "phaseSizes": [11, 7, 7, 7, 9, 3],
       "items": [],
       "exercises": [
+        {
+          "id": "a2-u05-l5-g1",
+          "type": "ruleCard",
+          "title": "Pendant or depuis?",
+          "question": "You are still waiting. How do you say “for an hour”?",
+          "note": "You already know “J'attends le train.”",
+          "answer": "J'attends depuis une heure.",
+          "options": [
+            "J'attends pendant une heure.",
+            "J'attends depuis une heure.",
+            "J'ai attendu depuis une heure hier."
+          ],
+          "points": [
+            {
+              "word": "depuis",
+              "rule": "is for something still going on",
+              "french": "J'attends le train depuis une heure.",
+              "english": "I've been waiting for the train for an hour.",
+              "highlight": "depuis"
+            },
+            {
+              "word": "pendant",
+              "rule": "is for something that is over",
+              "french": "Je suis resté à Paris pendant une semaine.",
+              "english": "I stayed in Paris for a week.",
+              "highlight": "pendant"
+            },
+            {
+              "word": "Pourriez-vous",
+              "rule": "asks politely. The verb after it stays whole",
+              "french": "Pourriez-vous répéter, s'il vous plaît ?",
+              "english": "Could you repeat, please?",
+              "highlight": "répéter"
+            }
+          ],
+          "drills": [
+            "a2-u05-l5-g2",
+            "a2-u05-l5-g3",
+            "a2-u05-l5-g4",
+            "a2-u05-l5-g5"
+          ]
+        },
+        {
+          "id": "a2-u05-l5-g2",
+          "type": "fillGap",
+          "prompt": "J'ai dormi à l'hôtel ___ deux nuits, puis je suis parti.",
+          "answer": "pendant",
+          "options": [
+            "pendant",
+            "depuis"
+          ]
+        },
+        {
+          "id": "a2-u05-l5-g3",
+          "type": "fillGap",
+          "prompt": "J'habite ici ___ un mois.",
+          "answer": "depuis",
+          "options": [
+            "pendant",
+            "depuis"
+          ]
+        },
+        {
+          "id": "a2-u05-l5-g4",
+          "type": "fillGap",
+          "prompt": "Je voudrais ___ une place.",
+          "answer": "réserver",
+          "options": [
+            "réserve",
+            "réserver",
+            "réservez"
+          ]
+        },
+        {
+          "id": "a2-u05-l5-g5",
+          "type": "multipleChoice",
+          "prompt": "Ask a stranger politely to help you.",
+          "answer": "Pourriez-vous m'aider ?",
+          "options": [
+            "Pourriez-vous aidez-moi ?",
+            "Vous pourriez-vous m'aide ?",
+            "Pourriez-vous m'aider ?"
+          ]
+        },
         {
           "id": "a2-u05-l5-e1",
           "type": "speedRound",
