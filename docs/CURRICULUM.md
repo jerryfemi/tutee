@@ -446,16 +446,16 @@ Added 2027-01-02, from the spelling-to-sound idea of a study guide (ideas only).
 
 | Stop | Unit | Sound or spelling | Pairs to tell apart |
 |---|---|---|---|
-| Silent endings | A1 3 | the last consonant and e | *français / française*, *vert / verte*, *petit / petite* |
-| *ou* and *u* | A1 4 | *ou*, *u*, and *où / ou* | *tout / tu*, *roue / rue*, *vous / vu* |
+| Silent endings | A1 3 | the last consonant and e | *sénégalais / sénégalaise*, *petit / petite* |
+| *ou* and *u* | A1 4 | *ou*, *u*, and *où / ou* | *tout / tu*, *vous / vu*, *dessous / dessus* |
 | *oi* | A1 5 | "wa" | *moi / mais*, *trois / très*, *loi / lait* |
-| *é* and the quiet *e* | A1 6 | one or several | *le / les*, *de / des*, *je dis / j'ai dit* |
+| *é* and the quiet *e* | A1 6 | one or several | *le / les*, *je dis / j'ai dit* |
 | *r* | A1 7 | the French r | *riz / lit*, *roi / loi*, *pour / poule* |
-| *eu* | A1 8 | *eu* against *é* and *ou* | *deux / des*, *deux / doux*, *peu / pou* |
+| *eu* | A1 8 | *eu* against *é* and *ou* | *deux / des*, *peu / pou* |
 | Linking words | A1 10 | liaison, silent and blocking *h* | *ils ont / ils sont*, *vous avez / vous savez* |
 | *ill* | A2 4 | the y sound, and *ville* | *fille / file*, *paille / paix*, *rail / raie* |
 
-Their source is `lessons/source/sounds/` in the project files.
+Their source is `lessons/source/sounds/` in the project files. *français / française*, *vert / verte*, *roue / rue*, *ce / ces*, *de / des*, *deux / doux* and *bille / bile* were left out, because the recordings couldn't be told apart reliably.
 
 ### Top 1,000 words: packs
 
